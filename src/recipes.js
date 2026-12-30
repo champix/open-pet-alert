@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { APP } from './paths.js';
 import { get, publicUrl, sleep } from './net.js';
+import { DEPARTMENTS } from './departments.js';
 
 const RECIPES_URL = 'https://raw.githubusercontent.com/champix/open-pet-alert/main/recipes.json';
 export const SPECIES = ['cat', 'dog', 'other'];
@@ -29,9 +30,11 @@ export function validRecipe(r) {
   // The address itself must be fixed: only what follows the host may vary.
   const url = publicUrl(r.search);
   if (!url || r.search.split('/')[2].includes('{')) return false;
-  const host = new URL(url).hostname;
-  const page = r.page === undefined ? url : text(r.page, 600) && !r.page.split('/')[2]?.includes('{') && publicUrl(r.page);
-  return !!page && [host, new URL(page).hostname].every(h => h === r.name || h.endsWith(`.${r.name}`))
+  // Other addresses must be on the same website too.
+  const others = [r.page, r.latest?.search].filter(v => v !== undefined)
+    .map(v => (text(v, 600) && !v.split('/')[2]?.includes('{') ? publicUrl(v) : null));
+  return [url, ...others].every(v => v && [new URL(v).hostname].every(h => h === r.name || h.endsWith(`.${r.name}`)))
+    && optional(r.latest, v => !!r.areas && text(v.search, 600) && text(v.inUrl) && v.inUrl.includes('{areaName}'))
     && ['html', 'json'].includes(r.format) && text(r.item)
     && optional(r.areas, v => v === 'fr-departments') && r.search.includes('{area}') === (r.areas !== undefined)
     && optional(r.countries, v => texts(v, 250))
@@ -180,30 +183,63 @@ const fill = (template, values) => template.replace(/\{(\w+)\}/g, (m, k) => (k i
 export const links = (recipe, cfg) => (recipe.areas ? cfg.departments : ['']).map(area => ({ label: area,
   url: fill(recipe.page ?? recipe.search, { area, species: recipe.species?.[cfg.species]?.[0] ?? '', page: 1, lat: cfg.lat, lng: cfg.lng, radiusKm: cfg.radiusKm, country: cfg.country ?? '' }) }));
 
-/** Reads the website. onPage gets the listings as they come, and how many areas are done. */
-export async function run(recipe, cfg, download = get, wait = sleep, onPage = () => {}) {
+/**
+ * Reads the website and returns { listings, seen }.
+ * onPage gets the listings as they come, with the progress: { done, total, next }, next being
+ * the time of the next download when the website asks for a pause between two.
+ * seen: what the previous read returned, so that only the newest pages are read again.
+ */
+export async function run(recipe, cfg, { download = get, wait = sleep, onPage = () => {}, seen = null } = {}) {
   const clean = ({ posted, ...l }) => l;
-  const total = (recipe.areas ? cfg.departments.length : 1) * (recipe.species?.[cfg.species]?.length ?? 1);
-  let done = 0;
-  const out = new Map();
+  const out = new Map(), delay = (recipe.delaySeconds ?? 2) * 1000;
+  const kinds = recipe.species?.[cfg.species] ?? [''], areas = recipe.areas ? cfg.departments : [''];
+  const progress = { done: 0, total: kinds.length * areas.length };
   let first = true;
-  for (const area of recipe.areas ? cfg.departments : ['']) {
-    for (const species of recipe.species?.[cfg.species] ?? ['']) {
+  const load = async (template, values) => {
+    if (!first) {
+      await onPage([], { ...progress, next: Date.now() + delay });
+      await wait(delay);
+    }
+    first = false;
+    return parse(await download(fill(template, {
+      page: 1, lat: cfg.lat, lng: cfg.lng, radiusKm: cfg.radiusKm, country: cfg.country ?? '', ...values })), recipe, cfg.species);
+  };
+  const keep = async listings => {
+    for (const l of listings) out.set(l.id, clean(l));
+    await onPage(listings.map(clean), { ...progress });
+  };
+
+  // Some websites list the latest listings of the whole country: one page tells what is new
+  // in every area. It is enough when it reaches back to the previous read, or to the loss.
+  const latest = {};
+  const newest = async species => {
+    const parts = areas.map(a => fill(recipe.latest.inUrl, { areaName: DEPARTMENTS[a] ?? '?' }));
+    const { listings } = await load(recipe.latest.search, { species });
+    latest[species] = listings.map(l => l.url);
+    const before = seen?.[species];
+    const enough = before ? listings.some(l => before.includes(l.url))
+      : !!cfg.lostDate && listings.some(l => l.date && l.date < cfg.lostDate);
+    if (enough) progress.done += areas.length;
+    await keep(listings.filter(l => parts.some(p => l.url.includes(p))));
+    return enough;
+  };
+
+  for (const species of kinds) {
+    if (recipe.latest && await newest(species)) continue;
+    for (const area of areas) {
       for (let page = 1; page <= (recipe.pages ?? 1); page++) {
-        if (!first) await wait((recipe.delaySeconds ?? 2) * 1000);
-        first = false;
-        const values = { area, species, page, lat: cfg.lat, lng: cfg.lng, radiusKm: cfg.radiusKm, country: cfg.country ?? '' };
-        const { listings, count } = await parse(await download(fill(recipe.search, values)), recipe, cfg.species);
-        await onPage(listings.map(clean), { done, total });
+        const { listings, count } = await load(recipe.search, { area, species, page });
         const before = out.size;
         for (const l of listings) out.set(l.id, l);
         // Newest first: stop at the last page, or once listings are older than the loss.
         const oldest = listings.at(-1)?.posted;
-        if (!count || count < (recipe.pageSize ?? 1) || (page > 1 && listings.length && out.size === before)
-          || (cfg.lostDate && oldest && oldest < cfg.lostDate)) break;
+        const end = page === (recipe.pages ?? 1) || !count || count < (recipe.pageSize ?? 1) || (page > 1 && listings.length && out.size === before)
+          || (cfg.lostDate && oldest && oldest < cfg.lostDate);
+        if (end) progress.done++;
+        await keep(listings);
+        if (end) break;
       }
-      await onPage([], { done: ++done, total });
     }
   }
-  return [...out.values()].map(clean);
+  return { listings: [...out.values()], seen: recipe.latest ? latest : undefined };
 }

@@ -1,4 +1,7 @@
 [
+  { "version": "0.2.7",
+    "en": ["petalert.fr is much quicker: after the first read, one page replaces one per department.", "Live progress for each website: pages read, countdown to the next one, time left.", "A check no longer starts again from the beginning when you change the language or another unrelated setting.", "The AI skips the listings you dismissed.", "An activity log, under the list of websites."],
+    "fr": ["petalert.fr est bien plus rapide : après la première lecture, une seule page suffit au lieu d'une par département.", "Progression en direct pour chaque site : pages lues, compte à rebours, temps restant.", "Une vérification ne repart plus de zéro quand tu changes la langue ou un réglage sans rapport.", "L'IA ignore les annonces que tu as écartées.", "Un journal d'activité, sous la liste des sites."] },
   { "version": "0.2.6",
     "en": ["A status panel shows what the AI is doing and every website searched, with links to look yourself.", "The AI starts comparing right away, instead of waiting for every website.", "Listings appear as they are found, and changing a setting takes effect at once.", "Listings from before your pet went missing are no longer kept."],
     "fr": ["Un panneau d'état montre ce que fait l'IA et tous les sites consultés, avec des liens pour regarder toi-même.", "L'IA commence à comparer tout de suite, sans attendre tous les sites.", "Les annonces apparaissent au fur et à mesure, et un réglage modifié s'applique aussitôt.", "Les annonces d'avant la disparition de ton animal ne sont plus gardées."] },

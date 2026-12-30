@@ -94,12 +94,32 @@ test('a recipe visits every page once, slowly, and stops at the date of the loss
   const asked = [], waits = [];
   const page = (n, day) => JSON.stringify({ items: Array.from({ length: 25 }, (_, i) => ({ publicId: `F${n}-${i}`, publishedAt: day })) });
   const download = async url => { asked.push(url); return page(asked.length, asked.length < 3 ? '2026-12-20' : '2026-12-01'); };
-  const out = await R.run(recipe('petalertglobal.com'), { species: 'cat', lat: 1, lng: 2, radiusKm: 40, lostDate: '2026-12-17' }, download, async ms => { waits.push(ms); });
+  const { listings: out } = await R.run(recipe('petalertglobal.com'), { species: 'cat', lat: 1, lng: 2, radiusKm: 40, lostDate: '2026-12-17' }, { download, wait: async ms => { waits.push(ms); } });
   expect(asked.length).toBe(3);
   expect(waits).toEqual([2000, 2000]);
   expect(out.length).toBe(75);
   expect(asked[1]).toContain('lat=1&lng=2&radiusKm=40&page=2');
   expect(R.covers(recipe('petalert.fr'), { species: 'cat', departments: [] })).toBe(false);
+});
+
+test('one page of the latest listings replaces the pages of each department', async () => {
+  const item = (n, where, day) => `<a href="/fr/alerte-decouverte/${n}-chat-trouve-france-${where}-x"><h6>Chat</h6><span itemprop="date">${day}</span></a>`;
+  let national = [item(9, 'manche', '30.12.2026'), item(8, 'paris', '29.12.2026'), item(7, 'orne', '26.12.2026')], asked = [];
+  const download = async url => { const area = url.match(/province_id=(\d*)/)[1]; asked.push(area || 'latest'); return `name="reference" ${area ? item(`5${area}`, 'x', '20.12.2026') : national.join('')}`; };
+  const cfg = { species: 'cat', departments: ['50', '61'], lostDate: '2026-12-17' }, steps = [];
+  const go = (c, seen) => { asked = []; return R.run(recipe('petalert.fr'), c, { download, wait: async () => {}, seen, onPage: (l, p) => steps.push(p) }); };
+  const ids = r => r.listings.map(l => l.url.match(/(\d+)-chat/)[1]);
+  const first = await go(cfg);
+  expect(asked).toEqual(['latest', '50', '61']);
+  expect(ids(first)).toEqual(['9', '7', '550', '561']); // not Paris
+  expect(steps.at(-1)).toEqual({ done: 2, total: 2 });
+  expect(steps.filter(p => p.next > Date.now()).length).toBe(2);
+  national.unshift(item(10, 'orne', '30.12.2026'));
+  expect(ids(await go(cfg, first.seen))).toEqual(['10', '9', '7']);
+  expect(asked).toEqual(['latest']);
+  await go({ ...cfg, lostDate: '2026-12-28' }); expect(asked).toEqual(['latest']); // reaches back to the loss
+  national = [item(20, 'orne', '30.12.2026')];
+  await go(cfg, first.seen); expect(asked).toEqual(['latest', '50', '61']); // away for too long
 });
 
 test('Facebook: found pets only', () => {
@@ -152,11 +172,12 @@ const card = (n, day) => `<a href="/fr/alerte-decouverte/${n}-chat"><h6>Chat</h6
 const site = async url => {
   if (url.includes('petalertglobal')) return '{"items":[]}';
   if (url.includes('alerte-animal')) return 'animaux-trouves Aucun animal trouvé';
+  if (url.includes('province_id=&')) { fake.events.push('latest'); return fake.latest ?? `name="reference" ${card('999', '30.12.2026')}`; }
   const area = url.match(/province_id=(\d+)/)[1];
   fake.events.push(`read ${area}`);
   return `name="reference" ${card(`${area}1`, '20.12.2026')}${card(`${area}2`, '01.12.2026')}`;
 };
-const fresh = cfg => { for (const f of ['listings', 'state', 'dismissed']) write(f, {}); write('config', cfg); Object.assign(fake, { events: [], notes: [], page: site }); };
+const fresh = cfg => { for (const f of ['listings', 'state', 'dismissed']) write(f, {}); write('config', cfg); Object.assign(fake, { events: [], notes: [], page: site, latest: null }); };
 
 test('the AI starts while websites are still being read', async () => {
   fresh(CFG);
@@ -167,13 +188,13 @@ test('the AI starts while websites are still being read', async () => {
   expect(all.map(l => [l.status, l.date])).toEqual(Array(3).fill(['done', '2026-12-20'])); // nothing from before the loss
   expect(fake.notes.length).toBe(1);
   const { sites } = read('state', {});
-  expect(sites['petalert.fr']).toMatchObject({ found: 3 });
+  expect(sites['petalert.fr'].visited).toBeGreaterThan(0);
   expect(sites['petalert.fr'].links.map(l => l.label)).toEqual(['50', '35', '53']);
   expect(sites['petalertglobal.com'].links[0].url).toBe('https://www.petalertglobal.com/fr/search');
   expect(sites['petalert.fr'].reading).toBeUndefined();
   fake.events = []; await check(); expect(fake.events).toEqual([]); // nothing is due yet
   write('config', { ...CFG, petName: 'Max' }); await check(); expect(fake.events).toEqual([]); // no need to read again
-  write('config', { ...CFG, radiusKm: 20 }); await check(); expect(fake.events.length).toBe(3);
+  write('config', { ...CFG, radiusKm: 20 }); await check(); expect(fake.events.length).toBe(4);
 });
 
 test('the free limit and errors are reported, and photos keep waiting', async () => {
@@ -191,12 +212,22 @@ test('the free limit and errors are reported, and photos keep waiting', async ()
   expect(read('state', {}).sites['petalert.fr'].error).toBe('HTTP 500');
 });
 
+test('dismissed listings are not compared', async () => {
+  fresh({ ...CFG, useAi: false }); await check();
+  const [gone, ...rest] = Object.keys(read('listings', {}));
+  write('dismissed', { [gone]: true }); write('config', CFG);
+  const seen = []; fake.ai = async (m, file) => { seen.push(file); return { score: 5, reason: '' }; };
+  await check();
+  expect(seen.length).toBe(rest.length);
+  expect(read('listings', {})[gone].status).toBe('pending');
+});
+
 test('settings saved during a check apply at once', async () => {
   fresh(CFG);
   fake.ai = async () => ({ score: 10, reason: '' });
-  fake.page = async url => { if (url.includes('province_id=50') && fake.events.length === 0) write('config', { ...CFG, departments: ['14'] }); return site(url); };
+  fake.page = async url => { if (url.includes('province_id=50') && fake.events.length === 1) write('config', { ...CFG, departments: ['14'] }); return site(url); };
   await check();
-  expect(fake.events).toEqual(['read 50', 'read 14']);
+  expect(fake.events).toEqual(['latest', 'read 50', 'latest', 'read 14']);
   expect(read('state', {}).sites['petalert.fr'].links.map(l => l.label)).toEqual(['14']);
   for (const f of ['config', 'state', 'listings']) fs.rmSync(path.join(home, 'data', `${f}.json`), { force: true });
 });

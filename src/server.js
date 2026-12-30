@@ -4,7 +4,7 @@ import { randomBytes, timingSafeEqual } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { APP, FOUND_PHOTOS, PET_PHOTOS } from './paths.js';
 import { addPhoto, COMPARED, MAX_PHOTOS, petPhotos, preferPhoto, removePhoto } from './photos.js';
-import { checkRunning, log, read, write } from './store.js';
+import { checkRunning, log, read, tail, write } from './store.js';
 import { departmentsAround, searchPlaces } from './places.js';
 import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
 import { SPECIES } from './recipes.js';
@@ -37,7 +37,7 @@ function status() {
   return {
     lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
     lastCheck: state.lastCheck, aiRetryAt: state.aiRetryAt, failures: state.failures ?? {},
-    sites: Object.entries(state.sites ?? {}).map(([name, s]) => ({ name, ...s })), aiError: state.aiError,
+    sites: Object.entries(state.sites ?? {}).map(([name, { seen, ...s }]) => ({ name, ...s })), aiError: state.aiError,
     facebookPages: pagesFor(read('config', null) ?? {}),
   };
 }
@@ -72,6 +72,7 @@ async function api(req, url) {
   }
   if (route === 'POST /api/config') return saveConfig(await req.json());
   if (route === 'POST /api/check') { startCheck('--all'); return json({ ok: true }); }
+  if (route === 'GET /api/log') return json({ lines: tail(60) });
   if (route === 'POST /api/language') {
     const { lang } = await req.json();
     if (!LANGUAGES.includes(lang)) return json({ error: 'invalid' }, 400);

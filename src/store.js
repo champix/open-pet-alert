@@ -27,6 +27,11 @@ export function log(message) {
   } catch { /* logging must never stop a check */ }
 }
 
+/** The last lines of the log, newest first. */
+export function tail(count) {
+  try { return fs.readFileSync(LOG, 'utf8').trimEnd().split('\n').slice(-count).reverse(); } catch { return []; }
+}
+
 const LOCK = path.join(DATA, 'check.lock');
 const alive = pid => {
   try { process.kill(pid, 0); return true; } catch (e) { return e.code === 'EPERM'; }

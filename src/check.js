@@ -34,7 +34,7 @@ class Outdated extends Error {}
 /** What to visit for these settings: [{ name, everyMs, links, fetch }]. */
 export async function plan(cfg) {
   const list = (await recipes()).filter(r => covers(r, cfg)).map(r => ({
-    name: r.name, everyMs: 55 * MINUTE, links: links(r, cfg), fetch: onPage => run(r, cfg, undefined, undefined, onPage) }));
+    name: r.name, everyMs: 55 * MINUTE, links: links(r, cfg), fetch: (onPage, seen) => run(r, cfg, { onPage, seen }), delay: r.delaySeconds }));
   const pages = pagesFor(cfg);
   if (pages.length) {
     list.push({ name: 'facebook.com', everyMs: 14 * MINUTE,
@@ -43,7 +43,7 @@ export async function plan(cfg) {
         const { listings, errors } = await facebook(pages, cfg);
         for (const e of errors) log(`facebook.com: ${e}`);
         await onPage(listings, { done: 1, total: 1 });
-        return listings;
+        return { listings };
       } });
   }
   return list;
@@ -54,12 +54,12 @@ const wanted = (cfg, l) => !cfg.lostDate || !l.date || l.date >= cfg.lostDate;
 async function collect(cfg, sources, listings, state, all, save, outdated) {
   const added = [];
   const known = new Set(Object.values(listings).map(l => l.url));
-  await Promise.all(sources.map(async ({ name, everyMs, fetch }) => {
+  await Promise.all(sources.map(async ({ name, everyMs, fetch, delay }) => {
     const site = state.sites[name];
     if (Date.now() < (site.pausedUntil ?? 0) || (!all && Date.now() - (site.visited ?? 0) < everyMs)) return;
     const store = async (items, reading) => {
       if (outdated()) throw new Outdated();
-      site.reading = reading;
+      site.reading = { ...reading, delay };
       for (const item of items) {
         if (!wanted(cfg, item) || listings[item.id] || known.has(item.url)) continue;
         known.add(item.url);
@@ -75,12 +75,12 @@ async function collect(cfg, sources, listings, state, all, save, outdated) {
       save();
     };
     try {
-      site.reading = { done: 0, total: 0 };
+      Object.assign(site, { reading: { done: 0, total: 0 }, visited: 0 });
       save();
-      const items = (await fetch(store)).filter(i => wanted(cfg, i));
-      Object.assign(site, { visited: Date.now(), found: items.length, error: undefined, pausedUntil: undefined });
+      const { listings: items, seen } = await fetch(store, site.seen);
+      Object.assign(site, { visited: Date.now(), seen, error: undefined, pausedUntil: undefined });
       state.failures[name] = 0;
-      log(`${name}: ${items.length} listing(s), ${added.filter(l => l.source === name).length} new`);
+      log(`${name}: ${items.length} listing(s) read, ${added.filter(l => l.source === name).length} new`);
     } catch (e) {
       if (e instanceof Outdated) return;
       Object.assign(site, { visited: Date.now(), error: e instanceof LoginWall ? 'login' : String(e.message).slice(0, 200) });
@@ -99,20 +99,22 @@ async function collect(cfg, sources, listings, state, all, save, outdated) {
 }
 
 /** Compares waiting photos while websites are still being read: stop() tells when no more will come. */
-async function sort(cfg, listings, state, save, stop, outdated) {
+async function sort(cfg, listings, state, save, stop, outdated, useAi) {
   const compared = [], tried = new Set();
-  const waiting = () => Object.values(listings).filter(l => l.status === 'pending' && !tried.has(l.id))
-    .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
-  if (!cfg.useAi) return compared;
+  const waiting = () => {
+    const dismissed = read('dismissed', {});
+    return Object.values(listings).filter(l => l.status === 'pending' && !tried.has(l.id) && !dismissed[l.id])
+      .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+  };
   if (Date.now() < (state.aiRetryAt ?? 0)) {
-    log(`AI paused until ${new Date(state.aiRetryAt).toISOString()}, ${waiting().length} photo(s) waiting`);
+    if (cfg.useAi) log(`AI paused until ${new Date(state.aiRetryAt).toISOString()}, ${waiting().length} photo(s) waiting`);
     return compared;
   }
   const list = await models();
   let limited = false;
   const work = async worker => {
     while (!limited && !outdated()) {
-      const l = waiting()[0];
+      const l = useAi() ? waiting()[0] : null;
       if (!l) {
         if (stop()) return;
         await sleep(300);
@@ -154,6 +156,8 @@ function forget(listings, unwanted) {
   }
 }
 
+const searchKey = c => JSON.stringify([c.species, c.lat, c.lng, c.radiusKm, c.lostDate, c.departments, c.facebook, c.pages]);
+
 async function checkOnce(cfg, all, outdated) {
   const listings = read('listings', {});
   const state = { failures: {}, sites: {}, ...read('state', {}) };
@@ -166,8 +170,8 @@ async function checkOnce(cfg, all, outdated) {
   if (state.search && (state.search.species !== species || distanceKm(state.search, cfg) > cfg.radiusKm)) forget(listings, () => true);
   forget(listings, l => !wanted(cfg, l));
   // Only what changes the websites' answers calls for reading them all again.
-  const key = JSON.stringify([species, lat, lng, cfg.radiusKm, cfg.lostDate, cfg.departments, cfg.facebook, cfg.pages]);
-  if (state.search?.key !== key) for (const site of Object.values(state.sites)) site.visited = 0;
+  const key = searchKey(cfg);
+  if (state.search?.key !== key) for (const site of Object.values(state.sites)) Object.assign(site, { visited: 0, seen: undefined });
   state.search = { species, lat, lng, key };
 
   const sources = await plan(cfg);
@@ -180,7 +184,7 @@ async function checkOnce(cfg, all, outdated) {
   let collected = false;
   const [added, compared] = await Promise.all([
     collect(cfg, sources, listings, state, all, save, outdated).finally(() => { collected = true; }),
-    sort(cfg, listings, state, save, () => collected, outdated),
+    sort(cfg, listings, state, save, () => collected, outdated, () => read('config', cfg).useAi),
   ]);
 
   const matches = compared.filter(l => l.score >= MATCH).sort((a, b) => b.score - a.score);
@@ -204,9 +208,10 @@ export async function check({ all = false } = {}) {
   let cfg = settings(null);
   if (!cfg?.ready) { log('not configured yet'); return; }
   const ran = await withLock(async () => {
-    for (let before; JSON.stringify(cfg) !== before; cfg = settings(cfg)) {
-      const now = before = JSON.stringify(cfg);
-      await checkOnce(cfg, all, () => JSON.stringify(settings(cfg)) !== now);
+    for (let before; searchKey(cfg) !== before; cfg = settings(cfg)) {
+      const now = before = searchKey(cfg);
+      await checkOnce(cfg, all, () => searchKey(settings(cfg)) !== now);
+      all = false;
     }
   });
   if (!ran) log('another check is already running');

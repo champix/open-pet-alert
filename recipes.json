@@ -2,6 +2,7 @@
   {
     "name": "petalert.fr",
     "search": "https://www.petalert.fr/fr/animaux-trouves/?pet_category={species}&province_id={area}&reference=",
+    "latest": { "search": "https://www.petalert.fr/fr/animaux-trouves/?pet_category={species}&province_id=&reference=", "inUrl": "-france-{areaName}-" },
     "areas": "fr-departments",
     "species": { "cat": ["1"], "dog": ["2"], "other": ["3", "4", "8"] },
     "delaySeconds": 30,

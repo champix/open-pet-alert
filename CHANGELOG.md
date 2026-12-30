@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.7
+
+- petalert.fr is much quicker: after the first read, one page replaces one per department.
+- Live progress for each website: pages read, countdown to the next one, time left.
+- A check no longer starts again from the beginning when you change the language or another unrelated setting.
+- The AI skips the listings you dismissed.
+- An activity log, under the list of websites.
+
 ## 0.2.6
 
 - A status panel shows what the AI is doing and every website searched, with links to look yourself.

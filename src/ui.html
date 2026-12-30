@@ -36,7 +36,7 @@ article > .text { padding:14px; display:flex; flex-direction:column; gap:6px; fl
 #toast { position:fixed; z-index:3; right:16px; bottom:16px; width:min(400px, calc(100% - 32px)); max-height:60vh; overflow:auto; background:var(--card); border:1px solid var(--line); border-left:5px solid var(--go); border-radius:10px; padding:14px 16px; box-shadow:0 8px 30px #0004; } #toast.bad { border-left-color:var(--warn); }
 #toast ul { margin:8px 0; padding-left:20px; } #toast button { margin-top:4px; }
 progress { display:block; width:100%; height:12px; margin:8px 0 14px; accent-color:var(--go); }
-#status { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin-top:16px; display:grid; gap:14px; } #sites { list-style:none; margin:6px 0 0; padding:0; display:grid; gap:8px; }
+#status { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin-top:16px; display:grid; gap:14px; } #status details { margin:0; } #log { max-height:260px; overflow:auto; font-size:.8rem; white-space:pre-wrap; overflow-wrap:anywhere; margin:0; } #sites progress { height:8px; margin:4px 0; } #sites { list-style:none; margin:6px 0 0; padding:0; display:grid; gap:8px; }
 details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
 [hidden] { display:none !important; }
 </style>
@@ -82,6 +82,7 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
   <div class="panel" id="status">
     <div><strong data-t="aiTitle"></strong><p id="aiText" role="status"></p><progress id="aiBar" hidden></progress></div>
     <div><strong data-t="sitesTitle"></strong><ul id="sites"></ul><p class="soft" id="few" hidden></p></div>
+    <details id="logBox"><summary data-t="log"></summary><pre id="log"></pre></details>
   </div>
   <h2 data-t="close"></h2><p class="soft" id="noMatch" data-t="noMatch"></p><div class="cards" id="matches"></div>
   <h2 data-t="others"></h2><p class="soft" id="noOther" data-t="noOther"></p><div class="cards" id="rest"></div>
@@ -97,7 +98,7 @@ en: { species:'What kind of pet did you lose?', cat:'A cat', dog:'A dog', other:
  pages:'Other Facebook pages near you', pagesHelp:'One address per line, 4 pages read at most in total. Without an account, only the latest post of a page is visible. Groups cannot be read.', ePages:'One of these addresses is not a public Facebook page, or there are more than 4.',
  few:'Few websites cover this place so far. Add local Facebook pages with “Edit”, and search the websites of your area too.',
  aiTitle:'Photo comparison by the AI', aiOff:'Off. Use “Edit” to turn it on.', aiLimit:(n,d)=>`Paused: the free AI limit is reached. ${n} photo(s) waiting, it starts again by itself after ${d}.`, aiWork:(n,t)=>`Comparing: ${n} of ${t} photos done…`, aiNext:n=>`${n} photo(s) waiting for the next check, within 15 minutes.`, aiDone:n=>`Up to date: ${n} photo(s) compared.`, aiError:e=>`Last error: ${e}`, aiNone:'No photo to compare yet.', aiFailed:n=>`${n} could not be compared: please look yourself.`,
- sitesTitle:'Websites searched', reading:'reading…', readingOf:(n,t)=>`reading… ${n} of ${t} areas done`, login:d=>`asks to log in for now, so it cannot be read. Next try after ${d}.`, siteError:'is not answering.', found:(n,d)=>`${n} listing(s), read at ${d}`, soon:'not read yet', lookYourself:'Look yourself:',
+ sitesTitle:'Websites searched', reading:'reading…', readingOf:(n,t)=>`reading… ${n} of ${t} pages`, soFar:n=>`${n} listing(s) so far`, nextPage:(n,d)=>`next page in ${n} s (this website asks for ${d} s between pages)`, left:n=>n < 60 ? `about ${n} s left` : `about ${Math.round(n / 60)} min left`, queued:'waiting', log:'Activity log', checkingOf:(n,t)=>`Checking… ${n} of ${t} websites done.`, login:d=>`asks to log in for now, so it cannot be read. Next try after ${d}.`, siteError:'is not answering.', found:(n,d)=>`${n} listing(s), read at ${d}`, soon:'not read yet', lookYourself:'Look yourself:',
  ai:'Sort listings by resemblance with a free AI', aiHelp:'The photos of your pet and of the listings are sent to an AI model through OpenCode. By ticking this box you accept their terms. Without it you still get every listing, unsorted.',
  terms:'Terms', privacy:'Privacy', start:'Start searching', close:'Closest matches', others:'All other listings', dismissed:'Dismissed listings',
  noMatch:'No close match yet.', noOther:'No other listing.', edit:'Edit', now:'Check now', checking:'Checking…', last:d=>`Last check: ${d}. The next one is automatic.`, never:'The first check is about to start.',
@@ -111,7 +112,7 @@ fr: { species:'Quel animal as-tu perdu ?', cat:'Un chat', dog:'Un chien', other:
  pages:'Autres pages Facebook près de chez toi', pagesHelp:"Une adresse par ligne, 4 pages lues au maximum en tout. Seule la dernière publication d'une page est visible sans compte. Les groupes ne peuvent pas être lus.", ePages:"Une de ces adresses n'est pas une page Facebook publique, ou il y en a plus de 4.",
  few:"Peu de sites couvrent cet endroit pour l'instant. Ajoute des pages Facebook locales avec « Modifier », et cherche aussi sur les sites de ta région.",
  aiTitle:"Comparaison des photos par l'IA", aiOff:'Désactivée. Utilise « Modifier » pour l\'activer.', aiLimit:(n,d)=>`En pause : la limite gratuite de l'IA est atteinte. ${n} photo(s) en attente, reprise automatique après ${d}.`, aiWork:(n,t)=>`Comparaison en cours : ${n} photos sur ${t}…`, aiNext:n=>`${n} photo(s) en attente de la prochaine vérification, d'ici 15 minutes.`, aiDone:n=>`À jour : ${n} photo(s) comparée(s).`, aiError:e=>`Dernière erreur : ${e}`, aiNone:'Aucune photo à comparer pour le moment.', aiFailed:n=>`${n} n'ont pas pu être comparées : regarde-les toi-même.`,
- sitesTitle:'Sites consultés', reading:'lecture en cours…', readingOf:(n,t)=>`lecture en cours… ${n} zones sur ${t}`, login:d=>`demande de se connecter pour le moment, donc lecture impossible. Prochain essai après ${d}.`, siteError:'ne répond pas.', found:(n,d)=>`${n} annonce(s), lu à ${d}`, soon:'pas encore lu', lookYourself:'Regarder toi-même :',
+ sitesTitle:'Sites consultés', reading:'lecture en cours…', readingOf:(n,t)=>`lecture en cours… ${n} pages sur ${t}`, soFar:n=>`${n} annonce(s) pour l'instant`, nextPage:(n,d)=>`page suivante dans ${n} s (ce site demande ${d} s entre deux pages)`, left:n=>n < 60 ? `encore ${n} s environ` : `encore ${Math.round(n / 60)} min environ`, queued:'en attente', log:"Journal d'activité", checkingOf:(n,t)=>`Vérification en cours… ${n} sites sur ${t} terminés.`, login:d=>`demande de se connecter pour le moment, donc lecture impossible. Prochain essai après ${d}.`, siteError:'ne répond pas.', found:(n,d)=>`${n} annonce(s), lu à ${d}`, soon:'pas encore lu', lookYourself:'Regarder toi-même :',
  ai:"Trier les annonces par ressemblance avec une IA gratuite", aiHelp:"Les photos de ton animal et celles des annonces sont envoyées à un modèle d'IA via OpenCode. Si tu coches cette case, tu acceptes leurs conditions. Sans elle, tu reçois quand même toutes les annonces, sans tri.",
  terms:'Conditions (en anglais)', privacy:'Confidentialité (en anglais)', start:'Commencer la recherche', close:'Les plus ressemblants', others:'Toutes les autres annonces', dismissed:'Annonces écartées',
  noMatch:"Aucune annonce très ressemblante pour l'instant.", noOther:'Aucune autre annonce.', edit:'Modifier', now:'Vérifier maintenant', checking:'Vérification en cours…', last:d=>`Dernière vérification : ${d}. La prochaine se fera automatiquement.`, never:'Première vérification à venir.',
@@ -131,7 +132,7 @@ const api = async (path, method = 'GET', body) => {
 };
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const when = d => new Date(d).toLocaleString(lang, { dateStyle:'medium', timeStyle:'short' });
-let useAi = true, place = null, photos = [], compared = 3, maxPhotos = 12, editing = false, inSettings = false, filled = null, installed = false, stopped = false, updating = false, version = '', drawn = '';
+let drawnSites = '', useAi = true, place = null, photos = [], compared = 3, maxPhotos = 12, editing = false, inSettings = false, filled = null, installed = false, stopped = false, updating = false, version = '', drawn = '';
 
 function fail(message) { $('error').textContent = message; $('error').hidden = !message; }
 function drawPhotos() {
@@ -248,26 +249,39 @@ function card(l, strong) {
         el('button', { type:'button', textContent:l.dismissed ? L.back : L.no, onclick: async () => { await api('/api/dismiss', 'POST', { id:l.id, dismissed:!l.dismissed }); refresh(); } }))));
 }
 const time = d => new Date(d).toLocaleTimeString(lang, { timeStyle:'short' });
+// Counts down between two refreshes, without redrawing the links under the pointer.
+function tick() {
+  for (const e of document.querySelectorAll('.live')) {
+    const { next, delay, done, total } = e.info, wait = Math.max(0, Math.ceil((next - Date.now()) / 1000)), left = wait + (total - done - 1) * delay;
+    e.textContent = [wait ? L.nextPage(wait, delay) : L.reading, total - done > 1 && L.left(left)].filter(Boolean).join(' · ');
+  }
+}
+setInterval(tick, 1000);
 function drawStatus(s) {
-  const photos = s.listings.filter(l => l.file), count = k => photos.filter(l => l.status === k).length;
+  const photos = s.listings.filter(l => l.file && !l.dismissed), count = k => photos.filter(l => l.status === k).length;
   const done = count('done'), failed = count('failed'), waiting = count('pending'), limit = s.aiRetryAt > Date.now();
   const text = !s.config.useAi ? L.aiOff : limit && waiting ? L.aiLimit(waiting, time(s.aiRetryAt)) : s.checking && waiting ? L.aiWork(done + failed, photos.length)
     : waiting ? L.aiNext(waiting) : photos.length ? L.aiDone(done) : L.aiNone;
   $('aiText').textContent = [text, failed && L.aiFailed(failed), s.config.useAi && s.aiError && !limit && L.aiError(s.aiError)].filter(Boolean).join(' ');
   $('aiText').className = s.config.useAi && (limit && waiting || s.aiError) ? 'warn' : '';
   $('aiBar').hidden = !(s.config.useAi && waiting); $('aiBar').max = photos.length || 1; $('aiBar').value = done + failed;
+  const key = JSON.stringify([lang, s.checking, s.sites, s.listings.length]); if (key === drawnSites) return tick(); drawnSites = key;
   $('sites').replaceChildren(...s.sites.map(x => {
-    const reading = s.checking && x.reading, bad = !reading && x.error;
-    const state = reading ? (x.reading.total > 1 ? L.readingOf(x.reading.done, x.reading.total) : L.reading)
-      : x.error === 'login' ? L.login(time(x.pausedUntil)) : x.error ? `${L.siteError} ${L.reason(x.error)}` : x.found != null ? L.found(x.found, time(x.visited)) : L.soon;
+    const paused = x.pausedUntil > Date.now(), reading = s.checking && x.reading, bad = !reading && (x.error || paused), kept = s.listings.filter(l => l.source === x.name).length;
+    const state = reading ? [x.reading.total > 1 ? L.readingOf(x.reading.done, x.reading.total) : L.reading, L.soFar(kept)].join(' · ')
+      : paused ? L.login(time(x.pausedUntil)) : x.error ? `${L.siteError} ${L.reason(x.error)}` : x.visited ? L.found(kept, time(x.visited)) : s.checking ? L.queued : L.soon;
+    const live = !reading ? [] : [el('progress', x.reading.total ? { max:x.reading.total, value:x.reading.done } : {}), ...(x.reading.next ? [Object.assign(el('div', { className:'soft live' }), { info:x.reading })] : [])];
     const link = (l, text) => el('a', { href:/^https:\/\//.test(l.url) ? l.url : '#', target:'_blank', rel:'noopener noreferrer', textContent:text });
     const many = x.links?.length > 1 || x.links?.[0]?.label;
-    return el('li', { className: bad ? 'warn' : '' }, el('span', { ariaHidden:'true', textContent: reading ? '⏳ ' : bad ? '⚠ ' : x.found != null ? '✓ ' : '· ' }),
-      many || !x.links?.length ? el('strong', { textContent:x.name }) : link(x.links[0], x.name), ` ${state}`,
+    return el('li', { className: bad ? 'warn' : '' }, el('span', { ariaHidden:'true', textContent: reading ? '⏳ ' : bad ? '⚠ ' : x.visited ? '✓ ' : '· ' }),
+      many || !x.links?.length ? el('strong', { textContent:x.name }) : link(x.links[0], x.name), ` ${state}`, ...live,
       ...(many ? [el('div', { className:'soft' }, `${L.lookYourself} `, ...x.links.flatMap((l, i) => [i ? ' · ' : '', link(l, l.label)]))] : []));
   }));
+  tick();
   $('few').hidden = !(s.lastCheck && !s.checking && s.sites.length < 2); $('few').textContent = L.few;
 }
+async function drawLog() { if ($('logBox').open) { const t = (await api('/api/log')).lines.map(l => { const [d, ...r] = l.split(' '); return `${new Date(d).toLocaleTimeString(lang)}  ${r.join(' ')}`; }).join('\n'); if (t !== $('log').textContent) $('log').textContent = t; } }
+$('logBox').ontoggle = drawLog;
 async function refresh() {
   if (stopped) return;
   let s; try { s = await api('/api/status'); } catch { return; }
@@ -287,15 +301,15 @@ async function refresh() {
   if (setup) return;
   filled = null;
   useAi = s.config.useAi; $('title').textContent = L.title(s.config.petName); $('now').disabled = s.checking;
-  $('state').textContent = s.checking ? L.checking : s.lastCheck ? L.last(when(s.lastCheck)) : L.never;
-  drawStatus(s);
+  $('state').textContent = s.checking ? L.checkingOf(s.sites.filter(x => !x.reading && (x.visited || x.pausedUntil > Date.now())).length, s.sites.length) : s.lastCheck ? L.last(when(s.lastCheck)) : L.never;
+  drawStatus(s); drawLog().catch(() => {});
   const key = JSON.stringify([useAi, s.listings]); if (key === drawn) return; drawn = key;
   const list = s.listings.sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || (b.date ?? '').localeCompare(a.date ?? ''));
   const m = list.filter(l => !l.dismissed && l.score >= 60), r = list.filter(l => !l.dismissed && !(l.score >= 60)), g = list.filter(l => l.dismissed);
   $('matches').replaceChildren(...m.map(l => card(l, true))); $('rest').replaceChildren(...r.map(l => card(l))); $('gone').replaceChildren(...g.map(l => card(l)));
   $('noMatch').hidden = !!m.length; $('noOther').hidden = !!r.length; $('goneBox').hidden = !g.length;
 }
-speak(lang); refresh(); setInterval(refresh, 5000);
+speak(lang); refresh(); setInterval(refresh, 2000);
 </script>
 </body>
 </html>
