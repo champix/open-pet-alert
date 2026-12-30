@@ -37,7 +37,7 @@ function status() {
   return {
     lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
     lastCheck: state.lastCheck, aiRetryAt: state.aiRetryAt, failures: state.failures ?? {},
-    sites: Object.entries(state.sites ?? {}).map(([name, s]) => ({ name, found: s.found })),
+    sites: Object.entries(state.sites ?? {}).map(([name, s]) => ({ name, ...s })), aiError: state.aiError,
     facebookPages: pagesFor(read('config', null) ?? {}),
   };
 }
@@ -59,7 +59,7 @@ async function saveConfig(body) {
     departments: await departmentsAround(lat, lng, radiusKm, body.country), ready: true,
   };
   write('config', cfg);
-  startCheck('--all');
+  startCheck();
   return json({ ok: true });
 }
 

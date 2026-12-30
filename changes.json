@@ -1,4 +1,7 @@
 [
+  { "version": "0.2.6",
+    "en": ["A status panel shows what the AI is doing and every website searched, with links to look yourself.", "The AI starts comparing right away, instead of waiting for every website.", "Listings appear as they are found, and changing a setting takes effect at once.", "Listings from before your pet went missing are no longer kept."],
+    "fr": ["Un panneau d'état montre ce que fait l'IA et tous les sites consultés, avec des liens pour regarder toi-même.", "L'IA commence à comparer tout de suite, sans attendre tous les sites.", "Les annonces apparaissent au fur et à mesure, et un réglage modifié s'applique aussitôt.", "Les annonces d'avant la disparition de ton animal ne sont plus gardées."] },
   { "version": "0.2.5",
     "en": ["Up to 12 photos of your pet, and you can see and choose the 3 that the AI compares.", "A clear message when there are too many photos.", "Updates show each step and a progress bar.", "The version is shown in the browser tab."],
     "fr": ["Jusqu'à 12 photos de ton animal, et tu vois et choisis les 3 que l'IA compare.", "Un message clair quand il y a trop de photos.", "Les mises à jour affichent chaque étape et une barre de progression.", "La version s'affiche dans l'onglet du navigateur."] },

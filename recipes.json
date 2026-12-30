@@ -19,6 +19,7 @@
   {
     "name": "petalertglobal.com",
     "search": "https://www.petalertglobal.com/api/search?lat={lat}&lng={lng}&radiusKm={radiusKm}&page={page}&postedWithinDays=30&types=FOUND,SEEN&species={species}",
+    "page": "https://www.petalertglobal.com/fr/search",
     "species": { "cat": ["cat"], "dog": ["dog"], "other": ["other,farm,bird,lagomorph,rodent"] },
     "pages": 12,
     "pageSize": 25,

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.6
+
+- A status panel shows what the AI is doing and every website searched, with links to look yourself.
+- The AI starts comparing right away, instead of waiting for every website.
+- Listings appear as they are found, and changing a setting takes effect at once.
+- Listings from before your pet went missing are no longer kept.
+
 ## 0.2.5
 
 - Up to 12 photos of your pet, and you can see and choose the 3 that the AI compares.

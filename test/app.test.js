@@ -1,5 +1,5 @@
 // Run with: bun test   (or: BUN_BE_BUN=1 opencode test)
-import { afterAll, beforeAll, expect, test } from 'bun:test';
+import { afterAll, beforeAll, expect, mock, test } from 'bun:test';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -14,6 +14,17 @@ const { parsePlaces } = await import('../src/places.js');
 const { parseEvents, FreeLimit } = await import('../src/ai.js');
 const { withLock, write } = await import('../src/store.js');
 const { serve } = await import('../src/server.js');
+
+// Stand-ins for the websites, the AI and the desktop notifications, used by the tests of a whole check.
+const fake = { events: [], notes: [], page: null, ai: null };
+const net = { ...await import('../src/net.js') }, ai = { ...await import('../src/ai.js') }, desktop = { ...await import('../src/notify.js') };
+mock.module('../src/net.js', () => ({ ...net, sleep: ms => net.sleep(Math.min(ms, 40)),
+  get: async (url, type) => (type === 'bytes' ? new Uint8Array([0xff, 0xd8, 0xff]) : fake.page(url)) }));
+mock.module('../src/ai.js', () => ({ ...ai, models: async () => ['m'], compare: async (...a) => fake.ai(...a) }));
+mock.module('../src/notify.js', () => ({ ...desktop, notify: title => { fake.notes.push(title); return true; } }));
+process.env.OPA_OFFLINE_RECIPES = '1';
+const { check } = await import('../src/check.js');
+const { read } = await import('../src/store.js');
 
 let base, server, cookie;
 beforeAll(async () => {
@@ -133,6 +144,61 @@ test('only one check at a time', async () => {
   let inner;
   expect(await withLock(async () => { inner = await withLock(async () => {}); })).toBe(true);
   expect(inner).toBe(false);
+});
+
+const CFG = { petName: 'Rex', species: 'cat', country: 'FR', lat: 48.6, lng: -1.1, radiusKm: 40, lostDate: '2026-12-17', useAi: true,
+  facebook: false, pages: [], departments: ['50', '35', '53'], ready: true };
+const card = (n, day) => `<a href="/fr/alerte-decouverte/${n}-chat"><h6>Chat</h6><img src="/fr/image/${n}-small-1.jpg"><span itemprop="date">${day}</span></a>`;
+const site = async url => {
+  if (url.includes('petalertglobal')) return '{"items":[]}';
+  if (url.includes('alerte-animal')) return 'animaux-trouves Aucun animal trouvé';
+  const area = url.match(/province_id=(\d+)/)[1];
+  fake.events.push(`read ${area}`);
+  return `name="reference" ${card(`${area}1`, '20.12.2026')}${card(`${area}2`, '01.12.2026')}`;
+};
+const fresh = cfg => { for (const f of ['listings', 'state', 'dismissed']) write(f, {}); write('config', cfg); Object.assign(fake, { events: [], notes: [], page: site }); };
+
+test('the AI starts while websites are still being read', async () => {
+  fresh(CFG);
+  fake.ai = async () => { fake.events.push('compare'); return { score: 80, reason: 'same' }; };
+  await check();
+  expect(fake.events.indexOf('compare')).toBeLessThan(fake.events.indexOf('read 53'));
+  const all = Object.values(read('listings', {}));
+  expect(all.map(l => [l.status, l.date])).toEqual(Array(3).fill(['done', '2026-12-20'])); // nothing from before the loss
+  expect(fake.notes.length).toBe(1);
+  const { sites } = read('state', {});
+  expect(sites['petalert.fr']).toMatchObject({ found: 3 });
+  expect(sites['petalert.fr'].links.map(l => l.label)).toEqual(['50', '35', '53']);
+  expect(sites['petalertglobal.com'].links[0].url).toBe('https://www.petalertglobal.com/fr/search');
+  expect(sites['petalert.fr'].reading).toBeUndefined();
+  fake.events = []; await check(); expect(fake.events).toEqual([]); // nothing is due yet
+  write('config', { ...CFG, petName: 'Max' }); await check(); expect(fake.events).toEqual([]); // no need to read again
+  write('config', { ...CFG, radiusKm: 20 }); await check(); expect(fake.events.length).toBe(3);
+});
+
+test('the free limit and errors are reported, and photos keep waiting', async () => {
+  fresh(CFG);
+  let n = 0;
+  fake.ai = async () => { if (n++) throw new FreeLimit(3_600_000); throw new Error('too slow'); };
+  await check();
+  const state = read('state', {});
+  expect(state.aiRetryAt).toBeGreaterThan(Date.now());
+  expect(state.aiError).toBe('too slow');
+  expect(Object.values(read('listings', {})).every(l => l.status === 'pending')).toBe(true);
+  n = 0; fake.page = async url => { if (url.includes('petalert.fr')) throw new Error('HTTP 500'); return site(url); };
+  await check({ all: true });
+  expect(n).toBe(0); // paused
+  expect(read('state', {}).sites['petalert.fr'].error).toBe('HTTP 500');
+});
+
+test('settings saved during a check apply at once', async () => {
+  fresh(CFG);
+  fake.ai = async () => ({ score: 10, reason: '' });
+  fake.page = async url => { if (url.includes('province_id=50') && fake.events.length === 0) write('config', { ...CFG, departments: ['14'] }); return site(url); };
+  await check();
+  expect(fake.events).toEqual(['read 50', 'read 14']);
+  expect(read('state', {}).sites['petalert.fr'].links.map(l => l.label)).toEqual(['14']);
+  for (const f of ['config', 'state', 'listings']) fs.rmSync(path.join(home, 'data', `${f}.json`), { force: true });
 });
 
 test('the page refuses strangers', async () => {

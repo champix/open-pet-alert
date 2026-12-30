@@ -30,7 +30,8 @@ export function validRecipe(r) {
   const url = publicUrl(r.search);
   if (!url || r.search.split('/')[2].includes('{')) return false;
   const host = new URL(url).hostname;
-  return (host === r.name || host.endsWith(`.${r.name}`))
+  const page = r.page === undefined ? url : text(r.page, 600) && !r.page.split('/')[2]?.includes('{') && publicUrl(r.page);
+  return !!page && [host, new URL(page).hostname].every(h => h === r.name || h.endsWith(`.${r.name}`))
     && ['html', 'json'].includes(r.format) && text(r.item)
     && optional(r.areas, v => v === 'fr-departments') && r.search.includes('{area}') === (r.areas !== undefined)
     && optional(r.countries, v => texts(v, 250))
@@ -173,7 +174,17 @@ export const covers = (recipe, cfg) => (!recipe.areas || cfg.departments?.length
   && (!recipe.countries || recipe.countries.includes(cfg.country))
   && (!recipe.species || !!recipe.species[cfg.species]);
 
-export async function run(recipe, cfg, download = get, wait = sleep) {
+const fill = (template, values) => template.replace(/\{(\w+)\}/g, (m, k) => (k in values ? encodeURIComponent(values[k]) : m));
+
+/** Pages a person can open to look for themselves: [{ label, url }]. */
+export const links = (recipe, cfg) => (recipe.areas ? cfg.departments : ['']).map(area => ({ label: area,
+  url: fill(recipe.page ?? recipe.search, { area, species: recipe.species?.[cfg.species]?.[0] ?? '', page: 1, lat: cfg.lat, lng: cfg.lng, radiusKm: cfg.radiusKm, country: cfg.country ?? '' }) }));
+
+/** Reads the website. onPage gets the listings as they come, and how many areas are done. */
+export async function run(recipe, cfg, download = get, wait = sleep, onPage = () => {}) {
+  const clean = ({ posted, ...l }) => l;
+  const total = (recipe.areas ? cfg.departments.length : 1) * (recipe.species?.[cfg.species]?.length ?? 1);
+  let done = 0;
   const out = new Map();
   let first = true;
   for (const area of recipe.areas ? cfg.departments : ['']) {
@@ -182,8 +193,8 @@ export async function run(recipe, cfg, download = get, wait = sleep) {
         if (!first) await wait((recipe.delaySeconds ?? 2) * 1000);
         first = false;
         const values = { area, species, page, lat: cfg.lat, lng: cfg.lng, radiusKm: cfg.radiusKm, country: cfg.country ?? '' };
-        const url = recipe.search.replace(/\{(\w+)\}/g, (m, k) => (k in values ? encodeURIComponent(values[k]) : m));
-        const { listings, count } = await parse(await download(url), recipe, cfg.species);
+        const { listings, count } = await parse(await download(fill(recipe.search, values)), recipe, cfg.species);
+        await onPage(listings.map(clean), { done, total });
         const before = out.size;
         for (const l of listings) out.set(l.id, l);
         // Newest first: stop at the last page, or once listings are older than the loss.
@@ -191,7 +202,8 @@ export async function run(recipe, cfg, download = get, wait = sleep) {
         if (!count || count < (recipe.pageSize ?? 1) || (page > 1 && listings.length && out.size === before)
           || (cfg.lostDate && oldest && oldest < cfg.lostDate)) break;
       }
+      await onPage([], { done: ++done, total });
     }
   }
-  return [...out.values()].map(({ posted, ...l }) => l);
+  return [...out.values()].map(clean);
 }
