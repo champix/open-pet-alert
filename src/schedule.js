@@ -23,7 +23,8 @@ const write = (file, text, mode = 0o644) => {
 const sh = s => `'${String(s).replaceAll("'", "'\\''")}'`;
 const ps = s => `'${String(s).replaceAll("'", "''")}'`;
 const xml = s => String(s).replace(/[<>&"]/g, c => `&#${c.charCodeAt(0)};`);
-const minute = () => Math.floor(Math.random() * 60);
+// Runs every 15 minutes, for Facebook. Each website is still only visited once an hour.
+const quarter = () => { const m = Math.floor(Math.random() * 15); return [m, m + 15, m + 30, m + 45]; };
 
 const units = path.join(process.env.XDG_CONFIG_HOME || path.join(home, '.config'), 'systemd', 'user');
 const desktop = path.join(process.env.XDG_DATA_HOME || path.join(home, '.local', 'share'), 'applications', `${NAME}.desktop`);
@@ -35,11 +36,11 @@ const systemd = () => run('systemctl', ['--user', 'show-environment']).status ==
 const crontab = () => run('crontab', ['-l']);
 
 function linux(lang) {
-  write(launcher, `#!/bin/sh\nBUN_BE_BUN=1 exec ${sh(process.execPath)} ${sh(MAIN)} "$@"\n`, 0o755);
+  write(launcher, `#!/bin/sh\nBUN_BE_BUN=1 BUN_RUNTIME_TRANSPILER_CACHE_PATH=0 exec ${sh(process.execPath)} ${sh(MAIN)} "$@"\n`, 0o755);
   write(desktop, `[Desktop Entry]\nType=Application\nName=${t(lang, 'shortcut')}\nExec="${launcher}" ui\nIcon=edit-find\nTerminal=false\nCategories=Utility;\n`);
   if (systemd()) {
     write(path.join(units, `${NAME}.service`), `[Unit]\nDescription=Open Pet Alert check\n\n[Service]\nType=oneshot\nExecStart="${launcher}" check\nTimeoutStartSec=45min\n`);
-    write(path.join(units, `${NAME}.timer`), '[Unit]\nDescription=Open Pet Alert, every hour\n\n[Timer]\nOnCalendar=hourly\nRandomizedDelaySec=30min\nPersistent=true\n\n[Install]\nWantedBy=timers.target\n');
+    write(path.join(units, `${NAME}.timer`), '[Unit]\nDescription=Open Pet Alert, every 15 minutes\n\n[Timer]\nOnCalendar=*:0/15\nRandomizedDelaySec=10min\nPersistent=true\n\n[Install]\nWantedBy=timers.target\n');
     must('systemctl', ['--user', 'daemon-reload']);
     must('systemctl', ['--user', 'enable', '--now', `${NAME}.timer`]);
     return 'systemd';
@@ -47,19 +48,19 @@ function linux(lang) {
   const now = crontab();
   if (now.error) return null;
   const others = now.status === 0 ? now.stdout.split('\n').filter(l => l && !l.endsWith(MARK)) : [];
-  must('crontab', ['-'], `${[...others, `${minute()} * * * * ${sh(launcher)} check >/dev/null 2>&1 ${MARK}`].join('\n')}\n`);
+  must('crontab', ['-'], `${[...others, `${quarter().join(',')} * * * * ${sh(launcher)} check >/dev/null 2>&1 ${MARK}`].join('\n')}\n`);
   return 'cron';
 }
 
 function mac() {
-  write(launcher, `#!/bin/sh\nBUN_BE_BUN=1 exec ${sh(process.execPath)} ${sh(MAIN)} "$@"\n`, 0o755);
+  write(launcher, `#!/bin/sh\nBUN_BE_BUN=1 BUN_RUNTIME_TRANSPILER_CACHE_PATH=0 exec ${sh(process.execPath)} ${sh(MAIN)} "$@"\n`, 0o755);
   write(macApp, `#!/bin/sh\n${sh(launcher)} ui\n`, 0o755);
   write(agent, `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
 <key>Label</key><string>org.openpetalert.check</string>
 <key>ProgramArguments</key><array><string>${xml(launcher)}</string><string>check</string></array>
-<key>StartCalendarInterval</key><dict><key>Minute</key><integer>${minute()}</integer></dict>
+<key>StartCalendarInterval</key><array>${quarter().map(m => `<dict><key>Minute</key><integer>${m}</integer></dict>`).join('')}</array>
 </dict></plist>
 `);
   run('launchctl', ['bootout', `gui/${process.getuid()}`, agent]);
@@ -69,14 +70,14 @@ function mac() {
 
 function windows(lang) {
   const cmd = path.join(ROOT, 'open-pet-alert.cmd');
-  write(cmd, `@echo off\r\nchcp 65001 >nul\r\nset BUN_BE_BUN=1\r\n"${process.execPath}" "${MAIN}" %*\r\n`);
-  // conhost --headless keeps a console window from popping up every hour.
+  write(cmd, `@echo off\r\nchcp 65001 >nul\r\nset BUN_BE_BUN=1\r\nset BUN_RUNTIME_TRANSPILER_CACHE_PATH=0\r\n"${process.execPath}" "${MAIN}" %*\r\n`);
+  // conhost --headless keeps a console window from popping up at every check.
   const hidden = what => `--headless cmd.exe /d /c ""${cmd}" ${what}"`;
-  const start = new Date(Date.now() + 3_600_000).toISOString();
+  const start = new Date(Date.now() + 900_000).toISOString();
   must(...powershell(`
     $ErrorActionPreference='Stop'
     $a=New-ScheduledTaskAction -Execute "$env:SystemRoot\\System32\\conhost.exe" -Argument ${ps(hidden('check'))}
-    $g=New-ScheduledTaskTrigger -Once -At ([DateTime]::Parse('${start}')) -RepetitionInterval (New-TimeSpan -Hours 1)
+    $g=New-ScheduledTaskTrigger -Once -At ([DateTime]::Parse('${start}')) -RepetitionInterval (New-TimeSpan -Minutes 15)
     $s=New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Minutes 45)
     $u=New-ScheduledTaskPrincipal -UserId ([Security.Principal.WindowsIdentity]::GetCurrent().Name) -LogonType Interactive -RunLevel Limited
     [void](Register-ScheduledTask -TaskName '${NAME}' -Action $a -Trigger $g -Settings $s -Principal $u -Force)
@@ -86,7 +87,7 @@ function windows(lang) {
   return 'task scheduler';
 }
 
-/** Sets up the hourly check and the shortcut. Returns the scheduler used, or null if there is none. */
+/** Sets up the automatic check and the shortcut. Returns the scheduler used, or null if there is none. */
 export const install = lang => ({ win32: windows, darwin: mac }[process.platform] ?? linux)(lang);
 
 export function uninstall({ keepData = false } = {}) {

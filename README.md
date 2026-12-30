@@ -20,7 +20,7 @@ irm https://raw.githubusercontent.com/champix/open-pet-alert/main/install | iex
 curl -fsSL https://raw.githubusercontent.com/champix/open-pet-alert/main/install | sh
 ```
 
-A page then opens in your browser: add photos of your pet, say where it went missing, and that's it. Your computer must be on, with your session open, for the hourly checks to run.
+A page then opens in your default browser, in English or French: add photos of your pet, say where it went missing, and that's it. Your computer must be on, with your session open, for the automatic checks to run.
 
 ## The idea
 
@@ -41,20 +41,35 @@ The AI only sorts the listings. Many pets look alike, so you always see every li
 
 ## Good to know
 
-- It covers cats, dogs and other pets, in France. Websites checked: petalert.fr, petalertglobal.com and alerte-animal.fr. Facebook is not covered.
+- It covers cats, dogs and other pets. You can search anywhere in the world, but coverage depends on the websites it knows:
+  - **France:** petalert.fr, alerte-animal.fr and petalertglobal.com.
+  - **Elsewhere:** petalertglobal.com only, which has listings in Belgium, Switzerland and Spain, and few or none in many other countries. The page tells you when coverage is thin. More websites are [welcome](#adding-a-website).
+- **Facebook (optional, off by default):** it can read public pages without an account: the Pet Alert pages of nearby French departments, and pages you add yourself, 4 at most. Only the latest post of each page is visible that way, so some posts will be missed. Groups cannot be read. Facebook's terms forbid automated reading and it may block it, so you decide.
 - It does not replace calling local vets, shelters and town halls, or searching close to home.
 - The free AI has a usage limit. When it is reached, photos wait and are compared later. You still see the listings right away.
 - The matching has only been tried on a few cats so far. Treat scores as a sorting order, not as proof.
 
 ## How it works
 
-The interface is a page served by your own computer, reachable only from it. The hourly check uses systemd or cron on Linux, launchd on macOS and Task Scheduler on Windows.
+The interface is a page served by your own computer, reachable only from it. The check runs every 15 minutes, and each website is visited once an hour (Facebook pages every 15 minutes). It uses systemd or cron on Linux, launchd on macOS and Task Scheduler on Windows.
 
 The AI comparison goes through [OpenCode](https://opencode.ai), an open source AI tool that gives access to free models. If OpenCode 2 is already installed, it is used as is, with separate folders: your own settings and sessions are not touched. Otherwise a private copy is downloaded and its checksum verified. OpenCode also runs the code of this project, so nothing else is needed.
 
 The model used is listed in [models.json](models.json), which the app reads from this repository. If a free model disappears, changing that file fixes it for everyone.
 
+Places are found with [Photon](https://photon.komoot.io), based on OpenStreetMap, and French departments with geo.api.gouv.fr.
+
+## Adding a website
+
+Each website is described by a recipe in [recipes.json](recipes.json): the address of its search page and where to find the link, place, date and photo of each listing. A recipe is plain data, never code, and can only talk to the website it is named after. The app reads the list from this repository, so a new or repaired recipe reaches everyone without an update.
+
+## Update
+
+Open **Settings** on the page and choose *Check for updates*. Running the install command again also works, and keeps your settings.
+
 ## Uninstall
+
+Use **Settings**, then *Uninstall*. Or from a terminal:
 
 Windows:
 
@@ -72,7 +87,7 @@ This also deletes your settings and photos stored by the app.
 
 ## Development
 
-Plain JavaScript, no dependencies. Run the tests with `bun test`, or `BUN_BE_BUN=1 opencode test`. Each website has a small adapter in [src/sources.js](src/sources.js).
+Plain JavaScript, no dependencies. Run the tests with `bun test`, or `BUN_BE_BUN=1 opencode test`. The recipe engine is in [src/recipes.js](src/recipes.js).
 
 ## Transparency
 

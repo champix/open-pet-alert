@@ -4,7 +4,11 @@ import { randomBytes, timingSafeEqual } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { APP, FOUND_PHOTOS, PET_PHOTOS } from './paths.js';
 import { checkRunning, log, read, write } from './store.js';
-import { departmentsAround, searchTown, SPECIES } from './sources.js';
+import { departmentsAround, searchPlaces } from './places.js';
+import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
+import { SPECIES } from './recipes.js';
+import { language, LANGUAGES } from './text.js';
+import { INSTALLED, latest, newer, remove, update, VERSION } from './update.js';
 
 const IDLE_MS = 60 * 60_000;
 const MAX_PHOTOS = 6;
@@ -17,9 +21,9 @@ const same = (a, b) => {
 };
 const json = (value, status = 200) => Response.json(value, { status });
 
-function startCheck() {
+function startCheck(...options) {
   if (checkRunning()) return;
-  spawn(process.execPath, [path.join(APP, 'src', 'main.js'), 'check'], {
+  spawn(process.execPath, [path.join(APP, 'src', 'main.js'), 'check', ...options], {
     env: { ...process.env, BUN_BE_BUN: '1' }, stdio: 'ignore', detached: true, windowsHide: true,
   }).unref();
 }
@@ -32,8 +36,10 @@ function status() {
   const listings = Object.values(read('listings', {})).map(({ id, source, url, title, place, date, status: s, score, reason, file }) =>
     ({ id, source, url, title, place, date, status: s, score, reason, file, dismissed: !!dismissed[id] }));
   return {
-    config: read('config', null), photos: petPhotos(), listings, checking: checkRunning(),
+    lang: language(), version: VERSION, installed: INSTALLED, config: read('config', null), photos: petPhotos(), listings, checking: checkRunning(),
     lastCheck: state.lastCheck, aiRetryAt: state.aiRetryAt, failures: state.failures ?? {},
+    sites: Object.entries(state.sites ?? {}).map(([name, s]) => ({ name, found: s.found })),
+    facebookPages: pagesFor(read('config', null) ?? {}),
   };
 }
 
@@ -41,19 +47,20 @@ async function saveConfig(body) {
   const lat = Number(body.lat), lng = Number(body.lng), radiusKm = Number(body.radiusKm);
   if (!SPECIES.includes(body.species) || !(Math.abs(lat) <= 90) || !(Math.abs(lng) <= 180)
     || !(radiusKm >= 5 && radiusKm <= 100) || !/^(\d{4}-\d{2}-\d{2})?$/.test(body.lostDate ?? '')
-    || typeof body.useAi !== 'boolean') return json({ error: 'invalid' }, 400);
+    || typeof body.useAi !== 'boolean' || !/^[A-Z]{2}$/.test(body.country ?? '')
+    || typeof (body.facebook ?? false) !== 'boolean' || !Array.isArray(body.pages ?? [])) return json({ error: 'invalid' }, 400);
   if (!petPhotos().length && body.useAi) return json({ error: 'photo' }, 400);
-  const old = read('config', null);
+  const pages = (body.pages ?? []).map(p => String(p).trim()).filter(Boolean);
+  if (pages.length > MAX_PAGES || !pages.every(pageUrl)) return json({ error: 'page' }, 400);
   const cfg = {
     petName: String(body.petName ?? '').trim().slice(0, 60) || '?', species: body.species,
-    place: String(body.place ?? '').slice(0, 100), lat, lng, radiusKm, lostDate: body.lostDate || '',
-    useAi: body.useAi, lang: body.lang === 'fr' ? 'fr' : 'en',
-    departments: await departmentsAround(lat, lng, radiusKm), ready: true,
+    place: String(body.place ?? '').slice(0, 200), country: body.country, lat, lng, radiusKm, lostDate: body.lostDate || '',
+    useAi: body.useAi,
+    facebook: !!body.facebook, pages: [...new Set(pages.map(pageUrl))],
+    departments: await departmentsAround(lat, lng, radiusKm, body.country), ready: true,
   };
-  if (!cfg.departments.length) return json({ error: 'place' }, 400);
-  if (old && old.species !== cfg.species) write('listings', {});
   write('config', cfg);
-  startCheck();
+  startCheck('--all');
   return json({ ok: true });
 }
 
@@ -62,10 +69,27 @@ async function api(req, url) {
   if (route === 'GET /api/status') return json(status());
   if (route === 'GET /api/towns') {
     const q = (url.searchParams.get('q') ?? '').trim();
-    return json(q.length < 2 ? [] : await searchTown(q.slice(0, 80)));
+    return json(q.length < 2 ? [] : await searchPlaces(q.slice(0, 80), language()));
   }
   if (route === 'POST /api/config') return saveConfig(await req.json());
-  if (route === 'POST /api/check') { startCheck(); return json({ ok: true }); }
+  if (route === 'POST /api/check') { startCheck('--all'); return json({ ok: true }); }
+  if (route === 'POST /api/language') {
+    const { lang } = await req.json();
+    if (!LANGUAGES.includes(lang)) return json({ error: 'invalid' }, 400);
+    write('settings', { ...read('settings', {}), lang });
+    return json({ ok: true });
+  }
+  if (route === 'GET /api/update') {
+    const version = await latest();
+    return json({ version, available: newer(version, VERSION) });
+  }
+  if (route === 'POST /api/update' || route === 'POST /api/uninstall') {
+    if (!INSTALLED) return json({ error: 'not installed' }, 400);
+    if (route === 'POST /api/update') await update();
+    else { await remove(); setTimeout(() => process.exit(0), 500); }
+    return json({ ok: true });
+  }
+  if (route === 'POST /api/quit') { setTimeout(() => process.exit(0), 200); return json({ ok: true }); }
   if (route === 'POST /api/dismiss') {
     const { id, dismissed } = await req.json();
     const all = read('dismissed', {});
@@ -101,7 +125,14 @@ export async function serve() {
     try {
       const r = await fetch(`http://127.0.0.1:${running.port}/api/status`, {
         headers: { Cookie: `opa=${token}` }, signal: AbortSignal.timeout(2000) });
-      if (r.ok && r.headers.get('x-open-pet-alert')) return { url: `http://127.0.0.1:${running.port}/?t=${token}` };
+      const version = r.ok && r.headers.get('x-open-pet-alert');
+      if (version === VERSION) return { url: `http://127.0.0.1:${running.port}/?t=${token}` };
+      if (version) {
+        // Left over from before an update: take its place, on the same address.
+        await fetch(`http://127.0.0.1:${running.port}/api/quit`, { method: 'POST',
+          headers: { Cookie: `opa=${token}`, Origin: `http://127.0.0.1:${running.port}` }, signal: AbortSignal.timeout(2000) });
+        await new Promise(ok => setTimeout(ok, 700));
+      }
     } catch { /* not running any more */ }
   }
 
@@ -129,7 +160,7 @@ export async function serve() {
   const fetchHandler = async req => {
     let res;
     try { res = await handle(req); } catch (e) { log(`page error: ${e.message}`); res = json({ error: 'internal' }, 500); }
-    res.headers.set('X-Open-Pet-Alert', '1');
+    res.headers.set('X-Open-Pet-Alert', VERSION);
     res.headers.set('Cache-Control', 'no-store');
     res.headers.set('Referrer-Policy', 'no-referrer');
     res.headers.set('X-Content-Type-Options', 'nosniff');
@@ -148,7 +179,7 @@ export async function serve() {
   setInterval(() => {
     if (Date.now() - last > IDLE_MS) process.exit(0);
     const lastCheck = Date.parse(read('state', {}).lastCheck ?? 0) || 0;
-    if (read('config', null)?.ready && Date.now() - lastCheck > 65 * 60_000) startCheck();
+    if (read('config', null)?.ready && Date.now() - lastCheck > 20 * 60_000) startCheck();
   }, 60_000);
   return { url: `http://127.0.0.1:${server.port}/?t=${token}`, server };
 }

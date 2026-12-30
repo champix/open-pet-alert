@@ -1,0 +1,55 @@
+[
+  {
+    "name": "petalert.fr",
+    "search": "https://www.petalert.fr/fr/animaux-trouves/?pet_category={species}&province_id={area}&reference=",
+    "areas": "fr-departments",
+    "species": { "cat": ["1"], "dog": ["2"], "other": ["3", "4", "8"] },
+    "delaySeconds": 30,
+    "format": "html",
+    "expect": "name=\"reference\"",
+    "item": "a[href^=\"/fr/alerte-decouverte/\"]",
+    "fields": {
+      "url": { "attr": "href" },
+      "title": { "select": "h6" },
+      "place": { "select": "span[class=\"badgekey badge-dark col-12 \"]" },
+      "date": { "select": "[itemprop=\"date\"]", "order": "DMY" },
+      "photo": { "select": "img", "attr": "src", "replace": ["-small-", "-standard-"], "ignore": "alert-default" }
+    }
+  },
+  {
+    "name": "petalertglobal.com",
+    "search": "https://www.petalertglobal.com/api/search?lat={lat}&lng={lng}&radiusKm={radiusKm}&page={page}&postedWithinDays=30&types=FOUND,SEEN&species={species}",
+    "species": { "cat": ["cat"], "dog": ["dog"], "other": ["other,farm,bird,lagomorph,rodent"] },
+    "pages": 12,
+    "pageSize": 25,
+    "delaySeconds": 2,
+    "format": "json",
+    "item": "items",
+    "skipIf": "resolvedAt",
+    "fields": {
+      "url": { "path": ["publicId"], "template": "https://www.petalertglobal.com/fr/alerts/{value}" },
+      "place": { "path": ["city"] },
+      "date": { "path": ["eventAt", "publishedAt"], "order": "YMD" },
+      "posted": { "path": ["publishedAt"], "order": "YMD" },
+      "photo": { "path": ["photoUrl"] }
+    }
+  },
+  {
+    "name": "alerte-animal.fr",
+    "search": "https://alerte-animal.fr/animaux-trouves/?departement={area}",
+    "areas": "fr-departments",
+    "titleWords": { "cat": ["chat", "chatte", "chaton", "chatonne"], "dog": ["chien", "chienne", "chiot"] },
+    "delaySeconds": 2,
+    "format": "html",
+    "expect": "animaux-trouves",
+    "emptyText": "Aucun animal trouvé",
+    "item": "a.animal_link",
+    "fields": {
+      "url": { "attr": "href" },
+      "title": { "select": "h3" },
+      "place": { "select": ".animal_info_ville", "replace": ["À ", ""] },
+      "date": { "select": ".animal_info_date", "order": "DMY", "lang": "fr" },
+      "photo": { "select": "img", "attr": "src", "ignore": "nopic" }
+    }
+  }
+]

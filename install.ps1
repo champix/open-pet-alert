@@ -10,6 +10,7 @@ function Install-OpenPetAlert {
   $version = '2.7.0'
   $appUrl = if ($env:OPA_APP_URL) { $env:OPA_APP_URL } else { 'https://github.com/champix/open-pet-alert/archive/refs/heads/main.zip' }
   $root = if ($env:OPA_HOME) { $env:OPA_HOME } elseif ($env:LOCALAPPDATA) { Join-Path $env:LOCALAPPDATA 'open-pet-alert' } else { throw 'LOCALAPPDATA is not set.' }
+  $close = $false
   $launcher = Join-Path $root 'open-pet-alert.cmd'
 
   function Stop-Ours {
@@ -21,12 +22,19 @@ function Install-OpenPetAlert {
   }
   # Works with OpenCode 2, which must also be able to run our own code.
   function Test-OpenCode($exe) {
+    # Its folders are redirected, so that nothing is left behind in the user's profile.
     $old = $env:BUN_BE_BUN
+    $xdg = 'XDG_CONFIG_HOME', 'XDG_DATA_HOME', 'XDG_STATE_HOME', 'XDG_CACHE_HOME'
+    $before = $xdg | ForEach-Object { [Environment]::GetEnvironmentVariable($_) }
     try {
+      $xdg | ForEach-Object { [Environment]::SetEnvironmentVariable($_, (Join-Path $tmp 'h')) }
       if ((& $exe --version 2>$null | Out-String) -notmatch '(^|v)2\.') { return $false }
       $env:BUN_BE_BUN = '1'
       return ((& $exe -e 'console.log(777)' 2>$null | Out-String).Trim() -eq '777')
-    } catch { return $false } finally { $env:BUN_BE_BUN = $old }
+    } catch { return $false } finally {
+      $env:BUN_BE_BUN = $old
+      0..3 | ForEach-Object { [Environment]::SetEnvironmentVariable($xdg[$_], $before[$_]) }
+    }
   }
 
   if ($env:OPA_ACTION -eq 'uninstall') {
@@ -84,15 +92,34 @@ function Install-OpenPetAlert {
     $old = $env:BUN_BE_BUN
     try {
       $env:BUN_BE_BUN = '1'
+      $env:BUN_RUNTIME_TRANSPILER_CACHE_PATH = '0'
       & $opencode (Join-Path $dest 'src\main.js') install
-      if ($LASTEXITCODE) { throw 'The hourly check could not be set up.' }
-    } finally { $env:BUN_BE_BUN = $old }
+      if ($LASTEXITCODE) { throw 'The automatic check could not be set up.' }
+    } finally { $env:BUN_BE_BUN = $old; $env:BUN_RUNTIME_TRANSPILER_CACHE_PATH = $null }
     "Installed in $root"
     if (-not $env:OPA_NO_OPEN) {
+      $portFile = Join-Path $root 'data\server.json'
+      Remove-Item $portFile -ErrorAction SilentlyContinue
       Start-Process "$env:SystemRoot\System32\conhost.exe" "--headless cmd.exe /d /c `"`"$launcher`" ui`"" -WindowStyle Hidden
-      'Your browser will open in a moment. You can also use "Open Pet Alert" in the Start menu.'
+      'Your browser is opening. Next time, use "Open Pet Alert" in the Start menu.'
+      # Close this window, but only once the page really answers.
+      foreach ($i in 1..40) {
+        Start-Sleep -Milliseconds 500
+        $client = New-Object Net.Sockets.TcpClient
+        try {
+          $client.Connect('127.0.0.1', (Get-Content $portFile -Raw -ErrorAction Stop | ConvertFrom-Json).port)
+          $close = $true
+          break
+        } catch { } finally { $client.Dispose() }
+      }
+      if (-not $close) { 'The page did not open. Please try "Open Pet Alert" in the Start menu.' }
     }
   } finally { Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue }
+  if ($close -and $Host.Name -eq 'ConsoleHost') {
+    'This window closes in 3 seconds.'
+    Start-Sleep 3
+    exit
+  }
 }
 
 Install-OpenPetAlert

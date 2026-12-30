@@ -44,8 +44,9 @@ main() {
   esac
 
   # Works with OpenCode 2, which must also be able to run our own code.
+  # Its folders are redirected, so that nothing is left behind in the home folder.
   usable() {
-    case $("$1" --version 2>/dev/null) in *v2.* | 2.*) ;; *) return 1 ;; esac
+    case $(XDG_CONFIG_HOME="$tmp/h" XDG_DATA_HOME="$tmp/h" XDG_STATE_HOME="$tmp/h" XDG_CACHE_HOME="$tmp/h" "$1" --version 2>/dev/null) in *v2.* | 2.*) ;; *) return 1 ;; esac
     [ "$(BUN_BE_BUN=1 "$1" -e 'console.log("opa-ok")' 2>/dev/null)" = opa-ok ]
   }
 
@@ -92,7 +93,7 @@ main() {
   rm -rf "${root:?}/app"
   mv "$tmp/app" "$root/app"
 
-  BUN_BE_BUN=1 "$opencode" "$root/app/src/main.js" install
+  BUN_BE_BUN=1 BUN_RUNTIME_TRANSPILER_CACHE_PATH=0 "$opencode" "$root/app/src/main.js" install
   say "Installed in $root"
   if [ -z "${OPA_NO_OPEN:-}" ]; then
     nohup "$root/open-pet-alert" ui >"$root/ui.out" 2>&1 </dev/null &

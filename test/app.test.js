@@ -6,7 +6,11 @@ import path from 'node:path';
 
 const home = fs.mkdtempSync(path.join(os.tmpdir(), 'opa-test-'));
 process.env.OPA_HOME = home;
-const S = await import('../src/sources.js');
+const R = { ...await import('../src/recipes.js'), recipesFile: JSON.parse(fs.readFileSync(new URL('../recipes.json', import.meta.url), 'utf8')) };
+const F = await import('../src/facebook.js');
+const U = await import('../src/update.js');
+const { publicUrl } = await import('../src/net.js');
+const { parsePlaces } = await import('../src/places.js');
 const { parseEvents, FreeLimit } = await import('../src/ai.js');
 const { withLock, write } = await import('../src/store.js');
 const { serve } = await import('../src/server.js');
@@ -22,33 +26,97 @@ beforeAll(async () => {
 });
 afterAll(() => { server.stop(true); fs.rmSync(home, { recursive: true, force: true }); });
 
-test('petalert.fr listings', () => {
+const recipe = name => R.recipesFile.find(r => r.name === name);
+const parse = async (html, name, species) => (await R.parse(html, recipe(name), species)).listings;
+
+test('petalert.fr listings', async () => {
   const html = `<input name="reference"><a href="/fr/alerte-decouverte/380392-chat-trouve"><h6 class="card-title"><i></i> Chat trouv&eacute; </h6>
     <img src="/fr/image/380392-pet-alert-small-1.jpg"><span class="badgekey badge-dark col-12 ">Saint-L&#xF4;</span>
-    <span itemprop="date">09.12.2026</span></a>`.replace('&eacute;', 'é');
-  expect(S.parsePetAlertFr(html)).toEqual([{ id: 'petalert.fr:380392', source: 'petalert.fr',
-    url: 'https://www.petalert.fr/fr/alerte-decouverte/380392-chat-trouve', title: 'Chat trouvé', place: 'Saint-Lô',
-    date: '2026-12-09', photo: 'https://www.petalert.fr/fr/image/380392-pet-alert-standard-1.jpg' }]);
-  expect(() => S.parsePetAlertFr('<html>maintenance</html>')).toThrow();
+    <span class="badgekey badge-dark col-5" itemprop="date">09.12.2026</span></a>`;
+  expect(await parse(html, 'petalert.fr', 'cat')).toEqual([{ id: 'petalert.fr:https://www.petalert.fr/fr/alerte-decouverte/380392-chat-trouve',
+    source: 'petalert.fr', url: 'https://www.petalert.fr/fr/alerte-decouverte/380392-chat-trouve', title: 'Chat trouvé', place: 'Saint-Lô',
+    date: '2026-12-09', posted: undefined, photo: 'https://www.petalert.fr/fr/image/380392-pet-alert-standard-1.jpg' }]);
+  await expect(parse('<html>maintenance</html>', 'petalert.fr', 'cat')).rejects.toThrow();
 });
 
-test('petalertglobal.com listings, without solved ones', () => {
+test('petalertglobal.com listings, without solved ones', async () => {
   const items = [{ publicId: 'F1', type: 'FOUND', species: 'dog', city: 'Brécey', publishedAt: '2026-12-30T12:00:00Z', photoUrl: '/p' },
     { publicId: 'F2', type: 'SEEN', species: 'cat', resolvedAt: '2026-12-30' }];
-  const out = S.parsePetAlertGlobal({ items });
+  const out = await parse(JSON.stringify({ items }), 'petalertglobal.com', 'dog');
   expect(out.length).toBe(1);
-  expect(out[0]).toMatchObject({ title: 'Chien trouvé', date: '2026-12-30', photo: 'https://www.petalertglobal.com/p' });
-  expect(() => S.parsePetAlertGlobal({ error: {} })).toThrow();
+  expect(out[0]).toMatchObject({ url: 'https://www.petalertglobal.com/fr/alerts/F1', place: 'Brécey', date: '2026-12-30', photo: 'https://www.petalertglobal.com/p' });
+  await expect(parse('{"error":{}}', 'petalertglobal.com', 'dog')).rejects.toThrow();
 });
 
-test('alerte-animal.fr listings, filtered by species', () => {
-  const item = (t, d) => `<a href="https://alerte-animal.fr/x-${t.length}/" class="animal_link"><img src="https://alerte-animal.fr/nopic.png"><h3>${t}</h3> Le ${d} <div class="animal_info_ville margin">À Ormes (45)</div></a>`;
+test('alerte-animal.fr listings, filtered by species', async () => {
+  const item = (t, d) => `<a href="https://alerte-animal.fr/animaux-trouves/x-${t.length}/" class="animal_link"><img src="https://alerte-animal.fr/nopic.png"><h3>${t}</h3><div class="animal_info_date">Le ${d}</div><div class="animal_info_ville margin">À Ormes (45)</div></a>`;
   const html = item('Chatte trouvée', '2 août 2026') + item('Chienne trouvée', '1er mai 2026') + item('Rat trouvé', '3 mai 2026');
-  expect(S.parseAlerteAnimal(html, 'cat')[0]).toMatchObject({ place: 'Ormes (45)', date: '2026-08-02', photo: null });
-  expect(S.parseAlerteAnimal(html, 'dog')[0].date).toBe('2026-05-01');
-  expect(S.parseAlerteAnimal(html, 'other').map(l => l.title)).toEqual(['Rat trouvé']);
-  expect(S.parseAlerteAnimal('Aucun animal trouvé', 'cat')).toEqual([]);
-  expect(() => S.parseAlerteAnimal('<html></html>', 'cat')).toThrow();
+  const get = (h, s) => parse(h, 'alerte-animal.fr', s);
+  expect((await get(html, 'cat'))[0]).toMatchObject({ place: 'Ormes (45)', date: '2026-08-02', photo: null });
+  expect((await get(html, 'dog'))[0].date).toBe('2026-05-01');
+  expect((await get(html, 'other')).map(l => l.title)).toEqual(['Rat trouvé']);
+  expect(await get('animaux-trouves Aucun animal trouvé', 'cat')).toEqual([]);
+  await expect(get('<html>animaux-trouves</html>', 'cat')).rejects.toThrow();
+});
+
+test('dates in several languages', () => {
+  expect(R.parseDate('12/30/2026', 'MDY')).toBe('2026-12-30');
+  expect(R.parseDate('3. März 2026', 'DMY', 'de')).toBe('2026-03-03');
+  expect(R.parseDate('5 de diciembre de 2026', 'DMY', 'es')).toBe('2026-12-05');
+  expect(R.parseDate('December 5, 2026', 'MDY', 'en')).toBe('2026-12-05');
+  for (const bad of ['31.02.2026', 'yesterday', '']) expect(R.parseDate(bad, 'DMY')).toBeNull();
+});
+
+test('unsafe recipes and addresses are refused', () => {
+  const good = recipe('petalert.fr');
+  expect(R.recipesFile.every(R.validRecipe)).toBe(true);
+  for (const bad of [{ search: 'http://www.petalert.fr/{area}' }, { search: 'https://evil.example/{area}' }, { search: 'https://{area}.petalert.fr/' },
+    { search: 'https://petalert.fr.evil.example/{area}' }, { name: 'localhost' }, { format: 'js' }, { fields: {} }, { pages: 5000 }, { areas: undefined }]) {
+    expect(R.validRecipe({ ...good, ...bad })).toBe(false);
+  }
+  for (const bad of ['http://a.fr/', 'https://localhost/', 'https://127.0.0.1/', 'https://[::1]/', 'https://nas.local/', 'https://2130706433/', 'https://a.fr:8080/', 'file:///etc/passwd']) {
+    expect(publicUrl(bad)).toBeNull();
+  }
+});
+
+test('a recipe visits every page once, slowly, and stops at the date of the loss', async () => {
+  const asked = [], waits = [];
+  const page = (n, day) => JSON.stringify({ items: Array.from({ length: 25 }, (_, i) => ({ publicId: `F${n}-${i}`, publishedAt: day })) });
+  const download = async url => { asked.push(url); return page(asked.length, asked.length < 3 ? '2026-12-20' : '2026-12-01'); };
+  const out = await R.run(recipe('petalertglobal.com'), { species: 'cat', lat: 1, lng: 2, radiusKm: 40, lostDate: '2026-12-17' }, download, async ms => { waits.push(ms); });
+  expect(asked.length).toBe(3);
+  expect(waits).toEqual([2000, 2000]);
+  expect(out.length).toBe(75);
+  expect(asked[1]).toContain('lat=1&lng=2&radiusKm=40&page=2');
+  expect(R.covers(recipe('petalert.fr'), { species: 'cat', departments: [] })).toBe(false);
+});
+
+test('Facebook: found pets only', () => {
+  const cases = [['cat', '𝗖𝗵𝗮𝘁 𝘁𝗿𝗼𝘂𝘃é à Brécey', true], ['cat', '𝗣𝗘𝗥𝗗𝗨𝗘 𝗖𝗵𝗶𝗲𝗻𝗻𝗲 à Houesville\n--\nchiens et chats retrouvés', false],
+    ['dog', 'Chien trouvé', true], ['cat', 'Chien trouvé\n--\nPet Alert, chats retrouvés', false], ['cat', 'Lost cat, found near the river', false],
+    ['cat', 'Found: tabby cat', true], ['dog', 'Perro encontrado en Madrid', true], ['cat', 'Katze zugelaufen in Berlin', true],
+    ['other', 'Lapin trouvé', true], ['other', 'Chat trouvé', false], ['cat', 'Protégeons nos chats ce soir', false], ['cat', 'Château trouvé', false]];
+  for (const [species, message, expected] of cases) expect([message, F.isFound(message, species)]).toEqual([message, expected]);
+});
+
+test('Facebook: page addresses, posts and login wall', async () => {
+  expect(F.pageUrl('facebook.com/Pet.Alert.Fr.50?ref=x')).toBe('https://www.facebook.com/Pet.Alert.Fr.50/');
+  expect(F.pageUrl('https://m.facebook.com/profile.php?id=100069288368688')).toBe('https://www.facebook.com/profile.php?id=100069288368688');
+  for (const bad of ['https://www.facebook.com/groups/123/', 'https://evil.example/facebook.com', 'https://facebook.com.evil.example/x', 'x', '']) expect(F.pageUrl(bad)).toBeNull();
+  expect(F.pagesFor({ facebook: true, departments: ['44', '50', '35', '53', '14', '61'] }).length).toBe(4);
+  expect(F.pagesFor({ facebook: false, departments: ['50'] })).toEqual([]);
+  const html = String.raw`{"owning_profile":{"__typename":"User","name":"Pet Alert Manche 50","id":"1"},"post_id":"77","creation_time":1798660038,"permalink_url":"https:\/\/www.facebook.com\/a\/posts\/b","photo_image":{"uri":"https:\/\/scontent.xx.fbcdn.net\/a.jpg"},"message":{"__typename":"TextWithEntities","text":"Chat trouv\u00e9 \"noir\""}`;
+  const { listings } = await F.facebook(['https://www.facebook.com/a/'], { species: 'cat' }, async () => html);
+  expect(listings).toEqual([{ id: 'facebook.com:77', source: 'facebook.com', url: 'https://www.facebook.com/a/posts/b', title: 'Chat trouvé "noir"',
+    place: 'Pet Alert Manche 50', date: '2026-12-30', photo: 'https://scontent.xx.fbcdn.net/a.jpg' }]);
+  await expect(F.facebook(['https://www.facebook.com/a/'], { species: 'cat' }, async () => '<title>Se connecter à Facebook</title>')).rejects.toBeInstanceOf(F.LoginWall);
+});
+
+test('places anywhere in the world', () => {
+  const f = (properties, coordinates = [1, 2]) => ({ properties: { osm_key: 'place', ...properties }, geometry: { coordinates } });
+  const out = parsePlaces({ features: [f({ name: 'Portland', type: 'city', county: 'Multnomah', state: 'Oregon', country: 'United States', countrycode: 'US' }, [-122.6, 45.5]),
+    f({ name: '10115', type: 'other', city: 'Berlin', country: 'Germany', countrycode: 'DE' }), f({ name: 'Museum', osm_key: 'tourism', countrycode: 'DE' })] });
+  expect(out).toEqual([{ name: 'Portland, Oregon, United States', country: 'US', lat: 45.5, lng: -122.6 }, { name: '10115, Berlin, Germany', country: 'DE', lat: 2, lng: 1 }]);
 });
 
 test('AI answers, errors and free limit', () => {
@@ -86,10 +154,25 @@ test('photos and settings are validated', async () => {
   expect((await send('/api/photos', 'not a photo')).status).toBe(400);
   const r = await send('/api/photos', new Uint8Array([0xff, 0xd8, 0xff, 0xd9]));
   expect((await r.json()).photos.length).toBe(1);
-  const ok = { species: 'cat', lat: 48.6, lng: -1.1, radiusKm: 40, lostDate: '2026-12-17', useAi: false };
-  for (const bad of [{ species: 'dragon' }, { lat: 'x' }, { radiusKm: 5000 }, { lostDate: 'hier' }, { useAi: 'yes' }]) {
+  const ok = { country: 'FR', species: 'cat', lat: 48.6, lng: -1.1, radiusKm: 40, lostDate: '2026-12-17', useAi: false };
+  for (const bad of [{ species: 'dragon' }, { lat: 'x' }, { radiusKm: 5000 }, { lostDate: 'hier' }, { useAi: 'yes' }, { country: 'France' },
+    { facebook: true, pages: ['https://www.facebook.com/groups/1/'] }]) {
     expect((await send('/api/config', JSON.stringify({ ...ok, ...bad }))).status).toBe(400);
   }
+});
+
+test('language, version and updates', async () => {
+  const send = (p, body) => fetch(base + p, { method: 'POST', body: JSON.stringify(body), headers: { Cookie: cookie, Origin: base } });
+  const status = async () => (await fetch(`${base}/api/status`, { headers: { Cookie: cookie } })).json();
+  expect((await status()).lang).toBe('en');
+  expect((await send('/api/language', { lang: 'xx' })).status).toBe(400);
+  expect((await send('/api/language', { lang: 'fr' })).status).toBe(200);
+  expect(await status()).toMatchObject({ lang: 'fr', version: U.VERSION, installed: false });
+  // A working copy must never update or uninstall itself.
+  for (const p of ['/api/update', '/api/uninstall']) expect((await send(p)).status).toBe(400);
+  expect(U.newer('0.10.0', '0.9.9')).toBe(true);
+  expect(U.newer('0.2.0', '0.2.0')).toBe(false);
+  expect(U.newer('0.1.9', '0.2.0')).toBe(false);
 });
 
 test('a second start reuses the running page', async () => {
