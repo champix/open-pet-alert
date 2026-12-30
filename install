@@ -1,0 +1,9 @@
+#!/bin/sh
+echo --% >/dev/null;: ' | out-null
+<#'
+# Linux and macOS
+curl -fsSL https://raw.githubusercontent.com/champix/open-pet-alert/main/install.sh | sh -s -- "$@"
+exit #>
+
+# Windows
+irm https://raw.githubusercontent.com/champix/open-pet-alert/main/install.ps1 | iex
