@@ -8,6 +8,7 @@ import { checkRunning, log, read, tail, write } from './store.js';
 import { departmentsAround, searchPlaces } from './places.js';
 import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
 import { SPECIES } from './recipes.js';
+import { dueAt, HOURS, hours, nextCheck } from './timing.js';
 import { fromBrowser, language, LANGUAGES } from './text.js';
 import { closeNews, INSTALLED, latest, news, newer, noticeVersion, outcome, remove, step, update, VERSION } from './update.js';
 
@@ -36,8 +37,8 @@ function status() {
     ({ id, source, url, title, place, date, status: s, score, reason, file, dismissed: !!dismissed[id] }));
   return {
     lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
-    lastCheck: state.lastCheck, aiRetryAt: state.aiRetryAt, failures: state.failures ?? {},
-    sites: Object.entries(state.sites ?? {}).map(([name, { seen, ...s }]) => ({ name, ...s })), aiError: state.aiError,
+    lastCheck: state.lastCheck, nextCheck: nextCheck(), hours: hours(), hourChoices: HOURS, aiRetryAt: state.aiRetryAt, failures: state.failures ?? {},
+    sites: Object.entries(state.sites ?? {}).map(([name, { seen, ...s }]) => ({ name, ...s, dueAt: dueAt(name, s) })), aiError: state.aiError,
     facebookPages: pagesFor(read('config', null) ?? {}),
   };
 }
@@ -77,6 +78,12 @@ async function api(req, url) {
     const { lang } = await req.json();
     if (!LANGUAGES.includes(lang)) return json({ error: 'invalid' }, 400);
     write('settings', { ...read('settings', {}), lang });
+    return json({ ok: true });
+  }
+  if (route === 'POST /api/hours') {
+    const { hours: h } = await req.json();
+    if (!HOURS.includes(h)) return json({ error: 'invalid' }, 400);
+    write('settings', { ...read('settings', {}), hours: h });
     return json({ ok: true });
   }
   if (route === 'GET /api/update') {
@@ -163,7 +170,7 @@ export async function serve() {
       if (settings.browserLang !== browserLang) write('settings', { ...settings, browserLang });
       return new Response(page.replace('<html lang="en">', `<html lang="${language()}">`), { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
     }
-    if (url.pathname === '/icon.png') return new Response(Bun.file(path.join(ICONS, 'icon.png')), { headers: { 'Content-Type': 'image/png' } });
+    if (['/paw.png', '/home.svg'].includes(url.pathname)) return new Response(Bun.file(path.join(ICONS, url.pathname.slice(1))));
     if (url.pathname.startsWith('/photo/')) return photo(url);
     return api(req, url);
   };
@@ -185,11 +192,13 @@ export async function serve() {
   }
   write('server', { port: server.port });
 
-  // Also check from here, for computers without any scheduler.
+  // Also check from here: on time while the page is open, and for computers without any scheduler.
+  let started = 0;
   setInterval(() => {
     if (Date.now() - last > IDLE_MS) process.exit(0);
     const lastCheck = Date.parse(read('state', {}).lastCheck ?? 0) || 0;
-    if (read('config', null)?.ready && Date.now() - lastCheck > 20 * 60_000) startCheck();
+    const due = (nextCheck() ?? Infinity) <= Date.now() || Date.now() - lastCheck > 20 * 60_000;
+    if (read('config', null)?.ready && due && Date.now() - started > 5 * 60_000) { started = Date.now(); startCheck(); }
   }, 60_000);
   return { url: `http://127.0.0.1:${server.port}/?t=${token}`, server };
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.9
+
+- The page says when the next check is, for each website too, and you choose how often: every hour up to once a day.
+- The last check shown is the last real visit to a website.
+- A logo and an icon of our own: paw prints forming a house, and a paw print.
+
 ## 0.2.8
 
 - An icon in the browser tab, the Start menu or applications menu, and notifications (a placeholder, until the project has its own).

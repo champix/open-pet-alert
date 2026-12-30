@@ -197,6 +197,21 @@ test('the AI starts while websites are still being read', async () => {
   write('config', { ...CFG, radiusKm: 20 }); await check(); expect(fake.events.length).toBe(4);
 });
 
+test('each website is visited as often as the user chose', async () => {
+  const T = await import('../src/timing.js'), HOUR = 3_600_000, now = Date.now();
+  const ago = h => write('state', { ...read('state', {}), sites: Object.fromEntries(Object.entries(read('state', {}).sites).map(([n, s]) => [n, { ...s, visited: now - h * HOUR }])) });
+  fresh({ ...CFG, useAi: false }); expect(T.nextCheck()).toBe(null); await check();
+  ago(0); expect(T.nextCheck()).toBe(now + HOUR);
+  const send = hours => fetch(`${base}/api/hours`, { method: 'POST', body: JSON.stringify({ hours }), headers: { Cookie: cookie, Origin: base } }).then(r => r.status);
+  for (const bad of [0, 0.1, '6', null]) expect(await send(bad)).toBe(400);
+  expect(await send(6)).toBe(200); expect(T.nextCheck()).toBe(now + 6 * HOUR);
+  fake.events = []; ago(5); await check(); expect(fake.events).toEqual([]);
+  ago(5.95); await check(); expect(fake.events).toEqual(['latest']);
+  expect(T.dueAt('facebook.com', { visited: now })).toBe(now + 6 * HOUR);
+  expect(await send(1)).toBe(200); expect(T.dueAt('facebook.com', { visited: now })).toBe(now + HOUR / 4);
+  expect(T.isDue('facebook.com', { visited: 0, pausedUntil: now + HOUR })).toBe(false);
+});
+
 test('the free limit and errors are reported, and photos keep waiting', async () => {
   fresh(CFG);
   let n = 0;
@@ -239,8 +254,8 @@ test('the page refuses strangers', async () => {
   expect(await get('/api/status')).toBe(403);
   expect(await get('/', { Cookie: cookie })).toBe(200);
   expect(await get('/api/status', { Cookie: cookie, Host: 'evil.example' })).toBe(403);
-  expect(await get('/icon.png')).toBe(403);
-  expect(await get('/icon.png', { Cookie: cookie })).toBe(200);
+  expect(await get('/paw.png')).toBe(403);
+  for (const f of ['/paw.png', '/home.svg']) expect(await get(f, { Cookie: cookie })).toBe(200);
   const post = origin => fetch(`${base}/api/dismiss`, { method: 'POST', body: '{"id":"a","dismissed":true}', headers: { Cookie: cookie, ...(origin && { Origin: origin }) } }).then(r => r.status);
   expect(await post('https://evil.example')).toBe(403);
   expect(await post()).toBe(403);

@@ -39,7 +39,7 @@ const crontab = () => run('crontab', ['-l']);
 
 function linux(lang) {
   write(launcher, `#!/bin/sh\nBUN_BE_BUN=1 BUN_RUNTIME_TRANSPILER_CACHE_PATH=0 exec ${sh(process.execPath)} ${sh(MAIN)} "$@"\n`, 0o755);
-  write(desktop, `[Desktop Entry]\nType=Application\nName=${t(lang, 'shortcut')}\nExec="${launcher}" ui\nIcon=${path.join(ICONS, 'icon.png')}\nTerminal=false\nCategories=Utility;\n`);
+  write(desktop, `[Desktop Entry]\nType=Application\nName=${t(lang, 'shortcut')}\nExec="${launcher}" ui\nIcon=${path.join(ICONS, 'paw.png')}\nTerminal=false\nCategories=Utility;\n`);
   if (systemd()) {
     write(path.join(units, `${NAME}.service`), `[Unit]\nDescription=Open Pet Alert check\n\n[Service]\nType=oneshot\nExecStart="${launcher}" check\nTimeoutStartSec=45min\n`);
     write(path.join(units, `${NAME}.timer`), '[Unit]\nDescription=Open Pet Alert, every 15 minutes\n\n[Timer]\nOnCalendar=*:0/15\nRandomizedDelaySec=10min\nPersistent=true\n\n[Install]\nWantedBy=timers.target\n');
@@ -60,7 +60,7 @@ function mac() {
   fs.rmSync(oldMacApp, { force: true });
   write(path.join(macApp, 'Contents', 'MacOS', NAME), `#!/bin/sh\nnohup ${sh(launcher)} ui >/dev/null 2>&1 </dev/null &\n`, 0o755);
   fs.mkdirSync(path.join(macApp, 'Contents', 'Resources'), { recursive: true });
-  fs.copyFileSync(path.join(ICONS, 'icon.icns'), path.join(macApp, 'Contents', 'Resources', 'icon.icns'));
+  fs.copyFileSync(path.join(ICONS, 'paw.icns'), path.join(macApp, 'Contents', 'Resources', 'icon.icns'));
   write(path.join(macApp, 'Contents', 'Info.plist'), `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
@@ -102,10 +102,10 @@ function windows(lang) {
     [void](Register-ScheduledTask -TaskName '${NAME}' -Action $a -Trigger $g -Settings $s -Principal $u -Force)
     $l=(New-Object -ComObject WScript.Shell).CreateShortcut([IO.Path]::Combine([Environment]::GetFolderPath('Programs'),'Open Pet Alert.lnk'))
     $l.TargetPath="$env:SystemRoot\\System32\\conhost.exe"; $l.Arguments=${ps(hidden('ui'))}; $l.WindowStyle=7
-    $l.Description=${ps(t(lang, 'shortcut'))}; $l.IconLocation=${ps(`${path.join(ICONS, 'icon.ico')},0`)}; $l.Save()
+    $l.Description=${ps(t(lang, 'shortcut'))}; $l.IconLocation=${ps(`${path.join(ICONS, 'paw.ico')},0`)}; $l.Save()
     [void](New-Item '${WINDOWS_KEY}' -Force)
     Set-ItemProperty '${WINDOWS_KEY}' DisplayName 'Open Pet Alert'
-    Set-ItemProperty '${WINDOWS_KEY}' IconUri ${ps(path.join(ICONS, 'icon.png'))}`));
+    Set-ItemProperty '${WINDOWS_KEY}' IconUri ${ps(path.join(ICONS, 'paw.png'))}`));
   return 'task scheduler';
 }
 

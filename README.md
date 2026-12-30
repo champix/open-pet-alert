@@ -1,3 +1,5 @@
+<img src="icons/home.svg" alt="Paw prints forming a house" width="110" align="right">
+
 # Open Pet Alert
 
 Free, open source help for finding a lost pet. No account, no ads, nothing to pay.
@@ -26,7 +28,7 @@ A page then opens in your default browser, in your language if it is English or 
 
 Found-pet listings are scattered across many websites, and some of them push worried owners to pay. Open Pet Alert runs on your own computer and:
 
-- check several found-pet websites every hour, around the place your pet went missing;
+- check several found-pet websites every hour, or less often if you prefer, around the place your pet went missing;
 - compare the photos of each new listing with photos of your pet, using an AI model that is free *as in beer*, not as in speech;
 - show the closest matches first, with a link to the original listing;
 - notify you when something looks promising.
@@ -51,7 +53,7 @@ The AI only sorts the listings. Many pets look alike, so you always see every li
 
 ## How it works
 
-The interface is a page served by your own computer, reachable only from it. The check runs every 15 minutes, and each website is visited once an hour (Facebook pages every 15 minutes). It uses systemd or cron on Linux, launchd on macOS and Task Scheduler on Windows.
+The interface is a page served by your own computer, reachable only from it. The check runs every 15 minutes, and each website is visited once an hour (Facebook pages every 15 minutes), or less often if you choose so on the page. It uses systemd or cron on Linux, launchd on macOS and Task Scheduler on Windows.
 
 The AI comparison goes through [OpenCode](https://opencode.ai), an open source AI tool that gives access to free models. If OpenCode 2 is already installed, it is used as is, with separate folders: your own settings and sessions are not touched. Otherwise a private copy is downloaded and its checksum verified. OpenCode also runs the code of this project, so nothing else is needed.
 
@@ -93,7 +95,7 @@ Plain JavaScript, no dependencies. Run the tests with `bun test`, or `BUN_BE_BUN
 
 Some of the code in this project is AI-generated.
 
-The icon is a placeholder: it is the [OSI logo®](https://opensource.org), a trademark of the Open Source Initiative, used until this project has its own. OSI does not run or endorse this project.
+The logo is the hacker emblem, a glider, made of paw prints. One more paw turns it into a house: bring your pet home. Its origin and the credit for the paw are in [icons](icons/README.md).
 
 ## Support
 

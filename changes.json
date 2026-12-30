@@ -1,4 +1,7 @@
 [
+  { "version": "0.2.9",
+    "en": ["The page says when the next check is, for each website too, and you choose how often: every hour up to once a day.", "The last check shown is the last real visit to a website.", "A logo and an icon of our own: paw prints forming a house, and a paw print."],
+    "fr": ["La page indique l'heure de la prochaine vérification, y compris pour chaque site, et tu choisis la fréquence : de toutes les heures à une fois par jour.", "La dernière vérification affichée est la dernière vraie visite d'un site.", "Un logo et une icône bien à nous : des empreintes de pattes qui forment une maison, et une patte."] },
   { "version": "0.2.8",
     "en": ["An icon in the browser tab, the Start menu or applications menu, and notifications (a placeholder, until the project has its own).", "Windows: notifications come from Open Pet Alert, not from Windows PowerShell."],
     "fr": ["Une icône dans l'onglet du navigateur, le menu Démarrer ou des applications, et les notifications (provisoire, en attendant celle du projet).", "Windows : les notifications viennent d'Open Pet Alert, et non plus de Windows PowerShell."] },

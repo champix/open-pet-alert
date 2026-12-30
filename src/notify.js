@@ -32,7 +32,7 @@ function command(title, body, url) {
   if (process.platform === 'darwin') {
     return ['osascript', ['-e', 'on run a', '-e', 'display notification (item 2 of a) with title (item 1 of a)', '-e', 'end run', title, body]];
   }
-  return ['notify-send', ['-a', 'Open Pet Alert', '-i', path.join(ICONS, 'icon.png'), '-u', 'critical', '--', title,
+  return ['notify-send', ['-a', 'Open Pet Alert', '-i', path.join(ICONS, 'paw.png'), '-u', 'critical', '--', title,
     `${xml(body)}${url ? `\n<a href="${xml(url)}">${xml(url)}</a>` : ''}`]];
 }
 

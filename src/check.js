@@ -9,6 +9,7 @@ import { facebook, LoginWall, pagesFor } from './facebook.js';
 import { compare, FreeLimit, models } from './ai.js';
 import { notify } from './notify.js';
 import { language, t } from './text.js';
+import { isDue } from './timing.js';
 
 export const MATCH = 60;
 const MAX_TRIES = 3;
@@ -31,13 +32,13 @@ async function fetchPhoto(listing) {
 /** Thrown when the user saves other settings during a check: it starts again at once. */
 class Outdated extends Error {}
 
-/** What to visit for these settings: [{ name, everyMs, links, fetch }]. */
+/** What to visit for these settings: [{ name, links, fetch }]. */
 export async function plan(cfg) {
   const list = (await recipes()).filter(r => covers(r, cfg)).map(r => ({
-    name: r.name, everyMs: 55 * MINUTE, links: links(r, cfg), fetch: (onPage, seen) => run(r, cfg, { onPage, seen }), delay: r.delaySeconds }));
+    name: r.name, links: links(r, cfg), fetch: (onPage, seen) => run(r, cfg, { onPage, seen }), delay: r.delaySeconds }));
   const pages = pagesFor(cfg);
   if (pages.length) {
-    list.push({ name: 'facebook.com', everyMs: 14 * MINUTE,
+    list.push({ name: 'facebook.com',
       links: pages.map(url => ({ label: decodeURIComponent(url.split('/').filter(Boolean).at(-1)).replace('profile.php?id=', ''), url })),
       fetch: async onPage => {
         const { listings, errors } = await facebook(pages, cfg);
@@ -54,9 +55,9 @@ const wanted = (cfg, l) => !cfg.lostDate || !l.date || l.date >= cfg.lostDate;
 async function collect(cfg, sources, listings, state, all, save, outdated) {
   const added = [];
   const known = new Set(Object.values(listings).map(l => l.url));
-  await Promise.all(sources.map(async ({ name, everyMs, fetch, delay }) => {
+  await Promise.all(sources.map(async ({ name, fetch, delay }) => {
     const site = state.sites[name];
-    if (Date.now() < (site.pausedUntil ?? 0) || (!all && Date.now() - (site.visited ?? 0) < everyMs)) return;
+    if (Date.now() < (site.pausedUntil ?? 0) || (!all && !isDue(name, site))) return;
     const store = async (items, reading) => {
       if (outdated()) throw new Outdated();
       site.reading = { ...reading, delay };

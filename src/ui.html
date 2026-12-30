@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open Pet Alert</title>
-<link rel="icon" type="image/png" href="/icon.png">
+<link rel="icon" type="image/png" href="/paw.png">
 <style>
 :root { color-scheme: light dark; --bg:#f6f4ef; --card:#fff; --ink:#23211c; --soft:#6b665b; --line:#ddd7ca; --go:#1d6b52; --go-ink:#fff; --warn:#8a4b00; }
 @media (prefers-color-scheme: dark) { :root { --bg:#191815; --card:#24221e; --ink:#efebe1; --soft:#aaa496; --line:#3b382f; --go:#6cc3a3; --go-ink:#10241c; --warn:#f0b266; } }
@@ -12,6 +12,7 @@
 body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.5 system-ui, sans-serif; }
 main { max-width:960px; margin:0 auto; padding:24px 16px 64px; }
 header { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+.brand { display:flex; gap:12px; align-items:center; } .when { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin-top:12px; } .when p { margin:0; } .when label { font-weight:400; } .when label select { display:inline-block; width:auto; margin:0 0 0 6px; padding:5px 8px; }
 h1 { font-size:1.5rem; margin:0; } h2 { font-size:1.15rem; margin:32px 0 12px; }
 p { margin:8px 0; } .soft { color:var(--soft); font-size:.93rem; } .warn { color:var(--warn); }
 a { color:var(--go); }
@@ -44,7 +45,7 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
 </head>
 <body>
 <main>
-<header><h1 id="title">Open Pet Alert</h1><div><button id="gear" data-t="settings"></button> <button id="edit" data-t="edit" hidden></button> <button id="now" class="go" data-t="now" hidden></button></div></header>
+<header><div class="brand"><img src="/home.svg" alt="" width="52" height="52"><h1 id="title">Open Pet Alert</h1></div><div><button id="gear" data-t="settings"></button> <button id="edit" data-t="edit" hidden></button> <button id="now" class="go" data-t="now" hidden></button></div></header>
 <form id="setup" hidden novalidate>
   <div class="row">
     <label><span data-t="species"></span><select id="species"><option value="cat" data-t="cat"></option><option value="dog" data-t="dog"></option><option value="other" data-t="other"></option></select></label>
@@ -79,7 +80,7 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
   <div><button type="button" id="back" data-t="back2"></button></div>
 </section>
 <section id="results" hidden>
-  <p id="state" role="status"></p>
+  <div class="when"><p id="state" role="status"></p><label><span data-t="every"></span><select id="hours"></select></label></div>
   <div class="panel" id="status">
     <div><strong data-t="aiTitle"></strong><p id="aiText" role="status"></p><progress id="aiBar" hidden></progress></div>
     <div><strong data-t="sitesTitle"></strong><ul id="sites"></ul><p class="soft" id="few" hidden></p></div>
@@ -102,7 +103,7 @@ en: { species:'What kind of pet did you lose?', cat:'A cat', dog:'A dog', other:
  sitesTitle:'Websites searched', reading:'reading…', readingOf:(n,t)=>`reading… ${n} of ${t} pages`, soFar:n=>`${n} listing(s) so far`, nextPage:(n,d)=>`next page in ${n} s (this website asks for ${d} s between pages)`, left:n=>n < 60 ? `about ${n} s left` : `about ${Math.round(n / 60)} min left`, queued:'waiting', log:'Activity log', checkingOf:(n,t)=>`Checking… ${n} of ${t} websites done.`, login:d=>`asks to log in for now, so it cannot be read. Next try after ${d}.`, siteError:'is not answering.', found:(n,d)=>`${n} listing(s), read at ${d}`, soon:'not read yet', lookYourself:'Look yourself:',
  ai:'Sort listings by resemblance with a free AI', aiHelp:'The photos of your pet and of the listings are sent to an AI model through OpenCode. By ticking this box you accept their terms. Without it you still get every listing, unsorted.',
  terms:'Terms', privacy:'Privacy', start:'Start searching', close:'Closest matches', others:'All other listings', dismissed:'Dismissed listings',
- noMatch:'No close match yet.', noOther:'No other listing.', edit:'Edit', now:'Check now', checking:'Checking…', last:d=>`Last check: ${d}. The next one is automatic.`, never:'The first check is about to start.',
+ noMatch:'No close match yet.', noOther:'No other listing.', edit:'Edit', now:'Check now', checking:'Checking…', last:(d,n)=>`Last check: ${d}. Next one: ${n ? `around ${n}` : 'in a moment'}.`, every:'Check every', hours:n=>n === 1 ? 'hour' : `${n} hours`, nextAt:d=>`next around ${d}`, never:'The first check is about to start.',
 
  open:'See the listing', no:'Not my pet', back:'Put back', noPhoto:'No photo', pending:'Not compared yet', failed:'Could not compare, please look yourself', score:s=>`Resemblance: ${s}/100`, title:n=>`Looking for ${n}`,
  ePhoto:'Add at least one photo, or untick AI sorting.', ePlace:'Pick a town from the list.', eMany:n=>`${n} photos at most. The first ones were added, the others were not.`, picked:n=>`The AI compares the ${n} photos marked ✓. Click another one to use it instead: best are the face from the front and both sides, in daylight.`, pick:'Use this photo', eImage:'This image could not be read. Try a JPG or PNG.', eOther:'That did not work. Check your connection and try again.', remove:'Remove', settings:'Settings', back2:'Back', language:'Language', version:'Version', look:'Check for updates', looking:'Checking…', upToDate:'You have the latest version.', available:v=>`Version ${v} is available.`, update:'Update now', step:(n, of)=>`Step ${n} of ${of}:`, steps:{ prepare:'getting the installer', engine:'downloading OpenCode, about 130 MB', download:'downloading the new version', install:'installing', restart:'restarting the app' }, updateFailed:v=>`The update failed. You still have version ${v}.`, updateAgain:'Please try again, or run the install command again.', changelog:'Changelog', reason:r=>`Reason: ${r}`, updated:v=>`Updated to version ${v}`, ok:'OK', noNet:'Could not check. Look at your connection and try again.',
@@ -116,7 +117,7 @@ fr: { species:'Quel animal as-tu perdu ?', cat:'Un chat', dog:'Un chien', other:
  sitesTitle:'Sites consultés', reading:'lecture en cours…', readingOf:(n,t)=>`lecture en cours… ${n} pages sur ${t}`, soFar:n=>`${n} annonce(s) pour l'instant`, nextPage:(n,d)=>`page suivante dans ${n} s (ce site demande ${d} s entre deux pages)`, left:n=>n < 60 ? `encore ${n} s environ` : `encore ${Math.round(n / 60)} min environ`, queued:'en attente', log:"Journal d'activité", checkingOf:(n,t)=>`Vérification en cours… ${n} sites sur ${t} terminés.`, login:d=>`demande de se connecter pour le moment, donc lecture impossible. Prochain essai après ${d}.`, siteError:'ne répond pas.', found:(n,d)=>`${n} annonce(s), lu à ${d}`, soon:'pas encore lu', lookYourself:'Regarder toi-même :',
  ai:"Trier les annonces par ressemblance avec une IA gratuite", aiHelp:"Les photos de ton animal et celles des annonces sont envoyées à un modèle d'IA via OpenCode. Si tu coches cette case, tu acceptes leurs conditions. Sans elle, tu reçois quand même toutes les annonces, sans tri.",
  terms:'Conditions (en anglais)', privacy:'Confidentialité (en anglais)', start:'Commencer la recherche', close:'Les plus ressemblants', others:'Toutes les autres annonces', dismissed:'Annonces écartées',
- noMatch:"Aucune annonce très ressemblante pour l'instant.", noOther:'Aucune autre annonce.', edit:'Modifier', now:'Vérifier maintenant', checking:'Vérification en cours…', last:d=>`Dernière vérification : ${d}. La prochaine se fera automatiquement.`, never:'Première vérification à venir.',
+ noMatch:"Aucune annonce très ressemblante pour l'instant.", noOther:'Aucune autre annonce.', edit:'Modifier', now:'Vérifier maintenant', checking:'Vérification en cours…', last:(d,n)=>`Dernière vérification : ${d}. Prochaine : ${n ? `${n}` : 'dans un instant'}.`, every:'Vérifier toutes les', hours:n=>n === 1 ? 'heures' : `${n} heures`, nextAt:d=>`prochaine lecture : ${d}`, never:'Première vérification à venir.',
 
  open:"Voir l'annonce", no:"Ce n'est pas lui", back:'Remettre', noPhoto:'Pas de photo', pending:'Pas encore comparé', failed:'Comparaison impossible, regarde toi-même', score:s=>`Ressemblance : ${s}/100`, title:n=>`Recherche de ${n}`,
  ePhoto:'Ajoute au moins une photo, ou décoche le tri par IA.', ePlace:'Choisis une ville dans la liste.', eMany:n=>`${n} photos au maximum. Les premières ont été ajoutées, pas les autres.`, picked:n=>`L'IA compare les ${n} photos marquées ✓. Clique sur une autre pour l'utiliser à la place : le mieux est le visage de face et les deux côtés, en plein jour.`, pick:'Utiliser cette photo', eImage:"Cette image n'a pas pu être lue. Essaie en JPG ou PNG.", eOther:"Ça n'a pas marché. Vérifie ta connexion et réessaie.", remove:'Retirer', settings:'Réglages', back2:'Retour', language:'Langue', version:'Version', look:'Chercher une mise à jour', looking:'Recherche…', upToDate:'Tu as la dernière version.', available:v=>`La version ${v} est disponible.`, update:'Mettre à jour', step:(n, of)=>`Étape ${n} sur ${of} :`, steps:{ prepare:"récupération de l'installateur", engine:"téléchargement d'OpenCode, environ 130 Mo", download:'téléchargement de la nouvelle version', install:'installation', restart:"redémarrage de l'application" }, updateFailed:v=>`La mise à jour a échoué. Tu as toujours la version ${v}.`, updateAgain:"Réessaie, ou relance la commande d'installation.", changelog:'Liste des changements (en anglais)', reason:r=>`Raison : ${r}`, updated:v=>`Mis à jour vers la version ${v}`, ok:'OK', noNet:'Vérification impossible. Regarde ta connexion et réessaie.',
@@ -126,6 +127,7 @@ let lang = document.documentElement.lang, L = T[lang];
 function speak(l) {
   lang = l; L = T[l]; document.documentElement.lang = l; $('lang').value = l; drawn = '';
   for (const e of document.querySelectorAll('[data-t]')) e.textContent = L[e.dataset.t];
+  for (const o of $('hours').options) o.textContent = L.hours(+o.value);
 }
 const api = async (path, method = 'GET', body) => {
   const r = await fetch(path, { method, body: body instanceof Blob ? body : body && JSON.stringify(body) });
@@ -202,6 +204,7 @@ $('edit').onclick = () => { editing = true; refresh(); };
 const settings = open => { inSettings = open; if (updating) return refresh(); $('sure').hidden = true; $('updateText').textContent = ''; $('update').hidden = true; $('look').hidden = false; refresh(); };
 $('gear').onclick = () => settings(!inSettings); $('back').onclick = () => settings(false);
 $('lang').onchange = async () => { const l = $('lang').value; await api('/api/language', 'POST', { lang:l }); speak(l); refresh(); };
+$('hours').onchange = async () => { try { await api('/api/hours', 'POST', { hours:+$('hours').value }); } finally { $('hours').blur(); refresh(); } };
 $('look').onclick = async () => {
   $('look').disabled = true; $('updateText').textContent = L.looking;
   try { const u = await api('/api/update'); $('updateText').textContent = u.available ? L.available(u.version) : L.upToDate; $('update').hidden = !(u.available && installed); $('look').hidden = !$('update').hidden; } catch { $('updateText').textContent = L.noNet; }
@@ -249,6 +252,11 @@ function card(l, strong) {
       el('div', { className:'actions' }, el('a', { href:/^https:\/\//.test(l.url) ? l.url : '#', target:'_blank', rel:'noopener noreferrer', textContent:L.open }),
         el('button', { type:'button', textContent:l.dismissed ? L.back : L.no, onclick: async () => { await api('/api/dismiss', 'POST', { id:l.id, dismissed:!l.dismissed }); refresh(); } }))));
 }
+// "14:05", "tomorrow 00:26", or the full date when further away.
+function near(d) {
+  const days = Math.round((new Date(d).setHours(12, 0, 0, 0) - new Date().setHours(12, 0, 0, 0)) / 86_400_000);
+  return !days ? time(d) : Math.abs(days) > 1 ? when(d) : `${new Intl.RelativeTimeFormat(lang, { numeric:'auto' }).format(days, 'day')} ${time(d)}`;
+}
 const time = d => new Date(d).toLocaleTimeString(lang, { timeStyle:'short' });
 // Counts down between two refreshes, without redrawing the links under the pointer.
 function tick() {
@@ -270,7 +278,7 @@ function drawStatus(s) {
   $('sites').replaceChildren(...s.sites.map(x => {
     const paused = x.pausedUntil > Date.now(), reading = s.checking && x.reading, bad = !reading && (x.error || paused), kept = s.listings.filter(l => l.source === x.name).length;
     const state = reading ? [x.reading.total > 1 ? L.readingOf(x.reading.done, x.reading.total) : L.reading, L.soFar(kept)].join(' · ')
-      : paused ? L.login(time(x.pausedUntil)) : x.error ? `${L.siteError} ${L.reason(x.error)}` : x.visited ? L.found(kept, time(x.visited)) : s.checking ? L.queued : L.soon;
+      : paused ? L.login(time(x.pausedUntil)) : x.error ? `${L.siteError} ${L.reason(x.error)}` : x.visited ? [L.found(kept, near(x.visited)), x.dueAt > Date.now() && L.nextAt(near(x.dueAt))].filter(Boolean).join(', ') : s.checking ? L.queued : L.soon;
     const live = !reading ? [] : [el('progress', x.reading.total ? { max:x.reading.total, value:x.reading.done } : {}), ...(x.reading.next ? [Object.assign(el('div', { className:'soft live' }), { info:x.reading })] : [])];
     const link = (l, text) => el('a', { href:/^https:\/\//.test(l.url) ? l.url : '#', target:'_blank', rel:'noopener noreferrer', textContent:text });
     const many = x.links?.length > 1 || x.links?.[0]?.label;
@@ -302,7 +310,9 @@ async function refresh() {
   if (setup) return;
   filled = null;
   useAi = s.config.useAi; $('title').textContent = L.title(s.config.petName); $('now').disabled = s.checking;
-  $('state').textContent = s.checking ? L.checkingOf(s.sites.filter(x => !x.reading && (x.visited || x.pausedUntil > Date.now())).length, s.sites.length) : s.lastCheck ? L.last(when(s.lastCheck)) : L.never;
+  $('state').textContent = s.checking ? L.checkingOf(s.sites.filter(x => !x.reading && (x.visited || x.pausedUntil > Date.now())).length, s.sites.length) : s.lastCheck ? L.last(near(Math.max(...s.sites.map(x => x.visited ?? 0)) || s.lastCheck), s.nextCheck > Date.now() && near(s.nextCheck)) : L.never;
+  if (!$('hours').options.length) $('hours').append(...s.hourChoices.map(h => el('option', { value:h, textContent:L.hours(h) })));
+  if (document.activeElement !== $('hours')) $('hours').value = s.hours;
   drawStatus(s); drawLog().catch(() => {});
   const key = JSON.stringify([useAi, s.listings]); if (key === drawn) return; drawn = key;
   const list = s.listings.sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || (b.date ?? '').localeCompare(a.date ?? ''));
