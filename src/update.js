@@ -7,6 +7,7 @@ import { get } from './net.js';
 import { powershell } from './notify.js';
 
 const REPO = 'https://raw.githubusercontent.com/champix/open-pet-alert/main';
+const API = 'https://api.github.com/repos/champix/open-pet-alert/contents';
 const WINDOWS = process.platform === 'win32';
 const SCRIPT = WINDOWS ? 'install.ps1' : 'install.sh';
 const valid = v => (/^\d+\.\d+\.\d+$/.test(v ?? '') ? v : null);
@@ -20,8 +21,18 @@ export function newer(a, b) {
   return i >= 0 && x[i] > y[i];
 }
 
+// The plain address can lag several minutes behind a release. The API does not, but it
+// limits the number of requests, so the plain address remains as a fallback.
+export async function newest(name, download = get) {
+  try {
+    const { content, encoding } = await download(`${API}/${name}?ref=main`, 'json', { tries: 1 });
+    if (encoding !== 'base64' || !content) throw new Error('unexpected answer');
+    return Buffer.from(content, 'base64').toString('utf8');
+  } catch { return download(`${REPO}/${name}`, 'text', { tries: 1 }); }
+}
+
 export async function latest() {
-  const v = valid(JSON.parse(await get(`${REPO}/version.json`, 'text', { tries: 1 })).version);
+  const v = valid(JSON.parse(await newest('version.json')).version);
   if (!v) throw new Error('unreadable version');
   return v;
 }
@@ -60,5 +71,5 @@ async function launch(script, action) {
 }
 
 /** Installs the newest version, then opens the page server again. */
-export const update = async () => launch(await get(`${REPO}/${SCRIPT}`, 'text', { tries: 1 }), 'update');
+export const update = async () => launch(await newest(SCRIPT), 'update');
 export const remove = () => launch(fs.readFileSync(path.join(APP, SCRIPT), 'utf8'), 'uninstall');

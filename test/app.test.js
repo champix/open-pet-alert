@@ -176,6 +176,13 @@ test('language, version and updates', async () => {
   expect(await status()).toMatchObject({ lang: 'fr', version: U.VERSION, installed: false });
   // A working copy must never update or uninstall itself.
   for (const p of ['/api/update', '/api/uninstall']) expect((await send(p)).status).toBe(400);
+  const answers = ok => async (url, type) => {
+    if (type === 'text') return 'plain';
+    if (!ok) throw new Error('HTTP 403');
+    return { encoding: 'base64', content: Buffer.from('é fresh').toString('base64') };
+  };
+  expect(await U.newest('x', answers(true))).toBe('é fresh');
+  expect(await U.newest('x', answers(false))).toBe('plain');
   expect(U.newer('0.10.0', '0.9.9')).toBe(true);
   expect(U.newer('0.2.0', '0.2.0')).toBe(false);
   expect(U.newer('0.1.9', '0.2.0')).toBe(false);
