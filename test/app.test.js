@@ -165,6 +165,12 @@ test('language, version and updates', async () => {
   const send = (p, body) => fetch(base + p, { method: 'POST', body: JSON.stringify(body), headers: { Cookie: cookie, Origin: base } });
   const status = async () => (await fetch(`${base}/api/status`, { headers: { Cookie: cookie } })).json();
   expect((await status()).lang).toBe('en');
+  const open = async accept => (await (await fetch(`${base}/`, { headers: { Cookie: cookie, 'Accept-Language': accept } })).text()).match(/<html lang="(..)"/)[1];
+  expect(await open('fr-FR,fr;q=0.9,en;q=0.8')).toBe('fr');
+  expect((await status()).lang).toBe('fr');
+  expect(await open('de-DE,de;q=0.9')).toBe('en');
+  await send('/api/language', { lang: 'en' });
+  expect(await open('fr-FR')).toBe('en'); // the choice made in the settings wins
   expect((await send('/api/language', { lang: 'xx' })).status).toBe(400);
   expect((await send('/api/language', { lang: 'fr' })).status).toBe(200);
   expect(await status()).toMatchObject({ lang: 'fr', version: U.VERSION, installed: false });

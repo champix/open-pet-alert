@@ -20,7 +20,7 @@ irm https://raw.githubusercontent.com/champix/open-pet-alert/main/install | iex
 curl -fsSL https://raw.githubusercontent.com/champix/open-pet-alert/main/install | sh
 ```
 
-A page then opens in your default browser, in English or French: add photos of your pet, say where it went missing, and that's it. Your computer must be on, with your session open, for the automatic checks to run.
+A page then opens in your default browser, in your language if it is English or French, otherwise in English: add photos of your pet, say where it went missing, and that's it. Your computer must be on, with your session open, for the automatic checks to run.
 
 ## The idea
 

@@ -7,7 +7,7 @@ import { checkRunning, log, read, write } from './store.js';
 import { departmentsAround, searchPlaces } from './places.js';
 import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
 import { SPECIES } from './recipes.js';
-import { language, LANGUAGES } from './text.js';
+import { fromBrowser, language, LANGUAGES } from './text.js';
 import { INSTALLED, latest, newer, remove, update, VERSION } from './update.js';
 
 const IDLE_MS = 60 * 60_000;
@@ -138,7 +138,7 @@ export async function serve() {
 
   let last = Date.now();
   let server;
-  const page = fs.readFileSync(path.join(APP, 'src', 'ui.html'));
+  const page = fs.readFileSync(path.join(APP, 'src', 'ui.html'), 'utf8');
   const handle = async req => {
     const url = new URL(req.url);
     const origin = `http://127.0.0.1:${server.port}`;
@@ -153,7 +153,12 @@ export async function serve() {
     }
     if (req.method !== 'GET' && req.headers.get('origin') !== origin) return new Response('', { status: 403 });
     last = Date.now();
-    if (url.pathname === '/') return new Response(page, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+    if (url.pathname === '/') {
+      // Remembered, because notifications are written while no browser is open.
+      const browserLang = fromBrowser(req.headers.get('accept-language')), settings = read('settings', {});
+      if (settings.browserLang !== browserLang) write('settings', { ...settings, browserLang });
+      return new Response(page.replace('<html lang="en">', `<html lang="${language()}">`), { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+    }
     if (url.pathname.startsWith('/photo/')) return photo(url);
     return api(req, url);
   };

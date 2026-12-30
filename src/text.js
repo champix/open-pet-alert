@@ -23,6 +23,9 @@ const TEXT = {
 
 export const t = (lang, key, ...args) => (TEXT[lang] ?? TEXT.en)[key](...args);
 
-// English unless the user picked another language in the settings.
 export const LANGUAGES = Object.keys(TEXT);
-export const language = () => { const l = read('settings', {}).lang; return LANGUAGES.includes(l) ? l : 'en'; };
+const known = l => (LANGUAGES.includes(l) ? l : null);
+/** The language picked in the settings, else the browser's when we have it, else English. */
+export const language = () => { const s = read('settings', {}); return known(s.lang) ?? known(s.browserLang) ?? 'en'; };
+/** First supported language of an Accept-Language header, in the user's order. */
+export const fromBrowser = header => (header ?? '').split(',').map(l => l.trim().slice(0, 2).toLowerCase()).find(known) ?? 'en';
