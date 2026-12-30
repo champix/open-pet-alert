@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+
+- Who to contact: town halls, shelters and vets near the place of the loss, with phone numbers when known, and a box to tick once contacted.
+- Ready-to-send messages for each of them, which you can change, with your photos at hand.
+- Where to report the microchip or tattoo: I-CAD in France, and the registers of Belgium, Switzerland and the UK.
+- A map to set the exact spot and see the area searched.
+
 ## 0.2.9
 
 - The page says when the next check is, for each website too, and you choose how often: every hour up to once a day.

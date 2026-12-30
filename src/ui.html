@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open Pet Alert</title>
 <link rel="icon" type="image/png" href="/paw.png">
+<link rel="stylesheet" href="/leaflet.css">
 <style>
 :root { color-scheme: light dark; --bg:#f6f4ef; --card:#fff; --ink:#23211c; --soft:#6b665b; --line:#ddd7ca; --go:#1d6b52; --go-ink:#fff; --warn:#8a4b00; }
 @media (prefers-color-scheme: dark) { :root { --bg:#191815; --card:#24221e; --ink:#efebe1; --soft:#aaa496; --line:#3b382f; --go:#6cc3a3; --go-ink:#10241c; --warn:#f0b266; } }
@@ -40,12 +41,19 @@ article > .text { padding:14px; display:flex; flex-direction:column; gap:6px; fl
 progress { display:block; width:100%; height:12px; margin:8px 0 14px; accent-color:var(--go); }
 #status { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin-top:16px; display:grid; gap:14px; } #status details { margin:0; } #log { max-height:260px; overflow:auto; font-size:.8rem; white-space:pre-wrap; overflow-wrap:anywhere; margin:0; } #sites progress { height:8px; margin:4px 0; } #sites { list-style:none; margin:6px 0 0; padding:0; display:grid; gap:8px; }
 details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
+#map { height:300px; border:1px solid var(--line); border-radius:12px; z-index:0; font:inherit; } #map img { border-radius:0; } .leaflet-container .leaflet-control-attribution { font-size:12px; } .leaflet-container a { color:#0b6e4f; } #words { margin-top:6px; } @media (prefers-color-scheme: dark) { .leaflet-tile-pane { filter:invert(1) hue-rotate(180deg) brightness(.95) contrast(.9); } }
+#contact { display:grid; gap:28px; margin-top:20px; } #groups { display:grid; gap:28px; } #contact h2 { margin:0; } input[type=checkbox] { accent-color:var(--go); } #contact p { margin:4px 0; } .top { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; }
+.people { list-style:none; margin:10px 0 0; padding:0; background:var(--card); border:1px solid var(--line); border-radius:12px; } .people li { display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center; padding:12px 16px; } .people li + li { border-top:1px solid var(--line); }
+.people .who { flex:1 1 240px; min-width:0; overflow-wrap:anywhere; } .people .who span { display:block; } .people .tel { font-weight:600; white-space:nowrap; } .people button { padding:5px 12px; } .people label { font-weight:400; font-size:.93rem; display:flex; gap:6px; align-items:center; } .people .done .who, .people .done .tel { opacity:.5; }
+.people .acts { display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; } .box { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 20px; }
+dialog { width:min(680px, calc(100% - 24px)); max-height:calc(100% - 24px); background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:14px; padding:20px; } dialog::backdrop { background:#0008; } dialog > div, dialog > label { margin-top:16px; } dialog h2 { margin:0; } dialog .thumbs img { width:72px; height:72px; }
+a.button { display:inline-block; border:1px solid var(--go); border-radius:8px; background:var(--go); color:var(--go-ink); padding:9px 14px; font-weight:600; text-decoration:none; } .buttons { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
 [hidden] { display:none !important; }
 </style>
 </head>
 <body>
 <main>
-<header><div class="brand"><img src="/home.svg" alt="" width="52" height="52"><h1 id="title">Open Pet Alert</h1></div><div><button id="gear" data-t="settings"></button> <button id="edit" data-t="edit" hidden></button> <button id="now" class="go" data-t="now" hidden></button></div></header>
+<header><div class="brand"><img src="/home.svg" alt="" width="52" height="52"><h1 id="title">Open Pet Alert</h1></div><div><button id="people" data-t="contact" hidden></button> <button id="gear" data-t="settings"></button> <button id="edit" data-t="edit" hidden></button> <button id="now" class="go" data-t="now" hidden></button></div></header>
 <form id="setup" hidden novalidate>
   <div class="row">
     <label><span data-t="species"></span><select id="species"><option value="cat" data-t="cat"></option><option value="dog" data-t="dog"></option><option value="other" data-t="other"></option></select></label>
@@ -60,6 +68,7 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
     <div><div class="combo"><label><span data-t="town"></span><input id="town" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="towns"></label><ul id="towns" role="listbox" hidden></ul></div><p class="soft" id="chosen" role="status"></p></div>
     <label><span data-t="radius"></span><select id="radius"><option>10</option><option>20</option><option>40</option><option>70</option><option>100</option></select></label>
   </div>
+  <div><div id="map"></div><p class="soft" id="mapHelp" role="status"></p></div>
   <div>
     <label class="check"><input type="checkbox" id="fb"><span data-t="fb"></span></label><p class="soft" data-t="fbHelp"></p>
     <div id="fbMore" hidden><label for="pages" data-t="pages"></label><p class="soft" data-t="pagesHelp"></p><textarea id="pages" rows="3" spellcheck="false" placeholder="https://www.facebook.com/…"></textarea></div>
@@ -79,6 +88,21 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
     <div id="sure" hidden><p class="warn" data-t="sure"></p><button type="button" id="yes" data-t="yes"></button> <button type="button" id="cancel" data-t="cancel"></button></div></div>
   <div><button type="button" id="back" data-t="back2"></button></div>
 </section>
+<section id="contact" hidden>
+  <div><div class="top"><h2 data-t="contact"></h2><button type="button" id="leave" data-t="back2"></button></div><p id="contactIntro"></p></div>
+  <div class="box"><strong data-t="chip"></strong><p data-t="chipText"></p><div id="registers"></div></div>
+  <p id="loading" role="status" hidden></p>
+  <div id="groups" hidden></div>
+</section>
+<dialog id="letter" aria-labelledby="letterTitle">
+  <div class="top" style="margin:0"><h2 id="letterTitle"></h2><button type="button" id="shut" data-t="closeBox"></button></div>
+  <p class="soft" id="letterTo"></p>
+  <div class="row"><label><span data-t="owner"></span><input id="owner" maxlength="80" autocomplete="name"></label><label><span data-t="yourPhone"></span><input id="ownPhone" type="tel" maxlength="40" autocomplete="tel"></label></div>
+  <label><span data-t="marks"></span><input id="marks" maxlength="300" autocomplete="off"></label>
+  <div><label for="words" data-t="theMessage"></label><textarea id="words" rows="13"></textarea><button type="button" id="reset" data-t="reset" hidden></button></div>
+  <div id="attachBox"><span class="soft" data-t="attach"></span><div class="thumbs" id="attach"></div></div>
+  <div class="buttons"><a class="button" id="mailto" data-t="openMail"></a><button type="button" id="copy" data-t="copy"></button><button type="button" id="copyTo" data-t="copyTo"></button></div>
+</dialog>
 <section id="results" hidden>
   <div class="when"><p id="state" role="status"></p><label><span data-t="every"></span><select id="hours"></select></label></div>
   <div class="panel" id="status">
@@ -92,7 +116,9 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
 </section>
 <div id="toast" role="status" hidden></div>
 </main>
+<script src="/leaflet.js"></script>
 <script>
+const leaflet = window.L; // L is the current language below
 const T = {
 en: { species:'What kind of pet did you lose?', cat:'A cat', dog:'A dog', other:'Another pet', name:'Its name', lost:'Missing since',
  photos:'Photos', photosHelp:'One to three clear photos are enough: the face from the front, then each side of the body.', town:'Where did it go missing? (town or postcode, anywhere in the world)', radius:'Search radius (km)',
@@ -104,7 +130,15 @@ en: { species:'What kind of pet did you lose?', cat:'A cat', dog:'A dog', other:
  ai:'Sort listings by resemblance with a free AI', aiHelp:'The photos of your pet and of the listings are sent to an AI model through OpenCode. By ticking this box you accept their terms. Without it you still get every listing, unsorted.',
  terms:'Terms', privacy:'Privacy', start:'Start searching', close:'Closest matches', others:'All other listings', dismissed:'Dismissed listings',
  noMatch:'No close match yet.', noOther:'No other listing.', edit:'Edit', now:'Check now', checking:'Checking…', last:(d,n)=>`Last check: ${d}. Next one: ${n ? `around ${n}` : 'in a moment'}.`, every:'Check every', hours:n=>n === 1 ? 'hour' : `${n} hours`, nextAt:d=>`next around ${d}`, never:'The first check is about to start.',
-
+ mapHelp:'Click the map or drag the paw to set the exact spot. The circle is the area searched.', mapNowhere:'No town near this spot. Pick another one.', pinAlt:'Where your pet went missing',
+ contact:'Who to contact', contactIntro:p=>`People who may see or take in your pet around ${p}. Call the nearest ones first: a call is faster than an email.`,
+ chip:'Microchip or tattoo', chipText:'If your pet is identified, report it missing to the register where it is recorded. Vets and shelters look there first.', chipNone:'Your vet can tell you which register that is.',
+ registers:{ icad:"France's national register for cats, dogs and ferrets. Have the identification number ready: your vet has it too.", catid:'the Belgian register for cats', dogid:'the Belgian register for dogs', anis:'the Swiss register for cats', amicus:'the Swiss register for dogs', stmz:'the Swiss lost and found service for animals', cac:'finds which UK database holds your microchip number' },
+ kinds:{ hall:'Town halls', shelter:'Shelters and pounds', vet:'Vets' }, kindHelp:{ hall:'They know who picks up stray animals in their area, and which pound they are taken to.', shelter:'', vet:'People often bring a found pet to a vet to have its microchip read.' }, one:{ hall:'Town hall', shelter:'Animal shelter', vet:'Vet' },
+ loading:'Looking for vets, shelters and town halls nearby…', partial:r=>`Part of the list could not be loaded (${r}).`, retry:'Try again', nobody:'None found in the directory.', findNumber:'Find the number', map:'Map', site:'Website', message:'Message', writeAll:n=>`Write to all ${n} at once`, called:'Contacted', source:'From OpenStreetMap and, in France, the official public service directory. Details can be missing or out of date.',
+ to:'To', noMail:'No email address known: copy the message into their contact form, or use it as notes for your call.', hidden:n=>`${n} addresses, hidden from each other`, owner:'Your name', yourPhone:'Your phone number', marks:'What makes it easy to recognise', marksHint:'Collar, scar, white paws, shy…', theMessage:'Message', attach:'Add a photo to your email. Click one to save it:', openMail:'Open in my email app', copy:'Copy the message', copyTo:'Copy the address', copied:'Copied ✓', reset:'Start again from the template', closeBox:'Close',
+ mail:{ pet:{ cat:'cat', dog:'dog', other:'pet' }, subject:(pet, name, place)=>`Lost ${pet}${name && ` "${name}"`} - ${place}`, body:(kind, v)=>[`Hello,`, `My ${v.pet}${v.name && `, ${v.name},`} has been missing${v.date && ` since ${v.date}`} near ${v.place}.`, v.marks && `How to recognise my pet: ${v.marks}`,
+  { vet:'Has anyone brought in or told you about a similar animal? If so, could you please check for a microchip or tattoo and call me? Could you also show this notice to your team or in your waiting room?', shelter:'Have you taken in a similar animal, or could you please call me if one arrives? Could you also keep this notice with your lost pet reports?', hall:'Has a similar animal been reported or picked up in your area, alive or not? Could you also tell me which pound or service handles stray animals for you, and pass this on to the staff who work outside?' }[kind], `You can reach me at any time: ${v.phone || '[phone number]'}`, `Thank you very much for your help.`, v.owner].filter(Boolean).join('\n\n') },
  open:'See the listing', no:'Not my pet', back:'Put back', noPhoto:'No photo', pending:'Not compared yet', failed:'Could not compare, please look yourself', score:s=>`Resemblance: ${s}/100`, title:n=>`Looking for ${n}`,
  ePhoto:'Add at least one photo, or untick AI sorting.', ePlace:'Pick a town from the list.', eMany:n=>`${n} photos at most. The first ones were added, the others were not.`, picked:n=>`The AI compares the ${n} photos marked ✓. Click another one to use it instead: best are the face from the front and both sides, in daylight.`, pick:'Use this photo', eImage:'This image could not be read. Try a JPG or PNG.', eOther:'That did not work. Check your connection and try again.', remove:'Remove', settings:'Settings', back2:'Back', language:'Language', version:'Version', look:'Check for updates', looking:'Checking…', upToDate:'You have the latest version.', available:v=>`Version ${v} is available.`, update:'Update now', step:(n, of)=>`Step ${n} of ${of}:`, steps:{ prepare:'getting the installer', engine:'downloading OpenCode, about 130 MB', download:'downloading the new version', install:'installing', restart:'restarting the app' }, updateFailed:v=>`The update failed. You still have version ${v}.`, updateAgain:'Please try again, or run the install command again.', changelog:'Changelog', reason:r=>`Reason: ${r}`, updated:v=>`Updated to version ${v}`, ok:'OK', noNet:'Could not check. Look at your connection and try again.',
  uninstall:'Uninstall', uninstallHelp:'Removes the app, its automatic checks, your photos and the results from this computer. An OpenCode you had installed yourself is kept.', sure:'Delete everything and uninstall?', yes:'Yes, uninstall', cancel:'Cancel', gone:'Open Pet Alert is uninstalled. You can close this page.', searching:'Searching…', noPlace:'No place found. Try the town with its region or country.' },
@@ -118,7 +152,15 @@ fr: { species:'Quel animal as-tu perdu ?', cat:'Un chat', dog:'Un chien', other:
  ai:"Trier les annonces par ressemblance avec une IA gratuite", aiHelp:"Les photos de ton animal et celles des annonces sont envoyées à un modèle d'IA via OpenCode. Si tu coches cette case, tu acceptes leurs conditions. Sans elle, tu reçois quand même toutes les annonces, sans tri.",
  terms:'Conditions (en anglais)', privacy:'Confidentialité (en anglais)', start:'Commencer la recherche', close:'Les plus ressemblants', others:'Toutes les autres annonces', dismissed:'Annonces écartées',
  noMatch:"Aucune annonce très ressemblante pour l'instant.", noOther:'Aucune autre annonce.', edit:'Modifier', now:'Vérifier maintenant', checking:'Vérification en cours…', last:(d,n)=>`Dernière vérification : ${d}. Prochaine : ${n ? `${n}` : 'dans un instant'}.`, every:'Vérifier toutes les', hours:n=>n === 1 ? 'heures' : `${n} heures`, nextAt:d=>`prochaine lecture : ${d}`, never:'Première vérification à venir.',
-
+ mapHelp:"Clique sur la carte ou déplace la patte pour indiquer l'endroit exact. Le cercle est la zone de recherche.", mapNowhere:"Aucune commune près de cet endroit. Choisis-en un autre.", pinAlt:"L'endroit où ton animal a disparu",
+ contact:'Qui contacter', contactIntro:p=>`Ceux qui peuvent voir ou recueillir ton animal autour de ${p}. Commence par appeler les plus proches : c'est plus rapide qu'un e-mail.`,
+ chip:'Puce ou tatouage', chipText:"Si ton animal est identifié, déclare-le perdu dans le fichier où il est enregistré. C'est là que les vétérinaires et les refuges regardent en premier.", chipNone:'Ton vétérinaire peut te dire de quel fichier il s\'agit.',
+ registers:{ icad:"le fichier national des chats, chiens et furets. Prépare le numéro d'identification : ton vétérinaire l'a aussi.", catid:'le fichier belge des chats', dogid:'le fichier belge des chiens', anis:'le fichier suisse des chats', amicus:'le fichier suisse des chiens', stmz:'la centrale suisse des animaux perdus et trouvés', cac:'indique quel fichier britannique contient ton numéro de puce' },
+ kinds:{ hall:'Mairies', shelter:'Refuges et fourrières', vet:'Vétérinaires' }, kindHelp:{ hall:'Elles savent qui ramasse les animaux errants dans leur commune, et dans quelle fourrière ils sont emmenés.', shelter:'', vet:'On apporte souvent un animal trouvé chez un vétérinaire pour faire lire sa puce.' }, one:{ hall:'Mairie', shelter:'Refuge', vet:'Vétérinaire' },
+ loading:'Recherche des vétérinaires, refuges et mairies des environs…', partial:r=>`Une partie de la liste n'a pas pu être chargée (${r}).`, retry:'Réessayer', nobody:"Aucun trouvé dans l'annuaire.", findNumber:'Trouver le numéro', map:'Carte', site:'Site', message:'Message', writeAll:n=>`Écrire aux ${n} en une fois`, called:'Contacté', source:"D'après OpenStreetMap et, en France, l'annuaire officiel du service public. Des informations peuvent manquer ou avoir changé.",
+ to:'À', noMail:"Pas d'adresse e-mail connue : copie le message dans leur formulaire de contact, ou sers-t'en comme aide-mémoire pour appeler.", hidden:n=>`${n} adresses, invisibles entre elles`, owner:'Ton nom', yourPhone:'Ton numéro de téléphone', marks:'Ce qui permet de le reconnaître', marksHint:'Collier, cicatrice, pattes blanches, craintif…', theMessage:'Message', attach:'Ajoute une photo à ton e-mail. Clique pour en enregistrer une :', openMail:'Ouvrir dans ma messagerie', copy:'Copier le message', copyTo:"Copier l'adresse", copied:'Copié ✓', reset:'Repartir du modèle', closeBox:'Fermer',
+ mail:{ pet:{ cat:'chat', dog:'chien', other:'animal' }, subject:(pet, name, place)=>`${pet[0].toUpperCase()}${pet.slice(1)} perdu${name && ` « ${name} »`} - ${place}`, body:(kind, v)=>['Bonjour,', `Mon ${v.pet}${v.name && ` ${v.name}`} a disparu${v.date && ` le ${v.date}`} près ${/^[aeiouyhàâéèêëîïôœ]/i.test(v.place) ? "d'" : 'de '}${v.place}.`, v.marks && `Pour le reconnaître : ${v.marks}`,
+  { vet:"Vous a-t-on apporté ou signalé un animal ressemblant ? Si oui, pourriez-vous vérifier sa puce ou son tatouage et m'appeler ? Pourriez-vous aussi transmettre cet avis à votre équipe ou l'afficher en salle d'attente ?", shelter:"Avez-vous recueilli un animal ressemblant, ou pourriez-vous m'appeler s'il en arrive un ? Pourriez-vous aussi garder cet avis avec vos signalements d'animaux perdus ?", hall:"Un animal ressemblant a-t-il été signalé ou ramassé sur votre commune, vivant ou non ? Pourriez-vous aussi m'indiquer la fourrière ou le service chargé des animaux errants, et transmettre cet avis aux agents qui travaillent dehors ?" }[kind], `Je suis joignable à tout moment au : ${v.phone || '[numéro de téléphone]'}`, 'Merci beaucoup pour votre aide.', v.owner].filter(Boolean).join('\n\n') },
  open:"Voir l'annonce", no:"Ce n'est pas lui", back:'Remettre', noPhoto:'Pas de photo', pending:'Pas encore comparé', failed:'Comparaison impossible, regarde toi-même', score:s=>`Ressemblance : ${s}/100`, title:n=>`Recherche de ${n}`,
  ePhoto:'Ajoute au moins une photo, ou décoche le tri par IA.', ePlace:'Choisis une ville dans la liste.', eMany:n=>`${n} photos au maximum. Les premières ont été ajoutées, pas les autres.`, picked:n=>`L'IA compare les ${n} photos marquées ✓. Clique sur une autre pour l'utiliser à la place : le mieux est le visage de face et les deux côtés, en plein jour.`, pick:'Utiliser cette photo', eImage:"Cette image n'a pas pu être lue. Essaie en JPG ou PNG.", eOther:"Ça n'a pas marché. Vérifie ta connexion et réessaie.", remove:'Retirer', settings:'Réglages', back2:'Retour', language:'Langue', version:'Version', look:'Chercher une mise à jour', looking:'Recherche…', upToDate:'Tu as la dernière version.', available:v=>`La version ${v} est disponible.`, update:'Mettre à jour', step:(n, of)=>`Étape ${n} sur ${of} :`, steps:{ prepare:"récupération de l'installateur", engine:"téléchargement d'OpenCode, environ 130 Mo", download:'téléchargement de la nouvelle version', install:'installation', restart:"redémarrage de l'application" }, updateFailed:v=>`La mise à jour a échoué. Tu as toujours la version ${v}.`, updateAgain:"Réessaie, ou relance la commande d'installation.", changelog:'Liste des changements (en anglais)', reason:r=>`Raison : ${r}`, updated:v=>`Mis à jour vers la version ${v}`, ok:'OK', noNet:'Vérification impossible. Regarde ta connexion et réessaie.',
  uninstall:'Désinstaller', uninstallHelp:"Supprime l'application, ses vérifications automatiques, tes photos et les résultats de cet ordinateur. Si tu avais déjà installé OpenCode toi-même, il reste.", sure:'Tout supprimer et désinstaller ?', yes:'Oui, désinstaller', cancel:'Annuler', gone:'Open Pet Alert est désinstallé. Tu peux fermer cette page.', searching:'Recherche…', noPlace:'Aucun endroit trouvé. Essaie la ville avec sa région ou son pays.' } };
@@ -128,6 +170,7 @@ function speak(l) {
   lang = l; L = T[l]; document.documentElement.lang = l; $('lang').value = l; drawn = '';
   for (const e of document.querySelectorAll('[data-t]')) e.textContent = L[e.dataset.t];
   for (const o of $('hours').options) o.textContent = L.hours(+o.value);
+  if (inContact) drawContact();
 }
 const api = async (path, method = 'GET', body) => {
   const r = await fetch(path, { method, body: body instanceof Blob ? body : body && JSON.stringify(body) });
@@ -188,7 +231,41 @@ $('town').onkeydown = e => {
   else if (e.key === 'Enter') { e.preventDefault(); if (options.length) choose(options[Math.max(active, 0)]); }
 };
 $('town').onblur = () => showTowns(false);
-function choose(p) { place = p; clearTimeout(timer); $('town').value = p.name; showTowns(false); $('chosen').textContent = `✓ ${p.name}`; }
+function choose(p) { place = p; clearTimeout(timer); $('town').value = p.name; showTowns(false); $('chosen').textContent = `✓ ${p.name}`; drawMap(true); }
+// The map: click it or drag the paw to set the exact spot. The circle is the area searched.
+let chart = null, pin, circle;
+function drawMap(move) {
+  if (!chart) return;
+  if (!place) { pin.remove(); circle.remove(); return; }
+  const at = [place.lat, place.lng];
+  pin.setLatLng(at).addTo(chart); circle.setLatLng(at).setRadius($('radius').value * 1000).addTo(chart);
+  if (move) chart.fitBounds(circle.getBounds(), { padding:[12, 12], animate:false });
+}
+async function pickOnMap({ lat, lng }) {
+  const old = place, at = leaflet.latLng(lat, lng).wrap(); pin.setLatLng(at).addTo(chart); circle.setLatLng(at).setRadius($('radius').value * 1000).addTo(chart);
+  const mine = pickOnMap.last = {}; $('mapHelp').textContent = L.searching;
+  let found, error; try { found = await api(`/api/place?lat=${at.lat.toFixed(5)}&lng=${at.lng.toFixed(5)}`); } catch { error = L.noNet; }
+  if (mine !== pickOnMap.last) return;
+  $('mapHelp').textContent = found ? L.mapHelp : error ?? L.mapNowhere;
+  if (found) { choose(found); fail(''); } else { place = old; drawMap(); }
+}
+async function openMap() {
+  $('mapHelp').textContent = L.mapHelp;
+  if (chart) { chart.invalidateSize(); return drawMap(true); }
+  if (openMap.busy) return; openMap.busy = true;
+  let source; try { source = await api('/api/map'); } catch { openMap.busy = false; return; }
+  chart = leaflet.map('map', { scrollWheelZoom:false, worldCopyJump:true }).setView([30, 5], 1);
+  chart.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer">Leaflet</a>');
+  // OpenStreetMap asks to know which page shows its map; only this computer's local address is sent.
+  leaflet.tileLayer(source.tiles, { maxZoom:19, referrerPolicy:'origin', attribution:out(source.creditUrl, source.credit).outerHTML }).addTo(chart);
+  pin = leaflet.marker([0, 0], { draggable:true, icon:leaflet.icon({ iconUrl:'/paw.png', iconSize:[34, 34] }), alt:L.pinAlt }); circle = leaflet.circle([0, 0], { color:'#1d6b52', weight:2, fillOpacity:.12, interactive:false });
+  pin.on('drag', () => circle.setLatLng(pin.getLatLng())).on('dragend', () => pickOnMap(pin.getLatLng()));
+  chart.on('click', e => pickOnMap(e.latlng));
+  // Scrolling the page must not zoom the map, unless the user is working with it.
+  chart.on('focus', () => chart.scrollWheelZoom.enable()).on('blur', () => chart.scrollWheelZoom.disable());
+  drawMap(true);
+}
+$('radius').onchange = () => drawMap(true);
 $('setup').onsubmit = async e => {
   e.preventDefault(); fail('');
   if ($('ai').checked && !photos.length) return fail(L.ePhoto);
@@ -205,6 +282,73 @@ const settings = open => { inSettings = open; if (updating) return refresh(); $(
 $('gear').onclick = () => settings(!inSettings); $('back').onclick = () => settings(false);
 $('lang').onchange = async () => { const l = $('lang').value; await api('/api/language', 'POST', { lang:l }); speak(l); refresh(); };
 $('hours').onchange = async () => { try { await api('/api/hours', 'POST', { hours:+$('hours').value }); } finally { $('hours').blur(); refresh(); } };
+// Who to contact
+let inContact = false, around = null, petOf = null, letterFor = null;
+const REGISTERS = { FR:() => [['I-CAD', 'https://www.i-cad.fr/articles/animal_perdu', 'icad', '09 77 40 30 77']],
+  BE:s => [s !== 'dog' && ['CatID', 'https://www.catid.be/en/contact', 'catid'], s !== 'cat' && ['DogID', 'https://www.dogid.be/', 'dogid']],
+  CH:s => [s !== 'dog' && ['ANIS', 'https://www.anis.ch/', 'anis'], s !== 'cat' && ['AMICUS', 'https://www.amicus.ch/', 'amicus'], ['STMZ', 'https://www.stmz.ch/', 'stmz']],
+  GB:() => [['Check-a-Chip', 'https://www.check-a-chip.co.uk/', 'cac']] };
+const out = (href, text) => el('a', { href, target:'_blank', rel:'noopener noreferrer', textContent:text });
+const tel = p => el('a', { className:'tel', href:`tel:${p.replace(/[^+\d]/g, '')}`, textContent:p });
+const shortPlace = () => petOf.place.split(',')[0].replace(/ \(\d+\)$/, '');
+function person(c) {
+  const name = c.name || L.one[c.kind], done = around.letter.done.includes(c.id);
+  const box = el('input', { type:'checkbox', checked:done, onchange: async () => { around.letter = await api('/api/letter', 'POST', { id:c.id, done:box.checked }); drawContact(); } });
+  return el('li', { className: done ? 'done' : '' },
+    el('div', { className:'who' }, el('strong', { textContent:name }), el('span', { className:'soft', textContent:[!name.includes(c.town) && c.town, `${c.km < 10 ? c.km.toLocaleString(lang, { maximumFractionDigits:1 }) : Math.round(c.km)} km`].filter(Boolean).join(' · ') })),
+    c.phone ? tel(c.phone) : out(`https://www.google.com/search?q=${encodeURIComponent([name, c.town, lang === 'fr' ? 'téléphone' : 'phone number'].filter(Boolean).join(' '))}`, L.findNumber),
+    el('div', { className:'acts' }, c.website && out(c.website, L.site), out(`https://www.openstreetmap.org/?mlat=${c.lat}&mlon=${c.lng}#map=17/${c.lat}/${c.lng}`, L.map),
+      el('button', { type:'button', textContent:L.message, onclick: () => write(c.kind, name, c.email ? [c.email] : []) }), el('label', {}, box, L.called)));
+}
+function drawContact() {
+  if (!petOf) return;
+  $('contactIntro').textContent = L.contactIntro(shortPlace());
+  const registers = (REGISTERS[petOf.country]?.(petOf.species) ?? []).filter(Boolean);
+  $('registers').replaceChildren(...registers.map(([name, url, key, number]) => el('p', {}, out(url, name), number ? ' · ' : '', number ? tel(number) : '', `${lang === 'fr' ? ' ' : ''}: ${L.registers[key]}`)), ...(registers.length ? [] : [el('p', { textContent:L.chipNone })]));
+  $('groups').hidden = !around; if (!around) return;
+  $('groups').replaceChildren(...(around.failed ? [el('p', { className:'warn' }, `${L.partial(around.failed)} `, el('button', { type:'button', textContent:L.retry, onclick:loadContact }))] : []), ...['hall', 'shelter', 'vet'].map(kind => {
+    const list = around.contacts.filter(c => c.kind === kind), mails = [...new Set(list.map(c => c.email).filter(Boolean))];
+    return el('div', { className:'group' }, el('div', { className:'top' }, el('h2', { textContent:L.kinds[kind] }), ...(mails.length > 1 ? [el('button', { type:'button', textContent:L.writeAll(mails.length), onclick: () => write(kind, L.kinds[kind], mails) })] : [])),
+      ...(L.kindHelp[kind] ? [el('p', { className:'soft', textContent:L.kindHelp[kind] })] : []), list.length ? el('ul', { className:'people' }, ...list.map(person)) : el('p', { className:'soft', textContent:L.nobody }));
+  }), el('p', { className:'soft', textContent:L.source }));
+}
+async function loadContact() {
+  around = null; drawContact(); $('loading').hidden = false; $('loading').className = ''; $('loading').textContent = L.loading;
+  try { around = await api('/api/nearby'); $('loading').hidden = true; } catch { $('loading').className = 'warn'; $('loading').replaceChildren(`${L.noNet} `, el('button', { type:'button', textContent:L.retry, onclick:loadContact })); }
+  drawContact();
+}
+const contact = open => { inContact = open; refresh(); if (open) { loadContact(); scrollTo(0, 0); } };
+$('people').onclick = () => contact(true); $('leave').onclick = () => contact(false);
+
+function template() {
+  const name = petOf.petName === '?' ? '' : petOf.petName, pet = L.mail.pet[petOf.species];
+  return { subject:L.mail.subject(pet, name, shortPlace()), body:L.mail.body(letterFor.kind, { pet, name, place:petOf.place, marks:$('marks').value.trim(), phone:$('ownPhone').value.trim(), owner:$('owner').value.trim(),
+    date:petOf.lostDate && new Date(`${petOf.lostDate}T12:00`).toLocaleDateString(lang, { dateStyle:'long' }) }) };
+}
+// Follows the fields above it, unless the user has changed the text.
+function compose(force) {
+  const { subject, body } = template(), mine = !force && $('words').value !== letterFor.last;
+  if (!mine) $('words').value = letterFor.last = body;
+  $('reset').hidden = !mine;
+  const { mails } = letterFor, q = `subject=${encodeURIComponent(subject)}&body=${encodeURIComponent($('words').value.replace(/\n/g, '\r\n'))}`;
+  $('mailto').href = mails.length > 1 ? `mailto:?bcc=${mails.join(',')}&${q}` : `mailto:${mails[0] ?? ''}?${q}`;
+}
+function write(kind, name, mails) {
+  letterFor = { kind, mails, last:'' }; $('letterTitle').textContent = name;
+  $('letterTo').textContent = mails.length > 1 ? `${L.to} ${L.hidden(mails.length)}` : mails[0] ? `${L.to} ${mails[0]}` : L.noMail;
+  $('mailto').hidden = $('copyTo').hidden = !mails.length; $('copy').className = mails.length ? '' : 'go';
+  const saved = around.letter; $('owner').value = saved.owner; $('ownPhone').value = saved.phone; $('marks').value = saved.marks;
+  $('attach').replaceChildren(...petOf.photos.map((f, i) => el('a', { href:`/photo/pet/${f}`, download:`${petOf.petName.replace(/[^\p{L}\d]/gu, '') || 'photo'}-${i + 1}.jpg` }, el('img', { src:`/photo/pet/${f}`, alt:`${L.photos} ${i + 1}` }))));
+  $('attachBox').hidden = !petOf.photos.length;
+  compose(true); $('letter').showModal();
+}
+for (const id of ['owner', 'ownPhone', 'marks']) {
+  $(id).oninput = () => compose();
+  $(id).onchange = async () => { around.letter = await api('/api/letter', 'POST', { owner:$('owner').value, phone:$('ownPhone').value, marks:$('marks').value }); };
+}
+$('words').oninput = () => compose(); $('reset').onclick = () => compose(true); $('shut').onclick = () => $('letter').close();
+const copy = (button, key, text) => { $(button).onclick = async () => { await navigator.clipboard.writeText(text()); $(button).textContent = L.copied; setTimeout(() => { $(button).textContent = L[key]; }, 2000); }; };
+copy('copy', 'copy', () => $('words').value); copy('copyTo', 'copyTo', () => letterFor.mails.join(', '));
 $('look').onclick = async () => {
   $('look').disabled = true; $('updateText').textContent = L.looking;
   try { const u = await api('/api/update'); $('updateText').textContent = u.available ? L.available(u.version) : L.upToDate; $('update').hidden = !(u.available && installed); $('look').hidden = !$('update').hidden; } catch { $('updateText').textContent = L.noNet; }
@@ -297,19 +441,20 @@ async function refresh() {
   if (s.lang !== lang || !$('gear').textContent) speak(s.lang);
   if (s.news) toast(L.updated(s.news.version), s.news.changes, false, () => api('/api/news', 'POST'));
   version = s.version; installed = s.installed; $('version').textContent = version; document.title = `Open Pet Alert ${version}`; $('uninstall').disabled = !installed;
-  $('settings').hidden = !inSettings; $('gear').hidden = inSettings;
-  if (inSettings) { for (const id of ['setup', 'results', 'edit', 'now']) $(id).hidden = true; return; }
+  if (!s.config) inContact = false; else { petOf = { ...s.config, photos:s.photos }; $('title').textContent = L.title(s.config.petName); }
+  $('settings').hidden = !inSettings; $('contact').hidden = !inContact || inSettings; $('gear').hidden = inSettings;
+  if (inSettings || inContact) { for (const id of ['setup', 'results', 'edit', 'now', 'people']) $(id).hidden = true; return; }
   const setup = !s.config || editing;
   if (setup && $('setup').hidden && !(filled && editing === filled.editing)) {
     filled = { editing };
     const c = s.config; photos = s.photos; compared = s.compared; maxPhotos = s.maxPhotos; drawPhotos(); $('radius').value = c?.radiusKm ?? 40;
     if (c) { $('species').value = c.species; $('name').value = c.petName; $('lost').value = c.lostDate; $('ai').checked = c.useAi; $('fb').checked = !!c.facebook; $('pages').value = (c.pages ?? []).join('\n'); choose({ name:c.place, country:c.country ?? 'FR', lat:c.lat, lng:c.lng }); }
-    $('fb').onchange();
+    $('fb').onchange(); setTimeout(openMap);
   }
-  $('setup').hidden = !setup; $('results').hidden = $('edit').hidden = $('now').hidden = setup;
+  $('setup').hidden = !setup; $('results').hidden = $('edit').hidden = $('now').hidden = $('people').hidden = setup;
   if (setup) return;
   filled = null;
-  useAi = s.config.useAi; $('title').textContent = L.title(s.config.petName); $('now').disabled = s.checking;
+  useAi = s.config.useAi; $('now').disabled = s.checking;
   $('state').textContent = s.checking ? L.checkingOf(s.sites.filter(x => !x.reading && (x.visited || x.pausedUntil > Date.now())).length, s.sites.length) : s.lastCheck ? L.last(near(Math.max(...s.sites.map(x => x.visited ?? 0)) || s.lastCheck), s.nextCheck > Date.now() && near(s.nextCheck)) : L.never;
   if (!$('hours').options.length) $('hours').append(...s.hourChoices.map(h => el('option', { value:h, textContent:L.hours(h) })));
   if (document.activeElement !== $('hours')) $('hours').value = s.hours;

@@ -30,6 +30,14 @@ export async function searchPlaces(name, lang) {
   return lang === 'fr' ? [...french, ...world] : [...world, ...french];
 }
 
+/** Names a point picked on the map: the closest hamlet, village or town. Null at sea. */
+export async function placeAt(lat, lng, lang) {
+  const q = new URLSearchParams({ lat, lon: lng, radius: 20, lang: lang === 'fr' ? 'fr' : 'en' });
+  for (const l of ['city', 'district', 'locality']) q.append('layer', l);
+  const [found] = parsePlaces(await get(`https://photon.komoot.io/reverse?${q}`, 'json', { tries: 2, waitMs: 1000 }));
+  return found ? { ...found, lat, lng } : null;
+}
+
 const frenchPostcode = async code => (await get(`${GEO}?codePostal=${code}&fields=nom,centre,codesPostaux&limit=20`, 'json'))
   .map(c => ({ name: `${c.nom} (${code}), France`, country: 'FR', lat: c.centre.coordinates[1], lng: c.centre.coordinates[0] }));
 

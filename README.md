@@ -31,14 +31,15 @@ Found-pet listings are scattered across many websites, and some of them push wor
 - check several found-pet websites every hour, or less often if you prefer, around the place your pet went missing;
 - compare the photos of each new listing with photos of your pet, using an AI model that is free *as in beer*, not as in speech;
 - show the closest matches first, with a link to the original listing;
-- notify you when something looks promising.
+- notify you when something looks promising;
+- list the town halls, shelters and vets nearby, with ready-to-send messages.
 
 The AI only sorts the listings. Many pets look alike, so you always see every listing and you make the final call.
 
 ## Principles
 
 - **Free.** This tool is free as in speech *and* as in beer. The AI models it uses are only free as in beer: you pay nothing, but others own and run them, and they could stop being free. If none is available, you still get every new listing, just unsorted.
-- **Private.** Your settings and results stay on your computer. Photos are only sent to the AI model that compares them.
+- **Private.** Your settings and results stay on your computer. Photos are only sent to the AI model that compares them. The place of the loss is sent to the map and directory services listed below, never your name or phone number.
 - **Respectful of the websites.** Few requests, no republished listings, always a link to the source.
 
 ## Good to know
@@ -59,7 +60,9 @@ The AI comparison goes through [OpenCode](https://opencode.ai), an open source A
 
 The model used is listed in [models.json](models.json), which the app reads from this repository. If a free model disappears, changing that file fixes it for everyone.
 
-Places are found with [Photon](https://photon.komoot.io), based on OpenStreetMap, and French departments with geo.api.gouv.fr.
+Places are found with [Photon](https://photon.komoot.io), based on OpenStreetMap, and French departments with geo.api.gouv.fr. The map uses [Leaflet](https://leafletjs.com) and OpenStreetMap.
+
+The people to contact come from OpenStreetMap, through the Overpass API, and French town halls from the official [public service directory](https://api-lannuaire.service-public.gouv.fr). No AI is involved, because it could invent a phone number. If a vet or shelter near you has no phone number, you can [add it to OpenStreetMap](https://www.openstreetmap.org) for everyone.
 
 ## Adding a website
 

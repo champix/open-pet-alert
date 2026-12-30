@@ -5,7 +5,9 @@ import { spawn } from 'node:child_process';
 import { APP, FOUND_PHOTOS, ICONS, PET_PHOTOS } from './paths.js';
 import { addPhoto, COMPARED, MAX_PHOTOS, petPhotos, preferPhoto, removePhoto } from './photos.js';
 import { checkRunning, log, read, tail, write } from './store.js';
-import { departmentsAround, searchPlaces } from './places.js';
+import { map, refreshMap } from './map.js';
+import { letter, nearby, saveLetter } from './nearby.js';
+import { departmentsAround, placeAt, searchPlaces } from './places.js';
 import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
 import { SPECIES } from './recipes.js';
 import { dueAt, HOURS, hours, nextCheck } from './timing.js';
@@ -71,6 +73,12 @@ async function api(req, url) {
     const q = (url.searchParams.get('q') ?? '').trim();
     return json(q.length < 2 ? [] : await searchPlaces(q.slice(0, 80), language()));
   }
+  if (route === 'GET /api/place') {
+    const [lat, lng] = ['lat', 'lng'].map(k => Number(url.searchParams.get(k) || NaN));
+    if (!(Math.abs(lat) <= 90) || !(Math.abs(lng) <= 180)) return json({ error: 'invalid' }, 400);
+    return json(await placeAt(lat, lng, language()));
+  }
+  if (route === 'GET /api/map') return json(map);
   if (route === 'POST /api/config') return saveConfig(await req.json());
   if (route === 'POST /api/check') { startCheck('--all'); return json({ ok: true }); }
   if (route === 'GET /api/log') return json({ lines: tail(60) });
@@ -80,6 +88,11 @@ async function api(req, url) {
     write('settings', { ...read('settings', {}), lang });
     return json({ ok: true });
   }
+  if (route === 'GET /api/nearby') {
+    const cfg = read('config', null);
+    return cfg ? json({ ...await nearby(cfg), letter: letter() }) : json({ error: 'not configured' }, 400);
+  }
+  if (route === 'POST /api/letter') return json(saveLetter(await req.json()));
   if (route === 'POST /api/hours') {
     const { hours: h } = await req.json();
     if (!HOURS.includes(h)) return json({ error: 'invalid' }, 400);
@@ -147,6 +160,7 @@ export async function serve() {
   }
 
   noticeVersion();
+  refreshMap();
   let last = Date.now();
   let server;
   const page = fs.readFileSync(path.join(APP, 'src', 'ui.html'), 'utf8');
@@ -171,6 +185,7 @@ export async function serve() {
       return new Response(page.replace('<html lang="en">', `<html lang="${language()}">`), { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
     }
     if (['/paw.png', '/home.svg'].includes(url.pathname)) return new Response(Bun.file(path.join(ICONS, url.pathname.slice(1))));
+    if (['/leaflet.js', '/leaflet.css'].includes(url.pathname)) return new Response(Bun.file(path.join(APP, 'vendor', 'leaflet', url.pathname.slice(1))));
     if (url.pathname.startsWith('/photo/')) return photo(url);
     return api(req, url);
   };
@@ -182,7 +197,7 @@ export async function serve() {
     res.headers.set('Referrer-Policy', 'no-referrer');
     res.headers.set('X-Content-Type-Options', 'nosniff');
     res.headers.set('Content-Security-Policy',
-      "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'");
+      `default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: ${new URL(map.tiles).origin}; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'`);
     return res;
   };
   for (const port of PORTS) {

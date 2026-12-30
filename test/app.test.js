@@ -150,6 +150,34 @@ test('places anywhere in the world', () => {
   expect(out).toEqual([{ name: 'Portland, Oregon, United States', country: 'US', lat: 45.5, lng: -122.6 }, { name: '10115, Berlin, Germany', country: 'DE', lat: 2, lng: 1 }]);
 });
 
+test('people to contact: only usable details, nearest first, no doubles', async () => {
+  const N = await import('../src/nearby.js'), at = { lat: 48.6, lng: -1.1 };
+  const e = (id, lat, tags) => ({ type: 'node', id, lat, lon: -1.1, tags });
+  const all = N.parseOverpass({ elements: [
+    e(1, 48.7, { amenity: 'veterinary', name: 'Far', phone: '+33 2 33 00 00 00;+33 6 00 00 00 00', email: 'a@b.fr' }), e(2, 48.61, { amenity: 'veterinary' }),
+    e(3, 48.6101, { amenity: 'veterinary', name: 'Near', 'contact:phone': '02 33 11 11 11', website: 'javascript:alert(1)' }),
+    e(4, 49.5, { amenity: 'veterinary', name: 'Too far' }), e(5, 48.6, { amenity: 'bar' }),
+    { type: 'way', id: 6, center: { lat: 48.65, lon: -1.1 }, tags: { amenity: 'animal_shelter', name: 'SPA', email: 'x@y.fr?bcc=z@z.fr', phone: 'call me' } }] }, at);
+  expect(N.pick(all, 'vet').map(c => [c.name, c.phone, c.email, c.website])).toEqual([['Near', '02 33 11 11 11', '', ''], ['Far', '+33 2 33 00 00 00', 'a@b.fr', '']]);
+  expect(N.pick(all, 'shelter')).toMatchObject([{ id: 'way6', name: 'SPA', phone: '', email: '' }]);
+  const [hall] = N.parseDirectory({ results: [{ nom: 'Mairie - Ducey', code_insee_commune: '50168', adresse_courriel: 'accueil@ducey.fr', telephone: '[{"valeur":"02 33 48 50 52"}]', site_internet: null,
+    adresse: '[{"nom_commune":"Ducey","latitude":"48.62","longitude":"-1.29"}]' }, { nom: 'No address', adresse: 'broken' }] }, at);
+  expect(hall).toMatchObject({ id: 'mairie50168', phone: '02 33 48 50 52', email: 'accueil@ducey.fr', town: 'Ducey' });
+  N.saveLetter({ phone: '06', id: 'way6', done: true }); N.saveLetter({ id: '../x', done: true });
+  expect(N.saveLetter({ owner: 'Sam' })).toEqual({ owner: 'Sam', phone: '06', marks: '', done: ['way6'] });
+  expect(N.saveLetter({ id: 'way6', done: false }).done).toEqual([]);
+});
+
+test('map settings and files', async () => {
+  const { validMap, map } = await import('../src/map.js');
+  expect(validMap(map)).toBe(true);
+  expect(validMap({ ...map, tiles: 'http://127.0.0.1/{z}/{x}/{y}' })).toBe(false);
+  const res = await fetch(`${base}/`, { headers: { Cookie: cookie } });
+  expect(res.headers.get('content-security-policy')).toContain('https://tile.openstreetmap.org;');
+  for (const f of ['/leaflet.js', '/leaflet.css']) expect((await fetch(base + f, { headers: { Cookie: cookie } })).status).toBe(200);
+  expect((await fetch(`${base}/api/place?lat=&lng=2`, { headers: { Cookie: cookie } })).status).toBe(400);
+});
+
 test('AI answers, errors and free limit', () => {
   const text = t => JSON.stringify({ type: 'text', part: { text: t } });
   expect(parseEvents(`noise\n${text('```json\n{"score": 72.4, "reason": "ok"}\n```')}`)).toEqual({ score: 72, reason: 'ok' });
