@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.5
+
+- Up to 12 photos of your pet, and you can see and choose the 3 that the AI compares.
+- A clear message when there are too many photos.
+- Updates show each step and a progress bar.
+- The version is shown in the browser tab.
+
 ## 0.2.4
 
 - After an update, a message now says what changed, or why it failed.

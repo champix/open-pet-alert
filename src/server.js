@@ -3,15 +3,15 @@ import path from 'node:path';
 import { randomBytes, timingSafeEqual } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { APP, FOUND_PHOTOS, PET_PHOTOS } from './paths.js';
+import { addPhoto, COMPARED, MAX_PHOTOS, petPhotos, preferPhoto, removePhoto } from './photos.js';
 import { checkRunning, log, read, write } from './store.js';
 import { departmentsAround, searchPlaces } from './places.js';
 import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
 import { SPECIES } from './recipes.js';
 import { fromBrowser, language, LANGUAGES } from './text.js';
-import { closeNews, INSTALLED, latest, news, newer, noticeVersion, outcome, remove, update, VERSION } from './update.js';
+import { closeNews, INSTALLED, latest, news, newer, noticeVersion, outcome, remove, step, update, VERSION } from './update.js';
 
 const IDLE_MS = 60 * 60_000;
-const MAX_PHOTOS = 6;
 const MAX_UPLOAD = 6_000_000;
 const PORTS = [4825, 4826, 4827, 0];
 
@@ -28,7 +28,6 @@ function startCheck(...options) {
   }).unref();
 }
 
-const petPhotos = () => fs.readdirSync(PET_PHOTOS).filter(f => f.endsWith('.jpg')).sort();
 
 function status() {
   const dismissed = read('dismissed', {});
@@ -36,7 +35,7 @@ function status() {
   const listings = Object.values(read('listings', {})).map(({ id, source, url, title, place, date, status: s, score, reason, file }) =>
     ({ id, source, url, title, place, date, status: s, score, reason, file, dismissed: !!dismissed[id] }));
   return {
-    lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), config: read('config', null), photos: petPhotos(), listings, checking: checkRunning(),
+    lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
     lastCheck: state.lastCheck, aiRetryAt: state.aiRetryAt, failures: state.failures ?? {},
     sites: Object.entries(state.sites ?? {}).map(([name, s]) => ({ name, found: s.found })),
     facebookPages: pagesFor(read('config', null) ?? {}),
@@ -102,11 +101,13 @@ async function api(req, url) {
     if (petPhotos().length >= MAX_PHOTOS) return json({ error: 'too many' }, 400);
     const bytes = new Uint8Array(await req.arrayBuffer());
     if (bytes.length > MAX_UPLOAD || bytes[0] !== 0xff || bytes[1] !== 0xd8) return json({ error: 'not a jpeg' }, 400);
-    fs.writeFileSync(path.join(PET_PHOTOS, `${Date.now()}-${randomBytes(4).toString('hex')}.jpg`), bytes, { mode: 0o600 });
+    addPhoto(bytes);
     return json({ photos: petPhotos() });
   }
   const del = req.method === 'DELETE' && url.pathname.match(/^\/api\/photos\/([\w-]+\.jpg)$/);
-  if (del) { fs.rmSync(path.join(PET_PHOTOS, del[1]), { force: true }); return json({ photos: petPhotos() }); }
+  if (del) { removePhoto(del[1]); return json({ photos: petPhotos() }); }
+  const first = req.method === 'POST' && url.pathname.match(/^\/api\/photos\/([\w-]+\.jpg)\/first$/);
+  if (first) { preferPhoto(first[1]); return json({ photos: petPhotos() }); }
   return json({ error: 'not found' }, 404);
 }
 

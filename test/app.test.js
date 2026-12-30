@@ -154,6 +154,14 @@ test('photos and settings are validated', async () => {
   expect((await send('/api/photos', 'not a photo')).status).toBe(400);
   const r = await send('/api/photos', new Uint8Array([0xff, 0xd8, 0xff, 0xd9]));
   expect((await r.json()).photos.length).toBe(1);
+  const add = async () => (await (await send('/api/photos', new Uint8Array([0xff, 0xd8, 0xff, 0xd9]))).json());
+  let last; for (let i = 0; i < 11; i++) last = await add();
+  expect(last.photos.length).toBe(12);
+  expect((await add()).error).toBe('too many');
+  const chosen = last.photos[7];
+  const after = (await (await send(`/api/photos/${chosen}/first`)).json()).photos;
+  expect(after).toEqual([chosen, ...last.photos.filter(f => f !== chosen)]);
+  expect((await (await send('/api/photos/unknown.jpg/first')).json()).photos).toEqual(after);
   const ok = { country: 'FR', species: 'cat', lat: 48.6, lng: -1.1, radiusKm: 40, lostDate: '2026-12-17', useAi: false };
   for (const bad of [{ species: 'dragon' }, { lat: 'x' }, { radiusKm: 5000 }, { lostDate: 'hier' }, { useAi: 'yes' }, { country: 'France' },
     { facebook: true, pages: ['https://www.facebook.com/groups/1/'] }]) {

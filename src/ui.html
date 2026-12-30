@@ -25,7 +25,8 @@ label.check { display:flex; gap:10px; align-items:flex-start; } label.check inpu
 #towns li { padding:8px 10px; border-radius:6px; } #towns [role=option] { cursor:pointer; } #towns [aria-selected=true], #towns [role=option]:hover { background:var(--go); color:var(--go-ink); } .panel h2 { margin:0; } .panel label select { max-width:260px; }
 .thumbs { display:flex; flex-wrap:wrap; gap:10px; margin:10px 0; } .thumbs div { position:relative; }
 .thumbs img { width:110px; height:110px; object-fit:cover; border-radius:8px; display:block; }
-.thumbs button { position:absolute; top:4px; right:4px; padding:0 8px; }
+.thumbs button { position:absolute; top:4px; right:4px; padding:0 8px; } .thumbs .pick { position:static; padding:0; border:0; background:none; opacity:.55; } .thumbs .pick:hover, .thumbs .pick:focus-visible { opacity:1; }
+.thumbs .used img { outline:3px solid var(--go); } .thumbs span { position:absolute; left:4px; bottom:4px; padding:0 7px; border-radius:6px; background:var(--go); color:var(--go-ink); font-weight:700; }
 .cards { display:grid; gap:16px; grid-template-columns:repeat(auto-fill, minmax(min(260px, 100%), 1fr)); }
 article { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
 article.match { border:2px solid var(--go); } article img { width:100%; height:230px; object-fit:contain; background:#0002; display:block; }
@@ -34,6 +35,7 @@ article > .text { padding:14px; display:flex; flex-direction:column; gap:6px; fl
 .none { height:230px; display:grid; place-items:center; background:#0001; color:var(--soft); }
 #toast { position:fixed; z-index:3; right:16px; bottom:16px; width:min(400px, calc(100% - 32px)); max-height:60vh; overflow:auto; background:var(--card); border:1px solid var(--line); border-left:5px solid var(--go); border-radius:10px; padding:14px 16px; box-shadow:0 8px 30px #0004; } #toast.bad { border-left-color:var(--warn); }
 #toast ul { margin:8px 0; padding-left:20px; } #toast button { margin-top:4px; }
+progress { display:block; width:100%; height:12px; margin:8px 0 14px; accent-color:var(--go); }
 details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
 [hidden] { display:none !important; }
 </style>
@@ -49,7 +51,7 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
   </div>
   <div>
     <label for="files" data-t="photos"></label><p class="soft" data-t="photosHelp"></p>
-    <div class="thumbs" id="thumbs"></div><input id="files" type="file" accept="image/*" multiple>
+    <div class="thumbs" id="thumbs"></div><p class="soft" id="picked" role="status" hidden></p><input id="files" type="file" accept="image/*" multiple>
   </div>
   <div class="row top">
     <div><div class="combo"><label><span data-t="town"></span><input id="town" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="towns"></label><ul id="towns" role="listbox" hidden></ul></div><p class="soft" id="chosen" role="status"></p></div>
@@ -69,7 +71,7 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
 <section id="settings" class="panel" hidden>
   <h2 data-t="settings"></h2>
   <label><span data-t="language"></span><select id="lang"><option value="en">English</option><option value="fr">Français</option></select></label>
-  <div><strong><span data-t="version"></span> <span id="version"></span></strong> · <a href="https://github.com/champix/open-pet-alert/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" data-t="changelog"></a><p class="soft" id="updateText" role="status"></p><button type="button" id="look" data-t="look"></button> <button type="button" class="go" id="update" data-t="update" hidden></button></div>
+  <div><strong><span data-t="version"></span> <span id="version"></span></strong> · <a href="https://github.com/champix/open-pet-alert/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" data-t="changelog"></a><p class="soft" id="updateText" role="status"></p><progress id="bar" max="4" hidden></progress><button type="button" id="look" data-t="look"></button> <button type="button" class="go" id="update" data-t="update" hidden></button></div>
   <div><strong data-t="uninstall"></strong><p class="soft" data-t="uninstallHelp"></p><button type="button" id="uninstall" data-t="uninstall"></button>
     <div id="sure" hidden><p class="warn" data-t="sure"></p><button type="button" id="yes" data-t="yes"></button> <button type="button" id="cancel" data-t="cancel"></button></div></div>
   <div><button type="button" id="back" data-t="back2"></button></div>
@@ -94,7 +96,7 @@ en: { species:'What kind of pet did you lose?', cat:'A cat', dog:'A dog', other:
  noMatch:'No close match yet.', noOther:'No other listing.', edit:'Edit', now:'Check now', checking:'Checking…', last:d=>`Last check: ${d}. The next one is automatic.`, never:'The first check is about to start.',
  wait:(n,d)=>`${n} photo(s) waiting: the free AI limit is reached. Comparing resumes after ${d}.`, broken:s=>`Not answering at the moment: ${s}. Please check it yourself.`,
  open:'See the listing', no:'Not my pet', back:'Put back', noPhoto:'No photo', pending:'Not compared yet', failed:'Could not compare, please look yourself', score:s=>`Resemblance: ${s}/100`, title:n=>`Looking for ${n}`,
- ePhoto:'Add at least one photo, or untick AI sorting.', ePlace:'Pick a town from the list.', eImage:'This image could not be read. Try a JPG or PNG.', eOther:'That did not work. Check your connection and try again.', remove:'Remove', settings:'Settings', back2:'Back', language:'Language', version:'Version', look:'Check for updates', looking:'Checking…', upToDate:'You have the latest version.', available:v=>`Version ${v} is available.`, update:'Update now', updating:'Updating… This page comes back by itself, usually within a minute.', updateFailed:v=>`The update failed. You still have version ${v}.`, updateAgain:'Please try again, or run the install command again.', changelog:'Changelog', reason:r=>`Reason: ${r}`, updated:v=>`Updated to version ${v}`, ok:'OK', noNet:'Could not check. Look at your connection and try again.',
+ ePhoto:'Add at least one photo, or untick AI sorting.', ePlace:'Pick a town from the list.', eMany:n=>`${n} photos at most. The first ones were added, the others were not.`, picked:n=>`The AI compares the ${n} photos marked ✓. Click another one to use it instead: best are the face from the front and both sides, in daylight.`, pick:'Use this photo', eImage:'This image could not be read. Try a JPG or PNG.', eOther:'That did not work. Check your connection and try again.', remove:'Remove', settings:'Settings', back2:'Back', language:'Language', version:'Version', look:'Check for updates', looking:'Checking…', upToDate:'You have the latest version.', available:v=>`Version ${v} is available.`, update:'Update now', step:(n, of)=>`Step ${n} of ${of}:`, steps:{ prepare:'getting the installer', engine:'downloading OpenCode, about 130 MB', download:'downloading the new version', install:'installing', restart:'restarting the app' }, updateFailed:v=>`The update failed. You still have version ${v}.`, updateAgain:'Please try again, or run the install command again.', changelog:'Changelog', reason:r=>`Reason: ${r}`, updated:v=>`Updated to version ${v}`, ok:'OK', noNet:'Could not check. Look at your connection and try again.',
  uninstall:'Uninstall', uninstallHelp:'Removes the app, its automatic checks, your photos and the results from this computer. An OpenCode you had installed yourself is kept.', sure:'Delete everything and uninstall?', yes:'Yes, uninstall', cancel:'Cancel', gone:'Open Pet Alert is uninstalled. You can close this page.', searching:'Searching…', noPlace:'No place found. Try the town with its region or country.' },
 fr: { species:'Quel animal as-tu perdu ?', cat:'Un chat', dog:'Un chien', other:'Un autre animal', name:'Son nom', lost:'Perdu depuis le',
  photos:'Ses photos', photosHelp:'Une à trois photos nettes suffisent : le visage de face, puis chaque côté du corps.', town:'Où a-t-il disparu ? (ville ou code postal, partout dans le monde)', radius:'Rayon de recherche (km)',
@@ -106,7 +108,7 @@ fr: { species:'Quel animal as-tu perdu ?', cat:'Un chat', dog:'Un chien', other:
  noMatch:"Aucune annonce très ressemblante pour l'instant.", noOther:'Aucune autre annonce.', edit:'Modifier', now:'Vérifier maintenant', checking:'Vérification en cours…', last:d=>`Dernière vérification : ${d}. La prochaine se fera automatiquement.`, never:'Première vérification à venir.',
  wait:(n,d)=>`${n} photo(s) en attente : la limite gratuite de l'IA est atteinte. La comparaison reprendra après ${d}.`, broken:s=>`Ne répond pas pour le moment : ${s}. Regarde ce site toi-même.`,
  open:"Voir l'annonce", no:"Ce n'est pas lui", back:'Remettre', noPhoto:'Pas de photo', pending:'Pas encore comparé', failed:'Comparaison impossible, regarde toi-même', score:s=>`Ressemblance : ${s}/100`, title:n=>`Recherche de ${n}`,
- ePhoto:'Ajoute au moins une photo, ou décoche le tri par IA.', ePlace:'Choisis une ville dans la liste.', eImage:"Cette image n'a pas pu être lue. Essaie en JPG ou PNG.", eOther:"Ça n'a pas marché. Vérifie ta connexion et réessaie.", remove:'Retirer', settings:'Réglages', back2:'Retour', language:'Langue', version:'Version', look:'Chercher une mise à jour', looking:'Recherche…', upToDate:'Tu as la dernière version.', available:v=>`La version ${v} est disponible.`, update:'Mettre à jour', updating:"Mise à jour… Cette page revient toute seule, en général en moins d'une minute.", updateFailed:v=>`La mise à jour a échoué. Tu as toujours la version ${v}.`, updateAgain:"Réessaie, ou relance la commande d'installation.", changelog:'Liste des changements (en anglais)', reason:r=>`Raison : ${r}`, updated:v=>`Mis à jour vers la version ${v}`, ok:'OK', noNet:'Vérification impossible. Regarde ta connexion et réessaie.',
+ ePhoto:'Ajoute au moins une photo, ou décoche le tri par IA.', ePlace:'Choisis une ville dans la liste.', eMany:n=>`${n} photos au maximum. Les premières ont été ajoutées, pas les autres.`, picked:n=>`L'IA compare les ${n} photos marquées ✓. Clique sur une autre pour l'utiliser à la place : le mieux est le visage de face et les deux côtés, en plein jour.`, pick:'Utiliser cette photo', eImage:"Cette image n'a pas pu être lue. Essaie en JPG ou PNG.", eOther:"Ça n'a pas marché. Vérifie ta connexion et réessaie.", remove:'Retirer', settings:'Réglages', back2:'Retour', language:'Langue', version:'Version', look:'Chercher une mise à jour', looking:'Recherche…', upToDate:'Tu as la dernière version.', available:v=>`La version ${v} est disponible.`, update:'Mettre à jour', step:(n, of)=>`Étape ${n} sur ${of} :`, steps:{ prepare:"récupération de l'installateur", engine:"téléchargement d'OpenCode, environ 130 Mo", download:'téléchargement de la nouvelle version', install:'installation', restart:"redémarrage de l'application" }, updateFailed:v=>`La mise à jour a échoué. Tu as toujours la version ${v}.`, updateAgain:"Réessaie, ou relance la commande d'installation.", changelog:'Liste des changements (en anglais)', reason:r=>`Raison : ${r}`, updated:v=>`Mis à jour vers la version ${v}`, ok:'OK', noNet:'Vérification impossible. Regarde ta connexion et réessaie.',
  uninstall:'Désinstaller', uninstallHelp:"Supprime l'application, ses vérifications automatiques, tes photos et les résultats de cet ordinateur. Si tu avais déjà installé OpenCode toi-même, il reste.", sure:'Tout supprimer et désinstaller ?', yes:'Oui, désinstaller', cancel:'Annuler', gone:'Open Pet Alert est désinstallé. Tu peux fermer cette page.', searching:'Recherche…', noPlace:'Aucun endroit trouvé. Essaie la ville avec sa région ou son pays.' } };
 const $ = id => document.getElementById(id);
 let lang = document.documentElement.lang, L = T[lang];
@@ -120,12 +122,17 @@ const api = async (path, method = 'GET', body) => {
 };
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const when = d => new Date(d).toLocaleString(lang, { dateStyle:'medium', timeStyle:'short' });
-let useAi = true, place = null, photos = [], editing = false, inSettings = false, filled = null, installed = false, stopped = false, version = '', drawn = '';
+let useAi = true, place = null, photos = [], compared = 3, maxPhotos = 12, editing = false, inSettings = false, filled = null, installed = false, stopped = false, updating = false, version = '', drawn = '';
 
 function fail(message) { $('error').textContent = message; $('error').hidden = !message; }
 function drawPhotos() {
-  $('thumbs').replaceChildren(...photos.map((f, i) => el('div', {}, el('img', { src:`/photo/pet/${f}`, alt:`${L.photos} ${i + 1}` }),
-    el('button', { type:'button', textContent:'×', ariaLabel:`${L.remove} ${i + 1}`, onclick: async () => { photos = (await api(`/api/photos/${f}`, 'DELETE')).photos; drawPhotos(); } }))));
+  $('thumbs').replaceChildren(...photos.map((f, i) => {
+    const used = i < compared, pic = el('img', { src:`/photo/pet/${f}`, alt:`${L.photos} ${i + 1}` });
+    return el('div', { className: used ? 'used' : '' }, used ? pic : el('button', { type:'button', className:'pick', title:L.pick, ariaLabel:`${L.pick} (${i + 1})`, onclick: async () => { photos = (await api(`/api/photos/${f}/first`, 'POST')).photos; drawPhotos(); } }, pic),
+      ...(used ? [el('span', { textContent:'✓' })] : []),
+      el('button', { type:'button', textContent:'×', ariaLabel:`${L.remove} ${i + 1}`, onclick: async () => { photos = (await api(`/api/photos/${f}`, 'DELETE')).photos; drawPhotos(); } }));
+  }));
+  $('picked').hidden = photos.length <= compared; $('picked').textContent = L.picked(compared);
 }
 // Photos are shrunk here, which also strips hidden data such as the GPS position.
 async function shrink(file) {
@@ -137,7 +144,7 @@ async function shrink(file) {
 }
 $('files').onchange = async () => {
   fail('');
-  for (const f of [...$('files').files]) { try { photos = (await api('/api/photos', 'POST', await shrink(f))).photos; } catch { fail(L.eImage); } }
+  for (const f of [...$('files').files]) { try { photos = (await api('/api/photos', 'POST', await shrink(f))).photos; } catch (e) { fail(e.message === 'too many' ? L.eMany(maxPhotos) : `${f.name}: ${L.eImage}`); if (e.message === 'too many') break; } }
   $('files').value = ''; drawPhotos();
 };
 let timer, options = [], active = -1;
@@ -181,7 +188,7 @@ $('setup').onsubmit = async e => {
 };
 $('fb').onchange = () => { $('fbMore').hidden = !$('fb').checked; };
 $('edit').onclick = () => { editing = true; refresh(); };
-const settings = open => { inSettings = open; $('sure').hidden = true; $('updateText').textContent = ''; $('update').hidden = true; $('look').hidden = false; refresh(); };
+const settings = open => { inSettings = open; if (updating) return refresh(); $('sure').hidden = true; $('updateText').textContent = ''; $('update').hidden = true; $('look').hidden = false; refresh(); };
 $('gear').onclick = () => settings(!inSettings); $('back').onclick = () => settings(false);
 $('lang').onchange = async () => { const l = $('lang').value; await api('/api/language', 'POST', { lang:l }); speak(l); refresh(); };
 $('look').onclick = async () => {
@@ -197,11 +204,26 @@ function toast(title, lines, bad, close) {
     el('button', { type:'button', textContent:L.ok, onclick: () => { $('toast').hidden = true; delete $('toast').dataset.key; close?.(); } }), ...(bad ? [] : [' ', el('a', { href:LOG, target:'_blank', rel:'noopener noreferrer', textContent:L.changelog })]));
   $('toast').hidden = false;
 }
-function updateFailed(reason) { $('updateText').textContent = ''; $('update').disabled = false; toast(L.updateFailed(version), [reason ? L.reason(reason) : L.updateAgain], true); }
+function progress(name, since) {
+  const n = { prepare:1, engine:2, download:2, install:3, restart:4 }[name];
+  $('bar').hidden = false; $('bar').value = n - .5;
+  $('updateText').textContent = `${L.step(n, 4)} ${L.steps[name]} (${Math.round((Date.now() - since) / 1000)} s)`;
+}
+function updateFailed(reason) { updating = false; $('bar').hidden = true; $('updateText').textContent = ''; $('update').disabled = false; toast(L.updateFailed(version), [reason ? L.reason(reason) : L.updateAgain], true); }
 $('update').onclick = async () => {
-  $('update').disabled = true; $('updateText').textContent = L.updating; const old = version, end = Date.now() + 5 * 60_000; let doneAt;
-  try { await api('/api/update', 'POST'); } catch { return updateFailed(L.noNet); }
-  while (Date.now() < end) { await new Promise(ok => setTimeout(ok, 2000)); try { const s = await api('/api/status'); if (s.version !== old) return location.reload(); if (s.update && !s.update.ok) return updateFailed(s.update.reason); if (s.update && (doneAt ??= Date.now()) < Date.now() - 20_000) return updateFailed(''); } catch { /* restarting */ } }
+  const old = version, since = Date.now(); let name = 'prepare', doneAt, lost = 0;
+  updating = true; $('update').disabled = true; $('back').disabled = true; progress(name, since);
+  try { await api('/api/update', 'POST'); } catch { $('back').disabled = false; return updateFailed(L.noNet); }
+  $('back').disabled = false;
+  while (Date.now() - since < 10 * 60_000) {
+    progress(name, since);
+    await new Promise(ok => setTimeout(ok, 400));
+    let s; try { s = await api('/api/status'); lost = 0; } catch { name = 'restart'; lost ||= Date.now(); if (Date.now() - lost > 60_000) break; continue; }
+    if (s.version !== old) { $('bar').value = 4; return location.reload(); }
+    if (s.update && !s.update.ok) return updateFailed(s.update.reason);
+    if (s.update && (doneAt ??= Date.now()) < Date.now() - 20_000) break;
+    name = s.step ?? name;
+  }
   updateFailed('');
 };
 $('uninstall').onclick = () => { $('sure').hidden = false; $('cancel').focus(); }; $('cancel').onclick = () => { $('sure').hidden = true; };
@@ -221,13 +243,13 @@ async function refresh() {
   let s; try { s = await api('/api/status'); } catch { return; }
   if (s.lang !== lang || !$('gear').textContent) speak(s.lang);
   if (s.news) toast(L.updated(s.news.version), s.news.changes, false, () => api('/api/news', 'POST'));
-  version = s.version; installed = s.installed; $('version').textContent = version; $('uninstall').disabled = !installed;
+  version = s.version; installed = s.installed; $('version').textContent = version; document.title = `Open Pet Alert ${version}`; $('uninstall').disabled = !installed;
   $('settings').hidden = !inSettings; $('gear').hidden = inSettings;
   if (inSettings) { for (const id of ['setup', 'results', 'edit', 'now']) $(id).hidden = true; return; }
   const setup = !s.config || editing;
   if (setup && $('setup').hidden && !(filled && editing === filled.editing)) {
     filled = { editing };
-    const c = s.config; photos = s.photos; drawPhotos(); $('radius').value = c?.radiusKm ?? 40;
+    const c = s.config; photos = s.photos; compared = s.compared; maxPhotos = s.maxPhotos; drawPhotos(); $('radius').value = c?.radiusKm ?? 40;
     if (c) { $('species').value = c.species; $('name').value = c.petName; $('lost').value = c.lostDate; $('ai').checked = c.useAi; $('fb').checked = !!c.facebook; $('pages').value = (c.pages ?? []).join('\n'); choose({ name:c.place, country:c.country ?? 'FR', lat:c.lat, lng:c.lng }); }
     $('fb').onchange();
   }

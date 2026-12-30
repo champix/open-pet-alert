@@ -3,6 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { AI_HOME, APP, PET_PHOTOS } from './paths.js';
+import { COMPARED, petPhotos } from './photos.js';
 
 // Free models can disappear at any time. This list is read from the project's
 // repository so that it can be fixed without anyone having to update.
@@ -90,7 +91,7 @@ const LOOK_AT = {
 
 /** Compares one found pet with the lost one. Throws FreeLimit when the free quota is used up. */
 export async function compare(model, foundPhoto, cfg, worker = 0, timeoutMs = 120_000) {
-  const mine = fs.readdirSync(PET_PHOTOS).filter(f => f.endsWith('.jpg')).sort().slice(0, 3);
+  const mine = petPhotos().slice(0, COMPARED);
   if (!mine.length) throw new Error('no photo of the lost pet');
   const pet = cfg.species === 'other' ? 'pet' : cfg.species;
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'opa-'));

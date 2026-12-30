@@ -84,6 +84,7 @@ function Install-OpenPetAlert {
     Expand-Archive (Join-Path $tmp 'app.zip') (Join-Path $tmp 'a') -Force
     $app = Get-ChildItem (Join-Path $tmp 'a') -Directory | Select-Object -First 1
     if (-not $app -or -not (Test-Path (Join-Path $app.FullName 'src\main.js'))) { throw 'Unexpected Open Pet Alert archive.' }
+    'Setting up...'
     Stop-Ours
     $dest = Join-Path $root 'app'
     if (Test-Path $dest) { Remove-Item $dest -Recurse -Force }

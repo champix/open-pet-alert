@@ -90,6 +90,7 @@ main() {
   mkdir "$tmp/app"
   tar -xzf "$tmp/app.tar.gz" -C "$tmp/app" --strip-components=1
   [ -f "$tmp/app/src/main.js" ] || die "unexpected Open Pet Alert archive."
+  say "Setting up..."
   rm -rf "${root:?}/app"
   mv "$tmp/app" "$root/app"
 

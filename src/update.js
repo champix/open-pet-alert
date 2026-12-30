@@ -41,15 +41,23 @@ export async function latest() {
 const REPORT = path.join(DATA, 'update.log');
 const CODE = path.join(DATA, 'update.code'); // written when the installer ends: 0 means it worked
 
+function report() {
+  // Windows PowerShell writes UTF-16.
+  try { const b = fs.readFileSync(REPORT); return b.toString(b[0] === 0xff && b[1] === 0xfe ? 'utf16le' : 'utf8'); } catch { return ''; }
+}
+
+// What the installer prints, and the step of the update it stands for.
+const STEPS = [['restart', /^Installed in /m], ['install', /^Setting up/m], ['download', /^Installing Open Pet Alert/m], ['engine', /^Downloading OpenCode/m]];
+let started = false;
+/** Where the update asked from the page stands, or null when there is none. */
+export const step = () => (started ? STEPS.find(([, line]) => line.test(report()))?.[0] ?? 'prepare' : null);
+
 /** How the last update from the page ended: null while running, else { ok, reason }. */
 export function outcome() {
   let code;
   try { code = fs.readFileSync(CODE, 'latin1').replace(/[^0-9]/g, ''); } catch { return null; }
   if (!code) return null;
-  let report = '';
-  // Windows PowerShell writes UTF-16.
-  try { const b = fs.readFileSync(REPORT); report = b.toString(b[0] === 0xff && b[1] === 0xfe ? 'utf16le' : 'utf8'); } catch { /* no report */ }
-  const reason = report.split(/\r?\n/).map(l => l.trim()).filter(l => l.startsWith('Error: ')).at(-1)?.slice(7, 307) ?? '';
+  const reason = report().split(/\r?\n/).map(l => l.trim()).filter(l => l.startsWith('Error: ')).at(-1)?.slice(7, 307) ?? '';
   return { ok: code === '0', reason };
 }
 
@@ -75,10 +83,10 @@ export const closeNews = () => write('settings', { ...read('settings', {}), upda
 const sh = s => `'${String(s).replaceAll("'", "'\\''")}'`;
 const ps = s => `'${String(s).replaceAll("'", "''")}'`;
 
-export const windowsSteps = ({ file, dir, report, code, launcher }) => `$c = 1
-      & { try { & ${ps(file)}; $script:c = 0 } catch { "Error: $_" } }${report ? ` *> ${ps(report)}` : ''}
+export const windowsSteps = ({ file, dir, report: log, code, launcher }) => `$c = 1
+      & { try { & ${ps(file)}; $script:c = 0 } catch { "Error: $_" } }${log ? ` *> ${ps(log)}` : ''}
       Remove-Item -LiteralPath ${ps(dir)} -Recurse -Force -ErrorAction SilentlyContinue
-      ${report ? `Set-Content -LiteralPath ${ps(code)} -Value $c -Encoding Ascii; & ${ps(launcher)} ui --no-browser` : ''}`;
+      ${log ? `Set-Content -LiteralPath ${ps(code)} -Value $c -Encoding Ascii; & ${ps(launcher)} ui --no-browser` : ''}`;
 
 // The installer runs from a temporary copy, on its own, because it replaces or deletes the app.
 async function launch(script, action) {
@@ -90,7 +98,7 @@ async function launch(script, action) {
   delete env.OPA_ACTION;
   if (action === 'uninstall') env.OPA_ACTION = 'uninstall';
   const update = action === 'update';
-  if (update) fs.rmSync(CODE, { force: true });
+  if (update) for (const f of [CODE, REPORT]) fs.rmSync(f, { force: true });
   const options = { cwd: os.tmpdir(), env, stdio: 'ignore', windowsHide: true };
   if (WINDOWS) {
     const [exe, args] = powershell(windowsSteps({ file, dir, report: update && REPORT, code: CODE, launcher: path.join(ROOT, 'open-pet-alert.cmd') }));
@@ -109,5 +117,9 @@ async function launch(script, action) {
 }
 
 /** Installs the newest version, then opens the page server again. */
-export const update = async () => launch(await newest(SCRIPT), 'update');
+export async function update() {
+  const script = await newest(SCRIPT);
+  await launch(script, 'update');
+  started = true;
+}
 export const remove = () => launch(fs.readFileSync(path.join(APP, SCRIPT), 'utf8'), 'uninstall');
