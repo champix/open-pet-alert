@@ -8,7 +8,7 @@ import { departmentsAround, searchPlaces } from './places.js';
 import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
 import { SPECIES } from './recipes.js';
 import { fromBrowser, language, LANGUAGES } from './text.js';
-import { INSTALLED, latest, newer, remove, update, VERSION } from './update.js';
+import { closeNews, INSTALLED, latest, news, newer, noticeVersion, outcome, remove, update, VERSION } from './update.js';
 
 const IDLE_MS = 60 * 60_000;
 const MAX_PHOTOS = 6;
@@ -36,7 +36,7 @@ function status() {
   const listings = Object.values(read('listings', {})).map(({ id, source, url, title, place, date, status: s, score, reason, file }) =>
     ({ id, source, url, title, place, date, status: s, score, reason, file, dismissed: !!dismissed[id] }));
   return {
-    lang: language(), version: VERSION, installed: INSTALLED, config: read('config', null), photos: petPhotos(), listings, checking: checkRunning(),
+    lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), config: read('config', null), photos: petPhotos(), listings, checking: checkRunning(),
     lastCheck: state.lastCheck, aiRetryAt: state.aiRetryAt, failures: state.failures ?? {},
     sites: Object.entries(state.sites ?? {}).map(([name, s]) => ({ name, found: s.found })),
     facebookPages: pagesFor(read('config', null) ?? {}),
@@ -89,6 +89,7 @@ async function api(req, url) {
     else { await remove(); setTimeout(() => process.exit(0), 500); }
     return json({ ok: true });
   }
+  if (route === 'POST /api/news') { closeNews(); return json({ ok: true }); }
   if (route === 'POST /api/quit') { setTimeout(() => process.exit(0), 200); return json({ ok: true }); }
   if (route === 'POST /api/dismiss') {
     const { id, dismissed } = await req.json();
@@ -136,6 +137,7 @@ export async function serve() {
     } catch { /* not running any more */ }
   }
 
+  noticeVersion();
   let last = Date.now();
   let server;
   const page = fs.readFileSync(path.join(APP, 'src', 'ui.html'), 'utf8');

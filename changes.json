@@ -1,0 +1,17 @@
+[
+  { "version": "0.2.4",
+    "en": ["After an update, a message now says what changed, or why it failed.", "A changelog, linked from this message and from the settings."],
+    "fr": ["Après une mise à jour, un message indique ce qui a changé, ou pourquoi elle a échoué.", "Une liste des changements, accessible depuis ce message et les réglages."] },
+  { "version": "0.2.3",
+    "en": ["New versions are found right away, instead of a few minutes late."],
+    "fr": ["Les nouvelles versions sont détectées tout de suite, et non plus avec quelques minutes de retard."] },
+  { "version": "0.2.2",
+    "en": ["The page follows your browser's language when it is English or French."],
+    "fr": ["La page suit la langue de ton navigateur, si c'est le français ou l'anglais."] },
+  { "version": "0.2.1",
+    "en": ["macOS: a real app shortcut, without a Terminal window."],
+    "fr": ["macOS : un vrai raccourci d'application, sans fenêtre de Terminal."] },
+  { "version": "0.2.0",
+    "en": ["Search anywhere in the world, with suggestions while you type.", "Public Facebook pages can be checked too (optional).", "Settings page: language, updates and uninstall."],
+    "fr": ["Recherche partout dans le monde, avec des suggestions pendant la saisie.", "Les pages Facebook publiques peuvent aussi être vérifiées (en option).", "Page de réglages : langue, mises à jour et désinstallation."] }
+]

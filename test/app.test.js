@@ -188,6 +188,29 @@ test('language, version and updates', async () => {
   expect(U.newer('0.1.9', '0.2.0')).toBe(false);
 });
 
+test('an update says what changed, once, or why it failed', () => {
+  const D = path.join(home, 'data'), settings = v => write('settings', v);
+  const changes = JSON.parse(fs.readFileSync(new URL('../changes.json', import.meta.url), 'utf8'));
+  expect(changes[0].version).toBe(U.VERSION); // every release explains itself
+  expect(changes.every(c => c.en.length && c.en.length === c.fr.length)).toBe(true);
+  const log = fs.readFileSync(new URL('../CHANGELOG.md', import.meta.url), 'utf8');
+  for (const c of changes) expect(log).toContain(`## ${c.version}\n\n${c.en.map(l => `- ${l}`).join('\n')}\n`);
+  settings({}); U.noticeVersion(); // first install, or no trace of an older version
+  write('config', null); settings({ version: '0.2.2', lang: 'fr' }); U.noticeVersion();
+  const since = changes.slice(0, changes.findIndex(c => c.version === '0.2.2'));
+  expect(U.news('fr').changes).toEqual(since.flatMap(c => c.fr));
+  U.noticeVersion(); expect(U.news('en').version).toBe(U.VERSION); // kept until closed
+  U.closeNews(); expect(U.news('en')).toBeNull();
+  settings({ browserLang: 'fr' }); U.noticeVersion(); expect(U.news('fr').changes).toEqual(changes[0].fr); // from before 0.2.4
+  U.closeNews();
+  expect(U.outcome()).toBeNull();
+  fs.writeFileSync(path.join(D, 'update.code'), '1\r\n');
+  fs.writeFileSync(path.join(D, 'update.log'), Buffer.from('\ufeffInstalling\r\nError: pas de réseau\r\n', 'utf16le'));
+  expect(U.outcome()).toEqual({ ok: false, reason: 'pas de réseau' });
+  fs.writeFileSync(path.join(D, 'update.code'), '0\n');
+  expect(U.outcome().ok).toBe(true);
+});
+
 test('a second start reuses the running page', async () => {
   write('server', { port: server.port });
   expect((await serve()).server).toBeUndefined();

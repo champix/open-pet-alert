@@ -5,6 +5,7 @@ import { spawn } from 'node:child_process';
 import { APP, DATA, ROOT } from './paths.js';
 import { get } from './net.js';
 import { powershell } from './notify.js';
+import { read, write } from './store.js';
 
 const REPO = 'https://raw.githubusercontent.com/champix/open-pet-alert/main';
 const API = 'https://api.github.com/repos/champix/open-pet-alert/contents';
@@ -37,8 +38,47 @@ export async function latest() {
   return v;
 }
 
+const REPORT = path.join(DATA, 'update.log');
+const CODE = path.join(DATA, 'update.code'); // written when the installer ends: 0 means it worked
+
+/** How the last update from the page ended: null while running, else { ok, reason }. */
+export function outcome() {
+  let code;
+  try { code = fs.readFileSync(CODE, 'latin1').replace(/[^0-9]/g, ''); } catch { return null; }
+  if (!code) return null;
+  let report = '';
+  // Windows PowerShell writes UTF-16.
+  try { const b = fs.readFileSync(REPORT); report = b.toString(b[0] === 0xff && b[1] === 0xfe ? 'utf16le' : 'utf8'); } catch { /* no report */ }
+  const reason = report.split(/\r?\n/).map(l => l.trim()).filter(l => l.startsWith('Error: ')).at(-1)?.slice(7, 307) ?? '';
+  return { ok: code === '0', reason };
+}
+
+/** Called when the page starts: remembers that a new version replaced an older one. */
+export function noticeVersion() {
+  const s = read('settings', {});
+  if (s.version === VERSION) return;
+  // Versions before 0.2.4 did not write their number, but they left settings behind.
+  const from = valid(s.version), updated = from ? newer(VERSION, from) : !!read('config', null) || Object.keys(s).length > 0;
+  write('settings', { ...s, version: VERSION, updated: updated ? { from } : undefined });
+}
+
+/** What the last update changed, until the user closes the message. */
+export function news(lang) {
+  const { updated } = read('settings', {});
+  if (!updated) return null;
+  const all = JSON.parse(fs.readFileSync(path.join(APP, 'changes.json'), 'utf8'));
+  const seen = all.filter(c => (updated.from ? newer(c.version, updated.from) : c.version === VERSION));
+  return { version: VERSION, changes: seen.flatMap(c => c[lang] ?? c.en) };
+}
+export const closeNews = () => write('settings', { ...read('settings', {}), updated: undefined });
+
 const sh = s => `'${String(s).replaceAll("'", "'\\''")}'`;
 const ps = s => `'${String(s).replaceAll("'", "''")}'`;
+
+export const windowsSteps = ({ file, dir, report, code, launcher }) => `$c = 1
+      & { try { & ${ps(file)}; $script:c = 0 } catch { "Error: $_" } }${report ? ` *> ${ps(report)}` : ''}
+      Remove-Item -LiteralPath ${ps(dir)} -Recurse -Force -ErrorAction SilentlyContinue
+      ${report ? `Set-Content -LiteralPath ${ps(code)} -Value $c -Encoding Ascii; & ${ps(launcher)} ui --no-browser` : ''}`;
 
 // The installer runs from a temporary copy, on its own, because it replaces or deletes the app.
 async function launch(script, action) {
@@ -50,12 +90,10 @@ async function launch(script, action) {
   delete env.OPA_ACTION;
   if (action === 'uninstall') env.OPA_ACTION = 'uninstall';
   const update = action === 'update';
-  const report = path.join(DATA, 'update.log');
+  if (update) fs.rmSync(CODE, { force: true });
   const options = { cwd: os.tmpdir(), env, stdio: 'ignore', windowsHide: true };
   if (WINDOWS) {
-    const [exe, args] = powershell(`& { try { & ${ps(file)} } catch { "Error: $_" } }${update ? ` *> ${ps(report)}` : ''}
-      Remove-Item -LiteralPath ${ps(dir)} -Recurse -Force -ErrorAction SilentlyContinue
-      ${update ? `& ${ps(path.join(ROOT, 'open-pet-alert.cmd'))} ui --no-browser` : ''}`);
+    const [exe, args] = powershell(windowsSteps({ file, dir, report: update && REPORT, code: CODE, launcher: path.join(ROOT, 'open-pet-alert.cmd') }));
     // PowerShell needs a console and must outlive this program: a first one opens it, hidden.
     const list = ['--headless', exe, ...args].map(ps).join(',');
     const opener = powershell(`$ErrorActionPreference='Stop'; Start-Process "$env:SystemRoot\\System32\\conhost.exe" -WindowStyle Hidden -ArgumentList ${list}`);
@@ -65,7 +103,7 @@ async function launch(script, action) {
       child.on('exit', code => (code === 0 ? ok() : no(new Error(`the installer did not start (${code})`))));
     });
   }
-  const steps = [`sh ${sh(file)} ${update ? `install >${sh(report)} 2>&1` : 'uninstall'}`, `rm -rf ${sh(dir)}`,
+  const steps = [`sh ${sh(file)} ${update ? `install >${sh(REPORT)} 2>&1; echo $? >${sh(CODE)}` : 'uninstall'}`, `rm -rf ${sh(dir)}`,
     ...(update ? [`exec ${sh(path.join(ROOT, 'open-pet-alert'))} ui --no-browser`] : [])].join('; ');
   spawn('/bin/sh', ['-c', steps], { ...options, detached: true }).unref();
 }
