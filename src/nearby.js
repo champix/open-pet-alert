@@ -1,13 +1,16 @@
-// Who can help near the place of the loss. Only public directories are used, never an AI: it could invent a phone number.
-import { get } from './net.js';
+// Who can help near the place of the loss: public directories first, then the web (see web.js).
+import { get, sleep } from './net.js';
+import { askAbout, detailsOf, queries, readResults, search } from './web.js';
+import { FreeLimit } from './ai.js';
+import { language } from './text.js';
 import { log, read, write } from './store.js';
 
-const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter'];
+const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
 const DIRECTORY = 'https://api-lannuaire.service-public.gouv.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records';
 const COMMUNES = 'https://geo.api.gouv.fr/communes';
 const KEEP_MS = 30 * 86_400_000;
 // How far to look (km) and how many to show, nearest first.
-const REACH = { hall: [12, 10], shelter: [70, 8], vet: [30, 15] };
+const REACH = { hall: [12, 10], shelter: [70, 15], vet: [30, 20] };
 
 const km = (a, b) => Math.hypot(a.lat - b.lat, (a.lng - b.lng) * Math.cos(a.lat * Math.PI / 180)) * 111;
 const text = v => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, 120) : '');
@@ -53,7 +56,7 @@ export function parseDirectory({ results = [] }, cfg) {
 async function overpass(query) {
   let error;
   for (const server of OVERPASS) {
-    try { return await get(`${server}?${new URLSearchParams({ data: `[out:json][timeout:25];${query}` })}`, 'json', { tries: 2 }); } catch (e) { error = e; }
+    try { return await get(`${server}?${new URLSearchParams({ data: `[out:json][timeout:25];${query}` })}`, 'json', { tries: 1, timeoutMs: 12_000 }); } catch (e) { error = e; }
   }
   throw error;
 }
@@ -100,22 +103,160 @@ async function nameTowns(contacts, french) {
   } catch (e) { log(`town names: ${e.message}`); }
 }
 
-/** { contacts, failed }, kept a month because these addresses hardly change. */
-export async function nearby(cfg) {
-  const key = ['v2', cfg.lat, cfg.lng, cfg.country].join() /* v2: doubtful shelters left out */, kept = read('nearby', {});
-  if (kept.key === key && Date.now() - kept.at < KEEP_MS) return { contacts: kept.contacts, failed: '' };
-  const around = kind => `(around:${REACH[kind][0] * 1000},${cfg.lat},${cfg.lng})`;
-  const french = cfg.country === 'FR';
-  const parts = await Promise.allSettled([
-    overpass(`(nwr[amenity=veterinary]${around('vet')};nwr[amenity=animal_shelter]${around('shelter')};${french ? '' : `nwr[amenity=townhall]${around('hall')};`});out center tags 2000;`).then(r => parseOverpass(r, cfg)),
-    french ? townHalls(cfg, around('hall')) : [],
-  ]);
-  const all = parts.flatMap(p => p.value ?? []);
-  const contacts = ['hall', 'shelter', 'vet'].flatMap(kind => pick(all, kind));
-  await nameTowns(contacts, french);
-  const failed = parts.find(p => p.reason)?.reason.message ?? '';
-  if (failed) log(`people to contact: ${failed}`); else write('nearby', { key, at: Date.now(), contacts });
-  return { contacts, failed };
+
+const plain = v => String(v).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const slug = v => plain(v).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const same = v => (v ?? '').replace(/\D/g, '').slice(-9);
+const COMMON = new Set('clinique cabinet veterinaire veterinaires docteur dr vet refuge association asso spa les des aux the animal animaux animalier animaliere clinic veterinary shelter clinica veterinaria centro centre mairie pour chats chat chiens chien'.split(' '));
+const ownWords = v => (plain(v).match(/[a-z0-9]{3,}/g) ?? []).filter(w => !COMMON.has(w));
+
+/** Adds places found elsewhere: completes the ones we know, appends the others. */
+export function merge(known, extra) {
+  const all = known.map(c => ({ ...c }));
+  for (const c of extra) {
+    const mine = ownWords(c.name), number = same(c.phone);
+    const twin = all.find(k => k.kind === c.kind && km(k, c) < 12 && ((number && number === same(k.phone)) || (() => {
+      const theirs = ownWords(k.name);
+      return mine.length && theirs.length && (mine.every(w => theirs.includes(w)) || theirs.every(w => mine.includes(w)));
+    })()));
+    if (twin) { for (const f of ['name', 'phone', 'email', 'website']) if (!twin[f] && c[f]) { twin[f] = c[f]; twin.source = c.source; } } else all.push({ ...c });
+  }
+  // A place without a name or any contact is no use once a real one is known in the same town.
+  const named = new Set(all.filter(c => c.name && (c.phone || c.email)).map(c => `${c.kind} ${plain(c.town)}`));
+  return all.filter(c => c.name || c.phone || c.email || !named.has(`${c.kind} ${plain(c.town)}`));
+}
+
+/** Where a town is, if it is close enough to matter. */
+const located = new Map();
+async function locate(town, cfg) {
+  const key = `${plain(town)} ${cfg.lat} ${cfg.lng}`;
+  if (located.has(key)) return located.get(key);
+  let spots = [];
+  if (cfg.country === 'FR') {
+    // "Ducey" is also Ducey-les-Chéris, but "Bretagne" is no town.
+    const parts = v => plain(v).replace(/\bste?\b/g, m => (m === 'st' ? 'saint' : 'sainte')).match(/[a-z]+/g) ?? [], mine = parts(town.replace(/\s+cedex.*$/i, ''));
+    spots = (await get(`${COMMUNES}?${new URLSearchParams({ nom: mine.join(' '), fields: 'nom,centre', type: 'commune-actuelle,commune-associee-deleguee', limit: 20 })}`, 'json', { tries: 3 }))
+      .filter(c => c.centre && mine.length && mine.every((w, n) => parts(c.nom)[n] === w)).map(c => ({ town: c.nom, lat: c.centre.coordinates[1], lng: c.centre.coordinates[0] }));
+  } else {
+    const q = new URLSearchParams({ q: town, lat: cfg.lat, lon: cfg.lng, limit: 5 });
+    for (const l of ['city', 'district', 'locality']) q.append('layer', l);
+    spots = ((await get(`https://photon.komoot.io/api/?${q}`, 'json', { tries: 2, waitMs: 1000 })).features ?? []).map(f => ({ lat: f.geometry.coordinates[1], lng: f.geometry.coordinates[0] }));
+  }
+  const best = spots.map(p => ({ ...p, km: km(cfg, p) })).sort((a, b) => a.km - b.km)[0] ?? null;
+  located.set(key, best && best.km <= REACH.shelter[0] ? best : null);
+  return located.get(key);
+}
+const code = v => { let h = 7n; for (const c of v) h = (h * 31n + BigInt(c.codePointAt(0))) % 9007199254740881n; return String(h); };
+const calm = v => (v === v.toUpperCase() ? v.toLowerCase().replace(/(^|[\s'-])\p{L}/gu, m => m.toUpperCase()) : v);
+async function place(found, cfg) {
+  const out = [], todo = [...found];
+  // The French service is fast; Photon asks for one request at a time.
+  await Promise.all(Array.from({ length: cfg.country === 'FR' ? 6 : 1 }, async () => {
+    for (let c; (c = todo.shift());) {
+      const at = await locate(c.town, cfg).catch(e => { log(`where is ${c.town}: ${e.message}`); return null; });
+      if (at) out.push({ website: '', phone: '', email: '', ...c, id: `web${code(plain(c.name + c.town))}`, ...at, name: calm(c.name) });
+    }
+  }));
+  return out;
+}
+
+/** French shelters and associations, from the department pages of secondechance.org. */
+export async function parseSecondeChance(html, species) {
+  const found = []; let card = null, part = null;
+  const add = f => ({ element() { if (card) part = f; }, text(t) { if (card && part === f) { card[f] += t.text; if (t.lastInTextNode) part = null; } } });
+  await new HTMLRewriter()
+    .on('a.sc-action[href^="/refuge/"]', { element(e) { card = { path: e.getAttribute('href'), name: '', town: '', badges: '' }; found.push(card); } })
+    .on('a.sc-action h2', add('name')).on('a.sc-action p.org', { text(t) { if (card) card.town += t.text; } }).on('a.sc-action .sc-badge', { text(t) { if (card) card.badges += `${t.text} `; } })
+    .transform(new Response(html)).text();
+  const wanted = { cat: /chat/i, dog: /chien/i }[species], clean = v => text(v.replace(/&#0?39;|&rsquo;/g, "'").replace(/&amp;/g, '&'));
+  return found.filter(c => c.name && c.town && (!wanted || !c.badges.trim() || wanted.test(c.badges)))
+    .map(c => ({ kind: 'shelter', name: clean(c.name), town: clean(c.town).replace(/\s*\(\w+\)$/, ''), source: `https://www.secondechance.org${c.path}`, website: `https://www.secondechance.org${c.path}` }));
+}
+async function secondeChance(cfg, onStep) {
+  const found = [], list = cfg.departments ?? [];
+  for (const [i, dep] of list.entries()) {
+    onStep(i, list.length);
+    try {
+      if (i) await sleep(1000);
+      const d = await get(`https://geo.api.gouv.fr/departements/${dep}?fields=nom,region`, 'json', { tries: 2 });
+      found.push(...await parseSecondeChance(await get(`https://www.secondechance.org/refuge/${slug(d.region.nom)}/${slug(d.nom)}`, 'text', { tries: 2 }), cfg.species));
+    } catch (e) { log(`secondechance.org, department ${dep}: ${e.message}`); }
+  }
+  return place(found, cfg);
+}
+
+/** The biggest towns nearby: small villages are hardly ever named in web pages. */
+async function mainTowns(cfg) {
+  const { elements = [] } = await overpass(`node[place~"^(city|town)$"](around:25000,${cfg.lat},${cfg.lng});out;`);
+  return elements.map(e => ({ name: e.tags?.name, weight: (Number(e.tags?.population) || 3000) / (5 + km(cfg, { lat: e.lat, lng: e.lon })) }))
+    .filter(e => e.name).sort((a, b) => b.weight - a.weight).slice(0, 3).map(e => e.name);
+}
+
+const keyOf = cfg => ['v3', cfg.lat, cfg.lng, cfg.country, cfg.species].join();
+const keep = value => write('nearby', value);
+let job = null;
+
+// What takes longer goes on in the background, step by step, while the first contacts are already shown.
+async function lookFurther(cfg, saved) {
+  const step = (name, done, total) => { job = { key: saved.key, step: name, done, total }; };
+  const add = extra => { const all = merge(saved.contacts, extra); saved.contacts = ['hall', 'shelter', 'vet'].flatMap(kind => pick(all, kind)); keep(saved); };
+  if (!saved.directory && cfg.country === 'FR') {
+    step('directory');
+    add(await secondeChance(cfg, (n, t) => step('directory', n, t)));
+    saved.directory = true;
+    keep(saved);
+  }
+  try {
+    step('search');
+    const towns = await mainTowns(cfg).catch(() => []);
+    const vague = c => c.kind === 'hall' || c.phone || !ownWords(c.name).length;
+    const general = queries(cfg, towns, language()), missing = saved.contacts.filter(c => !vague(c)).slice(0, 20);
+    const pages = await search([...general, ...askAbout(missing, cfg, language())], (n, t) => step('search', n, t));
+    for (const c of missing) {
+      const d = detailsOf(c, ownWords(c.name), pages, cfg);
+      if (d.phone) Object.assign(c, { phone: d.phone, email: c.email || d.email, source: d.source });
+    }
+    const local = [cfg.place.split(',')[0], ...towns].map(plain);
+    saved.pages = pages.filter(p => p.kind === 'lost' && local.some(n => plain(p.title + p.content).includes(n))).slice(0, 6).map(({ url, title }) => ({ url, title: text(title) || url }));
+    saved.web = { at: Date.now(), ai: false };
+    keep(saved);
+    if (cfg.useAi) {
+      step('read');
+      add(await place(await readResults(pages.filter(p => p.kind !== 'about'), cfg, towns), cfg));
+      saved.web = { at: Date.now(), ai: true };
+    }
+  } catch (e) {
+    log(`web search: ${e.message}`);
+    saved.web = { at: saved.web?.at, error: e instanceof FreeLimit ? 'limit' : text(e.message), retryAt: Date.now() + (e instanceof FreeLimit ? e.retryAfterMs : 15 * 60_000) };
+  }
+  keep(saved);
+}
+
+/** { contacts, failed, step, web, pages }. Kept a month, because these addresses hardly change. */
+export async function nearby(cfg, again = false) {
+  const key = keyOf(cfg);
+  let saved = read('nearby', {}), failed = '';
+  if (saved.key !== key || Date.now() - saved.at > KEEP_MS) {
+    const around = kind => `(around:${REACH[kind][0] * 1000},${cfg.lat},${cfg.lng})`;
+    const french = cfg.country === 'FR';
+    const parts = await Promise.allSettled([
+      overpass(`(nwr[amenity=veterinary]${around('vet')};nwr[amenity=animal_shelter]${around('shelter')};${french ? '' : `nwr[amenity=townhall]${around('hall')};`});out center tags 2000;`).then(r => parseOverpass(r, cfg)),
+      french ? townHalls(cfg, around('hall')) : [],
+    ]);
+    const all = parts.flatMap(p => p.value ?? []);
+    const contacts = ['hall', 'shelter', 'vet'].flatMap(kind => pick(all, kind));
+    await nameTowns(contacts, french);
+    failed = parts.find(p => p.reason)?.reason.message ?? '';
+    saved = { key, at: Date.now(), contacts };
+    if (failed) { log(`people to contact: ${failed}`); return { contacts, failed }; }
+    keep(saved);
+  }
+  const webDue = (!saved.web?.at || saved.web.error || (cfg.useAi && !saved.web.ai)) && (again || !(saved.web?.retryAt > Date.now()));
+  if (!job && (webDue || (!saved.directory && cfg.country === 'FR'))) {
+    job = { key, step: 'directory' };
+    lookFurther(cfg, saved).catch(e => log(`people to contact: ${e.message}`)).finally(() => { job = null; });
+  }
+  return { contacts: saved.contacts, failed, job: job?.key === key ? job : null, web: saved.web ?? null, pages: saved.pages ?? [] };
 }
 
 /** What the user typed for the messages, and who has been contacted. Stays on this computer. */

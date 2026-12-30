@@ -62,7 +62,7 @@ The model used is listed in [models.json](models.json), which the app reads from
 
 Places are found with [Photon](https://photon.komoot.io), based on OpenStreetMap, and French departments with geo.api.gouv.fr. The map uses [Leaflet](https://leafletjs.com) and OpenStreetMap.
 
-The people to contact come from OpenStreetMap, through the Overpass API, and French town halls from the official [public service directory](https://api-lannuaire.service-public.gouv.fr). No AI is involved, because it could invent a phone number. If a vet or shelter near you has no phone number, you can [add it to OpenStreetMap](https://www.openstreetmap.org) for everyone.
+The people to contact come from OpenStreetMap, through the Overpass API; in France, also from the official [public service directory](https://api-lannuaire.service-public.gouv.fr) and [secondechance.org](https://www.secondechance.org). Missing phone numbers are then searched on the web with OpenCode's search tool, which sends the names of places and towns to search services such as Exa. A number is kept when two websites agree on it, or when it is the only one on a page about that place. If the AI is on, it reads the pages found to add places nobody listed, and anything not really written in those pages is thrown away. If a vet or shelter near you is missing, you can [add it to OpenStreetMap](https://www.openstreetmap.org) for everyone.
 
 ## Adding a website
 

@@ -29,7 +29,7 @@ export class FreeLimit extends Error {
 }
 
 /** Reads the event stream printed by `opencode run --format json`. */
-export function parseEvents(stdout) {
+export function parseAnswer(stdout) {
   let text = '';
   for (const line of stdout.split('\n')) {
     let e;
@@ -42,7 +42,11 @@ export function parseEvents(stdout) {
       throw new Error(e.error?.message ?? 'unknown AI error');
     }
   }
-  const answer = JSON.parse(text.match(/\{[\s\S]*\}/)?.[0] ?? 'null');
+  try { return JSON.parse(text.match(/\{[\s\S]*\}/)?.[0] ?? 'null'); } catch { return null; }
+}
+
+export function parseEvents(stdout) {
+  const answer = parseAnswer(stdout);
   const score = Number(answer?.score);
   if (answer?.score == null || !(score >= 0 && score <= 100)) throw new Error('unreadable AI answer');
   return { score: Math.round(score), reason: String(answer.reason ?? '').slice(0, 300) };
@@ -51,13 +55,13 @@ export function parseEvents(stdout) {
 // OpenCode gets its own folders, so the user's own setup and sessions are never
 // touched, and every tool is denied: it can only look at the photos and answer.
 // One set of folders per worker, because instances sharing one can fail to start.
-function prepareHome(worker) {
+export function prepareHome(worker, extra = {}) {
   const root = path.join(AI_HOME, String(worker));
   const dir = path.join(root, 'config', 'opencode');
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'opencode.json'), JSON.stringify({
     share: 'disabled', snapshots: false,
-    permissions: [{ action: '*', resource: '*', effect: 'deny' }],
+    permissions: [{ action: '*', resource: '*', effect: 'deny' }], ...extra,
   }));
   const env = { ...process.env };
   for (const k of Object.keys(env)) if (/^(OPENCODE_|BUN_BE_BUN$)/i.test(k)) delete env[k];
@@ -79,6 +83,20 @@ function run(args, cwd, env, timeoutMs) {
       else resolve(out.includes('{') ? out : `${out}${JSON.stringify({ type: 'error', error: { message: err.slice(-300) || 'no answer' } })}`);
     });
   });
+}
+
+/** Asks a question about a text and returns the JSON answer. Throws FreeLimit when the free quota is used up. */
+export async function ask(model, question, text, timeoutMs = 180_000) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'opa-'));
+  try {
+    // In a file, because Windows limits the length of a command.
+    fs.writeFileSync(path.join(dir, 'results.txt'), text);
+    const answer = parseAnswer(await run(['run', '--standalone', '--format', 'json', '-m', model, '-f', 'results.txt', question], dir, prepareHome('web'), timeoutMs));
+    if (!answer) throw new Error('unreadable AI answer');
+    return answer;
+  } finally {
+    try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 5 }); } catch { /* temp folder */ }
+  }
 }
 
 const LANGUAGES = { fr: 'French', en: 'English' };

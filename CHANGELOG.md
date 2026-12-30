@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0
+
+- Who to contact now searches the web too, for every place: many more phone numbers and emails, with a link to the page they come from. This needs no AI.
+- If the AI is on, it then reads the pages found to add places nobody listed. Only details really written in a page are kept.
+- France: shelters and associations from secondechance.org.
+- Useful local pages, such as what your town does with lost and found animals.
+
 ## 0.3.1
 
 - Who to contact: buildings wrongly marked as animal shelters on the map, such as sheds and stables, are left out.

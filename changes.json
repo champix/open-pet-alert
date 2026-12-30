@@ -1,4 +1,7 @@
 [
+  { "version": "0.4.0",
+    "en": ["Who to contact now searches the web too, for every place: many more phone numbers and emails, with a link to the page they come from. This needs no AI.", "If the AI is on, it then reads the pages found to add places nobody listed. Only details really written in a page are kept.", "France: shelters and associations from secondechance.org.", "Useful local pages, such as what your town does with lost and found animals."],
+    "fr": ["Qui contacter cherche maintenant aussi sur le web, pour chaque lieu : bien plus de téléphones et d'e-mails, avec un lien vers la page d'où ils viennent. Sans IA.", "Si l'IA est activée, elle lit ensuite les pages trouvées pour ajouter des lieux absents des listes. Seules les informations vraiment écrites dans une page sont gardées.", "France : les refuges et associations de secondechance.org.", "Des pages locales utiles, par exemple ce que fait ta ville des animaux perdus et trouvés."] },
   { "version": "0.3.1",
     "en": ["Who to contact: buildings wrongly marked as animal shelters on the map, such as sheds and stables, are left out.", "Each entry links to its source, and unnamed ones say so."],
     "fr": ["Qui contacter : les bâtiments indiqués à tort comme refuges sur la carte, par exemple des hangars ou des écuries, sont écartés.", "Chaque fiche renvoie vers sa source, et celles sans nom le précisent."] },

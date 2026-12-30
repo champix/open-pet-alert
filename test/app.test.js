@@ -172,6 +172,26 @@ test('people to contact: only usable details, nearest first, no doubles', async 
   expect(N.saveLetter({ id: 'way6', done: false }).done).toEqual([]);
 });
 
+test('web search: only what is really written, without AI or with it', async () => {
+  const W = await import('../src/web.js'), N = await import('../src/nearby.js'), FR = { country: 'FR', place: 'Isigny, Manche, France', lat: 48.6, lng: -1.1 };
+  for (const [v, c, want] of [['+332.33.58.32.34', 'FR', '02 33 58 32 34'], ['+33(0)2 33 89 29 40', 'FR', '02 33 89 29 40'], ['48.6815601', 'FR', ''], ['804091403', 'FR', ''], ['0892 68 24 46', 'FR', ''],
+    ['914 29 35 02', 'ES', '914 29 35 02'], ['(514) 735-2711', 'CA', '(514) 735-2711'], ['2024-12-17', 'DE', '']]) expect(W.realPhone(v, c)).toBe(want);
+  const page = (url, title, content) => ({ url, title, content }), about = { name: 'Refuge Passerelles', town: 'Le Petit-Celland' };
+  const a = page('https://a.fr/x', 'Refuge Passerelles', 'Le Petit-Celland 02 33 58 32 34, mairie 02 33 89 29 40'), b = page('https://b.fr/y', 'Refuge Passerelles', 'Celland, le petit : 0233583234 p@x.fr'), other = page('https://c.fr', 'Refuge Balou', 'Le Petit-Celland 02 11 11 11 11');
+  expect(W.detailsOf(about, ['passerelles'], [a, b, other], FR)).toMatchObject({ phone: '02 33 58 32 34', email: 'p@x.fr' });
+  expect(W.detailsOf(about, ['passerelles'], [a, other], FR).phone).toBe(''); // two numbers, no way to tell
+  const says = p => W.verify({ places: [{ kind: 'pound', name: 'Refuge Passerelles', town: 'Le Petit-Celland', phone: '', email: '', sources: [1], ...p }] }, [a], FR);
+  expect(says({ phone: '+33 2 33 58 32 34' })).toMatchObject([{ kind: 'shelter', phone: '02 33 58 32 34', source: 'https://a.fr/x' }]);
+  expect(says({ phone: '02 99 99 99 99', email: 'made@up.fr' })).toMatchObject([{ phone: '', email: '' }]);
+  for (const bad of [{ name: 'Refuge Inventé' }, { town: 'Paris' }, { sources: [7] }, { kind: 'shop' }]) expect(says(bad)).toEqual([]);
+  expect(W.queries(FR, ['Avranches'], 'en').map(q => q.q)).toContain('animal perdu trouvé fourrière Avranches Manche France');
+  const known = [{ id: 'node1', kind: 'vet', name: 'Vétérinaires du Mascaret', town: 'Ducey', lat: 48.6, lng: -1.1, phone: '' }, { id: 'node2', kind: 'vet', name: '', town: 'Ducey', lat: 48.6, lng: -1.1, phone: '' }];
+  const merged = N.merge(known, [{ kind: 'vet', name: 'Clinique vétérinaire du Mascaret', town: 'Ducey', lat: 48.61, lng: -1.1, phone: '02 33 48 35 40', source: 'https://a.fr' }]);
+  expect(merged).toMatchObject([{ id: 'node1', phone: '02 33 48 35 40' }]); expect(merged.length).toBe(1);
+  const card = (kind, name) => `<a class="sc-card sc-action" href="/refuge/normandie/x-1"><h2 class="h6">${name}</h2><p class="org small"><i></i> AVRANCHES (50)</p><span class="sc-badge">${kind}</span></a>`;
+  expect(await N.parseSecondeChance(card('Chat', 'L&#039;Arche') + card('Chien', 'B'), 'cat')).toMatchObject([{ name: "L'Arche", town: 'AVRANCHES' }]);
+});
+
 test('map settings and files', async () => {
   const { validMap, map } = await import('../src/map.js');
   expect(validMap(map)).toBe(true);

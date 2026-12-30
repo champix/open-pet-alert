@@ -13,12 +13,12 @@ export function publicUrl(value, base) {
 }
 
 /** Polite download: waits and tries again when a website says it is busy. */
-export async function get(url, type = 'text', { lang = 'en', tries = 4, waitMs = 5000 } = {}) {
+export async function get(url, type = 'text', { lang = 'en', tries = 4, waitMs = 5000, timeoutMs = 40_000 } = {}) {
   for (let n = 1, hops = 0; ;) {
     if (!publicUrl(url)) throw new Error('address refused');
     const res = await fetch(url, {
       headers: { 'User-Agent': UA, 'Accept-Language': lang },
-      redirect: 'manual', signal: AbortSignal.timeout(40_000),
+      redirect: 'manual', signal: AbortSignal.timeout(timeoutMs),
     });
     const next = res.status >= 300 && res.status < 400 && res.headers.get('location');
     if (next) {

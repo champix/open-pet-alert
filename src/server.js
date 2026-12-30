@@ -90,7 +90,7 @@ async function api(req, url) {
   }
   if (route === 'GET /api/nearby') {
     const cfg = read('config', null);
-    return cfg ? json({ ...await nearby(cfg), letter: letter() }) : json({ error: 'not configured' }, 400);
+    return cfg ? json({ ...await nearby(cfg, url.searchParams.has('again')), letter: letter() }) : json({ error: 'not configured' }, 400);
   }
   if (route === 'POST /api/letter') return json(saveLetter(await req.json()));
   if (route === 'POST /api/hours') {
