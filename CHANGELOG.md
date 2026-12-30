@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.8
+
+- An icon in the browser tab, the Start menu or applications menu, and notifications (a placeholder, until the project has its own).
+- Windows: notifications come from Open Pet Alert, not from Windows PowerShell.
+
 ## 0.2.7
 
 - petalert.fr is much quicker: after the first read, one page replaces one per department.

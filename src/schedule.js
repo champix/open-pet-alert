@@ -2,8 +2,8 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { APP, DATA, ROOT } from './paths.js';
-import { powershell } from './notify.js';
+import { APP, DATA, ICONS, ROOT } from './paths.js';
+import { powershell, WINDOWS_KEY } from './notify.js';
 import { t } from './text.js';
 import { VERSION } from './update.js';
 
@@ -39,7 +39,7 @@ const crontab = () => run('crontab', ['-l']);
 
 function linux(lang) {
   write(launcher, `#!/bin/sh\nBUN_BE_BUN=1 BUN_RUNTIME_TRANSPILER_CACHE_PATH=0 exec ${sh(process.execPath)} ${sh(MAIN)} "$@"\n`, 0o755);
-  write(desktop, `[Desktop Entry]\nType=Application\nName=${t(lang, 'shortcut')}\nExec="${launcher}" ui\nIcon=edit-find\nTerminal=false\nCategories=Utility;\n`);
+  write(desktop, `[Desktop Entry]\nType=Application\nName=${t(lang, 'shortcut')}\nExec="${launcher}" ui\nIcon=${path.join(ICONS, 'icon.png')}\nTerminal=false\nCategories=Utility;\n`);
   if (systemd()) {
     write(path.join(units, `${NAME}.service`), `[Unit]\nDescription=Open Pet Alert check\n\n[Service]\nType=oneshot\nExecStart="${launcher}" check\nTimeoutStartSec=45min\n`);
     write(path.join(units, `${NAME}.timer`), '[Unit]\nDescription=Open Pet Alert, every 15 minutes\n\n[Timer]\nOnCalendar=*:0/15\nRandomizedDelaySec=10min\nPersistent=true\n\n[Install]\nWantedBy=timers.target\n');
@@ -59,17 +59,21 @@ function mac() {
   // A small app of our own: it shows up in Spotlight and opens no Terminal window.
   fs.rmSync(oldMacApp, { force: true });
   write(path.join(macApp, 'Contents', 'MacOS', NAME), `#!/bin/sh\nnohup ${sh(launcher)} ui >/dev/null 2>&1 </dev/null &\n`, 0o755);
+  fs.mkdirSync(path.join(macApp, 'Contents', 'Resources'), { recursive: true });
+  fs.copyFileSync(path.join(ICONS, 'icon.icns'), path.join(macApp, 'Contents', 'Resources', 'icon.icns'));
   write(path.join(macApp, 'Contents', 'Info.plist'), `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
 <key>CFBundleName</key><string>Open Pet Alert</string>
 <key>CFBundleIdentifier</key><string>org.openpetalert.app</string>
 <key>CFBundleExecutable</key><string>${NAME}</string>
+<key>CFBundleIconFile</key><string>icon</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>${VERSION}</string>
 <key>LSUIElement</key><true/>
 </dict></plist>
 `);
+  fs.utimesSync(macApp, new Date(), new Date()); // tells Finder to look at the icon again
   write(agent, `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
@@ -98,7 +102,10 @@ function windows(lang) {
     [void](Register-ScheduledTask -TaskName '${NAME}' -Action $a -Trigger $g -Settings $s -Principal $u -Force)
     $l=(New-Object -ComObject WScript.Shell).CreateShortcut([IO.Path]::Combine([Environment]::GetFolderPath('Programs'),'Open Pet Alert.lnk'))
     $l.TargetPath="$env:SystemRoot\\System32\\conhost.exe"; $l.Arguments=${ps(hidden('ui'))}; $l.WindowStyle=7
-    $l.Description=${ps(t(lang, 'shortcut'))}; $l.Save()`));
+    $l.Description=${ps(t(lang, 'shortcut'))}; $l.IconLocation=${ps(`${path.join(ICONS, 'icon.ico')},0`)}; $l.Save()
+    [void](New-Item '${WINDOWS_KEY}' -Force)
+    Set-ItemProperty '${WINDOWS_KEY}' DisplayName 'Open Pet Alert'
+    Set-ItemProperty '${WINDOWS_KEY}' IconUri ${ps(path.join(ICONS, 'icon.png'))}`));
   return 'task scheduler';
 }
 
@@ -109,7 +116,8 @@ export function uninstall({ keepData = false } = {}) {
   if (process.platform === 'win32') {
     run(...powershell(`
       Unregister-ScheduledTask -TaskName '${NAME}' -Confirm:$false -ErrorAction SilentlyContinue
-      Remove-Item ([IO.Path]::Combine([Environment]::GetFolderPath('Programs'),'Open Pet Alert.lnk')) -ErrorAction SilentlyContinue`));
+      Remove-Item ([IO.Path]::Combine([Environment]::GetFolderPath('Programs'),'Open Pet Alert.lnk')) -ErrorAction SilentlyContinue
+      Remove-Item '${WINDOWS_KEY}' -Recurse -ErrorAction SilentlyContinue`));
   } else if (process.platform === 'darwin') {
     run('launchctl', ['bootout', `gui/${process.getuid()}`, agent]);
     for (const f of [agent, macApp, oldMacApp]) fs.rmSync(f, { recursive: true, force: true });

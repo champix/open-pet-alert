@@ -1,8 +1,14 @@
 import { spawnSync } from 'node:child_process';
+import path from 'node:path';
+import { ICONS } from './paths.js';
 import { log } from './store.js';
 
 const xml = s => String(s).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '')
   .replace(/[<>&"']/g, c => `&#${c.charCodeAt(0)};`);
+
+// Set up by schedule.js, so that Windows shows our own name and icon.
+export const WINDOWS_ID = 'OpenPetAlert';
+export const WINDOWS_KEY = `HKCU:\\Software\\Classes\\AppUserModelId\\${WINDOWS_ID}`;
 
 export const powershell = script => ['powershell.exe', ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass',
   '-EncodedCommand', Buffer.from(`$ProgressPreference='SilentlyContinue'; ${script}`, 'utf16le').toString('base64')]];
@@ -20,12 +26,13 @@ function command(title, body, url) {
       $x=New-Object Windows.Data.Xml.Dom.XmlDocument
       $x.LoadXml([Text.Encoding]::UTF8.GetString([Convert]::FromBase64String('${b64}')))
       $id='{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\WindowsPowerShell\\v1.0\\powershell.exe'
+      if (Test-Path '${WINDOWS_KEY}') { $id='${WINDOWS_ID}' }
       [Windows.UI.Notifications.ToastNotificationManager]::CreateToastNotifier($id).Show([Windows.UI.Notifications.ToastNotification]::new($x))`);
   }
   if (process.platform === 'darwin') {
     return ['osascript', ['-e', 'on run a', '-e', 'display notification (item 2 of a) with title (item 1 of a)', '-e', 'end run', title, body]];
   }
-  return ['notify-send', ['-a', 'Open Pet Alert', '-u', 'critical', '--', title,
+  return ['notify-send', ['-a', 'Open Pet Alert', '-i', path.join(ICONS, 'icon.png'), '-u', 'critical', '--', title,
     `${xml(body)}${url ? `\n<a href="${xml(url)}">${xml(url)}</a>` : ''}`]];
 }
 

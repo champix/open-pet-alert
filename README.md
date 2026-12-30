@@ -93,6 +93,8 @@ Plain JavaScript, no dependencies. Run the tests with `bun test`, or `BUN_BE_BUN
 
 Some of the code in this project is AI-generated.
 
+The icon is a placeholder: it is the [OSI logo®](https://opensource.org), a trademark of the Open Source Initiative, used until this project has its own. OSI does not run or endorse this project.
+
 ## Support
 
 Open Pet Alert is free and stays free. If it helped you, or you just like the idea, you can [buy me a coffee](https://ko-fi.com/champix). ☕

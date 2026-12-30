@@ -239,6 +239,8 @@ test('the page refuses strangers', async () => {
   expect(await get('/api/status')).toBe(403);
   expect(await get('/', { Cookie: cookie })).toBe(200);
   expect(await get('/api/status', { Cookie: cookie, Host: 'evil.example' })).toBe(403);
+  expect(await get('/icon.png')).toBe(403);
+  expect(await get('/icon.png', { Cookie: cookie })).toBe(200);
   const post = origin => fetch(`${base}/api/dismiss`, { method: 'POST', body: '{"id":"a","dismissed":true}', headers: { Cookie: cookie, ...(origin && { Origin: origin }) } }).then(r => r.status);
   expect(await post('https://evil.example')).toBe(403);
   expect(await post()).toBe(403);

@@ -15,6 +15,7 @@ function defaultRoot() {
 export const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Once installed, the code sits in <root>/app, so a custom location is remembered.
 export const ROOT = process.env.OPA_HOME || (path.basename(APP) === 'app' ? path.dirname(APP) : defaultRoot());
+export const ICONS = path.join(APP, 'icons');
 export const DATA = path.join(ROOT, 'data');
 export const PET_PHOTOS = path.join(DATA, 'pet');
 export const FOUND_PHOTOS = path.join(DATA, 'found');

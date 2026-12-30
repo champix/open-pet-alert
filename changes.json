@@ -1,4 +1,7 @@
 [
+  { "version": "0.2.8",
+    "en": ["An icon in the browser tab, the Start menu or applications menu, and notifications (a placeholder, until the project has its own).", "Windows: notifications come from Open Pet Alert, not from Windows PowerShell."],
+    "fr": ["Une icône dans l'onglet du navigateur, le menu Démarrer ou des applications, et les notifications (provisoire, en attendant celle du projet).", "Windows : les notifications viennent d'Open Pet Alert, et non plus de Windows PowerShell."] },
   { "version": "0.2.7",
     "en": ["petalert.fr is much quicker: after the first read, one page replaces one per department.", "Live progress for each website: pages read, countdown to the next one, time left.", "A check no longer starts again from the beginning when you change the language or another unrelated setting.", "The AI skips the listings you dismissed.", "An activity log, under the list of websites."],
     "fr": ["petalert.fr est bien plus rapide : après la première lecture, une seule page suffit au lieu d'une par département.", "Progression en direct pour chaque site : pages lues, compte à rebours, temps restant.", "Une vérification ne repart plus de zéro quand tu changes la langue ou un réglage sans rapport.", "L'IA ignore les annonces que tu as écartées.", "Un journal d'activité, sous la liste des sites."] },

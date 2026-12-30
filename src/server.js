@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { randomBytes, timingSafeEqual } from 'node:crypto';
 import { spawn } from 'node:child_process';
-import { APP, FOUND_PHOTOS, PET_PHOTOS } from './paths.js';
+import { APP, FOUND_PHOTOS, ICONS, PET_PHOTOS } from './paths.js';
 import { addPhoto, COMPARED, MAX_PHOTOS, petPhotos, preferPhoto, removePhoto } from './photos.js';
 import { checkRunning, log, read, tail, write } from './store.js';
 import { departmentsAround, searchPlaces } from './places.js';
@@ -163,6 +163,7 @@ export async function serve() {
       if (settings.browserLang !== browserLang) write('settings', { ...settings, browserLang });
       return new Response(page.replace('<html lang="en">', `<html lang="${language()}">`), { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
     }
+    if (url.pathname === '/icon.png') return new Response(Bun.file(path.join(ICONS, 'icon.png')), { headers: { 'Content-Type': 'image/png' } });
     if (url.pathname.startsWith('/photo/')) return photo(url);
     return api(req, url);
   };
