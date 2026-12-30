@@ -93,6 +93,10 @@ Plain JavaScript, no dependencies. Run the tests with `bun test`, or `BUN_BE_BUN
 
 Some of the code in this project is AI-generated.
 
+## Support
+
+Open Pet Alert is free and stays free. If it helped you, or you just like the idea, you can [buy me a coffee](https://ko-fi.com/champix). ☕
+
 ## License
 
 [MIT](LICENSE)
