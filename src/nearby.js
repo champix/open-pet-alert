@@ -18,14 +18,23 @@ export const website = v => {
   try { const u = new URL(/^https?:/i.test(v) ? v : `https://${text(v)}`); return v && u.hostname.includes('.') && !u.username ? u.href : ''; } catch { return ''; }
 };
 
+/** On the map, "animal shelter" is also used for sheds, stables and wildlife centres. */
+function realShelter(tags, reachable) {
+  const animals = tags.animal_shelter ?? '';
+  if (animals && !/cat|dog|yes|chat|chien/i.test(animals)) return false;
+  const known = reachable || tags.operator || tags['addr:street'] || animals;
+  return !!(known || (tags.name && !tags.building));
+}
+
 export function parseOverpass({ elements = [] }, cfg) {
   const kinds = { veterinary: 'vet', animal_shelter: 'shelter', townhall: 'hall' };
   return elements.flatMap(({ type, id, lat, lon, center, tags = {} }) => {
     const at = { lat: lat ?? center?.lat, lng: lon ?? center?.lon }, kind = kinds[tags.amenity];
     if (!kind || !Number.isFinite(at.lat) || !Number.isFinite(at.lng)) return [];
     const tag = key => tags[`contact:${key}`] ?? tags[key];
-    return [{ id: `${type}${id}`, kind, name: text(tags.name), town: text(tags['addr:city']), ...at, km: km(cfg, at),
-      phone: phone(tag('phone') ?? tag('mobile')), email: email(tag('email')), website: website(tag('website') ?? '') }];
+    const reach = { phone: phone(tag('phone') ?? tag('mobile')), email: email(tag('email')), website: website(tag('website') ?? '') };
+    if (kind === 'shelter' && !realShelter(tags, reach.phone || reach.email || reach.website)) return [];
+    return [{ id: `${type}${id}`, kind, name: text(tags.name ?? tags.operator), town: text(tags['addr:city']), ...at, km: km(cfg, at), ...reach, source: `https://www.openstreetmap.org/${type}/${id}` }];
   });
 }
 
@@ -93,7 +102,7 @@ async function nameTowns(contacts, french) {
 
 /** { contacts, failed }, kept a month because these addresses hardly change. */
 export async function nearby(cfg) {
-  const key = [cfg.lat, cfg.lng, cfg.country].join(), kept = read('nearby', {});
+  const key = ['v2', cfg.lat, cfg.lng, cfg.country].join() /* v2: doubtful shelters left out */, kept = read('nearby', {});
   if (kept.key === key && Date.now() - kept.at < KEEP_MS) return { contacts: kept.contacts, failed: '' };
   const around = kind => `(around:${REACH[kind][0] * 1000},${cfg.lat},${cfg.lng})`;
   const french = cfg.country === 'FR';

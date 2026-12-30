@@ -160,6 +160,10 @@ test('people to contact: only usable details, nearest first, no doubles', async 
     { type: 'way', id: 6, center: { lat: 48.65, lon: -1.1 }, tags: { amenity: 'animal_shelter', name: 'SPA', email: 'x@y.fr?bcc=z@z.fr', phone: 'call me' } }] }, at);
   expect(N.pick(all, 'vet').map(c => [c.name, c.phone, c.email, c.website])).toEqual([['Near', '02 33 11 11 11', '', ''], ['Far', '+33 2 33 00 00 00', 'a@b.fr', '']]);
   expect(N.pick(all, 'shelter')).toMatchObject([{ id: 'way6', name: 'SPA', phone: '', email: '' }]);
+  const shelter = (tags, type = 'way') => N.parseOverpass({ elements: [{ ...e(9, 48.6, { amenity: 'animal_shelter', ...tags }), type }] }, at).map(c => c.name);
+  for (const shed of [{ building: 'yes' }, { building: 'stable', animal_shelter: 'horse' }, { building: 'yes', name: 'Cuisine des animaux' }, {}]) expect(shelter(shed)).toEqual([]);
+  expect(shelter({ operator: 'Centre Animalier SACPA', email: 'betton@sacpa.fr' })).toEqual(['Centre Animalier SACPA']);
+  expect(shelter({ name: 'SPA', building: 'yes', 'addr:street': 'Rue A' })).toEqual(['SPA']);
   const [hall] = N.parseDirectory({ results: [{ nom: 'Mairie - Ducey', code_insee_commune: '50168', adresse_courriel: 'accueil@ducey.fr', telephone: '[{"valeur":"02 33 48 50 52"}]', site_internet: null,
     adresse: '[{"nom_commune":"Ducey","latitude":"48.62","longitude":"-1.29"}]' }, { nom: 'No address', adresse: 'broken' }] }, at);
   expect(hall).toMatchObject({ id: 'mairie50168', phone: '02 33 48 50 52', email: 'accueil@ducey.fr', town: 'Ducey' });

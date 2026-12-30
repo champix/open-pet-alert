@@ -1,4 +1,7 @@
 [
+  { "version": "0.3.1",
+    "en": ["Who to contact: buildings wrongly marked as animal shelters on the map, such as sheds and stables, are left out.", "Each entry links to its source, and unnamed ones say so."],
+    "fr": ["Qui contacter : les bâtiments indiqués à tort comme refuges sur la carte, par exemple des hangars ou des écuries, sont écartés.", "Chaque fiche renvoie vers sa source, et celles sans nom le précisent."] },
   { "version": "0.3.0",
     "en": ["Who to contact: town halls, shelters and vets near the place of the loss, with phone numbers when known, and a box to tick once contacted.", "Ready-to-send messages for each of them, which you can change, with your photos at hand.", "Where to report the microchip or tattoo: I-CAD in France, and the registers of Belgium, Switzerland and the UK.", "A map to set the exact spot and see the area searched."],
     "fr": ["Qui contacter : mairies, refuges et vétérinaires près du lieu de la disparition, avec leur téléphone quand il est connu, et une case à cocher une fois contactés.", "Des messages prêts à envoyer pour chacun, que tu peux modifier, avec tes photos sous la main.", "Où déclarer la puce ou le tatouage : I-CAD en France, et les fichiers de Belgique, de Suisse et du Royaume-Uni.", "Une carte pour indiquer l'endroit exact et voir la zone de recherche."] },

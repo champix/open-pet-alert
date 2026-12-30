@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1
+
+- Who to contact: buildings wrongly marked as animal shelters on the map, such as sheds and stables, are left out.
+- Each entry links to its source, and unnamed ones say so.
+
 ## 0.3.0
 
 - Who to contact: town halls, shelters and vets near the place of the loss, with phone numbers when known, and a box to tick once contacted.
