@@ -2,7 +2,7 @@
 
 Free, open source help for finding a lost pet. No account, no ads, nothing to pay.
 
-> **Status: early version.** Tested on Linux and Windows 11. The macOS version has not been tested yet: please [report](https://github.com/champix/open-pet-alert/issues) how it goes.
+> **Status: early version.** Tested on Linux, Windows 11 and macOS 12 (Intel). It has not been tried on Apple Silicon yet: please [report](https://github.com/champix/open-pet-alert/issues) how it goes.
 
 ## Install
 
