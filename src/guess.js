@@ -109,7 +109,7 @@ function hidden(cols, words) {
   for (const [key, values] of cols) {
     const texts = values.filter(Boolean), length = texts.reduce((n, v) => n + v.length, 0) / Math.max(1, texts.length);
     if (key.includes('@') || texts.length < values.length * 0.6 || length > 900) continue;
-    for (const [list, bonus, most] of [[LABELS.map(l => `${l}:`), 0.7, 900], [LABELS.filter(l => l.includes(' ')), 0.5, 200], ...JOINTS.map(j => [[j], 0.1, 140])]) {
+    for (const [list, bonus, most] of [[LABELS.map(l => `${l}:`), 0.7, 900], [LABELS.filter(l => l.includes(' ')), 0.5, 200], [['local ', 'location ', 'fundort ', 'lugar ', 'lieu '], 0.4, 120], ...JOINTS.map(j => [[j], 0.1, 140])]) {
       if (length > most) continue;
       const after = list.filter(w => share(texts, v => v.toLowerCase().includes(w.toLowerCase())) > 0.5).sort((a, b) => b.length - a.length).slice(0, 1);
       if (!after.length) continue;
@@ -122,7 +122,7 @@ function hidden(cols, words) {
 
 /** Texts that may be the town, the likely ones first: their class says so, or they are short and change from one animal to the next. */
 export function placesOf(cols, words, title) {
-  const seen = new Set();
+  const seen = new Set([(title?.values ?? []).map(town).join('|')]);
   return [...[...cols].filter(([k]) => k && !k.includes('@')).map(([key, all]) => {
     const values = all.map(town), full = share(values, v => v), texts = values.filter(Boolean), length = texts.reduce((n, v) => n + v.length, 0) / Math.max(1, texts.length);
     if (full < 0.6 || length > 90 || length < 3 || share(texts, v => /\p{Lu}/u.test(v)) < 0.7) return { score: 0 };
@@ -212,6 +212,8 @@ export function sorting(cols, about, words, species, title) {
   const good = c => (!needAnimal || animals.some(a => a.key === c && a.full >= an.full - 0.05)) && (!needState || states.some(s => s.key === c && s.full >= st.full - 0.05));
   const one = [title?.key, ...animals.map(a => a.key), ...states.map(s => s.key)].filter(k => k !== undefined && k !== '').find(good);
   if (one !== undefined) return one === title?.key ? out : { ...out, kind: field(one) };
+  // The whole block has to be read: no good if it says both lost and found.
+  if (needState && share(whole(''), v => { const t = plain(v); return hasWord(t, words.found) && hasWord(t, words.lost); }) > 0.2 && st.key === '') return { no: 'lost and found cannot be told apart' };
   const a = field(an?.key ?? ''), s = field(st?.key ?? '');
   if (needAnimal && needState && a.select && s.select && a.attr === s.attr) return { ...out, kind: { select: `${a.select},${s.select}`, ...(a.attr ? { attr: a.attr } : {}), join: true } };
   return { ...out, kind: {} };
@@ -247,7 +249,9 @@ function twinOf(url, species) {
   return null;
 }
 
-const GO = /(report|submit|post|publish|publier|declar|signal|melden|aufgeben|publicar|tips?|advice|conseil|guide|how|que-?faire|what-to|happy|reunit|blog|news|article|adopt|vermittl|login|register|sign)/i;
+/** Advice, forms and articles: not an animal. */
+export const ADVICE = /(?<![a-z])(advice|conseils?|guides?|ratgeber|consigli|consejos|que[- ]?faire|que-hacer|what[- ]to|was-tun|cosa-fare|how[- ]to|blog|news|articles?|application|faq)(?![a-z])/i;
+const GO = /(report|submit|post|publish|publier|declar|signal|melden|aufgeben|publicar|tips?|advice|conseil|guide|ratgeber|consigli|consejo|how-|que[- ]?faire|que-hacer|what[- ]to|was-tun|cosa-fare|happy|reunit|blog|news|article|adopt|vermittl|login|register|sign)/i;
 // Addresses often hold the short name of a state: /missing/found/fl/
 const STATES = Object.fromEntries('alabama:al alaska:ak arizona:az arkansas:ar california:ca colorado:co connecticut:ct delaware:de florida:fl georgia:ga hawaii:hi idaho:id illinois:il indiana:in iowa:ia kansas:ks kentucky:ky louisiana:la maine:me maryland:md massachusetts:ma michigan:mi minnesota:mn mississippi:ms missouri:mo montana:mt nebraska:ne nevada:nv new hampshire:nh new jersey:nj new mexico:nm new york:ny north carolina:nc north dakota:nd ohio:oh oklahoma:ok oregon:or pennsylvania:pa rhode island:ri south carolina:sc south dakota:sd tennessee:tn texas:tx utah:ut vermont:vt virginia:va washington:wa west virginia:wv wisconsin:wi wyoming:wy alberta:ab british columbia:bc manitoba:mb ontario:on quebec:qc nova scotia:ns new brunswick:nb saskatchewan:sk new south wales:nsw victoria:vic queensland:qld south australia:sa western australia:wa tasmania:tas'.split(/ (?=[a-z ]+:)/).map(p => p.split(':')));
 /** How likely an address is to be the list: found animals, of the right kind, near the right place. */

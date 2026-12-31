@@ -5,7 +5,7 @@ import { render } from './browser.js';
 import { get, JSON_ONLY, publicUrl } from './net.js';
 import { allowed, guard } from './robots.js';
 import { bare, decode, hasWord, parse, recipes, validRecipe } from './recipes.js';
-import { fromData, paging, promise, proposals, roads, state } from './guess.js';
+import { ADVICE, fromData, paging, promise, proposals, roads, state } from './guess.js';
 import { lexicon } from './lexicon.js';
 import { arePlaces, farFrom, townIn, towns } from './places.js';
 import { search, SPOKEN } from './web.js';
@@ -14,7 +14,7 @@ import { log, read, write } from './store.js';
 
 export { allowed };
 const DAY = 86_400_000, KEEP_MS = 30 * DAY;
-const MAX_SITES = 10, ENOUGH = 4, MAX_CALLS = 16, TRIES = 4, ANSWER_MS = 120_000;
+const MAX_SITES = 18, ENOUGH = 4, PLENTY = 8, TOGETHER = 3, MAX_CALLS = 16, TRIES = 4, ANSWER_MS = 120_000;
 // Behind a login, or not lists of found pets.
 const NOT_THESE = /(^|\.)(facebook|instagram|nextdoor|reddit|youtube|tiktok|twitter|x|linkedin|pinterest|wikipedia|amazon|google|yelp|apple)\.[a-z.]+$/;
 
@@ -27,8 +27,10 @@ const WORDS = {
   nl: { cat: 'gevonden katten', dog: 'gevonden honden', other: 'gevonden dieren', lost: 'vermiste en gevonden dieren', shelter: 'dierenasiel gevonden dieren lijst' },
   pt: { cat: 'gatos encontrados', dog: 'cães encontrados', other: 'animais encontrados', lost: 'anúncios animais perdidos e encontrados', shelter: 'canil municipal animais encontrados lista' },
 };
+/** The language of the websites there. Belgium, Switzerland and Quebec: French if that is the user's language. */
+const spokenIn = (cfg, lang) => (lang === 'fr' && ['BE', 'CH', 'CA'].includes(cfg.country) ? 'fr' : SPOKEN[cfg.country] ?? 'en');
 export function siteQueries(cfg, lang) {
-  const spoken = lang === 'fr' && ['BE', 'CH', 'CA'].includes(cfg.country) ? 'fr' : SPOKEN[cfg.country] ?? 'en', w = WORDS[spoken];
+  const spoken = spokenIn(cfg, lang), w = WORDS[spoken];
   const parts = cfg.place.split(',').map(p => p.replace(/\s*\(.*\)/, '').trim()), here = parts.slice(0, 3).join(' '), region = parts.slice(1).join(' ') || here;
   // The big national websites matter as much as the local ones.
   const land = parts.length > 1 ? parts.at(-1) : new Intl.DisplayNames(spoken, { type: 'region' }).of(cfg.country);
@@ -140,11 +142,13 @@ const looksLikePhoto = b => (b[0] === 0xff && b[1] === 0xd8) || (b[0] === 0x89 &
 
 const ADOPTION = /(?<!\p{L})(adop|ado[ct]|adoz|vermittel|vermittl|rehom|herplaats)/u;
 const OWNER = /(?<!\p{L})(owner|proprietaire|maitre|duen|dono|besitzer|halter|padron|proprietari|eigenaar|baasje)/u;
+// "Lost, found and adoption in Granada": the name of a group, not this animal.
+const LOST = /(?<!\p{L})(lost|missing|perdu|perdid|vermisst|smarrit|vermist)/u;
 /** Which of these pages offer an animal for adoption. What several pages say (menus, similar ads, legal notes) is not about the animal. */
 export function adoptionAds(pages) {
   const texts = pages.map(html => new Set(decode(html.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<(script|style|head|nav|header|footer|noscript)\b[\s\S]*?<\/\1\s*>/gi, ' ').replace(/<[^>]+>/g, '\n'))
     .split('\n').map(l => bare(l).replace(/\d+/g, '0').replace(/\s+/g, ' ').trim()).filter(Boolean)));
-  return texts.map(own => [...own].some(l => ADOPTION.test(l) && !OWNER.test(l) && texts.filter(t => t.has(l)).length === 1));
+  return texts.map(own => [...own].some(l => ADOPTION.test(l) && !OWNER.test(l) && !LOST.test(l) && texts.filter(t => t.has(l)).length === 1));
 }
 
 /** The AI proposes: only known keys are kept, and the website is the one we asked about. */
@@ -303,7 +307,7 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
   const here = cfg.place?.split(',').map(p => bare(p).trim()).slice(0, -1).filter(p => p.length > 2) ?? [];
   const land = await towns(cfg.country);
   const attempt = async ({ recipe, places, texts = [] }, about) => {
-    let found, where;
+    let found, where, trust = 0.54;
     const { listings, raw } = await parse(await load(recipe.search, recipe.format === 'json' ? 'data' : recipe.browser ? 'page' : undefined), recipe, cfg.species, cfg.country);
     
     for (const p of places) {
@@ -313,13 +317,16 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
       const names = [...new Set((read?.listings ?? []).map(l => l.place).filter(Boolean))], some = names.slice(0, 12);
       if (!some.length) continue;
       step({ doing: 'town' });
-      if (await known(some, cfg.country) >= 0.5) { found = f; where = names; break; }
+      const sureness = await known(some, cfg.country);
+      if (sureness > trust) { found = f; where = names; trust = sureness + 0.05; if (sureness > 0.9) break; }
     }
     // No line of its own for the town: maybe inside a sentence, or in the address of the animal.
     if (!found) for (const t of texts) if (t.values.filter(v => townIn(v, land)).length > t.values.filter(Boolean).length * 0.6) {
       const [select, attr] = t.key.split('@');
       found = { ...(recipe.format === 'json' ? { path: [t.key] } : { ...(select ? { select } : {}), ...(attr ? { attr } : {}) }), find: true }; where = [...new Set(t.values.map(v => townIn(v, land)).filter(Boolean))]; break;
     }
+    // Streets and suburbs are not in the list of towns, but the page says that this is the place.
+    if (!found && here.some(h => bare(about).includes(h))) { const p = places.find(x => x.score > 1.4 && !x.after); if (p) { found = recipe.format === 'json' ? { path: [p.key] } : { select: p.key }; where = []; } }
     const local = here.some(h => bare(about).includes(h));
     if (!found && !local) throw new Error('nothing tells where the animals were found');
     let wide = false;
@@ -331,6 +338,7 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
       // No AI has looked at this page: more proof is asked, or articles about found animals would pass for a list.
       const half = r.listings.length / 2, told = !!recipe.foundWords || r.listings.filter(l => state(`${l.title} ${new URL(l.url).pathname.replace(/[^\p{L}]+/gu, ' ')}`, words) === 'found').length >= half;
       if (!r.listings.length) throw new Error('no animal of this kind there today');
+      if (r.listings.filter(l => ADVICE.test(`${l.title} ${new URL(l.url).pathname}`)).length > half) throw new Error('advice or articles, not animals');
       if (r.listings.filter(l => l.date).length < half && !told) throw new Error('no date, and nothing says that each one was found');
       if (r.listings.length < 2 && !told) throw new Error('only one animal, and nothing says it was found');
       return r;
@@ -379,7 +387,11 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
         break;
       } catch (e) { because(e.message, 2); log(`${site.name}: ${cut(e.message, 200)}`); }
     }
-    for (const r of roads(p.root, url, p.words, cfg).slice(0, 5)) if (r.score > 1) todo.push(r);
+    const next = roads(p.root, url, p.words, cfg);
+    for (const r of next.slice(0, 5)) if (r.score > 1) todo.push(r);
+    // /lyon/found-cats tells that /rennes/found-cats may exist.
+    const town = here[0]?.replace(/[^a-z0-9]+/g, '-'), sister = town && land && next.filter(r => r.score > 2 && !r.url.includes(town)).map(r => { const u = new URL(r.url), parts = u.pathname.split('/'), i = parts.findIndex(p => p.length > 3 && !/found|lost|pets?|dogs?|cats?/.test(p) && land.names.has(p.replace(/-/g, ' '))); if (i < 0) return null; parts[i] = town; return u.origin + parts.join('/') + u.search; }).find(Boolean);
+    if (sister && !seen.has(sister)) todo.push({ url: sister, score: rate(sister) - 0.5 });
   }
   return best ? { recipe: best.recipe, listings: best.listings } : { no: cut(why, 160) };
 }
@@ -411,7 +423,7 @@ export function visitor() {
  * Finds the local websites, then writes the missing recipes. onSite is called with each new recipe.
  * Throws FreeLimit when the free AI quota is used up: what is found so far is kept, and the next call goes on.
  */
-export async function discover(cfg, lang, { useAi = true, broken = [], again = false, stop = () => false, onSite = async () => {}, tools = {} } = {}) {
+export async function discover(cfg, lang, { useAi = true, alone = true, broken = [], again = false, stop = () => false, onSite = async () => {}, tools = {} } = {}) {
   if (!cfg.place) return;
   const state = local(cfg), save = () => { if (!stop()) write('adapters', state); };
   // What the page shows while it takes time: the step, and since when.
@@ -442,8 +454,27 @@ export async function discover(cfg, lang, { useAi = true, broken = [], again = f
     if (broken.includes(r.name) && !state.sites.some(s => s.name === r.name)) { state.sites.unshift({ name: r.name, url: r.search.replaceAll('{page}', '1'), others: [], status: 'waiting' }); state.calls = 0; }
   }
   // A website that changed: its recipe is written again.
-  for (const s of state.sites) if (s.status === 'read' && broken.includes(s.name)) { Object.assign(s, { status: 'waiting', recipe: undefined, shared: undefined }); state.calls = 0; }
-  if (!useAi) return save();
+  for (const s of state.sites) if (s.status === 'read' && broken.includes(s.name)) { Object.assign(s, { status: 'waiting', recipe: undefined, shared: undefined, tried: undefined }); state.calls = 0; }
+  const readable = () => state.sites.filter(s => s.status === 'read').length;
+  // First without any AI: free, private, and enough for most lists. Several websites at the same time.
+  if (alone) {
+    const spoken = spokenIn(cfg, lang), todo = state.sites.filter(s => s.status === 'waiting' && !s.tried), all = todo.length; let started = 0;
+    await Promise.all(Array.from({ length: TOGETHER }, async () => {
+      while (todo.length && !stop() && readable() < PLENTY) {
+        const site = todo.shift(), step = { name: site.name, n: ++started, of: all, alone: true };
+        const show = what => { state.step = { ...step, at: Date.now(), ...what }; save(); };
+        show({ doing: 'open' });
+        try {
+          const { recipe, listings, no } = await writeAlone(site, cfg, { load, permitted, look, step: show, spoken, ...(tools.places ? { places: tools.places } : {}), ...(tools.far ? { far: tools.far } : {}) });
+          Object.assign(site, { tried: Date.now() }, recipe ? { status: 'read', recipe, alone: true, why: undefined } : { why: no });
+          log(recipe ? `${site.name}: recipe written without AI, ${listings.length} listing(s)` : `${site.name}: no recipe without AI (${no})`);
+          save();
+          if (recipe && !stop()) await onSite(recipe);
+        } catch (e) { Object.assign(site, { tried: Date.now(), why: String(e.message).slice(0, 160) }); log(`${site.name}: ${e.message}`); }
+      }
+    })).finally(() => { state.step = undefined; save(); });
+  }
+  if (!useAi || (alone && readable() >= ENOUGH)) return save();
   try {
     for (const site of state.sites) {
       if (stop() || state.calls >= MAX_CALLS || state.sites.filter(s => s.status === 'read').length >= ENOUGH) break;

@@ -202,7 +202,8 @@ export function cutOut(value, after, until) {
   const end = until && at(value, until);
   return (end ? value.slice(0, end[0]) : value).replace(/^[\s:,-]+|[\s:,-]+$/g, '');
 }
-export const town = s => { const parts = s.split(/\s*[,·|•]\s*/), kept = parts.filter((p, i) => p && !parseDate(p) && !kindOnly(p) && parts.findIndex(q => bare(q) === bare(p)) === i); return kept.length && kept.length < parts.length ? kept.join(', ') : s; };
+export const town = text => {
+  const s = text.replace(/^[^\p{L}\p{N}]+/u, ''), parts = s.split(/\s*[,·|•]\s*/), kept = parts.filter((p, i) => p && !parseDate(p) && !kindOnly(p) && parts.findIndex(q => bare(q) === bare(p)) === i); return kept.length && kept.length < parts.length ? kept.join(', ') : s; };
 
 /** Some websites add a different code to their links at each visit: the same animal would look new every time. */
 const steady = link => {
@@ -237,6 +238,8 @@ export async function parse(body, recipe, species, country) {
     }
     if (recipe.foundWords && !hasWord(i.kind ?? i.title ?? '', recipe.foundWords)) continue;
     const day = k => (i[k] ? parseDate(i[k], recipe.fields[k].order, recipe.fields[k].lang) : null);
+    // "Report a pet" in the middle of the animals: a link and nothing else.
+    if (raw.length > 3 && !i.title && !i.photo && !i.date && !i.place && ['title', 'photo', 'date', 'place'].filter(k => recipe.fields[k]).length > 1) continue;
     out.push({
       id: `${recipe.name}:${url}`, source: recipe.name, url, title: (i.title ?? '').slice(0, 200), place: (recipe.fields.place?.find ? townIn(i.place ?? '', land) : town(i.place ?? '')).slice(0, 120),
       date: day('date'), posted: day('posted') ?? undefined, photo: i.photo ? publicUrl(i.photo.match(/url\(\s*['"]?([^'")]+)/)?.[1] ?? i.photo, base) : null,

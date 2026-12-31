@@ -94,6 +94,8 @@ export function parseTowns(text) {
   const areas = new Map();
   for (const [code, name] of regions) if (boxes.has(code)) {
     const box = boxes.get(code), area = { code, box, lat: (box[1] + box[3]) / 2, lng: (box[0] + box[2]) / 2 };
+    // French departments are often written by their number.
+    if (/\/(\d\d|2[AB]|97\d)$/.test(code)) add(areas, `(${code.split('/')[1]})`, area);
     for (const n of new Set([plain(name), plain(name).replace(/ (region|district|province|county|parish|state|oblast|prefecture)$|^(province|provincia|provincia autonoma|region|state|county|city metropolitana|citta metropolitana|departement|departamento|kreis|landkreis) (of |de la |de |di |du |des |de l'|d'|da )?/g, ''), ...(/^[A-Z]{2,3}$/.test(code) ? [code.toLowerCase()] : [])])) add(areas, n, area);
   }
   return { names, areas };
@@ -118,8 +120,10 @@ export function spotsIn(text, land) {
   if (!land) return [];
   // "Levin, LEVIN", "Bristol BS3", "10553 Berlin", "Boca, FL", "Clifton (Bristol)"
   const parts = String(text).slice(0, 160).split(/[^\p{L}\p{N}'’ .-]+| - /u).map(p => plain(p.replace(/\b(?=[\w-]*\d)[\w-]+\b/g, ' ').replace(/^(in|near|at|à|en|bei|nahe|cerca de|vicino a) /i, ''))).filter(p => p.length > 1);
-  const regions = parts.flatMap(p => land.areas.get(p) ?? []), found = [];
+  const number = String(text).match(/\((\d\d|2[AB]|97\d)\)/)?.[1];
+  const regions = [...parts.flatMap(p => land.areas.get(p) ?? []), ...(number && land.areas.get(`(${number})`)) || []], found = [];
   for (const p of parts) {
+    if (NOT_TOWNS.has(p)) continue;
     let here = land.names.get(p);
     // "Balsam Lake WI": the state comes last.
     if (!here) { const m = p.match(/^(.+) ([a-z]{2,3})$/), area = m && land.areas.get(m[2]); if (area) { here = land.names.get(m[1]); if (here) regions.push(...area); } }
@@ -132,7 +136,7 @@ export function spotsIn(text, land) {
 }
 
 // Words that are also the name of a town somewhere.
-const NOT_TOWNS = new Set('found lost missing stray cat dog cats dogs male female black white grey gray brown ginger orange red blue green gold silver tabby young old large small medium mixed domestic short long hair home street road near this that the and with near march april may june july august union center centre central park beach lake hill king queen prince lady max bella rex buddy other unknown collar tag orleans persian siamese bengal german french english labrador boxer shepherd manx maine american'.split(' '));
+const NOT_TOWNS = new Set('found lost missing stray cat dog cats dogs male female black white grey gray brown ginger orange red blue green gold silver tabby young old large small medium mixed domestic short long hair home street road near this that the and with near march april may june july august union center centre central park beach lake hill king queen prince lady max bella rex buddy other unknown collar tag orleans persian siamese bengal german french english labrador boxer shepherd manx maine american male femelle noir noire blanc blanche gris grise roux rousse tigre tigree beige marron negro negra blanco blanca dorado dorada atigrado atigrada macho hembra adulto adulta canela rubio pardo preto preta branco branca castanho amarelo schwarz weiss grau braun rot getigert mannlich weiblich kastriert nero nera bianco bianca grigio rosso maschio femmina zwart wit grijs bruin rood brindle black tan cream fawn blonde medio grande pequeno joven cachorro perro perra gato gata chat chien'.split(' '));
 /** The town said somewhere inside a text: "Found Dog Akita Ware Hertfordshire SG12" gives "Ware, Hertfordshire". Empty when not sure. */
 export function townIn(text, land) {
   if (!land) return '';

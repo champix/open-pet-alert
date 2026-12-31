@@ -443,10 +443,10 @@ test('local websites survive the end of the free quota', async () => {
   let searches = 0, limited = true; const fresh = [];
   const tools = { load, permitted: async () => true, search: async () => { searches++; return [{ url: 'https://pets.example.com/found/cats', title: 'Found cats', content: '' }]; },
     ask: async () => { if (limited) throw new FreeLimit(1000); return { recipe: GOOD }; } };
-  await expect(discover(MIAMI, 'en', { tools })).rejects.toThrow(FreeLimit);
+  await expect(discover(MIAMI, 'en', { alone: false, tools })).rejects.toThrow(FreeLimit);
   expect(local(MIAMI).sites).toMatchObject([{ name: 'pets.example.com', status: 'waiting' }]);
   limited = false;
-  await discover(MIAMI, 'en', { tools, onSite: async r => { fresh.push(r.name); } });
+  await discover(MIAMI, 'en', { alone: false, tools, onSite: async r => { fresh.push(r.name); } });
   expect([searches, fresh, localRecipes(MIAMI).length]).toEqual([1, ['pets.example.com'], 1]);
   expect(localRecipes({ ...MIAMI, lat: 40 })).toEqual([]);
 });
@@ -628,7 +628,7 @@ test('a busy AI model: the next one is asked, and OpenCode does not retry for ev
 test('the page can show what is going on while a website is learned', async () => {
   const { discover, local } = await import('../src/adapters.js');
   const cfg = { ...MIAMI, lat: 27 }, steps = [], look = () => { const { step } = local(cfg); steps.push([step.doing, step.n, step.of, step.at > Date.now() - 5000]); };
-  await discover(cfg, 'en', { tools: { permitted: async () => true, load: async (u, type) => { look(); return load(u, type); }, search: async () => [{ url: 'https://pets.example.com/found/cats', title: 'Found cats', content: '' }],
+  await discover(cfg, 'en', { alone: false, tools: { permitted: async () => true, load: async (u, type) => { look(); return load(u, type); }, search: async () => [{ url: 'https://pets.example.com/found/cats', title: 'Found cats', content: '' }],
     ask: async () => { look(); return { recipe: GOOD }; } } });
   expect(steps.slice(0, 3)).toEqual([['open', 1, 1, true], ['ask', 1, 1, true], ['test', 1, 1, true]]);
   expect(local(cfg).step).toBeUndefined();
@@ -664,9 +664,83 @@ test('no local website works: asked again, the search is done again and refused 
   const { discover, local } = await import('../src/adapters.js');
   const cfg = { ...MIAMI, lat: 28 }, names = ['one', 'two']; let n = 0;
   const tools = { load, permitted: async () => true, ask: async () => ({ no: 'adoption only' }), search: async () => { n++; return names.slice(0, n).map(x => ({ url: `https://${x}.example.com/found/cats`, title: 'Found cats', content: '' })); } };
-  await discover(cfg, 'en', { tools }); await discover(cfg, 'en', { tools, again: true });
+  await discover(cfg, 'en', { alone: false, tools }); await discover(cfg, 'en', { alone: false, tools, again: true });
   expect(n).toBe(1); // too soon
   write('adapters', { ...local(cfg), at: Date.now() - 600_000 });
-  await discover(cfg, 'en', { tools, again: true });
+  await discover(cfg, 'en', { alone: false, tools, again: true });
   expect([n, local(cfg).sites.map(s => [s.name, s.status])]).toEqual([2, [['one.example.com', 'no'], ['two.example.com', 'no']]]);
+});
+
+// ---- Recipes without any AI
+const PNG = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0, 0, 0, 0, 0, 0, 0, 0]);
+const daysAgo = n => new Date(Date.now() - n * 86_400_000).toISOString().slice(0, 10);
+const web = pages => ({ permitted: async () => true, load: async (url, type) => { if (type === 'bytes') return PNG; const p = pages[url]; if (p === undefined) throw new Error('HTTP 404'); return p; }, places: async (t, c) => (await import('../src/places.js')).arePlaces(t, c, async () => []), far: async (cfg, n) => (await import('../src/places.js')).farFrom(cfg, n, undefined, async () => []) });
+const LEEDS = { species: 'cat', place: 'Leeds, England, United Kingdom', country: 'GB', lat: 53.8, lng: -1.55, radiusKm: 40 };
+const row = (kind, animal, n, town, day) => `<div class="card tw-1/2"><a href="/pet/${n}"><img src="/img/${n}.jpg"></a><h3>${kind} ${animal}</h3><p class="x">Black and white</p><p class="x">${town}</p><span class="when">${day.split('-').reverse().join('/')}</span></div>`;
+const listOf = rows => `<html lang="en"><head><title>Lost and found pets</title></head><body><nav><a href="/">Home</a><a href="/lost">Lost</a></nav><main>${rows.join('')}</main></body></html>`;
+const animalPage = '<html><body><h1>Found</h1><p>Please call us if this is yours.</p></body></html>';
+
+test('without AI: finds the list, its fields, cats from dogs, found from lost', async () => {
+  const { writeAlone } = await import('../src/adapters.js');
+  const rows = [row('Found', 'cat', 1, 'Leeds, West Yorkshire', daysAgo(1)), row('Lost', 'cat', 2, 'Bradford', daysAgo(2)), row('Found', 'dog', 3, 'Harrogate', daysAgo(3)), row('Found', 'kitten', 4, 'Wakefield', daysAgo(4)), row('Found', 'cat', 5, 'Plymouth', daysAgo(5))];
+  const pages = { 'https://pets.example.org/list': listOf(rows), ...Object.fromEntries([1, 2, 3, 4, 5].map(n => [`https://pets.example.org/pet/${n}`, animalPage])) };
+  const { recipe, listings, no } = await writeAlone({ name: 'pets.example.org', url: 'https://pets.example.org/list', others: [] }, LEEDS, web(pages));
+  expect(no).toBeUndefined();
+  expect(listings.map(l => [l.url.split('/').at(-1), l.place, l.date])).toEqual([['1', 'Leeds, West Yorkshire', daysAgo(1)], ['4', 'Wakefield', daysAgo(4)], ['5', 'Plymouth', daysAgo(5)]]);
+  expect(listings.every(l => l.photo.endsWith('.jpg'))).toBe(true);
+  expect(recipe.wide).toBe(true); // Plymouth is far away
+  expect(R.validRecipe(recipe)).toBe(true);
+});
+
+test('without AI: follows the links to the list, tries the same page for the other animal, reads several pages', async () => {
+  const { writeAlone } = await import('../src/adapters.js');
+  const dogs = n => listOf([1, 2, 3].map(i => `<li class="ad"><a href="/ad/${n}${i}">Found dog in Leeds, brown</a><img data-src="/p/${n}${i}.jpg" src="/blank.gif"><time datetime="${daysAgo(n * 3 + i)}">recently</time></li>`)).replace('<main>', '<main><a href="/found/dogs?page=2">2</a>');
+  const pages = { 'https://a.example.org/': '<html><title>Pets</title><body><a href="/advice/how-to">Advice</a><a href="/found/cats">Found cats</a></body></html>', 'https://a.example.org/found/cats': '<html><title>Found cats</title><body>Nothing today</body></html>',
+    'https://a.example.org/found/dogs': dogs(0), 'https://a.example.org/found/dogs?page=1': dogs(0), 'https://a.example.org/found/dogs?page=2': dogs(1), ...Object.fromEntries(['01', '02', '03', '11', '12', '13'].map(n => [`https://a.example.org/ad/${n}`, animalPage])) };
+  const { recipe, listings } = await writeAlone({ name: 'a.example.org', url: 'https://a.example.org/', others: [] }, { ...LEEDS, species: 'dog' }, web(pages));
+  expect(recipe).toMatchObject({ search: 'https://a.example.org/found/dogs?page={page}', pages: 4 });
+  expect(listings.length).toBe(3); expect(listings[0]).toMatchObject({ date: daysAgo(1), photo: 'https://a.example.org/p/01.jpg' });
+  expect(listings[0].place).toContain('Leeds');
+});
+
+test('without AI: reads the data a page asks for, and refuses news, advice, adoption and lost animals', async () => {
+  const { writeAlone } = await import('../src/adapters.js');
+  const data = JSON.stringify({ results: [1, 2, 3, 4].map(id => ({ id: 70 + id, title: `${id === 2 ? 'Lost' : 'Found'} Female Cat, tabby`, place: 'Leeds', dateLostOrFound: daysAgo(id), listingPreviewLink: `https://vue.example.org/view/${70 + id}`, avatar: null })) });
+  const app = '<html><title>Lost and found</title><body><div id="app"></div></body></html>', api = 'https://vue.example.org/search?found=true';
+  const tools = { ...web({ 'https://vue.example.org/lostpet': app, [api]: data, ...Object.fromEntries([71, 73, 74].map(n => [`https://vue.example.org/view/${n}`, animalPage])) }), look: async () => ({ html: app, data: [{ url: api, body: data }] }) };
+  const { recipe, listings } = await writeAlone({ name: 'vue.example.org', url: 'https://vue.example.org/lostpet', others: [] }, LEEDS, tools);
+  expect(recipe).toMatchObject({ format: 'json', search: api, item: 'results' }); expect(listings.length).toBe(3);
+  const refused = async (title, cards) => (await writeAlone({ name: 'n.example.org', url: 'https://n.example.org/x', others: [] }, LEEDS, web({ 'https://n.example.org/x': `<html><title>${title}</title><body>${cards}</body></html>`, ...Object.fromEntries([1, 2, 3].map(n => [`https://n.example.org/pet/${n}`, animalPage])) }))).no;
+  expect(await refused('Lost cats in Leeds', [1, 2, 3].map(n => row('Lost', 'cat', n, 'Leeds', daysAgo(n))).join(''))).toContain('lost animals only');
+  expect(await refused('Found cats in Leeds', [1, 2, 3].map(n => `<div class="post"><a href="/guides/${n}"><img src="/i/${n}.jpg"><h2>What to do with a cat, part ${n}</h2></a></div>`).join(''))).toBeTruthy();
+  expect(await refused('Cats in Leeds', [1, 2, 3].map(n => row('Adopt this', 'cat', n, 'Leeds', daysAgo(n))).join(''))).toContain('nothing says');
+});
+
+test('places: towns are known without asking anyone, even inside a sentence or an address', async () => {
+  const { townIn, towns, spotsIn, farFrom } = await import('../src/places.js'), gb = await towns('GB'), us = await towns('US');
+  expect(townIn('Found Dog Akita Ware Hertfordshire SG12', gb)).toBe('Ware, Hertfordshire');
+  expect(townIn('Black cat with yellow eyes', gb)).toBe('');
+  expect(townIn('/lost-found/found-cat-boca-raton-fl-eb0ee711', us)).toBe('Boca Raton, FL');
+  expect(townIn('Perro encontrado: Desconocido en Gójar (Granada)', await towns('ES'))).toBe('Gójar, Granada');
+  expect(spotsIn('Springfield, IL', us).every(s => s.region.startsWith('IL'))).toBe(true);
+  expect(spotsIn('Bretteville-sur-Ay (50)', await towns('FR')).length).toBeGreaterThan(0);
+  expect(await farFrom(LEEDS, 'Bradford')).toBe(false); expect(await farFrom(LEEDS, 'Plymouth, Devon')).toBe(true);
+});
+
+test('recipes: several places read together, a town after its label, two digit years', async () => {
+  const html = [1, 2].map(n => `<li class="a"><b class="s">Found</b><i class="k">Cat</i><a href="/${n}">Date: 12.03.26 Location: Levin Colour: black</a></li>`).join('');
+  const recipe = { name: 'x.example.org', search: 'https://x.example.org/l', format: 'html', item: 'li.a', foundWords: ['found'], titleWords: { cat: ['cat'], dog: ['dog'] },
+    fields: { url: { select: 'a', attr: 'href' }, kind: { select: '.s,.k', join: true }, place: { select: 'a', after: ['Location:'], until: ['Colour'] }, date: { select: 'a', order: 'DMY' } } };
+  expect(R.validRecipe(recipe)).toBe(true);
+  const { listings } = await R.parse(html, recipe, 'cat');
+  expect(listings.map(l => [l.place, l.date])).toEqual([['Levin', '2026-03-12'], ['Levin', '2026-03-12']]);
+});
+
+test('discovery works with the AI off', async () => {
+  const { discover, local, localRecipes } = await import('../src/adapters.js'), fresh = [];
+  const pages = { 'https://b.example.org/found-cats': listOf([1, 2, 3].map(n => row('Found', 'cat', n, 'Leeds', daysAgo(n)))), ...Object.fromEntries([1, 2, 3].map(n => [`https://b.example.org/pet/${n}`, animalPage])) };
+  const never = () => { throw new Error('the AI must not be asked'); };
+  await discover(LEEDS, 'en', { useAi: false, onSite: async r => { fresh.push(r.name); }, tools: { ...web(pages), ask: never, search: async () => [{ url: 'https://b.example.org/found-cats', title: 'Found cats', content: '' }, { url: 'https://c.example.org/', title: 'Lost and found', content: '' }] } });
+  expect(fresh).toEqual(['b.example.org']); expect(localRecipes(LEEDS).length).toBe(1);
+  expect(local(LEEDS).sites.find(s => s.name === 'c.example.org')).toMatchObject({ status: 'waiting', why: 'HTTP 404' });
 });
