@@ -98,7 +98,7 @@ Rules:
 - "search": the full address of the list. Prefer the address, seen in LINKS, that already keeps only FOUND animals of the right kind near the right place. Write {page} in place of the page number if there is one, and "pages": how many to read (at most 5).
 - "item" must match each listing once, and every field must be INSIDE it. If links are nested in links, take the outermost <div>. Selectors: only tag, .class, #id, [attr], [attr="x"], [attr*="x"], [attr^="x"], "a b", "a > b". No pseudo-classes, no :nth-child, no "+".
 - A field without "select" reads the item itself. "attr" reads an attribute, otherwise the text is read. "template": "https://site/x/{value}" builds an address from the value. "replace": [text, by] is optional, plain text only.
-- "url": the page of that one animal. "date": when it was found or published; "order" is DMY, MDY or YMD; "lang" only if months are written as words; phrases like "3 days ago" work without either.
+- "url": the page of that one animal. "date": when it was found or published; "order" is DMY, MDY or YMD; "lang" only if months are written as words; phrases like "3 days ago" work without either. A date without a year, like "31 Dec", works too, with "lang".
 - "wide": true if the list covers a whole country or a much larger region than the area of the loss. Then "place" is needed: the app sorts by distance.
 - "place": the town, alone if possible.
 - "kind": one more entry of "fields", like {"select":"a","attr":"href"}, only when the words telling cat from dog, or lost from found, are not in the title: where to read them. The address of the link often tells ("a", "href"), or a label.

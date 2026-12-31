@@ -59,18 +59,38 @@ export async function departmentsAround(lat, lng, radiusKm, country) {
   return [...new Set(found.flat().map(c => c.codeDepartement))];
 }
 
+/** Regions of this name in this country, with the box around each. Some websites only tell the region. */
+export async function searchRegions(name, country) {
+  const land = new Intl.DisplayNames('en', { type: 'region' }).of(country), q = new URLSearchParams({ q: `${name}, ${land}`, limit: 8, lang: 'en' });
+  for (const l of ['state', 'county']) q.append('layer', l);
+  const { features = [] } = await get(`${PHOTON}?${q}`, 'json', { tries: 2, waitMs: 1000 });
+  const same = s => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  return features.filter(({ properties: p }) => p.countrycode?.toUpperCase() === country && same(p.name).includes(same(name)) && p.extent?.length === 4 && p.extent[0] < p.extent[2])
+    .map(({ properties: p, geometry: g }) => ({ country, lat: g.coordinates[1], lng: g.coordinates[0], box: p.extent }));
+}
+
 const spots = new Map();
 /** Is this place, as written in a listing, clearly outside the search? Not known: false, so that nothing near is lost. */
-export async function farFrom(cfg, place, find = searchPlaces) {
+export async function farFrom(cfg, place, find = searchPlaces, regions = find === searchPlaces ? searchRegions : async () => []) {
   const name = String(place ?? '').replace(/\s+/g, ' ').trim().slice(0, 100);
   if (!name) return false;
   const key = `${cfg.country} ${name}`;
+  // A region: the distance to its closest edge.
+  const within = (v, a, b) => Math.min(Math.max(v, Math.min(a, b)), Math.max(a, b));
+  const spot = p => (p.box ? { lat: within(cfg.lat, p.box[1], p.box[3]), lng: within(cfg.lng, p.box[0], p.box[2]) } : p);
+  const near = q => { const p = spot(q); return Math.hypot(p.lat - cfg.lat, (p.lng - cfg.lng) * Math.cos(cfg.lat * Math.PI / 180)) * 111 <= cfg.radiusKm * 1.5; };
   if (!spots.has(key)) {
     // One question per second at most: this map service is free and shared.
-    if (find === searchPlaces) await new Promise(ok => setTimeout(ok, 1000));
-    try { spots.set(key, (await find(name, 'en')).filter(p => p.country === cfg.country)); } catch { return false; }
+    const pause = () => find === searchPlaces && new Promise(ok => setTimeout(ok, 1000));
+    try {
+      await pause();
+      const found = (await find(name, 'en')).filter(p => p.country === cfg.country);
+      // A far suburb can have the name of a region close by.
+      if (!found.some(near)) { await pause(); found.push(...await regions(name, cfg.country)); }
+      spots.set(key, found);
+    } catch { return false; }
   }
-  const found = spots.get(key), km = p => Math.hypot(p.lat - cfg.lat, (p.lng - cfg.lng) * Math.cos(cfg.lat * Math.PI / 180)) * 111;
-  // Several towns share a name: one of them being near is enough to keep the listing.
-  return found.length > 0 && found.every(p => km(p) > cfg.radiusKm * 1.5);
+  // Several places share a name: one of them being near is enough to keep the listing.
+  const found = spots.get(key);
+  return found.length > 0 && !found.some(near);
 }

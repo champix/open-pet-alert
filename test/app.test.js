@@ -72,6 +72,13 @@ test('alerte-animal.fr listings, filtered by species', async () => {
 
 test('dates in several languages', () => {
   expect(R.parseDate('12/30/2026', 'MDY')).toBe('2026-12-30');
+  // Without a year: the last time that day came.
+  const back = n => new Date(Date.now() - n * 86_400_000), short = (d, l) => new Intl.DateTimeFormat(l, { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(d);
+  for (const n of [0, 7, 200, 330]) {
+    expect(R.parseDate(`Listed: ${short(back(n), 'en-NZ')}`, 'DMY', 'en')).toBe(back(n).toISOString().slice(0, 10));
+    expect(R.parseDate(short(back(n), 'en-US'), 'MDY', 'en')).toBe(back(n).toISOString().slice(0, 10));
+  }
+  expect(R.parseDate('Mina Way, Auckland', 'DMY', 'en')).toBeNull();
   expect(R.parseDate('3. März 2026', 'DMY', 'de')).toBe('2026-03-03');
   expect(R.parseDate('5 de diciembre de 2026', 'DMY', 'es')).toBe('2026-12-05');
   expect(R.parseDate('December 5, 2026', 'MDY', 'en')).toBe('2026-12-05');
@@ -625,4 +632,18 @@ test('the page can show what is going on while a website is learned', async () =
     ask: async () => { look(); return { recipe: GOOD }; } } });
   expect(steps.slice(0, 3)).toEqual([['open', 1, 1, true], ['ask', 1, 1, true], ['test', 1, 1, true]]);
   expect(local(cfg).step).toBeUndefined();
+});
+
+test('the same animal keeps the same address, whatever code the website adds to its links', async () => {
+  const r = { name: 'pets.example.com', search: 'https://pets.example.com/', format: 'html', item: 'a', species: { cat: ['all'] }, fields: { url: { attr: 'href' }, title: {} } };
+  const urls = async code => (await R.parse(`<a href="/cat?id=7&rsqid=${code}">A</a><a href="/dog/8?utm_source=${code}">B</a><a href="/x?a=b%20c">C</a>`, r, 'cat')).listings.map(l => l.url);
+  expect(await urls('aaa')).toEqual(['https://pets.example.com/cat?id=7', 'https://pets.example.com/dog/8', 'https://pets.example.com/x?a=b%20c']);
+  expect(await urls('bbb')).toEqual(await urls('aaa'));
+});
+
+test('a listing that only tells its region: far only when the whole region is', async () => {
+  const { farFrom } = await import('../src/places.js');
+  const akl = { country: 'NZ', lat: -36.85, lng: 174.76, radiusKm: 40 }, boxes = { Canterbury: [169.5, -41.9, 174.2, -45.1], Waikato: [174.5, -36.3, 176.5, -39.3] };
+  const far = p => farFrom(akl, p, async () => [], async n => (boxes[n] ? [{ country: 'NZ', lat: 0, lng: 0, box: boxes[n] }] : []));
+  expect([await far('Canterbury'), await far('Waikato'), await far('Nowhere at all')]).toEqual([true, false, false]);
 });

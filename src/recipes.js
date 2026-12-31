@@ -99,14 +99,23 @@ function ago(s) {
 }
 
 export function parseDate(value, order = 'YMD', lang) {
-  let s = letters(value);
+  let s = letters(value), named = 0;
   if (lang) {
     for (const [name, n] of monthNames(lang)) {
-      s = s.replace(new RegExp(`(?<!\\p{L})${name.replace(/[^\p{L}\p{N}]/gu, '\\$&')}(?!\\p{L})`, 'gu'), ` ${n} `);
+      s = s.replace(new RegExp(`(?<!\\p{L})${name.replace(/[^\p{L}\p{N}]/gu, '\\$&')}(?!\\p{L})`, 'gu'), () => { named = n; return ` ${n} `; });
     }
   }
   const m = s.match(order === 'YMD' ? /(?<!\d)(\d{4})\D{1,6}(\d{1,2})\D{1,6}(\d{1,2})(?!\d)/
     : /(?<!\d)(\d{1,2})\D{1,8}(\d{1,2})\D{1,8}(\d{4})(?!\d)/);
+  if (!m && named && !/\d{4}/.test(s)) {
+    // "Thu, 31 Dec": the last time that day came.
+    const [, a, b] = s.match(/(?<!\d)(\d{1,2})\D{1,6}(\d{1,2})(?!\d)/) ?? [], d = Number(Number(b) === named && order !== 'MDY' ? a : Number(a) === named ? b : a);
+    if (b) for (const y of [0, 1].map(n => new Date().getUTCFullYear() - n)) {
+      const t = new Date(Date.UTC(y, named - 1, d));
+      // One day ahead is still today somewhere on Earth.
+      if (t.getUTCDate() === d && t <= Date.now() + 86_400_000) return t.toISOString().slice(0, 10);
+    }
+  }
   if (!m) return ago(s);
   const [y, mo, d] = (order === 'YMD' ? [m[1], m[2], m[3]] : order === 'DMY' ? [m[3], m[2], m[1]] : [m[3], m[1], m[2]]).map(Number);
   const date = new Date(Date.UTC(y, mo - 1, d));
@@ -160,6 +169,14 @@ export const hasWord = (title, words) => { const list = words.map(bare); return 
 /** "Coimbra, 3 days ago": only the town, or the map would not find it. */
 const town = s => { const parts = s.split(/\s*[,·|]\s*/), kept = parts.filter(p => p && !parseDate(p)); return kept.length && kept.length < parts.length ? kept.join(', ') : s; };
 
+/** Some websites add a different code to their links at each visit: the same animal would look new every time. */
+const steady = link => {
+  if (!link || !/[?&](utm_\w+|rsqid|gclid|fbclid|phpsessid|jsessionid)=/i.test(link)) return link;
+  const url = new URL(link);
+  for (const k of [...url.searchParams.keys()]) if (/^(utm_\w+|rsqid|gclid|fbclid|phpsessid|jsessionid)$/i.test(k)) url.searchParams.delete(k);
+  return url.href;
+};
+
 /** Turns one page into listings. Throws when the page no longer looks the way the recipe expects. */
 export async function parse(body, recipe, species) {
   if (recipe.expect && !body.includes(recipe.expect)) throw new Error('unexpected page');
@@ -174,7 +191,7 @@ export async function parse(body, recipe, species) {
       else if (f.replace) i[k] = i[k].replace(f.replace[0], () => f.replace[1]);
       if (i[k] && f.template) i[k] = f.template.replace('{value}', () => encodeURIComponent(i[k]));
     }
-    const url = i.url && publicUrl(i.url, base);
+    const url = i.url && steady(publicUrl(i.url, base));
     if (!url) continue;
     if (recipe.titleWords) {
       const found = Object.keys(recipe.titleWords).find(s => hasWord(i.kind ?? i.title ?? '', recipe.titleWords[s])) ?? 'other';
