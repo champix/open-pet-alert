@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "country": "PT",
+ "species": "cat",
+ "lat": 38.7,
+ "lng": -9.1,
+ "km": 40,
+ "recipe": {
+  "name": "petify.pt",
+  "search": "https://petify.pt/pets/find-list?estado=encontrado&page={page}",
+  "format": "html",
+  "item": "a.pet-card",
+  "pages": 5,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "gato"
+   ],
+   "dog": [
+    "cao"
+   ]
+  },
+  "wide": true,
+  "fields": {
+   "url": {
+    "attr": "href"
+   },
+   "title": {
+    "select": "h3"
+   },
+   "place": {
+    "select": ".text-gray-500"
+   },
+   "photo": {
+    "select": "img",
+    "attr": "src"
+   },
+   "kind": {
+    "attr": "href"
+   }
+  }
+ }
+}
