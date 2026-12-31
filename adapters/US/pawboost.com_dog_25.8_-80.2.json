@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "country": "US",
+ "species": "dog",
+ "lat": 25.8,
+ "lng": -80.2,
+ "km": 40,
+ "recipe": {
+  "name": "pawboost.com",
+  "search": "https://www.pawboost.com/lost-found-pets/miami-fl-33194/all-found-stray-dogs/page-{page}",
+  "format": "html",
+  "item": "div[data-key]",
+  "pages": 4,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "cat",
+    "kitten"
+   ],
+   "dog": [
+    "dog",
+    "puppy"
+   ]
+  },
+  "fields": {
+   "url": {
+    "select": "a",
+    "attr": "href"
+   },
+   "title": {
+    "select": "h2"
+   },
+   "place": {
+    "select": ".pet-feed-location"
+   },
+   "date": {
+    "select": ".reported-block"
+   },
+   "photo": {
+    "select": "img",
+    "attr": "src"
+   },
+   "posted": {
+    "select": ".reported-block"
+   }
+  }
+ }
+}
