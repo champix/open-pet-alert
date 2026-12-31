@@ -8,7 +8,7 @@ import { sharedRecipes } from './shared.js';
 import { log, read, write } from './store.js';
 
 const DAY = 86_400_000, KEEP_MS = 30 * DAY;
-const MAX_SITES = 8, ENOUGH = 4, MAX_CALLS = 16, TRIES = 4;
+const MAX_SITES = 8, ENOUGH = 4, MAX_CALLS = 16, TRIES = 4, ANSWER_MS = 120_000;
 // Behind a login, or not lists of found pets.
 const NOT_THESE = /(^|\.)(facebook|instagram|nextdoor|reddit|youtube|tiktok|twitter|x|linkedin|pinterest|wikipedia|amazon|google|yelp|apple)\.[a-z.]+$/;
 
@@ -229,6 +229,7 @@ export async function writeRecipe(site, cfg, { question: put, load, permitted, s
   const opened = new Set();
   while (calls < TRIES) {
     if (shown !== url) {
+      step({ doing: 'open' });
       try {
         if (!await permitted(url)) throw new Error('robots.txt');
         html = await load(url); shown = url;
@@ -243,7 +244,7 @@ export async function writeRecipe(site, cfg, { question: put, load, permitted, s
       opened.add(url);
     }
     const { text } = outline(html);
-    step(calls);
+    step({ doing: 'ask', tries: calls + 1 });
     const answer = await put(question(cfg, url, (site.others ?? []).filter(o => o !== url)) + notes + (opened.size > 1 ? `\nAlready opened, do not open again: ${[...opened].join(' , ')}` : ''), text); calls++;
     if (answer.open) {
       const next = publicUrl(String(answer.open), url);
@@ -251,6 +252,7 @@ export async function writeRecipe(site, cfg, { question: put, load, permitted, s
       url = next; notes = ''; continue;
     }
     if (!answer.recipe) return { no: String(answer.no ?? 'no list').slice(0, 120), calls };
+    step({ doing: 'test' });
     try {
       if (typeof answer.recipe.search === 'string') answer.recipe.search = answer.recipe.search.startsWith('/') ? new URL(url).origin + answer.recipe.search : answer.recipe.search;
       return { ...await tryRecipe(cleanRecipe(answer.recipe, site.name, cfg), cfg, { load, permitted }), calls };
@@ -296,11 +298,20 @@ export function visitor() {
 export async function discover(cfg, lang, { useAi = true, broken = [], stop = () => false, onSite = async () => {}, tools = {} } = {}) {
   if (!cfg.place) return;
   const state = local(cfg), save = () => { if (!stop()) write('adapters', state); };
+  // What the page shows while it takes time: the step, and since when.
+  const now = what => { if (state.step) { Object.assign(state.step, { at: Date.now(), model: undefined, ...what }); save(); } };
   const seek = tools.search ?? search, { load, permitted } = { ...visitor(), ...tools };
   // The same model again when there is only one: it may have answered nonsense.
-  const put = tools.ask ?? (async (q, text) => { const all = await models(); return anyModel(all.length > 1 ? all : [...all, ...all], m => ask(m, q, text)); });
+  const put = tools.ask ?? (async (q, text) => {
+    const all = await models();
+    return anyModel(all.length > 1 ? all : [...all, ...all], m => {
+      now({ doing: 'ask', model: m.split('/').pop() });
+      log(`${state.step?.name}: asking ${m}`);
+      return ask(m, q, text, ANSWER_MS);
+    });
+  });
   if (!state.sites || Date.now() - state.at > KEEP_MS) {
-    state.step = { name: '' }; save();
+    state.step = { name: '', at: Date.now() }; save();
     try {
       const known = [...await recipes(), ...await sharedRecipes(cfg)].map(r => r.name), good = (state.sites ?? []).filter(s => s.status === 'read');
       const found = candidates(await seek(siteQueries(cfg, lang)), known);
@@ -319,9 +330,9 @@ export async function discover(cfg, lang, { useAi = true, broken = [], stop = ()
     for (const site of state.sites) {
       if (stop() || state.calls >= MAX_CALLS || state.sites.filter(s => s.status === 'read').length >= ENOUGH) break;
       if (site.status !== 'waiting') continue;
-      state.step = { name: site.name }; save();
+      state.step = { name: site.name, n: state.sites.indexOf(site) + 1, of: state.sites.length }; now({ doing: 'open' });
       try {
-        const { recipe, listings, no, calls } = await writeRecipe(site, cfg, { question: put, load, permitted });
+        const { recipe, listings, no, calls } = await writeRecipe(site, cfg, { question: put, load, permitted, step: now });
         state.calls += calls;
         Object.assign(site, recipe ? { status: 'read', recipe } : { status: 'no', why: no });
         log(recipe ? `${site.name}: the AI wrote a recipe, ${listings.length} listing(s) on the first page` : `${site.name}: not usable (${no})`);

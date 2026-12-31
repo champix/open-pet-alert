@@ -615,3 +615,12 @@ test('a busy AI model: the next one is asked, and OpenCode does not retry for ev
   await expect(anyModel(['a', 'b'], put({ a: new FreeLimit(1000) }))).rejects.toThrow('free usage limit');
   expect(asked).toEqual(['a']);
 });
+
+test('the page can show what is going on while a website is learned', async () => {
+  const { discover, local } = await import('../src/adapters.js');
+  const cfg = { ...MIAMI, lat: 27 }, steps = [], look = () => { const { step } = local(cfg); steps.push([step.doing, step.n, step.of, step.at > Date.now() - 5000]); };
+  await discover(cfg, 'en', { tools: { permitted: async () => true, load: async (u, type) => { look(); return load(u, type); }, search: async () => [{ url: 'https://pets.example.com/found/cats', title: 'Found cats', content: '' }],
+    ask: async () => { look(); return { recipe: GOOD }; } } });
+  expect(steps.slice(0, 3)).toEqual([['open', 1, 1, true], ['ask', 1, 1, true], ['test', 1, 1, true]]);
+  expect(local(cfg).step).toBeUndefined();
+});
