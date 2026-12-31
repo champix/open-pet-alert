@@ -3,6 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { AI_HOME, APP, PET_PHOTOS } from './paths.js';
+import { account } from './account.js';
 import { COMPARED, petPhotos } from './photos.js';
 
 // Free models can disappear at any time. This list is read from the project's
@@ -12,6 +13,8 @@ const validModels = list => Array.isArray(list)
   ? list.filter(m => typeof m === 'string' && /^opencode\/[\w.-]+-free$/.test(m)) : [];
 
 export async function models() {
+  const own = account();
+  if (own) return own.models;
   if (!process.env.OPA_OFFLINE_MODELS) {
     try {
       const res = await fetch(MODELS_URL, { signal: AbortSignal.timeout(10_000) });
@@ -69,6 +72,9 @@ export function prepareHome(worker, extra = {}) {
   return env;
 }
 
+/** The key goes to OpenCode only, and never on the command line, which other programs can read. */
+const withKey = (env, own) => (own ? { ...env, [own.env]: own.key } : env);
+
 function run(args, cwd, env, timeoutMs) {
   return new Promise((resolve, reject) => {
     const child = spawn(process.execPath, args, { cwd, env, stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true });
@@ -86,17 +92,29 @@ function run(args, cwd, env, timeoutMs) {
 }
 
 /** Asks a question about a text and returns the JSON answer. Throws FreeLimit when the free quota is used up. */
-export async function ask(model, question, text, timeoutMs = 180_000) {
+export async function ask(model, question, text, timeoutMs = 180_000, own = account()) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'opa-'));
   try {
     // In a file, because Windows limits the length of a command.
     fs.writeFileSync(path.join(dir, 'results.txt'), text);
-    const answer = parseAnswer(await run(['run', '--standalone', '--format', 'json', '-m', model, '-f', 'results.txt', question], dir, prepareHome('web'), timeoutMs));
+    const answer = parseAnswer(await run(['run', '--standalone', '--format', 'json', '-m', model, '-f', 'results.txt', question], dir, withKey(prepareHome('web'), own), timeoutMs));
     if (!answer) throw new Error('unreadable AI answer');
     return answer;
   } finally {
     try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 5 }); } catch { /* temp folder */ }
   }
+}
+
+/** Does this key work? Throws the reason when it does not. */
+export async function tryAccount(own) {
+  let first;
+  for (const m of own.models) {
+    try { return await ask(m, 'The attached file holds one word. Do not use tools. Answer only with JSON: {"word":"that word"}', 'whiskers', 45_000, own); } catch (e) {
+      if (e instanceof FreeLimit) return null; // the key is right, only busy
+      first ??= e; // the next model may fail for another, less telling reason
+    }
+  }
+  throw first;
 }
 
 const LANGUAGES = { fr: 'French', en: 'English' };
@@ -129,7 +147,7 @@ export async function compare(model, foundPhoto, cfg, worker = 0, timeoutMs = 12
       `Answer only with JSON: {"score": 0-100 probability of same ${pet},`,
       `"reason": "one short sentence in ${LANGUAGES[cfg.lang] ?? 'English'}"}`,
     ].join(' '));
-    return parseEvents(await run(args, dir, prepareHome(worker), timeoutMs));
+    return parseEvents(await run(args, dir, withKey(prepareHome(worker), account()), timeoutMs));
   } finally {
     try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 5 }); } catch { /* temp folder */ }
   }

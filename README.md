@@ -2,7 +2,7 @@
 
 # Open Pet Alert
 
-Free, open source help for finding a lost pet. No account, no ads, nothing to pay.
+Free, open source help for finding a lost pet. No account needed, no ads, nothing to pay.
 
 > **Status: early version.** Tested on Linux, Windows 11 and macOS 12 (Intel). It has not been tried on Apple Silicon yet: please [report](https://github.com/champix/open-pet-alert/issues) how it goes.
 
@@ -49,7 +49,7 @@ The AI only sorts the listings. Many pets look alike, so you always see every li
   - **Elsewhere:** petalertglobal.com only, which has listings in Belgium, Switzerland and Spain, and few or none in many other countries. The page tells you when coverage is thin. More websites are [welcome](#adding-a-website).
 - **Facebook (optional, off by default):** it can read public pages without an account: the Pet Alert pages of nearby French departments, and pages you add yourself, 4 at most. Only the latest post of each page is visible that way, so some posts will be missed. Groups cannot be read. Facebook's terms forbid automated reading and it may block it, so you decide.
 - It does not replace calling local vets, shelters and town halls, or searching close to home.
-- The free AI has a usage limit. When it is reached, photos wait and are compared later. You still see the listings right away.
+- OpenCode's free models often refuse. Photos then wait and are compared later, and you still see the listings right away. To be sure, you can connect an AI account of your own in **Settings**: OpenRouter has free models that read photos. Google Gemini works too, but its terms ask apps to use its paid plan in the EU, the United Kingdom and Switzerland. The key stays on your computer.
 - The matching has only been tried on a few cats so far. Treat scores as a sorting order, not as proof.
 
 ## How it works

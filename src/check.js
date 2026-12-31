@@ -5,6 +5,7 @@ import { FOUND_PHOTOS } from './paths.js';
 import { log, read, withLock, write } from './store.js';
 import { get, sleep } from './net.js';
 import { covers, links, recipes, run } from './recipes.js';
+import { pause, pausedUntil } from './account.js';
 import { discover, localRecipes, pagePhoto } from './adapters.js';
 import { farFrom } from './places.js';
 import { sharedRecipes } from './shared.js';
@@ -118,8 +119,8 @@ async function sort(cfg, listings, state, save, stop, outdated, useAi) {
     return Object.values(listings).filter(l => l.status === 'pending' && !tried.has(l.id) && !dismissed[l.id])
       .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
   };
-  if (Date.now() < (state.aiRetryAt ?? 0)) {
-    if (cfg.useAi) log(`AI paused until ${new Date(state.aiRetryAt).toISOString()}, ${waiting().length} photo(s) waiting`);
+  if (Date.now() < pausedUntil(state)) {
+    if (cfg.useAi) log(`AI paused until ${new Date(pausedUntil(state)).toISOString()}, ${waiting().length} photo(s) waiting`);
     return compared;
   }
   const list = await models();
@@ -142,7 +143,7 @@ async function sort(cfg, listings, state, save, stop, outdated, useAi) {
       } catch (e) {
         if (e instanceof FreeLimit) {
           limited = true; // one quota covers all free models
-          state.aiRetryAt = Date.now() + e.retryAfterMs;
+          pause(state, e.retryAfterMs);
           log(`free AI limit reached, ${waiting().length + 1} photo(s) waiting`);
         } else {
           l.tries++;
@@ -197,7 +198,7 @@ async function checkOnce(cfg, all, outdated) {
   const more = async () => {
     const found = [];
     try {
-      await discover(cfg, cfg.lang, { stop: outdated, useAi: cfg.useAi && Date.now() >= (state.aiRetryAt ?? 0),
+      await discover(cfg, cfg.lang, { stop: outdated, useAi: cfg.useAi && Date.now() >= pausedUntil(state),
         broken: Object.keys(state.failures).filter(n => state.failures[n] >= FAILURES_BEFORE_WARNING),
         onSite: async recipe => {
           const s = source(recipe, cfg);
@@ -207,7 +208,7 @@ async function checkOnce(cfg, all, outdated) {
         } });
     } catch (e) {
       if (e instanceof Outdated) throw e;
-      if (e instanceof FreeLimit) state.aiRetryAt = Date.now() + e.retryAfterMs;
+      if (e instanceof FreeLimit) pause(state, e.retryAfterMs);
       log(`local websites: ${e.message}`);
       save();
     }

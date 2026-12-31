@@ -583,3 +583,22 @@ test('adapters: adoption ads and very old lists are refused', async () => {
   await expect(run(n => `${'very '.repeat(n - 10)}sweet, quem quer adotar?`)).rejects.toThrow('offered for adoption');
   await expect(run(n => `Found ${n}`, 400)).rejects.toThrow('too old');
 });
+
+test('an AI account of your own: tried first, kept secret, with its own pause', async () => {
+  const A = await import('../src/account.js');
+  const call = (method, body) => fetch(`${base}/api/ai`, { method, headers: { Cookie: cookie, Origin: base }, body: body && JSON.stringify(body) });
+  const state = { aiRetryAt: Date.now() + 60_000 };
+  expect(A.pausedUntil(state)).toBeGreaterThan(Date.now());
+  expect((await call('POST', { provider: 'constructor', key: 'k'.repeat(30) })).status).toBe(400);
+  expect((await call('POST', { provider: 'google', key: 'bad key\n--x' })).status).toBe(400);
+  expect(A.account()).toBeNull();
+  A.connect('google', 'SECRET-key-0123456789');
+  expect(await ai.models()).toEqual(A.PROVIDERS.google.models);
+  expect(A.pausedUntil(state)).toBe(0); // the pause was for the free models
+  const page = await (await fetch(`${base}/api/status`, { headers: { Cookie: cookie } })).text();
+  expect(page).toContain('"connected":"Google Gemini"'); expect(page).not.toContain('SECRET');
+  expect([A.aiInfo('FR').providers.map(p => p.paid), A.aiInfo('NZ').providers.map(p => p.paid)]).toEqual([[false, true], [false, false]]);
+  expect((await call('DELETE')).status).toBe(200);
+  expect(A.account()).toBeNull();
+  expect(A.pausedUntil(state)).toBeGreaterThan(Date.now());
+});

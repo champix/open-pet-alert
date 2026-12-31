@@ -5,6 +5,8 @@ import { spawn } from 'node:child_process';
 import { APP, FOUND_PHOTOS, ICONS, PET_PHOTOS } from './paths.js';
 import { addPhoto, COMPARED, MAX_PHOTOS, petPhotos, preferPhoto, removePhoto } from './photos.js';
 import { checkRunning, log, read, tail, write } from './store.js';
+import { aiInfo, connect, disconnect, pausedUntil, PROVIDERS, validKey } from './account.js';
+import { tryAccount } from './ai.js';
 import { map, refreshMap } from './map.js';
 import { letter, nearby, saveLetter } from './nearby.js';
 import { departmentsAround, placeAt, searchPlaces } from './places.js';
@@ -57,7 +59,7 @@ function status() {
     ({ id, source, url, title, place, date, status: s, score, reason, file, dismissed: !!dismissed[id] }));
   return {
     lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
-    lastCheck: state.lastCheck, nextCheck: nextCheck(), hours: hours(), hourChoices: HOURS, aiRetryAt: state.aiRetryAt, failures: state.failures ?? {},
+    lastCheck: state.lastCheck, nextCheck: nextCheck(), hours: hours(), hourChoices: HOURS, aiRetryAt: pausedUntil(state), ai: aiInfo(read('config', null)?.country), failures: state.failures ?? {},
     sites: Object.entries(state.sites ?? {}).map(([name, { seen, ...s }]) => ({ name, ...s, dueAt: dueAt(name, s) })), aiError: state.aiError,
     local: localSites(),
     facebookPages: pagesFor(read('config', null) ?? {}),
@@ -120,6 +122,18 @@ async function api(req, url) {
     markShared(read('config', null), name);
     return json({ ok: true });
   }
+  if (route === 'POST /api/ai') {
+    const { provider, key } = await req.json(), k = String(key ?? '').trim();
+    if (!Object.hasOwn(PROVIDERS, provider) || !validKey(k)) return json({ error: 'key' }, 400);
+    try { await tryAccount({ ...PROVIDERS[provider], key: k }); } catch (e) { log(`${PROVIDERS[provider].name}: ${e.message}`); return json({ error: String(e.message).slice(0, 200) }, 400); }
+    connect(provider, k);
+    const people = read('nearby', {});
+    if (people.web?.retryAt) write('nearby', { ...people, web: { ...people.web, retryAt: 0 } }); // that pause was for the other AI
+    log(`AI connected: ${PROVIDERS[provider].name}`);
+    if (read('config', null)?.ready) startCheck();
+    return json({ ok: true });
+  }
+  if (route === 'DELETE /api/ai') { disconnect(); return json({ ok: true }); }
   if (route === 'POST /api/hours') {
     const { hours: h } = await req.json();
     if (!HOURS.includes(h)) return json({ error: 'invalid' }, 400);
@@ -228,7 +242,7 @@ export async function serve() {
     return res;
   };
   for (const port of PORTS) {
-    try { server = Bun.serve({ hostname: '127.0.0.1', port, fetch: fetchHandler, maxRequestBodySize: MAX_UPLOAD + 1000 }); break; } catch (e) {
+    try { server = Bun.serve({ hostname: '127.0.0.1', port, fetch: fetchHandler, idleTimeout: 120, maxRequestBodySize: MAX_UPLOAD + 1000 }); break; } catch (e) {
       if (port === 0) throw e;
     }
   }
