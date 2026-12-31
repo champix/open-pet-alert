@@ -1,0 +1,895 @@
+=01	Johor
+=01/0101	Daerah Batu Pahat
+=01/0102	Daerah Johor Baharu
+=01/0103	Daerah Keluang
+=01/0104	Daerah Kota Tinggi
+=01/0105	Kulaijaya
+=01/0106	Ledang
+=01/0107	Daerah Mersing
+=01/0108	Daerah Muar
+=01/0109	Daerah Pontian
+=01/0110	Daerah Segamat
+=02	Kedah
+=02/0201	Baling
+=02/0202	Bandar Baharu
+=02/0203	Daerah Kota Setar
+=02/0204	Kuala Muda
+=02/0205	Kubang Pasu
+=02/0206	Kulim
+=02/0207	Langkawi
+=02/0208	Padang Terap
+=02/0209	Pendang
+=02/0210	Pokok Sena
+=02/0211	Sik
+=02/0212	Yan
+=03	Kelantan
+=03/0301	Bachok
+=03/0302	Gua Musang
+=03/0303	Jeli
+=03/0304	Kota Bharu
+=03/0305	Kuala Krai
+=03/0306	Machang
+=03/0307	Pasir Mas
+=03/0308	Pasir Puteh
+=03/0309	Tanah Merah
+=03/0310	Tumpat
+=04	Melaka
+=04/0601	Alor Gajah
+=04/0602	Jasin
+=04/0603	Melaka Tengah
+=05	Negeri Sembilan
+=05/0701	Jelebu
+=05/0702	Jempol
+=05/0703	Kuala Pilah
+=05/0704	Port Dickson
+=05/0705	Rembau
+=05/0706	Seremban
+=05/0707	Tampin
+=06	Pahang
+=06/0801	Bentong
+=06/0802	Bera
+=06/0803	Cameron Highlands
+=06/0804	Daerah Jerantut
+=06/0805	Kuantan
+=06/0806	Lipis
+=06/0807	Maran
+=06/0808	Pekan
+=06/0809	Raub
+=06/0810	Daerha Rompin
+=06/0811	Temerluh
+=07	Perak
+=07/0901	Batang Padang
+=07/0902	Hilir Perak
+=07/0903	Ulu Perak
+=07/0904	Kampar
+=07/0905	Kerian
+=07/0906	Daerah Kinta
+=07/0907	Daerah Kuala Kangsar
+=07/0908	Larut Matang & Selama
+=07/0909	Manjung (Dinding)
+=07/0910	Perak Tengah
+=08	Perlis
+=08/1001	Perlis
+=09	Penang
+=09/1101	Barat Daya
+=09/1102	Seberang Perai Selatan
+=09/1103	S.P. Tengah
+=09/1104	Seberang Perai Utara
+=09/1105	Daerah Timur Laut
+=11	Sarawak
+=11/1302	Bau
+=11/1303	Belaga
+=11/1304	Betong
+=11/1305	Bahagian Bintulu
+=11/1306	Dalat
+=11/1307	Daro
+=11/1308	Julau
+=11/1309	Kanowit
+=11/1310	Bahagian Kapit
+=11/1311	Bahagian Kuching
+=11/1312	Lawas
+=11/1313	Bahagian Limbang
+=11/1314	Lubok Antu
+=11/1315	Lundu
+=11/1316	Marudi
+=11/1317	Matu
+=11/1318	Meradong
+=11/1319	Bahagian Miri
+=11/1320	Mukah
+=11/1321	Pakan
+=11/1322	Bahagian Samarahan
+=11/1323	Saratok
+=11/1324	Bahagian Sarikei
+=11/1325	Selangau
+=11/1326	Serian
+=11/1327	Bahagian Sibu
+=11/1328	Simunjan
+=11/1329	Song
+=11/1330	Bahagian Sri Aman
+=11/1331	Tatau
+=12	Selangor
+=12/1701	Gombak
+=12/1702	Hulu Langat
+=12/1703	Hulu Selangor
+=12/1704	Klang
+=12/1705	Kuala Langat
+=12/1706	Kuala Selangor
+=12/1707	Petaling
+=12/1708	Sabak Bernam
+=12/1709	Sepang
+=13	Terengganu
+=13/1501	Besut
+=13/1502	Dungun
+=13/1503	Hulu Terengganu
+=13/1504	Kemaman
+=13/1505	Kuala Terengganu
+=13/1506	Marang
+=13/1507	Setiu
+=14	Kuala Lumpur
+=14/0401	WP. Kuala Lumpur
+=15	Labuan
+=15/0501	W.P. Labuan
+=16	Sabah
+=16/1201	Beaufort
+=16/1202	Beluran
+=16/1203	Keningau
+=16/1204	Kinabatangan
+=16/1205	Kota Belud
+=16/1206	Kota Kinabalu
+=16/1207	Kota Marudu
+=16/1208	Kuala Penyu
+=16/1210	Kunak
+=16/1211	Lahad Datu
+=16/1212	Nabawan
+=16/1213	Papar
+=16/1214	Penampang
+=16/1216	Putatan
+=16/1217	Ranau
+=16/1218	Bahagian Sandakan
+=16/1219	Semporna
+=16/1220	Sipitang
+=16/1221	Tambunan
+=16/1222	Bahagian Tawau
+=16/1223	Tenom District
+=17	Putrajaya
+=17/1601	W.P. Putrajaya
+Kuala Lumpur	3.14	101.69	14/0401	Federal Territory of Kuala Lumpur|Gizlungzpoh|Kouala Loumpou|Kouala Loumpour|Kuala Lumpor|Kuala-Lumpur|Kuala-Lumpuro|Kualae-Lumpur|Kualalumpura|Kvala Lumpuras|Wilayah Persekutuan Kuala Lumpur|ji long po|kaulalampur|kawlalampexr|kolalampur|ku'a lalampura|ku'ala lupura|ku'alalampura|ku'alalumpura|kuallalumpuleu|kuararunpuru|kuyalalamapura|kvalalampura|kwala lambwr|kwala lmpwr|kwalalampwr|kwalalmbwr|kwalalmpwr|kwalalwmpwr
+Johor Bahru	1.47	103.76	01/0102	Baru|Bharu|Dzhokhor Bakhru|Dzhokhor-Baru|Dzohor Baru|Dzokhor Bakhru|Jahore Bahru|Johor|Johor Baharu|Johore|Johore Bahru|Johore Baru|Johore Bharu|Sin-san-su|johara baharu|joholeubalu|johora baharu|johora baru|johori bahiru|johorubaru|jokur paru|jwhr bhrw|jwhwr bhrw|xin shan|ya hor bah ru
+Kampung Baru Subang	3.15	101.53	12/1707	Subang
+Petaling Jaya	3.11	101.61	12/1707	Petaling Dzhaja|Petaling-Dzhaja|ba da ling zai ye|bytalyngh jaya|petalin jeya|peutallingjaya|ptalyng jaya|pytalnyg jaya
+Ipoh	4.58	101.08	07/0906	Ipo|Ipoha|Ipohas|Ipokh|Yi-po-su|aybwh|aypw|aypwh|ippo|xi poh|yi bao
+Shah Alam	3.09	101.53	12/1707	Sa Alam|Sach Alamas|Sahalama|Shakh Alam|Shakh-Alam|chah xa lam|sah alm|saha alama|sha a nan|sha ya nan|shah-alami|syaallam
+Subang Jaya	3.04	101.58	12/1707	Subang Dzhaja|shu bang|shu bang zai ye|subangjaya|swbang jaya|swbangh jaya
+Bukit Rahman Putra	3.22	101.56	12/1707	Bukit Rakhman Putra
+Pelentong	1.52	103.82	01/0102	Kangkar Plintong|Pelentung|Plentong|Plintong
+Malacca	2.20	102.24	04/0603	Bandaraya Melaka|Malaca|Malacca Town|Malaka|Malakka|Melaka|ma liu jia|marakka|mlaka|mlqa|myalakka
+Iskandar Puteri	1.39	103.62	01/0102	Nusajaya|Yisiganda|iskantar puttiri|yi si gan da gong zhu cheng
+Kota Bharu	6.12	102.24	03/0304	Bharu|Khota Baharu|Khota Bahru|Ko-ta-hap-lu-su|Kota Baharu|Kota Bahru|Kota Baru|Kota-Baru|ge da ba lu|kotabalu|kotabaru|kweta baru|kwta bharw
+Kuantan	3.81	103.33	06/0805	Koan-tan-su|Kuala Kuantan|Kuala Kuatan|guan dan|ku'antana|kuvantan|kuwanitani|kuyantana|kvantana|kwantan|kwn tan
+Kota Kuala Muda	5.59	100.37	02/0204
+Sungai Petani	5.65	100.49	02/0204	Sungai Patani|Sungaj Petani|Sungei Patani
+Selayang Baru Utara	3.25	101.67	12/1701	Selajang Baru Utara|Selayang
+Pasir Gudang	1.46	103.91	01/0102	Baxi Gudang|Pasir-Gudang|ba xi gu dang|pasyr gwdang
+Mukim Pulai	1.53	103.67	01/0102	Pulai|pu lai|velai
+Kota Kinabalu	5.97	116.07	16/1206	Jesselton|Kinabalu|Kota-Kinabalu|kotakinaballu|kotakinabalu|kotakinabaru|kweta kinabalu|kwta kynabalw|ya bi
+Kampung Larkin Lama	1.50	103.74	01/0102	Larkin
+Kota Damansara	3.15	101.58	12/1707
+Sandakan	5.84	118.12	16/1218	Elopura|Samdakan|San-ta-kin|Sandakan Town|cantakkan|san da kan|shan da gen|sndakan
+Kuala Terengganu	5.33	103.14	13/1505	Bandar Kuala Terengganu|Kuala Terenganu|Kuala Trengganu|Kuala-Trenganu|Kuala-Trengganu|Kvala Terenganu|Trengganu|Tringano|Tringganu|gua la deng jia lou|kaw la trang kanu|ku'ala terengaganu|ku'ala terenganu|kuallateuleng-ganu|kuaratorenganu|kuwala tereniganu|kuyala terenganu|kwala trnganw|kwala trnghanw|kwala trynjanw|kwala tyrnganw
+Taman Petaling	3.20	101.65	14/0401
+Alor Setar	6.12	100.36	02/0203	Alor Setaras|Alor Star|Alor-Setar|Alor-Star|Alostar|Alur Setar|Kota Setar|Loqstaq|Saiburu|Thai|Yaluo Shida|alloleuseutaleu|alora setara|alwr star|alwr sytar|arosuta|xlxrstar|ya luo shi da
+Kampung Kangkar Teberau	1.53	103.75	01/0102	Kangkai Tebrau|Kangkar Teberau|Tbrau|Teberau|Tebrau
+Kuching	1.55	110.33	11/1311	Kucingas|gu jin|ku ching|kuchin|kuciga|kucim|kucinga|kwchyng|kwtshyngh|kwtshynj|qwzyng
+Puchong	3.00	101.62	12/1707	Puchong New Village
+Seremban	2.73	101.94	05/0706	Cirampan|Fu-yung-su|Serehmban|Shuang Xi Wu Rong|Soghomban|Sungai Ujong|fu rong shi|hua cheng|sarembana|seremabana|serembana|seuleumban|srem ban|srmban|surenban
+Tawau	4.24	117.89	16/1222	Tavau|Tawao|dou hu|tavav|tawaw
+Setapak	3.21	101.73	12
+Kluang	2.03	103.32	01/0103	Keluang
+Muar	2.04	102.57	01/0108	Bandar Maharani|Muar town|ma po
+Miri	4.40	113.99	11/1319	Bandar Miri|Marabu|mei li|mili|myry
+Kapar	3.13	101.38	12/1704	jia bu qu|kappar
+Batu Caves	3.24	101.68	12/1701	Peshhery Batu
+Klang	3.04	101.44	12/1704	Kelang|Klangas|Klanq|Port Kelang|ba sheng|ba sheng shi|kalanga|keullang|killan|klagh|klaj|klam|klang syty|kuran|qlng
+Kajang	2.99	101.79	12/1702	Bandar kajang|Jiaying|jia ying
+Teluk Intan	4.02	101.02	07/0902	Telok Anson|Teluk Anson|Teluk-Intan|an shun|an shun shi|terokkuintan|teullug-intan
+Kampong Baharu Cheras Batu Sebelas	3.05	101.77	12/1702	Batu 11|Batu 11 Cheras|Cheras|Cheras Batu 11|Kampong Baharu Cheras Batu Sa-Belas|Kampong Bakharu Cheras Batu Sebelas
+Pasir Mas	6.05	102.14	03/0307
+Paya Terubong	5.37	100.28	09/1105	Long wei|Long-bue|Mukim 13|Paja Terubong|Paya terupon
+Sungai Buloh	3.21	101.56	12/1707	Sungai Bulokh|Sungai Buluh
+Bandar Seri Alam	1.50	103.88	01/0102	Seri Alam|Seri Alam City
+Taiping	4.85	100.73	07/0908	Bandar Taiping|Taipeng|Taipingo|Tajpin|tai ping|taipin|taippin
+Wangsa Maju	3.20	101.74	14/0401	Hawthornden|Vangsa Maju|Wangsa
+Bukit Mertajam	5.36	100.47	09/1103	Boukit Mertatzam|Bukit Mertadzamas|Bukit Mertarajam|Bukit-Mertadzham|Bukita Mertadzama|bukis meleutajam|bukit me xr ta cam|bukita maratajama|bukita martajama|bukita meratajama|bukita mrtajama|bwkyt myrtajam|bwkyt myrtajm|da shan jiao|pukkit mertajam
+Sepang	2.69	101.75	12/1709	Xue bang
+Bandar Sunway	3.07	101.61	12/1707	Bandar Sunvaj|Sunway|Sunway City
+Bandar Utama	3.15	101.61	14/0401
+Bukit Jalil	3.05	101.68	14/0401	Bukit Dzhalil
+Rawang	3.32	101.58	12/1701	Ravang|Wan Nao
+Sibu	2.30	111.82	11/1327	Fort Brooke|Siboe|shi wu|shibu|sybw
+Kuala Kubu Baharu	3.56	101.66	12/1703	Kuala Kubu|Kuala Kubu Bahru|Kuala Kubu Bakharu|Kuala Kubu Baru|Kuala Kubu Bharu|kola kupu paru|xin gu mao
+Kulim	5.36	100.56	02/0206
+Skudai	1.54	103.66	01/0102	Kampong Skudai|Kangkar Skudai|Scudai|Sekudai|Skudaj
+George Town	5.41	100.34	09/1105	Dzhordzhtaun|Dzordz Taun|Dzordztauna|Dzordztaunas|Georgetown|Gorgtauno|Khiau-chhu-su|Penang|Pinang|Pinang George Town|cxrc thawn|jaraja ta'una|jarj tavun|jarja ta'una|jojitaun|jorja ta'una|jrj tawn pnang|jwrj tawn|jwrj twn|jwrjtwn|qiao zhi shi
+Batu Pahat	1.85	102.93	01/0101	Bandar Penggaram|Batu-Pakhat (gorod)
+Sitiawan	4.22	100.70	07/0909	Simpang Ampat|Sitiavan
+Bintulu	3.17	113.03	11/1305	bintullu|byntwlw|min dou lu
+Bandar Tasik Puteri	3.29	101.47	12/1701	Puteri Lake City|Tasik Puteri|bndr tasyq vwtry
+Bercham	4.64	101.14	07/0906	Taman Bercham Aman
+Setia Alam	3.10	101.46	12/1707
+Bandar Bukit Raja	3.09	101.43	12/1704	Bukit Raja
+Kampung Pasir Gudang Baru	1.47	103.88	01/0102	Kampung Pasir Gudang
+Kampung Sungai Glugur	5.37	100.31	09/1105	Glugor|Kampong Glugor|Kampong Sungai Gelugor
+Masai	1.49	103.88	01/0102	Kangkar Masai
+Kampung Sungai Ara	5.33	100.27	09/1101	Kampong Sungai Ara|Sungei Ara
+Pasir Puteh	5.83	102.40	03/0308	Pasir Putekh|Pasir Putih
+Cheras	3.11	101.73	14	Chiau-nai|Tsiau-lai|Ziu Laai|ceras|jiao lai
+Tasek Glugor	5.48	100.50	09/1104	Gelugor|Gelugor  Seberang Perai|Tasek Gelugor|Tasek Gelugur|da xi niu ru e|tacek kulukor
+Bayan Lepas	5.30	100.26	09/1101	Bajan-Lepas|Mukim 12
+Seri Kembangan	3.03	101.72	12/1707	Serdang
+Ampang	3.15	101.77	14	Ampang Hilir|Ampang Jaya|Empangan|ampan|ampangjaya|an bang
+Titiwangsa	3.18	101.70	14/0401	Titivangsa
+Bukit Bintang	3.15	101.71	14/0401	Star Hill|Starhill
+Port Dickson	2.52	101.80	05/0704	Arang Arang Anchorage|Arang-Arang|Port-Dikson
+Maran	3.59	102.77	06/0807	Kampong Maran
+Butterworth	5.40	100.36	09/1104	Batervortas|Battervort|bat te xrweirth|batawasu|batrwwrt|bei hai|bei hai bin cheng|beoteowoseu|kolappurai
+Lahad Datu	5.02	118.33	16/1211	Lahad Datu Town|Lakhad-Datu|lakat tattu|na du|rahadatou
+Kuala Krai	5.53	102.20	03/0305	Kuala Kerai|Kuala Krail|Kuala Lebir
+Perling	1.48	103.68	01/0102
+Ijok	3.32	101.40	12/1706	Kampong Ijok|Kampung Ijok
+Bandar Mahkota Cheras	3.05	101.80	12/1702	Bandar Makhkota Cheras
+Sentul	3.18	101.68	14/0401
+Seri Manjung	4.20	100.67	07/0909	si li man rong|sri mancon
+Taman Melawati	3.21	101.75	12/1701	Malawati|Melawati|Taman Malawati
+Pagoh	2.15	102.77	01/0108	Paguh
+Labuan	5.28	115.25	15/0501	Namin|Victoria|Victoria Town|Viktorija|labu'ana|labuwani|labuyana|labwan|na min|rabuan
+Pendang	6.00	100.48	02/0209	Kampong Pendang|ben tong|pentan
+Bandar Kinrara	3.05	101.64	12/1707	Kinrara
+Kuala Nerus	5.37	103.02	13/1505	Guala Nilusi|gua la ni lu si xian
+Semenyih	2.95	101.84	12/1702	Semenyeh|Semeyih|cemini|semen'i|shi mao yue
+Marudi	4.18	114.32	11/1316	Claudetown
+Val Dor	5.25	100.49	09/1102	Hua Du Cun|Val d'Or|Val d’Or|Valley of Gold|hua dou|hua dou cun
+Kampung Manjoi	4.62	101.07	07/0906	Manjoi|wan rui
+Kepong	3.21	101.64	14/0401
+Damansara Damai	3.20	101.59	12/1707
+Kampung Sungai Kajang	3.42	101.17	12/1706	Kampong Sungai Kajang
+Cukai	4.25	103.42	13/1504	Chukai|Chukei|Mokuan|Telor Mokuan
+Parit Sulung	1.98	102.88	01/0101	Parit Sulong
+Cyberjaya	2.92	101.66	12/1709	Ciberjaya|Saybercaya|sai cheng|saibajaya|saibeojaya|sibexr ca ya
+Putatan	5.93	116.06	16/1214	Kampong Putatan|Putatan Station
+Donggongon	5.91	116.10	16/1214	Dongongon|dong gong an
+Keningau	5.34	116.16	16/1203	Kaningow|Kengingan|Kenin'nkaou|Keninga|Keningas|gen de yao|gen de yao xian|kenin'gau|kenin'gav|keninga'a'u|keninga'u|keningum
+Ulu Tiram	1.60	103.82	01/0102	Ulu Tiram Village|wu lu de nan|wu lu die nan
+Taman Senai	1.60	103.64	01/0105	Senai|shi nai
+Bandar Saujana Utama	3.21	101.48	12/1706	Saujana Utama|Saujana Utama City
+Serendah	3.36	101.60	12/1703
+Segamat	2.51	102.82	01/0110
+Kampung Baru Balakong	3.03	101.75	12/1702	Balakong|Kampong Baharu Balakong
+Yan Besar	5.80	100.37	02/0212	Yan|Yen
+Tanjong Malim	3.68	101.52	07/0901	Tanjung Malim
+Johor Jaya	1.54	103.81	01/0102	Rou fu zai ye|Roufu zaiye|Taman Johor Jaya|jokur jeya
+Perai	5.38	100.38	09/1103	Prai
+Taman Senawang Indah	2.69	101.99	05/0706	Senawang
+Gelang Patah	1.45	103.59	01/0102	Glang Patah
+Kangar	6.44	100.20	08/1001	Perlis|Poelit|Polit|jia yang|kang-aleu|kangara|kangaru|kangr|kanigari|kanjar|kankar|kngr
+Kulai	1.66	103.60	01/0105	Kuli
+Jelutong	5.39	100.32	09/1105	Ri luo dong
+Jitra	6.27	100.42	02/0205	ci tra|jittora|ri de la
+Semporna	4.48	118.61	16/1219	Semporna Settlement|Sempurna|Simporan|Simporna|cempurna|senporuna|xian ben na
+Kempas	1.55	103.70	01/0102
+Seremban 2	2.69	101.91	05/0706
+Parit	4.48	100.92	07/0910
+Kampong Sidam	5.53	100.57	02/0206	Sidam|xi tang
+Setia Tropika	1.55	103.72	01/0102
+Ara Damansara	3.12	101.59	12/1707
+Bukit Indah	1.48	103.66	01/0102
+Putra Heights	2.99	101.57	12/1707
+Temerluh	3.45	102.42	06/0811	Temerloh
+Simpang Renggam	1.82	103.31	01/0103	Simpang Rengam
+Kampong Dungun	3.22	101.32	07	Dungun|Kampong Dungan
+Serian	1.17	110.57	11/1326	Serian Bazaar
+Simpang Empat	4.95	100.63	07/0905	Semanggol|Simpang 4|Simpang Ampat|shi zi gang
+Kuala Selangor	3.35	101.25	12/1706	Kuala-Selangor|Selangor
+Kampung Bukit Baharu	2.22	102.29	04/0603	Kampong Bukit Baru
+Hulu Langat	3.11	101.81	12/1702	Ulu Langat
+Bandar Labuan	5.28	115.25	16
+Bukit Tengah	5.35	100.44	09/1103	wu ji ding ya
+Pandamaran	3.01	101.42	12/1704
+Kota Tinggi	1.74	103.90	01/0104	Bandar Kota Tinggi|Kota Tuiggi
+Bau	1.42	110.15	11/1302
+Padang Serai	5.51	100.55	02/0206
+Kuchai Lama	3.08	101.69	14/0401	Kuchai|Taman Kuchai
+Putrajaya	2.94	101.69	17/1601
+Sri Petaling	3.07	101.69	14/0401	Bandar Baru Sri Petaling|Seri Petaling
+Taman Melati	3.22	101.72	14/0401
+Bentong Town	3.52	101.91	06/0801
+Teluk Panglima Garang	2.91	101.47	12/1705	Telok Panglima Garang|teluk panlima karan|zhi luo bang li ma jia lang
+Sungai Siput	4.39	101.19	07/0906	Selatan|Sungei Sipid
+Niah	3.86	113.72	11/1319	Kampong Niah
+Bandar Sri Damansara	3.19	101.61	12/1707	Sri Damansara City
+Banting	2.81	101.50	12/1705
+Bedong	5.73	100.51	02/0204	Bedung
+Sri Aman	1.25	111.45	11/1330	Bandar Sri Aman|Simanggang|Simmangang|Simmanggang
+Batu Gajah	4.47	101.04	07/0906	Batu Gaah
+Bangi	2.90	101.78	12/1702	Kampong Bangi|ban'gi|bangy  sylngwr|bngy|panki|wan yi
+Elmina	3.19	101.52	12/1707
+Taman Permas Jaya	1.51	103.82	01/0102	Permas Jaya
+Kampung Perak	3.87	102.59	06/0804	Perak
+Bandar Baharu	5.13	100.50	02/0202	Bandar Bahru|Bandar Bharu
+Sarikei	2.12	111.52	11/1324	Seriki|Siriki|salikei
+Durian Tunggal	2.31	102.28	04/0601	Liulian Dongge|liu lian dong ge|turiyan tunkal
+Mentakab	3.49	102.35	06/0811	Mentekab|choan:mentagab|mentakap|wen de jia
+Rompin	2.71	102.50	05/0702
+Taman Greenwood	3.23	101.70	12/1701	Greenwood|Greenwood Park
+Pontian Besar	1.51	103.38	01/0109	Pontian|ben zhen
+Bentung	3.53	101.90	06/0801	Benton|Bentong
+Nibong Tebal	5.17	100.48	09/1102	Nibon Tebal|Nibong Tebai|Nibong Tebalas|Nibong Tepal|Nibong-Tebal|Nibongtebala|Nibung Tebal|Nimpon'nk Tempal|gao yuan|ni bng te bal|nibam tebala|nibamga tibila
+Raub	3.79	101.86	06/0809	lao wu
+Bandar Tun Hussein Onn	3.05	101.76	12/1702	Tun Hussein Onn
+Bangsar	3.13	101.67	14/0401
+Bukit Gambir	2.21	102.65	01/0106
+Taman Sri Sinar	3.19	101.65	14/0401
+Kampong Pangkal Kalong	5.92	102.22	03/0304
+Lumut	4.23	100.63	07/0909
+Kuala Kangsar	4.77	100.93	07/0907	Kangsar|Kouala Kan'nksar|Kuala Kangsa|Kuala Kangsaro apskritis|Kuala-Kangsar|Kualakangsara|gua la jiang sha|kaula kangsar|kaulag kangsar|kaw la kang sar|kolakancar|ku'ala kangasara
+Sipitang	5.08	115.55	16/1220	Sipitong|cipittan nakaram|shi bi dan|shi bi dan xian
+Bandar Country Homes	3.33	101.53	12/1701	Country Homes|Country Homes City
+Kampung Setia	3.24	101.53	12/1701	Gombak Setia|Setia
+Klebang Besar	2.22	102.20	04/0603	Kelebang Besar
+Kampung Baharu Nilai	2.80	101.80	05/0706	Kampong Baharu Nilai|Kampong Bahru Nilai|Kampong Nilai|Kampung Bharu Nilai|Nilai|Rulai|ru lai
+Padang Rengas	4.77	100.85	07/0907	Rengas|patan renkas|xiao shan
+Kampung Alor Mengkudu	6.09	100.39	02/0203	ya luo meng gu dou
+Limbang	4.75	115.01	11/1313
+Kampung Ayer Keroh	2.27	102.28	04/0603	Air Keruh|Ayer Keroh
+Taman Tun Dr Ismail	3.15	101.63	14/0401	Ttdi
+Jawi	5.22	100.49	09/1102
+Betong	1.40	111.52	11/1304	Beton'nk|Betonga|Betongas|baitonga|berang|betam|betang|betanga|beton|bex tng|bytwnj|bytwnj   sarawak
+Kamunting	4.88	100.73	07/0908	Kemunting|gan wen ding|kamuntin
+Petagas	5.91	116.05	16/1216
+Tangkak	2.27	102.55	01/0106	Tangkah
+Alam Damai	3.06	101.74	14/0401
+Bukit Kerinchi	3.11	101.67	14/0401	Bangsar South
+Denai Alam	3.16	101.52	12/1707
+Sibu Jaya	2.24	111.97	11/1327
+Sungai Lalang	5.70	100.51	02/0204
+Selama	5.22	100.69	07/0904	Selamar
+Dungun	4.78	103.42	13/1502	Kuala Dungun
+Jerantut	3.94	102.36	06/0804
+Mukah	2.89	112.09	11/1320	Muka
+Gerisek	2.21	102.71	01/0106	Gereck Kampong|Gerisik|Grisek
+Kapit	2.00	112.93	11/1310	Kapit Fort
+Sungkai	4.00	101.32	07/0901	Sungkaj|Sungkei|cunkai nakaram|song xi
+Sik	5.83	100.75	02/0211	Sik Dalam|Syed
+Kudat	6.89	116.82	16
+Kawasan Penempatan Ulu Benut Lima	1.74	103.32	01/0103	Ulu Benut 5
+Kawasan Penempatan Ulu Benut Tiga	1.75	103.28	01/0109	Ulu Benut 3
+Kawasan Penempatan Ulu Sungai Benut	1.75	103.28	01/0103	Ulu Benut Sungai
+Taman Pelangi	2.43	102.68	01/0110
+Kampung Kerubong	2.30	102.25	04/0603	Kampong Kerubong|Kampong Krubong|Krubong
+Tatau	2.88	112.85	11/1331	da dao
+Pekan	3.48	103.40	06/0808	bei gen|pekkan|pkan
+Bandar Nabawan	5.04	116.43	16/1212	Nabawan|Nebawan
+Bahau	2.81	102.40	05/0702
+Kuala Kurau	5.02	100.43	07/0905	Kuala Kura
+Taman Seremban Jaya	2.68	101.97	05/0706	Seremban Jaya|long cheng hua yuan
+Gerik	5.42	101.13	07/0903	Grik|gryq|kirik|yi li
+Lahat	4.54	101.04	07/0906
+Mont Kiara	3.17	101.65	14/0401
+Chemor	4.72	101.12	07/0906	Cemur|Chemur
+Bakri	2.04	102.65	01/0108	Bakeri|Bukit Bakri
+Kuah	6.33	99.84	02/0207	Kuakh|Kuan|Kwah|Langkawi
+Bidur	4.12	101.28	07/0901	Bidor
+Taman Scientex	1.51	103.92	01/0102	Scientex|Scientex Park
+Taman Universiti	1.53	103.62	01/0102	University Town|da xue cheng|tamana i'unibharsiti
+Tokai	6.03	100.41	02/0209	duo jie
+Gemas	2.58	102.61	05/0707	Gomeh|jin ma shi
+Sebauh	3.12	113.27	11/1305
+Rembau	2.59	102.09	05/0705
+Tambunan	5.72	116.40	16/1221	Tibabar
+Kampong Masjid Tanah	2.35	102.12	04/0601	Masjid Tanah
+Tanah Merah	5.80	102.15	03/0309	Tanah Merak
+Beluru	3.98	114.10	11/1316
+Hutan Melintang	3.88	100.93	07/0902	Utan Melintang|ban gang|uttan melintan
+Tampin	2.47	102.23	05/0707
+Ulu Kelang	3.18	101.77	12/1701	Ulu Klang
+Sungai Dua	5.44	100.43	09/1104
+Tapah Road	4.17	101.20	07/0901	Tapah Lu|da ba lu|tappa rotu
+Parit Buntar	5.13	100.49	07/0905
+Siburan	1.37	110.40	11/1311	17th Mile Bazaar
+Kubang Semang	5.40	100.46	09/1103
+Permatang Kuching	5.46	100.38	09/1104
+Yong Peng	2.01	103.07	01/0101	Sri Bertam|Yongping|yong ping
+Sungai Besar	3.67	100.99	12/1708	Kampong Sungei Besar|cunkai pecar|da gang
+Lundu	1.67	109.85	11/1315	Kampong Lundu
+Bandar Sri Sendayan	2.67	101.87	05/0706	Sendayan|Sri Sendayan|Sri Sendayan City
+Sungai Udang	2.27	102.14	04/0603	cunkai utan|shuang xi wu lang
+Lawas	4.86	115.41	11/1312	lao yue
+Taman OUG	3.07	101.68	14/0401	Overseas Union Garden
+Cangkat Jong	3.99	101.12	07/0902	Changkat Jong|ceng ji rong
+SS2	3.12	101.62	14/0401	Sungai Way-Subang 2
+Tebedu	1.03	110.36	11/1326	Tepedu
+Batu Berendam	2.25	102.25	04/0603	Berendam|ba zhu an nan|pattu pirantam
+Bandar Puncak Alam	3.24	101.43	12/1706	Puncak Alam
+Taman Desa	3.11	101.69	14/0401
+Jenjarum	2.87	101.49	12/1705	Jenjarom
+Kampung Jelutong Tengah	1.47	103.57	01/0102
+Kanowit	2.10	112.15	11/1309	Fort Emma|jia na yi|jia na yi xian|kanovit|kanwyt
+Kertih	4.51	103.45	13/1504	Kerteh|Kertikh|Kuala Kerteh|ju cha|ke xr tea h|kertte
+Kuala Penyu	5.57	115.60	16/1208	Kuala Peyu|Kwala Penyu|gua la ban you|gua la ban you xian|kaw la pexyu|kola penyu|kuallapeun-yu
+Balik Pulau	5.35	100.24	09/1101	Balek Pulau|Mukim 5|balyk pwlayw|fu luo shan bei|palik pulav
+Ladang Seri Kundang	3.29	101.52	12/1701	Pengkalan Kundang
+Pekan Nenas	1.51	103.51	01/0109	Pekan Nanas
+Peringat	6.03	102.28	03/0304
+Bandar Tun Razak	2.90	102.89	06/0810	Bandar Jengka|Tun Razak
+Kampung Tanjung Minyak	2.27	102.20	04/0603	Kampong Tanjong Minyak|Tanjong Minyak|Tanjung Minyak
+Simunjan	1.38	110.75	11/1328
+Bukit Tambun	5.27	100.46	09/1102
+Batu Arang	3.32	101.47	12/1701	Arang
+Kampung Sedenak	1.71	103.53	01/0105	Sedenak|Sedenak Village
+Belaga	2.70	113.78	11/1303	Belaga Fort
+Tanjung Sepat	2.66	101.56	12/1705	Kampong Tanjong Sepat|Tanjong Sepat
+Batu Kurau	4.97	100.80	07/0908
+Mersing	2.43	103.84	01/0107
+Batu Anam	2.58	102.71	01/0110	Batu Enam
+Labis	2.38	103.02	01/0110
+Kampung Batu Empat	1.78	103.87	01/0104	Batu 4|Batu Empat|Batu Empat Lekir|Kampong Batu Ampat|Kampong Batu Empat
+Bandar Baru Salak Tinggi	2.81	101.74	12/1709	New Salak Tinggi City|Salak Tinggi
+Kampung Teluk Kumbar	5.29	100.25	09/1101	Mukim 11|Telok Kumbar|Teluk Kumbar
+Marang	5.21	103.21	13/1506	Kuala Marang|Kualla Merang
+Kuang	3.26	101.55	12/1701
+Dalat	2.67	112.08	11/1306
+Paka	4.64	103.44	13/1502	Kampong Paka|Packa|Pak
+Bagan Serai	5.01	100.54	07/0905
+Hulu Yam Lama	3.45	101.64	12/1703	Ulu Yam|Ulu Yam Lama
+Maradong	2.08	111.62	11/1318
+Alor Gajah	2.38	102.21	04/0601	Alor Gajeh|Alur Gajah|alor kaja|alwr gaja|ya luo ya ye
+Bukit Beruntung	3.42	101.56	12/1703
+Batang Berjuntai	3.38	101.42	12/1706	Bestari Jaya|Betang Berjuntai|ba ding yan dai|beis ta ri ca ya|pestari jeya
+Batu Feringgi	5.47	100.25	09/1105	Batu Ferringhi
+Desa Petaling	3.08	101.71	14/0401
+Kampung Hutan Arau	6.43	100.28	08/1001	Arau
+Kampung Selang	2.35	102.88	01/0108	Kampong Selang|Selang
+Pelabuhan Klang	3.00	101.39	12/1704	Pelabohan Klang|Pelabuhan Kelang|Pelabuhan Kelang Selatan|Port Kalang|Port Kelang|Port Klang|Port Sweetenham|Port Swettenham
+Tropicana Indah	3.14	101.59	12/1707	Tropicana
+Selangau	2.52	112.33	11/1325	Pekan Selangau
+Bandar Putra Kulai	1.65	103.63	01/0105	Putra Kulai
+Gua Musang	4.88	101.97	03/0302
+Seminyih	2.95	101.85	12/1702	Bandar Seminyih|Shi Mao Yue
+Pokok Sena	6.17	100.52	02/0210	bo ge xian na
+Sungai Jawi	5.20	100.49	09/1102
+Kuala Pilah	2.74	102.25	05/0703	Kuala Lipis
+Daro	2.52	111.43	11/1307
+Kampung Minyak Beku	1.80	102.90	01/0101	Kampong Minyak Beku|Minyak Beku
+Kampung Teluk Air Tawar	5.48	100.38	09/1104	Kampung Teluk Ayer Tawar|Teluk Air Tawar|Teluk Ayer Tawar
+Ranau	5.95	116.66	16/1217	lanau
+Papar	5.73	115.93	16/1213	'pappar|ba ba|ba ba xian|papaleu
+Kampong Kadok	6.00	102.25	03/0304
+Kuala Kedah	6.10	100.30	02/0203	Kedah Port|Kouala Kentach|Kuala-Kedakh|ji da gang kou|kola keta
+Kuala Ketil	5.60	100.65	02/0201	gua la ji di|kola kettil
+Kampung Cheng	2.26	102.22	04/0603	Cheng|Kampong Cheng
+Kawasan Perindustrian Cheng	2.26	102.23	04	Cheng
+Pulai	5.65	100.90	02/0201
+Kampar	4.30	101.15	07/0906
+Saratok	1.73	111.33	11/1323	Seratok|sha la zhuo|shi la zhuo xian
+Kampung Baru Ulu Melaka	6.35	99.79	02/0207	Ulu Melaka
+Changloon	6.43	100.43	02/0205	Canglun|Changlun|cang lun|xiang long|zhang lun
+Kampung Kupang	5.64	100.85	02/0201
+Horizon Hills	1.46	103.65	01/0102
+Relau	5.33	100.28	09/1105	Mukim 10
+Glugor	5.37	100.31	09/1105
+Merlimau	2.14	102.43	04/0602	Kampong Telok Merlimau
+Seputeh	3.12	101.68	14/0401
+FELDA Chini	3.37	102.94	06/0808	Chini
+Lunas	5.43	100.53	02/0206
+Teloi Kanan	5.72	100.66	02/0201
+Kampung Jeli	5.70	101.83	03/0303	Jeli|jly|ri li
+Kampung Simpang Renggam	1.83	103.30	01/0103	Kampong Simpang Rengam
+Parit Raja	1.87	103.11	01/0101
+Bukit Rambai	2.26	102.18	04/0603
+Bukit Gemuroh	5.30	100.21	09/1101	Mukim 9
+Kepala Batas	5.52	100.43	09/1104	Jia Pao Ba Di|Kapala Batas
+Kampung Bertam Ulu	2.29	102.19	04/0603	Bertam|Bertam Ulu|Bertam Ulu Village
+Wakaf Baharu	6.12	102.20	03/0310	Huaka Balu|Wakaf Bharu|hua ka ba lu|waqf bharw
+Ayer Itam	5.40	100.28	09/1105	Air Itam
+Kampung Teluk Kemang	2.46	101.86	05/0704	Kampong Telok Kemang|Telok Kemang
+Anak Bukit	6.18	100.38	02/0203	Kampong Anak Bukit|Kampung Anak Bukit
+Desa Parkcity	3.19	101.63	14/0401
+Lukut	2.57	101.83	05/0704	lu gu|lukkut|lwkwt
+Kampung Tanjung Karang	3.42	101.18	12/1706	Tanjong Karang
+Pantai Remis	4.46	100.63	07/0909	Kampong Pantai Remis|Pantei Remis|ban tai|pantay remis
+Padang Besar	6.38	100.30	02/0205
+Kampung Machap Baru	2.38	102.33	04/0601	Kampong Machap Baharu|Machap Baru
+Gurun	5.82	100.47	02/0204	Kampung Gurun
+Beaufort	5.35	115.75	16/1201
+Kinarut	5.82	116.05	16/1213	Kinarut Station|jing na lu|kinaruto
+Kampung Ayer Molek	2.21	102.33	04/0603	Kampong Ayer Molek
+Pengerang	1.37	104.11	01/0104	Kampong Pengerang
+Pakan	1.88	111.68	11/1321
+Kuala Lipis	4.18	102.05	06/0806
+Julau	2.02	111.92	11/1308	Nanga Julan|Nanga Julau|jwlaw|lu lou xian
+Bandar Tenggara	1.87	103.62	01/0104	Tenggara|dong nan zhen
+Engkilili	1.14	111.67	11/1330	Engkelili|ying ji li li
+Muadzam Shah	3.06	103.09	06/0808	Bandar Muadzam Shah|Muadzam Shah City
+Pantai Cenang	6.29	99.73	02	Pantaj Chenang|Pantaj-Senang|Pantaj-Tengakh
+Pudu	3.13	101.72	14/0401	Pudoh
+Seri Iskandar	4.36	100.98	07/0910
+Keruh	5.72	101.00	07/0903	Keroh|Kroh|Pengkalan Hulu
+Cherang Ruku	5.87	102.49	03	Kampong Cherang Ruku|Kampung Cerang Ruku
+Padang Endau	2.66	103.62	01/0107	Bandar Endau|Endau|Kuala Endau
+Kampung Chuping	6.50	100.26	08/1001	zhu bin
+Bemban	2.27	102.37	04/0602	Benbam|pempan|wang wan
+Pusa	1.58	111.25	11/1304
+Tanjung Bungah	5.46	100.28	09/1105	Tanjung Bunga|dan rong wu ya
+Pengkalan Chepa	6.17	102.29	03/0304	Pengkalan Cepa
+Kuala Perlis	6.40	100.13	08/1001	Kampong Kuala Perlis|Kampong Perlis|Perlis Port|bo li shi gang kou
+Sungai Pelek New Village	2.65	101.70	12/1709
+Kampung Kunak	4.69	118.25	16/1210	Kampong Kunak|Kunak|gu na|gu na xian|kunakku
+Guar Chempedak	5.86	100.46	02/0212	Cempedak|E zhan bi le|Hilly Land
+Bagan Datuk	3.99	100.78	07/0902	Bagan Datoh|Bagan Datok
+Bagan Tiang	5.12	100.42	07/0905
+Jertih	5.73	102.49	13/1501	Jerteh
+Kampung Titi Tinggi	6.64	100.26	08/1001	Kampung Titi Tinggi Ulu|zhi zhi ding yi
+Layang Layang	1.82	103.48	01/0103
+Sungai Koyan	4.22	101.80	06/0806	Sungai Koyan 1|Sungai Koyan 2|Sungai Koyan 3
+Matu	2.68	111.53	11/1317
+Mambang Di Awan	4.27	101.15	07/0906	Mambang Diawan|mampan ti avan|wan bang diao wan
+Kelapa Sawit	1.67	103.53	01/0105	Sawit|jia la ba sha wei
+Sekinchan	3.51	101.10	12/1708	Kampong Sekinchang|Sekincan|Selinchan
+Sebuyau	1.52	110.93	11/1328	Sebuyau Kampong|shi wu yao
+Buloh Kasap	2.55	102.76	01/0110	Buluh Kasap
+Lenggeng	2.86	101.94	05/0706	Lengging
+Kampong Datuk Keramat	3.17	101.73	14/0401	Datuk Keramat|Datuk Keramat Village
+Jinjang	3.21	101.66	14/0401	J-Town|zeng jiang
+Tongkang Pechah	1.92	102.96	01/0101	Kampong Tongkang Pechah|zhong jiang
+Sintok	6.44	100.52	02/0205	Sintuk
+Bandar Laguna Merbok	5.69	100.50	02/0204	Laguna Merbok
+Kampong Merbok	5.72	100.42	02/0204	Bandar Merbok|Merbok
+Kota Belud	6.35	116.43	16/1205	Khota Balud|gu da mao lu|gu da mao lu xian|kotta pelut
+Kota Samarahan	1.46	110.49	11/1322
+Lenggong	5.11	100.97	07/0903	Lenggongdalen|Valle di Lenggong|lengagona|lenkon|ling long|rengon xi gu
+Paloh	2.19	103.20	01/0103	Paluh
+Tanjung Tokong	5.46	100.31	09/1105	Tanjong Tokong|dan rong dao guang
+Kuala Pahang	3.53	103.46	06/0808	Kampong Kuala Pahang|Kampong Pahang|Pahang|Pahang Tua Hulu|gua la peng heng|kwala bahanj
+Kepala Batas	6.20	100.41	02/0203	Kepala Bataih|Kepala Batas  Kedah
+Kampung Bukit Tinggi, Bentong	3.35	101.83	06/0801	Bukit TInggi  Bentong
+Tumpat	6.20	102.17	03/0310
+Kuala Sungai Baru	2.36	102.04	04/0601	Kuala Sungai Baharu
+Juru	5.31	100.44	09/1103	Rou Fu
+Kampong Bakai	5.53	100.73	02/0201
+Gemencheh	2.53	102.40	05/0707	Gemencheh Baharu|Gemencheh Bahru
+Proton City	3.74	101.54	07/0901	Bandar Raya Proton|Bandaraya Proton|Proton
+Bandar 16 Sierra	2.97	101.65	12/1709	16 Sierra
+Brickfields	3.13	101.68	14/0401
+Rengit	1.68	103.15	01/0101
+Pulau Sebang	2.46	102.23	04/0601
+Chaah	2.25	103.05	01/0110	Caah|Kangkar Chaah
+Kobang	4.44	118.69	16	Kampung Kobang
+Bandar Baru Enstek	2.75	101.77	05/0706	Baru Enstek|Enstek|Enstek New Town
+Batu Kawan	5.26	100.43	09/1102	ba dou jiao wan
+Kampung Kundassang	5.98	116.57	16/1217	Kampong Kundassan|Kundasang|Kundassan
+Kampung Jerlun	6.21	100.27	02/0205	Jerlun|Kampong Jerlun
+Spaoh	1.50	111.50	11/1304	shi ba he fu xian
+Bandar Springhill	2.60	101.86	05/0704	Springhill|Springhill City
+Ayer Molek	2.20	102.32	04/0603	Air Molek|Bukit Lintang
+Sungai Sumun	3.89	100.85	07/0902	Sumun
+Kampung Tanjung Keling	2.23	102.17	04/0603	Kampong Tanjong Keling|Kampong Tanjong Kling|Tanjong Keling|Tanjong Kling|Tanjung Keling|Tanjung Kling
+Kuala Rompin	2.82	103.48	06/0810	Bandar Rompin|Bandar Rompin Lama|Rompin|kola rompin|yun bing
+Bandar Baru Ayer Itam	5.39	100.28	09/1105	Farlim
+Kinabatangan	5.59	117.85	16/1204
+Kemasik	4.43	103.45	13/1504	Kampong Kemasik|Kumasi
+Kampung Kuala Balah	5.42	101.92	03/0303	Kuala Balah
+Penaga	5.53	100.38	09/1104
+Taman Ikan Emas	3.12	101.72	14/0401	Golden Fish|Ikan Emas
+Teluk Mas	2.17	102.32	04/0603	Telok Mas|zhi luo an
+Ayer Hangat	6.42	99.82	02/0207	Air Hangat|Ehjr-Khangat|Kampong Ayer Hangat
+Bandar Penawar	1.55	104.23	01/0104	Desaru
+Mutiara Damansara	3.16	101.61	14/0401
+Padang Mat Sirat	6.35	99.73	02/0207	Kampung Padang Masirat|Kampung Padang Mat Sirat|Kampung-Padang-Masirat|Padang Masirat
+Pangkor	4.21	100.57	07/0909	Kampong Raja Bayang|Pangkur
+Parit Jawa	1.96	102.64	01/0108	Jawa
+Taman Rajawali	5.89	118.05	16/1218
+Telaga Batu	5.47	100.23	09
+Ketengah Jaya	4.57	103.32	13/1502	FELDA Kerteh 1|FELDA Kerteh 4|FELDA Kerteh 6|Kerteh 1|Kerteh 4|Kerteh 6
+Song	2.02	112.55	11/1329	Song Fort
+Pantu	1.14	111.12	11/1330	Pantu Bazaar|Pasar Pantu
+Ulu Kinta	4.67	101.22	07
+Lubok Antu	1.04	111.83	11/1314
+Kampong Tajar	6.10	100.42	02/0210	Tajar
+Kampung Siong	5.79	100.91	02/0201	Kampong Siong
+Karak	3.40	102.03	06/0801
+Beruas	4.50	100.78	07/0909	Bruas
+Gunong	6.19	100.34	02/0203	Kampung Gunong
+Simpang Empat	5.28	100.48	09/1102	Simpang Ampat
+Simpang Empat	6.03	100.40	02/0203	Simpang 4
+Bagan Datoh	3.98	100.78	07/0902
+Bandar Parklands	2.97	101.46	12/1704	Bandar Bukit Tinggi 3|Bayuemas|Bukit Tinggi 3|Bukit Tinggi 3 City|Parklands|Parklands City
+Kampung Umbai	2.16	102.35	04/0602	Umbai
+Laman Permai	3.17	101.54	12/1707	Laman Permai  U5|Subang Bestari
+Balingian	2.93	112.54	11/1320	Baligian
+Kampung Sok	5.77	100.73	02/0211	Sok
+Bandau	6.52	116.75	16/1207	Bandau Kota Marudu
+Sabak Bernam	3.77	100.99	12/1708	Sabah|Sabak|Sobak Bernam
+Bandar Botanic	2.99	101.44	12/1704	Bandar Botanik|Botanic City
+Pekan Serkat	1.30	103.49	01/0109	Kampong Serkat|Serkat
+Kampung Tawar Besar	5.56	100.81	02/0201	Kampong Tawar Besar
+Kampung Bagan	1.85	102.86	01/0101	Bagan|Kampong Bagan
+Seremban 3	2.67	101.93	05/0706
+Tanjung Piandang	5.07	100.38	07/0905	jiao tou|tancon piyantan
+Kampung Teh	3.96	102.35	06/0804	Teh
+Tikam Batu	5.59	100.44	02/0204
+Pasir Panjang	2.43	101.94	05/0704
+Ringlet	4.42	101.38	06/0803
+Kampung Simpang Pulai	5.71	101.00	07/0903	Kampong Simpang Pulai|Simpang Pulai
+Pantai Belimbing	2.34	102.26	04/0601	Belimbing|Kampong Pamai Belimbing|Kampong Pantai Belimbing
+Binatang	2.17	111.63	11/1318	Bandar Bintangor|Binatan|Bintangor
+Debak	1.57	111.42	11/1304	dbak|ning mu
+Kuala Nerang	6.26	100.61	02/0208
+Kampung Pondok Upih	5.34	100.23	09/1101	Kampong Pondok Upeh|Mukim 6|Mukim 6  Daerah Barat Daya|Pondok Upeh|Pondok Upih
+Dengkil	2.86	101.68	12/1709	dei ngkil|long xi|tenkil
+Meru	3.14	101.44	12/1704
+Alor Merah	6.17	100.38	02/0203
+Glenmarie Estate	3.08	101.58	12/1707	Glenmarie
+Kampung Pering	6.38	100.34	02/0205	Kampong Perin|Perin|Pering
+Sematan	1.80	109.77	11/1315	Simatan
+Tanah Rata	4.46	101.38	06/0803	Cameron|Tana Rata
+Nanga Medamit	4.47	114.92	11/1313
+Kampung Cangkat Jering	4.78	100.72	07/0908	Changkat Jering|cankat jerin|xin lu kou
+Sundar	4.89	115.21	11/1312	Sundar Bazaar
+Serdang	5.20	100.62	07	Bandar Serdang|Gedong
+Pusing	4.49	101.01	07/0906
+Ayer Hitam	1.92	103.18	01/0101	Air Hitam|Bandar Seramik
+Kampung Batu Lima	5.79	100.69	02/0211	Batu 5|Batu 5 Sik|Batu Lima Sik
+Felda Gugusan Adela	1.48	104.18	01/0104	Adela|FELDA Kledang|FELDA Sening|Kledang|Perkampungan (Felda) Adela Tunggal Sening & Keleda|Sening
+Roban	1.92	111.33	11/1323
+Templer Bestari	3.29	101.64	12/1701	Taman Templer|Templer|Templer Park
+Slim River	3.83	101.40	07/0901	Sungai Selim|cilim rivar|shi lin he
+Teras	3.74	101.81	06/0809	Tras|dou lai
+Kemajuan Tanah Lok Heng Barat	1.72	104.09	01	Lok Heng
+Rembia	2.33	102.21	04/0601	wen miao
+Gedangsa	3.73	101.40	12/1703	FELDA Gedangsa
+Kampung Pulai	5.66	100.89	02/0201	Kampong Pulai
+Niyor	2.09	103.28	01/0103	Nyiur
+FELDA Soeharto	3.68	101.39	12/1703	FELDA Sungai Tengi|Kampong Soeharto|Kampung Soeharto|Soeharto|Sungai Dusun|Sungai Tengi
+Kemajuan Tanah Bukit Goh	3.91	103.26	06/0805	Bukit Goh|FELDA Bukit Goh
+Kangkong	6.00	100.34	02/0203	Kampong Kuala Kangkong|Kampung Kuala Kang Kung|Kampung Kuala Kangkong
+Oya	2.87	111.88	11/1306	Dya
+Kampung Olak Lempit	2.84	101.59	12/1705	Olak Lempit
+Kemayan	3.14	102.36	06/0802	jin ma yang
+Langgar	6.15	100.43	02/0210
+Long Lama	3.77	114.40	11/1316
+Bandar Al-Muktafi Billah Shah	4.61	103.21	13/1502	Al-Muktafi Billah Shah|Al-Muktafi Billah Shah City
+Eco Sanctuary	2.94	101.54	12/1705	Bandar Eco Sanctuary|Eco Santuari
+Kampung Wakaf Stan	6.08	102.29	03/0304	Stan|Wakaf Stan
+Kampong Gunong	5.72	101.75	03/0303	Gunong
+Melor	5.97	102.29	03/0304	Melur
+Sungai Kob	5.43	100.64	02/0206	Kampung Sungai Kob
+Machap	2.39	102.29	04/0601	Bukit Bulat|Kampung Baharu Bukit Bulat|Kampung Bukit Bulat
+Kampung Ayer Puteh	5.18	100.60	02/0202	Ayer Puteh|Kampong Ayer Puteh
+Kampong Sijangkang	2.94	101.46	12/1705	Kampung Sijangkang|Sijangkang
+FELDA Maokil	2.30	102.97	01/0108	Maokil
+Bongawan	5.53	115.85	16/1213	Bangawan Station
+Kampung Naga Lilit	5.48	100.55	02/0206	Kampong Nega Lilit|Naga
+Titi	3.00	102.08	05/0701
+Chaah Bahru	2.10	103.02	01/0101
+Kampong Tanjong Chat	6.15	102.25	03/0304	Chat|Tanjong Chat|Tanjung Chat
+Batu Tiga	3.08	101.55	12/1707
+Tebengau	6.05	100.33	02/0203	Kampong Tebengau|Kampung Tebengau
+Bagan Samak	5.09	100.56	02/0202
+Pengkalan Kundor	6.08	100.36	02/0203	Kampong Pengkalan Kundor|Kampung Pengkalan Kundor|wan jia jun le
+Maludam	1.65	111.03	11/1304	yu nan fu xian
+Kampung Padang Lalang	6.16	100.31	02/0203	Kampong Padang Lalang|Padang Lalang
+Kampung Oran	6.47	100.25	08/1001	Oran
+Bukit Damansara	3.15	101.65	14/0401	Damansara|Damansara Heights
+Tenom	5.12	115.94	16/1223
+Simpang	4.82	100.70	07/0908
+Kemajuan Tanah Rentam	3.27	102.62	06/0802	FELDA Rentam|Rentam
+Bukit Pinang	5.93	100.45	02/0212
+Au Long	4.85	100.72	07/0908	Aulong
+Kampung Kilim	6.41	99.85	02/0207	Kilim
+Kampung Sungai Penchala	3.16	101.63	14/0401	Kampong Sungai Penchala|Penchala River Village|Sungai Penchala
+Sungai Lembing	3.92	103.04	06/0805	lin ming|swnjay lymbynj
+Bukit Kayu Hitam	6.52	100.42	02/0205
+Mantin	2.82	101.89	05/0706
+Kodiang	6.40	100.31	02/0205
+Kampung Asun	6.33	100.33	02/0205
+Lurah Bilut	3.66	101.89	06/0801
+Kampung Bongor	5.70	100.91	02/0201
+Kampung Air Lanas	5.78	101.89	03/0303
+Kemajuan Tanah Tembangau	3.03	102.52	06/0802
+Kampung Kuala Muda	5.57	100.34	09/1104
+Kemajuan Tanah Tementi	3.27	102.61	06/0802
+Padang Hang	6.21	100.30	02/0203
+Kota Sarang Samut	5.95	100.36	02/0212
+Taman Kota Sarang Semut	5.98	100.40	02/0209
+Derga	6.12	100.39	02/0203
+Kampung Pantai Aceh	5.42	100.20	09/1101
+Kampong Tok Bali	5.89	102.48	03
+Kampung Kok	6.37	99.68	02/0207
+Kampong Sungai Batu	5.32	100.70	02/0202
+Taman Mount Austin	1.56	103.78	01/0102
+Kampung Sirusa	2.50	101.84	05/0704
+Long Bedian	3.80	114.73	11/1316
+Budu	1.77	111.50	11/1321
+Lingga	1.35	111.17	11/1330
+Forest City	1.34	103.59	01
+Kampong Menumbok	5.30	115.37	16/1208
+Kampung Batu Feringgi	5.47	100.24	09/1105
+Kangkar Baru	1.99	103.08	01/0101
+Kota Warisan	2.82	101.69	12/1709
+Sungai Bakap	5.22	100.50	09/1102
+Sala Kechik	5.98	100.35	02/0203
+Kampung Sungai Terap	5.29	100.63	02/0206
+Ajil	5.08	103.09	13/1503
+Taman Sepang Putra	2.62	101.70	12/1709
+Trusan	4.78	115.27	11/1312
+Kampung Baharu Paroi	2.72	102.00	05/0706
+Bekok	2.30	103.13	01/0110
+Inanam	5.99	116.13	16/1206
+Batang Kali	3.47	101.64	12/1703
+Batu Hitam	5.39	100.23	09/1101
+Batu Itam	5.40	100.22	09/1101
+Kampung Lubok Merbau	6.02	100.73	02/0208
+Kampung Sungai Udang Besar	5.16	100.43	09/1102
+Kampong Chenderong Balai	4.13	101.08	07/0902
+Assam Jawa	3.30	101.29	12/1706
+Telaga Mas	6.17	100.47	02/0210
+Lepai	6.08	100.37	02/0203
+Data Kakus	2.65	113.62	11/1331
+Kerling	3.59	101.60	12/1703
+Kuala Klawang	2.94	102.07	05/0701
+Kampung Chui Chak	4.05	101.17	07/0902
+Ujong Pasir	2.19	102.27	04/0603
+Kemajuan Tanah Chemplak	2.38	102.94	01/0110
+Beluran	5.90	117.56	16/1202
+Morib	2.75	101.44	12/1705
+Dabong	5.38	102.01	03/0305
+FELDA Taib Andak	1.73	103.65	01/0105
+Ayer Tawar	4.31	100.76	07/0909
+Nanga Merit	2.28	113.13	11/1310
+Chenderong	4.41	101.05	07/0906
+Kampung Labohan Dagang	2.80	101.62	12/1705
+Kuala Teriang	6.36	99.72	02/0207
+Igan	2.82	111.71	11/1317
+Wallace Bay	4.26	117.67	16/1222
+Kemajuan Tanah Sebertak	3.26	102.60	06/0802
+Semerah	1.88	102.78	01/0108
+Selama Kedah	5.23	100.68	02/0202
+Bandar Permaisuri	5.52	102.75	13/1507
+Alur Pongsu	5.03	100.58	07/0905
+Mahang	5.33	100.75	02/0206
+Belawai	2.23	111.22	11/1307
+Kampong Sungai Rusa	5.38	100.22	09/1101
+Kampung Ulu Tris	2.67	101.67	12/1709
+Kampong Chap	6.05	102.35	03/0301
+Kemajuan Tanah Ulu Tebrau	1.64	103.76	01/0102
+Kampung Kuala Linggi	2.39	101.97	04
+Kampung Tebong	2.44	102.33	04/0601
+Mulu	1.68	111.38	11/1323
+Kampung Ramuan China Kechil	2.43	102.08	04/0601
+Neram Satu	4.01	103.28	13/1504
+Kampung Pengkalan Gelong	6.19	100.38	02/0203
+Lubok China	2.45	102.07	04/0601
+Kampung Kangkar Pulai	1.56	103.59	01/0105
+Kuala Baram	4.59	113.99	11/1319
+Menglembu	4.56	101.05	07/0906
+Bukit Ibam	3.16	102.98	06/0810
+Teluk Bahang	5.46	100.22	09/1101
+FELDA Semenchu	1.57	104.10	01/0104
+Kuala Pegang	5.64	100.81	02/0201
+Rantau	2.59	101.96	05/0706
+Kampung Permatang Pasir	5.37	100.21	09/1101
+Permatang Pasir	5.42	100.44	09/1103
+Padang Tengku	4.23	101.99	06/0806
+Kampung Relau	5.23	100.56	02/0202
+Kampung Kuala Matu	2.72	111.47	11
+Kampung Kuala Besut	5.83	102.55	13/1501
+Kuala Besut	5.83	102.56	13/1501
+Redang Panjang	5.12	100.78	07/0904
+Kampung Bukit Jering	5.48	101.91	03/0303
+Rantau Panjang	6.02	101.98	03/0307
+Ceruh	3.90	101.81	06/0809
+Taman Naga Emas	3.08	101.70	14/0401
+Kampung Enggor	4.83	100.97	07/0907
+Kemajuan Tanah Bukit Aping Timur	1.83	104.02	01/0104
+Kampung Bukit Bunga	5.83	101.90	03/0309
+Gelung Pepuyu	4.37	100.82	07/0910
+Kampung Lambor Kanan	4.27	100.90	07/0910
+Sungai Durian	4.32	101.05	07/0906
+Kampung Padang Cina	5.44	100.58	02/0206
+Alor Janggus	6.17	100.31	02/0203
+Kemajuan Tanah Sungai Pancing Utara	3.84	103.16	06/0805
+Lubok Buntar	5.14	100.59	02/0202
+Taman Dusun Setia	2.71	101.96	05/0706
+Sungai Chenaam	5.15	100.41	09/1102
+Ayer Baloi	1.59	103.33	01/0109
+Kemajuan Tanah Sungai Pancing Timur	3.82	103.20	06/0805
+Kemajuan Tanah Bukit Kepayang	3.32	102.58	06
+Nyalas	2.43	102.47	04/0602
+Bagan Pulau Ketam	3.02	101.27	12/1704
+Kampung Tekek	2.81	104.16	06
+Kemajuan Tanah Bukit Besar	1.77	103.71	01/0104
+Kuala Geris	5.38	102.07	03/0305
+Padang Sira	6.36	100.34	02/0205
+Senggarang	1.75	103.05	01/0101
+Kampung Lalang	5.79	100.90	02/0201
+Kampung Sungai Rusa	5.38	100.22	09/1101
+Limbong	6.13	100.42	02/0203
+Kemajuan Tanah Bukit Easter	1.75	104.08	01/0104
+Simpang Pertang	2.94	102.26	05/0701
+Bukit Jambul	5.33	100.29	09/1105
+FELDA Bukit Damar	3.54	102.12	06/0811
+Mukim Tioman	2.78	104.17	01/0107
+Kuala Sanglang	6.26	100.20	02
+Kampong Wang Tepus	6.25	100.48	02/0205
+Kampung Gula	4.93	100.47	07/0905
+Kampung Sri Jaya	3.83	101.93	06/0809
+Kemajuan Tanah Sungai Pancing Selatan	3.79	103.17	06/0805
+Pontian Kechil	1.49	103.39	01/0109
+Behrang Stesen	3.74	101.45	07/0901
+Kampung Bukit Beruang	2.24	102.28	04/0603
+Bandar Sungai Mati	2.15	102.57	01/0106
+Titi Gajah	6.20	100.39	02/0203
+Kampung Batang Melaka Ulu	2.46	102.41	04/0602
+Kampung Gedung Siam	3.69	102.96	06/0805
+Kemajuan Tanah Simpang Waha	1.76	104.07	01/0104
+Kampung Kuala Selama	5.24	100.68	02/0202
+Kampung Baru	3.17	101.70	14/0401
+FELDA Kemansul	3.29	102.23	06/0801
+Kemajuan Tanah Chemplak Barat	2.39	102.93	01/0110
+Kampong Indarasabak	4.30	118.17	16/1222
+Sungai Baharu	6.16	100.33	02/0203
+Kampung Dong	3.90	101.89	06/0809
+Kampung On Lok	2.47	102.38	04/0602
+Metro City New Township	1.57	110.31	11/1311
+FELCRA Lubek Sireh	6.65	100.22	08/1001
+Malim Nawar	4.35	101.12	07/0906
+Terung	4.72	100.73	07/0908
+Rasa	3.50	101.63	12/1703
+Kemajuan Tanah Pasir Raja	1.76	103.67	01/0104
+Kampung Pasir Panjang	5.30	100.18	09/1101
+Kemajuan Tanah Bukit Aping Barat	1.83	103.99	01/0104
+Kampung Parit Panjang	5.71	100.75	02/0201
+Kampong Sungai Kechil Ulu	5.11	100.54	02/0202
+Cenderiang	4.27	101.23	07/0901
+Kampung Telaga Papan	5.76	102.64	13/1501
+Kukup	1.32	103.44	01/0109
+Kampung Ladang Sawit Lepar	3.58	103.10	06/0808
+Lengkuas	6.03	100.38	02/0203
+Gopeng	4.47	101.17	07/0906
+Linggi	2.49	102.01	05/0704
+Kampung Simpang Durian	3.10	102.22	05/0701
+Kampung Sungai Acheh	5.15	100.42	09/1102
+Tanjung Rambutan	4.67	101.15	07/0906
+Blue Valley	4.58	101.41	06/0803
+Hendrop	4.72	101.55	03/0302
+Kampung Kobah	5.97	100.43	02/0209
+Kampung Kuala Sepetang	4.54	100.66	07/0908
+Mawai	1.87	103.96	01/0104
+Penyabong	1.63	104.15	01/0104
+Eburu	4.60	115.72	16/1220
+Kampung Cangkat Keruing	4.38	100.69	07/0909
+Kemajuan Tanah Inas Utara dan Selatan	1.77	103.61	01/0105
+Berincang	4.49	101.39	06/0803
+Brinchang	4.49	101.39	06/0803
+Kampung Parit Belahan Tampok	1.66	103.19	01/0101
+Kampung Wakaf Sku	6.12	102.24	03/0304
+Kampong Cherang Hangus	6.03	102.35	03/0301
+Bekenu	4.05	113.84	11/1319
+Kampung Haji Kudong	5.58	100.36	02/0204
+Kemajuan Tanah Bukit Ramon	1.75	103.73	01/0104
+Kangkar Sedili Kecil	1.75	104.15	01/0104
+Kampung Batu Sembilan Luar	4.35	103.39	13/1504
+Empaong	1.42	111.53	11/1304
+Gambang	3.71	103.10	06/0805
+Batu Niah	3.80	113.75	11/1319
+Bukit Fraser	3.71	101.74	06/0809
+Kampung Bukit Hantu	6.36	99.78	02/0207
+Kampung Seelong	1.63	103.70	01/0105
+Tampoi	1.50	103.70	01/0102
+Tanjung Rhu	6.45	99.82	02/0207
+Taman Desa Kemandol	2.94	101.57	12/1705
+Nenasi	3.14	103.44	06/0808
+Kg Ramayah	5.88	116.09	16/1214
+Kampong Bukit Tinggi	6.20	100.43	02/0210
+Kampung Lemal	6.03	102.14	03/0307
+Ketereh	5.96	102.25	03/0304
+Pulai Chondong	5.87	102.23	03/0306

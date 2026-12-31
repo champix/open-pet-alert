@@ -1,0 +1,192 @@
+=02	Al Bahah Region
+=02/10972271	Al ‘Aqīq
+=05	Medina Region
+=06	Eastern Province
+=06/10972331	Al Aḩsā’
+=06/10972332	Al Jubayl
+=08	Al-Qassim Region
+=08/10972308	Governorate of Unaizah
+=10	Riyadh Region
+=10/10972320	Ar Riyāḑ
+=11	'Asir Region
+=11/10972262	An Nimas
+=11/10972263	Sabt Al Alayah
+=11/10972269	Tathlīth
+=13	Ha'il Region
+=14	Mecca Region
+=15	Northern Borders Region
+=16	Najran Region
+=16/10972374	Khubāsh
+=16/10972375	Najrān
+=16/10972376	Sharūrah
+=17	Jazan Region
+=17/106043	Ḩarūb
+=19	Tabuk Region
+=20	Al Jawf Region
+=20/10972289	Al Qurayyāt
+Jeddah	21.49	39.19	14	Chidda|Cidda|Ciddae|Cidde|Djedda|Djeddah|Djidda|Dschidda|Dzeda|Dzedda|Dzhida|Dzhidda|Dzhiddae|Dzhiddat|Dzhidde|Dzhyda|Dzida|Dzidd|Dzidda|Dzsidda|Dzudda|Gedda|Gidda|Gido|Iedda|Jaddah|Jedda|Jida|Jidda|Jiddah|Jidde|Judah|Juddah|Tzenta|Yida|Yidda|Zhidda|gdh|jada|jdh|jdt|jeda|jeddaha|ji da|jitta|yid dah
+Riyadh	24.69	46.72	10	Al-Riad|Al-Riyad|Ar Riyadh|Ar-Riaad|Ar-Rijad|Ar-Riyad|Ar-Riyod|Ehr-Rijad|Ehr-Ryjad|Er-Rijad|Er-riyad|Riaad|Riad|Riade|Riadi|Riado|Riadum|Riant|Rihad|Rijad|Rijada|Rijadas|Riyad|alryad|er-riadi|li ya de|liyadeu|raiyadha|ri'ada|ri'adha|riyada|riyadha|riyado|riyat|ryad|ryyad|Ər-Riyad
+Makkah	21.43	39.83	14	A Meca|La Meca|La Mecca|La Mecque|Macoraba|Maekkae|Makka|Makkah al Mukarramah|Makkah al Mukarraman|Makkah al-Mukarramah|Meca|Mecca|Mecka|Meice|Meka|Mekao|Meke|Mekka|Mekkah|Mekke|Mekko|mai jia|mak kah|maka|mkh|mkt|mkt almkrmt
+Madinah	24.47	39.61	05	Al Madina|Al Madinah|Al Madinah al Munawwarah|Al Medina|Al-Madinah al-Munawwarah|El Medina|Lathrippa|Madina|Madinah al-Munawwarah|Madinat|Maedinae|Mediina|Medin|Medina|Medinae|Medine|Medino|Medyna|Medzina|Yathrib|almdynt|almdynt almnwrh|almdynt almnwrt|ma di nah|mai de na|matina|mdynh
+Dammam	26.43	50.10	06	Ad Dammam|Ad-Dammam|Ad-Damman|Daemmam|Damam|Damamas|Damman|Ed Dammam|Ntamam|aldmam|da man|dam'mam|dam'mama|damama|damami|danmamu|dmam|xad dam mam
+Sulţānah	24.49	39.59	05	Sultanakh
+Buraydah	26.33	43.97	08	Buraeydae|Buraida|Buraidah|Burajda|Burayda|brydh|bura'idaha|buraidaha|buraydat|burayida
+Ta’if	21.27	40.42	14	Ta'if|At Ta'if|At-Ta'if|At-Ta’if|Aţ Ţā’if|Daa'if|Eht-Taif|Taef|Taif|Taifa|Taifas|Taifum|Tayif|Toif|altayf|ta yi fu|ta'ifa|ta'iph|ta'ipha|taifu|taip|taipeu|taipha|tayf|tayiph|tayyf|xat t xxif
+Tabuk	28.40	36.57	19	Gabouk|Tabouk|Tabukas|Tabuuk|Taebuk|Tebuek|Tebuk|ta bu ke|tabuka|tabukeu|tabuki|tabukk|tabuku|tbwk
+Ha'il	27.52	41.69	13	Hael|Hail|Hajel|Hayil|Khail'|haila|hairu|hayela|hayl
+Najrān	17.49	44.13	16	Nacran|Nadzhran|Najraan|Necran|najarana|najirani|najuran|njran
+Al Kharj	24.16	47.33	10	Al Khardj|Ehl'-Khardzh|El-Harc|alkhrj
+Khamis Mushait	18.30	42.73	11	Chamis Musaitas|Chamis Muschait|Chamis Muszajt|Hamis Musajt|Hamis Musayt|Khamis Mushayt|Khamis-Mushait|Khamis-Mushajt|h'mys mwsyyt|hai mi si mu xie te|hamiseumusyaiteu|kamicu mucait|khamis musaitt|khamisa musa'ita|khamisa-musaitha|khmys mshyt
+Al Hufūf	25.36	49.59	06	Al Hofuf|Ehl'-Khufuf|El'-Khufuf|Hofuf|Huefuf|Hufuf|alhfwf|hfwf|hwpwp
+Al Mubarraz	25.41	49.59	06	Ehl'-Mubarraz|almbrz
+Hafar Al-Batin	28.43	45.97	06	Al Hafar|Hafar|Hafar al Batin|Haffar El Batin|Khafar Al-Batin
+Thuqbah	26.26	50.20	06	Al Thaqbah|Ath Thuqbah|Eht-Tukba|Thuqba|althqbt
+Al Jubayl	27.02	49.62	06/10972332	Ainain|Ainan|Al Jubail|Al'-Dzhubajl'|Al-Dschubail|Al-Dzubajl|Al-Jubayl|Dzhubail'|Dzubail|El-Cuebeyl|El-Cübeyl|Jubail|Jubail al Bahri|Jubayl|Jubayl `Aynayw|Jubayl al Bahri|`Aynayn|aljbyl|g'wbyyl|jbyl|Əl-Cuebeyl|Əl-Cübeyl
+Şabyā	17.15	42.63	17	Al-Sabya|As Sabya|Sab'ja|Sabie|Sabiya|sbya
+Abha	18.22	42.51	11	AEbha|Abga|Abh|Abkha|Ebha|aba|abaha|abeuha|abuha|ai bo ha
+Yanbu	24.09	38.06	05	Janbu|Yambo|Yanbu al-Bahar|Yanbu' al Bahr|Yanbu`|Yanbu` al Bahr|Yenbo|Yenbo` al Bahar
+Unaizah	26.10	44.00	08	Unaizakh
+Khobar	26.28	50.21	06	Al Khobar|Al Khubar|Al-Chubar|Al-Khobar|Alkhobar|Ehl'-Khubar|El Huber|El'-Khubar|Hubar|ala-khobara|alkhbr|khbr|kobaleu
+Arar	30.98	41.04	15	Ara`ar|Aruar|arara|araru
+Sakakah	29.97	40.21	20	Sakaka|Skaka|sai ka kai|sakakaha|sakakahi|skakh
+Az Zulfī	26.30	44.82	10	Az Zilfi|Zilfi|alzulfi
+Bīshah	20.00	42.61	11	Bisha|Bishakh|Qal`at Bishah|bysht
+Jizan	16.89	42.55	17	Cizan|Cızan|Djayzan|Djazan|Dzhizan|Gazan|Gizan|Jaizan|Jazan|Jezan|Jizon|Qizan|jijana|jizana|jizani|jyzan
+Qurayyat	31.33	37.34	20/10972289	Al Qurayyat|An Nabk|An Nabk Abu Nakhlah|Gurayat|Kurajjat|Nabek|alqryat
+Sabt Alalayah	19.58	41.96	11/10972263	Sabt Al Alaya|Sabt Alalajakh
+Dhahran	26.29	50.11	06	Dahahron|Dahran|Dakhran|Dhahram|Dharaan|Ntachran|Zahran|Zhahran|alzhran|dahrani|dalan|daran
+Al Qaţīf	26.57	50.01	06	Ehl'-Katif|El Katif|Qatif|alqtyf
+Al Bahah	20.01	41.47	02	Al'-Bakha|Baha|Ehl'-Bakha|El Baha|ala baha|albahh|albaht|arubaha|ba ha
+Ad Dawādimī	24.51	44.39	10	Ad Dawadami|Ad Duwadami|Al-Dawadimi|Duwadami|Duwadimi
+Tārūt	26.57	50.04	06	Darin Fort|Tarut fort|tarwt
+Ar Rass	25.87	43.50	08	Al Russ|Ar Pas|Ar Rasa|Ar Rasas|Ar-Ras|Ar-Rass|El Russ|Er Ras|Rass|al laseu|alras|alrs
+Bariq	18.93	41.93	11
+Rābigh	22.80	39.03	14	Rabegh|Rabigh Qasr
+Ash Shafā	21.07	40.32	14	Ash-Shafa|alshfa
+Al Līth	20.15	40.27	14	Lith
+Abū ‘Arīsh	16.97	42.83	17	Abu 'Arish|Abi `Arish|Abu `Arish|Abu al `Arish
+Sayhāt	26.48	50.05	06	As Saihat|As Sayhat|Saihat|Sihat|syhat
+Ţurayf	31.67	38.66	15	Turaif
+King Faisal Military City	28.45	45.97	06
+Ras Tanura	26.71	50.07	06	Cape Tannura|Ra's Tannurah|Ra's Tanura|Ra's at Tannurah|Rahaima|Rahimah|Ras Tannura|Ras Tanoura|Ras Tanurah|Ras at Tannura|Ras-Tannura|Ras-Tanura
+Ad Dir‘īyah	24.75	46.54	10	Ad Dir'iyah|Ad Dir`iyah|Ad Dir’iyah|Al-Dir`iyya|Dara'iyah|Dara’īyah|Dariya|Deraya|Dhahara|Dhariyah
+Al Khafjī	28.44	48.49	06	Ra's al Khafji|Ra’s al Khafjī
+Baljurashi	19.86	41.56	02	Baljarshi|Baljurshi|Beljurashi|Biljurshi|bljrshy
+Al Badā’i‘ al Wusţá	25.99	43.74	08	Al Bada'i' al Wusta|Al Bada'i`|Al Bada'i` al Wusta|Al Badaeya
+Umluj	25.02	37.27	19	Umm Lej|Umm Lujj|amlj
+Ranyah	21.25	42.85	11	rnyt
+Şafwá	26.65	49.96	06	Safwah|sfwy
+Afif	23.91	42.92	10	`Afif
+Al Bukayrīyah	26.14	43.66	08	Bukayriyah|Keriya|albukayriat
+‘Irqah	24.68	46.61	10	'Irqah|'Arjah|Arqa|`Irqah|’Arjah|’Irqah
+Raḩīmah	26.71	50.06	06	Rahaima
+Turaif	31.67	38.66	15	At Turayf|Et Turaif|Mahattat al Turayf|Mahattat at Turayf|Turayf|Tureyf|tryf|tu lai fu
+Ţubarjal	30.50	38.22	20	Tabarjal|tbrjl
+Taymā’	27.62	38.54	19	Tayma'|Taima|Taimah|Taymah|Teima|Tejma
+Ad Dilam	23.99	47.16	10	Dilam|aldlm
+Al Mithnab	25.86	44.22	08	Al Midnab|Al Miznab|Midhnib|Mudhnib|almdhnb
+Al-`Ula	26.61	37.92	05	Al Ola|Al `Ula|Al'-Ula|Dadan|Dedan|ddn|dydan|ou la
+Shaqra	25.24	45.25	10	Ash Shaqra'|Ash Shaqrā’|Shagra|Shaqra'|Shaqrah|Shaqrā’
+Ḥawṭah Banī Tamīm	23.50	46.88	10
+Fayfā’	17.28	43.14	17	Fayfa'|Faifa|Suq al Ithnayn
+Laylá	22.29	46.72	10	Laila|Lailah|Laylah
+Abqaiq	25.93	49.67	06	Abaqaiq|Abkaik|Abkaikas|Abkajk|Abkayk|Abqaik|Abqayq|Bukajk|Bukayk|Buqayq|Madinat Abqaiq|abeukaikeu
+Al Khurmah	21.91	42.03	14	Khurma|Khurmah
+Turubah	28.26	42.92	13	trbt
+Badr Ḩunayn	23.78	38.79	05	Badr|Badr Hunain
+Thuwal	22.28	39.11	14	Tuwal
+Şāmitah	16.60	42.94	17	Samta
+Al Wajh	26.23	36.46	19	Alwejh|Wajj|Wej|Wejh|alwjh
+Al ‘Awwāmīyah	26.59	49.98	06	Al 'Awwamiyah|'Awamiyah|Al `Awamiyah|Al `Awwamiyah|Awamiya|’Awāmīyah
+Ḑamad	17.10	42.78	17	dmd
+Ḩaql	29.29	34.95	20	Al Haql|El Haql|Hagl|Hagul|Haikl|Hakl|Haqal|Hegl
+Riyāḑ al Khabrā’	26.07	43.55	08	Riyad al Khabra'|Al-Khabra
+King Khalid Military City	27.91	45.55	06	KKMC|Medinat Al Malek Khaled Al Askariyah
+Rumāḩ	25.56	47.16	10	Ar Rimah|Ar Rumah|Rimah|Ruma|rmah
+An Nimas	19.15	42.12	11/10972262	alnmas
+As Sulayyil	20.46	45.58	10	As Sullayyil|Sulaiyil
+Al Mash‘ilīyah	17.76	44.47	16/10972375	Al Mash'iliyah|Al-Mish'aliah|AlMash`iliyah
+Turabah	21.21	41.63	14	Ramadan|Taraba|Turaba|Turbah
+Al Jumūm	21.62	39.70	14	Al Jumun|Jumum|aljmwm
+Duba	27.35	35.69	19	Daba|Dhaba|Diba|Zbe|Ziba'|dba
+Aţ Ţaraf	25.36	49.73	06	Al-Taraf|altrf
+Qaisumah	28.31	46.13	06	Al Qaysumah|Al-Kajsuma|Ehl'-Kajsuma|Gaisum|Gaisun|Kaysume|al-Qaysuma|alqyswmh|alqyswmt|gai su mai|kaisuma|qyyswmh
+Mahd adh Dhahab	23.50	40.88	05	Cradle of Gold|Mahad Dhahab|Mahd Dhahab|Mahd el-Dahab
+Khulayş	22.16	39.32	14	Khulais
+‘Inak	26.52	50.03	06	'Inak|Anak|Anek|Anik|`Ank|`Inak
+Sarāt ‘Abīdah	18.09	43.13	11	Sarat 'Abidah|Sarat`Abidah
+Baq‘ā’	27.91	42.39	13	Baq'a'|Baq`a'|Baqa'a|Baqa’a
+Al ‘Aqīq	20.27	41.66	02/10972271	Al 'Aqiq|Al `Aqiq|`Aqiq
+Al ‘Aqīq	20.65	41.42	02	Al 'Aqiq|Al `Aqiq|Aqiq|Umm ad Damar
+Al Khabrā’	26.07	43.62	08	Al Khabra'|Khabrah|Khobara
+Al Baţţālīyah	25.43	49.63	06
+Al Munayzilah	25.38	49.67	06	Al Munaizilah|Manaizlah|Manzilah|Minazla
+‘Uyūn al Jiwā’	26.50	43.63	08	'Uyun al Jiwa'|'Ayun|Al `Uyun|`Uyun|`Uyun al Jiwa'|`Uyun al Qasim|’Ayūn
+Al Majāridah	19.13	41.92	11
+Al Hayāthim	24.17	47.24	10	alhyathm
+Tanūmah	27.10	44.13	08	Tanuma
+Ḩabūnā	17.85	44.02	16	hbwna
+Al Qurayn	25.48	49.60	06	Al Ghuraim|Al-Qurain|Qarain
+Umm as Sāhik	26.65	49.92	06	Umm es Sahich|Umm-as-Sahak
+Sājir	25.18	44.60	10	As Sajir|sajr
+Qibah	27.40	44.33	08	Qiba'|Qibbah|Qibā’|qbt
+Al Awjām	26.56	49.94	06	Ajam|Ajam al Qatif|Al Ajam|El Ajam|Lajam|alawjam
+Az̧ Z̧abyah	17.12	42.67	17	Al Zabyah|AzZabyah|Zabya'|Zabyah|alzbyt
+Farasān	16.70	42.12	17
+King Abdullah City	22.45	39.12	14	King Abdullah Economic City
+‘Uqlat aş Şuqūr	25.83	42.20	08	'Uqlat as Suqur|Aqlat al Suqur|`Aqlat as Suqur|`Uglat as Suqur|`Uqlat al Qusur|`Uqlat as Suqur
+Dhahabān	18.10	41.62	17	dhhban
+Al Mindak	20.16	41.28	02	Al Mindaq|Mandak|Mendak
+Al Arţāwīyah	26.50	45.35	10	Al Irtawiya|Artawiyah|Artawiyya|alartawyt
+Al Jubayl	25.40	49.65	06/10972331	Al'-Dzhubajl'|Al-Jubail
+Al Qārah	25.42	49.67	06	El Qara|Qarah
+Marāt	25.07	45.46	10	Marah|Marrat|mrat
+Al Jafr	25.38	49.72	06	Bab-al-Jafar|Djafar|Jafar|Jafr|aljfr
+Al ‘Uyaynah	24.91	46.38	10	Al 'Uyaynah|Al `Uyaynah|Al ’Uyaynah|`Ayaina
+Şuwayr	30.12	40.39	20
+Al Wadī‘ah	17.06	47.09	16/10972376	Al Wadi'ah|Al Wadi`ah|Al Wuday`ah|Wudayah
+Tumayr	25.70	45.87	10	tmyr
+Al Jubaylah	24.91	46.45	10	Al Jubaila|Jabailah|Jubaila|aljbylt
+At Tūbī	26.56	49.99	06	Tobi
+Al Jarādīyah	16.58	42.91	17
+Al Muwayh	22.43	41.76	14	Al Jadid
+Khubāsh	17.56	44.75	16/10972374	khbash
+As Saffānīyah	27.97	48.73	06	Ra's as Saffaniyah|Ra’s as Saffaniyah|Safania|Safaniya
+Al Mulaydā’	26.32	43.79	08	Al Mulayda'
+Al Hadā	21.36	40.28	14	alhda
+Ayn Ibn Fuhayd	26.77	44.21	08	Ain ibn Fuhaid|`Ayn Ibn Fuhayd
+Al Markaz	25.40	49.73	06
+Dukhnah	25.36	43.62	08	Dokhna|dkhnt
+Mislīyah	17.46	42.56	17	Masliya|Masliyah|mslyt
+Ash Shuqayrī	17.13	42.83	17	Shuqayri|alshqyry
+Al Muţayrifī	25.48	49.56	06	Al Mutairifi|Matairafi|Muteirfeh|Umm Terfi|almtyrfy
+Mizhirah	16.83	42.73	17	mzhrt
+Al Ju‘aymah	26.75	49.90	06	Al Ju'aymah
+Ad Darb	17.72	42.25	17	Darb|aldrb
+Julayjilah	25.50	49.60	06	Julaijilah
+Mulayjah	27.27	48.42	06	Mulaidja|Mulaija
+Al Fuwayliq	26.44	43.25	08	alqwylq
+Tabālah	19.95	42.40	11	Tabala
+Adh Dhibiyah	26.03	43.16	08	aldhybyh|aldhybyh alqsym|aldhybyh balqsym|aldhybyh fy alqsym|aldhybyt|aldhybyt alqsym|aldhybyt balqsym|aldhybyt fy alqsym|dhybyh|dhybyh alqsym|dhybyt|dhybyt alqsym
+Yadamah	18.53	44.20	16
+Al Ḩulwah	23.44	46.79	10
+Ash Shamli	26.86	40.33	13
+Ash-Shaqīq	17.72	42.03	17
+Al-Juwain	17.54	42.85	17/106043
+Ar Rayn	23.54	45.52	10
+Badr al-Janūb	17.89	43.71	00
+Ain AlBaraha	24.76	43.77	10
+Wed Alnkil	25.43	42.83	08
+shokhaibٍ	24.49	46.27	10
+Udhailiyah	25.14	49.30	06
+Alrmtheiah	24.74	42.96	08
+Shaybah	22.59	54.10	06
+Al Awdīyah	17.54	43.00	17/106043
+Al Majma‘ah	25.91	45.36	10/10972320	Al Majma'ah
+Khaybar	25.71	39.28	05
+Mānjid	17.43	42.92	17/106043
+Tathlīth	19.53	43.52	11/10972269
+Unaizah	26.09	43.96	08/10972308
+Wasā‘	17.48	42.90	17/106043	Wasa'
+Wādī Rāzān	17.47	42.84	17/106043
+Ḩijin	17.41	42.99	17/106043

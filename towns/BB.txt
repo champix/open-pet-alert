@@ -1,0 +1,27 @@
+=01	Christ Church
+=02	Saint Andrew
+=03	Saint George
+=04	Saint James
+=05	Saint John
+=06	Saint Joseph
+=07	Saint Lucy
+=08	Saint Michael
+=09	Saint Peter
+=10	Saint Philip
+=11	Saint Thomas
+Bridgetown	13.11	-59.62	08	Bridzhtaun|Bridztaun|Bridztaunas|Brigtauno|The Bridge Town|beulijitaun|brydj tawn|bu li qi dun|burijjitaun
+White Hill	13.21	-59.58	02
+Speightstown	13.25	-59.64	09
+Oistins	13.07	-59.55	01
+Bathsheba	13.21	-59.53	06
+Hastings	13.08	-59.60	01
+Mile and a Quarter	13.27	-59.62	09
+Holetown	13.19	-59.64	04
+Six Cross Roads	13.12	-59.48	01
+Crane	13.10	-59.45	10
+Crab Hill	13.32	-59.64	07
+Blackmans	13.19	-59.55	06
+Greenland	13.26	-59.58	02
+Checker Hall	13.28	-59.64	07
+Four Cross Roads	13.17	-59.52	05
+Welchman Hall	13.19	-59.58	11

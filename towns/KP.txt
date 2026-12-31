@@ -1,0 +1,146 @@
+=01	Chagang
+=03	South Hamgyong
+=06	South Hwanghae
+=07	North Hwanghae
+=09	Kangwŏn-do
+=11	P'yŏngan-bukto
+=11/2039624	Uiju County
+=12	Pyongyang
+=13	Yanggang-do
+=14	Nampo
+=15	South Pyongan
+=15/1866790	Yangdŏk-kun
+=15/1869013	Sunch’ŏn-si
+=15/1869039	Sukch’ŏn-gun
+=17	North Hamgyong
+=17/2038910	Yŏnsa-gun
+=18	Rason
+=18/2042641	Najin
+=19	Kaesong
+Pyongyang	39.03	125.75	12	Binh Nhuong|Heijo|Heijo-fu|Heizyo|Heizyo Hu|Hpyeng-yang|P'yongyang|P'yongyang-si|P-hjong-jang|Pchenjanas|Pchjongjang|Phenian|Phenjan|Phenjana|Phyeng-yang|Phyong-yang|Pienyang|Pingyang|Pion'gian'nk|Pion'nkgian'nk|Piongiang|Pionguiangue|Pionyang|Pjoengjang|Pjongian|Pjongjang|Pjongjango|Pkhen'jan|Pkhenjan|Pxenyan|Pyeongyang|Pyoengyang|Pyongyang-si|bywnghyangh|peiyngyang|pi'ongayanga|ping rang|ping rang shi|piyam iyam|piyonyan|pkheniani|pyamgayanga|pyang yang|pyeong-yang|pyeong-yangjighalsi|pyeong-yangsi|pyon'gyang|pyongayanga|pywng yang|pywngyang
+Hamhŭng	39.92	127.54	03	Hamheung|Hamhungas|Hamhungo|Hienhing|Kanko|Khamkhyn|hamahuga|hamahum|hamahunga|hamheungsi|hamhwngh|hmhwng|xian xing shi
+Namp’o	38.74	125.41	14	Namp'o|Channampo|Chinnamp'o|Chinnamp’o|Chinnanpo|Nambo|Nampkho|Nampo|Tinnanpo|Treaty Port|Tschin-nam-p-ho|nam pw|namapo|nambw|nan pu
+Sunch’ŏn	39.43	125.93	15/1869013	Sunch'on|Junsen|Sunch'on-dong|Sunch'on-up|Sunchon|Sunch’ŏn-dong|Sunch’ŏn-ŭp
+Hŭngnam	39.84	127.63	03	Hungbong-ni|Hungdogi-dong|Hungdogil-tong|Hungdok-2-dong|Hungdok-tong|Hungdoki-dong|Hungdong-ni|Hungnam-dong|Hungnam-ni|Hungyam|Khynnam|Konan|heunglam
+Kaesŏng	37.97	126.55	19	Gaeseong|Kai-seng|Kaijo|Kaisong|Kaizyo|Kehson|Kesongas|Shoto|Songdo|gaeseongsi|gaeseongteuggeubsi|ka'isonga|kai cheng|kai cheng shi|kai cheng te ji shi|kayasam|kayasonga|kayswng|kayswngh
+Wŏnsan	39.15	127.44	09	Gensan|Genzan|Genzan Hu|Onsan|Vonsan|Vonsanas|Wensen|Yuenchan|Yuensan|onasana|vanasana|vonasana|wnsan|wonisani|wonsansi|yuan shan shi
+Chongjin	41.80	129.78	17	Cchongdzin|Ch'ongjin|Cheongjin|Chkhonchzhine|Chkhondzhin|Chkhundzhin|Chonjin|Chonzhin'|Ch’ŏngjin|Condzinas|Congjin|Cshongdzsin|Seishin|Seisin|Tschiun-tschan|canjina|ch xng cin|cheongjinsi|chwngjn|chwngjyn|congajina|congjina|qing jin shi|tshwnghjyn
+Man’gyŏngdae-ri	38.99	125.66	12	Man'gyongdae-ri|Man'gyongdae|Mangjondeh|Mangyeongdaeri|Mangyondae|Mankeidai|Man’gyŏngdae|mangyeongdaeli
+Kaech’ŏn	39.70	125.89	15	Kaech'on|Kaech'on-up|Kaech’ŏn-ŭp|Kaisen|Kehchkhon|gaecheon
+Sariwŏn-si	38.51	125.76	07	Hozan|Sa-ri-uen|Sarivon|Sarivone|Sariwon|Sariwon-up|Sarvon|Shariin|Syariin|kai cheng|saliwon|saliwonsi|sari'ona|sarivona|sariwoni|sarywn|sha li yuan|sha li yuan shi
+Sinŭiju	40.10	124.40	11/2039624	New Eui-chu|Shingishu|Sin-eui-chu|Sin-gi-shu|Sineidzu|Sinidzsu|Sinyichju|Sinyjdzhu|Wi-dschu|Wi-ju|sin-uiju|sin-uijusi|sinu'iju|synwyjw|xin yi zhou|xin yi zhou shi
+Tŏkch’ŏn	39.75	126.26	15	Tokch'on|Sudokch'on|Sudŏkch’ŏn|Tokch'on-up|Tokchon|Tokusen|Tŏkch’ŏn-ŭp|deogcheon
+Haeju	38.04	125.71	06	Hai-dschu|Hai-ju|Hai-tjyou|Haijuube|Haitcheou|Kaishu|Khehdzhu|hai zhou|haju|hajw|hayu|heju|hyjw
+Kanggye	40.97	126.59	01	Kakai|Kang-ge|Kange|Kanggye-si|Kokai|gang-gye|gang-gyesi|jiang jie|jiang jie shi|kanga'e|kangye|kangyh|kanige|kanjyh
+Changam-ch’on	40.61	128.78	03	Changam-ch'on|Changam-Chon|Songjin|jang-amchon
+Hyesan	41.40	128.18	13	Hesanjin|Hyesan-si|Hyesanjin|Keisanchin|Keizan|Keizanchin|Keizantin|Khjosan|haysan|hisana|hisani|hui shan|hui shan shi|hyesana|hyesansi|hysan
+Paech’ŏn-ŭp	37.99	126.30	06	Paech'on-up|Hakusen|Paech'on|Paechon-Up|Paech’ŏn|Paekch'on|Paekch'on-up|Paekch’ŏn|Paekch’ŏn-ŭp|Pakch'on|Pakch’on|Peachon|baecheon-eub
+Sinp’o	40.04	128.19	03	Sinp'o|Shimpo|Shinho|Sinpkho|sinpo
+Songnim-ni	38.76	125.64	07	Kenjiho|Kenjiko|Kenniho|Kenziho|Kyomip'o|Kyŏmip’o|Shorin|Songnim|Songnimni|Sonnim|songlimli
+Ch’ŏngdan-ŭp	37.97	125.94	06	Ch'ongdan-up|Ch'ondan|Ch'ongdan|Changdan|Cheongda-eup|Chongdan-Up|Ch’ongdan|Ch’ŏndan|Seitan|cheongdan-eub
+Sinch’ŏn-ŭp	38.35	125.48	06	Sinch'on-up|Shinsen|Sinch'on|Sinch'on-ni|Sincheoneup|Sinchon-Up|Sinch’ŏn|Sinch’ŏn-ni|sincheon-eub
+Paek'ak	39.46	125.61	15	Baekak|Paekak|Paekhang-ni|baeghag
+Chaeryŏng-ni	38.74	125.23	15	Chaerjong-Ni|Jaeryeongni|jaelyeongli
+Manp’o	41.15	126.29	01	Manp'o|Mampochin|Manhochin|Manp'o-up|Manp'ojin|Manpkho|Manpochin|Manp’o-ŭp|Manp’ojin|Nanpaojin|manpo
+Ŭllyul	38.51	125.19	06	Eullyul-eup|Inritsu|Ulljul|Ullyul-up|Unnyul|eunlyul|eunlyul-eub
+Kangnyŏng	37.91	125.51	06	Kangnjong|Kangnyong-ni|Kangnyong-up|Kangyong-ni|Kannyon|Korei-ri|ganglyeong
+Kangsŏn	38.94	125.58	15	Ch'ollima|Ch’ŏllima|Kangson-ni|Kangson-nodongjagu
+P’yŏngsŏng	39.25	125.87	15	P'yongsong|Pkhen'son|Pyongsong|Sain-ni|Sainjang|Sanchon|Shajimjo|Shajinjo|Shaninjo|bywnghswngh|payongasonga|ping rang|piyansam|pyongasonga|pywng swng
+Hwasŏng	41.26	129.49	17	Eian|Hwasong-up|Irhyang-dong|Myonggan-up|Samhyang-dong|Yongan|Yongan-up|hwaseong
+Myŏnggan-dong	41.14	129.49	17	Myeonggandong|myeong-gandong
+Hyesan-dong	41.40	128.19	13	Hyesandong
+Ŭnch’ŏn-ŭp	38.57	125.43	06	Unch'on-up|Euncheon-eup|Onjong-ni|Onsei-ri|Unch'on|euncheon|euncheon-eub|Ŭnch’ŏn
+Kwail-ŭp	38.45	125.02	06	Hosen|Hozan|Kwail|P'ungch'on|P'ungsan|P’ungch’ŏn|P’ungsan
+Ŭndŏk	42.52	130.33	17	Eundeok|Hoeam|Hoeam-dong|Kaigan|Kaigan-do|Kyonghung|Kyonghung Up|Undog-up|eundeog
+Ŏrang	41.45	129.66	17	Orang-up|eolang
+Samch’ŏn	38.36	125.33	06	Samch'on|Samch'on-ni|Samch'on-up|Samcheon|Samch’ŏn-ni|Samch’ŏn-ŭp
+Sinwŏn-ŭp	38.24	125.76	06	Sinwon|Sinwon-eup|Sinwon-ni|sin-won-eub
+Pongch’ŏn-ŭp	38.12	126.20	06	Pongch'on-up|Onjong-ni|Onsei-ri|P'yongch'on|P'yongch'on-up|Pongch'on|Pongch’ŏn|P’yŏngch’ŏn|P’yŏngch’ŏn-ŭp
+Yuktae-dong	40.02	128.16	03	Rokudaito-ri|Yuktae-nodongjagu|Yuktaedong-ni|Yuktaetong-ni
+Hongwŏn	40.03	127.96	03	Hongwon-up|Kogen|Kogon|hong-won
+Hwadae	40.84	129.50	17	Hwadae-dong|Hwadae-up|Hwat'ae-dong|Hwat’ae-dong|Kadai-do
+Rajin	42.26	130.28	18	Najin|Najin-up|Radzhin|Radzin|Rashin|Rasin|Rason|lajin|luo jin|luo xian|rajina|rajini
+Namyang-nodongjagu	42.95	129.86	17	Namyang|Namyang Workers' District|Nanyo|Nanyo-do|Onsong|Onsong-up|nam-yang-nodongjagu
+Myŏngch’ŏn	41.07	129.43	17	Myongch'on|Myongch'on-up|Myŏngch’ŏn-ŭp|Ojon-dong|Ojon-ni|myeongcheon
+T’aet’an-ŭp	38.09	125.30	06	T'aet'an-up|T'aet'an|Taetan-eup|Tainan|T’aet’an|taetan|taetan-eub
+Ongjin	37.93	125.36	06	Bazan|Onchzhin|Ongjin-up|Oshin|Osin|Yoshin
+Kilju	40.96	129.33	17	Kichishu|Kil'dzhu|Kil-dschu|Kilchu|Kilchu-up|Kisshu|gilju
+Chaeryŏng-ŭp	38.40	125.62	06	Chaenyong|Chaeryong|Cheyong|Sainei|Sainei-men|Sainei-yu|jaelyeong-eub
+Anju	39.62	125.66	15	Aanshu|An-dschu|Anju-up|Anshu|Ansyu|Ansyu Yu
+Uiju	40.20	124.53	11/2039624	Eui-chu|Gishu|Gisyu|Ui-tsiu|Uiju-up|Wi-dschu|Wi-ju
+Puryŏng-ŭp	42.06	129.70	17	Bunyeong|Bunyeongdong|Buryeong|Buryeong-eup|Buryeongdong|Funei|Gueup-nodongjagu|Gueup-rodongjagu|Kuum-nodongjagu|Kuup-nodongjagu|Kuup-rodongjagu|Pu-rjong
+Yŏch’im-dong	40.36	126.66	01	Yoch'im-dong|Yeochimdong
+Songhwa	38.36	125.14	06	Shoka|Songhwa-up
+Hoeryŏng	42.44	129.75	17	Hoenyong|Hoeryeong|Hoeryong-up|Kaeryong|Kainei|Kainei-yu|Kwainei|hoelyeong
+Ch’ŏsal-li	39.40	125.51	15/1869039	Ch'osal-li|Ch'osan-ni|Cheosalli|Ch’ŏsan-ni|cheosanli
+Sijung	41.08	126.38	01	Sijung-up
+Chunggang	41.78	126.87	01	Chukochin|Chung-kang-chin|Chunggang-up|Chunggangjin|Tyukotin|jung-gang
+Sŭngho 1-tong	38.99	125.98	12	Shoko-ri|Sungho|Sungho-dong|Sungno-ri|seungho1dong
+Changyŏn	38.25	125.10	06	Changyon-up|Choen|Tschang-jon|jang-yeon
+Songwŏn	40.38	125.88	01	Songwon-eup|Songwon-up|song yuan yi|song-won|song-won-eub
+Songwŏn-ŭp	40.37	126.31	01	Meibun|Meibun-do|Myongmun-dong|Myongmun-ni|Myonmunton|Songwon|song-won|song-won-eub
+Yŏnsa-ŭp	41.91	129.01	17/2038910	Saji-dong|Sajip'yong|Sajip’yŏng|Sajiryong|Shishi-do|Shishihei|Shishihyo|Yonsa
+Sunan	39.20	125.69	12	Junan|Sunan-dong|Sunan-ni|Sunan-up|sun-an
+Hwangju-ŭp	38.67	125.78	07	Hwangju|Koshu|Koshyu|Kosyu|hwangjueub
+Kyŏngsŏng	41.59	129.61	17	Churuonjan|Chuul|Chuuronjang|Kyongsong-up|Shuotsu|Shuotsuonjo|gyeongseong
+Aoji-ri	42.52	130.40	17	Agochi|Agochi-do|Agoji-do|Aodi-ri|Aoji|Aoji-dong|Aojiri|Dangsan|Tangsan|aojidong|aojili
+Ranam	41.71	129.68	17	Naman|Nanam|lanam
+Anbyŏn-ŭp	39.04	127.52	09	Ampen|Anbyon|Anhen|Anpen
+Kop’ung	40.60	125.95	01	Kop'ung|Koho|Kop'ung-up|Kop’ung-ŭp|gopung
+Samjiyŏn-ŭp	41.80	128.32	13	Samjiyon|samjiyeon-eub
+Kusŏng-si	39.98	125.25	11	Guiseong|Guseong|Guseongeup|Guseongsi|Kijo|Kuisong|Kusong|Kusong-up|Kwisog|Kwisong|gui cheng|gui cheng shi
+Chŏngju-si	39.69	125.21	11	Chongju|Chongju-up|Jeongju|Jeongjueup|Jeongjusi|Teishu|Teisyu|ding zhou|ding zhou shi|ding zhou yi|jeongjueub
+Kangdong-ŭp	39.14	126.10	12	Kandong|Kangdong|Koto
+Sŏnbong	42.35	130.38	18	Ongei|Seonbong|Sonbon|Sonbong-up|Unggi|Unggi-up|Unggi-yu|Yuki
+Unggi	42.34	130.41	18/2042641	Sonbong-guyok|seonbong-guyeog|ung-gi
+Iwŏn-ŭp	40.32	128.66	03	Gunsen|Iwon|Kunsen|Kunson|liwon
+Hŭkkyo-ri	38.80	125.79	07	Kokkyo-ri|Kokukyori|heuggyoli
+Kosan	38.86	127.42	09	Kosan-up|Shinko-san|Shinkozan|Sin'gosan|Sin’gosan|gosan
+Yŏnan-ŭp	37.91	126.16	06	Enan|Yonan
+Namyang	42.95	129.86	17	Namyang-dong|nam-yang
+Yŏnggwang-ŭp	40.02	127.45	03	Goro-ri|Oro|Oro-ri|Oro-up|Yongwang
+Musan-ŭp	42.23	129.21	17	Mosan|Mozan|Musan|musan-eub
+Kowŏn-ŭp	39.44	127.24	03	Kogen|Kovon-do|Kowon|gowon
+Hoeyang	38.71	127.60	09	Chunyang|Hoeyang-up|Junyo|Waiyo
+T’ongch’ŏn-ŭp	38.95	127.89	09	T'ongch'on-up|Kojo|Kotei|T'ongch'on|T’ongch’ŏn
+Kapsan-ŭp	41.09	128.29	13	Kapsan|Kapsane-do|Kosan|Kozan|gabsan-eub
+Anak	38.51	125.49	07	Aenak|Anag-up|Anak-up|Anaka|Angaku|Nangaku|an-ag
+Onsŏng	42.96	129.99	17	Kosong|Kosong-ni|Onjo|Onsong-up|onseong
+Kujang-ŭp	39.87	126.03	11	Kuchung|Kujang|Kujang-dong|Kyujo-do
+Sil-li	39.49	125.47	15	Sin-ni
+Chunghwa	38.86	125.80	12	Chunghwa-up|Chuwa|junghwa
+Samho-rodongjagu	39.95	127.87	03	Samho|Samho-dong|Samho-nodongjagu|Sanko|samholodongjagu
+Sinmak	38.42	126.23	07	Shimbaku|Shimmaku|Shinbaku|sinmag
+Sakchu-ŭp	40.39	125.05	11	Sakchu|Sakushu
+Ayang-ni	38.25	125.79	06	Gayo-ri|ayangli
+Sinanju	39.60	125.61	15	Shin-anshu|Sin-ansyu|Sinanju-nodongjagu|Sinanju-rodongjagu|Wonhung-ni|sin-anju
+Sinsang-ni	39.65	127.41	03	Sinsangni|sinsangli
+Pukchin-rodongjagu	40.20	125.75	11	Bukjin|Bukjin Nodongjagu|Bukjin Rodongjagu|Bukjin-nodongjagu|Geumsan Rodongjagu|Hokuchin|Kum-san-rodongjagu|Puckchin|Pukch'ang|Pukchil-lodongjagu|Pukchin|Pukchin-nodongjagu
+Hau-ri	41.20	129.47	17	Haun-ni|Meisen|Menchkan|Menchkhon|Myonchon|Myongch'on|Myŏngch’ŏn|hauli
+Ryonggang-ŭp	38.86	125.42	14	Chinji-ri|Shinchi-ri|Shinchido|Yonggang|Yonggang-up|lyong-gang-eub|yong-gang-eub
+Twimoraet’ŏ	39.00	125.69	12	Twimoraet'o|Dwimoraeteo|Husa-dong|Husa-ri|dwimolaeteo|husadong|husali
+Pyŏksŏng-ŭp	38.05	125.56	06	Ch'wiya|Chuya|Ch’wiya|Pyoksong|Suiya-ri
+Koksan-ŭp	38.78	126.67	07	Goksan-eup|Kokan|Kokchang|Koksan|Kokusan|Kokuso|Kokuzan|gogsan|gogsan-eub
+Chasŏng	41.46	126.64	01	Chasong-up|Jijo|Tscha-song|Zizyo
+Sŏngnae-ri	42.81	130.15	17	Gyeongwon|Keigen|Kyongwon|Kyungwan|Kyungwon|Seongnaeri|gyeong-won|seongnaeli
+Komusan Il-tong	42.11	129.70	17	Gomusan 1 Dong|Gomusan Il Dong|Gomusan Il-dong|Komusan 1-tong|gomusan-ildong|gomusan1dong
+Sindo	39.81	124.23	11	Namju-dong|Namju-ri|Namjudong|Namjuri|Sindo-ri|Sindo-up|Sindoeup|Sindori|namjuli|nan zhou dong|nan zhou li|sindo-eub
+Sŭngjibaegam	41.24	128.80	13	Seungjibaegam|Sungjipaegam|seungjibaeg-am
+Hoemul-li	41.43	129.67	17	Hoemun-dong|Hoemun-ni|Kaibon|Kaibun-do|hoemunli
+Sŭngam-nodongjagu	41.67	129.67	17	Kjong-song|Kyeng-seng|Kyojo|Kyongsong|Kyongusogu|Kyozyo|Sungam-ni|seung-amlodongjagu
+Panghyŏn-dong	39.89	125.24	11	Namsi|Nanshi|Panghyon|Panghyon-nodongjagu|banghyeondong
+Kwaksan	39.69	125.08	11	Kakusan|Kakuzan|Kwaksan-up|gwagsan
+Sangsŏng-ni	39.17	126.89	15/1866790	Ku Yangdok|Tongyang|Tongyang-ni|Toyo|Yangdok|Yotoku
+Yŏngbyŏn	39.81	125.80	11	Neihen|Nyongbyon|Yongbyon-up
+Yŏmju	39.89	124.60	11	Chonggo-dong|Jeonggeodong|Teisha|Teisha-do|Yeomju|Yeomjueup|Yomju-up|jeong-geodong|ting che dong|yan zhou yi|yeomjueub
+Ungsang-nodongjagu	42.36	130.46	18	Ungsang-dong|Ungsang-ni|ungsanglodongjagu
+Satan	42.48	130.14	17	Sat'an|Sat'an-dong|Sat’an|Sat’an-dong|satandong
+Hahoe-dong	42.50	130.50	17
+Hŭngju-dong	41.00	126.55	01
+Kogŏnwon	42.66	130.20	17
+Kwirak	42.49	130.32	17
+Namsan	42.23	129.25	17
+P’ungin	42.93	130.05	17	P'ungin
+Sambong	42.69	129.79	17
+Ungsang	42.35	130.49	18
+Ŭijin-dong	40.98	126.50	01

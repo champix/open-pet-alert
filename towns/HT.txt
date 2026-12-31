@@ -1,0 +1,165 @@
+=03	Nord-Ouest
+=03/3717599	Arrondissement de Saint-Louis du Nord
+=03/3718419	Arrondissement de Port-de-Paix
+=03/3720764	Mòl Sen Nikola
+=06	Artibonite
+=06/3717563	Arrondissement de Marmelade
+=06/3717587	Arrondissement de Saint-Marc
+=06/3724144	Arrondissement de Gros Morne
+=06/3724695	Gonayiv
+=06/3726539	Arrondissement de Dessalines
+=07	Centre
+=07/3720809	Arrondissement de Mirebalais
+=07/3722578	Arrondissement de Lascahobas
+=07/3723840	Arrondissement de Hinche
+=07/3728053	Arrondissement de Cerca la Source
+=09	Nord
+=09/3717545	Sen Rafayèl
+=09/3718665	Arrondissement de Plaisance
+=09/3722122	Lenbe
+=09/3724438	Grann Rivyè di Nò
+=09/3728473	Okap
+=09/3729454	Oboy
+=09/3731232	Arrondissement de l'Acul du Nord
+=10	Nord-Est
+=10/3716114	Arrondissement de Vallières
+=10/3716223	Arrondissement du Trou du Nord
+=10/3719435	Wanament
+=10/3725169	Fòlibète
+=11	Ouest
+=11/3718425	Arrondissement de Port-au-Prince
+=11/3722285	Leyogàn
+=11/3723019	Lagonav
+=11/3727134	Arrondissement de Croix des Bouquets
+=11/3731086	Arcahaie
+=12	Sud
+=12/3718404	Arrondissement de Port-Salut
+=12/3727295	Koto
+=12/3727900	Chadonyè
+=12/3728096	Arrondissement des Cayes
+=12/3731094	Arrondissement d'Aquin
+=13	Sud-Est
+=13/3723778	Arrondissement de Jacmel
+=13/3730361	Belans
+=14	Grand'Anse
+=14/3723592	Jeremi
+=14/3727381	Arrondissement de Corail
+=14/3731116	Ansdeno
+=15	Nippes
+=15/3720823	Arrondissement de Miragoâne
+=15/3730801	Arrondissement de Baradères
+=15/3731122	Ansavo
+Port-au-Prince	18.54	-72.34	11/3718425	Port au Prince|Port o Prens|Port o Prensas|Port-o-Prehns|Port-o-Prens|Port-o-Prins|Porto Principe|Portoprensa|Portoprinco|Portus Principis|Potoprens|Puerto Principe|Ville de Port-au-Prince|bwrt aw brans|poleutopeulaengseu|porata-o-prainsa|port-o-pirins|porta-a-prinsa|porta-au-prinsa|porta-o-prinsa|porutopuransu|pwrtw prns|pwrtwprns|tai zi gang
+Carrefour	18.53	-72.40	11/3718425	Kafou|Karrefur
+Delmas	18.54	-72.30	11/3718425	Delma
+Pétionville	18.51	-72.29	11/3718425	Petyon-Vil|Ville de Petion-Ville
+Port-de-Paix	19.94	-72.83	03/3718419	Podepe|Podpe|Por-de-Pe|Port Paix|Porto-da-Paz|he ping gang|poleudeupe|poleudeupei|porudope
+Saint-Marc	19.11	-72.70	06/3717587	Sen-Mark
+Cité Soleil	18.58	-72.34	11/3718425	Cite Simone|Cite Simone Duvalier|Kite Soleil|Site Soley
+Croix-des-Bouquets	18.58	-72.23	11/3727134	Kruaks-Des-Bukec|Kwadebouke
+Dessalines	19.26	-72.52	06/3726539	Desalin|Marchand
+Jacmel	18.24	-72.54	13/3723778	Jakmel|Yaquimo|Zhakmel'|Zhakmele|jakeumel|jakumeru|jkml|ya ke mei lei
+Cap-Haïtien	19.76	-72.20	09/3728473	Cabo Haitiano|Cap Haitien|Cap-Francais|Cape Haitien|Cape Haytien|Guarico|Haitia Kabo|Kap Ayisyen|Kap-Ait'en|Kap-Ait'ene|Kap-Aitien|Le Cap|Okap|Ville du Cap-Haitien|hai de jiao|kap-hayytyn|kapaishan|kapeuaisiaeng
+Léogâne	18.51	-72.63	11/3722285	Leogan|Leyogan|Ville de Leogane|Yaguana|lai ao gan|reogan
+Arcahaie	18.77	-72.51	11/3731086	Akaye|Archaie|Arkakhaie|L'Arcahaie|Lakaye|L’Arcahaie|Ville de l'Arcahaie|Ville de l’Arcahaie
+Les Cayes	18.19	-73.75	12/3728096	Aux Cayes|Cayes|Le Kajus|Le-Ke|Los Cayos|Okay|Ville des Cayes|lai kai|leukaye|rekai
+Tigwav	18.43	-72.87	11/3722285	Petit Goave|Petit-Goave|Tigvav|Ville de Petit Goave
+Jérémie	18.65	-74.12	14/3723592	Jeremi|Jeremias|Zheremi|jelemi|jyrymy|re lei mi|zrmy
+Saint-Michel de l'Atalaye	19.37	-72.33	06/3717563	Saint Michel|Saint Michel de L'Attaiaye|Saint Michel de L’Attaiaye|Sen Michel Latalay|Ville de Saint Michel
+Miragoâne	18.45	-73.09	15/3720823
+Gonaïves	19.45	-72.69	06/3724695	Gonaiv|Gonayiv|Les Gonaives|Ville des Gonaives
+Thomazeau	18.65	-72.09	11/3727134	Tomazo
+Grangwav	18.43	-72.77	11/3722285	Grand Goave|Grand-Goave|Grande Goave
+Verrettes	19.05	-72.47	06/3717587	Les Verettes|Les Verrettes|Veret
+Kenscoff	18.45	-72.28	11/3718425	Kenskof|Kenskoff
+Saint-Raphaël	19.44	-72.20	09/3717545	Sen Rafayel
+Ti Port-de-Paix	19.93	-72.83	03/3718419
+Lenbe	19.71	-72.40	09/3722122	Le Limbe|Limbe|Ville de Limbe
+Gressier	18.54	-72.53	11
+Terrier Rouge	19.64	-71.95	10/3716223	Terye Wouj
+Hinche	19.14	-72.01	07/3723840	Ehnsh|Ench|Ensh|Hincha|aengsyu|an shen|anshu
+Fond Parisien	18.51	-71.98	11/3727134
+Grand Gosier	18.19	-71.92	13/3730361	Gran Gozye|Grande Gosier
+Désarmes	18.99	-72.39	06/3717587
+Saint-Louis du Nord	19.93	-72.72	03/3717599	Saint Louis|Sen Lwi di No
+Fort Liberté	19.66	-71.84	10/3725169	Folibete|Fort-Dauphin|Ville de Fort Liberte
+Trou du Nord	19.62	-72.02	10/3716223	Le Trou|Trou|Trou di No
+Ouanaminthe	19.55	-71.72	10/3719435	Juana Mendez|Quanamenthe|Wanament
+Sassier	18.58	-74.12	14/3723592
+Mirebalais	18.83	-72.10	07/3720809	Bourg Saint Louis|Mibale
+Grande Rivière du Nord	19.58	-72.17	09/3724438	Grand Riviere|Grande Riviere|Grann Rivye di No|Sainte Rose|Ville de Grande Riviere du Nord
+Les Anglais	18.31	-74.22	12/3727900	Anglais|Ville des Anglais
+Lascahobas	18.83	-71.94	07/3722578	Las Cahobes|Las Caobas|Laskawobas|Ville de Lascahobas
+Cornillon	18.68	-71.95	11/3727134	Grands Bois|Koniyon
+Gros Morne	19.67	-72.68	06/3724144	Gromon
+Anse à Galets	18.83	-72.87	11/3723019	Ansagale|Anse Galets|Anse a Galet
+Pignon	19.34	-72.12	09/3717545	Dignon|Piyon
+Dame-Marie	18.56	-74.42	14/3731116	Ville de Dame Marie
+Sources Chaudes	18.48	-74.29	14/3723592	Sources Chaudes des Irois
+Milot	19.61	-72.21	09/3731232	Milo
+Jean-Rabel	19.85	-73.19	03/3720764	Jan Rabel|Ville de Jean Rabel
+Aquin	18.28	-73.39	12/3731094	Aken
+Mayisad	19.18	-72.14	07/3723840	Maissade
+Dondon	19.53	-72.24	09/3717545
+Thomassique	19.08	-71.84	07/3728053
+Anse Rouge	19.63	-73.06	06/3724144
+Borgne	19.85	-72.52	09/3729454
+Pilate	19.67	-72.55	09/3718665
+Plaisance	19.60	-72.47	09/3718665
+Arcahaie	19.82	-72.92	03/3718419
+Cabaret	18.74	-72.42	11/3731086
+Chardonnière	18.27	-74.17	12/3727900
+Port-à-Piment	18.25	-74.10	12/3727295
+Limonade	19.67	-72.12	09/3728473
+Ferrier	19.62	-71.78	10/3725169
+Thomonde	19.02	-71.96	07/3723840
+Acul du Nord	19.68	-72.32	09/3731232
+Môle Saint-Nicolas	19.81	-73.38	03/3720764
+Port-Margot	19.75	-72.43	09/3729454
+Tiburon	18.33	-74.40	12/3727900
+Cerca la Source	19.17	-71.79	07/3728053
+Fonds Verrettes	18.40	-71.86	11/3727134
+Corail	18.57	-73.89	14/3727381
+Fond des Blancs	18.28	-73.13	12/3731094
+Belle-Anse	18.24	-72.07	13/3730361
+Plaine du Nord	19.68	-72.27	09/3731232
+Thiotte	18.24	-71.84	13/3730361
+Kotdefè	18.19	-73.00	13
+Phaëton	19.68	-71.90	10/3716223
+Les Irois	18.40	-74.45	14/3731116
+Marmelade	19.52	-72.36	06/3717563
+Petit Trou de Nippes	18.53	-73.51	15/3731122
+Carice	19.38	-71.83	10/3716114
+Montòrganize	19.41	-71.78	10/3719435
+Koto	18.21	-74.04	12/3727295
+Bombardopolis	19.69	-73.34	03/3720764
+Torbeck	18.16	-73.81	12/3728096
+Perches	19.52	-71.92	10/3725169
+Dérac	19.65	-71.81	10/3725169
+Chantal	18.20	-73.89	12/3728096
+Moron	18.56	-74.26	14/3723592
+Petite Rivière de Nippes	18.48	-73.23	15/3720823
+Grande Saline	19.27	-72.77	06/3726539
+Anse-à-Pitre	18.05	-71.75	13/3730361
+Anse-à-Veau	18.50	-73.34	14
+Marigot	18.23	-72.32	13/3723778
+Baradères	18.48	-73.64	15/3730801
+Roche-à-Bateau	18.18	-74.00	12/3727295
+Baie de Henne	19.66	-73.21	03/3720764
+Bahon	19.47	-72.11	09/3724438
+Cayes-Jacmel	18.23	-72.40	13/3723778
+Caracol	19.69	-72.02	10/3716223
+Petite Anse	19.63	-73.15	03/3720764
+Saint-Louis du Sud	18.26	-73.55	12/3731094
+Ennery	19.48	-72.49	06/3724695
+Chambellan	18.55	-74.31	14/3723592
+Ranquitte	19.41	-72.08	09/3717545
+Quartier Morin	19.70	-72.16	09/3728473
+Les Abricots	18.65	-74.31	14/3723592
+Fond Bassin Bleu	19.79	-72.80	03/3718419
+Cavaillon	18.30	-73.65	12/3731094
+Camp Perrin	18.33	-73.87	12/3728096
+Terre Neuve	19.60	-72.78	06/3724144
+L'Asile	18.38	-73.41	15/3731122
+Acul Samedi	19.52	-71.88	10/3725169
+Saint-Jean du Sud	18.08	-73.81	12/3718404

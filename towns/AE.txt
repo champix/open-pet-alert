@@ -1,0 +1,124 @@
+=01	Abu Dhabi
+=01/101	Abu Dhabi Municipality
+=01/102	Al Ain Municipality
+=01/103	Al Dhafra
+=02	Ajman
+=03	Dubai
+=03/100	Sector 1
+=03/200	Sector 2
+=03/300	Sector 3
+=03/500	Sector 5
+=03/600	Sector 6
+=03/700	Sector 7
+=03/800	Sector 8
+=04	Fujairah
+=05	Ras Al Khaimah
+=06	Sharjah
+=07	Umm Al Quwain
+Dubai	25.08	55.31	03	Dabei|Dibai|Dibay|Doubayi|Dubae|Dubai City|Dubai emiraat|Dubaija|Dubaj|Dubajo|Dubajus|Dubay|Dubayy|Dúbæ|Fort Dabei|Ntoumpai|dby|dbyy|di bai|dobai|du bai|duba'i|dube|dubi|dwbyy|tupai
+Abu Dhabi	24.45	54.40	01/101	A-pu-that-pi|AEbu Saby|Aboe Dhabi|Abou Dabi|Abu Dabi|Abu Dabis|Abu Daby|Abu Daibi|Abu Dhabi Island and Internal Islands City|Abu Dhabi emiraat|Abu Zabi|Abu Zaby|Abu Zabye|Abu Zabyo|Abu-Dabi|Abu-Dabi khot|Abu-Dabio|Abu-Dzabi|Ampou Ntampi|Ebu Dabi|Ebu Dhabi|a bu zha bi|abudabi|abudhabi|abw zby|abwzby|aputapi|jzyrt abwzby wjzr dakhlyt akhry|xa bud abi|Äbu Saby|Əbu-Dabi
+Sharjah	25.33	55.41	06	Al Sharjah|Ash 'Mariqah|Ash Shariqa|Ash Shariqah|Ash ’Mariqah|Ash-Shariqah emiraat|Charjah|Ch·ardj·a|Sardza|Sardzsa|Sarika|Sarja|Sarjo|Sarza|Schardscha|Shardza|Shardzha|Shardzha kuorat|Sharga|Sharijah|Shariqah|Sharja|Sharjah city|Szardza|Xarja|Xarjah|alsharqt|amart alsharqt|carja|charc ah|mdynt alsharqt|saraja|sarajaha|sharija|sharjh|sharuja|syaleuja|xia er jia
+Al Ain City	24.19	55.76	01/102	Ainas|Al Ain|Al Ajn|Al Ayn|Al `Ayn|Al Ɛayn|Al-Ain|Al-Ajn|Al-Ayin|Al-Ayn|Ehl'-Ajn|El Ain|El-Ajn|ai yin|al-aini|ela ena
+Jebel Ali	25.00	55.11	03	Dzhebel Ali
+Ajman	25.40	55.48	02	Acman|Adschman|Adzhman|Adzman|Ajma|Ajman City|Al Ajman|Ujman|ajamana|ajuman
+Dayrah	25.27	55.30	03	Daira|Dairah|Deira|Dejra|Dirah|dyrt
+Ras Al Khaimah	25.79	55.94	05	Julfa|Khaimah|RAK City|Ra's al Khaymah|Ra's al-Chaima|Ras Al Khaimah City|Ras al Hajma|Ras al-Chajma|Ras al-Hajma|Ras al-Khaimah|Ras el Khaimah|Ras el Khajma|Ras el-Kheima|Ras Əl-Xayma|Ras-al'-Khajma|Ras-ehl'-Khajma|Ras-el'-Khajma|Ra’s al Khaymah|Ra’s al-Chaima|Resue'l-Hayme|Resü'l-Hayme|ras alkhymh|ras alkhymt|rasa ala kha'imaha|rasa ala khaima|rasa ala khaimaha
+Musaffah	24.36	54.48	01/101	Musaffa|Musaffah City|msfh
+Business Bay	25.19	55.27	03/300	Business Baj
+Dubai Investments Park	25.01	55.16	03	Dubai Investmenc Park
+Dubai Marina	25.09	55.15	03	Dubaj Marina|Dubaja Jakthaveno|Marina de Dubai|dby maryna|dobaimarina|mrsy dby
+International City	25.16	55.41	03	Dubai International City|International
+Fujairah	25.12	56.34	04	Al Fujairah City|Al Fujayrah|Al-Fudjayra|Al-Fujayrah' emiraat|El'-Fudzhajra|Fudschaira|Fudzajra|Fudzejra|Fudzhejra|Fueceyre|Fujaira|Fujajro|Fujayrah|Fuzhajra|Füceyre|alfjyrt|fjyrh|fjyrt|fu ji la|mdynt alfjyrt|phuja'ira|phujaira|phujairaha|pwg'yyrh
+Al Majaz	25.32	55.39	06
+Warīsān	25.17	55.41	03	Varisan|Warsan|wrsan
+Dubai Silicon Oasis	25.12	55.39	03/600	Silicon Oasis
+Ar Rumaylah	25.40	55.43	02	alrmylt
+Khalifah A City	24.43	54.60	01/101	Madinat Khalifah A|mdynt khlyft a|mdynt khlyft a/ mtar abwzby aldwly
+Mohammed Bin Zayed City	24.35	54.55	01/101	Mohammed Bin Zayed
+Hawr al ‘Anz	25.28	55.34	03	Hawr al 'Anz|Hawr al `Anz|Hor al Anz
+Reef Al Fujairah City	25.14	56.25	04	ryf alfjyrt
+Bani Yas City	24.31	54.63	01/101	Bani Yas|mdynt bny yas
+Dubai Festival City	25.22	55.36	03
+Al Karama	25.24	55.30	03
+Zayed City	23.65	53.71	01/103	Bid' Zayed|Bid’ Zayed|Madinat Za'id|Madinat Zayid|Madīnat Zā’id|mdynt zayd
+Al Shamkhah City	24.39	54.71	01/101	mdynt alshamkht
+Mirdif	25.22	55.41	03	mrdf
+Al Warqaa	25.19	55.42	03
+Umm Al Quwain City	25.56	55.56	07	Oumm al Qaiwain|Um al Kawain|Um al Quweim|Umm Al Quwain|Umm al Qaiwain|Umm al Qawain|Umm al Qaywayn|Umm al-Quwain|Umm-al'-Kuvejn|Umm-ehl'-Kajvajn|Yumul al Quwain|am alqwyn
+Al Sajaah	25.32	55.63	06
+Lahbab	25.04	55.59	03/700	Lehbab|lhbab
+Nāyf	25.27	55.30	03	Naif
+Ţarīf Kalbā	25.07	56.33	04
+Al Muteena	25.27	55.32	03/100	Muteena
+Al Qusais 1	25.28	55.37	03/200	Al Qusais First
+Mankhūl	25.25	55.29	03	Al Mankhool|Mankhool|mnkhwl
+As Saţwah	25.22	55.27	03	Al Satwa|Satwa|alstwh
+Khawr Fakkān	25.33	56.34	06	Fakkan|Khawr al Fakkan|Khor Fakhan|Khor Fakkan|Khor Fakkan City|Khor al Fakhan|Khor al Fakkan|Khor'fakkan|Khor-Fakkan|Khorfakan|Khorfakhan|Port Khor Fakkan
+Jumayrā	25.21	55.25	03	Jimeirah|Jumaira|Jumairah|Jumayrah|Jumeira|Jumeirah|jmyra
+Ar Rāshidīyah	25.22	55.39	03	Al Rashidiya|Rashdia|Rashidiyah|alrashdyt
+Kalbā	25.05	56.35	06	Ghalla|Ghallah|Kalbah|Qalba
+Dubai International Financial Centre	25.21	55.28	03
+Dibba Al-Fujairah	25.59	56.26	04	Al-Fujairah|dba alfjyrt
+Al Ḩamīdīyah	25.40	55.53	02	alhmydyt
+Dibba Al-Hisn	25.62	56.27	04	Daba|Daba al-Hisn|Diba|Diba Al Hisn|Dibah|Dibba|Dibba Al Hisn|Dibba Al'-Khisn|Dibbah|Hisn Diba|Husn Dibba
+Al Furjan	25.03	55.15	03/500
+The Palm Jumeirah	25.12	55.14	03	Palm Jumeirah|nkhlt aljmyrt
+Ar Ruways	24.11	52.73	01/103	Ar Ru'ays|Ar Ru’ays|Ar-Ruvais|Ruwais|alrwys|ar-Ruways|lu wa si|ruvais
+Dubai Internet City	25.10	55.16	03
+Al Wasl	25.20	55.26	03
+Al Waheda	25.29	55.34	03
+Adh Dhayd	25.29	55.88	06	Adh Dhaid|Adh Dhed|Al Daid|Al-Dhayd|Az-Zajd|Dayd|Dhaid|Dhayd|Duhayd|Ehd-Dajd|Ihaid|Zeyd
+Al Murar al Qadīm	25.28	55.31	03	Al Murar|Al Murar al Qadeem|almrr alqdym
+Halwan	25.35	55.42	06
+Al Bada'a	25.22	55.27	03/300
+Bur Dubai	25.26	55.30	03	br dby
+Abū Hayl	25.28	55.33	03	Abu Hail|Hail
+Al Jurf	25.42	55.51	02	aljrf
+Al Mizhar First	25.25	55.44	03/200	Al Mizhar 1
+Umm Suqaym	25.15	55.21	03	Umm Suqeim|Umm Suqeim 2|Umm as Suqaym|am sqym
+Al Safa	25.17	55.23	03
+Ḩattā	24.80	56.13	03/800	Al Hagarein|Al Hajarayn|Hajarain|Hajarayn|Hajrain|hta
+Dubai Sports City	25.04	55.22	03
+Knowledge Village	25.10	55.16	03
+Masdar City	24.43	54.62	01/101
+Nadd al Ḩumr	25.20	55.38	03	Nad al Hamar|Nadd Al Hamar|nd alhmr
+Downtown Dubai	25.19	55.28	03	wst mdynt dby
+Ar Rams	25.88	56.02	05	Rams
+Al Qusais Second	25.27	55.39	03	Al Qusais 2
+Al Khawaneej 1	25.25	55.49	03/200
+Al Twar First	25.27	55.36	03	Al Twar 1
+Al Mizhar Second	25.24	55.46	03/200	Al Mizhar 2
+As Saţwah Sharq	25.24	55.29	03	Al Jafiliya|Al Satwa East|alstwh shrq
+Al Twar 3	25.25	55.39	03/200	Al Twar Third
+Būr Sa‘īd	25.26	55.33	03	Bur Sa'id|Bur Sa`id|Port Saeed
+Al Jazīrah al Ḩamrā’	25.71	55.81	05	Al Jazirah al Hamra'|Al Hamra'|Al Jazeera Al Hamra|Al Ḩamrā’|Hamra
+Muzayri‘	23.14	53.79	01/103	Muzayri'|Mezaira'a|Mezaira’a|Mizeir`ah|Mozayri`|Muzairi|Muzayri`
+Maşfūţ	24.81	56.11	02	Sha'biyyat Masfut
+Al Madam	24.97	55.78	06
+Dubai Motor City	25.05	55.24	03/600	Motor City
+Oud Metha	25.24	55.31	03
+Ar Riqqah	25.27	55.31	03	Al Rigga|alrqt
+DAMAC Hills	25.03	55.25	03/600
+Al Hudaiba	25.24	55.28	03
+Sha'biyyat Al Hiyar	24.58	55.75	01/102	Al Hiyar|Shabiat Al Hayer|Shabiat Al Hiyar
+Al Khabaisi	25.27	55.33	03/100	alkhbysy
+Mushayrif	25.41	55.47	02	mshyrf
+Shakhbout City	24.37	54.64	01/101	Madinat Khalifah B|mdynt khlyft b
+Umm Al Sheif	25.13	55.21	03/300	am alshyf
+Al Manāmah	25.33	56.02	02	Manama|Manamah
+Suwayḩān	24.46	55.34	01/102	Sweihan|suayhan
+Za'abeel	25.23	55.30	03	Zabeel
+AL Twar Second	25.26	55.38	03	Al Twar 2
+Sha'biyyat Milе̄hah	25.14	55.88	06	Sha'biyyat Milehah
+Abū Mūsá	25.87	55.02	
+Al Sufouh	25.12	55.18	03
+Al Ḩamrīyah	25.48	55.53	06
+Al Raafah	25.55	55.69	07
+Al Lusaylī	24.93	55.48	03
+Al Faqaa	24.71	55.67	01/102
+Al Wiqan	23.75	55.33	01/102
+Murbaḩ	25.28	56.36	06
+Ash Sha‘m	26.03	56.08	05	Ash Sha'm
+Margham	24.90	55.63	03/800
+Al Araad	23.86	55.52	01/102
+Al'Arad	23.85	55.53	01/102

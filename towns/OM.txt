@@ -1,0 +1,62 @@
+=01	Ad Dakhiliyah
+=02	Al Batinah South
+=03	Al Wusta Governorate
+=04	Southeastern Governorate
+=06	Muscat
+=07	Musandam Governorate
+=07/11748046	Madha
+=08	Dhofar
+=08/12215910	Ţāqah
+=09	Ad Dhahirah
+=09/12215976	‘Ibrī
+=10	Al Buraimi
+=11	Al Batinah North
+=12	Northeastern Governorate
+Muscat	23.58	58.41	06	Maeskat|Mascat|Mascate|Maskat|Maskata|Maskatas|Maskate|Maskato|Masqat|Masquat|Maszkat|Mouskat|Muskat|ma si ka te|ma si ke te|masakata|maskarr|masqata|masukatto|msqt|museukateu
+Seeb	23.67	58.19	06	Al-Sib|As Seeb al Jadidah|As Sib|As Sib al Jadidah|As-Sib|Ehs-Sib|Sib|Sybas|Szib|alsyb|alsyb aljdydt|sibeu|xi bo
+Bawshar	23.58	58.40	06	Baushar|bwshr
+‘Ibrī	23.23	56.52	09	'Ibri|Ibri|`Ibri
+Şalālah	17.02	54.09	08	Al Kathir|As Salala|As Salalah|Salala|Salola|salalaha|salalahi|sarara|slalh|slalt
+Şaḩam	24.17	56.89	11	As Saham|Saham Town|Sahb|Sahm|Salam
+Rustaq	23.39	57.42	02	Ar Rustaq|Qal`at Kasra|Rostak|Rustaka|alrstaq
+Sohar	24.35	56.71	11	Al Sohar|As Suhar|Sahar|Soharas|Sokhar|Suhar|Sukhar|shar|sohaleu|sohara|sohari|soharu|su ha er|wlayt shar
+As Suwayq	23.85	57.44	11	As Suwaiq|Suvejk|Suwaik|Suwayq|alswyq
+Barkā’	23.68	57.89	02	Barka'|Barkah
+Samā’il	23.30	57.95	01	Sama'il|Sumayil|smayl
+Al Buraymī	24.25	55.79	10	Al Buraimi|Al'-Burajmi|Baraimi|Bireimi|Buraimi|Burami|Buraymi|ala bura'imi|ala buraimi|albrymy|aruburaimi|Əl-Burajmi
+Nizwá	22.93	57.53	01	Nazwah|Nizua|Nizva|nija'oya|nizava|nizuwa|nzwy
+Sur	22.57	59.53	04	As Sur|Sour|Suras|su er|suleu|sura|suri|suru|swr|wlayt swr
+Qurayyāt	23.26	58.92	06	Al Quraiyat|Al Qurayyat|Karyat al Kabira|Koriat|Kuryat|Qaryat al-Kabirah|Quraiyat|Qurayat|Quryat|qryat
+Bahlā’	22.98	57.30	01	Bahla'|Bahlah
+Al Khābūrah	23.97	57.09	11	Al Khabura|Al-Khabourah|Khabura|Khaburah|alkhabwrt
+Shināş	24.74	56.47	11	Al Shinas|Ash Shinas|shnas
+Sufālat Samā’il	23.32	58.02	01	Sufalat Sama'il|Sama'il|Samā’il|Sifalat Samail
+Izkī	22.93	57.77	01	Azki|Ziki|azky
+Liwá	24.53	56.56	11	Al Liwa'|Al Liwā’|Hillat al Hisn|Liwa'|Liwa’|lwy
+Ibrā’	22.69	58.53	12	Ibra'|Bira|Ibra|Ibro|Sufalat Ibra'|Sufālat Ibrā’|ibara|ibura
+Bidbid	23.41	58.13	01
+Badīyah	22.45	58.80	12	Badiya
+Khasab	26.18	56.25	07	Al Khasab|Al Khasal|Al-Khasab|Chasab|Chasabas|Ehl'-Khasab|Hasab|Xasab|al-Chasab|hasabeu|hasabu|khasaba
+Adam	22.38	57.53	01	adm
+Yanqul	23.59	56.54	09	ynql
+Ţāqah	17.05	54.39	08	At Taqa|Taga|Takah|Taqa|Thaka
+Maşīrah	20.65	58.87	04	msyrt
+Al Qābil	22.57	58.69	12	Gabil|Qabil|Qabil al Hirth|alqabl
+Bayt al ‘Awābī	23.30	57.52	02	Bayt al `Awabi
+Thamarīt	17.67	54.03	08	Markaz Thamarid|Midway|thmryt
+Mīnā’ Dabā	25.65	56.27	07	Mina' Daba|Daba|Diba al-Bay'ah
+Anjartī	17.09	54.20	08/12215910	anjrty
+Mazāri‘ al ‘Uqdah	24.24	55.84	10	Mazari' al 'Uqdah|Mazari` al `Uqdah|Mazaru` al `Uqdah
+Dib Dibba	26.20	56.26	07	Diba Dib`|Dibba Al'-Bajakh|Dibba Dib
+Madḩā’	25.28	56.33	07/11748046	Madha'
+Madḩā’ al Jadīdah	25.28	56.33	07	Madha' al Jadidah
+Līmā’	25.94	56.42	07	Lima'
+An Najdah	20.85	58.72	04
+Ḩilf	20.66	58.87	04
+Madīnat al Ḩaqq	17.18	54.39	08
+Al Māzim	23.40	56.28	09/12215976
+Haymā’	19.96	56.28	03	Hayma'
+Jibjāt	17.25	54.50	08
+Al Wadan	23.62	55.56	10
+Faqītī	17.15	54.43	08
+Al Mazyūnah	17.84	52.66	08

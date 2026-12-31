@@ -1,0 +1,1696 @@
+=05	Lagos
+=05/25001	Agege
+=05/25002	Ajeromi/Ifelodun
+=05/25003	Alimosho
+=05/25004	Amuwo Odofin
+=05/25005	Apapa
+=05/25006	Badagry
+=05/25007	Epe
+=05/25008	Eti Osa
+=05/25009	Ibeju Lekki
+=05/25010	Ifako/Ijaye
+=05/25011	Ikeja
+=05/25012	Ikorodu
+=05/25013	Kosofe
+=05/25014	Mushin
+=05/25015	Ojo
+=05/25016	Oshodi/Isolo
+=05/25017	Shomolu
+=05/25018	Surulere
+=05/9485474	Lagos Mainland Local Government Area
+=11	FCT
+=11/15001	Abaji
+=11/15002	Bwari
+=11/15003	Gwagwalada
+=11/15004	Kuje
+=11/15005	Kwali
+=11/15006	Municipal Area Council
+=16	Ogun State
+=16/28002	Abeokuta South
+=16/28003	Ado Odo/Ota
+=16/28004	Egbado North
+=16/28005	Egbado South
+=16/28006	Ewekoro
+=16/28007	Ifo
+=16/28008	Ijebu East
+=16/28009	Ijebu North
+=16/28010	Ijebu North East
+=16/28011	Ijebu Ode
+=16/28012	Ikenne
+=16/28013	Imeko Afon
+=16/28014	Ipokia
+=16/28015	Obafemi Owode
+=16/28016	Odeda
+=16/28017	Odogbolu
+=16/28018	Ogun Waterside
+=16/28019	Remo North
+=16/28020	Shagamu
+=21	Akwa Ibom State
+=21/3001	Abak
+=21/3002	Eastern Obolo
+=21/3003	Eket
+=21/3004	Esit Eket
+=21/3005	Essien Udim
+=21/3006	Etim Ekpo
+=21/3007	Etinan
+=21/3008	Ibeno
+=21/3009	Ibesikpo Asutan
+=21/3010	Ibiono Ibom
+=21/3011	Ika
+=21/3012	Ikono
+=21/3013	Ikot Abasi
+=21/3014	Ikot Ekpene
+=21/3015	Ini
+=21/3016	Itu
+=21/3017	Mbo
+=21/3018	Mkpat Enin
+=21/3019	Nsit Atai
+=21/3020	Nsit Ibom
+=21/3021	Nsit Ubium
+=21/3022	Obot Akara
+=21/3023	Okobo
+=21/3024	Onna
+=21/3025	Oron
+=21/3026	Oruk Anam
+=21/3027	Udung Uko
+=21/3028	Ukanafun
+=21/3029	Uruan
+=21/3030	Urue Offong/Oruko
+=21/3031	Uyo
+=22	Cross River State
+=22/9001	Abi
+=22/9002	Akamkpa
+=22/9003	Akpabuyo
+=22/9005	Bekwarra
+=22/9006	Biase
+=22/9007	Boki
+=22/9008	Calabar Municipal
+=22/9010	Etung
+=22/9011	Ikom
+=22/9012	Obanliku
+=22/9013	Obubra
+=22/9014	Obudu
+=22/9015	Odukpani
+=22/9016	Ogoja
+=22/9017	Yakurr
+=22/9018	Yala
+=23	Kaduna State
+=23/19001	Birnin Gwari
+=23/19002	Chikun
+=23/19003	Giwa
+=23/19004	Igabi
+=23/19005	Ikara
+=23/19006	Jaba
+=23/19007	Jema'A
+=23/19008	Kachia
+=23/19009	Kaduna North
+=23/19010	Kaduna South
+=23/19011	Kagarko
+=23/19012	Kajuru
+=23/19013	Kaura
+=23/19014	Kauru
+=23/19015	Kuban
+=23/19016	Kudan
+=23/19017	Lere
+=23/19018	Makarfi
+=23/19019	Sabon Gari
+=23/19020	Sanga
+=23/19021	Soba
+=23/19022	Zangon Kataf
+=24	Katsina State
+=24/401	Bakori
+=24/402	Batagarawa
+=24/403	Batsari
+=24/404	Baure
+=24/405	Bindawa
+=24/406	Charanchi
+=24/407	Dandume
+=24/408	Danja
+=24/409	Dan Musa
+=24/410	Daura
+=24/411	Dutsi
+=24/412	Dutsin Ma
+=24/413	Faskari
+=24/414	Funtua
+=24/415	Ingawa
+=24/416	Jibia
+=24/417	Kafur
+=24/418	Kaita
+=24/419	Kankara
+=24/420	Kankia
+=24/421	Katsina
+=24/422	Kurfi
+=24/423	Kusada
+=24/424	Mai'Adua
+=24/425	Malumfashi
+=24/426	Mani
+=24/427	Mashi
+=24/428	Matazu
+=24/429	Musawa
+=24/430	Rimi
+=24/431	Sabuwa
+=24/432	Safana
+=24/433	Sandamu
+=24/434	Zango
+=25	Anambra
+=25/4001	Aguata
+=25/4002	Anambra East
+=25/4003	Anambra West
+=25/4004	Anaocha
+=25/4005	Awka North
+=25/4006	Awka South
+=25/4007	Ayamelum
+=25/4008	Dunukofia
+=25/4009	Ekwusigo
+=25/4010	Idemili North
+=25/4011	Idemili South
+=25/4012	Ihiala
+=25/4013	Njikoka
+=25/4014	Nnewi North
+=25/4015	Nnewi South
+=25/4016	Ogbaru
+=25/4017	Onitsha North
+=25/4019	Orumba North
+=25/4020	Orumba South
+=25/4021	Oyi
+=26	Benue State
+=26/7001	Ado
+=26/7002	Agatu
+=26/7003	Apa
+=26/7004	Bukuru
+=26/7005	Gboko
+=26/7006	Guma
+=26/7007	Gwer East
+=26/7008	Gwer West
+=26/7009	Katsina-Ala
+=26/7010	Konshisha
+=26/7011	Kwande
+=26/7012	Logo
+=26/7013	Markurdi
+=26/7014	Obi
+=26/7015	Ogbadibo
+=26/7016	Ohimini
+=26/7017	Oju
+=26/7018	Okpokwu
+=26/7020	Tarka
+=26/7021	Ukum
+=26/7022	Ushongo
+=26/7023	Vandeikya
+=27	Borno State
+=27/101	Abadam
+=27/102	Askira-Uba
+=27/103	Bama
+=27/104	Bayo
+=27/105	Biu
+=27/106	Chibok
+=27/107	Damboa
+=27/108	Dikwa
+=27/109	Gubio
+=27/110	Guzamala
+=27/111	Gwoza
+=27/112	Hawul
+=27/113	Jere
+=27/114	Kaga
+=27/115	Kala-Balge
+=27/116	Konduga
+=27/118	Kwaya Kusar
+=27/119	Mafa
+=27/120	Magumeri
+=27/121	Marte
+=27/122	Mobbar
+=27/123	Monguno
+=27/124	Maiduguri
+=27/125	Ngala
+=27/126	Nganzai
+=27/127	Shani
+=28	Imo State
+=28/17001	Aboh-Mbaise
+=28/17002	Ahiazu-Mbaise
+=28/17004	Ezinihitte
+=28/17005	Ideato North
+=28/17006	Ideato South
+=28/17007	Ihitte/Uboma
+=28/17008	Ikeduru
+=28/17009	Isiala Mbano
+=28/17010	Isu
+=28/17011	Mbatoli
+=28/17012	Ngor-Okpala
+=28/17013	Njaba
+=28/17014	Nkwerre
+=28/17015	Nwangele
+=28/17017	Oguta
+=28/17018	Ohaji/Egbema
+=28/17019	Okigwe
+=28/17020	Orlu
+=28/17021	Orsu
+=28/17022	Oru East
+=28/17023	Oru West
+=28/17024	Owerri Municipal
+=28/17026	Owerri West
+=28/17027	Unuimo
+=29	Kano State
+=29/20002	Takai
+=29/20003	Garum Mallam
+=29/20004	Ajingi
+=29/20005	Rimin Gado
+=29/20006	Garko
+=29/20007	Gaya
+=29/20008	Tsanyawa
+=29/20009	Albasu
+=29/20010	Gezawa
+=29/20011	Sumaila
+=29/20013	Shanono
+=29/20014	Rano
+=29/20015	Tofa
+=29/20016	Gabasawa
+=29/20017	Gwarzo
+=29/20018	Ungogo
+=29/20020	Doguwa
+=29/20021	Dawakin Tofa
+=29/20022	Dawakin Kudu
+=29/20023	Dambatta
+=29/20025	Bebeji
+=29/20026	Kabo
+=29/20027	Wudil
+=29/20028	Bunkure
+=29/20029	Tudun Wada
+=29/20031	Bichi
+=29/20032	Rogo
+=29/20033	Kibiya
+=29/20034	Kiru
+=29/20035	Kura
+=29/20036	Madobi
+=29/20038	Bagwai
+=29/20039	Makoda
+=29/20040	Minjibir
+=29/20041	Karaye
+=29/20042	Kunchi
+=29/20043	Kano Municipal
+=29/20044	Kumbotso
+=30	Kwara State
+=30/24001	Asa
+=30/24002	Baruten
+=30/24003	Edu
+=30/24004	Ekiti
+=30/24005	Ifelodun
+=30/24006	Ilorin East
+=30/24007	Ilorin South
+=30/24009	Irepodun
+=30/24010	Isin
+=30/24011	Kaiama
+=30/24012	Moro
+=30/24013	Offa
+=30/24014	Oke Ero
+=30/24015	Oyun
+=30/24016	Pategi
+=31	Niger State
+=31/27001	Agaie
+=31/27002	Agwara
+=31/27003	Bida
+=31/27004	Borgu
+=31/27005	Bosso
+=31/27006	Chanchaga
+=31/27007	Edati
+=31/27008	Gbako
+=31/27009	Gurara
+=31/27010	Katcha
+=31/27011	Kontagora
+=31/27012	Lapai
+=31/27013	Lavun
+=31/27014	Magama
+=31/27015	Mariga
+=31/27016	Mashegu
+=31/27017	Mokwa
+=31/27018	Muya
+=31/27019	Paikoro
+=31/27020	Rafi
+=31/27021	Rijau
+=31/27022	Shiroro
+=31/27023	Suleja
+=31/27025	Wushishi
+=32	Oyo State
+=32/31001	Afijio
+=32/31002	Akinyele
+=32/31004	Atisbo
+=32/31005	Egbeda
+=32/31008	Ibadan North West
+=32/31011	Ibarapa Central
+=32/31012	Ibarapa East
+=32/31013	Ibarapa North
+=32/31014	Ido
+=32/31015	Irepo
+=32/31016	Iseyin
+=32/31017	Itesiwaju
+=32/31018	Iwajowa
+=32/31019	Kajola
+=32/31020	Lagelu
+=32/31021	Ogbomosho North
+=32/31023	Ogo Oluwa
+=32/31024	Olorunsogo
+=32/31025	Oluyole
+=32/31026	Ona Ara
+=32/31027	Orelope
+=32/31028	Ori Ire
+=32/31030	Oyo West
+=32/31031	Saki East
+=32/31032	Saki West
+=32/31033	Surulere
+=35	Adamawa
+=35/2001	Demsa
+=35/2002	Fufore
+=35/2003	Ganye
+=35/2004	Girei
+=35/2005	Gombi
+=35/2006	Guyuk
+=35/2007	Hong
+=35/2008	Jada
+=35/2009	Larmurde
+=35/2010	Madagali
+=35/2011	Maiha
+=35/2012	Mayo-Belwa
+=35/2013	Michika
+=35/2014	Mubi North
+=35/2015	Mubi South
+=35/2016	Numan
+=35/2017	Shelleng
+=35/2018	Song
+=35/2019	Teungo
+=35/2020	Yola North
+=36	Delta
+=36/10001	Aniocha North
+=36/10002	Aniocha South
+=36/10003	Bomadi
+=36/10004	Burutu
+=36/10005	Ethiope East
+=36/10006	Ethiope West
+=36/10007	Ika North East
+=36/10008	Ika South
+=36/10009	Isoko North
+=36/10010	Isoko South
+=36/10011	Ndokwa East
+=36/10012	Ndokwa West
+=36/10013	Okpe
+=36/10014	Oshimili North
+=36/10015	Oshimili South
+=36/10016	Patani
+=36/10017	Sapele
+=36/10018	Udu
+=36/10019	Ughelli North
+=36/10020	Ughelli South
+=36/10021	Ukwuani
+=36/10022	Uvwie
+=36/10023	Warri North
+=36/10024	Warri South
+=37	Edo State
+=37/12001	Akoko-Edo
+=37/12002	Egor
+=37/12003	Esan North-East
+=37/12004	Esan Central
+=37/12005	Esan South-East
+=37/12006	Esan West
+=37/12007	Etsako Central
+=37/12008	Etsako East
+=37/12009	Etsako West
+=37/12010	Iguegben
+=37/12011	Ikpoba-Okha
+=37/12012	Oredo
+=37/12013	Orhionmwon
+=37/12014	Ovia North-East
+=37/12015	Ovia South-West
+=37/12016	Owan East
+=37/12017	Owan West
+=37/12018	Uhunmwonde
+=39	Jigawa State
+=39/18001	Kaugama
+=39/18002	Taura
+=39/18004	Babura
+=39/18005	Guri
+=39/18006	Gumel
+=39/18007	Kiri Kasama
+=39/18008	Gwaram
+=39/18009	Gwiwa
+=39/18010	Kazaure
+=39/18011	Hadejia
+=39/18012	Dutse
+=39/18013	Auyo
+=39/18014	Miga
+=39/18015	Roni
+=39/18016	Gagarawa
+=39/18017	Malam Maduri
+=39/18018	Buji
+=39/18019	Yankwashi
+=39/18020	Ringim
+=39/18021	Biriniwa
+=39/18022	Birnin Kudu
+=39/18023	Maigatari
+=39/18024	Garki
+=39/18025	Kiyawa
+=39/18026	Jahun
+=39/18027	Kafin Hausa
+=39/18030	Sule Tankakar
+=40	Kebbi
+=40/501	Aleiro
+=40/502	Arewa Dandi
+=40/503	Argungu
+=40/504	Augie
+=40/505	Bagudo
+=40/506	Birnin Kebbi
+=40/507	Bunza
+=40/508	Dandi
+=40/509	Fakai
+=40/510	Gwandu
+=40/511	Jega
+=40/512	Kalgo
+=40/513	Koko-Besse
+=40/514	Maiyama
+=40/515	Ngaski
+=40/516	Sakaba
+=40/517	Shanga
+=40/518	Suru
+=40/519	Wasagu-Danko
+=40/520	Yauri
+=40/521	Zuru
+=41	Kogi State
+=41/23001	Adavi
+=41/23002	Ajaokuta
+=41/23003	Ankpa
+=41/23004	Bassa
+=41/23005	Dekina
+=41/23006	Ibaji
+=41/23007	Idah
+=41/23008	Igalamela-Odolu
+=41/23009	Ijumu
+=41/23010	Kabba/Bunu
+=41/23011	Kogi
+=41/23012	Lokoja
+=41/23013	Mopa-Muro
+=41/23014	Ofu
+=41/23015	Ogori/Magongo
+=41/23016	Okehi
+=41/23017	Okene
+=41/23018	Olamaboro
+=41/23019	Omala
+=41/23020	Yagba East
+=41/23021	Yagba West
+=42	Osun State
+=42/30001	Aiyedade
+=42/30002	Aiyedire
+=42/30003	Atakunmosa East
+=42/30004	Atakunmosa West
+=42/30005	Boluwaduro
+=42/30006	Boripe
+=42/30007	Ede North
+=42/30009	Egbedore
+=42/30010	Ejigbo
+=42/30011	Ife Central
+=42/30013	Ife North
+=42/30014	Ife South
+=42/30016	Ifelodun
+=42/30017	Ila
+=42/30019	Ilesha West
+=42/30020	Irepodun
+=42/30021	Irewole
+=42/30022	Isokan
+=42/30023	Iwo
+=42/30024	Obokun
+=42/30025	Odo Otin
+=42/30026	Ola Oluwa
+=42/30028	Oriade
+=42/30029	Orolu
+=42/30030	Osogbo
+=43	Taraba State
+=43/35001	Ardo-Kola
+=43/35002	Bali
+=43/35003	Donga
+=43/35004	Gashaka
+=43/35005	Gassol
+=43/35006	Ibi
+=43/35007	Jalingo
+=43/35008	Karim Lamido
+=43/35009	Kurmi
+=43/35010	Lau
+=43/35011	Sardauna
+=43/35013	Ussa
+=43/35014	Wukari
+=43/35015	Yorro
+=43/35016	Zing
+=44	Yobe State
+=44/701	Barde
+=44/702	Borsari
+=44/703	Damaturu
+=44/704	Fika
+=44/705	Fune
+=44/706	Geidam
+=44/707	Gujba
+=44/708	Gulani
+=44/709	Jakusko
+=44/710	Karasuwa
+=44/711	Machina
+=44/712	Nangere
+=44/713	Nguru
+=44/714	Potiskum
+=44/715	Tarmua
+=44/716	Yunusari
+=44/717	Yusufari
+=45	Abia State
+=45/1002	Aba South
+=45/1003	Arochukwu
+=45/1004	Bende
+=45/1005	Ikwuano
+=45/1006	Isiala-Ngwa North
+=45/1007	Isiala-Ngwa South
+=45/1008	Isuikwuato
+=45/1010	Ohafia
+=45/1011	Osisioma Ngwa
+=45/1013	Ukwa East
+=45/1014	Ukwa West
+=45/1015	Umu-Nneochi
+=45/1016	Umuahia North
+=45/1017	Umuahia South
+=46	Bauchi
+=46/5001	Alkaleri
+=46/5002	Bauchi
+=46/5003	Bogoro
+=46/5004	Damban
+=46/5005	Darazo
+=46/5006	Dass
+=46/5007	Gamawa
+=46/5008	Ganjuwa
+=46/5009	Giade
+=46/5010	Itas/Gadau
+=46/5011	Jama'Are
+=46/5012	Katagum
+=46/5013	Kirfi
+=46/5014	Misau
+=46/5015	Ningi
+=46/5016	Shira
+=46/5017	Tafawa-Balewa
+=46/5018	Toro
+=46/5019	Warji
+=46/5020	Zaki
+=47	Enugu State
+=47/14001	Aninri
+=47/14002	Awgu
+=47/14003	Enugu East
+=47/14004	Enugu North
+=47/14006	Ezeagu
+=47/14007	Igbo-Etiti
+=47/14008	Igbo-Eze-North
+=47/14009	Igbo-Eze-South
+=47/14010	Isi-Uzo
+=47/14011	Nkanu East
+=47/14012	Nkanu West
+=47/14013	Nsukka
+=47/14014	Oji-River
+=47/14015	Udenu
+=47/14016	Udi
+=47/14017	Uzo-Uwani
+=48	Ondo State
+=48/29001	Akoko North East
+=48/29002	Akoko North West
+=48/29003	Akoko South East
+=48/29004	Akoko South West
+=48/29005	Akure North
+=48/29006	Akure South
+=48/29007	Ese Odo
+=48/29008	Idanre
+=48/29009	Ifedore
+=48/29010	Ilaje
+=48/29011	Ile Oluji/Okeigbo
+=48/29012	Irele
+=48/29013	Odigbo
+=48/29014	Okitipupa
+=48/29015	Ondo East
+=48/29016	Ondo West
+=48/29017	Ose
+=48/29018	Owo
+=49	Plateau State
+=49/32001	Barkin Ladi
+=49/32002	Bassa
+=49/32003	Bokkos
+=49/32004	Jos East
+=49/32005	Jos North
+=49/32006	Jos South
+=49/32007	Kanam
+=49/32008	Kanke
+=49/32009	Langtang North
+=49/32010	Langtang South
+=49/32011	Mangu
+=49/32012	Mikang
+=49/32013	Pankshin
+=49/32014	Qua'An Pan
+=49/32015	Riyom
+=49/32016	Shendam
+=49/32017	Wase
+=50	Rivers State
+=50/33001	Abua/Odual
+=50/33002	Ahoada East
+=50/33003	Ahoada West
+=50/33005	Andoni
+=50/33006	Asari-Toru
+=50/33008	Degema
+=50/33009	Eleme
+=50/33010	Emuoha
+=50/33011	Etche
+=50/33012	Gokana
+=50/33013	Ikwerre
+=50/33014	Khana
+=50/33015	Obio/Akpor
+=50/33016	Ogba/Egbema/Ndoni
+=50/33017	Ogu Bolo
+=50/33018	Okrika
+=50/33019	Omumma
+=50/33021	Oyigbo
+=50/33022	Port-Harcourt
+=50/33023	Tai
+=51	Sokoto
+=51/601	Binji
+=51/602	Bodinga
+=51/603	Dange-Shuni
+=51/604	Gada
+=51/605	Goronyo
+=51/606	Gudu
+=51/607	Gwadabawa
+=51/608	Illela
+=51/609	Isa
+=51/610	Kebbe
+=51/611	Kware
+=51/612	Rabah
+=51/613	Sabon Birni
+=51/614	Shagari
+=51/615	Silame
+=51/616	Sokoto North
+=51/618	Tambuwal
+=51/619	Tangaza
+=51/620	Tureta
+=51/621	Wamako
+=51/622	Wurno
+=51/623	Yabo
+=52	Bayelsa State
+=52/6002	Ekeremor
+=52/6003	Kolokuma/Opokuma
+=52/6004	Nembe
+=52/6005	Ogbia
+=52/6006	Sagbama
+=52/6007	Southern Ijaw
+=52/6008	Yenegoa
+=53	Ebonyi State
+=53/11002	Afikpo North
+=53/11003	Afikpo South
+=53/11004	Ebonyi
+=53/11006	Ezza South
+=53/11007	Ikwo
+=53/11008	Ishielu
+=53/11009	Ivo
+=53/11010	Izzi
+=53/11011	Ohaozara
+=53/11012	Ohaukwu
+=53/11013	Onicha
+=54	Ekiti State
+=54/13001	Ado-Ekiti
+=54/13002	Efon
+=54/13003	Ekiti East
+=54/13004	Ekiti South-West
+=54/13005	Ekiti West
+=54/13006	Emure
+=54/13007	Gbonyin
+=54/13008	Ido-Osi
+=54/13009	Ijero
+=54/13010	Ikere
+=54/13011	Ikole
+=54/13012	Ilejemeje
+=54/13013	Irepodun/Ifelodun
+=54/13014	Ise/Orun
+=54/13015	Moba
+=54/13016	Oye
+=55	Gombe State
+=55/16001	Akko
+=55/16002	Balanga
+=55/16003	Billiri
+=55/16004	Dukku
+=55/16005	Funakaye
+=55/16006	Gombe
+=55/16007	Kaltungo
+=55/16008	Kwami
+=55/16009	Nafada
+=55/16010	Shomgom
+=55/16011	Yamaltu/Deba
+=56	Nasarawa State
+=56/26001	Akwanga
+=56/26002	Awe
+=56/26003	Doma
+=56/26004	Karu
+=56/26005	Keana
+=56/26006	Keffi
+=56/26007	Kokona
+=56/26008	Lafia
+=56/26009	Nasarawa
+=56/26010	Nasarawa Egon
+=56/26011	Obi
+=56/26012	Toto
+=56/26013	Wamba
+=57	Zamfara State
+=57/801	Anka
+=57/802	Bakura
+=57/803	Birnin Magaji-Kiyaw
+=57/804	Bukkuyum
+=57/805	Bungudu
+=57/806	Gummi
+=57/807	Gusau
+=57/808	Kaura Namoda
+=57/809	Maradun
+=57/810	Maru
+=57/811	Shinkafi
+=57/812	Talata Mafara
+=57/813	Tsafe
+=57/814	Zurmi
+Lagos	6.45	3.39	05	Eko|Lacupolis|Lagas|Lagos shaary|Lagosa|Lagosas|Lagoso|Laguosos|Laqos|Logos|la ge si|lageas|laghws|lagoseu|lagosi|laguseu|lagws|lajws|lakos|legosa|lek xs|ragosu
+Kano	12.00	8.52	29/20043	Byen Kano|Cano|Kanas|ka nuo|kanw|kanw  nyjryh|qnw
+Ibadan	7.38	3.91	32/31008	Ibadan shaary|Ibadana|Ibadanas|Ibadano|Impantan|abadan|aybadan|yi ba dan
+Abuja	9.06	7.50	11/15006	Abodza|Abouja|Abuca|Abudz|Abudza|Abudzha|Abugia|Abugo|Abuya|Abuzha|Ampouza|a bu gu|a bu jia|abwja|apuja|xabu ca
+Port Harcourt	4.78	7.01	50/33022	Port Harkortas|Port Harkurt|Port Kharkurt|Port Xarcourt|Port-Kharkort|Ugwu Ocha|bwrt harkwrt|ha ke te gang|porata harakorata|porta harakorta|poteuhakeoteu|potohakoto|pwrt harkwrt|pwrt hrqwrt
+Kaduna	10.53	7.44	23/19009	Kadun|Kaduno|ka du na|kadouna|kadwna|qdwnh
+Benin City	6.34	5.63	37/12012	Benim|Benin|Benin Siti|Benin by|Benin-Sici|Benin-Siti|Benin-Stadt|Benin-stad|Beninas|Beninborg|Beninurbo|Ciudad de Benin|Ilu Benin|Kota Benin|Magaalaa Benin|Magaalada Benin|Shakhri Benin|Thanh pho Benin|bei ning cheng|beni n si ti|benina sahira|benina siti|beninshiti|beninsiti|bnyn|bnyn syty
+Onitsha	6.15	6.79	25/4017	Onicha|Onicjo|ao ni cha
+Aba	5.11	7.37	45/1002	Aba i Nigeria|a ba|aba  abya
+Maiduguri	11.85	13.16	27/124	Maidiguri|Maidugari|Maiduguris|Majduguri|ma'iduguri|mai du gu li|maidouguri|maiduguli|maydwghwry|maydwgwrw|maydwgwry|maydwjwry|mayiduguri|mayydwgry|mydghry|mydwgwry
+Ilorin	8.50	4.54	30/24006	Illorin|Ilorinas|Iloryn|alwrn|alwryn|aylwryn|illolin|ilorina|irorin|yi luo lin
+Jos	9.93	8.89	49/32005	Cos|Dzhos|Dzos|jas|jasa|josa|joseu|josi|josu|jws|jws  nayjyrya|qiao si
+Sokoto	13.06	5.24	51/616	Socoto|Sokotas|Sokoto stad|sokweto|suo ke tuo|swkwtw
+Zaria	11.11	7.72	23/19019	Zarija|Zariya|Zarja|jalia|zari'a|zarya|zha li ya
+Enugu	6.44	7.50	47/14004	Ehnugu|Enuga|Enugwu|ai nu gu|anwghw|anwgw
+Warri	5.52	5.75	36/10024	Bappi|Varri|wa li|wali|wari|wary
+Oyo	7.85	3.93	32/31030	Oio|Ojo
+Abeokuta	7.16	3.35	16/28002	a bei ao ku ta|abe'okuta|abe-okuta|abwkata|abywkwta
+Akure	7.25	5.19	48/29006	Akuce|a ku lei|akule|akwrh|akwry
+Bauchi	10.31	9.84	46/5002	Baucis|Bauczi|Baushi|Yakoba|Yakubu|ba'uci|bao qi|bawchy|bawtshy
+Agege	6.62	3.33	05/25001
+Katsina	12.99	7.60	24/421	Kacina|ka qi na|kachina|katasina|katisina|katsuina|katsyna|ktsyna
+Osogbo	7.77	4.56	42/30030	Eshogbo|Oshogbo|aswgbw|awswgbw|awswjbw|osogabo|osogubo
+Gombe	10.29	11.17	55/16006	gomabe|gonbe|gwmbh|jwmby
+Ile-Ife	7.48	4.56	42/30011	Ife
+Ajegunle	6.45	3.33	05/25002
+Ogbia	4.69	6.32	52/6005	Ogbia Town
+Owerri	5.48	7.03	28/17024	Overi|Overri|Owerre|ao wei li|awry|awwyry|awyry|oueri|oweli|oyeri
+Calabar	4.96	8.33	22/9008	Kalabar|Kalabaras|Kalabaro|ka la ba er|kalabara|kalabari|kallabaleu|karabaru
+Ebute Ikorodu	6.60	3.49	05/25012	Awja-Ikoradu|Ebute-Egga|Ikorodu
+Okene	7.55	6.24	41/23017	Okeni
+Ikare	7.53	5.75	48/29001	Ikare-Akoko
+Yola	9.21	12.48	35/2020	Jola|iyola|yolla|yora|yue la|ywla|ywla  nayjyrya|ywla  nyjryh
+Uyo	5.05	7.93	21/3031	Ujo|awyw|ayw|yuyo|yww
+Ado-Ekiti	7.62	5.22	54/13001	Ado|Ado-Ehkiti|adw akyty|adw-aykty|lidiyeti lisano
+Ogbomoso	8.13	4.24	32/31021	Ogbomocho|Ogbomosho
+Minna	9.62	6.55	31/27006	min'na|mina|ming na|mna|myna|myna  nayjyrya
+Lekki	6.45	3.48	05/25008	Lekki Peninsula
+Bida	9.08	6.01	31/27003
+Makurdi	7.73	8.52	26/7013	Makurdu|ma ku er di|makuleudi|makuradi|makuridi|makurudi|makwrdy
+Ondo	7.09	4.84	48/29016
+Umuahia	5.52	7.49	45/1016	Umuahia-Ibeku|Umuakhia|Umuakhija|amwahya|amwhya|awmwahya|umu'ahi'a|umu'ahiya|wu mu a xi ya
+Iseyin	7.97	3.60	32/31016	Isejin
+Gboko	7.32	9.00	26/7005
+Yenagoa	4.93	6.27	52/6008	Jenagoa|Yenaqoa|Yenegoa|ienagoa|iyenagoya|yenago'a|yenagwa|ynagwa
+Ijebu Ode	6.82	3.92	16/28011	Idzhebu-Ode|Ijebu-Ode
+Gwagwalada	8.94	7.08	11/15003	Gwagwaldda
+Obalende	6.45	3.42	05/25008
+Ilesa	7.63	4.74	42/30019	Ilesha
+Ikeja	6.60	3.34	05/25011	Ikedzha|akja|akyja|aykyja
+Akowonjo	6.61	3.31	05/25001	Akouonijo
+Alimosho	6.61	3.30	05/25003	Alimoso
+Sapele	5.89	5.68	36/10017
+Efon-Alaaye	7.66	4.92	54/13002	Effon-Alaiye|Efon|Efon Alaaye|Efon Alaaye-Ekiti|Efon Alaye|Efon-Alaae|Efon-Alaiye
+Owo	7.20	5.59	48/29018	Ovo
+Ikot Ekpene	5.18	7.71	21/3014
+Ota	6.69	3.23	16/28003	Otta|Sango Ota|Sango Otta
+Iwo	7.64	4.18	42/30023	Ivo
+Jimeta	9.28	12.46	35/2004	Dzhimeta
+Atani	6.01	6.75	25/4016
+Aliayabiagba	6.45	3.33	05/25002	Alaiyabiagba|Aliajabiagba
+Gusau	12.17	6.66	57/807	gusa'u|gwsayw|jwsaw
+Mubi	10.27	13.27	35/2014
+Ikire	7.37	4.19	42/30021
+Shagamu	6.85	3.65	16/28020	Sagamu
+Ugep	5.81	8.08	22/9017
+Chakwama	11.56	9.66	39/18018	Kkhakuama
+Mushin	6.53	3.35	05/25014	Mushin (Nigerija)|Mushin Halt
+Nnewi	6.02	6.92	25/4014	Newi|Nnjuvi
+Surulere	6.50	3.36	05/25018	Sufu-Lere|Suru-Lere
+Ise-Ekiti	7.46	5.42	54/13014	Ise
+Ila Orangun	8.02	4.90	42/30017	Ila|Ila-Orangun
+Saki	8.67	3.39	32/31032	Shaki
+Oshodi	6.56	3.34	05/25016
+Awka	6.21	7.07	25/4006	Akwa|Avka|Oka|a'oka|ao ka|auka|avaka
+Ijero-Ekiti	7.82	5.07	54/13009	Ijero
+Inisa	7.85	4.33	42/30010
+Suleja	9.18	7.18	31/27023	Abudzha|Abuja|Sulaija|Suleija
+Ede	7.74	4.44	42/30007	Edde
+Kisi	9.08	3.85	32/31015	Kishi
+Shomolu	6.54	3.37	05/25017	Somolu
+Irewe	6.42	3.14	05/25015	Ir'jue
+Gbongan	7.48	4.35	42/30001
+Ejigbo	7.90	4.31	42/30010	Ehdzhigbo
+Funtua	11.52	7.31	24/414	Puntua
+Igboho	8.84	3.76	32/31027	Igbokho
+Buguma	4.74	6.86	50/33006	Bugama
+Ikirun	7.91	4.67	42/30016
+Abakaliki	6.32	8.11	53/11004	a ba ka li ji|abakariki|abkalky|abkalyky
+Okrika	4.74	7.08	50/33018
+Amaigbo	5.79	7.84	45	amaigubo|amaygbw|amayqbw
+Lafia	8.49	8.52	56/26008	Lafia Beriberi|Lafija|lafya|laphi'a|laphiya|rafia
+Gashua	12.87	11.04	44/701
+Modakeke	7.38	4.26	42/30021
+Bama	11.52	13.69	27/103
+Ilobu	7.84	4.49	42/30020
+Jalingo	8.89	11.36	43/35007	Dzhalingo|jaligo|jalinigo|jalngw|jalyngw|jalynjw|jaringo
+Okigwe	5.83	7.35	28/17019	Okigue|Okigwi
+Offa	8.15	4.72	30/24013
+Esuk Oron	4.80	8.25	21/3025
+Nsukka	6.86	7.40	47/14013
+Nguru	12.88	10.46	44/713	N'gourou|N’gourou
+Hadejia	12.45	10.04	39/18011	Khadedzhija
+Ijebu-Igbo	6.97	4.00	16/28009	Idzhebu-Igbo
+Uromi	6.70	6.33	37/12003	wu luo mi
+Birnin Kebbi	12.45	4.20	40/506	biranina kebbi|biranina kebi|birinini kebi|brnn kby|byrnyn kby|byrnyn kyby
+Pindiga	9.98	10.95	55/16001
+Azare	11.67	10.19	46/5012
+Nkpor	6.15	6.83	25/4010	Mkpor
+Ikere-Ekiti	7.50	5.23	54/13010	Ikare|Ikere|Ikerre
+Lafiagi	8.85	5.42	30/24003
+Alasia	6.47	3.17	05/25015
+Kontagora	10.40	5.47	31/27011
+Kuje	8.88	7.23	11/15004
+Biu	10.61	12.19	27/105
+Olupona	7.60	4.19	42/30002	Olupono
+Lere	10.39	8.57	23/19017	Lera|Leri
+Wukari	7.87	9.78	43/35014	Ukari
+Igbo-Ora	7.43	3.29	32/31011	Igbo-Awra
+Emure-Ekiti	7.44	5.46	54/13006	Emure
+Isieke	6.38	8.04	53/11012
+Ifo	6.81	3.20	16/28007	Ifaw
+Igede-Ekiti	7.67	5.13	54/13013	Igbede|Igede
+Effium	6.63	8.06	53/11012	Efium
+Idanre	7.11	5.12	48/29008
+Potiskum	11.71	11.08	44/714	Putuskum
+Keffi	8.85	7.87	56/26006
+Makoko	6.50	3.39	05
+Epe	6.58	3.98	05/25007	Ehpe|Epeh
+Gamboru	12.37	14.21	27/125	Gambaru|Gambaru Ngala|Gamboru Ngala
+Ogaminana	7.59	6.22	41/23001	Ogaminan
+Ihiala	5.85	6.86	25/4012
+Ipoti	7.87	5.08	54/13009
+Lalupon	7.47	4.07	32/31020
+Ughelli	5.49	6.00	36/10019
+Bende	5.56	7.63	45/1004
+Oke Mesi	7.82	4.92	42	Oke Messi|Oke-Mesi
+Kafanchan	9.58	8.29	23/19007	Kafachan|Kafanchan Junction|Kajanchan
+Ikom	5.97	8.71	22/9011
+Agulu	6.10	7.06	25/4004
+Daura	11.55	11.41	44/705
+Numan	9.46	12.03	35/2016
+Kagoro	9.61	8.39	23/19013	Gwoot|ka ge luo
+Ode	7.79	5.71	48	Awde|Oda
+Igbo-Ukwu	6.02	7.02	25/4001	Igbo|Igbo Ukwu|Igbo-Ukvu|ibo=ukuu
+Aramoko-Ekiti	7.70	5.04	54/13005	Ara|Aramoko|Araomoko Ekiti
+Igbara-Odo	7.50	5.06	54/13004	Igbarra-Odo
+Ozubulu	5.96	6.85	25/4009
+Aku	6.71	7.32	47/14007
+Oyan	8.05	4.77	42/30025
+Jega	12.22	4.38	40/511
+Asaba	6.20	6.73	36/10015
+Ohafia-Ifigh	5.61	7.81	45/1010
+Afikpo	5.89	7.94	53/11002	Ehugbo
+Apomu	7.35	4.18	42/30022
+Fiditi	7.71	3.92	32/31001
+Orita-Eruwa	7.56	3.44	32/31012	Orita Eruwa
+Eha Amufu	6.66	7.76	47/14010
+Malumfashi	11.79	7.62	24/425
+Kaura Namoda	12.59	6.59	57/808
+Enugu-Ukwu	6.17	7.01	25/4013	Enugu|Enugwu-Ukwu
+Idah	7.11	6.74	41/23007
+Obonoma	4.71	6.79	50/33008	Abonnema|Obonema
+Agbor	6.25	6.19	36/10008	Afbor|Agbor-BoIIboji
+Ezza-Ohu	6.44	8.08	53/11004
+Uga	5.94	7.08	25/4001
+Nkwerre	5.76	7.10	28/17014
+Auchi	7.07	6.26	37/12009
+Lokoja	7.80	6.74	41/23012	Lairdstown|Lokodzha|Zokoja|lokweja|lwkwja|rokoja
+Ekpoma	6.74	6.14	37/12006
+Ijebu-Jesa	7.68	4.82	42/30028	Ijebu-Ijesa|Ijebu-Ijesha|Ijebu-Jesha
+Kabba	7.83	6.08	41/23010
+Ilaro	6.89	3.01	16/28005
+Damaturu	11.75	11.96	44/703	damatouru|damatwrw
+Argungu	12.74	4.53	40/503
+Gumel	12.63	9.39	39/18006
+Geidam	12.89	11.93	44/706	Gaidam
+Talata Mafara	12.57	6.06	57/812
+Gummi	12.14	5.12	57/806	Gunmi|Kunmi
+Otan Ayegbaju	7.95	4.79	42/30005	Ota|Otan|Otan Aiyegbaju|Otan-Aiyegbaju|Oton
+Ogoja	6.66	8.80	22/9016
+Katsina-Ala	7.17	9.28	26/7009	Katsena Ala
+Igangan	7.68	3.18	32/31013
+Itu	5.20	7.98	21/3016
+Kumo	10.05	11.21	55/16001
+Oke Ila	7.95	4.98	54
+Eruwa	7.54	3.42	32/31012
+Pankshin	9.33	9.44	49/32013
+Nasarawa	8.54	7.71	56/26009	Nassarava|Nassarawa
+Kachia	9.87	7.95	23/19008
+Ozezebiri	4.77	6.20	52/6007	Ozezibiri
+Dikwa	12.04	13.92	27/108	Dikoa
+Moriki	12.87	6.49	57/814
+Patigi	8.73	5.76	30/24016	Pategi
+Wamba	8.94	8.60	56/26013
+Baro	8.62	6.42	31/27012	Barbo
+Okuta	9.22	3.20	30/24002
+Birnin Kudu	11.45	9.48	39/18022
+Badagry	6.42	2.88	05/25006	Badagri
+Ogwashi-Uku	6.18	6.52	36/10002	Ogvashi-Uku|Ugwashi-Uku
+Eket	4.64	7.92	21/3003
+Kamba	11.85	3.65	40/508	Kambo
+Daura	13.03	8.32	24/410
+Takum	7.27	9.98	26
+Igbeti	8.75	4.13	32/31024	Igbetti
+Zungeru	9.81	6.15	31/27025	zong gai lu|zwngrw
+Zuru	11.44	5.23	40/521
+Tegina	10.07	6.19	31/27020
+Awgu	6.07	7.48	47/14002
+Wudil	11.81	8.84	29/20027
+Nafada	11.10	11.33	55/16009
+Ibi	8.18	9.74	43/35006
+Sofo-Birnin-Gwari	11.02	6.78	23/19001	Birni-Gwari|Birnin-Gwari
+Dutsen Wai	10.85	8.20	23/19015	Dutsan Wai
+Kaiama	9.61	3.94	30/24011	Kaima
+Ubiaja	6.66	6.38	37/12005
+Otukpa	7.10	7.66	26/7015
+Oguta	5.71	6.81	28/17017
+Damboa	11.16	12.76	27/107	Dumboa
+Jebba	9.12	4.82	30/24012	Djebba
+Garko	10.18	11.16	55/16001
+Mokwa	9.29	5.05	31/27017
+Gaya	11.86	9.00	29/20007
+Tambuwal	12.41	4.65	51/618	Tambawal|Tambawel
+Elele	5.10	6.81	50/33013
+Monguno	12.67	13.61	27/123	Mongono|Mongonu
+Kwale	5.71	6.43	36/10012	Kwale Station|Obetim
+Gembu	6.73	11.26	43/35011
+Obudu	6.67	9.16	22/9014
+Gombi	10.17	12.74	35/2005	Gombe|Gombi Fulani|Little Gombi
+Magumeri	12.11	12.83	27/120
+Degema Hulk	4.76	6.75	50/33001	Degema
+Enugu-Ezike	6.98	7.46	47/14008
+Kari	11.25	10.56	46/5005
+Darazo	11.00	10.41	46/5005
+Rano	11.56	8.58	29/20014
+Kiyawa	11.78	9.61	39/18025
+Deba	10.21	11.39	55/16011	Deba Habe
+Igbor	7.45	8.61	26/7007
+Babana	10.43	3.81	31/27004
+Egbe	8.22	5.51	41/23021
+Gwadabawa	13.36	5.24	51/607
+Beli	7.86	10.97	43/35002	Bali
+Illela	13.73	5.30	51/608
+Iyesi	6.66	3.18	16/28003
+Dutse	11.76	9.34	39/18012	Dutsi|doutsue|dutase|dutise|dwtsh|dwtsy
+Dukku	10.82	10.77	55/16004	Duku
+Bonny	4.45	7.17	50	Bonny Town
+Bode Saadu	8.94	4.78	30/24012	Bode Sadu|Bode-Sadu
+Rijau	11.10	5.26	31/27021
+Kumagunnam	13.15	10.63	44/717	Kumaganum|Kumagunam
+Ijoko	6.74	3.26	16/28003	Ijoko Station
+Lapai	9.04	6.57	31/27012	Badeggi|Badeji
+Burutu	5.35	5.51	36/10004
+Gwarzo	11.92	7.93	29/20017
+Kukawa	12.92	13.57	27/110	Koukaoua|Koukawa
+Akwanga	8.91	8.41	56/26001
+Biliri	9.87	11.23	55/16003	Billiri
+River Atuwara	6.68	3.14	16/28003	Atuwara
+Iperu	6.91	3.67	16/28012
+Gwaram	11.28	9.88	39/18008	Old Gwaram
+Soba	10.98	8.06	23/19021
+Marte	12.37	13.83	27/121	Marte-Kuna
+Ibeto	10.49	5.15	31/27014
+Bukuru	9.79	8.86	49/32006
+Anchau	10.96	8.39	23/19015
+Ado-Odo	6.60	2.94	16/28003	Addo|Ado|Ado Odo
+Ganye	8.43	12.05	35/2003
+Gwoza	11.08	13.70	27/111
+Ajaokuta	7.56	6.65	41/23002
+Doma	8.39	8.36	56/26003
+Isanlu-Itedoijowa	8.27	5.84	41/23020	Isanlu Itedoijowa|IsanluItedoijowa
+Udi	6.32	7.42	47/14016
+Icheu	7.71	6.77	41/23004
+Igarra	7.29	6.10	37/12001	Igara
+Ankpa	7.40	7.63	41/23003	Ank
+Lere	9.71	9.34	46/5017
+Omu-Aran	8.13	5.10	30/24009	Omu
+Ringim	12.15	9.16	39/18020
+Yashikira	9.77	3.40	30/24002	Yashikera
+Jibia	13.09	7.23	24/416	Djibia|Jibiya
+Kajuru	10.32	7.68	23/19012
+Gassol	8.54	10.45	43/35005
+Shani	10.22	12.06	27/127
+Ugbokpo	7.65	7.88	26/7003	Bopa|Bopo
+Dapchi	12.50	11.50	44/702
+Ngala	12.34	14.19	27/125
+Misau	11.31	10.47	46/5014
+Gandi	12.96	5.74	51/612
+Ago-Are	8.50	3.42	32/31004	Agaw-Are|Ago Are
+Ore	6.75	4.88	48/29013
+Uruobo-Okija	5.90	6.84	25/4012	Okija
+Damasak	13.11	12.51	27/122	Damask
+Gamawa	12.13	10.54	46/5007
+Sauri	11.73	6.78	57/813	Samri
+Konduga	11.65	13.42	27/116	Kanduga
+Dindima	10.23	10.15	46/5002	Dindawa
+Ikang	4.79	8.53	22/9003
+Yelwa	8.83	9.63	49/32016
+Langtang	9.14	9.79	49/32009
+Kazaure	12.65	8.41	39/18010
+Wurno	13.29	5.42	51/622
+Kujama	10.46	7.64	23/19002
+Okeho	8.03	3.35	32/31019	Oke-Iho
+Madagali	10.89	13.63	35/2010
+Obubra	6.08	8.33	22/9013
+Ahoada	5.08	6.65	50/33002	Ahoadao
+Boju	7.36	7.89	26/7016
+Agenebode	7.11	6.69	37/12008
+Ajasse Ipo	8.23	4.82	30/24009	Ajasse
+Runka	12.45	7.31	24/432
+Lau	9.21	11.28	43/35010
+Kafin Hausa	12.24	9.91	39/18027	Kaffin-Hausa|Keffin Hausa
+Bakori	11.56	7.42	24/401
+Dutsin-Ma	12.45	7.50	24/412	Dutsin Wai|Dutsinma
+Abak	4.98	7.79	21/3001
+Dakingari	11.65	4.06	40/518
+Bokkos	9.30	8.99	49/32003
+Gorgoram	12.64	10.70	44/709	Gorgorum
+Zango	13.05	8.49	24/434
+Dange	12.85	5.35	51/603	Denge
+Kaltungo	9.82	11.31	55/16007	Kalfungo
+Amper	9.36	9.70	49/32008
+Miringa	10.73	12.15	27/105	Maringa|Meringa
+Zalanga	10.61	10.18	46/5008
+Vom	9.73	8.79	49/32006
+Obiaruku	5.85	6.15	36/10021	Obiariku|Obiaruku Quarters
+Madala	9.10	7.21	11/15003	Madalla
+Toungo	8.12	12.05	35/2019
+Agaie	9.01	6.32	31/27001
+Machina	13.14	10.05	44/711	Matsena
+Mutum Biyu	8.64	10.77	43/35005	Mutum Mbiyu|Mutumbiyu
+Kangiwa	12.55	3.82	40/502	Kaingiwa
+Bori	4.68	7.37	50/33014
+Burumburum	11.39	8.72	23
+Bara	10.37	10.73	55
+Goniri	11.48	12.31	44/707
+Uba	10.46	13.22	27/102
+Anka	12.11	5.93	57/801
+Omoku	5.34	6.66	50/33016	Oil City 3|Omoko
+Kafarati	10.38	11.10	55/16008	Kafareti
+Bin Yauri	10.78	4.81	40/515
+Maru	12.33	6.40	57/810
+Gagarawa	12.41	9.53	39/18016	Gargaraw|Gargarawa
+Gujba	11.50	11.93	44/707
+Opi	6.78	7.43	47/14013
+Mallammaduri	12.56	9.96	39/18017	Malam-Maduri|Malamaduri|Malummaduri
+Twon-Brass	4.31	6.24	52	Brass|Brass Town|Bross
+Dekina	7.69	7.04	41/23005
+Bebeji	11.67	8.26	29/20025
+Arochukwu	5.39	7.91	45/1003	Arochuku
+Takai	11.58	9.11	29/20002
+Panyam	9.41	9.21	49/32011
+Koton-Karfe	8.09	6.80	41/23011	Koton Karifi
+Katagum	12.29	10.35	46/5020
+Zaki Biam	7.51	9.61	26/7021	Zaki Biyem
+Goronyo	13.44	5.67	51/605
+Etinan	4.84	7.85	21/3007
+Aliade	7.30	8.48	26/7007	Eleyeddi
+Wawa	9.90	4.41	31/27004
+Gabarin	11.11	10.44	46/5005
+Gwandu	12.50	4.64	40/510
+Madara	11.78	10.45	46/5012
+Maiyama	12.08	4.37	40/514	Maiyema
+Wagini	12.69	7.20	24/403	Wagin
+Buga	8.48	7.33	56/26012
+Benisheikh	11.81	12.49	27/114	Beni Sheik|Benisheik
+Ete	7.09	7.45	47/14008
+Bugana	8.00	7.58	41/23019	Bagana
+Danja	11.38	7.56	24/408
+Kankara	11.93	7.41	24/419
+Amagunze	6.33	7.65	47/14011
+Alapa	8.62	4.38	32
+Yuli	9.70	10.27	46/5001	Anguri
+Kura	11.77	8.43	29/20035
+Tsafe	11.96	6.92	57/813	Chafe
+Orlu	5.80	7.04	28/17020	Awlu
+Birniwa	12.79	10.24	39/18021	Birinawa|Biriniwa
+Shinkafi	13.07	6.51	57/811	Shinkafe
+Ejirin	6.61	3.90	05/25007	Ejinrin|Euni
+Holma	9.90	13.05	35/2011
+Wuyo	10.39	11.70	27/104
+Ifaki	7.79	5.25	54/13008
+Ogurugu	6.79	6.95	41	Ogrugru
+Kwatarkwashi	12.14	6.82	57/805	Kotorkoshi|Kotorkushi
+Mahuta	11.55	4.98	40/509
+Dambatta	12.44	8.52	29/20023	Dambarta|Danbata|Danbatta
+Baissa	7.23	10.62	43/35009	Ba'Issa|Ba’Issa|Bdissa
+Mberubu	6.17	7.63	47/14011
+Musawa	12.13	7.67	24/429
+Ruma	12.86	7.23	24/403
+Igabi	10.81	7.71	23/19004
+Rabah	13.12	5.51	51/612
+Imeko	7.45	2.84	16/28013	Mekkaw|Meko
+Bokani	9.43	5.20	31/27017
+Agbabu	6.59	4.83	48/29014
+Auna	10.19	4.72	31/27014
+Ochobo	7.18	7.98	26/7016	Ochobu
+Orodo	5.62	7.03	28/17011
+Owode	6.95	3.51	16/28015
+Kibiya	11.53	8.66	29/20033
+Hunkuyi	11.27	7.65	23/19016
+Bomadi	5.16	5.92	36/10003	Bomodi
+Bena	11.28	5.93	40/519
+Umunede	6.27	6.31	36/10007
+Badeggi	9.06	6.14	31/27010	Badegg
+Sade	11.36	10.67	46/5005
+Isara	6.99	3.68	16/28019	Isara-Remo|Ishara
+Adoru	6.98	7.16	41/23008
+Kwolla	8.90	9.29	49/32014	Kwalla
+Wasagu	11.38	5.80	40/519	Wasaga
+Ngurore	9.29	12.24	35/2020
+Samamiya	11.35	9.64	39/18022	Samammiya|Saman
+Duku	11.24	4.91	31/27021	Dukku
+Suya	9.47	3.18	30/24002	Saya|Shiya|Souya
+Siluko	6.54	5.16	37/12015
+Dan Gora	11.53	8.15	29/20034
+Mashi	12.98	7.95	24/427
+Hinna	10.30	11.50	55/16011
+Iho	5.58	7.10	28/17008	Ihuo
+Yandev	7.36	9.04	26/7005
+Konkwesso	10.85	4.10	31/27004	Konkweso
+Ilare	7.35	5.11	48/29009	Ilara
+Ifon	6.93	5.77	48/29017
+Dan Sadau	11.30	6.50	57/810
+Kuta	9.87	6.71	31/27022
+Mando	10.72	6.57	23/19001
+Zadawa	11.45	10.37	46/5014	zdawa
+Idiroko	6.63	2.75	16	Idi Iroko
+Shanga	11.21	4.58	40/517
+Batsari	12.76	7.25	24/403
+Dass	10.00	9.52	46/5006	Bununu|Bununu Dass
+Kende	11.52	4.26	40/505
+Lajere	11.98	11.44	44/705	Jajere
+New Shagunnu	10.34	4.47	31/27004	Shagunnu
+Illushi	6.67	6.63	37/12005
+Patani	5.23	6.19	36/10016
+Ikem	6.78	7.71	47/14010
+Babura	12.77	9.02	39/18004
+Gwasoro	9.49	3.51	30/24002	Gwasero
+Dadiya	9.62	11.44	55/16002
+Yamrat	10.11	9.83	46/5002
+Tokombere	11.22	13.49	27/111
+Gwio Kura	12.67	11.07	44/701
+Akankpa	5.13	8.19	22/9015
+Ijiegwu maa clan	6.82	8.87	22/9018
+Amassoma	4.97	6.11	52/6007	Amasama|Amassama
+Kusheriki	10.54	6.44	31/27020	Kusherki
+Abraka	5.79	6.10	36/10005	Kwale
+Bagudo	11.40	4.23	40/505	Tuga
+Jikamshi	12.17	7.77	24/429
+Yajiwa	11.39	12.72	27/114	Yajua|Yajuao
+Riti	7.91	9.62	43/35014
+Abocho	7.57	6.99	41/23005
+Gulma	12.64	4.36	40/503
+Binji	13.22	4.91	51/601
+Lame	10.44	9.24	46/5018	Lemme|Lemmi
+Gwaram	10.23	10.29	46/5001
+Ake-Eze	5.92	7.68	47	Aka Eze|Akeze
+Dankama	13.30	7.79	24/418
+Shaffa	10.51	12.33	27/112
+Omuo-Ekiti	7.76	5.72	54/13003	Omuo|Omuo-Kota
+Mayo-Belwa	9.05	12.06	35/2012	Maya Belwa|Mayo Balwa
+Dengi	9.37	9.96	49/32007
+Kwali	8.88	7.02	11/15005
+Ukata	10.83	5.82	31/27015
+Adani	6.74	7.01	47/14017
+Akko	10.29	10.97	55/16001	Ako
+Bununu	9.88	9.68	46/5017	Bununu Kasa|Bununu Kassa
+Boi	9.56	9.50	46/5003
+Dabai	11.48	5.21	40/521
+Yanda Bayo	11.51	10.75	46/5004	Yando Bayo
+Orerokpe	5.64	5.89	36/10013	Orerukpe
+Gora	11.91	7.67	24/425
+Gakem	6.77	8.99	22
+Obolo-Eke (1)	6.88	7.63	47/14015	Obolo Eke
+Disina	11.48	9.92	46/5016
+Bornu Yassu	12.28	12.57	27/120
+Ijebu-Ife	6.78	4.03	16/28008
+Dankalwa	11.74	12.19	44/703	Dankalwar
+Igbessa	6.53	3.13	16/28003
+Aiyetoro	6.46	3.34	05/25002
+Imota	6.66	3.67	05/25012	Imawte
+Banki	11.66	14.02	27/103
+Ichemidiara Commuity	5.67	5.77	36/10013	Iginene
+Ilogbo	6.72	3.16	16/28003
+Atan	6.66	3.09	16/28003
+Tube	6.53	2.78	16/28014
+Alari-Isadan	6.73	2.79	16
+Koko	6.72	2.79	16/28014
+Abagana	6.19	6.99	25/4013
+Abaji	8.48	6.94	11/15001
+Abat	4.62	7.87	21/3024
+Abejukolo	7.87	7.51	41/23019
+Abigi	6.49	4.40	16/28018
+Aboh	5.48	7.27	28/17001
+Aboh	5.55	6.53	36/10011
+Abonnema	4.73	6.77	50/33008
+Abua	4.86	6.65	50/33001
+Abudu	6.29	6.03	37/12013
+Abuochiche	6.69	8.94	22/9005
+Achalla	6.33	6.99	25/4005
+Adikpo	6.89	9.23	26/7011
+Adogo	7.51	6.48	41/23002
+Afaha Ikot Ebak	5.13	7.66	21/3005
+Afaha Offiong	4.86	7.91	21/3020
+Afam	4.79	7.31	50/33021
+Afon	8.31	4.53	30/24001
+Afor-Oru	5.54	7.27	28/17002
+Afuze	6.97	6.04	37/12016
+Agbani	6.31	7.55	47/14012
+Ago-Amodu	8.62	3.61	32/31031
+Aguata	6.02	7.09	25/4001
+Aguobu-Owa	6.37	7.27	47/14006
+Agwara	10.71	4.58	31/27002
+Ajaawa	7.93	4.13	32/31023
+Ajaka	7.17	6.83	41/23008
+Ajalli	6.04	7.21	25/4019
+Ajingi	11.97	9.04	29/20004
+Akamkpa	5.31	8.36	22/9002
+Akanran	7.28	4.03	32/31026
+Akinima	5.09	6.47	50/33003
+Akodo	6.44	3.93	05/25009
+Akpafa	7.47	6.15	41/23015
+Akpet Central	5.62	8.10	22/9006
+Akwete	4.89	7.36	45/1013
+Akwukwu-Igbo	6.36	6.59	36/10014
+Albasu	11.67	9.14	29/20009
+Aliero	12.29	4.47	40/501
+Alkaleri	10.27	10.33	46/5001
+Amaigbo	5.73	7.12	28/17015
+Anaku	6.47	6.93	25/4007
+Angware	9.99	9.11	49/32004
+Apapa	6.45	3.36	05/25005
+Apumiri	5.51	7.45	45/1017
+Araromi-Opin	8.07	5.26	30/24004
+Askira	10.65	12.91	27/102
+Atan	6.89	4.01	16/28010
+Augie	12.89	4.60	40/504
+Auyo	12.33	9.94	39/18013
+Awe	8.10	9.14	56/26002
+Awo	7.77	4.40	42/30009
+Awo-Idemili	5.83	6.93	28/17021
+Ayete	7.54	3.22	32/31013
+Ayetoro	7.24	3.03	16/28004
+Azare	10.53	12.29	27/112
+Baap	8.94	9.24	49/32014
+Babban Gida	12.15	11.77	44/715
+Bagwai	12.16	8.14	29/20038
+Bajoga	10.85	11.43	55/16005
+Bakura	12.71	5.87	57/802
+Balle	13.47	4.68	51/606
+Bangi	10.83	5.83	31/27015
+Bara	10.94	11.68	44/708
+Barkin Ladi	9.54	8.89	49/32001
+Bassa	9.94	8.74	49/32002
+Batagarawa	12.91	7.61	24/402
+Baure	12.84	8.75	24/404
+Besse	11.27	4.43	40/513
+Bichi	12.23	8.24	29/20031
+Billiri	9.89	11.22	55/16003
+Bindawa	12.67	7.81	24/405
+Birnin Gwari	10.66	6.54	23/19001
+Birnin Magaji	12.56	6.89	57/803
+Bode Osi	7.75	4.23	42/30026
+Bodinga	12.84	5.15	51/602
+Bogoro	9.67	9.61	46/5003
+Boh	9.78	11.28	55/16010
+Boje	6.28	8.92	22/9007
+Bolorunduro	7.17	4.96	48/29015
+Briyel	10.35	11.61	27/104
+Bukkuyum	12.14	5.47	57/804
+Bungudu	12.27	6.55	57/805
+Buni Yadi	11.27	12.01	44/707
+Bunkure	11.70	8.54	29/20028
+Bunza	12.09	4.02	40/507
+Buruku	7.46	9.20	26/7004
+Bwari	9.28	7.38	11/15002
+Charanchi	12.67	7.73	24/406
+Chibok	10.87	12.85	27/106
+Damagum	11.68	11.34	44/705
+Dambam	11.68	10.71	46/5004
+Dan Musa	12.26	7.33	24/409
+Dandume	11.46	7.13	24/407
+Dawakin Kudu	11.84	8.60	29/20022
+Dawakin Tofa	12.10	8.33	29/20021
+Degema	4.75	6.77	50
+Demsa	9.46	12.15	35/2001
+Dikenafai	5.77	7.15	28/17006
+Donga	7.72	10.05	43/35003
+Dutsi	12.83	8.14	24/411
+Ebem Ohafia	5.63	7.83	45/1010
+Eberi	5.09	7.23	50/33019
+Ebute-Metta	6.49	3.38	05/9485474
+Effraya	5.86	8.72	22/9010
+Effurun	5.56	5.78	36/10022
+Egbeda	7.38	4.05	32/31005
+Egbema	5.54	6.76	28/17018
+Ehor	6.62	5.98	37/12018
+Ekeremor	5.06	5.78	52/6002
+Emuoha	4.88	6.86	50/33010
+Enagi	9.13	5.54	31/27007
+Enwang	4.66	8.25	21/3017
+Eti-Osa	6.53	3.33	05/25016
+Eyofin	4.75	8.23	21/3027
+Ezillo	6.43	7.82	53/11008
+Ezzamgbo	6.40	7.96	53/11012
+Faskari	11.72	7.03	24/413
+Festac Town	6.47	3.28	05/25004
+Fika	11.29	11.31	44/704
+Fufore	9.22	12.65	35/2002
+Fufu	8.45	4.72	30/24007
+Fugar	7.09	6.50	37/12007
+Gada	13.75	5.66	51/604
+Gajiram	12.49	13.21	27/126
+Gantsa	11.66	9.73	39/18018
+Garaku	8.85	8.13	56/26007
+Garki	12.43	9.19	39/18024
+Garko	11.65	8.80	29/20006
+Garun Malam	11.69	8.37	29/20003
+Gawu Babangida	9.28	6.99	31/27009
+Gbajimba	7.82	8.86	26/7006
+Gella	10.16	13.30	35/2015
+Gezawa	12.10	8.75	29/20010
+Giade	11.39	10.20	46/5009
+Gidan Madi	13.30	4.97	51/619
+Girei	9.37	12.55	35/2004
+Giwa	11.32	7.45	23/19003
+Gubio	12.50	12.78	27/109
+Gudumbali	12.94	13.18	27/110
+Gulak	10.81	13.46	35/2010
+Guri	12.73	10.42	39/18005
+Guyuk	9.91	11.93	35/2006
+Gwantu	9.23	8.46	23/19020
+Gwiwa	12.78	8.34	39/18009
+Hong	10.23	12.93	35/2007
+Ibagwa-Aka	6.92	7.40	47/14009
+Ibiaku Ntok Okpo	5.31	7.71	21/3012
+Iboko	6.41	8.23	53/11010
+Ibokun	7.79	4.73	42/30024
+Idi-Ayunre	7.23	3.86	32/31025
+Ido	7.47	3.76	32/31014
+Ido-Ekiti	7.85	5.18	54/13008
+Idogbo	6.27	5.71	37/12011
+Idu	5.03	8.02	21/3029
+Ifako	6.64	3.32	05/25010
+Ifetedo	7.18	4.70	42/30014
+Ifon	7.86	4.48	42/30029
+Igbara-Oke	7.41	5.06	48/29009
+Igbekebo	6.36	4.87	48/29007
+Igbokoda	6.35	4.81	48/29010
+Igueben	6.60	6.24	37/12010
+Igumale	6.80	7.97	26/7001
+Iguobazuwa	6.57	5.35	37/12015
+Ikara	11.18	8.22	23/19005
+Ikenne	6.87	3.72	16/28012
+Ikole-Ekiti	7.79	5.51	54/13011
+Ikorodu	6.62	3.51	05/25012
+Ikot Abasi	4.57	7.55	21/3013
+Ikot Akpa Nkuk	4.87	7.56	21/3028
+Ikot Edibon	4.77	7.93	21/3021
+Ikot Ibritam	4.81	7.61	21/3026
+Ikot Nakanda	4.88	8.48	22/9003
+Ikotun	6.54	3.26	05/25003
+Ikoyi	6.45	3.44	05/25008
+Ikoyi-Ile	8.24	4.17	32/31028
+Ilawe-Ekiti	7.60	5.10	54/13004
+Ile-Ogbo	7.62	4.25	42/30002
+Ile-Oluji	7.21	4.87	48/29011
+Ilemona	8.11	4.66	30/24015
+Iloffa	8.09	5.14	30/24014
+Ingawa	12.64	8.05	24/415
+Iperindo	7.50	4.83	42/30003
+Ipetumodu	7.52	4.44	42/30013
+Ipokia	6.52	2.84	16/28014
+Iragbiji	7.90	4.69	42/30006
+Iresa-Adu	8.09	4.39	32/31033
+Irrua	6.74	6.22	37/12004
+Isa	13.20	6.40	51/609
+Isanlu	8.29	5.82	41/23020
+Isiaka	5.86	7.55	53/11009
+Isiala Oboro	5.41	7.57	45/1005
+Isinweke	5.62	7.35	28/17007
+Isiokolo	5.60	6.00	36/10005
+Isiokpo	5.00	6.87	50/33013
+Issele-Uku	6.32	6.48	36/10001
+Isu	6.15	7.80	53/11013
+Isua	7.45	5.91	48/29003
+Ita-Ogbolu	7.37	5.25	48/29005
+Itas	11.86	9.96	46/5010
+Itigidi	5.89	8.02	22/9001
+Itori	6.93	3.22	16/28006
+Itu	5.46	7.33	28/17004
+Iwere-Ile	8.00	3.09	32/31018
+Iyana-Ofa	7.50	4.08	32/31020
+Iyara	7.84	5.97	41/23009
+Iye-Ekiti	7.95	5.23	54/13012
+Jada	8.76	12.16	35/2008
+Jahun	12.08	9.63	39/18026
+Jajimaji	12.90	10.81	44/710
+Jakusko	12.37	10.77	44/709
+Jama’are	11.67	9.93	46/5011	Jama'are
+Jobele	7.76	3.92	32/31001
+Kabo	11.86	8.17	29/20026
+Kafin Madaki	10.69	9.76	46/5008
+Kafur	11.65	7.69	24/417
+Kagara	10.19	6.25	31/27020
+Kagarko	9.49	7.70	23/19011
+Kaiama	5.12	6.30	52/6003
+Kaita	13.08	7.74	24/418
+Kalgo	12.33	4.20	40/512
+Kanamma	13.10	12.11	44/716
+Kankia	12.55	7.82	24/420
+Karaye	11.78	8.02	29/20041
+Karim Lamido	9.31	11.19	43/35008
+Karkarna	12.77	8.51	39/18019
+Karu	9.01	7.66	56/26004
+Katcha	8.76	6.31	31/27010
+Kaugama	12.47	9.74	39/18001
+Kaura	9.67	8.46	23/19013
+Kauru	10.58	8.15	23/19014
+Keana	8.15	8.80	56/26005
+Kebbe	12.13	4.73	51/610
+Khaddamari	11.93	13.23	27/113
+Kirfi	10.41	10.40	46/5013
+Kiri Kasamma	12.69	10.25	39/18007
+Kiru	11.70	8.13	29/20034
+Koguna	12.38	8.46	29/20039
+Koko	6.00	5.46	36/10023
+Kosubosu	9.55	3.23	30
+Kpor	4.65	7.28	50/33012
+Kumbotso	11.89	8.50	29/20044
+Kunchi	12.50	8.27	29/20042
+Kurfi	12.67	7.48	24/422
+Kusada	12.47	7.98	24/423
+Kutigi	9.20	5.59	31/27013
+Kwal	9.37	9.62	49/32008
+Kware	13.22	5.27	51/611
+Kwaya Kusar	10.50	11.84	27/118
+Kwoi	9.46	8.01	23/19006
+Lagos Island	6.47	3.42	05
+Lamurde	9.61	11.79	35/2009
+Lemu	9.40	6.03	31/27008
+Lessel	7.13	9.02	26/7022
+Lissam	7.20	10.05	43/35013
+Mabudi	8.73	9.79	49/32010
+Madobi	11.78	8.29	29/20036
+Mafa	11.92	13.60	27/119
+Maigana	11.03	7.94	23/19021
+Maigatari	12.81	9.45	39/18023
+Maiha	10.00	13.22	35/2011
+Maikunkele	9.68	6.48	31/27005
+Mai’Adua	13.18	8.23	24/424	Mai'Adua
+Makarfi	11.38	7.88	23/19018
+Makera	10.47	7.41	23/19010
+Malam Madori	12.56	9.88	39/18017
+Mallam Fatori	13.67	13.34	27/101
+Mallam Sidi	10.47	11.29	55/16008
+Mangu	9.52	9.10	49/32011
+Mani	12.85	7.88	24/426
+Maradun	12.57	6.24	57/809
+Mashegu	9.97	5.78	31/27016
+Matazu	12.24	7.67	24/428
+Mbalano	5.73	7.50	45/1008
+Mgbidi	5.73	6.89	28/17023
+Michika	10.62	13.39	35/2013
+Miga	12.24	9.71	39/18014
+Minjibir	12.18	8.66	29/20040
+Mkpat Enin	4.73	7.75	21/3018
+Moniya	7.53	3.91	32/31002
+Mopa	8.10	5.89	41/23013
+Naka	7.58	8.20	26/7008
+Nasarawa Egon	8.71	8.54	56/26010
+Nasko	10.50	4.90	31/27014
+Nchia	4.79	7.12	50/33009
+Ndeaboh	6.03	7.57	47/14001
+Nembe	4.54	6.40	52/6004
+Neni	6.10	7.02	25/4004
+New Bussa	9.89	4.51	31/27004
+Ngo	4.48	7.41	50/33005
+Nguzu Edda	5.76	7.82	53/11003
+Ningi	11.08	9.57	46/5015
+Nkwo Nike	6.51	7.51	47/14003
+Nkwoagu Isuochi	5.99	7.39	45/1015
+Nnenasa	5.73	7.01	28/17013
+Nteje	6.27	6.92	25/4021
+Nto Edino	5.26	7.58	21/3022
+Nung Udoe	4.92	7.96	21/3009
+Nwaorieubi	5.58	7.02	28/17011
+Nzam	6.45	6.73	25/4003
+Obagaji	7.89	7.91	26/7002
+Obangede	7.62	6.20	41/23016
+Obarike-Ito	7.02	8.32	26/7014
+Obi	8.37	8.77	56/26011
+Obiozara	6.05	7.77	53/11011
+Obollo-Afor	6.92	7.52	47/14015
+Ode-Ekiti	7.65	5.55	54/13007
+Ode-Irele	6.49	4.87	48/29012
+Odeda	7.23	3.52	16/28016
+Odo-Ere	8.25	5.55	41/23021
+Odogbolu	6.84	3.76	16/28017
+Odoro Ikpe	5.36	7.75	21/3015
+Odot	4.83	8.04	21/3019
+Odukpani	5.13	8.34	22/9015
+Ogbede	6.67	7.37	47/14007
+Ogbere	6.74	4.16	16/28008
+Oghara	5.94	5.67	36/10006
+Ogidi	6.15	6.86	25/4010
+Ogu	4.72	7.20	50/33017
+Oguma	7.90	7.06	41/23004
+Oji River	6.26	7.27	47/14014
+Ojota	6.58	3.39	05/25013
+Ojoto	6.06	6.86	25/4011
+Oju	6.85	8.42	26/7017
+Oka	7.46	5.80	48/29004
+Okada	6.73	5.39	37/12014
+Oke-Agbe	7.64	5.76	48/29002
+Oke-Ikpe	4.91	7.32	45/1014
+Oke-Oyi	8.58	4.72	30/24006
+Okehi	5.14	7.14	50/33011
+Oko Ita	5.19	7.90	21/3010
+Okopedi	4.85	8.13	21/3023
+Okoroete	4.54	7.75	21/3002
+Okpo	7.22	7.56	41/23018
+Okpoga	7.04	7.81	26/7018
+Okpoma	6.60	8.64	22/9018
+Okpuala-Ngwa	5.36	7.39	45/1007
+Okuku	8.02	4.67	42/30025
+Okwe	5.78	7.22	28/17027
+Oleh	5.46	6.21	36/10010
+Omoba	5.24	7.41	45/1006
+Onuebonyi Echara	6.10	8.15	53/11007
+Onueke	6.16	8.04	53/11006
+Onyedega	6.88	6.68	41/23006
+Opobo	4.51	7.54	50
+Oporoma	4.81	6.08	52/6007
+Oron	4.82	8.24	21/3025
+Osisioma	5.16	7.32	45/1011
+Osu	7.59	4.62	42/30004
+Otor-Udu	5.45	5.87	36/10018
+Otu	8.21	3.41	32/31017
+Otu-Jeremi	5.44	5.88	36/10020
+Otun-Ekiti	7.99	5.12	54/13015
+Otuocha	6.34	6.85	25/4002
+Owa-Oyibu	6.18	6.20	36/10007
+Owu-Isin	8.28	5.02	30/24010
+Oye-Ekiti	7.80	5.33	54/13016
+Ozoro	5.55	6.23	36/10009
+Paiko	9.44	6.63	31/27019
+Pantisawa	8.95	11.51	43/35015
+Rann	12.27	14.47	27/115
+Ribah	11.40	5.49	40/519
+Rimi	12.85	7.71	24/430
+Rimin Gado	11.97	8.25	29/20005
+Ririwai	10.74	8.74	29/20020
+Riyom	9.64	8.76	49/32015
+Rogo	11.55	7.82	29/20032
+Roni	12.66	8.27	39/18015
+Rumuodomaya	4.89	7.00	50/33015
+Saakpenwa	4.72	7.26	50/33023
+Sabon Birni	13.56	6.32	51/613
+Sabon Garin Nangere	11.85	11.07	44/712
+Sabon Wuse	9.33	7.26	31
+Sabongida-Ora	6.90	5.93	37/12017
+Sabuwa	11.17	7.12	24/431
+Safana	12.41	7.41	24/432
+Sagbama	5.16	6.20	52/6006
+Sakaba	11.07	5.60	40/516
+Saminaka	10.41	8.69	23/19017
+Sandamu	12.96	8.36	24/433
+Sankera	7.54	9.65	26/7021
+Sankwala	6.55	9.22	22/9012
+Sarkin Pawa	10.02	7.11	31/27018
+Serti	7.51	11.36	43/35004
+Shagari	12.63	4.99	51/614
+Shanono	12.05	7.99	29/20013
+Share	8.82	4.98	30/24005
+Shelleng	9.90	12.01	35/2017
+Shendam	8.88	9.53	49/32016
+Silame	13.04	4.85	51/615
+Song	9.83	12.62	35/2018
+Sule Tankarkar	12.67	9.23	39/18030
+Sumaila	11.53	8.96	29/20011
+Sunkani	8.70	11.26	43/35001
+Tafawa Balewa	9.76	9.55	46/5017
+Talasse	9.97	11.68	55/16002
+Taura	12.23	9.28	39/18002
+Tede	8.55	3.45	32/31004
+Tofa	12.06	8.27	29/20015
+Toro	10.06	9.07	46/5018
+Toto	8.39	7.08	56/26012
+Tsanyawa	12.30	7.99	29/20008
+Tse-Agberagba	7.08	8.67	26/7010
+Tudun Wada	11.25	8.40	29/20029
+Tunkus	9.02	9.61	49/32012
+Tureta	12.59	5.54	51/620
+Ugba	7.51	9.35	26/7012
+Ugbodo	6.51	8.13	53/11004
+Ugwolawo	7.24	6.92	41/23014
+Ukpo	6.21	6.97	25/4008
+Ukpor	5.94	6.93	25/4015
+Umuelemai	5.69	7.24	28/17009
+Umuguma	5.47	6.97	28/17026
+Umulona	6.51	7.10	47/14017
+Umumma	5.76	6.95	28/17022
+Umundugba	5.68	7.07	28/17010
+Umuneke-Ngor	5.34	7.15	28/17012
+Umunze	5.97	7.24	25/4020
+Ungogo	12.09	8.50	29/20018
+Upenekang	4.57	7.98	21/3008
+Uquo	4.66	8.06	21/3004
+Urua Inyang	5.02	7.54	21/3011
+Urualla	5.85	7.10	28/17005
+Urue Offong	4.75	8.17	21/3030
+Uselu	6.38	5.61	37/12002
+Utu Etim Ekpo	5.00	7.61	21/3006
+Vandeikya	6.78	9.07	26/7023
+Wamako	13.03	5.10	51/621
+Wannune	7.56	8.89	26/7020
+Wara	10.23	4.62	40/515
+Warji	11.18	9.75	46/5019
+Wase	9.09	9.96	49/32017
+Wushishi	9.73	6.07	31/27025
+Yabo	12.72	5.01	51/623
+Yana	11.41	10.01	46/5016
+Yelwa	10.84	4.74	40/520
+Zakirai	12.10	8.89	29/20016
+Zing	8.99	11.75	43/35016
+Zonkwa	9.78	8.29	23/19022
+Zurmi	12.78	6.78	57/814

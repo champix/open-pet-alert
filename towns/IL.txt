@@ -1,0 +1,744 @@
+=01	Southern District
+=02	Central District
+=02/12046849	Nefat HaSharon
+=03	Northern District
+=03/12046854	Nafat HaGolan
+=04	Haifa
+=04/294798	H̱efa
+=05	Tel Aviv
+=06	Jerusalem
+=WE	Judea and Samaria Area
+Jerusalem	31.77	35.22	06	Aelia Capitolina|Al Quds|Al-Kuds|Al-Qudis|Al-Quds|Al-Qudıs|Ariel|Baitul Maqdis|Baitulmuqaddis|Bajtul Makudis|Bayt al-Maqdis|Bayt al-Muqaddas|Cherusalem|City of David|Colonia Aelia Capitolina|Djeruzalem|El Kuds|El Quds esh Sherif|Erusagem|Erusalim|Geruesalem|Gerusalem|Gerusalemme|Gierusalemme|Girusalemmi|Herusale|Herusalem|Hierosolyma|Hierousalem|Hierusalem|Hiruharama|IJerusalem|Ia-lo-sak-leng|Ia-lo-sat-leng|Iarusaileim|Iebous|Iebus|Ierosolyma|Ierousalem|Ierousalimu|Ierusalem|Ierusalema|Ierusalim|Ir David|Ir Ha-Qdoosha|Ir Ha-Qodesh|Iyerusalim|Jarusalen|Jeriwsalem|Jerozale|Jerozolema|Jerozolima|Jerusalemi|Jerusalemo|Jerusalemu|Jerusalen|Jerusalim|Jeruusalemm|Jeruzale|Jeruzalem
+Tel Aviv	32.08	34.78	05	Lungsod ng Tel Aviv-Yafo|Tehl'-Aviu|Tel Avevs|Tel Aviv Yaffo|Tel Aviv Yafo|Tel Aviv-Jaffa|Tel Aviv-Jafo|Tel Aviv-Yafo|Tel Avivas|Tel Awiw|Tel Eviv|Tel'-Aviv|Tel-Aviv|Tel-Avivo|Tel-Əviv|Telaviva|Telavivum|Tell Abib|Tell Afif|te la wei fu|tel-abibeu|tel-avivi|tela abhibha|tela abhiva|tela aviva|tela'abiba|teruabibu|thel xa wif|tl abyb|tl abyb yafa|tl avyv|tl awyw|tl awyw yafw|tlawyw
+West Jerusalem	31.78	35.22	06	Jerusalem West|Vaestra Jerusalem|Vest-Jerusalem|Vestjerusalem|Västra Jerusalem|Westjerusalem|Zapadnyj Ierusalim
+Haifa	32.81	35.00	04	Aifa|Caiffa|Chaifa|Hajfa|Hajfo|Hayfa|Hefa|Heifa|Hepha|Heyfa|Khajfa|Khajfae|Lungsod ng Hefa|ha'ipha|hai fa|haipa|haipha|hifa|hph|hyfa|hyph|jhfyt|kaihpa|khaipa
+Petaẖ Tiqva	32.09	34.89	02	Mulebbis|Pehtakh-Tikva|Petach Tikva|Petach Tikwa|Petah Tikva|Petah Tikwah|Petah Tiqwa|Petah-Tikva|PetahTiqva|Petaj Tikva|Petakh Tikva|Petakh-Tikva|Petakh-Tykva|Pethah Tiqva|Tigrah|btah tkfa|fth tkw|pei ta ti ke wa|perra tikva|pet ah tik wa|peta thikabha|peta tikva|petaha tikava|petaha tikva|petaha tikvaha|petatikeuba|pth tqwh|pth tqwwh|pth tyqwh|pth tyqwwh|ptkh tykwa
+Rishon LeTsiyyon	31.97	34.79	02	Ayun Kara|Le Tsiyon|Richon le Sion|Rischon LeZion|Rishon Le Zion|Rishon LeZion|Rishon LeZiyyon|Rishon Letsiyon|Rishon Lsiyon|Rishon le Siyon|Rishon le Ziyon|Rishon-le-Cion|Risjon Letsion|Rison-Le-Ciono|Riszon le-Cijjon|`Uyun Qara
+Bnei Brak	32.08	34.83	05	Bein Berak|Benai Beraq|Bene Berak|Bene Berakas|Bene Beraq|Bene-Berac|Benei Beraq|Beney Beraq|Bne Beraq|Bnei Berak|Bnei-Brak|Bnej Berak|Bnej Brak|Bnej-Brak|Bney Brak|bei nei bei la ke|beuneibeulakeu|bny brak|bny brq|bnyy brq
+Ashdod	31.79	34.65	01	Aschdod|Asdod|Asdodas|Asdode|Ashdod Yam|Ashdod on the Sea|Asjdod|Asntont|Asot|Aszdod|Axdod|Azotus|Ukreir|a shen du de|asdead|ashdodi|ashdwd|ashudoddo|astotu|asyudodeu
+Netanya	32.33	34.86	02	Natanya|Nathanya|Nehtanija|Netan'ja|Netana|Netania|Netanija|Netanja|Ntanya|na ta neiy|natan'ya|natania|nattaniya|nei tan ya|netan'ya|netaniya|ntnyh
+H̱olon	32.01	34.78	05	Cholon|Jolon|Kholon|hwlwn
+Beersheba	31.25	34.79	01	B'er Sheva'|B'eyr-Sheva'|Be'er Scheva|Be'er Sheva|Be'er Sheva`|Beehr-Sheva|Beer Scheva|Beer Seba|Beer Seva|Beer Sheba|Beer Sheva|Beer Sjeva|Beer Szewa|Beer-Seva|Beer-Sheva|Beer-Xeva|Beerseba|Beerseva|Beerxeba|Ber Seva|Bersabee|Berseba|Bersheva|Bersyeba|Be’er Scheva|Bir el Saba|Bir es Sab`|Bir es Sabe|Birsheba|beerusheba|bei er xie ba|beiyr chi ba|beleusyeba|pircepa
+Bet Shemesh	31.73	34.99	06	Beit Semes|Beit-Shemesh|Bejt Semes|Bejt-Shehmesh|Bejt-Shemesh|Bet Schemesch|Betxemeix|Beyt Semes|Maabarat Hartuv|byt shymsh|byt sms
+Ramat Gan	32.08	34.81	05	Gan|Ramat Ganas|Ramat Nkan|Ramat-Gan|Ramat-Qan|la ma gan|lamateugan|ramat-gani|rmat ghan|rmt ghan|rmt gn
+Ashkelon	31.67	34.57	01	Al Majdal|Ashqelon|Ashquelon|El Majdal|El Medjdel|Majdal|Majdal `Asqalan|Migdal Ascalon|Migdal Ashqelon|Migdal Gad
+Reẖovot	31.89	34.81	02	Khirbet Deiran|Rechovot|Rechowot|Rehobot|Rehovoth|Rejovot|Rhovot|Ruhaybah|rekhovot|rhwbwt
+Bat Yam	32.02	34.75	05	Bat Giam|Bat Jam|Bat Jamas|Bat-Jam|Bat-Yam|ba te ya mu|baita yama|bat-iami|bateuyam|bt yam|bt ym
+Herzliya	32.17	34.83	05	Gerclija|Herclijja|Herseliya|Hertseliyya|Hertsliyah|Hertsliyya|Hervlia|Hervlia B|Herzlia|Herzlia B|Herzliyah|Herzliyya|Lungsod ng Herzliyya|hrzlyh|hrzlyyh
+Hadera	32.44	34.90	04	Chadera|El Khudeira|Haderah|Hadeyra|Hedora|Hudeira|Khadera|Khederah|hdrh
+Jaffa	32.05	34.75	05	Giaffa|Iope|Jafa|Jafo|Jophe|Joppa|Joppe|Yafa|Yafah|Yaffa|Yaffo|Yafo|Yapo|Zafo|ypw
+Kfar Saba	32.17	34.91	02	Kafr Saba|Kefar Saba|Kefar Sava|Kefar Sawa|Kefar-Sava|Kfar Sava|Kfar-Sava|ka fa sa ba|kfr sba
+Lod	31.95	34.89	02	Lida|Lidd|Lodas|Lont|Lud|Ludd|Lydda|alld|lad|lodeu|lodi|lu de
+Modi‘in Makkabbim Re‘ut	31.89	35.02	02	Modi'in Makkabbim Re'ut|Gane Modi'in|Makkabbim|Makkabbim Re`ut|Makkabim|Modi'in|Modiin|Nahal Modi'im|Ramot Modi'in|Re`ut
+Modiin Ilit	31.93	35.04	06
+Ra'anana	32.18	34.87	02	Ra'ananah|Ra'ananna|Raanana
+Rosh Ha‘Ayin	32.10	34.95	02	Rosh Ha'Ayin|Ras al-`Ayn|Rosh Ha Ayin|Rosh HaAyin
+Rahat	31.40	34.76	01	Rakhat|la ha te|raht|rht
+Nazareth	32.70	35.30	03	En Nasira|Lungsod ng Nazaret|Naatsaret|Nasaret|Nasira|Nasıra|Natserat|Natseret|Natsrat|Natzaret|Nazara|Nazare
+Ramla	31.93	34.86	02	Er Ramle|Ramle|Ramlo|alrmlt|la mu la|lameulla|ramura|rmlh
+Kiryat Gat	31.61	34.76	01	Gat|Kir'jat-Gat|Kirjat Gat|Qastina Alef|Qiryat Gat|kryat chat|kryat ghat|kryat jat|qryt gt|qryyt gt|qstynt a
+Nahariyya	33.01	35.10	03	Naarija|Nacharigia|Nagaria|Nagarija|Nahariia|Naharija|Naharijja|Nahariya|Nahariyah|Nakharija|na ha li ya|naharia
+Hod HaSharon	32.16	34.89	02	God-ga-Sharon|Hada Ramatayim|Hadar Ramataim|Hadar Ramatayim|Hod HaSaron|Hod Hasjaron|Hod ha-Saron|Hod ha-Szaron|Hod haScharon|Khod Khasharon|Khod-kha-Sharon|Ramatayim
+Afula	32.61	35.29	03	'Afula|Affula|Afoula|Afule|Afuli|El 'Affule|a fu la|afala|afura|aphola|aphula|aphura
+Qiryat Ata	32.81	35.11	04	Kefar `Atah|Kefar `Atta|Kefr Ata|Kir'jat-Ata|Kiryat Ata|Kiryat-Ata|Kufritta|Qiryat Atta
+Givatayim	32.07	34.81	05	Gevataym|Giv'atayim|Givaatayim|Givataim|gywatayym
+Umm el Faḥm	32.52	35.15	04	El Fahm|Umm al Fahm|Umm el Faham|alfhm|am alfhm|bam alnwr
+Yavné	31.88	34.74	02	Jamnia|Javne|Jawne|Kefar Yavne|Kfar Yavne|Kfar Yavneh|New Yavne|Yamnia|ya fu nei|yabeune|yabune|ybnh
+Netivot	31.42	34.59	01	Azata|Azzata|Netiwot|nei ti wo te|netivoti|ntybwt|ntyfwt|ntywt|ntywwt
+Eilat	29.56	34.95	01	Ehjlat|Ejlat|Ejlato|Elat|Elata|Elatas|Elath|Etzion Geber|Lungsod ng Elat|Umm Rashrash|Umrashash|ai la te
+Acre	32.93	35.08	03	'Akko|Accho|Acco|Acra|Acri|Aka|Akas|Akka|Akkia|Akko|Akkon|Ako
+Tiberias	32.79	35.53	03	Tabariya|Tabariyeh|Tabariyyah|Tevarya|Teverya|Tiberiada|Tiberiade|Tiberiades|Tiberiado|Tiberija|Tiberijada|Tiberijas
+Qiryat Motsqin	32.84	35.08	04	Kir'jat-Mockin|Kiryat Motzkin|Qiryat Motskin|Qiryat Motzkin|Qiryat Mozqin|qryt mwzqwn|qryyt mwzqyn
+El‘ad	32.05	34.96	02	El'ad|El`ad
+Ness Ziona	31.93	34.80	02	Nahalat Reuven|Nes Cijjona|Nes Cijona|Nes Ciona|Nes Siyona|Nes Tiona|Nes Tsiyona|Nes Tsiyonah|Nes Tziyona|Nes Ziona|Nes Ziyona|Nes Ziyyona
+Ramat HaSharon	32.15	34.84	05	'Ir Shalom|Ramat Ha-Sharon|Ramat Hasaronas|Ramat Hash Sharon|Ramat Hasjaron|Ramat ha-Saron|Ramat ha-Szaron|Ramat ha-Xaron|Ramat haScharon|Ramat-kha-Sharon|la ma te sha long|lamateuhasyalon
+Karmi’el	32.91	35.30	03	Karmi'el|Carmiel|Karmiehl'|Karmiel|Qiryat Karmiel
+Qiryat Bialik	32.83	35.09	04	Kir'jat-Bjalik|Kiryat Bialik|Qiryat Bialiq|Qiryat-Beyaliq
+Eṭ Ṭaiyiba	32.27	35.01	02	At Taiyiba|E-Tayibe|El Taiyiba|Et Taiyibe|Et Tayyibeh|Taibe|Taibeh|Taiyba|Taiyiba|Taiyibah|Taiyibe|Taiyibi
+Pardés H̱anna Karkur	32.47	34.98	04/294798	Pardes Hanah|Pardes Hanna|Pardes Hanna-Karkur|Pardes Hannah|Pardess Hanna|paredes hanah-karekwr|prds hnh krkwr
+Naẕerat ‘Illit	32.71	35.32	03	Nazerat 'Illit|Kiryat-Natsrat|Natsrat Ilit|Natzrath Ilith|Nazareth Illit|Nazareth-la-Haute|Nazerat 'Ilit|Nazrath Illit|Nof HaGalil|Qiryat Nasrat|Upper Nazareth|nwf aljlyl
+Kiryat Ono	32.06	34.86	05
+Shefar‘am	32.81	35.17	03	Shefar'am|Shafa `Amr|Shefa-'Amr|Shefar`am|Shfar'am|Shfar’am
+Qiryat Yam	32.85	35.07	04	Kir'jat-Jam|Kirjat Jam|Kiryat Yam|Kiryat-Yam|qryt ym|qryyt ym
+Or Yehuda	32.03	34.85	05	Or Jehuda|Or Yehudah|Or-Jekhuda|Saqiya|Saqiyyah|awr yhwda|oleuyehuda|or-iehuda
+Ofaqim	31.31	34.62	01	Ofakim|Ofiqim
+Dimona	31.07	35.03	01	Domona|di mo na|dymwna|dymwnh
+Safed	32.96	35.50	03	Cfat|Safad|Safeda|Safedas|Safent|Safet|Sfat|Tsefat|Tsfat|Zefat|cai fa te|ceppat
+Be’er Ya‘aqov	31.94	34.84	02	Be'er Ya'aqov|Be'er Ya`akov|Be'er Ya`aqov|Beryacob|Bir Jacob|Khirbet Ibyar el Leimun
+Sderot	31.52	34.60	01	Sederot|Shederot|sdrwt
+Tamra	32.85	35.20	03	Tamrah|Temarah|ta mu la|tmrh|tmrt
+Sakhnīn	32.87	35.30	03	Sachnin|Sachninas|Sahrin|Sajnin|Saknin|Sikhnin|sa he ning|safunin|sahe'niyn|sakeunin|sakhnini|sh'nyn
+Tirat Karmel	32.76	34.97	04	At Tira|Tira|Tirah|Tirat Carmel|Tirat Hakarmel|Tirat Karmel'|Tirat KhaKarmel'|Tire|tyrt krml
+Gedera	31.81	34.78	02	Gederah|Gederea|Guedera|gai dai la|gdera|gdra|gdrh|gedela|ghdyra
+Bāqa el Gharbīya	32.42	35.04	04	Baka al'-Garbija|Baka al-Garbyah|Baka al-Gharbija|Baka al-Gharbiyye|Baka-al'-Garbija|Baka-el-Garbiya|Baq'a el Gharbia|Baqa|Baqa Al-Gharbiyye|Baqa al Gharbiya|Baqa al-Gharbiyah|Baqa al-Gharbiyya
+Kfar Yona	32.32	34.94	02	Kefar Yona|Kefar Yonah|kpr ywnh
+Arad	31.26	35.21	01	`Arad
+Giv'at Shmuel	32.08	34.85	05	Giv'at Shemu'el|Giv'at Shemuel|Giv'at Shmu'el|Givat Shmu'el|Givat Shmu’el
+Yehud-Monosson	32.03	34.88	05
+Migdal Ha‘Emeq	32.68	35.24	03	Migdal Ha'Emeq|Magidal|Migdal Ha'Emek|Migdal HaEmek|Migdal HaEmeq|Migdal Haemeqck|Migdal Hameq|Migdal Khaemek|Migdal ha-Emek|Migdal' KhaEhmek|mi ge da lei ai mei ke|mygdal haymk
+Kafr Qāsim	32.11	34.98	02	Kafar Kassem|Kafar Qasem|Kafer-Kassim|Kafr Qassem|Kasim|Kefar Qesem|Kfar Kassem|Kufr Qasim|Kufur Kassem|kpr qsm
+Qiryat Mal’akhi	31.73	34.75	01	Qiryat Mal'akhi|Kir'jat-Malakhi|Kirjat Mal'achi|Kiryat Mal'akhi|Kiryat Malachi|Kiryat Mal’akhi|Kiryat-Malakhi|Malaquies|Qiryat Mal'aji|Qiryat Malachi|Qiryat Malakhi
+Eṭ Ṭīra	32.23	34.95	02	At Tira|Et Tire|Tira|Tirah|tyrh
+Mevasseret Tsiyyon	31.80	35.15	06	Ma'oz Tsiyon|Mavaseret Cijon|Ma’oz Tsiyon|Mevaseret Cijon|Mevaseret Sion|Mevaseret Zion|Mevaseret-Cijon|Mevaseret-Cion|Mevasseret Syjon|Mevasseret Tsion|Mevasseret Zion|Mevasseret Ziyyon
+Or Akiva	32.51	34.92	04	Or `Aqiba|Or `Aqiva|Or `Aqivah
+Yehud Monosson	32.03	34.89	02	Al Yahudiya|Egud|El Yehudiye|Jehud|Jehudas|Jekhud|Kefar Yehud|Yahud|Yahudiya|Yahudiyyah|Yehud|Yehudie
+Ganei Tikva	32.06	34.87	02	Gane Tikva|Gane Tiqwa|Ganne Tikva|Ganne Tiqwa|gny tqwh|gny tqwwh|gny tyqwwh
+Gan Yavne	31.79	34.71	02	Gan Yavneh|gn ybnh
+Daliyat al Karmel	32.69	35.05	04	Carmel City|Cidade de Carmel|Ciudad Carmel|Daliat al karmel|Daliyah|Daliyat ad-Druz|Daliyat al-Karmil|Daliyat at Karmil|Daliyat el Karmil|Dalyat el Karmel|Ir Karmel|Ir ha-Karmel
+Qiryat HaYovel	31.77	35.17	06	Beit Mazmil|Jubilee Town|Kiryat-Hayovel
+Yoqne‘am ‘Illit	32.65	35.09	03	Yoqne'am 'Illit|Jokneam Illit|Yokne`am `Illit|Yokneam Illit|Yoqne'am Illit|Yoqne`am `Illit
+‘Ara-‘Ar‘ara	32.50	35.09	04	`Ara-`Ar`ara|Ar'ara|Ar’ara|`Ar`ara|`Ar`arah
+Tel Sheva‘	31.25	34.86	01	Tel Sheva'|Tel Scheva|Tel Seva|Tel Sheva|Tel as-Sabi|Tel'-Sheva
+Qiryat Shmona	33.21	35.57	03	Al Khalisa|El Khalisa|Halasa|Halsa|Khalasah|Kir'jat-Shmona|Kiriat Smona|Kirjat Schmona|Kirjat Shmona|Kirjat Sjmona|Kirjat Smona|Kirjat Szemona
+Zikhron Ya‘aqov	32.57	34.95	04	Zikhron Ya'aqov|Zamarin|Zammarin|Zichron Ja'akow|Zichron Ja’akow|Zicron Jacob|Zikeron Ya`akob|Zikhron|Zikhron Ya'akov|Zikhron Ya`aqov
+Shoham	32.00	34.95	02	Schoham|Shokham|Soham|Szoham|shm|shohamu|shwham|shwham  mntqh mskwny|suo ha mu|swhm
+Maghār	32.89	35.41	03	Al-Maghar|El Mansura|Ma`ariyah|Mghar|Mughar
+maalot Tarshīhā	33.02	35.27	03	Ma'alot-Tarshiha|Maalot-Tarshikha|Me`ona `Ironit|Tarchiha|Tarshihah|Teir Shiha
+H̱ura	31.30	34.94	01	Khura|hwrh
+Nesher	32.77	35.04	04	Neixer|Nescher|Neser|Neseras|Neszer|nei xie er|nsr|nyshr|nyshyr
+Kafr Kannā	32.75	35.34	03	Kafr Qanah|kfr kna|kfrkna
+Kadima Zoran	32.28	34.92	02	Kadima-Tzoran|Tzoran-Kadima|qdymh zwrn
+Kafr Mandā	32.81	35.26	03	Kafar Manda|Kafer-Manda|Kefar Mandi
+‘Ar‘ara BaNegev	31.16	35.02	01	'Ar'ara BaNegev|Ar'arat an-Naqab|Ar`ara BaNegev|Aroer
+Kuseifa	31.25	35.09	01	Kuseife|keseypah|ksyph
+Kafr Qari‘	32.51	35.05	04	Kafr Qari'|Kafr Kara|Kafr Qara|Kafr Qara`|Kafr Qari|Kafr Qari`|Kafr-Kara|Kafr-Qara|kfr qra
+Ar Rayna	32.72	35.32	03	Ar Reina|Er Reina|Raynah|Reina|ryynh
+Ariel	32.11	35.18	WE
+Bet She’an	32.50	35.50	03	Bet She'an|Beet She'an|Beisan|Beit Se'an|Beit Seanas|Beit She'an|Beit Shean|Beit-Shean|Beith Shean|Bejt Se'an|Bejt-Shean|Besan
+Judeida Makr	32.93	35.16	03	Al Judeida|Jadeidi-Makr|Judaydah|Judeida|Makr-Jadeidi|g'dydh mkr|gu'deydah-maker|mkr jdydh
+Laqiyya	31.32	34.86	01	Lakiya|Lakiyya|Laqiya|Laqye|laqiyah|lqyh
+Qiryat Tiv‘on	32.71	35.13	04	Qiryat Tiv'on|Kiryat Tiv'on|Kiryat Tiv`on|Kiryat Tivon|Qiryat Tiv`on|Tiv`on|Tive`on
+Yāfā	32.69	35.28	03	Kfar Yafia|Yafa an-Naseriyye|Yafa an-Nasirah|Yafi|Yafi`a
+Yirkā	32.95	35.21	03	Arki|Yarka|Yarkah|yrka
+Qalansuwa	32.28	34.98	02	Kalansuva|Qalansawe|Qalansuwah|Qallansawah|qlnswh|qlnswwh
+Segev Shalom	31.20	34.84	01	Sakib el-Salam|Segev Salom|Segev-Shalom|Segev-Szalom|Seguev Xalom|Shaqeib es Salam|Shaqib al-Salam|Shqeb al-Salam|sakiba ala-salama|segeb salwom|sgb slwm|shqyb alslam
+Mazkeret Batya	31.85	34.85	02	'Eqron|Ekron|Mazkehreht Bat'ja|Mazkeret Bat'ja|Mazkeret Batja|Mazkeret Batyah|Mazkeret-Bat'ja|mai za qi na te ba te ya|mzkrt btyh|mzkyrt batya
+Binyamina-Giv'at Ada	32.52	34.95	04
+Jisr ez Zarqā	32.54	34.91	04	Gesher Zarka|Jisr|Jisr Zarqa|Jisr az-Zarqa
+Binyamina-Giv‘at ‘Ada	32.52	34.94	04	Binyamina-Giv'at 'Ada|Binjamina|Binyamina|Binyamina-Giv`at `Ada|Binyaminah|Giv`ath Binyamin|bnymynh
+Giv`at H̱ananya	31.77	35.23	06	Abu Thor|Abu Tor|Abu-Tor Quarter|At Turi|Dayr Abu Tur|Deir Abou Thor|Deir Abu Tor|Deir Abu Tur|Giv`at|Givat Hanania|Theowri|ath-Thori
+Maale Iron	32.55	35.18	03
+Majd el Kurūm	32.92	35.25	03	Beit Hakerem|Bet Kerem|Maj'd el Krum|Majd al Kurum|Majd al-Krum|Majd el Kirum|Majdal Krum|Maj’d el Krum|byt krm
+Even Yehuda	32.27	34.89	02	Ehven-Jekhuda|Even Jehuda|Even Yahuda|Even Yehudah|Even-Yehouda|Ewen Jehuda|ai fan ye hu da|ayfn yhwda
+Rekhasim	32.75	35.10	04	rksym
+Iksāl	32.68	35.32	03	Kessulot|Kesulot|Kislot Tavor|aksal|kslwt tbwr
+Tel Mond	32.25	34.92	02	Tel'-Mond|te la meng de|tl mwnd
+Abū Sinān	32.96	35.17	03	Abu Senan|Abu Snan|Abu-Senan|Abu-Snan|Ebu Sinan|abw snan
+‘Ein Māhil	32.72	35.35	03	'Ein Mahil|`Ayn Mahil|`Ein Mahel|`Ein Mahil|`En Mahil
+Naḥf	32.93	35.32	03	Nahaf|Nahef|nhp
+I‘billīn	32.82	35.19	03	I'billin|Evlayim|I`billin|Oblin
+Furaydis	32.60	34.95	04	Al Fureidis|El Fureidis|Freidis|Fureidis|pureydiys|pwrydys
+‘Isfiyā	32.72	35.07	04	'Isfiya|Asafiyah|Hosefa|Hoseifa|Hosfeya|Hosfeyah|Huseifa|Husifa|Husifyah|Isfiyeh|Isifiya|Issfiya
+Azor	32.02	34.81	05	Azur|Yazir|Yazor|Yazur|azwr
+Deir el Asad	32.94	35.26	03	Dayr Al-`Asad|Deir al-Asad|Deir el Assad
+Kābūl	32.87	35.21	03	Kaboel|Kabul i Israel|Kavul|ka bu lei|kabwl|kbwl
+Jatt	32.40	35.04	04	Gat Carmel|Gat Karmel|Tel Gat|g't|ga't|tl gt
+Beit Jann	32.96	35.38	03	Bayt Jann|Beit Dzan|Beit Jan|Bejt Dzan|Bejt-Dzhan|Bet Dagan|Bet Jan|Beyt Jann|byt g'n|byt j|byt jn
+Yeroẖam	30.99	34.93	01	Jerocham|Jeroham|Jerucham|Jeruham|Jerukham|Kefar Yeroham|Kfar Yeroham|Yeruham|yrhm|yrwham|yrwhm
+Atlit	32.69	34.94	04	'Atlit|Athlit|`Athlit|`Athlith|`Atlit|a te li te|atoritto
+Qiryat ‘Eqron	31.86	34.82	02	Qiryat 'Eqron|Akir|Kefar `Eqron|Kir'jat-Ehkron|Kirjat Ekron|Kiryat Ekron|Qiryat `Eqron|Qiryath Eqron|`Aqir|`Eqron|ji lie yi ge lun
+Majdal Shams	33.27	35.77	03/12046854	Madzdal Sams|Madzdal Szams|Madzhdal'-Shams|Majd el Chams|Majdal-esh-Shems|Majdel Chams|mage'dal sames|mg'dl sms|mgdl sms|mjdl alshms|mjdl shms
+H̱atsor HaGlilit	32.98	35.54	03	Chacor HaGlilit|Chacor ha-Gelilit|Hatzor|Hatzor HaGlilit|Hatzor-Haglilit|Hazon|Hazor|Hazor HaGelilit|Hazor HaGlilit|Khacor-kha-Glilit|htswr hjlylyt|hzwr hglylyt
+Deir Ḥannā	32.86	35.36	03	Dayr Hannah|Kefar Yohanah
+Kfar Yasif	32.95	35.16	03	Kafir Yasif|Kafr Yasif|Kefar-Yasif|kaper yasiyp|kfr yasyf|kpr ysyp
+Jaljūlya	32.15	34.96	02	Dzaldzulja|Dzhal'dzhulija|Gilgal|Jaljulia|Jaljulija|Jaljuliya|Jaljulyah|Jaljulye|Jiljulieh|g'lg'wlyh|glgl|gu er zhu li ya
+Herzliya Pituah	32.17	34.80	05	Herzliya Pituach
+Basma	32.53	35.10	04	bsmh|bsm\h
+Bu'ayna-Nujaydat	32.81	35.37	03	Bu'eine Nujeidat
+Zarzir	32.73	35.21	03	Beit Zarzir|zarazir|zrazyr|zrzyr
+‘Ilūṭ	32.72	35.26	03	'Ilut|Ailut|Illut|`Illut|`Ilut
+Abū Ghaush	31.81	35.11	06	Abu Ghosh|Abu-Ghawsh|Kuryet el Enab|Qaryat al `Inab|Qaryat el `Inab|Qaryet el `Inab|`Inab|abw ghwsh|abwghwsh|qryt abwghwsh
+Kisra - Sume'a	32.97	35.30	03	Kisra-Sumei
+Al-Bi‘na	32.93	35.27	03	Al-Bi'na|Al Bi`na|Al-Bi`na|Al-Binah|Bi'ena|Bi'ina|Bi'na|Bi`na|Bi`nah|Bi’ena|Bi’na|el-Baneh
+Kokhav Ya’ir	32.23	35.00	02	Kokhav Ya'ir|Kochav Yair-Tzur Yigal|Kokhav Ya'ir-Tzur Yig'al
+Meitar	31.33	34.94	01	Mejtar|Metar|metaru|meytar|mytar|mytr
+Rama	32.94	35.37	03	Ar Rama|Er Rame|Ramah|Rami|ar-Rame|rmh
+Dabbūrīya	32.69	35.37	03	Dabburiyah|Dabburye|Daburija|Daburiyah|Daburiye|Daburiyya|dbwryh
+Basmat Ṭab‘ūn	32.74	35.16	03	Basmat Tab'un|Basmat Tab`un|Basmat-Tabun|Bismat Taba'un|Bismat Taba’un|Bosmat Tivon
+Shlomi	33.07	35.15	03	Chelomi|Schelomi|Shelomi|Slomi|shlwmy|slwmy
+Pardesiya	32.31	34.91	02	Pardesia|Pardesija|Pardesijja|Pardesiyah|Pardesiyya|prdsyh|prdsyh  mntqh mskwny|prdsyyh
+Ramat Yishay	32.70	35.16	03	Jadah|Jeida|Ramat Jisaj|Ramat Jiszaj|Ramat Yisai|Ramat Yishai|Ramat-Ishaj|rmat yshay|rmat yshayy|rmt ysy
+Bu‘eina	32.81	35.36	03	Bu`eina|Bu`aynah|Bu`eine
+Qiryat Ye‘arim	31.80	35.10	06	Qiryat Ye'arim|Kefar HaNo`ar Qiryat Ye`arim|Kiryat Ye'arim|Kiryat Ye’arim|Kiryat-Yearim|Qiryat Ye`arim|Qiryat Ye`arim Institute|Qiryat Ye`arim Mosad|Telz-Stone
+Sha‘ab	32.89	35.24	03	Sha'ab|Sha`ab|Sha`av|Sha`b|Shaav
+H̱arish	32.46	35.05	04	hariys|hrys
+‘Omer	31.26	34.85	01	'Omer|Ayaltah|Hevronah|Omar|Omer|`Omer
+Tūbā Zangarīya	32.97	35.59	03	Tuba|Tuba az-Zanghariyya|Tuba-Zangariyye|Tubah|twba alznghryh|twba alznghryt|twba znghryt|twbh znr'ryyh
+Katzrin	32.99	35.69	00	Kacrin|Katrin|Katsrin|Qatsrin|Qatzrin|Qazrin|ka ci lin|ka zi lin|katsuerin|qazeriyn|qsryn|qzryn
+Bīr el Maksūr	32.78	35.22	03
+Bet Dagan	32.00	34.83	02	Bayt Dajan|Beit Dagon|Beit Dajan|byt dgn
+Zemer	32.36	35.04	02	zmr|zymr
+Ḥurfeish	33.02	35.35	03	Hourfeich|Hurfaysh|hrpys|hwrpys
+Yanuah Jat	32.98	35.24	03	Yanuh-Jat|yanwh-jt|yanwha-ga't|ynwh g't
+Yanuh-Jat	32.99	35.25	03
+Kfar H̱abad	31.99	34.85	02	KfarHabad|Kefar Habad|Kefar Habbad|Kfar Chabad|Kfar-Habad|Kfar-Khabad|ka fa ha ba de|kepar habad|kfr habad|kpr hb''d
+Bnei Ayish	31.79	34.76	02	Nahal Soreq
+Jūlis	32.94	35.18	03	Gulis|g'wlis|g'wls
+Lehavim	31.37	34.82	01	Lehawim|Lekhavim|lai ha wei mu|lhafym|lhbym|rehavuimu
+Buqei‘a	32.98	35.33	03	Buqei'a|Al Buqei`a|Beqe`ah|Bukei'a|Bukei’a|Buqay`ah|Buqei`a|El Bukeiah|El Buqei`a|Peki'in|Peqi'in|Peqi`in
+Tsur Itshak	32.24	35.00	02	Tzur Yitzhak|zwr yizehaq|zwr yzhq
+Talmon	31.94	35.14	WE	talemwon|tlmwn
+Shibli–Umm al-Ghanam	32.69	35.40	03	Shibli-Umm al-Ghanam|alshbly - am alghnm
+‘Eilabun	32.84	35.40	03	'Eilabun|`Ailabun|`Aylabun|`Eilabun|`Elabun
+Mitzpe Ramon	30.61	34.80	01	Mahane Ramon|Micpe Ramon|Micpe-Ramon|Mitspe Ramon|Mitze Ramon|Mizpe Ramon|mtsby rymwn|mzph rmwn
+Bir Hadaj	31.02	34.71	01
+AlSayid Tribe	31.28	34.92	01	alsy
+Kfar Vradim	32.99	35.28	03	Kefar Veradim|Kefar Weradim|Kfar-Vradim|kfr fradym|kpr wrdym
+Ka‘abiyya-Tabbash-H̱ajajra	32.75	35.18	03	Ka`abiyya-Tabbash-Hajajra|Ka'abiyye-Tabbash-Hajajre|Ka`abiyya
+Caesarea	32.52	34.90	04	Cesaree|Kaysaria|Keisarya|Kesarija|Qesarya|kai sa li ya|qysryh
+Bat H̱efer	32.33	35.01	02	bat heper|bt hpr
+Yavne’el	32.71	35.50	03	Yavne'el
+Shibli	32.69	35.39	03
+Tsur Hadassa	31.72	35.10	06	TsurHadassa
+Zalafa	32.55	35.19	04
+Muqeibila	32.51	35.30	03
+Yad Binyamin	31.80	34.82	02
+Sājūr	32.94	35.34	03
+Kfar Tavor	32.69	35.42	03
+Muṣmuṣ	32.55	35.16	04
+Umm Batin	31.28	34.88	01
+Kaukab Abū el Hījā	32.83	35.25	03
+Savyon	32.05	34.88	02
+El Mazra‘a	32.98	35.10	03	El Mazra'a
+Naẖal Teqoa‘	31.65	35.23	06	Nahal Teqoa'
+Salama	32.89	35.37	03
+Elyakhin	32.41	34.92	02
+‘Ein Naqūbā	31.79	35.12	06	'Ein Naquba
+Kafr Barā	32.13	34.97	02
+Matan	32.16	34.97	02
+‘Uzayr	32.79	35.32	03	'Uzayr
+Fassūta	33.05	35.31	03
+Kafr Kammā	32.72	35.44	03
+Mi‘ilyā	33.03	35.26	03	Mi'ilya
+Rosh Pinna	32.97	35.54	03
+Har Adar	31.83	35.13	06
+Jīsh	33.02	35.45	03
+Revava	32.12	35.13	
+Hashmonaim	31.93	35.02	WE
+Esh Sheikh Dannūn	32.99	35.15	03
+Sūlam	32.61	35.33	03
+Na'ale	31.96	35.07	
+Tel Qatsir	32.71	35.62	03
+Ibṭīn	32.76	35.11	04
+Tsur Moshe	32.30	34.91	02
+Kafr Miṣr	32.65	35.42	03
+Ghajar	33.27	35.62	03
+Gan Ner	32.53	35.34	03
+Niẕẕan	31.74	34.63	01
+Giv‘at Brenner	31.87	34.80	02	Giv'at Brenner
+Shimshit	32.73	35.25	03
+El‘azar	31.66	35.14	06	El'azar
+Lapid	31.92	35.03	02
+Nā‘ūra	32.61	35.39	03	Na'ura
+Miẕpé Yeriẖo	31.82	35.39	06
+Nofit	32.76	35.15	04
+Aẖi‘ezer	31.98	34.87	02	Ahi'ezer
+Kfar NaOranim	31.92	35.04	
+Bet Yitsẖaq Sha’ar H̱efer	32.33	34.89	02	Bet Yitshaq Sha'ar Hefer
+Aẖuzzat Baraq	32.64	35.34	03
+Nili	31.96	35.05	
+Metula	33.28	35.58	03
+Bareqet	32.02	34.94	02
+Merkaz Shapira	31.70	34.71	01
+Tifraẖ	31.33	34.68	01
+Bet H̱ashmonay	31.89	34.92	02
+Nof Ayalon	31.87	34.99	02
+Nordiya	32.31	34.90	02
+Kokhav HaShaẖar	31.96	35.35	06
+Shtulim	31.77	34.68	01
+‘Ein Qunīya	33.24	35.73	03	'Ein Quniya
+Ma‘agan Mikha’el	32.56	34.92	04	Ma'agan Mikha'el
+Ma‘galim	31.40	34.60	01	Ma'galim
+H̱ispin	32.85	35.79	03
+Hosha‘ya	32.76	35.29	03	Hosha'ya
+Giv‘at Avni	32.78	35.44	03	Giv'at Avni
+Rumat al-Hayb	32.78	35.30	03
+Nayn	32.63	35.35	03
+Khirbat Abu Tulūl	31.14	34.91	01
+Sha‘ar Efrayim	32.29	35.00	02	Sha'ar Efrayim
+Sha‘alvim	31.87	34.99	02	Sha'alvim
+Kefar Vitqin	32.38	34.88	02
+Midreshet Ben-Gurion	30.85	34.78	01
+Giv‘at Ela	32.72	35.24	03	Giv'at Ela
+Meisir	32.44	35.04	04
+Migdal	32.84	35.50	03
+Kfar Shmaryahu	32.19	34.82	05	KfarShmaryahu
+‘Adi	32.78	35.17	03	'Adi
+Taiyiba	32.60	35.44	03
+Ṣandala	32.52	35.32	03
+Even Shemu’el	31.58	34.76	01	Even Shemu'el
+Neẖalim	32.06	34.91	02
+Aẖituv	32.39	34.99	02
+H̱amam	32.83	35.49	03
+Ma’or	32.42	35.01	04	Ma'or
+Qidron	31.81	34.80	02
+Karmé Yosef	31.85	34.92	02
+Yesud HaMa‘ala	33.06	35.61	03	Yesud HaMa'ala
+Na‘an	31.88	34.86	02	Na'an
+‘Aramsha	33.09	35.23	03	'Aramsha
+Bet Yitsẖaq	32.33	34.89	02	BetYitshaq
+Ein Vered	32.27	34.93	02
+‘Azriqam	31.75	34.70	01	'Azriqam
+Gilat	31.33	34.65	01
+Motsa ‘Illit	31.79	35.16	06	Motsa 'Illit
+Poriyya	32.74	35.54	03
+Bet El‘azari	31.84	34.80	02	Bet El'azari
+Dolev	31.93	35.13	
+Kfar Hess	32.25	34.94	02
+Sde ‘Uziyyahu	31.76	34.68	01	Sde 'Uziyyahu
+Bet Zayit	31.78	35.16	06
+Shefayim	32.22	34.83	02
+Gesher HaZiv	33.04	35.11	03
+Yagur	32.74	35.08	04
+Ein Sarid	32.27	34.93	02
+Be’er Toviyya	31.74	34.72	01	Be'er Toviyya
+Kammana	32.91	35.35	03
+Moreshet	32.83	35.23	03
+Neẖusha	31.63	34.95	06
+Matsliaẖ	31.91	34.87	02
+Bet HaShitta	32.55	35.44	03
+Kfar HaRo’e	32.39	34.91	02	KfarHaRo'e
+Rishpon	32.20	34.82	02
+Rummāna	32.79	35.31	03
+Timrat	32.70	35.22	03
+Poria Illit	32.73	35.55	03
+Kfar Sirkin	32.08	34.93	02
+Ora	31.76	35.16	06
+‘Ein Rāfa	31.79	35.12	06	'Ein Rafa
+Nes Harim	31.75	35.06	06
+Bet H̱ilqiyya	31.79	34.81	02
+‘En Boqeq	31.20	35.36	01	`En Boqeq
+Aẖisamakh	31.94	34.91	02
+Shoresh	31.80	35.07	06
+Yoqneam	32.65	35.11	03
+Zekharya	31.71	34.94	06
+Manshīyet Zabda	32.71	35.19	03
+‘Olesh	32.33	34.99	02	'Olesh
+Udim	32.26	34.85	02
+Be’er Ora	29.71	34.99	01	Be'er Ora
+Neve Yamin	32.17	34.94	02
+Kfar Menaẖem	31.73	34.84	01	KfarMenahem
+Kfar Rosh HaNiqra	33.09	35.12	03	KfarRoshHaNiqra
+Bne Re’em	31.77	34.79	02	Bne Re'em
+Giv'ot Bar	31.36	34.76	01
+Bne Dror	32.26	34.90	02
+Tel ‘Adashim	32.66	35.30	03	Tel 'Adashim
+Mabbu‘im	31.45	34.65	01	Mabbu'im
+Yif‘at	32.68	35.22	03	Yif'at
+Mazor	32.05	34.92	02
+Biẕẕaron	31.79	34.73	01
+Shave Tsiyyon	32.98	35.08	03
+Tal Shaẖar	31.80	34.90	06
+Sde Warburg	32.20	34.91	02
+H̱emed	32.02	34.84	02
+Mikhmoret	32.41	34.87	02
+Berekhya	31.67	34.63	01
+Bustan HaGalil	32.95	35.08	03
+H̱ulda	31.83	34.88	02
+H̱erut	32.24	34.91	02
+Be'er Ganim	31.70	34.61	01
+Nitsane ‘Oz	32.31	35.00	02	Nitsane 'Oz
+Tsofit	32.19	34.92	02
+Tsrufa	32.65	34.95	04
+Nir Tsvi	31.95	34.86	02
+Giv‘at H̱ayyim Iẖud	32.40	34.93	02	Giv'at Hayyim Ihud
+Giv‘at Ye‘arim	31.79	35.09	06	Giv'at Ye'arim
+Mishmar Ha‘Emeq	32.61	35.14	03	Mishmar Ha'Emeq
+Giv‘ati	31.73	34.68	01	Giv'ati
+‘En Ayyala	32.63	34.94	04	'En Ayyala
+Umm el Quṭūf	32.47	35.06	04
+‘Atsmon Segev	32.87	35.25	03	'Atsmon Segev
+Kfar Bilu	31.88	34.82	02	KfarBilu
+Tirat Yehuda	32.01	34.93	02
+Yinnon	31.74	34.78	01
+Nir Gallim	31.83	34.68	01
+Ramat HaKovesh	32.22	34.94	02
+Yad Rambam	31.90	34.90	02
+‘Arugot	31.74	34.77	01	'Arugot
+Elon	33.06	35.22	03
+Elishama‘	32.15	34.93	02	Elishama'
+Megadim	32.73	34.96	04
+Moledet	32.59	35.44	03
+Neve Yaraq	32.13	34.92	02
+Gimzo	31.93	34.94	02
+HaZor‘im	32.75	35.50	03	HaZor'im
+Menaẖemya	32.66	35.56	03
+Drijat	31.30	35.08	01
+Kfar Warburg	31.72	34.72	01
+Dvira	31.41	34.83	01
+Matsuva	33.06	35.16	03
+Rinnatya	32.04	34.93	02
+Kfar Netter	32.27	34.87	02	KfarNetter
+Zetan	31.98	34.89	02
+Kfar H̱ittim	32.80	35.50	03	KfarHittim
+Riẖaniya	33.05	35.49	03
+Tal El	32.93	35.18	03
+Yarẖiv	32.15	34.97	02
+Nehora	31.62	34.70	01
+Be’erotayim	32.32	34.98	02	Be'erotayim
+Geva‘ Karmel	32.66	34.96	04	Geva' Karmel
+Yuvallim	32.88	35.27	03
+Bar Yoẖay	33.00	35.45	03
+Giv'on HaHadasha	31.85	35.16	
+Bet ‘Ezra	31.74	34.66	01	Bet 'Ezra
+‘En Dor	32.66	35.42	03	'En Dor
+H̱agor	32.14	34.95	02
+Ramot Menashe	32.60	35.06	03
+Mevo Betar	31.72	35.11	06
+H̱adid	31.97	34.93	02
+Bne Tsiyon	32.22	34.87	02
+Sde Neẖemya	33.19	35.62	03
+Bet HaGaddi	31.43	34.61	01
+Yashresh	31.92	34.85	02
+Afiqim	32.68	35.58	03
+Maggal	32.39	35.03	04
+Tirabin al-Sana	31.34	34.74	01
+Bet ‘Arif	32.00	34.93	02	Bet 'Arif
+‘En Ya‘aqov	33.01	35.23	03	'En Ya'aqov
+H̱osen	33.00	35.30	03
+Burgeta	32.32	34.96	02
+Tsuri’el	33.01	35.31	03	Tsuri'el
+Sitriyya	31.89	34.84	02
+Be’eri	31.42	34.49	01	Be'eri
+Allon HaGalil	32.76	35.22	03
+Beit Horon	31.88	35.13	
+Tselafon	31.80	34.93	06
+Eshta’ol	31.78	35.01	06	Eshta'ol
+Bne Darom	31.82	34.69	02
+Bet Yehoshua‘	32.26	34.86	02	Bet Yehoshua'
+Ayyelet HaShaẖar	33.02	35.58	03
+Ramat HaShofet	32.61	35.10	03
+Regba	32.98	35.10	03
+Sdot Yam	32.49	34.89	04
+Harduf	32.76	35.17	03
+Gilon	32.90	35.23	03
+Reshafim	32.48	35.48	03
+Mitspe Aviv	32.84	35.20	03
+Beror H̱ayil	31.56	34.65	01
+Sde Ya‘aqov	32.70	35.14	03	Sde Ya'aqov
+Bet Alfa	32.52	35.43	03
+Emunim	31.74	34.68	01
+Kabri	33.02	35.15	03
+Baẖan	32.35	35.02	02
+Mishmeret	32.23	34.92	02
+Tel Yitsẖaq	32.25	34.87	02
+Kokhav Michael Sobell	31.63	34.67	01
+Bet Qama	31.45	34.76	01
+Sde H̱emed	32.16	34.94	02
+Dafna	33.23	35.64	03
+Kfar Pines	32.48	35.00	04	KfarPines
+Mitspe Netofa	32.80	35.39	03	MitspeNetofa
+Ben Zakkay	31.86	34.73	02
+Mefallesim	31.50	34.56	01
+Mishmarot	32.49	34.99	04
+Lahavot H̱aviva	32.39	35.01	04
+Ramat Yoẖanan	32.79	35.12	04
+Giv‘at H̱ayyim Me’uẖad	32.39	34.93	02	Giv'at Hayyim Me'uhad
+Mishmar HaNegev	31.36	34.72	01
+Tsippori	32.75	35.28	03
+‘Aseret	31.83	34.75	02	'Aseret
+Nevatim	31.22	34.88	01
+Gan Yoshiya	32.35	34.99	02
+Ge’alya	31.88	34.77	02	Ge'alya
+Bet Gamli’él	31.86	34.76	02	Bet Gamli'el
+Nir ‘Etsyon	32.70	34.99	04	Nir`Etsyon
+Li On	31.68	34.93	06
+Ma‘barot	32.36	34.91	02/12046849	Ma'barot
+Talmé Yeẖi’él	31.75	34.76	01	Talme Yehi'el
+Ram On	32.53	35.26	03
+H̱erev Le’Et	32.40	34.92	02	Herev Le'Et
+Tsafriyya	32.00	34.86	02
+Negba	31.66	34.68	01
+Ge’ulim	32.30	34.95	02	Ge'ulim
+Yad H̱anna	32.33	35.01	02
+Batsra	32.21	34.88	02
+Eshẖar	32.89	35.30	03
+Nov	32.83	35.78	03
+Qvutsat Yavne	31.82	34.72	02	QvutsatYavne
+H̱annaton	32.78	35.24	03
+Me‘ona	33.02	35.26	03	Me'ona
+Ashdot Ya‘aqov Iẖud	32.66	35.58	03	Ashdot Ya'aqov Ihud
+Gannot Hadar	32.32	34.90	02
+Neve Ilan	31.81	35.08	06
+Kiryat Netafim	32.12	35.11	
+Biriyya	32.98	35.50	03
+Kfar Shmu’el	31.89	34.93	02	KfarShmu'el
+Tushiyya	31.43	34.54	01
+‘Ein el Asad	32.94	35.40	03	'Ein el Asad
+Ma‘anit	32.46	35.03	04	Ma'anit
+Neve Ziv	33.03	35.18	03
+Mishmar David	31.82	34.90	02	MishmarDavid
+Avigdor	31.71	34.74	01
+Pattish	31.33	34.56	01
+Mash‘én	31.66	34.62	01	Mash'en
+Talme El‘azar	32.45	34.98	04	Talme El`azar
+Tarum	31.78	34.98	06
+‘Amminadav	31.75	35.14	06	'Amminadav
+Kfar Monash	32.35	34.92	02	KfarMonash
+Mesillat Tsiyyon	31.80	35.01	06
+Raqqefet	32.85	35.26	03
+Yanuv	32.31	34.95	02
+Gan Shmu’el	32.45	34.95	04	GanShmu'el
+Gvat	32.68	35.21	03
+HaSolelim	32.75	35.24	03
+Nahalal	32.69	35.20	03
+Telamim	31.56	34.67	01
+Qoranit	32.84	35.25	03
+Nirit	32.15	34.99	02
+Bne ‘Atarot	32.02	34.91	02	Bne 'Atarot
+Ha‘Ogen	32.36	34.92	02	Ha'Ogen
+Shamir	33.17	35.66	03
+‘En Karmel	32.68	34.95	04	'En Karmel
+Shafir	31.70	34.73	01
+Yagel	31.99	34.88	02
+Beit H̱erut	32.38	34.87	02
+HaZore‘a	32.65	35.12	03	HaZore`a
+Allone Abba	32.73	35.17	03
+Kfar H̱oshen	33.01	35.44	03	KfarHoshen
+H̱anni’el	32.33	34.95	02	Hanni'el
+Bet H̱ananya	32.53	34.93	04
+Giv‘at Koaẖ	32.03	34.94	02	Giv'at Koah
+Ma‘alé HaH̱amisha	31.82	35.11	06	Ma'ale HaHamisha
+Lahavot HaBashan	33.14	35.65	03
+Aẖihud	32.91	35.17	03
+Bet Shiqma	31.64	34.61	01
+Netiv Ha‘Asara	31.57	34.54	01	Netiv Ha'Asara
+Adderet	31.66	35.00	06
+Sarid	32.66	35.22	03
+Daliyya	32.59	35.07	03
+Shaẖar	31.62	34.72	01
+Nir Yisra’el	31.69	34.64	01	Nir Yisra'el
+Bet Rimmon	32.78	35.33	03
+Bet Zera‘	32.69	35.57	03	Bet Zera'
+Avi‘ezer	31.68	35.02	06	Avi'ezer
+‘En HaMifrats	32.90	35.10	03	'En HaMifrats
+Giv‘at HaShlosha	32.10	34.92	02	Giv`atHaShlosha
+Matta‘	31.72	35.06	06	Matta'
+HaMa‘pil	32.38	34.98	02	HaMa'pil
+Kfar Masaryk	32.89	35.10	03	KfarMasaryk
+Revivim	31.04	34.72	01
+Yas‘ur	32.90	35.17	03	Yas'ur
+H̱ogla	32.39	34.93	02
+‘En Ẕurim	31.69	34.72	01	'En Zurim
+Dalton	33.02	35.49	03
+Manof	32.85	35.24	03
+‘En HaShofet	32.60	35.10	03	'En HaShofet
+Maslul	31.32	34.59	01
+HaH̱otrim	32.75	34.96	04
+Sa‘ar	33.03	35.11	03	Sa'ar
+Kfar Bialik	32.82	35.09	04	KfarBialik
+Hadar ‘Am	32.35	34.90	02	Hadar 'Am
+Sa‘ad	31.47	34.53	01	Sa'ad
+Ziqim	31.61	34.52	01
+Ben Shemen	31.95	34.92	02
+Nevve Mikha’el	31.67	35.01	06	NevveMikha'el
+Palmaẖim	31.93	34.71	02
+‘Evron	32.99	35.10	03	'Evron
+H̱arutsim	32.23	34.86	02
+Dorot	31.51	34.65	01
+‘En HaH̱oresh	32.39	34.94	02	'En HaHoresh
+‘Enat	32.08	34.94	02	'Enat
+Bet HaLevi	32.35	34.93	02	BetHaLevi
+Ginnosar	32.85	35.52	03
+Giv‘at Yesha‘yahu	31.67	34.94	06	Giv'at Yesha'yahu
+Yatsits	31.86	34.86	02
+HaGoshrim	33.22	35.62	03
+Shoval	31.41	34.74	01
+Ga‘ash	32.23	34.82	02	Ga'ash
+Talmé Yafe	31.62	34.61	01
+‘Ézer	31.74	34.67	01	'Ezer
+Kinneret Kvutsa	32.71	35.56	03
+Shekhanya	32.85	35.25	03
+Revadim	31.77	34.82	01
+H̱ad Nes	32.93	35.64	03
+Mishmar HaYarden	33.01	35.60	03
+Sde Eli‘ezer	33.05	35.56	03	Sde Eli'ezer
+Sde Naẖum	32.53	35.48	03
+‘En Ha‘Emeq	32.63	35.08	03	'En Ha'Emeq
+Meshar	31.82	34.75	02
+Kfar Ahim	31.74	34.76	01
+Midrakh ‘Oz	32.60	35.16	03	Midrakh 'Oz
+Meron	32.99	35.44	03
+Beqoa‘	31.83	34.93	06	Beqoa'
+Lotem	32.88	35.36	03
+Avi’el	32.53	34.99	04	Avi'el
+Bitẖa	31.33	34.63	01
+Timmorim	31.72	34.76	01
+Bet Hillel	33.21	35.61	03
+H̱ofit	32.39	34.87	02
+Ḥuseinīya	32.90	35.32	03
+Ge’a	31.63	34.60	01	Ge'a
+Shilat	31.92	35.02	
+Yish‘i	31.75	34.97	06	Yish'i
+Yaqum	32.25	34.84	02
+Or HaNer	31.56	34.60	01
+Ma‘yan Barukh	33.24	35.61	03	Ma'yan Barukh
+Ben ‘Ammi	33.01	35.13	03	Ben 'Ammi
+Kfar Blum	33.17	35.61	03
+Deganya Bet	32.70	35.58	03
+Bat Hadar	31.65	34.60	01
+Sde Moshe	31.61	34.80	01
+Mizra‘	32.65	35.29	03	Mizra'
+H̱anita	33.09	35.17	03
+Kfar Szold	33.20	35.66	03
+Ya‘ara	33.07	35.19	03	Ya'ara
+Afeq	32.84	35.13	03
+Ginnegar	32.66	35.26	03
+Kfar Bin Nun	31.86	34.95	02	KfarBinNun
+Ma‘yan Tsvi	32.57	34.94	04	Ma`yanTsvi
+‘En HaNetsiv	32.47	35.50	03	'En HaNetsiv
+Kelil	32.98	35.20	03
+Dan	33.24	35.65	03
+‘En Yahav	30.66	35.24	01	'En Yahav
+Sha‘ar Ha‘Amaqim	32.72	35.11	04	Sha'ar Ha'Amaqim
+Yad Mordekhay	31.59	34.56	01
+Merẖavya	32.61	35.31	03
+Yakhini	31.48	34.60	01
+H̱eftsi Bah	32.52	35.43	03	HeftsiBah
+Massu’ot Yitsẖaq	31.70	34.69	01	Massu'ot Yitshaq
+Giv‘at Nili	32.55	35.04	04	Giv`atNili
+Karmiyya	31.60	34.54	01
+Nir David	32.50	35.46	03	NirDavid
+Yeẖi‘am	33.00	35.22	03	Yehi'am
+H̱ibbat Tsiyon	32.40	34.91	02
+Nir Banim	31.67	34.75	01
+Nahliel	31.97	35.14	
+Nir Yafe	32.57	35.25	03
+Merav	32.45	35.42	03
+Misgav Dov	31.82	34.74	02
+Tequma	31.45	34.58	01
+Even Sappir	31.76	35.13	06
+Kfar ‘Azza	31.48	34.53	01	Kfar`Azza
+‘En Gedi	31.45	35.38	01	'En Gedi
+Naẖala	31.66	34.79	01
+Segula	31.67	34.78	01
+Yotvata	29.90	35.06	01
+Ramat David	32.68	35.20	03
+Elyashiv	32.38	34.91	02
+Bet Qeshet	32.72	35.40	03
+HaYogev	32.61	35.20	03
+Ramat Tsvi	32.59	35.41	03	RamatTsvi
+H̱afets H̱ayyim	31.79	34.80	02
+Ramat Magshimim	32.84	35.81	03
+Rannen	31.34	34.60	01
+H̱ulata	33.05	35.61	03
+Mārom Golan	33.13	35.78	03
+Kammon	32.91	35.36	03
+Sde Eliyyahu	32.44	35.51	03
+Shuva	31.45	34.55	01
+Ya‘ad	32.88	35.24	03	Ya'ad
+Ruẖama	31.50	34.71	01
+Naẖsholim	32.61	34.92	04
+Sde Yiẕẖaq	32.41	34.99	04
+‘Avdon	33.05	35.18	03	'Avdon
+Kinneret Moshava	32.72	35.57	03
+Nir ‘Aqiva	31.47	34.65	01	Nir 'Aqiva
+Shadmot Dvora	32.70	35.44	03	ShadmotDvora
+‘Amir	33.18	35.62	03	'Amir
+Bet Me’ir	31.79	35.04	06	Bet Me'ir
+Neve Mivtaẖ	31.81	34.74	01
+Magen Sha’ul	32.52	35.31	03	Magen Sha'ul
+‘En Gev	32.78	35.64	03	'En Gev
+Bet Neqofa	31.80	35.13	06
+Bar Giyyora	31.73	35.07	06
+Kfar Gil‘adi	33.24	35.58	03	Kfar Gil'adi
+Ed Dahī	32.62	35.34	03
+She’ar Yashuv	33.23	35.65	03	She'ar Yashuv
+Sde Ẕevi	31.45	34.71	01
+Deganya Alef	32.71	35.57	03
+Gan Shlomo	31.88	34.80	02
+Erez	31.56	34.57	01
+Sho’eva	31.80	35.08	06	Sho'eva
+Netiv HaLamed He	31.69	34.98	06
+H̱atsor Ashdod	31.77	34.72	01	HatsorAshdod
+Otsem	31.64	34.70	01
+Tidhar	31.38	34.63	01
+Eshbol	31.45	34.67	01
+Elifelet	32.95	35.55	03
+Kfar Mordekhay	31.83	34.76	02	KfarMordekhay
+Balfouriyya	32.63	35.30	03
+Ras ‘Ali	32.77	35.16	03	Ras 'Ali
+Yuval	33.25	35.60	03
+Nir Yitsẖaq	31.24	34.36	01	NirYitshaq
+Yizre‘el	32.56	35.32	03	Yizre'el
+Bet ‘Uzi’él	31.87	34.90	02	Bet 'Uzi'el
+Zimrat	31.45	34.55	01
+Gevim	31.51	34.60	01
+H̱atseva	30.77	35.28	01
+Ne’ot Mordekhay	33.16	35.60	03	Ne'ot Mordekhay
+Kfar Kisch	32.67	35.45	03	KfarKisch
+Ami'ad	32.93	35.54	03
+Geva‘	32.57	35.37	03	Geva'
+Menuẖa	31.66	34.78	01
+Betset	33.07	35.13	03
+Mishmar HaSharon	32.36	34.90	02
+Hukok	32.88	35.50	03
+Nir‘am	31.52	34.58	01	Nir'am
+Naẖshon	31.83	34.96	06
+Bet Nir	31.65	34.87	01
+Gal‘ed	32.56	35.08	03	Gal'ed
+‘En Hod	32.70	34.98	04	'En Hod
+Naẖam	31.77	35.00	06
+Parod	32.93	35.43	03
+Sde Dawid	31.58	34.68	01
+Shdema	31.83	34.74	02
+Nir Moshe	31.48	34.63	01
+Sde Ilan	32.75	35.42	03
+Nofekh	32.04	34.92	02
+Snir	33.24	35.68	03
+Nogah	31.62	34.69	01
+Sde Yo‘av	31.65	34.68	01	Sde Yo'av
+Tzova	31.78	35.12	06
+Shomrat	32.95	35.09	03
+Or HaGanuz	33.01	35.45	03
+Sha‘ar Menashe	32.45	35.02	04	Sha'ar Menashe
+Mishmar Ayyalon	31.87	34.94	02
+Sharona	32.73	35.47	03
+Yiftaẖ	33.13	35.55	03
+Ashalim	30.96	34.70	01
+Shoqeda	31.42	34.52	01
+Berosh	31.37	34.63	01
+Mash’abbe Sadé	31.00	34.79	01	Mash'abbe Sade
+Pa‘amé Tashaz	31.44	34.69	01	Pa'ame Tashaz
+Bet Rabban	31.82	34.73	02
+Tel Yosef	32.56	35.40	03
+Zavdi’él	31.66	34.76	01	Zavdi'el
+Mikhmannim	32.91	35.33	03
+Aẖuzzam	31.55	34.77	01
+Nir Eliyahu	32.20	34.95	02
+Barqay	32.48	35.03	04
+Ramot	32.85	35.67	03
+Revaẖa	31.65	34.73	01
+Nir H̱en	31.61	34.71	01
+‘En ‘Iron	32.48	35.01	04	'En 'Iron
+Ashdot Ya‘aqov Me’uẖad	32.66	35.58	03	Ashdot Ya'aqov Me'uhad
+Sha‘ar HaGolan	32.69	35.60	03	Sha'ar HaGolan
+Telalim	30.99	34.77	01
+Bet H̱anan	31.93	34.77	02
+Hararit	32.85	35.37	03
+Alumma	31.65	34.74	01
+Retamim	31.05	34.69	01
+Eyal	32.21	34.98	02
+Glil Yam	32.16	34.83	05
+Usha	32.80	35.12	04
+Kfar Ruppin	32.46	35.56	03	KfarRuppin
+Talmé Bilu	31.44	34.64	01
+Ilaniyya	32.75	35.41	03
+Karkom	32.93	35.61	03
+‘Agur	31.70	34.91	06	'Agur
+Kerem Ben Zimra	33.04	35.47	03
+Zanoaẖ	31.73	35.00	06
+Peduyim	31.33	34.61	01
+Shorashim	32.89	35.26	03
+Allonim	32.72	35.14	03
+Ed Dumeidā	32.82	35.23	03
+‘Adanim	32.14	34.91	02	'Adanim
+Yated	31.21	34.33	01
+Bet Guvrin	31.61	34.90	01
+Shoshannat Ha‘Amaqim	32.35	34.86	02	Shoshannat Ha'Amaqim
+Shalva	31.56	34.77	01
+Urim	31.30	34.52	01
+Sheqef	31.52	34.94	01
+Al Buţayḩah	32.91	35.63	03
+Al Khushnīyah	33.00	35.81	03
+Fīq	32.78	35.70	03

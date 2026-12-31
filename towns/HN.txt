@@ -1,0 +1,800 @@
+=01	Atlántida Department
+=01/0101	La Ceiba
+=01/0102	El Porvenir
+=01/0103	Esparta
+=01/0104	Jutiapa
+=01/0105	La Masica
+=01/0106	San Francisco
+=01/0107	Tela
+=01/0108	Arizona
+=02	Choluteca Department
+=02/0601	Choluteca
+=02/0603	Concepción de María
+=02/0604	Duyure
+=02/0605	El Corpus
+=02/0606	El Triunfo
+=02/0607	Marcovia
+=02/0608	Morolica
+=02/0609	Namasigüe
+=02/0610	Orocuina
+=02/0611	Pespire
+=02/0615	San Marcos de Colón
+=02/0616	Santa Ana de Yusguare
+=03	Colón Department
+=03/0201	Trujillo
+=03/0202	Balfate
+=03/0203	Iriona
+=03/0204	Limón
+=03/0207	Santa Rosa de Aguán
+=03/0208	Sonaguera
+=03/0209	Tocoa
+=03/0210	Bonito Oriental
+=04	Comayagua Department
+=04/0301	Comayagua
+=04/0302	Ajuterique
+=04/0303	El Rosario
+=04/0304	Esquías
+=04/0306	La Libertad
+=04/0307	Lamaní
+=04/0308	La Trinidad
+=04/0309	Lejamaní
+=04/0310	Meámbar
+=04/0311	Minas de Oro
+=04/0313	San Jerónimo
+=04/0314	San José de Comayagua
+=04/0315	San José del Potrero
+=04/0316	San Luis
+=04/0317	San Sebastián
+=04/0318	Siguatepeque
+=04/0319	Villa de San Antonio
+=04/0321	Taulabé
+=05	Copán Department
+=05/0401	Santa Rosa de Copán
+=05/0404	Copán Ruinas
+=05/0405	Corquín
+=05/0406	Cucuyagua
+=05/0407	Dolores
+=05/0408	Dulce Nombre
+=05/0409	El Paraíso
+=05/0410	Florida
+=05/0411	La Jigua
+=05/0412	La Unión
+=05/0413	Nueva Arcadia
+=05/0414	San Agustín
+=05/0415	San Antonio
+=05/0416	San Jerónimo
+=05/0417	San José
+=05/0418	San Juan de Opoa
+=05/0419	San Nicolás
+=05/0420	San Pedro de Copán
+=05/0421	Santa Rita
+=05/0422	Trinidad de Copán
+=06	Cortés Department
+=06/0501	San Pedro Sula
+=06/0502	Choloma
+=06/0503	Omoa
+=06/0505	Potrerillos
+=06/0506	Puerto Cortés
+=06/0507	San Antonio de Cortés
+=06/0508	San Francisco de Yojoa
+=06/0509	San Manuel
+=06/0510	Santa Cruz de Yojoa
+=06/0511	Villanueva
+=06/0512	La Lima
+=07	El Paraíso Department
+=07/0701	Yuscarán
+=07/0702	Alauca
+=07/0703	Danlí
+=07/0704	El Paraíso
+=07/0705	Güinope
+=07/0706	Jacaleapa
+=07/0707	Liure
+=07/0708	Morocelí
+=07/0709	Oropolí
+=07/0711	San Antonio de Flores
+=07/0712	San Lucas
+=07/0713	San Matías
+=07/0715	Teupasenti
+=07/0716	Municipio de Texiguat
+=07/0718	Yauyupe
+=07/0719	Trojes
+=08	Francisco Morazán Department
+=08/0801	Distrito Central
+=08/0802	Alubarén
+=08/0803	Cedros
+=08/0805	El Porvenir
+=08/0806	Guaimaca
+=08/0808	La Venta
+=08/0809	Lepaterique
+=08/0810	Maraita
+=08/0811	Marale
+=08/0813	Ojojona
+=08/0814	Orica
+=08/0815	Reitoca
+=08/0816	Sabanagrande
+=08/0819	San Ignacio
+=08/0820	San Juan de Flores
+=08/0822	Santa Ana
+=08/0823	Santa Lucía
+=08/0824	Talanga
+=08/0826	Valle de Ángeles
+=08/0827	Villa de San Francisco
+=08/0828	Vallecillo
+=09	Gracias a Dios Department
+=09/0901	Puerto Lempira
+=09/0902	Brus Laguna
+=09/0903	Ahuas
+=09/0905	Villeda Morales
+=10	Intibucá Department
+=10/1002	Camasca
+=10/1003	Colomoncagua
+=10/1004	Concepción
+=10/1005	Dolores
+=10/1006	Intibucá
+=10/1007	Jesús de Otoro
+=10/1016	Yamaranguila
+=11	Bay Islands
+=11/1101	Roatán
+=11/1102	Guanaja
+=12	La Paz Department
+=12/1201	La Paz
+=12/1202	Aguanqueterique
+=12/1203	Cabañas
+=12/1204	Cane
+=12/1206	Guajiquiro
+=12/1207	Lauterique
+=12/1208	Marcala
+=12/1209	Mercedes de Oriente
+=12/1210	Opatoro
+=12/1211	San Antonio del Norte
+=12/1212	San José
+=12/1214	San Pedro de Tutule
+=12/1215	Santa Ana
+=12/1218	Santiago Puringla
+=12/1219	Yarula
+=13	Lempira Department
+=13/1301	Gracias
+=13/1304	Cololaca
+=13/1305	Erandique
+=13/1306	Gualcince
+=13/1307	Guarita
+=13/1309	La Iguala
+=13/1311	La Unión
+=13/1312	La Virtud
+=13/1313	Lepaera
+=13/1314	Mapulaca
+=13/1315	Piraera
+=13/1316	San Andrés
+=13/1317	San Francisco
+=13/1319	San Manuel Colohete
+=13/1323	Talgua
+=13/1325	Tomalá
+=13/1326	Valladolid
+=13/1327	Virginia
+=14	Ocotepeque Department
+=14/1401	Nueva Ocotepeque
+=14/1402	Belén Gualcho
+=14/1404	Dolores Merendón
+=14/1406	La Encarnación
+=14/1407	La Labor
+=14/1408	Lucerna
+=14/1410	San Fernando
+=14/1411	San Francisco del Valle
+=14/1413	San Marcos
+=14/1414	Santa Fe
+=14/1415	Sensenti
+=14/1416	Sinuapa
+=15	Olancho Department
+=15/1501	Juticalpa
+=15/1502	Campamento
+=15/1503	Catacamas
+=15/1504	Concordia
+=15/1505	Dulce Nombre de Culmí
+=15/1506	El Rosario
+=15/1507	Esquipulas del Norte
+=15/1508	Gualaco
+=15/1509	Guarizama
+=15/1510	Guata
+=15/1511	Guayape
+=15/1513	La Unión
+=15/1514	Mangulile
+=15/1515	Manto
+=15/1516	Salamá
+=15/1517	San Esteban
+=15/1518	San Francisco de Becerra
+=15/1519	Municipio de San Francisco de La Paz
+=15/1520	Santa María del Real
+=15/1521	Silca
+=16	Santa Bárbara Department
+=16/1601	Santa Bárbara
+=16/1602	Arada
+=16/1603	Atima
+=16/1604	Azacualpa
+=16/1605	Ceguaca
+=16/1606	Concepción del Norte
+=16/1607	Concepción del Sur
+=16/1608	Chinda
+=16/1609	El Níspero
+=16/1610	Gualala
+=16/1611	Ilama
+=16/1612	Macuelizo
+=16/1613	Naranjito
+=16/1614	Nuevo Celilac
+=16/1615	Petoa
+=16/1616	Protección
+=16/1617	Quimistán
+=16/1618	San Francisco de Ojuera
+=16/1619	San José de Colinas
+=16/1620	San Luis
+=16/1621	San Marcos
+=16/1622	San Nicolás
+=16/1623	San Pedro Zacapa
+=16/1625	San Vicente Centenario
+=16/1626	Trinidad
+=16/1627	Las Vegas
+=16/1628	Nueva Frontera
+=17	Valle Department
+=17/1701	Nacaome
+=17/1702	Alianza
+=17/1703	Amapala
+=17/1704	Aramecina
+=17/1705	Caridad
+=17/1707	Langue
+=17/1708	San Francisco de Coray
+=17/1709	San Lorenzo
+=18	Yoro Department
+=18/1801	Yoro
+=18/1802	Arenal
+=18/1803	El Negrito
+=18/1804	El Progreso
+=18/1805	Jocón
+=18/1806	Morazán
+=18/1807	Olanchito
+=18/1808	Santa Rita
+=18/1809	Sulaco
+=18/1810	Victoria
+=18/1811	Yorito
+Tegucigalpa	14.08	-87.21	08/0801	Tegousigalpa|Tegousigoualpa|Tegucigalpo|Tegucigucigalpa|Tegusigal'pa|Tegusigalp|Tegusigalpa|Teguzigalpa|Tehgusigal'pa|Tenkousinkalpa|Tequsiqalpa|Teuctzincalpan|de gu si jia ba|te gu xi jia er ba|tegushigarupa|tegusigalapa|tekucikalpa|tekusikalpa|tgwsygalpa|tgwsyglph|tyghwsyghalba
+San Pedro Sula	15.51	-88.03	06/0501	San Pedro|San Pedro Zollan|San-Pedra-Sula|San-Pedro-Sula|san bydrw swla|san pe dor su la|sanpedeulosulla|sheng pei de luo su la
+Danlí	14.03	-86.58	07/0703
+La Ceiba	15.76	-86.78	01/0101	Ceiba|La Seiba|La Sejba|La-Sejba|la sai wa
+La Ceiba	15.77	-86.83	01/0101	La Seiba|La Sejba|La-Sejba|la sai wa
+Puerto Cortez	15.83	-87.93	06/0506	Port Cortez|Puehrto-Kortes|Puerto Caballo|Puerto Cortes|Puerto de Caballos
+Catacamas	14.85	-85.89	15/1503	Katakamas
+Choloma	15.61	-87.95	06/0502
+Siguatepeque	14.60	-87.83	04/0318	Siguatepeke
+Olanchito	15.48	-86.57	18/1807	Olanchita
+Tocoa	15.68	-86.00	03/0209	Tokoa
+El Progreso	15.40	-87.80	18/1804	Ehl'-Progreso|El Progress|Progreso
+Santa Cruz de Yojoa	14.98	-87.89	06/0510
+Ciudad Choluteca	13.31	-87.18	02/0601	Chollolteca|Choluteca
+San Pedro de Copán	14.62	-88.87	05/0420	San Pedro
+Comayagua	14.46	-87.64	04/0301
+Omoa	15.78	-88.04	06/0503
+El Negrito	15.32	-87.70	18/1803	Negrito
+Sonaguera	15.63	-86.33	03/0208
+Quimistán	15.35	-88.41	16/1617	Ouimistan
+La Lima	15.43	-87.92	06/0512	La-Lima|Lima Vieja
+Teupasenti	14.22	-86.70	07/0715
+Lepaera	14.78	-88.59	13/1313
+Macuelizo	15.31	-88.54	16/1612
+Victoria	14.94	-87.39	18/1810
+Sabá	15.47	-86.25	03	Sava
+Juticalpa	14.66	-86.22	15/1501
+Villa de San Antonio	14.33	-87.61	04/0319	La Villa de San Antonio|San Antonio|Villa San Antonio
+Villanueva	15.31	-87.99	06/0511
+Dulce Nombre de Culmí	15.10	-85.53	15/1505	Culmi|Ducle Nombre|Dulce Nombre|Dulce Nombre Culmi|El Dulce Nombre
+El Rosario	14.58	-87.73	04/0303	Opoteca|Rosario
+Tela	15.77	-87.47	01/0107
+Santa Rosa de Copán	14.77	-88.78	05/0401	Santa Rosa|Santa Rosa Copan|Santa Rosa de Kopan|Santa Rosa de Kopanas|Santa-Rosa-de-Kopan|ke pan sheng sheng luo sha
+Potrerillos	15.23	-87.96	06/0505	Porterillas
+La Iguala	14.62	-88.47	13/1309
+Arizona	15.63	-87.32	01/0108
+San Francisco de Yojoa	15.01	-87.97	06/0508	San Francisco Yojoa
+Marcovia	13.29	-87.31	02/0607
+San Luis	15.13	-88.44	16/1620	San Luis Pajon
+Sabanagrande	13.81	-87.26	08/0816	Sabanu Grande
+San Antonio de Cortés	15.12	-88.04	06/0507
+Gualaco	15.03	-86.07	15/1508
+San Lorenzo	13.42	-87.45	17/1709
+Yamaranguila	14.28	-88.24	10/1016
+Santa Rita	15.20	-87.88	18/1808
+Iriona	15.97	-85.09	03/0203	Triona
+Esquías	14.74	-87.37	04/0304
+Langue	13.62	-87.65	17/1707
+Cofradía	15.40	-88.15	06/0501
+Azacualpa	14.71	-88.09	16/1623
+Yorito	15.07	-87.28	18/1811
+Corquín	14.57	-88.87	05/0405	Corguin
+San José de Colinas	15.04	-88.30	16/1619	San Jose Colinas
+El Paraíso	13.87	-86.55	07/0704
+Colomoncagua	13.95	-88.28	10/1003
+Sulaco	14.92	-87.27	18/1809
+Atima	14.93	-88.49	16/1603
+La Paz	14.32	-87.68	12/1201
+Morocelí	14.12	-86.87	07/0708	Moroceh
+Cucuyagua	14.65	-88.87	05/0406
+San Juan de Flores	14.27	-87.03	08/0820	Cantaranas|Cantarranas|San Juan Flores
+Belén Gualcho	14.48	-88.80	14/1402	Belen|Gualcho
+Yoro	15.14	-87.13	18/1801
+Erandique	14.24	-88.46	13/1305
+Santa Bárbara	14.92	-88.24	16/1601
+Guajiquiro	14.12	-87.83	12/1206
+La Entrada	15.06	-88.75	05/0413	la en te la da
+San Manuel de Colohete	14.45	-88.67	13/1319	Colohete|San Mane|San Manuel|San Manuel Colohete
+Limón	15.87	-85.50	03
+Goascorán	13.58	-87.62	17/1701	Guas-Coran
+Piraera	14.07	-88.47	13/1315
+Nacaome	13.54	-87.49	17/1701
+Intibucá	14.31	-88.18	10/1006
+San Andrés	14.22	-88.55	13/1316	San Andres Guajinlaca
+Talanga	14.40	-87.08	08/0824
+Minas de Oro	14.80	-87.35	04/0311
+Brus Laguna	15.75	-84.48	09/0902	Brewers|Brewers Lagoon
+Guayape	14.72	-86.83	15/1511	El Guayabo
+Guaimaca	14.53	-86.82	08/0806
+Santa Rita	15.17	-87.28	18/1801
+Amapala	13.29	-87.65	17/1703
+Meámbar	14.78	-87.77	04/0310
+Yocón	15.02	-86.70	15/1513
+Petoa	15.27	-88.29	16/1615
+La Guata	15.08	-86.38	15/1510	Guata
+Sensenti	14.49	-88.94	14/1415
+Manto	14.92	-86.38	15/1515
+Gualcince	14.12	-88.55	13/1306	Gualcinse
+Ajuterique	14.38	-87.71	04/0302
+Morazán	15.32	-87.60	18/1806	Fransisko Morasan|Morazon
+San Sebastián	14.25	-88.50	13/1305
+Villa de San Francisco	14.17	-86.97	08/0827	Villa San Francisco
+Esquipulas del Norte	15.30	-86.53	15/1507
+Santa María del Real	14.77	-85.95	15/1520	El Real|Santa Maria de El Real
+Liure	13.54	-87.09	07/0707
+Talgua	14.70	-88.70	13/1323
+San Pedro Zacapa	14.76	-88.11	16/1623	Zacapa
+Marcala	14.16	-88.03	12/1208
+San Francisco del Valle	14.44	-88.96	14/1411	San Francisco
+La Labor	14.49	-89.00	14/1407
+San Francisco de Coray	13.66	-87.53	17/1708	Coray|San Francisco Coray
+San Juan de Opoa	14.78	-88.70	05/0418	San Juan Opoa
+Jocón	15.28	-86.97	18/1805	El Jocon
+Trujillo	15.92	-85.95	03/0201	Truchiljas|Trukhil'jo|Trukhil'o|Truxillo|te lu xi e|teuluhiyo|trwkhyw|trwkhyw  kwlwn
+Alauca	13.85	-86.68	07/0702
+Baracoa	15.78	-87.85	06/0506
+Yarula	14.12	-88.08	12/1219	Jarula
+San Francisco	14.12	-88.37	13/1317	San Francisco Lempira
+Sinuapa	14.44	-89.19	14/1416
+Concepción del Norte	15.17	-88.13	16/1606	Concepcion Norte
+San Marcos de Colón	13.43	-86.80	02/0615	San Marco de Colon|San Marcos
+Güinope	13.88	-86.93	07/0705	Gueinope
+Nueva Ocotepeque	14.43	-89.18	14/1401	Ocotepeque
+Pimienta Vieja	15.23	-87.97	06/0505
+Guarita	14.18	-88.82	13/1307
+Chinacla	14.17	-88.00	12/1208
+Nuevo Celilac	14.98	-88.33	16/1614	Nueva Celilac|Tuliapa
+Gracias	14.59	-88.59	13/1301	Grasias|Grasjasas|ge la xi ya si|geulasiaseu|grasyas
+San José de Comayagua	14.73	-88.03	04/0314	San Jose Comayagua
+Agua Blanca Sur	15.25	-87.88	18/1804	Agua Blanca|Agua Blanca del Sur
+Opatoro	14.08	-87.90	12/1210
+Coxen Hole	16.32	-86.54	11/1101	Coxen's Hole|Coxin Hole|Roatan Town
+Las Vegas, Santa Barbara	14.88	-88.07	16/1627	Las Vegas  Santa Barbara|Sauce
+El Triunfo	13.12	-87.00	02/0606	Triunfo
+Aramecina	13.74	-87.71	17/1704
+San Pedro de Tutule	14.25	-87.85	12/1214	San Pedro Tutule|Tutule
+Lamaní	14.20	-87.62	04/0307
+Santa Cruz	14.02	-88.38	10/1002
+Trinidad de Copán	14.95	-88.74	05/0422	La Trinidad|Trinidad
+San Francisco de Ojuera	14.75	-88.18	16/1618	San Francisco|San Francisco Ojuera
+Jesús de Otoro	14.49	-87.98	10/1007
+La Alianza	13.51	-87.72	17/1702	Alianza
+Camasca	14.00	-88.38	10/1002	Villa de Camasca
+Maraita	13.88	-87.04	08/0810
+Monjarás	13.20	-87.37	02/0607
+Dolores	14.87	-88.82	05/0407
+Campamento	14.55	-86.65	15/1502
+Tomalá	14.23	-88.78	13/1325
+San Manuel	15.33	-87.92	06/0509	San Manuel Tehuma
+Copán Ruinas	14.84	-89.16	05/0404	Copan|Kopan
+Mezapa	15.58	-87.65	01/0107	Mezapa Boqueron
+Las Trojes	14.07	-85.98	07/0719	Trojes
+Oropolí	13.82	-86.82	07/0709
+Lucerna	14.56	-88.93	14/1408
+Azacualpa	15.34	-88.55	16/1604
+Lejamaní	14.37	-87.71	04/0309
+San Juan Pueblo	15.58	-87.23	01/0103	San Juan
+Alubarén	13.80	-87.47	08/0802
+Guanaja	16.44	-85.89	11/1102
+Morolica	13.57	-86.90	02/0608
+Santa Rosa de Aguán	15.95	-85.72	03/0207	Santa Rosa Aguan
+San Francisco de la Paz	14.90	-86.20	15/1519	San Francisco la Paz
+San Marcos	14.41	-88.96	14/1413	San Marcos de Ocotepeque
+Florida	15.03	-88.84	05/0410
+La Esperanza	14.30	-88.17	10/1006	Nueva Esperanza
+Cuyamel	15.67	-88.19	06/0503	Cuaymel
+Puerto Lempira	15.27	-83.77	09
+Aguanqueterique	13.95	-87.66	12/1202
+Chinda	15.12	-88.20	16/1608
+La Libertad	14.76	-87.61	04/0306
+Taulabé	14.69	-87.97	04/0321
+Valle de Ángeles	14.16	-87.04	08/0826
+Mapulaca	14.03	-88.62	13/1314
+Trinidad	15.14	-88.23	16/1626
+La Jutosa	15.64	-87.99	06/0502
+Tras Cerros	15.30	-88.67	16/1628
+La Masica	15.62	-87.12	01/0105
+Dolores	14.53	-89.12	14/1404
+Naco	15.39	-88.18	06/0501
+Caridad	13.83	-87.69	17/1705
+San Marcos	15.30	-88.42	16/1621
+Zambrano	14.27	-87.40	08/0801
+Cane	14.28	-87.66	12/1204
+Naranjito	14.95	-88.68	16/1613
+Pinalejo	15.39	-88.39	16/1617
+Valladolid	14.15	-88.73	13/1326
+Bonito Oriental	15.75	-85.74	03/0210
+San Vicente Centenario	14.89	-88.29	16/1625
+Dulce Nombre	14.85	-88.83	05/0408
+Jutiquile	14.72	-86.08	15/1501
+Santa Ana	15.65	-87.07	01/0106
+Pueblo Nuevo	15.35	-87.99	06/0511
+Peña Blanca	15.53	-88.05	06/0501
+San Nicolás	14.94	-88.33	16/1622
+Duyure	13.63	-86.82	02/0604
+Río Lindo	15.05	-87.99	06/0508
+San Esteban	15.21	-85.77	15/1517
+Agua Fría	13.47	-87.55	17/1701
+Pespire	13.59	-87.36	02/0611
+El Porvenir	13.76	-87.35	08/0808
+Elíxir	15.48	-86.30	03
+Yarumela	14.34	-87.65	12/1201
+La Unión	14.81	-88.41	13/1311
+Casa Quemada	15.12	-88.08	06/0507
+Lauterique	13.85	-87.66	12/1207
+Flores	14.29	-87.57	04/0319
+Las Lajas	14.78	-87.75	04/0310
+El Pino	15.70	-86.93	01/0102
+Zamora	15.63	-86.07	03/0209
+Armenta	15.50	-88.05	06/0501
+El Ciruelo	15.29	-88.51	16/1612
+El Porvenir	15.83	-87.93	06
+Arada	14.85	-88.30	16/1602
+Victoria	15.50	-87.83	18/1804
+Corocito	15.75	-85.78	03/0210
+Salamá	14.83	-86.58	15/1516
+Jutiapa	15.77	-86.52	01/0104
+San Francisco	15.65	-87.05	01/0106
+Ojojona	13.93	-87.30	08/0813
+Barra Patuca	15.80	-84.28	09/0902
+Quebrada de Arena	15.77	-85.92	03/0201
+Santa Rita, Copan	14.87	-89.10	05/0421
+French Harbor	16.35	-86.43	11
+La Mina	15.32	-87.83	18/1804
+Támara	14.17	-87.34	08/0801
+San Juan Guarita	14.18	-88.82	13/1307
+Jacaleapa	14.02	-86.67	07/0706
+El Rosario	14.80	-87.77	04/0310
+Virginia	14.02	-88.57	13/1327
+Sambo Creek	15.82	-86.68	01
+Toyós	15.55	-87.65	18/1803
+La Guacamaya	15.25	-87.80	18/1804
+El Zapotal del Norte	15.52	-88.05	06/0501
+Sula	15.25	-88.56	16/1612
+La Ermita	14.47	-87.07	08/0824
+El Níspero	14.77	-88.33	16/1609
+Río Blanquito	15.73	-87.90	06/0502
+Santiago de Puringla	14.36	-87.90	12/1218
+San Francisco de Becerra	14.63	-86.10	15/1518
+La Unión	15.72	-87.00	01/0102
+San Jerónimo	13.18	-87.14	02/0609
+Yuscarán	13.94	-86.85	07/0701
+Jericó	15.95	-85.97	03
+Orica	14.70	-86.95	08/0814
+Ojo de Agua	14.02	-86.35	07/0703
+San Ignacio	14.65	-87.03	08/0819
+Guaimitas	15.50	-87.72	18/1804
+Villa Nueva	14.03	-87.14	08/0801
+Santa Lucía	14.12	-87.11	08/0823
+El Porvenir	15.75	-86.93	01/0102
+Corozal	15.80	-86.72	01
+Quebrada Seca	15.66	-87.95	06/0502
+Monterrey	15.59	-87.88	06/0502
+San Nicolás	15.00	-88.75	05/0419
+El Triunfo de la Cruz	15.77	-87.43	01/0107
+La Sarrosa	15.23	-87.83	18/1804
+El Plan	15.33	-87.95	06/0509
+Cañaveral	14.98	-88.02	06/0508
+La Flecha	15.29	-88.49	16/1612
+Nueva Esperanza	15.27	-87.60	18/1806
+Protección	15.03	-88.65	16/1616
+Nuevo Chamelecón	15.38	-88.02	06/0511
+Lepaterique	14.07	-87.47	08/0809
+Río Abajo	14.17	-87.21	08/0801
+El Suyatal	14.52	-87.22	08/0803
+La Esperanza	15.63	-85.77	03/0210
+Chalmeca	15.10	-88.68	05/0413
+Vallecillo	14.52	-87.40	08/0828
+La Concepción	14.70	-86.23	15/1501
+San Luis	14.75	-87.41	04/0316
+El Mochito	14.87	-88.08	16/1627
+El Tular	13.47	-87.52	17/1701
+El Llano	15.18	-87.88	06/0510
+El Milagro	15.40	-87.97	06/0511
+El Ocote	15.42	-86.57	18/1807
+Punuare	14.73	-85.97	15/1501
+San José	15.32	-87.17	18/1801
+Antigua Ocotepeque	14.40	-89.20	14/1401
+El Marañón	15.40	-88.05	06/0511
+Santa Ana de Yusguare	13.30	-87.11	02/0616
+Arimís	14.78	-86.00	15/1520
+El Guapinol	13.77	-87.47	08/0802
+Ilama	15.07	-88.22	16/1611
+Namasigüe	13.20	-87.14	02/0609	Namasiguee
+San Jerónimo	14.63	-87.61	04/0313
+San José	14.90	-88.72	05/0417
+Atenas de San Cristóbal	15.68	-87.32	01/0108
+San Agustín	14.82	-88.94	05/0414
+Agualote	15.34	-88.55	16/1604
+El Bálsamo	15.07	-87.47	18/1810
+Salamá	15.75	-85.97	03/0201
+Arenal	15.35	-86.83	18/1802
+San Antonio	15.33	-87.15	18/1801
+El Obraje	14.00	-86.43	07/0703
+Ocote Paulino	15.42	-87.60	18/1806
+Santa Rita	14.92	-88.22	16/1601
+Los Naranjos	14.94	-88.04	06/0510
+El Chichicaste	14.07	-86.30	07/0703
+La Estancia	15.28	-87.55	18/1806
+Orocuina	13.48	-87.11	02/0610
+El Pedernal	14.70	-87.12	08/0805
+Tepusteca	15.42	-86.32	18/1807
+San José de Tarros	15.30	-88.70	16/1628
+Cuyalí	13.88	-86.55	07/0704
+Chotepe	15.42	-87.98	06/0511
+Ayapa	15.11	-87.18	18/1801
+La Rosa	15.35	-87.07	18/1805
+Lomitas	15.10	-87.22	18/1801
+La Sabana	15.37	-87.93	06/0509
+Marale	14.88	-87.15	08/0811
+El Rincón	14.58	-87.93	04/0318
+Iralaya	15.00	-83.23	09/0905
+La Estancia	15.05	-86.35	15/1510
+Auas	15.48	-84.33	09/0903
+Mojimán	15.28	-87.59	18/1806
+Armenia	15.47	-86.37	18/1807
+La Encarnación	14.67	-89.09	14/1406
+Rancho Grande	14.69	-87.50	04/0304
+Wawina	15.42	-84.43	09/0903
+San Sebastián	14.25	-87.64	04/0317
+Concepción de Guasistagua	14.61	-87.65	04/0303
+Bálsamo Oriental	15.48	-86.33	18/1807
+San José	14.25	-87.96	12/1212
+Laguna Verde	15.20	-88.17	16/1606
+San Buenaventura	15.02	-87.99	06/0508
+Tornabé	15.75	-87.55	01/0107
+Yaguacire	14.02	-87.22	08/0801
+La Libertad	14.81	-88.59	13/1313
+Cusuna	15.85	-85.23	03/0203
+El Lolo	14.13	-87.25	08/0801
+El Tigre	14.93	-87.98	06/0510
+Gualjoco	14.96	-88.24	16/1601
+San José del Boquerón	15.52	-87.90	06/0501
+Santa Cruz	13.87	-86.63	07/0704
+Los Tangos	15.15	-88.68	05/0413
+Quebradas	14.50	-87.35	08/0828
+Río Chiquito	15.63	-88.24	06/0503
+El Guayabito	14.83	-86.03	15/1519
+Punta Ocote	15.20	-87.28	18/1801
+Nueva Armenia	15.80	-86.50	01/0104
+El Sauce	14.53	-87.67	04/0301
+Puerto Alto	15.70	-87.87	06/0506
+Jícaro Galán	13.53	-87.44	17/1701
+Yauyupe	13.74	-87.06	07/0718
+Subirana	15.20	-87.45	18/1801
+Santa Elena	15.38	-88.13	06/0511
+Ojos de Agua	14.71	-88.82	05/0406
+El Porvenir	14.59	-87.89	04/0318
+Potrerillos	14.55	-87.88	04/0318
+Oropéndolas	15.02	-87.93	06/0508
+Francia	15.85	-85.58	03/0204
+El Puente	13.28	-87.12	02/0616
+Los Planes	14.05	-88.02	12/1203
+Camalote	15.33	-88.33	16/1617
+Humuya	14.25	-87.67	04/0317
+La Virtud	14.06	-88.69	13/1312
+La Trinidad	15.10	-87.20	18/1801
+San Nicolás	14.55	-86.25	15/1501
+Las Vegas	15.02	-87.45	18/1810
+San Lucas	13.73	-86.95	07/0712
+San Diego	14.05	-86.47	07/0703
+Cofradía	14.22	-87.18	08/0801
+Guarizama	14.92	-86.33	15/1509
+Zopilotepe	14.60	-86.27	15/1501
+El Cubolero	13.47	-87.67	17
+El Juncal	15.50	-86.43	18/1807
+La Playona	15.12	-88.98	05/0409
+Travesía	15.86	-87.90	06/0506
+El Olivar	15.08	-87.88	06/0510
+Bejuco	15.13	-87.93	06/0505
+Concordia	14.62	-86.65	15/1504
+Taujica	15.70	-85.92	03/0209
+Mangulile	15.07	-86.80	15/1514
+Auka	14.94	-83.83	09/0901
+San Matías	13.98	-86.63	07/0713
+Guacamaya	15.02	-88.15	16/1610
+Nombre de Jesús	15.35	-86.68	18/1807
+Jiquinlaca	14.01	-88.35	10/1004
+Paujiles	15.10	-87.35	18/1811
+La Guama	14.89	-87.94	06/0510
+Ceguaca	14.80	-88.20	16/1605
+Paptalaya	15.50	-84.32	09/0903
+Santa Lucía	14.42	-89.20	14/1401
+El Guantillo	14.60	-87.30	08/0805
+Puerto Castilla	16.02	-85.97	03/0201
+Quebrada Larga	14.10	-86.37	07/0703
+El Achiotal	14.08	-88.75	13
+Río Esteban	15.83	-86.30	03/0202
+Joconal	15.36	-88.63	16/1604
+Corpus	13.29	-87.03	02/0605
+El Corpús	14.70	-88.91	05/0412
+Punta Piedra	15.90	-85.28	03
+El Escanito	14.67	-87.10	08/0819
+Santa Cruz	13.26	-87.35	02/0607
+El Obraje	13.15	-87.13	02/0609
+Cerro Blanco	14.66	-87.79	04/0303
+Correderos	15.42	-88.46	16/1617
+Araulí	13.97	-86.55	07/0703
+Jutiapa	13.98	-86.40	07/0703
+Mata de Plátano	14.60	-87.28	08/0805
+San Antonio	15.60	-87.15	01/0105
+Los Caminos	14.95	-87.98	06/0510
+Ojos de Agua	14.60	-87.93	04/0318
+El Chimbo	14.14	-87.12	08/0823
+Coyoles Central	15.40	-86.67	18/1807
+El Perico	15.08	-88.10	06
+Las Tejeras	14.80	-88.60	13/1313
+La Bueso	15.62	-87.86	06/0502
+Buenos Aires	15.03	-88.97	05/0409
+Laguna Seca	14.70	-86.10	15/1501
+San Joaquín	15.06	-88.91	05/0415
+El Tablón	14.03	-87.17	08/0801
+Las Ánimas	14.25	-86.57	07/0703
+Teguajinal	15.37	-86.60	18/1807
+Quezailica	14.88	-88.73	05/0401
+Silca	14.83	-86.53	15/1521
+Mercedes de Oriente	13.91	-87.78	12/1209
+San Luis de Planes	14.98	-88.13	16/1601
+Jamalteca	14.70	-87.58	04/0313
+Yaruchel	14.53	-88.82	14/1402
+Aguas del Padre	14.58	-87.88	04/0318
+Prieta	15.58	-86.14	03/0209
+Carbajales	15.52	-86.35	18/1807
+Potrerillos	15.63	-88.30	06/0503
+El Benque	14.03	-86.47	07/0703
+El Rancho	15.67	-87.95	06/0502
+Valle de Ángeles	14.50	-87.64	04/0301
+Nueva Jalapa	14.92	-88.33	16/1622
+Reitoca	13.83	-87.47	08/0815
+Cerro Grande	13.82	-87.25	08/0816
+El Socorro	14.63	-87.91	04/0318
+San José del Potrero	14.84	-87.28	04/0315
+El Terrero	14.06	-87.07	08/0801
+La Zumbadora	15.01	-88.90	05/0415
+San José de Las Conchas	13.33	-87.40	02/0607
+El Guante	14.55	-87.10	08/0803
+Agua Azul	14.92	-87.97	06/0510
+Agua Caliente	14.88	-88.82	05/0407
+Sandy Bay	16.33	-86.56	11/1101
+San José de Río Tinto	14.93	-85.70	15/1503
+Trojas	15.35	-86.70	18/1807
+Loma Alta	15.40	-88.56	16/1604
+San Francisco de Cones	14.52	-88.90	14/1415
+Baja Mar	15.89	-87.86	06/0506
+Mangrove Bight	16.47	-85.88	11/1102
+La Brea	15.80	-85.97	03/0201
+Río Bonito	14.77	-87.88	04/0318
+Pueblo Nuevo	15.00	-88.75	05/0419
+Santa Ana	13.93	-87.27	08/0822
+Berlín	14.84	-88.49	16/1603
+Concepción del Sur	14.80	-88.17	16/1607
+San Juan de Planes	14.93	-88.78	05/0422
+San Jerónimo	14.97	-88.87	05/0416
+Veracruz	14.92	-88.78	05/0417
+Agua Azul Rancho	14.90	-87.95	06/0510
+Taragual	14.75	-88.48	13/1309
+Cedros	14.60	-87.12	08/0803
+Los Llanitos	13.29	-87.33	02/0607
+Tepanguare	14.33	-87.75	12/1201
+El Corozal	15.07	-88.62	16/1616
+El Ocotón	15.03	-88.88	05/0415
+Callejones	15.17	-88.65	16/1612
+San Antonio de la Cuesta	14.64	-87.60	04/0313
+Savannah Bight	16.48	-85.84	11/1102
+Casa Quemada	15.27	-88.55	16/1612
+Agalteca	14.45	-87.27	08/0803
+El Escaño de Tepale	14.75	-87.07	08/0819
+San Fernando	14.68	-89.12	14/1410
+El Tránsito	14.38	-88.92	14/1413
+Mateo	14.08	-87.32	08/0801
+Chivana	15.75	-87.98	06/0503
+El Agua Dulcita	14.70	-87.75	04/0303
+El Rusio	14.47	-86.37	15/1501
+Cololaca	14.30	-88.88	13/1304
+Concepción de la Barranca	15.17	-88.72	05/0411
+Texíguat	13.65	-87.02	07/0716
+San Antonio del Norte	13.88	-87.70	12/1211
+La Criba	13.45	-87.41	17/1709
+Las Mercedes	14.28	-87.57	04/0319
+Río Amarillo	14.97	-89.13	05/0404
+Piedras Amarillas	15.68	-86.57	01/0104
+Macholoa	14.92	-88.30	16/1601
+Lagunas	14.62	-88.48	13/1309
+La Esperanza	15.42	-88.18	06/0501
+Mercedes	14.43	-89.15	14/1401
+Chiquila	15.23	-88.58	16/1612
+La Curva	15.80	-85.77	03/0210
+Buenos Aires	15.47	-86.40	18/1807
+Buenos Aires	15.48	-88.18	06/0501
+La Colorada	15.62	-86.82	01/0101
+San Nicolás	14.72	-87.35	04/0304
+Agua Caliente de Linaca	13.44	-87.23	02/0601
+La Jigua	15.03	-88.80	05/0411
+El Zapote	15.02	-87.85	06/0510
+Wasma	15.43	-84.40	09/0903
+Azacualpa	14.27	-88.38	10/1005
+Magdalena	13.87	-88.30	10
+El Rosario	14.90	-86.68	15/1506
+San Antonio	14.52	-88.97	14/1415
+El Portillo de González	15.28	-87.60	18/1806
+Pueblo Nuevo	14.38	-87.28	08/0803
+San José de Pane	14.48	-87.83	04/0301
+El Perico	13.14	-87.03	02/0606
+Corinto	15.58	-88.37	06/0503
+El Edén	14.95	-88.02	06/0510
+La Reina	15.12	-88.63	16/1616
+Jardines	14.70	-87.98	04/0321
+Guatemalita	14.12	-88.62	13/1306
+Coyoles	15.47	-86.68	18/1807
+Vivistorio	14.90	-88.73	05/0417
+El Ermitano	15.25	-88.68	16/1628
+El Buen Pastor	14.87	-87.78	04/0310
+Matarras	15.52	-87.40	01/0108
+Mandasta	13.73	-86.92	07/0711
+Nueva Granada	15.12	-88.10	06/0507
+San Agustín	13.20	-87.12	02/0609
+La Empalizada	14.65	-86.13	15/1501
+El Derrumbo	14.75	-88.78	05/0401
+Tikiraya	15.02	-83.63	09/0901
+Concepción de María	13.22	-87.00	02/0603
+El Durazno	14.14	-87.26	08/0801
+Chirinos	15.40	-86.58	18/1807
+La Esperanza	15.05	-89.10	05/0404
+Mezapa	15.55	-87.38	01/0108
+Los Arroyos	14.65	-88.88	05/0412
+Santa Fe	14.52	-89.23	14/1414
+Santa Teresa	14.38	-89.00	14/1411
+Llano Largo	14.47	-89.02	14/1407
+El Pescadero	13.93	-86.55	07/0704
+Palkaka	15.32	-83.87	09/0901
+Palo Pintado	14.52	-87.68	04/0301
+Nueva Florida	15.47	-87.50	18/1801
+Hicaque	15.72	-87.37	01/0108
+Potrerillos	15.27	-88.43	16/1621
+La Florida	14.07	-87.98	12/1215
+Quebrada de Yoro	15.43	-87.78	18/1804
+San Juancito	14.22	-87.07	08/0801
+El Rodeo	14.28	-86.60	07/0715
+El Guayabo	13.49	-87.44	17/1701
+La Laguna del Pedernal	14.82	-88.57	13/1313
+San José de Oriente	15.03	-88.12	16/1611
+Sabana Abajo	14.60	-86.58	15/1501
+San Francisco	13.37	-86.90	02/0615
+La Trinidad	14.72	-87.67	04/0308
+El Granzal	14.40	-88.87	14
+Nueva Armenia	15.03	-89.10	05/0404
+Santa Cruz	14.75	-88.98	05/0412
+Ostumán	14.83	-89.17	05/0404
+Santa Cruz Minas	15.37	-88.30	16/1617
+La Unión	15.13	-88.55	16/1620
+Las Tapias	14.07	-87.28	08/0801
+La Ruidosa	15.24	-88.75	05/0410
+Urrutia	14.75	-87.03	08/0819
+El Tizatillo	14.00	-87.20	08/0801

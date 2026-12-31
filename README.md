@@ -60,7 +60,7 @@ The AI comparison goes through [OpenCode](https://opencode.ai), an open source A
 
 The model used is listed in [models.json](models.json), which the app reads from this repository. If a free model disappears, changing that file fixes it for everyone.
 
-Places are found with [Photon](https://photon.komoot.io), based on OpenStreetMap, and French departments with geo.api.gouv.fr. The map uses [Leaflet](https://leafletjs.com) and OpenStreetMap.
+Town names come from [GeoNames](https://www.geonames.org) (CC BY 4.0). Places are found with [Photon](https://photon.komoot.io), based on OpenStreetMap, and French departments with geo.api.gouv.fr. The map uses [Leaflet](https://leafletjs.com) and OpenStreetMap.
 
 The people to contact come from OpenStreetMap, through the Overpass API; in France, also from the official [public service directory](https://api-lannuaire.service-public.gouv.fr) and [secondechance.org](https://www.secondechance.org). Missing phone numbers are then searched on the web with OpenCode's search tool, which sends the names of places and towns to search services such as Exa. A number is kept when two websites agree on it, or when it is the only one on a page about that place. If the AI is on, it reads the pages found to add places nobody listed, and anything not really written in those pages is thrown away. If a vet or shelter near you is missing, you can [add it to OpenStreetMap](https://www.openstreetmap.org) for everyone.
 

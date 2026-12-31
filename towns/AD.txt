@@ -1,0 +1,27 @@
+=02	Canillo
+=03	Encamp
+=04	La Massana
+=05	Ordino
+=06	Sant Julià de Loria
+=07	Andorra la Vella
+=08	Escaldes-Engordany
+Andorra la Vella	42.51	1.52	07	Ando-la-Vyey|Andora|Andora la Vela|Andora la Velja|Andora lja Vehl'ja|Andoro Malnova|Andorra|Andorra Tuan|Andorra a Vella|Andorra la Biella|Andorra la Vielha|Andorra-a-Velha
+les Escaldes	42.51	1.53	08	Ehskal'des-Ehndzhordani|Ehskal'des-Ehngordani|Escaldes|Escaldes-Engordany|aisakaladesa-inagoradani|askalds-angwrdany|askaldys-anjwrdany|esakaladesa-enagordani|eskaladesa-enagordani|esukarudesu=engorudani jiao qu|lai sai si ka er de-en ge er da
+Encamp	42.53	1.58	03	Ehnkam|Ehnkamp|ainakaimpa|ankamb|ankmp|ankymp|en kan pu|enakaimpa|enakyampa|enkanpu jiao qu
+Sant Julià de Lòria	42.46	1.49	06	San Julia|Sant-Zhulia-de-Lorija|Sant-Zhulija-de-Lorija|sainta juli'a di lori'a|sant jwlya dy lwrya|santa juliya di loriya|sheng hu li ya-de luo li ya
+la Massana	42.54	1.51	04	La Macana|La-Massana|la masana|ma sa na
+Canillo	42.57	1.60	02
+Santa Coloma	42.49	1.50	07
+Ordino	42.56	1.53	05
+Pas de la Casa	42.54	1.73	03
+Arinsal	42.57	1.48	04
+Vila	42.53	1.57	03
+Les Bons	42.54	1.59	03
+Aixirivall	42.46	1.50	06
+Anyós	42.53	1.53	04
+El Tarter	42.58	1.65	02
+La Cortinada	42.57	1.52	05
+Sispony	42.53	1.52	04
+Soldeu	42.58	1.67	02
+l'Aldosa	42.54	1.52	04
+Erts	42.56	1.50	04

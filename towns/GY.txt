@@ -1,0 +1,33 @@
+=10	Barima-Waini
+=11	Cuyuni-Mazaruni
+=12	Demerara-Mahaica
+=13	East Berbice-Corentyne
+=14	Essequibo Islands-West Demerara
+=15	Mahaica-Berbice
+=16	Pomeroon-Supenaam
+=17	Potaro-Siparuni
+=18	Upper Demerara-Berbice
+=19	Upper Takutu-Upper Essequibo
+Georgetown	6.80	-58.16	12	Demerara|Dzhordzhtaun|Dzordztaun|Dzordztauna|Dzordztaunas|Dzordztauns|Georgetown i Guyana|Georgiopolis|Georgurbo|Gorgtauno|Jojton|Tzortztaoun|Zhorzhtaun|cxrc thawn|jarajata'una|jarjata'una|jojitaun|jorjata'una|jorjtavun|jwrj tawn|jwrj twghn|qiao zhi dui|qiao zhi dun|zuo zhi cheng
+Linden	6.01	-58.31	18
+New Amsterdam	6.25	-57.52	13	N'ju-Amstehrdam|Naujasis Amsterdamas|Nueva Amsterdam|nyuamseuteleudam|xin a mu si te dan
+Anna Regina	7.27	-58.48	16
+Corriverton	5.93	-57.15	13	Korriverton|koribaton
+Bartica	6.41	-58.62	11	Barteke
+Tuschen	6.88	-58.34	14
+Rose Hall	6.26	-57.36	13	Rose Hall Town|Rose Hall Village
+Mabaruma	8.20	-59.78	10
+Skeldon	5.87	-57.15	13	Number 80|Skeldon Place
+Rosignol	6.27	-57.54	15	Rosignal|Rosignolas|losinyol|luo xi ge nuo er|rwzgnwl
+Mahaica Village	6.68	-57.92	12
+Rose Hall	6.24	-57.36	13
+Mahdia	5.28	-59.15	17
+Parika	6.84	-58.43	14
+Lethem	3.37	-59.80	19
+Vreed-en-Hoop	6.81	-58.19	14
+Mahaicony Village	6.57	-57.81	15
+Paradise	6.76	-58.00	12
+Windsor Forest	6.85	-58.24	14
+Helena Number One	6.67	-57.92	12
+Ituni	5.54	-58.26	18
+Fort Wellington	6.39	-57.60	15

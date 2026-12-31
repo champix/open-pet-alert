@@ -1,0 +1,40 @@
+=211	Mariehamn
+=211/478	Mariehamn
+=212	Ålands landsbygd
+=212/043	Eckerö
+=212/060	Finström
+=212/065	Geta
+=212/076	Hammarland
+=212/170	Jomala
+=212/417	Lemland
+=212/438	Lumparland
+=212/736	Saltvik
+=212/771	Sund
+=213	Ålands skärgård
+=213/035	Brändö
+=213/062	Föglö
+=213/295	Kumlinge
+=213/318	Kökar
+=213/766	Sottunga
+=213/941	Vårdö
+Mariehamn	60.10	19.93	211/478	Maarianhamina|Marianhamina|Mariankhamina|Mariehameena|Mariekhamn|Mariuhoefn|Mariyekhamn|Marrianhamina|Maríuhöfn|malieham|mariehamun
+Ytterby	60.17	20.02	212/170	Itterby
+Yomala	60.17	19.93	212/170
+Jomala	60.15	19.95	212/170
+Tjudö	60.33	19.95	212/060	Tjudoe
+Finström	60.27	19.93	212/060	Finstroem
+Lemland	60.07	20.08	212/417
+Saltvik	60.28	20.05	212/736
+Hammarland	60.22	19.75	212/076
+Godby	60.23	19.99	212/060
+Bomarsund	60.21	20.24	212/771
+Sund	60.25	20.12	212/771
+Eckerö	60.21	19.61	212/043	Eckeroe
+Föglö	60.01	20.41	213/062	Foegloe
+Brändö	60.41	21.05	213/035	Braendoe
+Geta	60.37	19.84	212/065
+Vårdö	60.25	20.38	213/941	Vardoe
+Kumlinge	60.26	20.78	213/295
+Kökar	59.92	20.91	213/318	Koekar
+Lumparland	60.12	20.26	212/438
+Sottunga	60.13	20.67	213/766

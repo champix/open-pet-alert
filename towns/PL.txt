@@ -1,0 +1,4265 @@
+=72	Lower Silesia
+=72/0201	Powiat bolesławiecki
+=72/0202	Powiat dzierżoniowski
+=72/0203	Powiat głogowski
+=72/0204	Powiat górowski
+=72/0205	Powiat jaworski
+=72/0206	Powiat jeleniogórski
+=72/0207	Powiat kamiennogórski
+=72/0208	Powiat kłodzki
+=72/0209	Powiat legnicki
+=72/0210	Powiat lubański
+=72/0211	Powiat lubiński
+=72/0212	Powiat lwówecki
+=72/0213	Powiat milicki
+=72/0214	Powiat oleśnicki
+=72/0215	Powiat oławski
+=72/0216	Powiat polkowicki
+=72/0217	Powiat strzeliński
+=72/0218	Powiat średzki
+=72/0219	Powiat świdnicki
+=72/0220	Powiat trzebnicki
+=72/0221	Powiat wałbrzyski
+=72/0222	Powiat wołowski
+=72/0223	Powiat wrocławski
+=72/0224	Powiat ząbkowicki
+=72/0225	Powiat zgorzelecki
+=72/0226	Powiat złotoryjski
+=72/0261	Jelenia Góra
+=72/0262	Legnica
+=72/0264	Wrocław
+=72/0265	Wałbrzych
+=73	Kujawsko-Pomorskie
+=73/0401	Powiat aleksandrowski
+=73/0402	Powiat brodnicki
+=73/0403	Powiat bydgoski
+=73/0404	Powiat chełmiński
+=73/0405	Powiat golubsko-dobrzyński
+=73/0406	Powiat grudziądzki
+=73/0407	Powiat inowrocławski
+=73/0408	Powiat lipnowski
+=73/0409	Powiat mogileński
+=73/0410	Powiat nakielski
+=73/0411	Powiat radziejowski
+=73/0412	Powiat rypiński
+=73/0413	Powiat sępoleński
+=73/0414	Powiat świecki
+=73/0415	Powiat Toruński
+=73/0416	Powiat tucholski
+=73/0417	Powiat wąbrzeski
+=73/0418	Powiat włocławski
+=73/0419	Powiat żniński
+=73/0461	Bydgoszcz
+=73/0462	Grudziądz
+=73/0463	Toruń
+=73/0464	Włocławek
+=74	Łódź Voivodeship
+=74/1001	Powiat bełchatowski
+=74/1002	Powiat kutnowski
+=74/1003	Powiat łaski
+=74/1004	Powiat łęczycki
+=74/1005	powiat Łowicki
+=74/1006	Powiat łódzki wschodni
+=74/1007	Powiat opoczyński
+=74/1008	Powiat pabianicki
+=74/1009	Powiat pajęczański
+=74/1010	Powiat piotrkowski
+=74/1011	Powiat poddębicki
+=74/1012	Powiat radomszczański
+=74/1013	Powiat rawski
+=74/1014	Powiat sieradzki
+=74/1015	Powiat skierniewicki
+=74/1016	Powiat tomaszowski
+=74/1017	Powiat wieluński
+=74/1018	Powiat wieruszowski
+=74/1019	Powiat zduńskowolski
+=74/1020	Powiat zgierski
+=74/1021	Powiat brzeziński
+=74/1061	Łódź
+=74/1062	Piotrków Trybunalski
+=74/1063	Skierniewice
+=75	Lublin
+=75/0601	Powiat bialski
+=75/0602	Powiat biłgorajski
+=75/0603	Powiat chełmski
+=75/0604	Powiat hrubieszowski
+=75/0605	Powiat janowski
+=75/0606	Powiat krasnostawski
+=75/0607	Powiat kraśnicki
+=75/0608	Powiat lubartowski
+=75/0609	Powiat lubelski
+=75/0610	Powiat łęczyński
+=75/0611	Powiat łukowski
+=75/0612	Powiat opolski
+=75/0613	Powiat parczewski
+=75/0614	Powiat puławski
+=75/0615	Powiat radzyński
+=75/0616	Powiat rycki
+=75/0617	Powiat świdnicki
+=75/0618	Powiat tomaszowski
+=75/0619	Powiat włodawski
+=75/0620	Powiat zamojski
+=75/0661	Biała Podlaska
+=75/0662	Chełm
+=75/0663	Lublin
+=75/0664	Zamość
+=76	Lubusz
+=76/0801	Powiat gorzowski
+=76/0802	Powiat krośnieński
+=76/0803	Powiat międzyrzecki
+=76/0804	Powiat nowosolski
+=76/0805	Powiat słubicki
+=76/0806	Powiat strzelecko-drezdenecki
+=76/0807	Powiat sulęciński
+=76/0808	Powiat świebodziński
+=76/0809	Powiat zielonogórski
+=76/0810	Powiat żagański
+=76/0811	Powiat żarski
+=76/0812	Powiat wschowski
+=76/0861	Gorzów Wielkopolski
+=76/0862	Zielona Góra
+=77	Lesser Poland
+=77/1201	Powiat bocheński
+=77/1202	Powiat brzeski
+=77/1203	Powiat chrzanowski
+=77/1204	Powiat dąbrowski
+=77/1205	Powiat gorlicki
+=77/1206	Powiat krakowski
+=77/1207	Powiat limanowski
+=77/1208	Powiat miechowski
+=77/1209	Powiat myślenicki
+=77/1210	Powiat nowosądecki
+=77/1211	Powiat nowotarski
+=77/1212	Powiat olkuski
+=77/1213	Powiat oświęcimski
+=77/1214	Powiat proszowicki
+=77/1215	Powiat suski
+=77/1216	Powiat tarnowski
+=77/1217	Powiat tatrzański
+=77/1218	Powiat wadowicki
+=77/1219	Powiat wielicki
+=77/1261	Kraków
+=77/1262	Nowy Sącz
+=77/1263	Tarnów
+=78	Mazovia
+=78/1401	Powiat białobrzeski
+=78/1402	Powiat ciechanowski
+=78/1403	Powiat garwoliński
+=78/1404	Powiat gostyniński
+=78/1405	Powiat grodziski
+=78/1406	Powiat grójecki
+=78/1407	Powiat kozienicki
+=78/1408	Powiat legionowski
+=78/1409	Powiat lipski
+=78/1410	Powiat łosicki
+=78/1411	Powiat makowski
+=78/1412	Powiat miński
+=78/1413	Powiat mławski
+=78/1414	Powiat nowodworski
+=78/1415	Powiat ostrołęcki
+=78/1416	Powiat ostrowski
+=78/1417	Powiat otwocki
+=78/1418	Powiat piaseczyński
+=78/1419	Powiat płocki
+=78/1420	Powiat płoński
+=78/1421	Powiat pruszkowski
+=78/1422	Powiat przasnyski
+=78/1423	Powiat przysuski
+=78/1424	Powiat pułtuski
+=78/1425	Powiat Radomski
+=78/1426	Powiat siedlecki
+=78/1427	Powiat sierpecki
+=78/1428	Powiat sochaczewski
+=78/1429	Powiat sokołowski
+=78/1430	Powiat szydłowiecki
+=78/1432	Powiat warszawski zachodni
+=78/1433	Powiat węgrowski
+=78/1434	Powiat wołomiński
+=78/1435	Powiat wyszkowski
+=78/1436	Powiat zwoleński
+=78/1437	Powiat żuromiński
+=78/1438	Powiat żyrardowski
+=78/1461	Ostrołęka
+=78/1462	Płock
+=78/1463	Radom
+=78/1464	Siedlce
+=78/1465	Warszawa
+=79	Opole Voivodeship
+=79/1601	Powiat brzeski
+=79/1602	Powiat głubczycki
+=79/1603	Powiat kędzierzyńsko-kozielski
+=79/1604	Powiat kluczborski
+=79/1605	Powiat krapkowicki
+=79/1606	Powiat namysłowski
+=79/1607	Powiat nyski
+=79/1608	Powiat oleski
+=79/1609	Powiat opolski
+=79/1610	Powiat prudnicki
+=79/1611	Powiat strzelecki
+=79/1661	Opole
+=80	Subcarpathia
+=80/1801	Powiat bieszczadzki
+=80/1802	Powiat brzozowski
+=80/1803	Powiat dębicki
+=80/1804	Powiat jarosławski
+=80/1805	Powiat jasielski
+=80/1806	Powiat kolbuszowski
+=80/1807	Powiat krośnieński
+=80/1808	Powiat leżajski
+=80/1809	Powiat lubaczowski
+=80/1810	Powiat łańcucki
+=80/1811	Powiat mielecki
+=80/1812	Powiat niżański
+=80/1813	Powiat przemyski
+=80/1814	Powiat przeworski
+=80/1815	Powiat ropczycko-sędziszowski
+=80/1816	Powiat rzeszowski
+=80/1817	Powiat sanocki
+=80/1818	Powiat stalowowolski
+=80/1819	Powiat strzyżowski
+=80/1820	Powiat tarnobrzeski
+=80/1821	Powiat leski
+=80/1861	Krosno
+=80/1862	Przemyśl
+=80/1863	Rzeszów
+=80/1864	Tarnobrzeg
+=81	Podlasie
+=81/2001	Powiat augustowski
+=81/2002	Powiat białostocki
+=81/2003	Powiat bielski
+=81/2004	Powiat grajewski
+=81/2005	Powiat hajnowski
+=81/2006	Powiat kolneński
+=81/2007	Powiat Łomżyński
+=81/2008	Powiat moniecki
+=81/2009	Powiat sejneński
+=81/2010	Powiat siemiatycki
+=81/2011	Powiat sokólski
+=81/2012	Powiat suwalski
+=81/2013	Powiat wysokomazowiecki
+=81/2014	Powiat zambrowski
+=81/2061	Białystok
+=81/2062	Łomża
+=81/2063	Suwałki
+=82	Pomerania
+=82/2201	Powiat bytowski
+=82/2202	Powiat chojnicki
+=82/2203	Powiat człuchowski
+=82/2204	Powiat gdański
+=82/2205	Powiat kartuski
+=82/2206	Powiat kościerski
+=82/2207	Powiat kwidzyński
+=82/2208	Powiat lęborski
+=82/2209	Powiat malborski
+=82/2210	Powiat nowodworski
+=82/2211	Powiat pucki
+=82/2212	Powiat słupski
+=82/2213	Powiat starogardzki
+=82/2214	Powiat tczewski
+=82/2215	Powiat wejherowski
+=82/2216	Powiat sztumski
+=82/2261	Gdańsk
+=82/2262	Gdynia
+=82/2263	Słupsk
+=82/2264	Sopot
+=83	Silesia
+=83/2401	Powiat będziński
+=83/2402	Powiat Bielski
+=83/2403	Powiat cieszyński
+=83/2404	Powiat częstochowski
+=83/2405	Powiat gliwicki
+=83/2406	Powiat kłobucki
+=83/2407	Powiat lubliniecki
+=83/2408	Powiat mikołowski
+=83/2409	Powiat myszkowski
+=83/2410	Powiat pszczyński
+=83/2411	Powiat raciborski
+=83/2412	Powiat rybnicki
+=83/2413	Powiat tarnogórski
+=83/2414	Powiat bieruńsko-lędziński
+=83/2415	Powiat wodzisławski
+=83/2416	Powiat zawierciański
+=83/2417	Powiat żywiecki
+=83/2461	Bielsko-Biała
+=83/2462	Bytom
+=83/2463	Chorzów
+=83/2464	Częstochowa
+=83/2465	Dąbrowa Górnicza
+=83/2466	Gliwice
+=83/2467	Jastrzębie-Zdrój
+=83/2468	Jaworzno
+=83/2469	Katowice
+=83/2470	Mysłowice
+=83/2471	Piekary Śląskie
+=83/2472	Ruda Śląska
+=83/2473	Rybnik
+=83/2474	Siemianowice Śląskie
+=83/2475	Sosnowiec
+=83/2476	Świętochłowice
+=83/2477	Tychy
+=83/2478	Zabrze
+=83/2479	Żory
+=84	Świętokrzyskie
+=84/2601	Powiat buski
+=84/2602	Powiat jędrzejowski
+=84/2603	Powiat kazimierski
+=84/2604	Powiat kielecki
+=84/2605	Powiat konecki
+=84/2606	Powiat opatowski
+=84/2607	Powiat ostrowiecki
+=84/2608	Powiat pińczowski
+=84/2609	Powiat sandomierski
+=84/2610	Powiat skarżyski
+=84/2611	Powiat starachowicki
+=84/2612	Powiat staszowski
+=84/2613	Powiat włoszczowski
+=84/2661	Kielce
+=85	Warmia-Masuria
+=85/2801	Powiat bartoszycki
+=85/2802	Powiat braniewski
+=85/2803	Powiat działdowski
+=85/2804	Powiat elbląski
+=85/2805	Powiat ełcki
+=85/2806	Powiat giżycki
+=85/2807	Powiat iławski
+=85/2808	Powiat kętrzyński
+=85/2809	Powiat lidzbarski
+=85/2810	Powiat mrągowski
+=85/2811	Powiat nidzicki
+=85/2812	Powiat nowomiejski
+=85/2813	Powiat olecki
+=85/2814	Powiat olsztyński
+=85/2815	Powiat ostródzki
+=85/2816	Powiat piski
+=85/2817	Powiat szczycieński
+=85/2818	Powiat gołdapski
+=85/2819	Powiat węgorzewski
+=85/2861	Elbląg
+=85/2862	Olsztyn
+=86	Greater Poland
+=86/3001	Powiat chodzieski
+=86/3002	Powiat czarnkowsko-trzcianecki
+=86/3003	Powiat gnieźnieński
+=86/3004	Powiat gostyński
+=86/3005	Powiat grodziski
+=86/3006	Powiat jarociński
+=86/3007	Powiat kaliski
+=86/3008	Powiat kępiński
+=86/3009	Powiat kolski
+=86/3010	Powiat Koniński
+=86/3011	Powiat kościański
+=86/3012	Powiat krotoszyński
+=86/3013	Powiat leszczyński
+=86/3014	Powiat międzychodzki
+=86/3015	Powiat nowotomyski
+=86/3016	Powiat obornicki
+=86/3017	Powiat ostrowski
+=86/3018	Powiat ostrzeszowski
+=86/3019	Powiat pilski
+=86/3020	Powiat pleszewski
+=86/3021	Powiat poznański
+=86/3022	Powiat rawicki
+=86/3023	Powiat słupecki
+=86/3024	Powiat szamotulski
+=86/3025	Powiat średzki
+=86/3026	Powiat śremski
+=86/3027	Powiat turecki
+=86/3028	Powiat wągrowiecki
+=86/3029	Powiat wolsztyński
+=86/3030	Powiat wrzesiński
+=86/3031	Powiat złotowski
+=86/3061	Kalisz
+=86/3062	Konin
+=86/3063	Leszno
+=86/3064	Poznań
+=87	West Pomerania
+=87/3201	Powiat białogardzki
+=87/3202	Powiat choszczeński
+=87/3203	Powiat drawski
+=87/3204	Powiat goleniowski
+=87/3205	Powiat gryficki
+=87/3206	Powiat gryfiński
+=87/3207	Powiat kamieński
+=87/3208	Powiat kołobrzeski
+=87/3209	Powiat koszaliński
+=87/3210	Powiat myśliborski
+=87/3211	Powiat policki
+=87/3212	Powiat pyrzycki
+=87/3213	Powiat sławieński
+=87/3214	Powiat stargardzki
+=87/3215	Powiat szczecinecki
+=87/3216	Powiat świdwiński
+=87/3217	Powiat wałecki
+=87/3218	Powiat łobeski
+=87/3261	Koszalin
+=87/3262	Szczecin
+=87/3263	Świnoujście
+Warsaw	52.23	21.01	78/1465	Barsobia|Paris of the North|Phoenix City|Varsa|Varsava|Varsavia|Varsavja|Varsawa|Varshava|Varshavae|Varsja|Varso|Varsova|Varsovia|Varsovie|Varsovio|Varssavi|Varsuva|W-wa|Warsawa|Warschau|Warskou|Warszaw|Warszawa|Wawa|Wwa|baleusyaba|hua sha|vorso|warsw|warushawa|wrsh|wrshw|wrsw|wxrsx
+Kraków	50.06	19.94	77/1261	Carcovia|Cracau|Cracovia|Cracovie|Cracow|Kraka|Krakau|Krakiv|Krakko|Krakobia|Krakoo|Krakov|Krakova|Krakovi|Krakovia|Krakovija|Krakovja|Krakovo|Krakowo|Krakuw|Krokuva|ke la ke fu|keulakupeu|krako|kraku f|krakupha|krakw|krakwf|kurakufu|qrqwb
+Wrocław	51.10	17.03	72/0264	Wroclaw|Boroszlo|Brasloi|Brassel|Breslau|Breslava|Breslavia|Breslavl'|Breslavl’|Breslu|Bresslau|Breßlau|Prezlaw|Vratislav|Vratislavia|Vratislavie|Vroclau|Vroclav|Vroclava|Vroclavas|Vroclavo|Vrocuav|Vroklave|Vroslav|Vrotslav|Vruoclavs|Wroclow|Wrocłow|Wroklaw|Wroslaw|Wrosław|beulocheuwapeu|bhrokalabha|birotisilavi|frwtswaf|fu luo ci wa fu|varosalava|viratscahp|vroslava|vrotsavapha|vrotslavi|vurotsuwafu|w rxtswaf|wrwslaf|wrwslaw|wrwtswaf|wrwzlb
+Łódź	51.77	19.47	74/1061	Lodz|Litzmannstadt|Lo-tsu|Lodz'|Lodz' osh|Lodza|Lodze|Lodzia|Lodzo|Log|Loj|Lotz|Luc|Ludz|Luz|laja|lodzi|lorza|loza|luo ci|luo zi|lwdz|uchi|utchi|vutsa|wuch|wwch|wwdj|Łůdź
+Poznań	52.41	16.93	86/3064	Po-tsu-nam|Posen|Posnania|Possen|Poznan'|Poznan' osh|Poznana|Poznane|Poznanj|Poznano|Poznany|Poznon|Poßen|bo zi nan|bwznan|pajanana|phx snan|pocunan|pojeunan|pojhnana|pozanana|pozunan|pwyzn|pwznan|pwznn
+Gdańsk	54.35	18.65	82/2261	Danceke|Dancigo|Dantsic|Danzica|Danzig|Gdan'sk|Gdanjsk|Gdans'k|Gdanska|Gdanskas|Gdunsk|Gedanum|Gothiscandza|Gudan'sku|Gydanysg|Nkntansk|Qdansk|gadanasaka|gadanaska|gadanska|gdansiki|gdnsq|ge dan si ke|geudanseukeu|ghdansk|gudanisuku|katansk|kday sk
+Szczecin	53.43	14.55	87/3262	Estetino|Estettin|Scecin|Scecina|Scecinas|Scetsin|Shchechin|Shchekin|Shchetsin|Shhechin|Shhecin|Stetin|Stettin|Stettin.|Stettino|Stettinum|Stsetsin|Szczetno|Sztetin|sacecina|shchchyn|shchetsini|shchysyn|shen qie qing|shshychn|shttyn|shuchechin|sicecini|stacecina|stecina|syuchechin|sz'z'yn
+Lublin	51.25	22.57	75/0663	Lioblens|Liublinas|Ljublin|Ljublin osh|Ljublin shaary|Loumplin|Lu-pu-lim|Lubblinu|Lubliin|Lublina|Lublino|Lublinum|Lueblin|Luplin|Lyublin|lbln|lu bu lin|lub lin|lubalina|lubeullin|lubilini|lublini|lwblyn|ruburin
+Bydgoszcz	53.12	18.01	73/0461	Bedgoszcza|Bidgosc|Bidgosca|Bidgoshch|Bidgoshh|Bidqos|Bintnkos|Brombarg|Bromberch|Bromberg|Bydgashch|Bydgoscius|Bydgoshch|Bydgoshh|Bydgostia|Bydhost|Bıdgoşç|Bıdqoş|bi de ge shen|bidagosaca|bidagoscaza|bideugosyuchi|bidgashch|bidgoshchi|bidigoshici|buidogoshuchu|bydghwshtsh|bydgwshch|bydgwsz
+Białystok	53.13	23.16	81/2061	Bialystok|Balstoge|Belastok|Belostok|Belostoko|Bialastoq|Bialistok|Bilostok|Bjalistok|Bjalistoka|Bjalistoko|Bjelostock|Bjolystok|Bjołystok|Byelostok|bi ya wei si tuo ke|bi'alisatoka|biawiseutokeu|biyalisitoki|biyalistaka|biyalistoka|byalystwk|byauisutoku|byawystwk
+Katowice	50.26	19.02	83/2469	Catowice|Katavicy|Katobitse|Katovica|Katovicai|Katovice|Katovice osh|Katovicum|Katovits|Katovitse|Katowicy|Katowihi|Kattowitz|Kha-thok-vi-chu|Stalinogorod|Stalinograd|Stalinogrod|ka tuo wei ci|ka tuo wei zhi|ka tuo wei zi|katobhise|katobiche|katovis'sa|katovise|katovitsa|katovitses|katovuitsue|katwfytsh|katwwch|katwwyts|katwwytsh|ketovis|kha to wit se|kha to wits|kyatobhisa|mstkhdm:mhmd alqyrwany|qtwbyz|tcadrkatovitse
+Gdynia	54.52	18.53	82/2262	Civitas Gdinensis|Gdina|Gdingen|Gdinio|Gdinja|Gdinya|Gdyna|Gdyne|Gdynja|Gotenhafen|Gothenhafen|Kak-ten-ni-a|Nkntinia|Qdinya|Qdınya|gdinia|gdnya|gdynyh|ge ding ni ya|geudinia|ghdynya|gudinya
+Częstochowa	50.80	19.12	83/2464	Censtakava|Censtochova|Censtohova|Censtokhova|Censtoxova|Chanstakhova|Chenstochov|Chenstokhov|Chenstokhova|Czenstochau|Czynstochowy|Khim-su-thok-khok-nga|Tschenstochau|Tsenstochova|chen s to kho wa|chengseutohoba|chensutohovua|chstwhwwa|qin si tuo huo wa|tshystwkhwfa|znstwhwbh
+Sosnowiec	50.29	19.10	83/2475	Sasnovec|Sosnovec|Sosnovec'|Sosnoveca|Sosnovecas|Sosnovice|Sosnovjec|Sosnowez|Sossnowitz|swsnwbyz
+Radom	51.40	21.15	78/1463	La-to-me|Radam|Radoma|Radomas|Radum|Rantom|la duo mu|ladom|rad xm|radomi|radomu|radwm
+Mokotów	52.19	21.03	78/1465	Makotau|Mokotouf|Mokotuv|mo ke tuo fu qu
+Gliwice	50.30	18.68	83/2466	Gleiwitz|Glivice|Glivices|Glivicy|Glivitse|Glywicy|Nklivitse|ge li wei cai|geullibiche|ghlyfytsh|glivisa|glybyzh|glywytsh|gurivuitsue
+Rzeszów	50.04	22.00	80/1863	Jesuv|Reichshof|Resov|Resovia|Rjashiv|Rjeshov|Rzeshoo|Rzeszuw|Rzheshuv|Zesouf|Zesova|Zesuv|Zesuvas|Zhehshau|Zheshev|Zheshov|Zheshuv|che chuf|jeshufu|jesyupeu|jyshwf|rajeso|re shu fu|rzyshw|zhshwf|zswb
+Toruń	53.01	18.60	73/0463	Thorn|Thorunium|Torn|Toroun|Torun'|Toruna|Torune|Toruni|Torunj|thx run|tolun|trwny|tuo lun|twrwn|twryny
+Kielce	50.87	20.63	84/2661	Kel'ce|Kel'cy|Kel'tsy|Kelcai|Kelce|Keltse|Khai-ngi-chhai|Kieltse|Kjelce|kai er cai|ki'elase|ki'eltse|kielche|kiyelase|kyerutsue|kylch|kylsy|kylts|qyylzh
+Zabrze	50.32	18.79	83/2478	Hindenburg|Zabje|Zaborze|Zabzas|Zabze|Zabzhe|Zabzheh|Zobrze|jabeuje|sab che|zabjh|zabuje|zabzhh|zha bu re
+Bytom	50.35	18.93	83/2462	Beuthen|Bithomia|Bitom|Bitoma|Bytam|Bytomas|Bytun|Bıtom|bi tuo mu|bitomu|bytwm
+Praga Południe	52.24	21.09	78/1465	Praga Poludnie|Praga-Poludne
+Bielsko-Biala	49.82	19.05	83/2461	Bel's'ko-Bjala|Bel'sko-Bjala|Belsko-Biala|Belsko-Bjala|Biala|Biała|Bielitz-Biala|Bielsko-Biała|Bilsko-Bela|Bjelsko-Bjala|Bjylsko-Bjolo|Bjylsko-Bjoło|Byala|bie er si ke-bi ya wa|bielseukobiawa|byerusuko=byawa|bylskw byawa
+Olsztyn	53.78	20.49	85/2862	Allenshteyn|Allenstein|Alnasteini|Ol'shtin|Ol'shtyn|Olshtin|Olshtyn|Olstin|Olstyn|Olstynas|awlshtyn|olajatina|olazatana|olaztina|orushutin
+Ursynów	52.15	21.05	78/1465	Ursinuv|Ursynov
+Ruda Śląska	50.26	18.86	83/2472	Ruda|Ruda O.S.|Ruda Silezka|Ruda Slonska|Ruda-Shl'ons'ka|Ruda-Slenska|Ruda-Sljonskaja|Silezijos Ruda|Slunsko Ruda|lu da xi long si ka|ludasillongseuka|ru das lxn ska|rwda shlwska
+Rybnik	50.10	18.54	83/2473	Ribnik|Ribnika|Rimpnik|Rybnikas|lei bu ni ke|libeunikeu|rbnyk|ribuniku|rybnyk
+Wola	52.23	20.96	78/1465	Volja
+Bielany	52.29	20.94	78/1465	Beljani|Beljany|Belyani|Bielani|beliani|bie la nei qu|bierani|bylanh
+Tychy	50.14	18.97	83/2477	Tichau|Tihi|Tikhi|Tychos|Tykhy|Tıhı|di hei|thi khi|tixa|tyshy
+Białołeka	52.32	20.97	78/1465	Bialoleka|Bjalolenka
+Opole	50.67	17.93	79/1661	Apole|Opol'e|Opoli|Oppein|Oppeln|Uopole|abwlwsky|ao bo lai|awpwl|awpwlh|opola|opolle|opore|xx pxle
+Elbląg	54.15	19.41	85/2861	Ehl'bljong|Ehl'blong|El'bleng|El'blong|Elbing|Elbinga|Elbingas|Elbl'ong|Elblong|Elblonga|Elmplon'nk|Elwing|El’blëng|Ilfingburg|ai er bu long ge|alblng|alblngh|elbeullongkeu|eruburonku|xe lb lxng k
+Płock	52.55	19.71	78/1462	Plock|Ploc'k|Plocka|Plockas|Plotsk|bwtsk|peuwocheukeu|plwzq|pu wo ci ke|puuotsuku|pwtsk
+Wałbrzych	50.77	16.28	72/0265	Walbrzych|Valbzhikh|Valbzhykh|Valbziha|Valbzychas|Waldenburg|Waldenburg in Schlesien|baubeujiheu|vuaubujifu|wa lb cik|wa wu bu ri he|wawb jykh|wawb zhykh|wlbzyk
+Targówek	52.29	21.05	78/1465	Targuvek
+Bemowo	52.25	20.91	78/1465	Bemovo
+Włocławek	52.65	19.07	73/0464	Wloclawek|Leslau|Ulaclavak|Vloclavek|Vloclaveka|Vloclavekas|beuwocheuwabekeu|fu wo ci wa wei ke|fwtswafk|vuuotsuwavueku|w wxts wa wek
+Zielona Góra	51.94	15.51	76/0862	Gruenberg|Grunberg|Prasia Elysiorum|Zelena Gura|Zeliona Gura|Zeljona-Gura|Zeloena Gur|Zelona Gura|Zelona Qura|Zelono Gora|Zelöna Gur|Zhel'ona Gora|Zielona Gura|Zielona Nkora|Zjaljona-Gura|Zjelona Gora|ji'elona gora|jiellonagula|jiyelona gora|jlwna ghwra|lu shan cheng|zhlwna gwra|zhylwna gwra|zilona gora|zylwna gwra
+Tarnów	50.01	20.99	77/1263	Tarnov|Tarnova|Tarnuu|Tarnuv|Tarnuvas|Tarnuw|ta er nu fu|taleunupeu|tarnwf|tarunufu|trnwb
+Dąbrowa Górnicza	50.33	19.20	83/2465	Dombrova Gurnica|Dombrova Gurnicha|Dombrova-Gurnicha|Dombrowa|Dumbrowa|dong bu luo wa gu er ni qia|dongbeulobaguleunicha|dwmbrwbh|dwmbrwwh gwrnycha
+Gorzów Wielkopolski	52.73	15.23	76/0861	Gorzow Velikopolski|Gorzuw Wjelgopolski|Gozhau Vel'kapol'ski|Gozhov Velkopolski|Gozhov Vjelkopolski|Gozhuv-Vel'kopol's'kij|Gozhuv-Vel'kopol'ski|Gozhuv-Vel'kopol'skij|Gozhuv-Velikopol'skij|Gozova Velkopolska|Gozuv-Velkopolski|Gozuvas|Ladzbarg|Landsberg|Landsberg an der Warthe|Landsbergum|Thai Po-lan Thi-khi Ko-yi-fu|da bo lan de qu ge ru fu|ghwrjwf wylkwbwlsky|gojupeubielkopolseuki|gorajo bhiyelakopalaski|gorajo vi'alakopolasaki|gorajova vi'elakopolski|gwrzhwf wylkwpwlsky|gwrzhww wyylwpwlsky|gwrzw wylkwpwlsky|gwzwb wyylqwpwlsqy|kxr sufwei yl khx pxl ski
+Chorzów	50.31	18.97	83/2463	Cherzow|Chorzuw|Chozuvas|Hozova|Khozhau|Khozhov|Khozhuv|Konigshutte|Krolewska Huta|Xozuv|hojufu|hojupeu|huo ru fu|khwjwf|khwzhwf
+Kalisz	51.76	18.09	86/3061	Kalis|Kalisa|Kalisas|Kalisch|Kalish|ka li shen|kallisi|kalysh|karishu
+Koszalin	54.19	16.17	87/3261	Kashalin|Kezlin|Koeslin|Kosalina|Kosalinas|Koshalin|Koslin|Koszaleno|Scurgum|ke sha lin|kosharin|kosyallin|kshalyn|kx chalin
+Legnica	51.21	16.16	72/0262	Legnicja|Lehnice|Liegnitz|Lignica|Lignitium|Ljagnica|lai ge ni cha|legeunicha|lghnytsa|lgnytsa|lgnyzh|regunitsua
+Śródmieście	52.23	21.02	78/1465	Downtown|Seredmistja|Sredmest'e|Warszawa-Srodmiescie|shrudmieshtsie
+Śródmieście	51.11	17.08	72/0264
+Słupsk	54.46	17.03	82/2263	Slupsk|Slups'k|Slupska|Slupskas|Stolp|Stolp in Pommern|Stolpe|Stolpsk|Stôłpsk|[swupsk]|seuubseukeu|si wu pu si ke
+Jaworzno	50.21	19.27	83/2468	Avojna|Javozhna|Javozhno|Javoznas|Javozno|Jaworzyna|ya wo ri nuo|yabojuno|yafwrjnw|yavuojuno|yawwzhnw
+Jastrzębie Zdrój	49.96	18.57	83/2467	Jastrzebie-Zdroj|Jastsembe Zdroja|Jastshembe-Zdruj
+Psie Pole	51.15	17.04	72/0264
+Praga Północ	52.25	21.03	78/1465	Praga Polnoc|North Praga|Praga-North
+Grudziądz	53.48	18.75	73/0462	Graudenz|Gredzadz|Grudz'ondz|Grudzendz|Grudzh'ondz|Grudziondzas|Grudzjondz|Grudzjondza|Grudzundz|ge lu qiong zi|geulujiongcheu|ghrwjwnts
+Nowy Sącz	49.62	20.70	77/1262	Naujasis Soncas|Neu Sandez|Neu-Sandec|Neusandez|Novi Sonca|Novi Sonch|Novij Sonch|Novy Sonch|Novy-Sonch|Novyy Sandets|Novyy Sonch|Nowi Soncz
+Ochota	52.22	20.99	78/1465	Ohota|Okhota|Oxota|ao huo ta qu|ao qiao ta|awkhwta
+Konin	52.22	18.25	86/3062	Konina|Koninas|ke ning|kwnyn|qwnyn
+Piotrków Trybunalski	51.41	19.70	74/1062	P'oturkov Tribunalski|Petrakavas|Petrikau|Petrokov|Piotrkow|Pjotrkau-Trybunal'ski|Pjotrkov Tribunalski|Pjotrkova Tribunalska|Pjotrkuv-Tribunal's'kij|Pjotrkuv-Trybunal'ski|Pjotrkuv-Trybunal'skij|bi de ku fu te lei bu na er si ji
+Inowrocław	52.80	18.26	73/0407	Inowroclaw|Hohensalza|Inauroclau|Inovroclav|Inovroclava|Inovroclavas|Inovrotslav|Inowraclaw|Inowracław|Irownoclaw|inovurotsuwafu|xi nxw rxtswaf
+Lubin	51.40	16.20	72/0211	Liubinas|Ljubin|Luben|Lubina|Lueben|Luebin|lu bin|lwbyn|lyubina|rubin
+Jelenia Góra	50.90	15.73	72/0261	Hirschberg|Hirschberg im Riesengebirge|Hirschberg in Schlesien|Jelena Gura|Jelenja Gura|yelleniagula|ylynya ghwra
+Wawer	52.20	21.18	78/1465	Vaver
+Siedlce	52.17	22.29	78/1464	Sedl'ce|Sedl'cy|Sedl'tse|Sedlce|Sedlcos|Shedulce|Sjedlice|sdlyz|siedeulche|xie de er cai
+Piła	53.15	16.74	86/3019	Pila|Piela|Pily|Piéła|Pyla|Schneidemuhl|pi wa|piwa
+Ostrowiec Świętokrzyski	50.93	21.39	84/2607	Ostrovec Shventokshiski|Ostrovec'-Sventokshis'kij|Ostrovec-Sventokshiskij|Ostrovec-Sventokshizhski|Ostroveca Sventoksiska|Ostrovets|Ostrovjec Svjentokshiski|Ostrowiec|Ostrowiec Kielecki|Ostrowiec nad Kamienna|Svento Kryziaus Ostrovecas|sheng shi zi de qu ao si te luo wei ci
+Siemianowice Śląskie	50.33	19.03	83/2474	Semjanovice Slonske|Semjanovice-Shl'ons'ki|Semjanovice-Sljonske|Shemjanovice Silezko|Siemianowice|Siemianowitz|Silezijos Semianovicai|Symjanowicy|siemianobichesillongseukie|xi long si ke de qu xie mi ya nuo wei cai
+Ostrów Wielkopolski	51.66	17.81	86/3017	Astrava|Didziosios Lenkijos Ostruvas|Ostrau-Vel'kapol'ski|Ostrov|Ostrov Velkopolski|Ostrov Vjelkopolski|Ostrova Velkopolska|Ostrovia|Ostrovo|Ostrow|Ostrowo|Ostruv-Vel'kopol'ski
+Mysłowice	50.21	19.17	83/2470	Myslowice|Mislovice|Myslavicy|Myslovice|Myslovices|Myslowicy|mei si wo wei cai|miseuwobiche|muisuuovuitsue
+Stargard	53.34	15.05	87/3214	Stargard Shchechinski|Stargard Szczecinski|Stargard-Shhecins'kij|Stargarda|Stargardas|Stargardia|Starnkarnt|Starogrod|Storgard|Szczecinski Stargard|astargart ashchchynsky|s tar kard chche ching ski
+Pabianice	51.66	19.35	74/1008	Pab'janice|Pab'janicy|Pab'yanitsy|Pabianices|Pabjanice|Pab’yanitsy|pa bi ya ni cai
+Gniezno	52.53	17.58	86/3003	Gnesen|Gnesna|Gnezna|Gnezno|Gnieznas|Hnezdno|ge nie ci nuo|geuniejeuno|gnyyznw|gunyezuno|gynyzna|k neiy snx
+Fordon	53.15	18.17	73/0461	Striesau
+Suwałki	54.11	22.93	81/2063	Suwalki|Suvalkai|Suvalki|Suwalkie|su wa wu ji|subauki|suvuauki
+Tomaszów Mazowiecki	51.53	20.01	74/1016	Mazovijos Tomasuvas|Thomasovia|Tomashov Mazovecki|Tomashov Mazovjecki|Tomashuv-Mazovec'kij|Tomashuv-Mazovecki|Tomashuv-Mazoveckij|Tomasova Mazovecka|Tomaszow|ma zuo fu she de qu tuo ma shu fu|twmswb mzwbyyzqy|tx ma chuf ma sx weiyt ski
+Przemyśl	49.78	22.77	80/1862	Peremishl'|Peremishl’|Peremyshl'|Peremyshl’|Peremyslis|Premislia|Premysl|Psemisla|Pshemishul|Pshemisl|Pshemys'l'|Pshemysl'
+Stalowa Wola	50.58	22.05	80/1818	Stal'ova Volja|Staliova Volia|Staljova-Volja|Stalova Vola|Stalowo Wola|si ta luo wa wo la
+Zamość	50.72	23.25	75/0664	Zamasc'|Zamosc'|Zamosca|Zamoscia|Zamose|Zamoshc|Zamoshch|Zamost'ye|Zamoste|Zamostja|Zamosts|Zamost’ye
+Kędzierzyn-Koźle	50.35	18.23	79/1603	Heydebreck|Kandrzin|Kandrzin Pogorzelletz|Kandrzin-Kozle|Kedzierzyn|Kendzezhin-Koz'le|Kendzezhin-Kozle|Kendzezina-Kozle|Kendzezynas-Kozle|Kendzhezhin-Kozhle|ken jie ren ke zi lai
+Głogów	51.66	16.08	72/0203	Glogow|Glogau|Glogov|Glogova|Glogovia|Gloguv|Gloguvas|Gloguw|Głogůw|Hlohov|Hlohow|Hłohow
+Wrzeszcz	54.38	18.61	82/2261	Langfuhr
+Leszno	51.84	16.57	86/3063	Leshna|Leshno|Lesnas|Lesno|Lissa|lai shen nuo|lesyuno|lsnw|reshuno
+Żory	50.05	18.70	83/2479	Sohrau|Zhori|Zhory|Zori|Zoros|ch xrux|joli|jorui|ruo lei
+Bełchatów	51.37	19.36	74/1001	Belchatow|Belchatuvas|Belhatova|Belkhatov|Belkhatuv|be-uhatupeu|bei wu ha tu fu|beuhatoufu|blhtwb
+Łomża	53.18	22.06	81/2062	Lomza|Lomsa|Lomzha|lwmzh|uomuja|wo mu zha|womja|wxm cha
+Tarnowskie Góry	50.45	18.86	83/2413	Tarnovs'ki Guri|Tarnovske Gori|Tarnovske Gurai|Tarnovske Guri|Tarnovske-Gury|Tarnovskje Gori|Tarnowitz|Tarnowske Gury|ta er nuo fu si kai gu lei|taleunopeuseukieguli
+Świdnica	50.84	16.49	72/0219	Schweidnitz|Schweidnitz-Schlesian|Schweinitz|Shvidnica|Svidnica|Svidnice|Svidnicja|swwydnyzh|xi wei de ni cha
+Chełm	51.14	23.47	75/0662	Chelm|Chelmas|Helma|Khehlm|Khelm|Kholm|hai wu mu|he-um|heumu|hlm
+Tczew	54.09	18.78	82/2214	Derszewo|Dirschau|Tceva|Tcevas|Tchev
+Piekary Śląskie	50.38	18.93	83/2471	Pekarai|Pekari Shl'onske|Pekari Slonski|Pekari-Shl'ons'ki|Pekary-Shljonske|Pekary-Sljonske|Piekary Wielkie|Pjakary Sljonske|Pjekari Slonskje|Pjekary|piekalisillongseukie|xi long si ke de qu pei ka lei
+Mielec	50.29	21.42	80/1811	Melec|Melec'|Meleca|Melecas|Melets|Mjelec|mei lai ci|mi xe let s|myylz
+Racibórz	50.09	18.22	83/2411	Racebuzos|Rachibozh|Raciboza|Racibozh|Raciburz|Racibuzas|Racibuzh|Rakibozh|Rasibuj|Ratibor|Ratiboria|Ratihor
+Będzin	50.33	19.13	83/2401	Bendzhin|Bendzin|Bendzina|Bendzinas|ben jin|bengjin|bndyn
+Zgierz	51.86	19.41	74/1020	Zgeza|Zgezas|Zgezh|Zgjezh|Znkies|ci gai ri|jeugiesi|sex keiyr ch|zgyyz|zugyeshi
+Biała Podlaska	52.03	23.12	75/0661	Biala Podlaska|Alba|Alba Ducalis|Bila Pidljas'ka|Bjala Podlaska|Bjala Podljaska|Bjala-Padljaska|Bjala-Podljaska|Palenkes Biala|bi ya wa-bo de la si ka|biawapodeullaseuka
+Ełk	53.83	22.36	85/2805	Elk|Ehlk|Elka|Lik|Lukas|Lyck|ai wu ke|euku|xelk
+Świętochłowice	50.30	18.92	83/2476	Swietochlowice|Sbietochlobitse|Schweintochlitz|Schwientochlowitz|Shventokhlovice|Sventochlovices|Sventohlovice|Sventokhlovice|Svintohuvitso|Svjentokhlovice|Svjetohlovice|Swjyntochlowicy
+Pruszków	52.17	20.81	78/1421	Prushkov|Prushkova|Prushkuv|Pruskova|Pruskuvas|pu lu si ke fu|purushukufu
+Ostrołęka	53.09	21.58	78/1461	Ostroleka|Astralehnka|Ostrolenka|ao si te luo wen ka|oseuteulowengka|osutorouenka
+Starachowice	51.04	21.07	84/2611	Starachovices|Starachovitse|Starachowice-Wierzbnik|Starahovice|Starakhovice|si ta la huo wei cai|strhwbyzh
+Zawiercie	50.49	19.42	83/2416	Zaverce|Zaverche|Zavercis|Zavertse|Zaviercis|Zavjerce|zha wei er qie|zwwyyrzh
+Żoliborz	52.27	20.99	78/1465	Zalborz|Zholibozh|Zolimpos|joriborushe|ruo li bo ri qu|wrsh/z'wlybwz'|zholibozhi|zhwlybwzh
+Legionowo	52.40	20.93	78/1408	Jablonna-Legionowo|Jabłonna-Legionowo|Leg'onovo|Legionovas|Legionovo|Legonovo|lai ji ao nuo wo
+Tarnobrzeg	50.57	21.68	80/1864	Nova Tarnovia|Tarnobjeg|Tarnobrzyg|Tarnobzega|Tarnobzegas|Tarnobzhag|Tarnobzheg|Tarnobzhege|ta er nuo bu re ge|taleunobeujekeu|tarnwbzk|tarunobujeku
+Puławy	51.42	21.97	75/0614	Pulawy|Novaja Aleksandrija|Novo-Aleksandrija|Nowo-Aleksandria|Pulavai|Pulavi|Pulavy|Putawy|pu wa wei|puwavui
+Wodzisław Śląski	50.00	18.47	83/2415	Wodzislaw Slaski|Silezijos Vodzislavas|Vodzhislav Shl'onski|Vodzislav-Shl'ons'kij|Vodzislav-Shljonski|Vodzislav-Sljonski|Vodzislava Slonska|Wladzisluw|Wodislaw-Slaski|Wodisław-Śląski|Wodzislaw|Wodzisław
+Skarżysko-Kamienna	51.11	20.87	84/2610	Kamenna-Skarzhisko|Kamienna-Skarzhisko|Skarzhis'ko-Kamenna|Skarzhisko-Kamenna|Skarzhisko-Kamjena|Skarzhysko-Kamenna|Skarzisko-Kamenna|Skarzyskas-Kamena|Skarzysko|si ka ri si ke-ka mian na|sqrzysqw-qmyynh
+Skierniewice	51.95	20.16	74/1063	Skernevice|Skernevices|Skernevitsy|Skernjavicy|Skieniewice|Skiernievice|Skjernevice|seukieleuniebiche|si kai er nie wei cai|sqrnbyz|sukyerunyevuitsue
+Kutno	52.23	19.36	74/1002	Kutnas|ku te na|qwtnw
+Krosno	49.69	21.77	80/1861	Korosno|Krosna|Krosnas|ke luo si nuo|keuloseuno|qrwsnw
+Dębica	50.05	21.41	80/1803	Debitsa|Dembica|Dembicja|Dembits|Dembitsa|Dembitz|Dembiza|deng bi cha|dmbyzh
+Ursus	52.20	20.88	78/1465	Warszawa-Ursus|ursusi|wu er su si qu
+Nysa	50.47	17.33	79/1607	Neisse|Neisse-Neuland|Neisze|Niesse|Nisa|Nysa i Polen|ni si|nux sa
+Starogard Gdański	53.96	18.53	82/2213	Gdansko Starogardas|Starogard|Starogard-Gdan'ski|Starogard-Gdan'skij|Starogard-Gdans'kij|Starogarda|Starogarda Gdanska|astarwgard gdansky|ge dan si ke jiu cheng
+Wejherowo	54.61	18.24	82/2215	Neustadt|Veiherovas|Vejgerovo|Vejherovo|Vejkherovo|Veykherovo|Weiherowo|Wejrowo|vueiherovuo|wei yi hai luo wo
+Ciechanów	52.88	20.62	78/1402	Cechanuvas|Cehanova|Cekhanuv|Chekhanov|Tsekhanov|Zichenau|chiehanupeu|qie ha nu fu|tsykhanww
+Rumia	54.57	18.39	82/2215	Remio|Rumija|Rumja|lu mi ya
+Radomsko	51.07	19.44	74/1012	Novoradomsk|Nowo Radomsko|Radoms'ko|Radomskas|Radumsko|la duo mu si ke|ladomseuko|radomusuko
+Zduńska Wola	51.60	18.94	74/1019	Zdun'skaja-Volja|Zduns'ka Volja|Zdunska Vola|Zdunska Volia|Zdunska Volja|zdwnsqh wwlh|zi dui si ka wo la
+Sieradz	51.60	18.73	74/1014	Seradz|Seradza|Seradzas|Sheradz|Sieratz|Sjeradz|shyradz|xie la zi
+Kołobrzeg	54.18	15.58	87/3208	Kolobrzeg|Kalabzhehg|Kolbarg|Kolberg|Kolbrzeg|Kolobreh|Kolobrzyg|Kolobzeg|Kolobzega|Kolobzegas|Kolobzheg|Kołobrzyg
+Rejon placu Świętego Macieja	51.12	17.04	72/0264
+Otwock	52.11	21.26	78/1417	Otvoc'k|Otvock|Otvocka|Otvockas|Otvotsk|ao te wo ci ke
+Bieńczyce	50.09	20.03	77/1261
+Żyrardów	52.05	20.45	78/1438	Zhirardov|Zhirarduv|Zirardova|Zyrarduvas|ri la er du fu
+Świnoujście	53.91	14.25	87/3263	Sbinooustsie|Shvinoujshche|Svinaujs'ce|Svinouiscis|Svinoujs'ce|Svinoujsce|Svinoujshce|Svinousti|Svinouyscie|Swienemuenn|Swienemünn|Swina
+Bolesławiec	51.26	15.57	72/0201	Boleslawiec|Boleslavec|Boleslavjec|Boleslawice|Bunzlau|buntsurau
+Nowa Sól	51.80	15.72	76/0804	Neusalz|New Salz|Nova Sol|Nova Sola|Nova Sul'|Nova Sule|Nova-Sul'|xin su er
+Świdnik	51.22	22.70	75/0617	Swidnik Duzy
+Chrzanów	50.14	19.40	77/1203	Chrzanov|Chrzanovia|Chsanuvas|Hsanova|Keshanov|Khshanov|Khshanuv|Krenau|Kreshanov|Kshonev|Xsanov|fushanufu
+Knurów	50.22	18.65	83/2405	Knurov|Knurova|Knuruv|Knuruvas|Knuruw|ke nu lu fu|kunurufu
+Sanok	49.56	22.21	80/1817	Saanig|Sanocum|Sanoka|Sanokas|Sjanik|Sunok|sa nuo ke|sanokeu|sanoku
+Mikołów	50.17	18.90	83/2408	Mikolow|Miklos|Mikolov|Mikolova|Mikoluv|Mikoluvas|Mikoluw|Mikołůw|Mikulas|Nicolaas|Nicolai|Nikolai
+Chojnice	53.70	17.56	82/2202	Choinices|Chonice|Conitz|Hojnice|Khojnice|Khoynitsy|Konitz|hoinitsue|huo yi ni cai
+Żary	51.64	15.14	76/0811	Sorau|Sorau in Nieder Lausitz|Soraw|Zara|Zarai|Zari|Zarow|Zhara|Zhari|Zhary|Zoraw|zha lei
+Szczecinek	53.71	16.70	87/3215	Neustettin|Neustettiu|Scecineka|Scecinekas|Shchacinak|Shchechinek|Shchecinek|Shhecinek|Szczecenko|shen qie qi nei ke
+Sochaczew	52.23	20.24	78/1428	Sochacevas|Sohaceva|Sokhachev|sohachefu|sohachepeu|suo ha qi fu|swkzb
+Brzeg	50.86	17.47	79/1601	Brieg|Bzega|Bzegas|Bzheg|Bzhehg|brzg|bu re ge|bujeku
+Jasło	49.75	21.47	80/1805	Jaslo|Jasla|Jaslas|Jasto|Yaslo|ya si wo|ysww
+Olkusz	50.28	19.57	77/1212	Ilkenau|Ol'kush|Olkusa|Olkusas|Olkush|ao er ku shen
+Kwidzyn	53.72	18.93	82/2207	Kvidzin|Kvidzina|Kvidzyn|Kvidzynas|Kwidzeno|Marienwerder|k fid sun|ke wei ceng
+Mińsk Mazowiecki	52.18	21.57	78/1412	Mazovijos Minskas|Min'sk Mazavecki|Min'sk-Mazovecki|Min'sk-Mazoveckij|Mins'k-Mazovec'kij|Minsk|Minsk Mazovecki|Minsk Mazovjecki|Minsk-Mazovetskiy|Minska Mazovecka|Novo-Minsk|ma zuo fu she de qu ming si ke
+Oleśnica	51.21	17.39	72/0214	Oels|Oles'nicja|Oleshnica|Olesnice|Ols|ao lai xi ni cha
+Malbork	54.04	19.03	82/2209	Mal'bork|Malborka|Malborkas|Marienburg
+Wołomin	52.34	21.24	78/1434	Wolomin|Valomin|Volomin|Volomina|Volominas|bowomin|wo wo ming|wwlwmyn
+Piaseczno	52.08	21.02	78/1418	Piasecnas|Pjasechno|Pjasecno|byasytshnw|pi ya sai qi nuo
+Włochy	52.18	20.95	78/1465	Wlochy
+Kraśnik	50.92	22.23	75/0607	Krashnik|Krasnika|Krasnikas|ke la xi ni ke|qrsnyq
+Cieszyn	49.75	18.63	83/2403	Ceshin|Ceshyn|Cesina|Cesynas|Ceszyn|Cheshin|Teschen|Tesin|Tesino|Tessinum|chiesin|qie shen
+Jarosław	50.02	22.68	80/1804	Jaroslaw|Jaroslau|Jaroslav|Jaroslava|Jaroslavas|Yaroslav|jarwswaw|ya luo si wa fu|yrwslb
+Lębork	54.54	17.75	82/2208	Laborg|Lauenburg|Lauenburg in Pommern|Lembork|Lemborka|Lemborkas|lun bao|renboruku
+Sopot	54.44	18.56	82/2264	Sopat|Sopota|Sopotas|Sopoty|Zoppot|sopoteu|sopoto|suo bo te|swbwt|swpwt
+Czechowice-Dziedzice	49.91	19.00	83/2402	Cechovices-Dzedzices|Cehovice-Dzedzice|Chekhovice-Dzedzice|Chekhovice-Dzhedzhice|Czchowice|Czechowice|Czechowice-Dzydzice|Dziedzice|Dzieozice|Zabracze|qie huo wei cai-jie ji cai
+Police	53.55	14.57	87/3211	Poleca|Police i Polen|Policija|Politz|bo li cai|polliche
+Czeladź	50.32	19.08	83/2401	Czeladz Piaski
+Oświęcim	50.03	19.21	77/1213	Auschwitz|Osvecimia|Osvencim|Osvencima|Osvencimas|Osviencim|Osvietsim|ao si wei xin|oshifienchimu|osibiengchim|osphincima
+Dzierżoniów	50.73	16.65	72/0202	Dzerzhonjuv|Dzerzoniuvas|Dzerzonova|Dzherzhon'ov|Reichenbach|Reichenbach im Eulengebirge|Reichenbach in Schlesien|Rychbach|dzrzwnywb|jie er ruo niu fu
+Nowy Targ	49.48	20.03	77/1211	Naujasis Targas|Novi Targ|Novi Targa|Novij Targ|Novy Targ|Novy-Targ|Novyy Targ|xin ta er ge
+Ostróda	53.70	19.96	85/2815	Osterode|Ostruda|ao si te lu da|astrwda|osutoruda
+Myszków	50.58	19.32	83/2409	Mishkov|Mishkuv|Miskova|Myshkov|Myshkuv|Myskuvas|Myszkow Nowy|Myszkuw|mei shen ku fu|muishukufu
+Zgorzelec	51.15	15.01	72/0225	Gorlitz|Zgorzelice|Zgozeleca|Zgozelecas|Zgozhelec|Zgozhelec'|ghwrlts|jeugojellecheu|zgwzlz|zi ge re lai ci|zugojeretsu
+Oława	50.95	17.29	72/0215	Olawa|Ohiau|Ohlau|Olava|ao wa wa
+Iława	53.60	19.57	85/2807	Ilawa|Deutsch Eylau|Ilava|Ylava|iwavua|yi wa wa
+Żywiec	49.69	19.19	83/2417	Saybusch|Zhivec|Zhivec'|Zhivjec|Ziveca|Zwyiec|Zyvecas|jibiecheu|jivuietsu|ri wei ci
+Karłowice-Różanka	51.14	17.04	72/0264	Karlowice-Rozanka
+Pilczyce-Kozanów-Popowice Północne	51.13	16.98	72/0264	Pilczyce-Kozanow-Popowice Polnocne|Pilczyce-Kozanow-Popowice Pn.
+Ołbin	51.12	17.05	72/0264	Olbin
+Chełm	54.34	18.62	82/2261	Chelm
+Łuków	51.93	22.38	75/0611	Lukow|Lukiv|Lukov|Lukova|Lukuv|Lukuvas|lwqwb|ukufu|wu ku fu
+Śrem	52.09	17.02	86/3026	Comuna de Srem|Gmina S'rem|Gmina Srem|S'rem|Schrimm|Srim
+Kabaty	52.13	21.08	78/1465
+Giżycko	54.04	21.76	85/2806	Gizhic'ko|Gizhicko|Gizicko|Lec|Lecius|Lettsen|Loetzen|Loezen|Luczany|Lutsany|Lötzen|Lözen
+Ujeścisko-Łostowice	54.32	18.60	82/2261	Ujescisko-Lostowice
+Łowicz	52.11	19.95	74/1005	Lowicz|Lovica|Lovich|Lovicius|Lovitium|Lowitsch|lwbyz|uovuichi|wo wei qi|wobichi
+Augustów	53.84	22.98	81/2001	Augustavas|Augustov|Avgustov|Avgustova
+Psie Pole Zawidawie	51.15	17.11	72/0264	Psie Pole-Zawidawie
+Turek	52.02	18.50	86/3027
+Mława	53.11	20.38	78/1413	Mlawa|Mielau|Mlava|mu wa wa
+Bielawa	50.69	16.62	72/0202	Belava|Beliava|Beljava|Bjelava|Bjelawa|Langenbielau|bie la wa|byylbh
+Krotoszyn	51.70	17.44	86/3012	Kratoshyn|Krotoschin|Krotoshin|Krotosina|Krotosynas|ke luo tuo shen
+Bochnia	49.97	20.43	77/1201	Bochna|Bohna|Bokhnja|Bokhnya|bo he ni ya|bofunya|bwknyh
+Swarzędz	52.41	17.09	86/3021	Grzymolowo|Schwarsentz|Svazendza|Svazendzas|Svazhehndz|Svazhendz|si wa ren ci
+Grzegórzki	50.06	19.97	77/1261	Grzegorze
+Czerwionka-Leszczyny	50.15	18.68	83/2412	Cervionka-Lescynos|Cervjonka-Lescini|Cherv'onka-Leshchini|Chervjonka-Leshchini|Chervjonka-Leshhini|Chervjonka-Leshhiny|Czerwionka|Czyrwjunka-Leszczyny|Leszczyny
+Września	52.33	17.57	86/3030	Uzhehsnja|Vzesn|Vzesna|Vzesnia|Vzhes'nja|Vzhes'nya|Vzheshnja|Vzhesna|Vzhesnja|Vzhes’nya|Wreschen|fu re xi ni ya
+Gorlice	49.66	21.16	77/1205	Gorlices|Gorlici|ge er li cai|gwrlyzh
+Gierłoż	54.08	21.50	85/2808	Gierloz|Gorlitz
+Nowy Dwór Mazowiecki	52.43	20.72	78/1414	Mazovijos Novy Dvuras|Novi Dvor Mazovjecki|Novi Dvora Mazovecka|Novi Dvur Mazovecki|Novij-Dvir-Mazovec'kij|Novy Dvor|Novy-Dvur-Mazovecki|Novy-Dvur-Mazoveckij|Nowy Dwor|ma zuo fu she de qu xin zhuang yuan|nwbydbwr mzwbyyzqy
+Kętrzyn	54.08	21.38	85/2808	Kentshin|Kentsina|Kentsynas|Ketzyn|Rastembork|Rastenburg|ken qin|kengteusin|kentoshin|kntshyn|kyntshn
+Brodnica	53.26	19.40	73/0402	Brodnicja|bu luo de ni cha
+Zakopane	49.30	19.95	77/1217	Zakapaneh|jakopane|zha ke pa nei|zkwbn|zkwpana
+Piecki-Migowo	54.36	18.58	82/2261
+Rejon placu Grunwaldzkiego	51.12	17.06	72/0264
+Biłgoraj	50.54	22.72	75/0602	Bilgoraj|Bilgora|Bilgoraia|Bilgoraja|Bilgorajus|Bilgoray|Biłgora|bi wu ge la yi|bylgwryy
+Grodzisk Mazowiecki	52.10	20.63	78/1405	Grodzhisk Mazovecki|Grodzis'k-Mazovec'kij|Grodzisk|Grodzisk-Mazovecki|Grodzisk-Mazoveckij|Grodzisk-Mazovetskiy|Grodziska Mazovecka|Mazovijos Grodziskas|grwdzysq mzwbyyzqy|ma zuo fu she de qu ge luo ji si ke
+Wyszków	52.59	21.46	78/1435	Vishkov|Vishkuv|Viskova|Viskuv|Viskuvas|Vyshkov|Vyshkuv|wei shen ku fu|wysqwb
+Bielsk Podlaski	52.77	23.19	81/2003	Bel'sk-Padljashski|Bel'sk-Podljaski|Belsk Podljaski|Belska Podlaska|Bielsk|Bielskas|Bil's'k-Pidljas'kij|Bjelsk Podlaski|Podlaski|bo de la xie de qu bie er si ke
+Luboń	52.35	16.89	86/3021	Liubonis|Ljubon|Ljubon'|Lubona|lu bang
+Szczytno	53.56	20.99	85/2817	Ortel'sberg|Ortelsburg|Ortel’sberg|Scitno|Scytnas|Shchitno|Shhitno|Szczyton|shen qi te nuo
+Kluczbork	50.97	18.22	79/1604	Klauczbork|Kliucborkas|Kljuchbork|Klucborka|Kluchbork|Kluczborek|Kluozborek|Kreuzburg|ke lu qi bao|kludch bxrk
+Wałcz	53.28	16.47	87/3217	Walcz|Deutsch Krone|Valca|Valcas|Valch|Wolcz|Wôłcz|wa wu qi
+Świecie	53.41	18.45	73/0414	Comuna de Swiecie|Gmina Svece|Gmina Swiecie|Schwetz|Svece
+Żagań	51.62	15.31	76/0810	Jagan'|Jaqan|Sagan|Saganum|Zagana|Zaganis|Zahan|Zankan|Zegan|Zhagan|Zhagan'|jagan
+Kłodzko	50.43	16.66	72/0208	Klodzko|Glatz|Kladsko|Kladzko|Klodsko|Klodz'ko|Klodzkas|Kładzko|ke wo zi ke|qlwdzqw
+Wągrowiec	52.81	17.20	86/3028	Eichenbruck|Vongrovec|Vongrovec'|Vongroveca|Vongrovecas|Vongrovjec|Wongrowiec|Wongrowitz|weng ge luo wei ci
+Jarocin	51.97	17.50	86/3006	Giarotsin|Jarochin|Jarocina|Jarocinas|Jarotsin|jrwkn|ya luo qin|yarochin|zharwsyn
+Pszczyna	49.98	18.95	83/2410	Pless|Pscina|Pscyna|Pshchina|Pshhina|Pszczyn|pu shen qi na
+Sandomierz	50.68	21.75	84/2609	Sandomer|Sandomeza|Sandomezh|Sandomieras|Sandomir|Sandomiria|Sandomjezh|Sandumjyrz|sandomiesi|sandomiri|sang duo mei ri|sndwmyyz
+Nowa Ruda	50.58	16.50	72/0208	Naujoji Ruda|Neurode|Nova Ruda|Nova-Ruda|Nowo Ruda|Nowy Ruda|nobaluda|nwbh rwdh|xin lu da
+Gądów-Popowice Południowe	51.13	16.97	72/0264	Gadow-Popowice Poludniowe|Gadow-Popowice Pd.
+Białogard	54.01	15.99	87/3201	Bialogard|Belgard|Bialogardas|Bialogrod|Białogrod|Bilogard|Biologarda|Biôłogarda|Bjalogard|Bjalogarda|bi ya wo jia de
+Przymorze Wielkie	54.41	18.60	82/2261
+Osiedle Powstańców Śląskich	51.09	17.02	72/0264	Powstancow Slaskich
+Kościan	52.09	16.65	86/3011	Kos'cjan|Kos'tsyan|Koscan|Koscianas|Koscjan|Koscjana|Koshcan|Koshchjan|Kosten|Kos’tsyan|ke xi qiang
+Jawor	51.05	16.19	72/0205	Jauer|Javor|Javora|Javoras|ya wo er
+Lubliniec	50.67	18.68	83/2407	Liublinecas|Ljublinec|Ljublinec'|Lublinec|Lublineca|Lublinek|Lublinitz|Lublynec|lu bu li nie ci|ruburinyetsu
+Skawina	49.98	19.83	77/1206	Skavina|si ka wei na
+Pruszcz Gdański	54.26	18.64	82/2204	Gdansko Pruscas|Praust|Prusca Gdanska|Prushch Gdanski|Prushh-Gdan'skij|Prushh-Gdans'kij|Pruszcz|ge dan si ke pu lu shen qi
+Koło	52.20	18.64	86/3009	Kolo|Kola|Kolas|Warthbrucken|ke wo|kouo
+Bartoszyce	54.25	20.81	85/2801	Barstynas|Bartenstein|Bartoshice|Bartosice|ba er tuo xi cai
+Ząbki	52.29	21.11	78/1434	Zombkai|Zombki|Zompki|zong bu ji|zwbky
+Środmieście	54.35	18.66	82/2261
+Prudnik	50.32	17.57	79/1610	Neustadt|Neustadt in Oberschlesien|Prudnika|Prudnikas|prud yik|pu lu de ni ke
+Kościerzyna	54.12	17.98	82/2206	Kos'cezhina|Koscerzna|Koscezina|Koscezyna|Koshcezhina|Koshchezhina|ke xi qie ri na
+Piastów	52.18	20.84	78/1421	Piastuvas|Pjastov|Pjastova|Pjastuv|pi ya si tu fu
+Świebodzice	50.86	16.32	72/0219	Freiburg|Freiburg in Schlesien|Frybork|Shvebodzhice|Svebodzice|Svebodzices|swwyybwdzyzh|xi wei bo ji cai
+Marki	52.32	21.10	78/1434	Markos|ma er ji|maleuki
+Nadodrze	51.13	17.03	72/0264
+Zambrów	52.99	22.24	81/2014	Zambrov|Zambrova|Zambruv|Zambruvas|zan bu lu fu|zmbrwb
+Lubartów	51.46	22.61	75/0608	Lewartow|Liubartuvas|Ljubartiv|Ljubartov|Ljubartuv|Lubartov|Lubartova|Lyubartov|lu ba er tu fu|lwbrtwb
+Grajewo	53.65	22.46	81/2004	Graeva|Graevo|Grajevas|Grajevo|ge la ye wo|gryybw
+Drzetowo-Grabowo	53.45	14.58	87/3262
+Ostrów Mazowiecka	52.80	21.90	78/1416	Mazovijos Ostruva|Ostrov Mazovecka|Ostrov Mazovjecka|Ostrov-Mazovetskiy|Ostrova Mazovecka|Ostrow|Ostrow Mazowiecki|Ostruv-Mazovec'ka|Ostruv-Mazovecka|ma zuo fu she de qu ao si te lu fu
+Opoczno	51.38	20.28	74/1007	Opochno|Opocnas|Opocno|ao bo qi nuo
+Goleniów	53.56	14.83	87/3204	Galeneu|Golen'ov|Goleniuvas|Golenjuv|Golenov|Golenova|Gollnow|Golonog|Gòłonóg|ge lai niu fu|gorenyufu
+Lubań	51.12	15.29	72/0210	Lauba Lusatorum|Lauban|Liubanis|Ljuban|Ljuban'|Lubana|lu ban|lwbn
+Płońsk	52.62	20.38	78/1420	Plonsk|Plon'sk|Plons'k|Plonska|Plonskas|Plunsk|Płůńsk|plwnsq|pu weng si ke|pwnsk
+Hajnówka	52.74	23.58	81/2005	Gajnauka|Gajnivka|Hainuvka|Hajnuvka|Khajnovka|Khajnuvka|ha yi nu fu ka
+Łaziska Górne	50.15	18.84	83/2408	Laziska Gorne|Aukstutiniai Laziskai|Gurne Laziska|Gůrne Łaźiska|Lagissa|Lazhiska Gorne|Lazis'ka-Gurne|Laziska Gurne|Laziska-Gurne|Laziskagorna|Oberlasisk|Oberlazisk
+Mrągowo	53.86	21.31	85/2810	Mragovo|Mrongovas|Mrongovo|Sensburg|Zadzbork|mu long ge wo|murongovuo
+Andrychów	49.85	19.34	77/1218	Andrichovia|Andrihova|Andrikhov|Andrikhuv|Andrychuvas|Andrychuw|Andrykhuv
+Rembertów	52.26	21.16	78/1465	Nowy Rembertow|Rembertuv|Rembetov|Rempertouf|lun bei tuo fu qu|renberutoufu|rmbrtwb
+Rydułtowy	50.06	18.42	83/2415	Rydultowy|Ridultovi|Rydultovai|Rydultovy|lei du wu tuo wei
+Gajowice	51.10	17.00	72/0264
+Środa Wielkopolska	52.23	17.28	86/3025	Didziosios Lenkijos Sroda|S'roda-Vel'kapol'ska|S'roda-Vel'kopol'ska|S'roda-Velikopol's'ka|Schroda|Shroda Velkopolska|Sroda|Sroda Velkopolska|Sroda Vjelkopolska|da bo lan de qu xi luo da
+Świebodzin	52.25	15.53	76/0808	Comuna de Swiebodzin|Gmina Svebodzin|Gmina Swiebodzin|Schweibus|Schwiebus|Svebodzin|Swibossin|Swiboßin
+Kamienna Góra	50.78	16.03	72/0207	Kamena Gura|Kamenna Gora|Kamenna Gura|Kamenna-Gura|Kamjena Gora|Landeshut|ka mian na gu la
+Łęczna	51.30	22.88	75/0610	Leczna|Lenchna|Lencna|lnznh|wen qi na|wengchina
+Wrzeszcz Dolny	54.38	18.61	82/2261
+Wieluń	51.22	18.57	74/1017	Veliunis|Veljun|Veljun'|Veluna|Velyun'|Vieloun|Vielun|Vjelun|Weilun|biellun|vuieruni|wei long
+Polkowice	51.50	16.07	72/0216	Bolkowice|Heerwegen|Pol'kovice|Polkovice|Polkovices|Polkowicy|Polkwitz|Polkwitz Kreis Glogau|bo er ke wei cai|pwlqwbyzh
+Rawicz	51.61	16.86	86/3022	Ravica|Ravich|Ravicius|Rawitsch|la wei qi
+Gryfino	53.25	14.49	87/3206	Greifenhagen|Grifino|Gripenhagen|Gripiewo|Gryfina|Gryfinas|ge lei fei nuo
+Krzyki-Partynice	51.06	17.00	72/0264
+Działdowo	53.24	20.17	85/2803	Dzialdowo|Dzhjaldovo|Dzialdovas|Dzjaldovo|Soldau|cea dx wx|gu wu duo wo
+Wrzeszcz Górny	54.38	18.60	82/2261
+Gostyń	51.88	17.01	86/3004	Gostin|Gostin'|Gostina|Gostingen|Gostyn'|Gostynis|ge si teng
+Końskie	51.19	20.41	84/2605	Comuna de Konskie|Gmina Kons'ke|Gmina Konskie|Kon'ske|Konsk
+Rejon ulicy Traugutta	51.10	17.05	72/0264
+Ozorków	51.96	19.29	74/1020	Ozorkov|Ozorkova|Ozorkuv|Ozorkuvas|ao zuo er ku fu
+Chełmno	53.35	18.43	73/0404	Chelmno|Chelmno nad Wisla|Chełmno nad Wisłą|Cholmno|Chôłmno|Ekstermejo Chelmno|Ekstermejo Chełmno|Helmno|Khehlmna|Khelmno|Kulm|Kulmas
+Przedmieście Oławskie	51.10	17.05	72/0264	Przedmiescie Olawskie
+Aleksandrów Łódzki	51.82	19.30	74/1020	Aleksandrow Lodzki|Aleksandrov Lodzki|Aleksandrova Ludzka|Aleksandrow|Aleksandruv-Lodz'kij|Aleksandruv-Lodzinskij|Lodzes Aleksandruvas|alksandra lwdzky|luo zi de qu ya li shan de lu fu
+Tomaszów Lubelski	50.45	23.42	75/0618	Liublino Tomasuvas|Tomashev|Tomashiv|Tomashov Ljubelski|Tomashov Lubelski|Tomashuv|Tomashuv-Ljubel'ski|Tomashuv-Ljubel'skij|Tomasova Lubelska|Tomaszow|Tomoshuv Lyubel'ski|lu bu lin de qu tuo ma shu fu
+Strzelce Opolskie	50.51	18.30	79/1611	Gross Strehlitz|Gross Strohlitz|Groß Strehlitz|Opoles Stselces|Strehlitz|Strzelce|Stselce Opolske|Stshel'ce-Opol's'ki|Stshel'ce-Opol'ske|Stshelce Opolske|Stshelce Opolskje|Uopolske Strzelce
+Wesoła	52.25	21.22	78/1465	Wesola
+Pionki	51.48	21.45	78/1425	P'onki|Pionkos|Pjonki|pi weng ji
+Biskupin-Sępolno-Dąbie-Bartoszowice	51.11	17.09	72/0264
+Orunia Górna-Gdańsk Południe	54.32	18.62	82/2261	Orunia Gorna-Gdansk Poludnie|Higher Orunia and Gdansk South
+Chodzież	53.00	16.92	86/3001	Hodzeza|Khodzezh|Khodzhezh|Kolmar|hojeshu|huo jie ri
+Bieruń	50.09	19.09	83/2414	Berun|Berun'|Beruna|Bierun Stary|Bjerun|bie lun|byeruni
+Nakło nad Notecią	53.14	17.60	73/0410	Naklo nad Notecia|Nakel|Nakell|Nakle|Naklo|Naklo nad Notech'on|Naklo nad Notecom|Naklo pie Notecas|Naklo-nad-Notecem|Naklo-nad-Notecjon|Nakło|nuo tai qi he pan na ke wo
+Krasnystaw	50.98	23.17	75/0606	Krasnistav|Krasnistava|Krasnostav|Krasnystau|Krasnystav|Krasnystavas|ke la si nei si ta fu|qrsnystb
+Kęty	49.88	19.22	77/1213	Kentai|Kenti|Kenty|ken di
+Wadowice	49.88	19.49	77/1218	Bantobitse|Vadavicy|Vadovice|badobiche|vuadovuitsue|wa duo wei cai|wdwbyzh
+Pisz	53.63	21.81	85/2816	Janowa Gora|Jansbork|Johannisburg|Pisa|Pisas|Pish|pi shen
+Gaj	51.08	17.04	72/0264
+Sokółka	53.41	23.50	81/2011	Sokolka|Sakulka|Sokola|Sokulka|suo ku wu ka|swqwlqh
+Osiedle Kosmonautów	51.13	16.96	72/0264
+Pułtusk	52.70	21.08	78/1424	Pultusk|Pultus'k|Pultuska|pu wu tu si ke|pwltwsq
+Pyskowice	50.40	18.63	83/2405	Peiskretscham|Pieskretscham|Piskovice|Pyskovice|Pyskowicy|pei si ke wei cai
+Gostynin	52.43	19.46	78/1404	Gostinin|Gostinina|Gostyn|ge si di ning|gwstynyn
+Sierpc	52.86	19.67	78/1427	Serpc|Serpc'|Serpca|Serpts|Sherpc|Sjerpc|srpz|xie er pu ci
+Trzebinia	50.16	19.47	77/1203	Tsebina|Tshebina|Tshebinja|chbynya|qie bi ni ya|toshebinya|trzbynya|tsbynyh
+Huby	51.09	17.04	72/0264
+Wieliczka	49.99	20.06	77/1219	Velichka|Velicka|Vjelichka|biellichika|fyalytshka|vuierichika|wei li qi ka|wyylyzqh
+Międzyrzecz	52.44	15.58	76/0803	Mendzizeca|Mendzizhech|Mendzyrehch|Mendzyzecas|Mendzyzhech|Mesdirtz|Meseritz|Mjendzizhech|mian ji re qi
+Hrubieszów	50.81	23.89	75/0604	Grubeshau|Grubeshev|Grubeshiv|Grubeshov|Grubeshuv|Hrubesova|Khrubeshov|Khrubeshuv|Khrubjeshov|he lu bie shu fu|hrwbyyswb
+Szamotuły	52.61	16.58	86/3024	Szamotuly|Samotuli|Samter|Shamatuly|Shamotuli|Shamotuly|sha mo tu wei|shamotouui
+Łask	51.59	19.13	74/1003	Lask|Las'k|Laska|wa si ke
+Szczepin	51.12	17.01	72/0264
+Orzesze	50.16	18.78	83/2408	Ozese|Ozheshe|Uorzesze
+Sulejówek	52.25	21.27	78/1412	Sulejovek|Sulejuvek|Sulejuveka
+Złotów	53.36	17.04	86/3031	Zlotow|Flatow|Vulatovum|Zlotau|Zlotov|Zlotova|Zlotovia|Zlotowo|Zlotuv|Złotowò|zi wo tu fu
+Braniewo	54.38	19.82	85/2802	Braneva|Branevas|Branevo|Braunsberg  Ostpreussen|Braunsberg  Ostpreußen|Braunsberg/Ermland|Brunsbarg|Brunsberga|bu la nie wo
+Konstantynów Łódzki	51.75	19.33	74/1008	Konstantynow Lodzki|Konstantinov Lodski|Konstantinov Lodzki|Konstantinova Ludzka|Konstantinuv-Lodz'kij|Konstantynow|Konstantynuv-Lodzinskij|Lodzes Konstantynuvas|luo zi sheng kang si tan ding nu fu|qwnstntynwb lwdzqy
+Krapkowice	50.48	17.97	79/1605	Chrapkowice|Krapkovice|Krapkovices|Krappitz|ke la pu ke wei cai
+Łańcut	50.07	22.23	80/1810	Lancut|Lan'cut|Lancuta|Landshut|lnzwt|wan chu te
+Sokołów Podlaski	52.41	22.25	78/1429	Sokolow Podlaski|Palenkes Sokoluvas|Sakolau Padljaski|Sokolov Podlaski|Sokolov Podljaski|Sokolova Podlaska|Sokolow|Sokoluv-Pidljas'kij|Sokoluv-Podljaski|Sokoluv-Podljaskij|Sokołów|bo de la xie de qu suo ke wu fu
+Reda	54.61	18.35	82/2215	lei da
+Sulechów	52.08	15.63	76/0809	Cylichow|Sulechuvas|Sulehova|Sulekhau|Sulekhov|Sulekhuv|Zulichowo|Zullichau|su lai hu fu|surefufu
+Oborniki	52.65	16.81	86/3016	Obornik|ao bo er ni ji
+Józefów	52.14	21.24	78/1417	Jozefov|Juzefova|Juzefuv|yue se fu wu|ywzpwb
+Libiąż	50.10	19.32	77/1203	Lib'onzh|Libjonza|Libjonzh|li bi weng ri
+Kostrzyn nad Odrą	52.59	14.65	76/0801	Cuestrin|Cüstrin|Kistrzyn|Koscerzeno|Kostrin|Kostrzyn ce Odro|Kostshin na Odri|Kostshin nad Odrom|Kostshin-nad-Odroju|Kostshin-nad-Odron|Kostsina pie Odras|Kostsynas prie Odros
+Dęblin	51.56	21.85	75/0616	Demblin|Demblina|deng bu lin|dmblyn
+Rawa Mazowiecka	51.76	20.25	74/1013	Rava Mazovecka|Rava Mazovjecka|Rava-Mazovec'ka|Rava-Mazoveckaja|Rawa|ma zuo fu she de qu la wa|rwwh mzwbyyzqh
+Myślenice	49.83	19.94	77/1209	Mishlenice|Mislenice|mei xi lai ni cai
+Kobyłka	52.34	21.20	78/1434	Kobylka|Kobilka|ke bei wu ka
+Pleszew	51.90	17.79	86/3020	Pleschen|Pleseva|Pleshau|Pleshev|Plessew|Pleßew|pu lai xie fu
+Słubice	52.35	14.56	76/0805	Slubice|Damm-Vorstadt|Slubices|Zliwice|Zliwitz|seuubiche|si wu bi cai|slubitse|slwbyzh
+Zielonka	52.30	21.16	78/1434	Zel'onka|Zelenka|Zeljonka|Zelonka|Zhel'onka|Zjelonka|jie long ka
+Radlin	50.05	18.48	83/2415
+Radzionków	50.40	18.90	83/2413	Radz'onkuv|Radzh'onkov|Radzionkuvas|Radzjonkova|Radzjonkuv|Radzunkuw|la ji weng ke fu
+Międzyrzec Podlaski	51.99	22.78	75/0601	Mendzijets-Podlyaski|Mendzizeca Podlaska|Mendzizhec Podljaski|Mendzyrehch Padljaski|Mendzyzhec-Podljaski|Mendzıjets-Podlyaski|Mesericum|Mezhirech'ye|Mezhirech’ye|Mezhirichchja|Miedzyrzec|Mientzirzets Pontlaski
+Busko-Zdrój	50.47	20.72	84/2601	Bus'ko-Zdruj|Busk|Busko|Busko Zdroj|Busko-Zdruj|Buskozdroja|bu si ke zi de lu yi|bwsqw-zdrwy
+Kozienice	51.58	21.55	78/1407	Koschnitz|Kozenicai|Kozenice|Kozenitse|Kozhenice|Kozjenice|ke jie ni cai|qwzynyzh
+Trzcianka	53.04	16.46	86/3002	Kreisstadt Schonlanke|Schonlanke|Trzconka|Tscjanka|Tshcanka|Tshchanka|Tshchjanka|Tshcjanka|ashchyanka|chchanka|qi qiang ka
+Brzesko	49.97	20.61	77/1202	Briegel|Brigel|Bzhesko
+Jędrzejów	50.64	20.30	84/2602	Comuna de Jedrzejow|Endzhejuv|Gmina Endzhejuv|Gmina Jedrzejow|Yendzheyev
+Boguszów-Gorce	50.76	16.20	72/0221	Bogushov-Gorce|Bogushuv-Gorce|Bogusova-Gorce|Boguszow|Gottesberg|bo gu shu fu-ge er cai|bogushufu=gorutsue
+Bytów	54.17	17.49	82/2201	Betowo|Bitiv|Bitov|Bitova|Butow|Bytowe|Bytuv|bei tu fu
+Gryfice	53.92	15.20	87/3205	Greifenberg|Greifenberg in Pommern|Grifice|Gripiewo Gora|Gryficy|ge lei fei cai
+Przasnysz	53.02	20.88	78/1422	Psasnisa|Psasnysas|Pshasnish|Pshasnysh|brzasnysz|pu zha si nei shen
+Nowogard	53.67	15.12	87/3204	Naugard|Navogard|Novogard|Novogarda|nuo wo jia de
+Gubin	51.95	14.73	76/0802	Guben|Gubina|Gubinas|gu bin
+Rypin	53.07	19.41	73/0412	Ripin|Ripina|lei ping|rypyn
+Konstancin-Jeziorna	52.09	21.12	78/1418	Konstanchin-Jezh'orna|Konstancin-Ez'orna|Konstancin-Ezerna|Konstancin-Ezjorna|Konstancin-Jezjorna|Konstancina-Jezjorna|Kunstancin-Jezorno|Skolimow-Konstancin|kang si tan qin-ye jiao er na
+Lidzbark Warmiński	54.13	20.58	85/2809	Heilsberg|Heilsburg|Kheyl'sberg|Licbark|Lidzbark Varminski|Lidzbark-Varmin'ski|Lidzbark-Varmin'skij|Lidzbark-Varmins'kij|Lidzbarka Varminska|Varmes Lidzbarkas|wa er mi ya de qu li zi ba ke
+Bogatynia	50.91	14.96	72/0225	Bogatina|Bogatinja|Bogatynja|Reichenau|bo jia di ni ya
+Łapy	52.99	22.88	81/2002	Lapy|Lapi|Lapiai|Zieciuki|wa pei|wapi
+Namysłów	51.08	17.72	79/1606	Namyslow|Namislov|Namislova|Namisluv|Namslau|Namysluv|Namysluvas|na mei si wu fu
+Lędziny	50.14	19.13	83/2414	Lendzhini|Lendzini|Lendziny|Lyndziny|lun ji nei|renjini
+Ustka	54.58	16.86	82/2212	Stolpmuende|Stolpmünde|Usko|useuteuka|usutoka|wu si te ka
+Staszów	50.56	21.17	84/2612	Stashev|Stashov|Stashuv|Stasova|si ta shu fu|stswb
+Strzegom	50.96	16.35	72/0219	Striegau|Strzyglow|Strzygłow|Stsegoma|Stshegom|si qie ge mu
+Radzyń Podlaski	51.78	22.62	75/0615	Palenkes Radzinas|Radin'-Pidljas'kij|Radzin Podljaski|Radzina Podlaska|Radzyn|Radzyn' Padljaski|Radzyn'-Podljaskij|bo de la xie de qu la ceng|rdzyn pwdlsqy
+Świerczewo	53.43	14.51	87/3262	Schwarzow
+Osowa	54.43	18.47	82/2261	Espenkrug|Osova|Osowo|ao suo wa
+Olecko	54.03	22.51	85/2813	Alecka|Marggrabowa|Margrabowa|Olec'ko|Oletzko|Treuburg|Uolecko|ao lai ci ke
+Garwolin	51.90	21.61	78/1403	Garvolin|Garvolina|jia er wo lin
+Kozanów	51.14	16.97	72/0264
+Przeworsk	50.06	22.49	80/1814	Perevors'k|Prevorsk|Psevorska|Pshevorsk|pu re wo si ke
+Milanówek	52.12	20.67	78/1405	Milanovek|Milanuveka|Miljanovek|Miljanuvek|mi la nu wei ke
+Różanka-Polanka	51.14	17.02	72/0264
+Choszczno	53.17	15.42	87/3202	Arnswalde|Chosczno|Hoscno|Khoshchna|Khoshchno|Khoshhno|huo shen qi nuo
+Świdwin	53.77	15.78	87/3216	Schivelbein|Shvidvin|Skwilbeno|Svidvin|Svidvina|Svidvinas|Swibowina|xi wei de wen
+Ustroń	49.72	18.80	83/2403	Ustron'|Ustrona|Ustrune|wu si te long
+Nisko	50.52	22.14	80/1812	Nis'ko|Njisko|ni si ke
+Złotoryja	51.13	15.92	72/0226	Zlotoryja|Aureus Mons|Aurimontium|Aurum|Goldberg|Goldberg in Schlesien|Slotoryja|Słotoryja|Zlota Gora|Zlotorija|Złota Góra|zi wo tuo lei ya
+Łęczyca	52.06	19.20	74/1004	Leczyca|Lenchica|Lenchicja|Lencica|lnzyzh|uenchitsua|wen qi cha
+Siemiatycze	52.43	22.86	81/2010	Semiatice|Semjatice|Semjatyche|Semjatychy|Semyatichi|Shemjatiche|Simjatichi|Sjemjatiche|xie mi ya di qie
+Chełmża	53.18	18.60	73/0415	Chelmza|Cholmzo|Chôłmżô|Helmza|Khelmzha|hai wu mu zha
+Jelcz Laskowice	51.02	17.32	72/0215	Jelcz-Laskowice
+Łomianki	52.33	20.89	78/1432	Lomianki|Lomjanki|wo mi an ji
+Jelcz	51.02	17.32	72/0215	Jelczc|Jelez|Jeltsch|Zaklady Samochodowe Jelcz SA|Zakłady Samochodowe Jelcz SA|ieruchi she
+Ropczyce	50.05	21.61	80/1815	Ropchice|Ropcice|luo pu qi cai|rwpsyz
+Nowy Tomyśl	52.32	16.13	86/3015	Neu Tomischel|Neu Tomisl|Novi Tomishul|Novi Tomisl|Novi Tomisla|Novij Tomishl'|Novy-Tomysl'|xin tuo mei xi er
+Solec Kujawski	53.08	18.23	73/0403	Schulitz|Solec Kujavski|Solec'-Kujavs'kij|Solec-Kujavski|Soleca Kujavska|ku ya wei de qu suo lai ci
+Głuchołazy	50.32	17.38	79/1607	Glucholazy|Gluholazi|Glukholazi|Glukholazy|Gucholazy|Gůchołazy|Hlucholazy|Ziegenhals|ge wu huo wa ji
+Głowno	51.96	19.72	74/1020	Glowno|Glovno|Glowd|ge wo fu nuo|glwbnw
+Ząbkowice Śląskie	50.59	16.81	72/0224	Frankenstein|Frankenstein in Schlesien|Zabkowice|Zabkowice Szlascze|Zombkovice Shl'onske|Zombkovice Slonske|Zombkovice-Shl'ons'ke|Zombkovice-Sljonske|Zompkovice Slonskje|xi long si ke de qu zong bu ke wei cai
+Kartuzy	54.33	18.20	82/2205	Kartouzi|Kartuzai|Kartuze|Kartuzi|ka er tu ji|kaleutuji|kartwzh|karutouji
+Cieplice Śląskie Zdrój	50.87	15.68	72/0261	Bad Warmbrunn|Cieplice Slaskie-Zdroj|Teplice|Warmbrunn
+Lubsko	51.78	14.97	76/0811	Ljubs'ko|Ljubsko|Lupsko|Sommerfeld|Zemr|Zemsz|lu bu si ke|lubseuko
+Przymorze Małe	54.41	18.58	82/2261	Przymorze Male
+Władysławowo	54.79	18.40	82/2211	Wladyslawowo|Vladislavovo|Vladyslavovo|Wiolgo Wies|fu wa di si wa wo wo|wwadyswawwww
+Grójec	51.86	20.87	78/1406	Gruec|Gruec'|Grujeca|ge lu ye ci|grwyyz
+Nowy Dwór	51.11	16.96	72/0264
+Lipno	52.84	19.18	73/0408
+Kępno	51.28	17.99	86/3008	Kehmpna|Kempen in Posen|Kempnas|Kempno|ken pu nuo|kenpuno
+Skoczów	49.80	18.79	83/2403	Skochov|Skochuv|Skocov|Skocova|si ke qiu fu
+Koźle	50.34	18.14	79/1603	Cosel|Kosel|Kossel
+Morąg	53.92	19.93	85/2815	Mohrungen|Morang|Mordong|Morong|Moronga|Morongas|mo long ge
+Limanowa	49.71	20.42	77/1207	Limanov|Limanova|Limanowo|li ma nuo wa|lymnwbh
+Nidzica	53.36	20.43	85/2811	Neidenburch|Neidenburg|Neidenbursch|Nibork|Nidzhica|Nidzicja|Nigica|ni ji cha|nijicha|nijitsua|nyjytsa
+Oliwa	54.41	18.55	82/2261	Oliva
+Żabianka-Wejhera-Jelitkowo-Tysiąclecia	54.42	18.57	82/2261	Zobionka-Wejra-Jeletkowo-Tesaclatego
+Słupca	52.29	17.87	86/3023	Slupca|Slupce|Słupce|si wu pu cha
+Wschowa	51.81	16.32	76/0812	Fraewstadt|Fraustadt|Fräwstadt|Vshova|Vskhova|Vuskhova|Zchowa|fu si huo wa
+Ostrzeszów	51.43	17.93	86/3018	Astshehshau|Ostsesova|Ostsheshov|Ostsheshuv|ao si qie shu fu
+Barlinek	52.99	15.22	87/3210	Barlinak|Barlineka|Berlenko|Berlinchen|Berlinek|ba er li nei ke
+Chojnów	51.27	15.94	72/0209	Chojnuw|Hainovia|Haynau|Hojnova|Khojnov|Khojnuv|huo yi nu fu|khwynwf
+Orunia-Św. Wojciech-Lipce	54.31	18.64	82/2261
+Stabłowice	51.15	16.90	72/0264	Stablowice
+Wilanów	52.16	21.09	78/1465	Vilanouf|Viljanau|Viljaniv|Viljanuv|Vilyanuv|vilianuvi|wei la nuo fu qu
+Pszów	50.04	18.39	83/2415	Pschow|Pshov|Pshuv|Psova|Pszuw|pu shu fu
+Żnin	52.85	17.72	73/0419	Dietfurt|Zhnin|Znina|Zninas|ri ning
+Szerszenie	52.40	22.96	81/2010
+Leżajsk	50.26	22.42	80/1808	Lezaiskas|Lezajska|Lezhajs'k|Lezhajsk|lai zha yi si ke|lyznsq
+Wąbrzeźno	53.28	18.95	73/0417	Briesen|Vombzezno|Vombzhez'no|Vombzhezhno|Vombzhezno|vuonbujejino|weng bu re yi nuo
+Przedmieście Świdnickie	51.10	17.03	72/0264
+Grodzisk Wielkopolski	52.23	16.37	86/3005	Didziosios Lenkijos Grodziskas|Gratz|Grodzhisk Velkopolski|Grodzis'k-Velikopol's'kij|Grodzisk|Grodzisk-Vel'kopol'skij|Grodziska Velkopolska|da bo lan de qu ge luo ji si ke
+Dębno	52.74	14.70	87/3210	Dehmbna|Dembno|Neudamm|Nowe Dabe|deng bu nuo
+Gołdap	54.31	22.30	85/2818	Goldap|Geldape|Goldapa|ge wu da pu
+Głubczyce	50.20	17.83	79/1602	Glubczyce|Ghipczyce|Glubchice|Glubcice|Hlubcice|Leobschuetz|Leobschutz|ge wu bu qi cai
+Wolsztyn	52.12	16.12	86/3029	Vol'shtin|Vol'shtyn|Volshhin|Volshtin|Volstina|Wollstein|Wolsstin|Wolßtin|wo er shen teng
+Tuchola	53.59	17.86	73/0416	Techolo|Tuhola|Tukhola|Tukholja|tu huo la|twkhla
+Sławno	54.36	16.68	87/3213	Slawno|Schlawe|Slauna|Slavno|Slowno|Słôwno|si wa fu nuo
+Zdzieszowice	50.42	18.12	79/1605	Deschowitz|Odertal|Zagieszowice|Zdzeshovice|Zdzesovice|Zdzheshovice|Zdzyszowicy|zi jie shao wei cai
+Człuchów	53.67	17.36	82/2203	Czluchow|Chlukhov|Chlukhuv|Cluhova|Czluchowo|Człuchòwò|Schlochau|qi wu hu fu
+Koluszki	51.74	19.82	74/1006	Koljushki|Kolushki|Koluski|ke lu shen ji|qwlwsqy
+Złocieniec	53.53	16.01	87/3203	Zlocieniec|Falkenburg|Walczemborg|Zlacenec|Zlocenec|Zlocenec'|Zloceneca|zi wo qie nie ci
+Darłowo	54.42	16.41	87/3213	Darlowo|Darlova|Darlovo|Derlowo|Dyrlow|Dyrłów|Dërłowò|Ruegenwalde|Ruegenwoold|Rügenwalde|Rügenwoold|da er wo wo
+Dąbie	53.40	14.68	87/3262	Altdamm|Domb'e
+Plac Grunwaldzki	51.11	17.06	72/0264
+Grabiszyn-Grabiszynek	51.09	16.98	72/0264
+Włodawa	51.55	23.55	75/0619	Wlodawa|Uladava|Vlodava|Volodava|fu wo da wa|wlwdbh
+Muchobór Wielki	51.10	16.94	72/0264
+Rabka-Zdrój	49.61	19.97	77/1211	Rabka|Rabka Zdroj|Rabka-Zdruj|Rabkazdroja|Rapka-Zdroj|la bu ka-zi de lu yi
+Krzyki	51.07	16.99	72/0264
+Golub-Dobrzyń	53.11	19.05	73/0405	Goljub-Dobzhin|Goljub-Dobzhin'|Golub|Golub-Dobzhin|Goluba-Dobzina|ge lu bu-duo bu ren|gwlwb-dwbzyn
+Kłobuck	50.90	18.94	83/2406	Klobuck|Klobuc'k|Klobucka|Klobuckas|Klobucko|ke wo bu ci ke|kuuobutsuku|qlwbwzq
+Pyrzyce	53.15	14.89	87/3212	Perzeca|Pizhice|Pizice|Pyritz|Pyzhice|Pyzhycy|pei ri cai
+Zlote Lany	49.81	19.07	83/2461
+Maślice	51.16	16.93	72/0264	Masselwitz
+Szprotawa	51.57	15.54	76/0810	Shprotava|Sprotava|Sprotawa|Sprottau|shen pu luo ta wa
+Góra	51.67	16.53	72/0204	Guhrau|Gura|gu la|ku ra
+Karłowice	51.14	17.05	72/0264	Karlowice
+Lubaczów	50.16	23.12	80/1809	Ljubachiv|Ljubachov|Ljubachuv|Lubachov|Lubacova|Lyubachev|lu ba qiu fu
+Węgrów	52.40	22.02	78/1433	Vehngrau|Vengaruva|Vengrov|Vengrova|Vengruv|Vengruvas|Wengrover|Wengrow|wen ge lu fu|wngrwb
+Brzeg Dolny	51.27	16.71	72/0222	Bzegdolni|Bzenk Ntolni|Bzheg Dolni|Bzheg-Dol'ni|Bzheg-Dol'ny|Bzhehg Dol'ny|Dolny Brzeg|Dyernfurte|Dyhernfurth|bzhg dwlnh|dyhrnpwrt|xia bu re ge
+Siedlce	54.35	18.62	82/2261
+Mogilno	52.66	17.96	73/0409	Mogil'no|mo ji er nuo
+Zaspa-Rozstaje	54.40	18.61	82/2261
+Wolin	53.84	14.61	87/3207	Volin|Volina|Wolen|Wollin|wo lin
+Strzelin	50.78	17.06	72/0217	Comuna de Strzelin|Gmina Strzelin|Gmina Stshelin|Strehlen|Stshelin
+Zaspa-Młyniec	54.39	18.60	82/2261	Zaspa-Mlyniec
+Mosina	52.25	16.85	86/3021	Masina|Mossin|Moßin|mo xi na|mwshyna
+Brwinów	52.14	20.72	78/1421	Brvinuv|Comuna de Brwinow|Gmina Brvinuv|Gmina Brwinow
+Aleksandrów Kujawski	52.88	18.69	73/0401	Aleksandrov Kujavski|Aleksandrova Kujavska|Aleksandrow|Aleksandruv Kujavskij|Aleksandruv-Kujavs'kij|Aleksandruv-Kujavski|Aleksandruv-Kujavskij|alksandra kwjawsky|ku ya wei de qu ya li shan de lu fu
+Brzeziny	51.80	19.75	74/1021	Bzezini|Bzhezhini|Bzhezini|Bzheziny|beusyejini|bu zha xi ni|bzzyny
+Wołów	51.34	16.64	72/0222	Wolow|Volov|Volova|Voluv|Wohlau|wo wu fu
+Krynica-Zdrój	49.42	20.96	77/1210	Krinica-Zdroj|Krinica-Zdruj|Krinicazdroja|Krinicja-Zdruj|Krynica|Krynica Zdroj|Krynica-Zdruj|ke lei ni cha-zi de lu yi|qrynyzh zdrwy
+Pasłęk	54.06	19.66	85/2804	Paslek|Paslenk|Paslenka|Paslenkas|Preussen Holland|Preussisch Holad|Preussisch Holland|pa si wen ke
+Trzebnica	51.31	17.06	72/0220	Trebnitz|Tsebnica|Tshebnica|Tshebnicja|chbnyka|qie bu ni cha
+Błonie	52.20	20.62	78/1432	Blonie|Blone|blwnyh|bu wo nie
+Krosno Odrzańskie	52.05	15.10	76/0802	Crossen an der Oder|Krosno|Krosno Odzanske|Krosno Odzhanske|Krosno Odzhanskje|Krosno-Odzhan'ske|Krosno-Odzhans'ke|ao de he pan ke luo si nuo
+Szydłowiec	51.23	20.86	78/1430	Szydlowiec|Shidlovec|Shidlovec'|Shidlovjec|Shydlovec|Sidloveca|Sydlovecas|Sydloviec|sydlwbyyz|xi de wo wei ci
+Myślibórz	52.92	14.87	87/3210	Mishlibozh|Misliboza|Mislibozh|Mislibuzh|Myslibuzas|Myslibuzh|Soldin|Zoldzeno|mei xi li bu ri|Żôłdzëno
+Powstańców Śląskich Zachód-Centrum Południow	51.10	17.02	72/0264	Powstancow Slaskich Zachod-Centrum Poludniow
+Zgorzelisko	51.14	17.13	72/0264
+Kozy	49.85	19.15	83/2402	Kozy Wielkie
+Borek	51.08	17.01	72/0264
+Węgorzewo	54.22	21.74	85/2819	Angerburg|Ungura|Vengozevo|Vengozhevo|Wegobork|wen ge re wo
+Janów Lubelski	50.71	22.41	75/0605	Janiv-Ljubel's'kij|Janov Ljubelski|Janov Lubelski|Janova Lubelska|Janow|Januv-Ljubel'skij|jnww lblsky|lu bu lin de qu ya nu fu
+Pińczów	50.52	20.53	84/2608	Pin'chau|Pin'chuv|Pinchov|Pinchuv|Pincova|Pincow|Pincuvas|ping qiu fu|pynzwb
+Miechów	50.36	20.03	77/1208	Mehova|Mekhov|Mekhuv|Mjekhov|mei hu fu|myyhwb
+Czarnków	52.90	16.56	86/3002	Carnkova|Charnkau|Charnkov|Charnkuv|Czarnikau|Czornkowo|qia en ku fu
+Nowa Dęba	50.43	21.75	80/1820	Nova Demba|Nova-Demba|xin deng ba
+Wronki	52.71	16.38	86/3024	Vronki|Vronkos|fu long ji|wrwnky
+Powstańców Śląskich Wschód	51.09	17.02	72/0264
+Puck	54.72	18.41	82/2211	Putzig
+Wisła	49.66	18.86	83/2403	Wisla
+Milicz	51.53	17.27	72/0213	Milica|Milich|Militsch|mi li qi
+Biskupin	51.10	17.10	72/0264
+Dąbrowa Tarnowska	50.17	20.99	77/1204	Dabrowa|Dambrova|Dombrova|Dombrova Tarnovska|Dombrova-Tarnovs'ka|Dombrova-Tarnovska|Dombrowa Tarnowska|dwmbrwbh trnwbsqh|ta er nu fu de dong bu luo wa
+Drawsko Pomorskie	53.53	15.81	87/3203	Dramburg|Drauska Pamorske|Dravs'ko-Pomors'ke|Dravsko Pomorske|Dravsko Pomorskje|Dravsko Pomorsko|Dravsko-Pomorske|Drawno|Drawsko|Ntrafsko Pomorskie|Pumorske Drawsko|bo mo rui de qu de la fu si ke
+Grabiszynek	51.09	16.99	72/0264
+Warka	51.78	21.19	78/1406	Varka|wa er ka
+Nowe Miasto Lubawskie	53.42	19.60	85/2812	Nove Mjasto Ljubavske|Nove Mjasto Lubavske|Nove Mjasto Lubavskje|Nove-Mjasto|Nove-Mjasto-Ljubavs'ke|Nove-Mjasto-Ljubavske|Nowe-Miasto|lu ba wa xin cheng
+Międzychód	52.60	15.90	86/3014	Birnbaum|Mendzihoda|Mendzikhod|Mendzikhud|Mendzykhud|Mjendzikhod|mian ji hu de|myendzuifuto
+Koronowo	53.31	17.94	73/0403	Crone|Koronovo|Krone|ke luo nuo wo
+Miastko	54.00	16.98	82/2201	Miasztko|Mjastko|Rummelsburg|Rummelsburg in Pommern|mi ya si te ke
+Brzeźno Gdańskie	54.40	18.63	82/2261	Brosen|Brzezno|Gdansk Brzezno
+Brzeszcze	49.98	19.15	77/1213	Bresha|Bzesce|Bzhehshchy|Bzheshche|Bzheshhe|bu re shen qie
+Bukowno	50.26	19.46	77/1212	Bukovno|bu ke fu nuo
+Kowary	50.79	15.84	72/0206	Kovari|Kovary|Krzyzatka|Schmiedeberg|Schmiedeberg in Schlesien|ke wa lei
+Rogoźno	52.75	16.99	86/3016	Rogasen|Rogossno|Rogoz'no|Rogozno Wielkopolskie|Rogoßno|Roguz'no|luo ge yi nuo
+Niedobczyce	50.07	18.50	83/2473
+Ciechocinek	52.88	18.80	73/0401	Cehocineka|Cekhocinek|Hermannsbad|qie huo qi nei ke|zhwzynq
+Syców	51.31	17.72	72/0214	Gross Wartenberg|Sicov|Sicova|Sicuv|Sycuv|Sycuw|se chu fu
+Góra Kalwaria	51.98	21.22	78/1418	Ger|Gora Kalvarija|Gora Kalwarja|Guer|Gura Kalvarja|Gura-Kal'var'ya|Gura-Kal'varija|gu la ka er wa li ya
+Zakrzów	51.17	17.14	72/0264	Sacrau
+Włoszczowa	50.85	19.97	84/2613	Wloszczowa|Vloscova|Vloshchova|Vloshhova|Wloszczowo|Włoszczowo|fu wo shen qiao wa|wlwszwbh
+Kolno	53.41	21.93	81/2006	Kol'no|Kolnas|ke er nuo|qwlnh
+Łobez	53.64	15.62	87/3218	Lobez|Laabs|Labes|Lobaz|Lobesia|Lobez osh|Lobeza|Lobezas|Lompez|Luobezos|lwbs|lwbyz
+Mońki	53.40	22.80	81/2008	Mon'ki|Monkos|meng ji
+Drezdenko	52.84	15.83	76/0806	Derzen|Drebenko|Drezdenkas|Driesen|Drizenko|de lei ci deng ke
+Dobre Miasto	53.99	20.40	85/2814	Dobre Misto|Dobre Mjasto|Dobre-Mjasto|Guttstadt|duo bu lei cheng
+Wapienica	49.82	18.98	83/2461	Wapienica Dolna
+Kolbuszowa	50.24	21.78	80/1806	Kol'bushova|Kolbushova|Kolbusova|ke er bu shao wa|qwlbwswbh
+Bystrzyca Kłodzka	50.30	16.64	72/0208	Bystrzyca Klodzka|Bistrica Klodska|Bistshica Klodzka|Bistshicja-Klodz'ka|Bistsica Klodzka|Bystrzyca|Bystshica-Klodzka|Habelschwerdt|bei si qi cha ke wo zi ka
+Biskupiec	53.86	20.96	85/2814	Bischofsburg|Biskupec|Biskupec'|Biskupeca|Biskupjec|bi si ku pei ci
+Trzebiatów	54.06	15.26	87/3205	Preptow|Treptow|Treptow Rega|Treptow an de Rega|Treptow an der Rega|Trzebiatowo|Tsebiatuvas|Tsebjatova|Tsebyatuv|Tshebjatov|Tshebjatuv|Tshehbjatau
+Karczew	52.08	21.25	78/1417	Karceva|Karchev|ka er qie fu
+Parczew	51.64	22.90	75/0613	Parceva|Parcevas|Parchev|Parchiv|pa er qie fu|przb
+Kokoszki	54.36	18.49	82/2261
+Olesno	50.88	18.42	79/1608	Rosenberg|Uoleszno|ao lai si nuo
+Kudowa-Zdrój	50.44	16.24	72/0208	Bad Kudowa|Cudowa|Kudova Zdroj|Kudova-Zdruj|Kudovazdroja|Kudowa|Kudowa-Zdruj|ku duo wa-zi de lu yi
+Sulęcin	52.44	15.12	77	Cielecin|Sulencin|Zielenzig|Zuellenzig|Züllenzig
+Poniatowa	51.18	22.13	75/0612	Ponatova|Poniatowo|Ponjatova|bo ni ya tuo wa
+Skwierzyna	52.60	15.51	76/0803	Schwerin|Skvezhina|Skvezina|Skvjezhina|Squirzina|si ke wei ri na
+Wielki Kack	54.47	18.49	82/2262	Kack|Kack Wielki
+Murowana Goślina	52.57	17.01	86/3021	Murovana Goslina|Murovana-Goslina|Murowana Goslin|mu luo wa na-ge xi li na
+Krzeszowice	50.14	19.63	77/1206	Ksesovice|Ksheshovice|Kzheshovice|ke re shao wei cai|kshshwwytsh
+Maków Mazowiecki	52.86	21.10	78/1411	Makov Mazovecki|Makov Mazovjecki|Makova Mazovecka|Makow|Makow nad Orzycem (do 1928)|Makuv-Mazovec'kij|Makuv-Mazovecki|ma zuo fu she de qu ma ku fu|mqwb mzwbyyzqy
+Strzelce Krajeńskie	52.88	15.53	76/0806	Feriedebergk|Friedeberg|Friedeberg in Neumark|Strzelce|Strzelce Krainskie|Stselce Krajenske|Stshel'ce-Kraen'ske|Stshel'ce-Kraens'ke|Stshelce Krajenske|Stshelce Krajenskje|si qie er cai-ke la yan si kai
+Ozimek	50.68	18.21	79/1609	Azimak|Malapane|Malapane Oberschlesien|Ozhimek|Ozimeka|Uozimek|ao ji mei ke|awzymk
+Pawłowice	49.96	18.72	83/2410	Pawlowice
+Blachownia	50.78	18.96	83/2404
+Nadarzyn	52.09	20.81	78/1421
+Nowy Dwór Gdański	54.21	19.12	82/2210	Novi Dvor Gdanski|Novi Dvora Gdanska|Novi Dvur Gdanski|Novij Dvur-Gdans'kij|Novy-Dvur-Gdan'skij|Nowi Dwor|Nowy Dwn Gdanski|Nowy Dwor|Tiegenhof|ge dan si ke xin zhuang yuan
+Sucha Beskidzka	49.74	19.59	77/1215	Sucha|Suha Beskidzka|Sukha Beskidska|Sukha Beskidzka|Sukha-Beskidz'ka|Sukha-Beskidzka|bei si ji de de qu su ha|swcha bskytska|swtsha bskytska
+Sztum	53.92	19.03	82/2216	Shhum|Shtum|Stuhm|Stuma|Stumas|Sztem|ch tum|shen tu mu
+Kożuchów	51.75	15.59	76/0804	Freystadt|Kozhukhov|Kozhukhuv|Kozuhova|ke ru hu fu
+Lwówek Śląski	51.11	15.59	72/0212	Comuna de Lwowek Slaski|Gmina L'vuvek-Shl'ons'kij|Gmina Lwowek Slaski|Komunumo Lwowek Slaski|L'vuvek-Sljonski|Lowenberg|Lowenberg in Schlesien
+Ryki	51.63	21.93	75/0616	Riki|lei ji|ryqy
+Ustrzyki Dolne	49.43	22.59	80/1801	Myasto Ustshiki Dol'ne|Nizhne-Ustriki|Nizhniye Ustriki|Ustriki-Dol'nyye|Ustriki-Dolishni|Ustshiki Dolne|Ustshiki-Dol'ne|Ustsiki Dolne|xia wu si qi ji
+Czarna Białostocka	53.31	23.28	81/2002	Czarna Bialostocka|Carna Bialostocka|Carna Bjalostocka|Charna Bjalostocka|Charna-Belostocka|Charna-Bilostoc'ka|Charna-Bjalostocka|hei bi ya wo si tuo ci ka
+Suchanino	54.35	18.60	82/2261	Cyganki|Zigankenberg
+Kruszwica	52.68	18.33	73/0407	Krushvica|Krushvicja|Krusvica|ke lu shen wei cha
+Wasilków	53.20	23.21	81/2002	Vasil'kau|Vasil'kiv|Vasil'kuv|Vasilkov|Vasilkova|Vasilkuvas|wa xi er ku fu|wsylqwb
+Orneta	54.11	20.13	85/2809	Wormditt|ao er nei ta
+Pieszyce	50.71	16.58	72/0202	Peshice|Pesice|Peterswaldau|Pjeshice|pei xi cai
+Czersk	53.80	17.98	82/2202	Cerska|Chers'k|Chersk|Czersk Pomorski|Czersko|Heiderode|qie er si ke
+Niepołomice	50.04	20.22	77/1219	Niepolomice|Nepolomice|Njepolomice|nie bo wo mi cai
+Jagodno	51.05	17.06	72/0264
+Ziębice	50.60	17.04	72/0224	Muensterberg|Münsterberg|Zembice|Zembise|Zhembice|Ziembice|Zjembice|jin bi cai
+Lubawa	53.50	19.75	85/2807	Liubava|Ljubava|Lubava|lu ba wa
+Sępólno Krajeńskie	53.45	17.53	73/0413	Cembelburg|Krainskie|Sapolno|Sempelborg|Sempolno Krajenske|Sempul'no-Kraen'ske|Sempul'no-Kraens'ke|Sempulno Krajenske|Senpolno Krajenskje|Sepolno|Sepolno Krainskie|Zempelburg
+Szubin	53.01	17.74	73/0410	Comuna de Szubin|Gmina Shubin|Gmina Szubin|Schubin|Shubin
+Wysokie Mazowieckie	52.92	22.52	81/2013	Mazovijos Vysokis|Visoke Mazovecke|Visoke-Mazovec'ke|Visokje Mazovjeckje|Vysoke-Mazovecke|ma zuo fu she de qu wei suo kai|wyswqh mzwbyyzq
+Suchedniów	51.05	20.83	84/2610	Suhednova|Sukhednjuv|Sukhednov|su hai de niu fu|swhdnywb
+Janikowo	52.75	18.11	73/0407	Janikovo
+Wolbrom	50.38	19.76	77/1212	Vol'brom|Volbrom|Volbroma|wo er bu luo mu|wwlbrwm
+Puszczykowo	52.29	16.85	86/3021	Puscikovo|Pushchikovo|Pushhikovo|pu shen qi ke wo
+Tarnogaj	51.08	17.06	72/0264
+Chełmek	50.10	19.25	77/1213	Chelmek|Helmeka|Khelmek|hai wu mei ke
+Kamień Pomorski	53.97	14.77	87/3207	Cammin|Cammin in Pommern|Kamen Pomorski|Kamen'-Pomorskij|Kamena Pomorska|Kamien|Kamin'-Pomors'kij|Kamjen Pomorski|Kammin|bo mo rui de qu ka mian|kamienpomoleuseuki
+Żuromin	53.07	19.91	78/1437	Zhuromin|Zuramin|Zuromina|ru luo ming|zwrwmyn
+Żychlin	52.24	19.63	74/1002	Zhikhlin|Zihlina|ri he lin|zyklyn
+Opalenica	52.31	16.41	86/3015	Opalenicja|Opalnica|ao pa lai ni cha
+Kostrzyn	52.40	17.23	86/3021	Kostshin|Kostsina|ke si qin
+Stary Sącz	49.56	20.63	77/1210	Oszandec|Stari Sonca|Stari Sonch|Starij Sonch|Stary Sonch|Staryj Sonch|jiu song qi|kys qdym
+Wojkowice	50.37	19.04	83/2401	Vojkovice|Wojkowice Komorne|Wojkowice-Korne|vuoikovuitsue|wo yi ke wei cai
+Środa Śląska	51.16	16.60	72/0218	Neumarkt|Neumarkt in Schlesien|Noviforum|S'roda-Shl'ons'ka|S'roda-Sljonska|Shroda Shl'onska|Sroda|Sroda Slonska|Stradau|xi long si ke de qu xi luo da
+Stare Miasto	51.11	17.04	72/0264
+Hałcnów	49.85	19.10	83/2461	Halcnow
+Radzymin	52.42	21.18	78/1434	Radzimin|Radzimina|la ji ming
+Opole Lubelskie	51.15	21.97	75/0612	Comuna de Opole Lubelskie|Gmina Opole Lubelskie|Gmina Opole-Ljubel's'ke|Opole|Opole-Ljubel'ske
+Strzyżów	49.87	21.79	80/1819	Strizhiv|Strzizuw|Stshizhov|Stshizhuv|Stsizova|Stzyzow|si qi ru fu|stzyzwb
+Leśnica-Ratyń-Pustki	51.14	16.85	72/0264
+Poręba	50.49	19.34	83/2416	Poremba|Porenba|bo lun ba
+Wieruszów	51.29	18.16	74/1018	Verushov|Verushuv|Verusova|Vjerushov|wei lu shu fu|wyyrwswb
+Połczyn-Zdrój	53.76	16.10	87/3216	Polczyn-Zdroj|Bad Polzin|Polchin-Zdroj|Polchin-Zdruj|Polcinzdroja|Polczeno|Polzin|Pôłczëno|bo wu qin-zi de lu yi
+Pobiedziska	52.48	17.29	86/3021	Pobedzis'ka|Pobedziska|Powiewissko|Powiewißko|Pudewitz|bo bie ji si ka|bociniec
+Kalety	50.56	18.89	83/2413	Kaleti|ka lai di
+Grodków	50.70	17.38	79/1601	Grodkov|Grodkova|Grodkuv|Grotkow|Grottkau|ge luo de ku fu
+Podjuchy	53.36	14.60	87/3262	Podejuch
+Wola	50.02	19.12	83/2410	Vola
+Mierzyn	53.43	14.47	87/3211	Mierzyn k. Szczecina
+Prabuty	53.76	19.21	82/2207	Prabutai|Prabute|Prabuti|Riesenburg|pu la bu di
+Nowy Port	54.40	18.67	82/2261	Neufahrwasser
+Jastrowie	53.42	16.82	86/3031	Jastrove|Jastrovje|Jastrow|ya si te luo wei
+Oborniki Śląskie	51.30	16.91	72/0220	Obernigk|Oborniki Slonski|Oborniki Slonskje|Oborniki-Shl'ons'ki|Oborniki-Sljonske|xi long si ke de qu ao bo er ni ji
+Zawadzkie	50.61	18.48	79/1611	Andreashutte|Andreashutte Oberschlesien|Zavadskje|Zavadz'ke|Zavadzke|Zawadzki|Zawadzki Oberschlesien|zha wa zi kai
+Pelplin	53.93	18.70	82/2214	Pel'plin|Pelpin|Pelplina
+Karpackie	49.80	19.03	83/2461
+Komorowice Krakowskie	49.87	19.05	83/2461
+Ożarów Mazowiecki	52.21	20.80	78/1432	Ozarova Mazovecka|Ozarow|Ozarow-Franciszkow|Ozharov Mazovecki|Ozharov Mazovjecki|Ozharuv-Mazovec'kij|Ozharuv-Mazovecki|Ozharuv-Mazoveckij|ma zuo fu she de qu ao zha lu fu
+Chocianów	51.42	15.90	72/0216	Hocjanova|Kaczanow|Khocanov|Khocjanuv|Kotzenau|huo qia nu fu
+Lidzbark	53.26	19.83	85/2803	Lautenburg|Lidzbark Welski|Lidzbark-Wies|Lidzbarka|li zi ba ke
+Połaniec	50.43	21.28	84/2612	Polaniec|Comuna de Polaniec|Comuna de Połaniec|Gmina Polanec'|Gmina Polaniec|Gmina Połaniec|Polanec
+Praszka	51.05	18.45	79/1608	Prashka|Praska|pu la shen ka
+Paczków	50.46	17.01	79/1607	Pachkov|Pachkuv|Packova|Patschkau|pa qi ku fu
+Imielin	50.15	19.19	83/2414	Imelin|Imelina|Imjelin|imyerin|yi mei lin
+Zwoleń	51.36	21.59	78/1436	Zvolen|Zvolen'|Zvolena|zbwln|zi wo lun
+Gorzyce	50.67	21.84	80/1820
+Zelów	51.46	19.22	74/1001	Zeljuv|Zelova|ze lu fu
+Bieruń Nowy	50.07	19.18	83/2414	Nowy Bierun
+Osiek	49.95	19.26	77/1213
+Poddębice	51.89	18.96	74/1011	Comuna de Poddebice|Gmina Poddebice|Gmina Poddembice|Poddembice
+Trzemeszno	52.56	17.82	86/3003	Tremessen|Tsemesno|Tshemeshno|chmsnw|qie mei shen nuo
+Brzozów	49.70	22.02	80/1802	Bereziv|Berezov|Breziv|Brozovia|Bz'ozuv|Bzhozov|Bzhozuv|Bzozova|Prozzow|brzwzww|bu ruo zu fu|bzwzwb
+Witkowo	52.44	17.77	86/3003	Vitkova|Vitkovo|wei te ke wo
+Pniewy	52.51	16.26	86/3024	Pinne|Pnevai|Pnevi|Pnevy|Pniewi|Poune|pu nie wei
+Sępolno	51.11	17.10	72/0264
+Barcin	52.87	17.95	73/0419	Barcina|Barçın|ba er qin
+Olsztynek	53.58	20.28	85/2814	Al'shtynek|Hohenstein|Ol'shtinek|Ol'shtynek|Olshtinek|Olstineka|Olstynekas|ao er shen di nei ke
+Muchobór Mały	51.11	16.97	72/0264	Muchobor Maly
+Mszana Dolna	49.67	20.08	77/1207	Msana Dolna|Mshana Dolna|Mshana-Dol'na|xia mu sha na
+Tłuszcz	52.43	21.44	78/1434	Tluszcz|Tlushh
+Brętowo	54.37	18.57	82/2261	Brentau
+Nasielsk	52.59	20.81	78/1414	Comuna de Nasielsk|Gmina Nasel's'k|Gmina Nasielsk|Nasel'sk
+Kleczków	51.13	17.03	72/0264
+Chojna	52.96	14.43	87/3206	Czinsbarg|Hojna|Khojna|Konigsberg|Konigsberg in Neumark|Neumark|huo yi na
+Białobrzegi	51.65	20.95	78/1401	Bialobrzegi|Bilobzhegi|Bjalobzegi|Bjalobzhegi|bi ya wo bu re ji
+Barczewo	53.83	20.69	85/2814	Barcevo|Barchevo|Wartenbork|Wartenburg|ba er qie wo
+Wojszyce	51.06	17.05	72/0264
+Gniewkowo	52.89	18.41	73/0407	Gnevkovo|Gniekowo|ge nie fu ke wo
+Łosice	52.21	22.72	78/1410	Losice|Lasicy|Loshice|lwsyzh|wo xi cai
+Kórnik	52.25	17.09	86/3021	Burgshtedt|Kurnik|Kurnika|ku er ni ke
+Zbąszyń	52.25	15.93	86/3015	Beutschen|Zabassin|Zabaßin|Zbonshin|Zbonshin'|Zbonsina|zi bang shen
+Łazy	50.43	19.39	83/2416	Lazy|Lazi|wa ji|waji
+Tuszyn	51.61	19.53	74/1006	Tushin|Tusina|tu shen|twchyn
+Raszyn	52.16	20.92	78/1421	Radzyn
+Sędziszów Małopolski	50.07	21.70	80/1815	Sedziszow Malopolski|Sendzhishov Malopolski|Sendzishuv-Malopol's'kij|Sendzishuv-Malopol'ski|Sendzisova Malopolska|Seziszow|xiao bo lan de qu sen ji shu fu
+Mikuszowice	49.78	19.05	83/2461	Mikuszowice Slaskie
+Sierakowice	54.35	17.89	82/2205	Gmina Serakovice|Gmina Sierakowice|Gmina Srokojce|Serakovice
+Bolszewo	54.62	18.18	82/2215
+Luzino	54.57	18.11	82/2215	Lezeno|Ljuzino
+Miasteczko Śląskie	50.50	18.94	83/2413	Miasteczko|Mjastechko Shl'onske|Mjastechko Slonskje|Mjastechko-Shl'ons'ke|Mjastechko-Sljonske|Mjastecko Slonske
+Gądów Mały	51.12	16.99	72/0264	Gadow Maly
+Kamienica	49.80	19.02	83/2461	Kamienice
+Szklarska Poręba	50.83	15.52	72/0206	Schreiberhau|Schreibhau|Shklarska Poremba|Shkljars'ka Poremba|Shkljarska Poremba|Shkljarska-Poremba|Sklarska Poremba|Szklarska Porbe|ashklarska prmba|shen ke la er si ka-bo lun ba
+Polanica-Zdrój	50.40	16.51	72/0208	Altheide|Altheide Bad|Bad Altheide|Polanica Zdroj|Polanicazdroja|Poljanica-Zdruj|Poljanicja-Zdruj|blnytsa zdry|bo lan ni ka-zi de lu yi
+Bełżyce	51.17	22.28	75/0609	Belzyce|Belzhice|Belzice|bei wu ri cai|blzyzh
+Ołtaszyn	51.06	17.03	72/0264	Oltaszyn
+Skarszewy	54.07	18.44	82/2213	Skarsevi|Skarshevi|Skarshevy|Skarszewe|si ka er xie wei
+Czaplinek	53.56	16.23	87/3203	Caplineka|Chaplinek|Czoplenko|Tempelburg|qia pu li nei ke
+Łodygowice	49.73	19.14	83/2417	Lodygowice
+Sobótka	50.90	16.74	72/0223	Sobutka|Zobten|Zobten am Berge|suo bu te ka
+Sławków	50.30	19.39	83/2401	Slawkow|Slavkov|Slavkova|Slavkuv|Slawkuw|Sławkůw|si wa fu ku fu|slwwqwb|suwafukufu
+Głuszyca	50.69	16.37	72/0221	Gluszyca|Glushica|Glushicja|Glusica|Nieder Wustegiersdorf|Wustegiersdorf|ge wu xi cha
+Stare Bielsko	49.83	19.01	83/2461
+Rakszawa	50.16	22.24	80/1810
+Gryfów Śląski	51.03	15.42	72/0212	Greiffenberg|Greiffenberg in Schlesien|Grifov Shl'onski|Grifov Slonski|Grifova Slonska|Grifuv-Shl'ons'kij|Gryfuv-Sljonskij|xi long si ke de qu ge lei fu fu
+Twardogóra	51.36	17.47	72/0214	Festenberg|Tvardogora|Tvardogura|Twarda Gora|te wa er duo gu la
+Witnica	52.67	14.90	76/0801	Vietz|Vietz Ostbahnhof|Vitnica|Vitnicja|Wicno|wei te ni cha
+Rejon ulicy Mieleckiej	51.09	17.00	72/0264
+Opatów	50.80	21.43	84/2606	Abt|Apt|Apte|Opatov|Opatova|Opatuv|Uopatuw|ao pa tu fu
+Sędziszów	50.57	20.06	84/2602	Sendzishuv|Sendzisova|sen ji shu fu|sndzyswb
+Rudnik nad Sanem	50.44	22.25	80/1812	Rudnik-nad-Sanem|Rudnik-nad-Sjanom|Rudnika pie Sanas|rwdnyq|sang he pan lu de ni ke
+Gniew	53.84	18.82	82/2214	Gmew|Gnev|Gneva|ge nie fu
+Piława Górna	50.68	16.74	72/0202	Pilawa Gorna|Gnadenfrei|Ober-Peilau|Pilava Gorna|Pilava Gurna|Pilava-Gurna|shang pi wa wa
+Pajęczno	51.14	19.00	74/1009	Paenchno|Pajenchno|Pajencno|pa yan qi nuo
+Jaworze	49.79	18.95	83/2402
+Żarów	50.94	16.49	72/0219	Saarau|Saaru|Zarova|Zarrow|Zharov|Zharuv|zha lu fu
+Kłodawa	52.25	18.91	86/3009	Klodawa|Klodava|ke wo da wa
+Tuchów	49.89	21.05	77/1216	Tuhova|Tukhov|Tukhuv|tu hu fu|twhwb|twkhw
+Koźmin Wielkopolski	51.83	17.45	86/3012	Koschmin|Koz'min-Velikopol's'kij|Kozmin Vjelkopolski|Kozmin-Vel'kopol'ski|Kozmina Velkopolska
+Sianów	54.23	16.29	87/3209	Sanowo|Sjanov|Sjanova|Sjanuv|Zanow|xia nu fu
+Maślice Małe	51.15	16.94	72/0264	Maslice Male
+Jabłonna	52.38	20.92	78/1408	Jablonna
+Żmigród	51.47	16.91	72/0220	Trachenberg|Zhmigrod|Zhmigrud|Zmigroda|ri mi ge lu de
+Piechowice	50.85	15.60	72/0206	Pehovice|Pekhovice|Petersdorf|Pjekhovice|pei huo wei cai
+Wilkowice	49.76	19.09	83/2402
+Żukowo	54.34	18.36	82/2205	Zukowo G
+Rzepin	52.35	14.83	76/0805	Reppen|Rypin Lubuski|Zepina|Zhepin|jepin|re ping
+Przemków	51.53	15.79	72/0216	Primkenau|Prymka|Przemkowo|Psemkova|Pshemkov|Pshemkuv|pu re mu ku fu
+Łochów	52.53	21.68	78/1433	Lochow|Lohova|Lokhov|Lokhuv|wo hu fu
+Lubawka	50.70	16.00	72/0207	Liebau|Liebau in Schlesien|Ljubavka|Lubavka|lu ba fu ka
+Księże	51.08	17.09	72/0264
+Sułkowice	49.84	19.80	77/1209	Sulkowice|Sulkovice
+Sulejów	51.35	19.89	74/1010	Sulejov|Sulejova|Sulejuv
+Goczałkowice Zdrój	49.94	18.97	83/2410	Goczalkowice Zdroj|Goczalkowice|Goczałkowice
+Koniecpol	50.77	19.69	83/2404	Konecpol|Konecpol'|Konecpole|ke nie ci bo er|qwnyyzpwl
+Niemodlin	50.64	17.62	79/1609	Falkenberg|Falkenberg O.S|Falkenberg in Ober Schlesien|Nemodlin|Nemodlina|Njemodlin|Nymodlin|nie mo de lin
+Kietrz	50.08	18.00	79/1602	Katscher|Ketr|Ketsh|Kjetsh|kai qi
+Krzyż Wielkopolski	52.88	16.01	86/3002	Kreuz|Krziz|Krzyz|Kshizh Vjelkopolski|Kshizh-Vel'kopol'skij|Kshizh-Velikopol's'kij|Ksiza Velkopolska
+Lipnik	49.82	19.07	83/2461
+Beskidzkie	49.81	19.02	83/2461
+Ksawerów	51.68	19.40	74/1008
+Mszczonów	51.97	20.52	78/1438	Amshinov|Msconova|Mshchonov|Mshhonuv|Mstsonoub|Mszczonovia|mshtshwnwf|mu shen qiao nu fu|mushichonufu
+Nowa Sarzyna	50.32	22.34	80/1808	Nova Sazhina|Nova Sazina|Nova-Sazhina|Sarzyna|xin sa ri na
+Rejon ulicy Klęczkowskiej	51.13	17.03	72/0264
+Działoszyn	51.12	18.87	74/1009	Dzialoszyn|Dzjaloshin|Dzjalosina|gu wo shen
+Wołczyn	51.02	18.05	79/1604	Wolczyn|Konstadt|Volchin|Volcina|wo wu qin
+Polanowice-Poświętne-Ligota	51.16	17.04	72/0264
+Zawoja	49.64	19.54	77/1215
+Stronie Śląskie	50.30	16.87	72/0208	Seitenberg|Seitenberg Grafschaft Glatz|Strone Slonske|Strone-Shl'ons'ki|Strone-Sljonske|si tuo ni la si qi
+Przysucha	51.36	20.63	78/1423	Pshisukha|Psisuha|psyshh|pu ri su ha
+Dobczyce	49.88	20.09	77/1209	Dobchice|Dobcice|Dopchice|duo bu qi cai|dwbzyzh
+Proszowice	50.19	20.29	77/1214	Proshovice|Prosovice|pu luo shao wei cai
+Lądek-Zdrój	50.34	16.88	72/0208	Bad Landeck|Bad Landeck in Schlesien|L'ondek-Zdruj|Ladek Zdroj|Landeck|Landeck in Schlesien|Ljondek-Zdruj|Londek-Zdroj|Londekzdroja|long dai ke-zi de lu yi
+Nowe	53.65	18.73	73/0414	Nove|Noveh|nobe|novue|nuo wei|nwwh
+Buk	52.36	16.52	86/3021	Buka|bu ke
+Korczyna	49.72	21.81	80/1807
+Sieraków	52.65	16.08	86/3014	Serakova|Serakuv|Sjarakau|Sjerakov|xie la ku fu
+Gogolin	50.49	18.02	79/1605	ge ge lin|kx kx lin
+Wieleń	52.89	16.17	86/3002	Filehn|Filehne|Velen'|Velena|Vielene|Vjelen|wei lun
+Dynów	49.82	22.23	80/1816	Diniv|Dinov|Dinova|Dynuv|di nu fu|dynwb
+Matarnia	54.39	18.47	82/2261	Maternia
+Dąbrowa Białostocka	53.65	23.35	81/2011	Dabrowa Bialostocka|Dabrowa|Dabrowa Grodzienska-Wies|Dambrava|Dambrova-Belastockaja|Dombrova Bjalostocka|Dombrova-Bilostoc'ka|Dombrova-Bjalostocka|bi ya wei si tuo ke de dong bu luo wa
+Czarne	53.68	16.94	82/2203	Carne|Charne|Czorne|Hammerstein|qia er nei
+Szczawnica	49.42	20.48	77/1211	Scavnica|Shchaunica|Shchavnica|Shchavnitsa|Shhavnica|Shhavnicja|Stsavnitsa|Szczawnica Wyzna|Szczawnica Zdroj|shen qia fu ni cha|shuchavunitsua|swchawwnyka
+Lewin Brzeski	50.75	17.62	79/1601	Levin Bzheski|Levin-Bzhes'kij|Levin-Bzheski|Levin-Bzheskij|Levina Bzeska|Lewin|Loewen  Glatzer Neisse|Luoien|Löwen  Glatzer Neiße
+Terespol	52.08	23.62	75/0601	Cjarehspal'|Terespil'|Terespol'|Terespole|Terespolis|tai lei si bo er|teresuporu
+Orzysz	53.81	21.95	85/2816	Arys|Ozhish|Ozisa|ao ri shen
+Grybów	49.62	20.95	77/1210	Gribiv|Gribov|Gribova|Grybuv|ge lei bu fu|grybwb
+Białe Błota	53.10	17.92	73/0403	Biale Blota
+Więcbork	53.35	17.49	73/0413	Vandsburg|Vencbork|Vencborka|Vjencbork|Wiacborg|Wiebork|wen ci bao
+Strzelno	52.63	18.17	73/0409	Strelno|Stselno|Stshel'no|Stshelno|si qie er nuo
+Stąporków	51.14	20.57	84/2605	Comuna de Staporkow|Gmina Staporkow|Gmina Stomporkuv|Stomporkuv
+Klucze	50.34	19.56	77/1212
+Sejny	54.11	23.35	81/2009	Seinai
+Ścinawa	51.42	16.43	72/0211	S'cinava|Scinava|Shcinava|Steinau|Steinau an der Oder|Steinaw|Steinaw an der Oder|xi qi na wa
+Plewiska	52.37	16.81	86/3021	Pleviska
+Szczyrk	49.72	19.03	83/2402	Scirka|Shchirk|Shhirk|shen qie er ke
+Brenna	49.73	18.90	83/2403
+Karlino	54.04	15.88	87/3201	Chorzeleno|Karlin|Karlina|Korlin|ka er li nuo|karurino
+Boguchwała	49.98	21.95	80/1816	Boguchwala
+Grudki	53.09	23.67	81/2002	Grodek|Grudek
+Pieńsk	51.25	15.05	72/0225	Pen'sk|Pens'k|Penska|Penzig|Pjensk|pian si ke
+Murcki	50.20	19.04	83/2469	Emanuelssegen
+Piwniczna-Zdrój	49.44	20.71	77/1210	Pivnichna-Zdroj|Pivnichna-Zdruj|Pivnicnazdroja|Piwniczna|Piwniczna Zdroj|pi fu ni qi na-ci de lu yi
+Górne Przedmieście	49.82	19.03	83/2461
+Pakość	52.80	18.09	73/0407	Pakosc'|Pakosca|Pakoshc|pa ke xi qi
+Radziejów	52.62	18.53	73/0411	Radzejova|Radzejuv|Radzhejov|Radziejewo|la jie you fu
+Głogówek	50.35	17.86	79/1610	Glogowek|Glogovek|Gloguvek|Gloguveka|Oberglogau|ge wo gu wei ke
+Maków Podhalański	49.73	19.68	77/1215	Makiv-Pidkhaljans'kij|Makov Podkhaljanski|Makov Potkhalanski|Makova Podhalanska|Makow|Makuv-Podkhaljan'skij
+Lipsko	51.16	21.65	78/1409	Lips'ko|li pu si ke|lypsqw
+Lesko	49.47	22.33	80/1821	Lis'ko|Lisko|lai si ke|lsqw
+Kazimierza Wielka	50.27	20.49	84/2603	Kazhimezha Velka|Kazimeza Velka|Kazimezha-Vel'ka|Kazimezha-Velika|Kazimjezha Vjelka|qzymyyzh wyylqh
+Chełm Śląski	50.11	19.20	83/2414	Chelm Slaski
+Jedlicze	49.72	21.65	80/1807	Edliche|Jedlice|Jedliche|ye de li qie
+Stęszew	52.28	16.70	86/3021	Stenseva|Stenshev|Stenssew|Stenßew|si teng xie fu
+Susz	53.72	19.34	85/2807	Rosenberg|Rosenburg|Sesz|Susa|Susas|Sush|swsh
+Szczawno-Zdrój	50.80	16.26	72/0221	Bad Salzbrunn|Ober Salzbrunn|Scavnozdroja|Shchavno-Zdroj|Shhavno-Zdruj|Solice Zdroj|Solice-Zdruj|Szczawno Zdroj|shchawnw-zdrwyy
+Pilczyce	51.14	16.96	72/0264
+Kuźniki	51.12	16.95	72/0264
+Księże Małe-Księże Wielkie	51.07	17.09	72/0264	Ksieze Male-Ksieze Wielkie
+Czaniec	49.85	19.25	83/2402
+Śmigiel	52.01	16.53	86/3011	Schmiegel|Smigel|Smigel'|Smigela|xi mi gai er
+Dzierzgoń	53.92	19.35	82/2216	Christburg|Dzerzgon|Dzezgona|Dzezhgon'|jie ri gong
+Chocznia	49.87	19.45	77/1218
+Międzyzdroje	53.93	14.45	87/3207	Mendzizdroe|Mendzizdroje|Mendzyzdroe|Misdroy|Mizezdroje|Mjendzizdroje|Mysdroje|mian ji zi de luo ye
+Kuźnia Raciborska	50.20	18.31	83/2411	Kuzhnja Rachiborska|Kuzna Raciborska|Kuznica Raciborska|Kuznja-Racibors'ka|Kuznja-Raciborskaja|Ratiborhammer
+Radymno	49.95	22.82	80/1804	Radimno|la di mu nuo
+Głogów Małopolski	50.15	21.96	80/1816	Glogow Malopolski|Glogov Malopolski|Glogova Malopolska|Glogow|Gloguv-Malopol's'kij|Gloguv-Malopol'skij|Głogów|glwgwb mlwpwlsqy|xiao bo lan de qu ge wo gu fu
+Choroszcz	53.14	22.99	81/2002	Choroscas|Horosca|Khorashch|Khoroshch|Khoroshh|huo luo shen qi
+Czerwonak	52.46	16.98	86/3021
+Kąty Wrocławskie	51.03	16.77	72/0223	Katy Wroclawskie|Kanth|Katy|Konti Vroclavske|Konti Vroclavskje|Konti-Vroclavs'ki|Konty-Vroclavske|fu luo ci wa fu de kong di
+Siewierz	50.47	19.23	83/2401	Seveza|Sevezh|Shevezh|Sjevjezh|xie wei ri
+Osiedle Henrykowskie	51.09	17.05	72/0264
+Lesznowola	52.09	20.93	78/1418
+Złotniki	51.14	16.89	72/0264	Zlotniki
+Jeżowe	50.37	22.13	80/1812
+Leszczyny	49.80	19.06	83/2461
+Bolków	50.92	16.10	72/0205	Bol'kuv|Bolkenhain|Comuna de Bolkow|Gmina Bol'kuv|Gmina Bolkow
+Bychawa	51.02	22.53	75/0609	Bihava|Bikhava|Bykhava|bei ha wa
+Ornontowice	50.19	18.75	83/2408	Ornontowitz
+Gościcino	54.60	18.15	82/2215
+Stryszawa	49.71	19.52	77/1215
+Psie Pole Południe-Kiełczów	51.15	17.13	72/0264	Psie Pole Poludnie-Kielczow
+Wyrzysk	53.15	17.27	86/3019	Vizhis'k|Vizhisk|Viziska|Viziskas|Vyzhisk|Werzesko|Wirsitz|Wryzysk|wei ri si ke
+Szczebrzeszyn	50.69	22.98	75/0620	Scebzesina|Shchebzheshin|Shhebreshin|Shhebzheshin|shen qie bu re shen|szbzsyn
+Słoneczne	49.82	19.03	83/2461	Sloneczne
+Debrzno	53.54	17.24	82/2203	Debzhno|Debzno|Dobrzyno|Fredlad|Preussisch Friedland|dai bu ri nuo
+Jaworzyna Śląska	50.91	16.43	72/0219	Avorjina Sleska|Javozhina Shl'onska|Javozhina Slonska|Javozhina-Shl'ons'ka|Javozhina-Sljonska|Javozina Slonska|Koenigszelt|Königszelt|xi long si ke de qu ya wo ri na
+Szczytna	50.41	16.45	72/0208	Scitna|Shchitna|Shhitna|Zhitna
+Reszel	54.05	21.15	85/2808	Rehshal'|Resel|Resela|Reshel|Reshel'|Reslius|Rossel|lei xie er|resheru
+Małkinia Górna	52.69	22.03	78/1416	Malkinia Gorna|Malkinia|Małkinia
+Jordanów	49.65	19.83	77/1215	Jordanov|Jordanova|Jordanuv|yue er da nu fu
+Oleszyce	50.17	23.03	80/1809
+Otmuchów	50.47	17.17	79/1607	Odmuchow|Otmuhova|Otmukhov|Otmukhuv|Ottmachau|ao te mu hu fu
+Markłowice	50.02	18.52	83/2415	Marklowice
+Żołynia	50.16	22.31	80/1810	Zolynia
+Komorniki	52.34	16.81	86/3021
+Strzałkowo	52.31	17.82	86/3023	Strzalkowo
+Komorów	52.15	20.82	78/1421
+Zagórz	49.51	22.27	80/1817	Zagirja|Zagoza|Zagozh|Zaguzh|zgwrd|zha gu ri
+Iłża	51.16	21.24	78/1425	Ilza|Ilzha|yi wu zha
+Nowogród Bobrzański	51.80	15.24	76/0809	Comuna de Nowogrod Bobrzanski|Gmina Novogrud-Bobzhans'kij|Gmina Nowogrod Bobrzanski|Naumburg|Naumburg Bober|Naumburg am Bober|Novogrud-Bobzhan'skij|Nowy Zamek
+Janowiec Wielkopolski	52.76	17.49	73/0419	Janovec'-Vel'kopol's'kij|Janovec-Vel'kopol'skij|Janoveca Velkopolska|Janovjec Vjelkopolski|Janowiec|da bo lan de qu ya nuo wei ci|jnwwyk wylkwpwlsky
+Mysłakowice	50.84	15.78	72/0206	Myslakowice|Zillerthal-Erdmannsdorf
+Czempiń	52.14	16.76	86/3011	Cempina|Chempin|Chempin'|Chempin’|qin ping
+Strzyża	54.39	18.59	82/2261
+Zbąszynek	52.24	15.82	76/0808	Neu Bentschen|Zbonshinek|Zbonsineka|ci bang xi nei ke
+Bierutów	51.12	17.55	72/0214	Beirut|Bernstadt|Bernstadt in Schlesien|Berutov|Berutova|Berutuv|Bjerutov|bie lu tu fu
+Jedlina-Zdrój	50.72	16.35	72/0221	Bad Charlottenbrunn|Bad Charlottenbrunn in Schlesien|Charlottenbrunn|Charlottenbrunn-Zdroj|Edlina-Zdruj|Jedlina Zdroj|Jedlinazdroja|ye de li na-zi de lu yi
+Zebrzydowice	49.88	18.61	83/2403
+Ludwin	51.35	22.91	75/0610	Comuna de Ludwin|Gmina Ljudvin|Gmina Ludwin|Ljudvin
+Piotrków Kujawski	52.55	18.50	73/0411	Piotrkow|Pjotrkov Kujavski|Pjotrkova Kujavska|Pjotrkuv-Kujavs'kij|Pjotrkuv-Kujavskij|ku ya wei de qu bi de ku fu
+Muszyna	49.36	20.90	77/1210	Mushina|Musina|mu xi na|mwsynh
+Wieprz	49.89	19.36	77/1218
+Krzemieniewo	51.86	16.83	86/3013
+Karpacz	50.78	15.76	72/0206
+Jadowniki	49.96	20.64	77/1202
+Nowe Skalmierzyce	51.71	17.99	86/3017
+Odolanów	51.57	17.67	86/3017
+Ciechanowiec	52.68	22.50	81/2013
+Brzeziny Śląskie	50.35	18.98	83/2471
+Górowo Iławeckie	54.29	20.49	85/2801	Gorowo Ilaweckie
+Pcim	49.75	19.97	77/1209
+Istebna	49.56	18.91	83/2403
+Łaskarzew	51.79	21.59	78/1403	Laskarzew
+Duszniki-Zdrój	50.40	16.39	72/0208
+Sołtysowice	51.15	17.07	72/0264	Soltysowice
+Jasienica	49.81	18.92	83/2402
+Budzyń	52.89	16.99	86/3001
+Strachocin-Wojnów	51.10	17.15	72/0264
+Sułkowice	49.82	19.36	77/1218	Sulkowice
+Zator	50.00	19.44	77/1213
+Czarny Bór	50.77	16.13	72/0221
+Jabłonka	49.48	19.69	77/1211	Jablonka
+Rędziny	50.86	19.22	83/2404
+Olszyna	51.07	15.37	72/0210
+Jabłoń Dąbrowa	52.91	22.70	81/2013	Jablon Dabrowa
+Brusy	53.88	17.72	82/2202
+Ruciane-Nida	53.64	21.54	85/2816
+Kcynia	52.99	17.49	73/0410
+Kobiór	50.06	18.93	83/2410
+Żurawica	49.82	22.79	80/1813
+Bulowice	49.88	19.29	77/1213
+Ożarów	50.89	21.67	84/2606
+Zabierzów	50.11	19.80	77/1206
+Raciąż	52.78	20.12	78/1420
+Pisarzowice	49.88	19.15	83/2402
+Leśna	51.02	15.26	72/0210
+Krośniewice	52.26	19.17	74/1002
+Bielsko Południe	49.81	19.04	83/2461	Bielsko Poludnie
+Słopnice	49.68	20.34	77/1207	Slopnice
+Śliwice	53.71	18.17	73/0416
+Biecz	49.74	21.26	77/1205
+Radziechowy	49.65	19.13	83/2417
+Pilzno	49.98	21.29	80/1803
+Supraśl	53.21	23.34	81/2002
+Brześć Kujawski	52.61	18.90	73/0418
+Korsze	54.17	21.14	85/2808
+Dobrzeń Wielki	50.77	17.85	79/1609
+Gdów	49.91	20.20	77/1219
+Kobylnica	54.44	17.00	82/2212
+Zduny	51.65	17.38	86/3012
+Świeradów-Zdrój	50.91	15.34	72/0210
+Wożniki	50.59	19.06	83/2407
+Józefosław	52.10	21.05	78/1418	Jozefoslaw
+Mieroszów	50.67	16.19	72/0221
+Krzepice	50.97	18.73	83/2406
+Rejowiec Fabryczny	51.11	23.25	75/0603
+Koszęcin	50.63	18.84	83/2407
+Ogrodzieniec	50.45	19.52	83/2416
+Ligota	49.90	18.95	83/2402
+Łabiszyn	52.95	17.92	73/0419	Labiszyn
+Milówka	49.56	19.09	83/2417
+Kalwaria Zebrzydowska	49.87	19.68	77/1218
+Rejon alei Kromera	51.13	17.07	72/0264
+Poraj	50.68	19.22	83/2409
+Bestwina	49.90	19.06	83/2402
+Bytom Odrzański	51.73	15.82	76/0804
+Nowy Staw	54.14	19.01	82/2209
+Jasień	51.75	15.01	76/0811
+Golina	52.24	18.09	86/3010
+Cięcina	49.60	19.14	83/2417
+Suchy Las	52.47	16.88	86/3021
+Bobolice	53.96	16.59	87/3209
+Żarki	50.63	19.36	83/2409
+Lipowa	49.68	19.09	83/2417
+Resko	53.77	15.41	87/3218
+Borne Sulinowo	53.58	16.53	87/3215
+Mrocza	53.24	17.60	73/0410
+Słomniki	50.24	20.08	77/1206	Slomniki
+Pietrzykowice	49.70	19.16	83/2417
+Humniska	49.68	22.05	80/1802
+Tułowice	50.60	17.65	79/1609	Tulowice
+Kazimierz Biskupi	52.31	18.17	86/3010
+Pilawa	51.96	21.53	78/1403
+Siechnice	51.03	17.15	72/0223
+Gilowice	49.71	19.31	83/2417
+Szamocin	53.03	17.13	86/3001
+Chęciny	50.80	20.46	84/2604
+Żabno	50.13	20.89	77/1216
+Siepraw	49.91	19.96	77/1209
+Tarnowo Podgórne	52.47	16.66	86/3021
+Węgierska Górka	49.61	19.12	83/2417
+Aniołki	54.36	18.63	82/2261	Aniolki
+Kleczew	52.37	18.18	86/3010
+Kadzidło	53.23	21.46	78/1415	Kadzidlo
+Wojska Polskiego	49.81	19.01	83/2461
+Biały Dunajec	49.37	20.01	77/1217	Bialy Dunajec
+Kamieniec Ząbkowicki	50.53	16.88	72/0224
+Nałęczów	51.29	22.22	75/0614	Naleczow
+Sułoszowa	50.27	19.73	77/1206	Suloszowa
+Czerwieńsk	52.01	15.42	76/0809
+Suszec	50.03	18.79	83/2410
+Babimost	52.16	15.83	76/0809
+Zawidów	51.03	15.06	83
+Lipa Piotrowska	51.17	16.99	72/0264
+Szczucin	50.31	21.07	77/1204
+Lipiany	53.00	14.97	87/3212
+Mirsk	50.97	15.39	72/0212
+Hel	54.60	18.80	82/2211
+Skaryszew	51.31	21.25	78/1425
+Raba Wyżna	49.57	19.88	77/1211
+Kalisz Pomorski	53.30	15.91	87/3203
+Buczkowice	49.73	19.07	83/2402
+Jodłowa	49.87	21.28	80/1803	Jodlowa
+Lipnica Wielka	49.47	19.64	77/1211
+Markowa	50.03	22.33	80/1810
+Rybie	52.15	20.94	78/1421
+Jeleśnia	49.64	19.33	83/2417
+Giedlarowa	50.23	22.41	80/1808
+Płoty	53.80	15.27	87/3205	Ploty
+Kopernika	49.82	19.01	83/2461
+Żelechów	51.81	21.90	78/1403
+Kowalewo Pomorskie	53.15	18.90	73/0405
+Krobia	51.77	16.98	86/3004
+Zacisze-Zalesie-Szczytniki	51.11	17.07	72/0264
+Gąbin	52.40	19.74	78/1419
+Pszczółki	54.17	18.70	82/2204	Pszczolki
+Goleszów	49.74	18.74	83/2403
+Sława	51.88	16.07	76/0812	Slawa
+Nowogrodziec	51.20	15.40	72/0201
+Biała Piska	53.61	22.06	85/2816	Biala Piska
+Serock	52.51	21.07	78/1408
+Dobrodzień	50.73	18.45	79/1608
+Celestynów	52.06	21.39	78/1417
+Baniocha	52.02	21.14	78/1418
+Cmolas	50.30	21.74	80/1806
+Osiek nad Notecią	53.12	17.29	86/3019
+Płaza	50.10	19.46	77/1203	Plaza
+Przeciszów	50.01	19.38	77/1213
+Widawa-Lipa Piotrowska-Polanowice	51.17	17.02	72/0264
+Wielopole Skrzyńskie	49.95	21.61	80/1815
+Sokołów Małopolski	50.23	22.12	80/1816	Sokolow Malopolski
+Skoki	52.67	17.16	86/3028
+Witaszyce	51.94	17.56	86/3006
+Żerniki	51.12	16.92	72/0264
+Ropa	49.59	21.04	77/1205
+Drzewica	51.45	20.48	74/1007
+Wierzbica	51.25	21.08	78/1425
+Przysietnica	49.73	22.05	80/1802
+Strzebiń	50.62	18.90	83/2407
+Wojcieszów	50.95	15.92	72/0226
+Osielsko	53.19	18.08	73/0403
+Chmielnik	50.61	20.75	84/2604
+Jastarnia	54.70	18.68	82/2211
+Grunwaldzkie	49.82	19.06	83/2461
+Świerklany Górne	50.03	18.59	83/2412
+Tarczyn	51.98	20.83	78/1418
+Hyżne	49.92	22.18	80/1816
+Kościelisko	49.29	19.89	77/1217
+Niedrzwica Duża	51.11	22.39	75/0609
+Spytkowice	50.00	19.51	77/1218
+Jankowice Rybnickie	50.04	18.55	83/2412
+Iłowa	51.50	15.20	76/0810	Ilowa
+Małogoszcz	50.81	20.26	84/2602	Malogoszcz
+Bystra	49.76	19.06	83/2402
+Śródmieście Bielsko	49.82	19.04	83/2461
+Pęczniew	51.80	18.72	74/1011
+Ujście	53.05	16.73	86/3019
+Borzęcin	50.07	20.71	77/1202
+Targanice	49.81	19.32	77/1218
+Nowe Miasto nad Pilicą	51.62	20.58	78/1406
+Porąbka	49.82	19.22	83/2402
+Mikołajki	53.80	21.57	85/2810	Mikolajki
+Podkowa Leśna	52.12	20.73	78/1405
+Szczekociny	50.63	19.82	83/2416
+Okonek	53.54	16.85	86/3031
+Nakło	50.44	18.91	83/2413	Naklo
+Brańsk	52.74	22.84	81/2003
+VII Dwór	54.39	18.57	82/2261
+Opatówek	51.74	18.22	86/3007
+Polanka Wielka	49.99	19.33	77/1213
+Tarnów Opolski	50.58	18.08	79/1609
+Wola Żarczycka	50.29	22.25	80/1808
+Żarki	50.08	19.35	77/1203
+Świerklaniec	50.44	18.94	83/2413
+Lubomia	50.04	18.31	83/2415
+Chybie	49.90	18.83	83/2403
+Andrespol	51.73	19.64	74/1006
+Przedbórz	51.09	19.87	74/1012
+Barwice	53.74	16.36	87/3215
+Kępice	54.24	16.89	82/2212
+Jejkowice	50.11	18.47	83/2412
+Gierałtowice	50.22	18.73	83/2405	Gieraltowice
+Łeba	54.76	17.56	82/2208	Leba
+Prochowice	51.27	16.37	72/0209
+Ośno Lubuskie	52.45	14.88	76/0805
+Roczyny	49.85	19.32	77/1218
+Besko	49.59	21.95	80/1817
+Czemierniki	51.67	22.64	75/0615
+Jugów	50.63	16.52	72/0208
+Kiełczów	51.14	17.18	72/0223	Kielczow
+Krościenko Wyżne	49.68	21.83	80/1807
+Radgoszcz	50.21	21.11	77/1204
+Rytro	49.49	20.67	77/1210
+Pruchnik	49.91	22.52	80/1804
+Jedlnia-Letnisko	51.43	21.34	78/1425
+Byczyna	51.11	18.21	79/1604
+Jabłonowo Pomorskie	53.39	19.16	73/0402	Jablonowo Pomorskie
+Skrzyszów	49.99	21.06	77/1216
+Kargowa	52.07	15.86	76/0809
+Nowa Wieś	49.91	19.22	77/1213
+Skała	50.23	19.85	77/1206	Skala
+Toszek	50.45	18.52	83/2405
+Michałowo	53.03	23.61	81/2002	Michalowo
+Małomice	51.56	15.45	76/0810	Malomice
+Sompolno	52.39	18.50	86/3010
+Krajenka	53.30	16.99	86/3031
+Tworóg	50.53	18.72	83/2413
+Czarny Dunajec	49.44	19.85	77/1211
+Kosina	50.07	22.33	80/1810
+Przeróbka	54.37	18.68	82/2261
+Koniaków	49.55	18.95	83/2403
+Rymanów	49.58	21.87	80/1807
+Gołkowice	49.91	18.51	83/2415	Golkowice
+Skórcz	53.79	18.53	82/2213
+Mieszkowice	52.79	14.49	87/3206
+Miłosław	52.20	17.49	86/3030	Miloslaw
+Mszana	49.97	18.53	83/2415
+Górki Wielkie	49.78	18.83	83/2403
+Nowa Wola	52.09	20.97	78/1418
+Szczuczyn	53.56	22.29	81/2004
+Halinów	52.23	21.36	78/1412
+Mnich	49.89	18.81	83/2403
+Skępe	52.87	19.36	73/0408
+Osobnica	49.71	21.40	80/1805
+Wieprz	49.65	19.18	83/2417
+Lubicz Górny	53.03	18.77	73/0415
+Wojnicz	49.96	20.84	77/1216
+Poronin	49.34	20.00	77/1217
+Chrzanów	50.77	22.60	75/0605
+Dolne Przedmieście	49.83	19.04	83/2461
+Blizne	49.75	21.97	80/1802
+Jemielnica	50.55	18.38	79/1611
+Krasne	50.06	22.09	80/1816
+Krościenko nad Dunajcem	49.44	20.43	77/1211
+Kłaj	49.99	20.30	77/1219	Klaj
+Kowal	52.53	19.15	73/0418
+Unisław	53.21	18.39	73/0404	Unislaw
+Kazimierz Dolny	51.32	21.96	75/0614
+Kock	51.64	22.44	75/0608
+Maślice Wielkie	51.16	16.93	72/0264
+Chmielnik	49.97	22.15	80/1816
+Kobiernice	49.85	19.22	83/2402
+Pogwizdów	49.80	18.60	83/2403
+Rybarzowice	49.73	19.10	83/2402
+Złoczew	51.42	18.60	74/1014	Zloczew
+Rajcza	49.51	19.11	83/2417
+Tenczynek	50.12	19.61	77/1206
+Skrzyszów	49.95	18.49	83/2415
+Świerklany Dolne	50.02	18.58	83/2412
+Strumień	49.92	18.77	83/2403
+Kotlin	51.92	17.65	86/3006
+Wierzawice	50.24	22.45	80/1808
+Mazańcowice	49.86	18.98	83/2402
+Balin	50.17	19.38	77/1203
+Brzóza Królewska	50.24	22.33	80/1808
+Radoszyce	51.07	20.26	84/2605
+Warta	51.71	18.62	74/1014
+Łososina Dolna	49.75	20.63	77/1210	Lososina Dolna
+Żernica	50.25	18.62	83/2405
+Gozdnica	51.44	15.10	76/0810
+Tarnogród	50.36	22.74	75/0602
+Tyczyn	49.96	22.03	80/1816
+Spytkowice	49.58	19.83	77/1211
+Jeziorany	53.98	20.75	85/2814
+Kolonowskie	50.65	18.38	79/1611
+Gołańcz	52.94	17.30	86/3028	Golancz
+Wieliszew	52.45	20.97	78/1408
+Tuliszków	52.08	18.30	86/3027
+Haczów	49.66	21.90	80/1802
+Rzgów	51.66	19.49	74/1006
+Mrozy	52.17	21.80	78/1412
+Alwernia	50.06	19.54	77/1203
+Przecław	53.37	14.47	87/3211	Przeclaw
+Bełk	50.13	18.72	83/2412	Belk
+Nekla	52.36	17.41	86/3030
+Zakroczym	52.43	20.61	78/1414
+Lubraniec	52.54	18.83	73/0418
+Nędza	50.16	18.31	83/2411
+Piasek	50.01	18.95	83/2410
+Straconka	49.80	19.09	83/2461
+Gromnik	49.84	20.96	77/1216
+Rakoniewice	52.14	16.27	86/3005
+Piecki	53.76	21.34	85/2810
+Gorzkowice	51.22	19.60	74/1010
+Wyry	50.13	18.90	83/2408
+Moszczenica	49.74	21.09	77/1205
+Szczerców	51.33	19.11	74/1001
+Stryków	51.90	19.61	74/1020
+Zwierzyniec	50.61	22.98	75/0620
+Cisiec	49.59	19.11	83/2417
+Garbatka-Letnisko	51.48	21.61	78/1407
+Kończyce Małe	49.86	18.63	83/2403	Konczyce Male
+Łasin	53.52	19.09	73/0406	Lasin
+Gostyń	50.11	18.88	83/2408
+Chociwel	53.47	15.33	87/3214
+Zblewo	53.93	18.32	82/2213
+Wyspa Sobieszewska	54.33	18.89	82/2261
+Dobrzyca	51.87	17.60	86/3020
+Inwałd	49.86	19.39	77/1218	Inwald
+Leszno	52.26	20.59	78/1432
+Nieporęt	52.43	21.03	78/1408
+Kaźmierz	52.51	16.58	86/3024
+Biała Rawska	51.81	20.47	74/1013	Biala Rawska
+Maszewo	53.50	15.06	87/3204
+Czarna Woda	53.84	18.10	82/2213
+Łużna	49.71	21.05	77/1205	Luzna
+Dębnica Kaszubska	54.38	17.16	82/2212
+Bielany Wrocławskie	51.04	16.97	72/0223	Bielany Wroclawskie
+Bojszowy	50.06	19.10	83/2414
+Łobżenica	53.26	17.26	86/3019	Lobzenica
+Przyszowice	50.25	18.75	83/2405
+Pyzdry	52.17	17.69	86/3030
+Henryków	50.65	17.01	72/0224
+Kraczkowa	50.04	22.17	80/1810
+Lubień	49.72	19.98	77/1209
+Sidzina	49.59	19.71	77/1215
+Ćmielów	50.89	21.51	84/2607
+Kańczuga	49.98	22.41	80/1814
+Zagórzyce	50.02	21.68	80/1815
+Ślesin	52.37	18.31	86/3010
+Dobiegniew	52.97	15.75	76/0806
+Miejska Górka	51.66	16.96	86/3022
+Niemce	51.36	22.64	75/0609
+Włoszakowice	51.93	16.36	86/3013	Wloszakowice
+Piaski	51.88	17.07	86/3004
+Międzybrodzie Bialskie	49.79	19.20	83/2417
+Zebrzydowice	50.10	18.50	83/2473
+Syrynia	50.02	18.35	83/2415
+Aleksandrów	50.47	22.89	75/0602
+Laskowa	49.76	20.45	77/1207
+Kobylin	51.72	17.23	86/3012
+Czyżowice	49.98	18.40	83/2415
+Żabnica	49.58	19.16	83/2417
+Glinojeck	52.82	20.29	78/1402
+Baborów	50.16	17.99	79/1602
+Szynwałd	49.97	21.12	77/1216	Szynwald
+Niemcza	50.72	16.84	72/0202
+Jaworzynka	49.54	18.87	83/2403
+Czarnowąsy	50.73	17.90	79/1609
+Rzyki	49.81	19.40	77/1218
+Dobra	49.72	20.25	77/1207
+Domaradz	49.79	21.95	80/1802
+Kamienica	49.58	20.35	77/1207
+Malczyce	51.22	16.49	72/0218
+Stara Wieś	49.72	22.00	80/1802
+Tokarnia	49.73	19.87	77/1209
+Zalesie Górne	52.03	21.04	78/1418
+Zabrzeg	49.92	18.94	83/2402
+Piszczac	51.98	23.38	75/0601
+Turza Śląska	49.97	18.44	83/2415
+Trzebownisko	50.08	22.04	80/1816
+Kunów	50.96	21.28	84/2607
+Krasnobród	50.55	23.21	75/0620
+Kurzętnik	53.40	19.58	85/2812
+Kaczyce	49.83	18.59	83/2403
+Izabelin	52.30	20.82	78/1432
+Werbkowice	50.75	23.76	75/0604
+Lisia Góra	50.08	21.04	77/1216
+Bobowa	49.71	20.95	77/1205
+Olszynka	54.34	18.67	82/2261
+Kolbudy	54.27	18.47	82/2204
+Poświętne	51.16	17.03	72/0264
+Węgorzyno	53.54	15.56	87/3218
+Chróścice	50.78	17.81	79/1609
+Grabownica Starzeńska	49.66	22.08	80/1802
+Grębów	50.57	21.87	80/1820
+Jasienica	53.59	14.54	87/3211
+Kozłowo	53.31	20.29	85/2811	Kozlowo
+Kołbiel	52.06	21.48	78/1417	Kolbiel
+Kunice Żarskie	51.60	15.16	76/0811
+Mysiadło	52.10	21.02	78/1418	Mysiadlo
+Osielec	49.68	19.78	77/1215
+Przygodzice	51.59	17.82	86/3017
+Smętowo Graniczne	53.75	18.69	82/2213
+Słońsk	52.56	14.81	76/0807	Slonsk
+Wawrzeńczyce	50.11	20.32	77/1206
+Wierzchosławice	50.02	20.86	77/1216	Wierzchoslawice
+Zaklików	50.76	22.10	80/1818
+Świlcza	50.07	21.90	80/1816
+Radomyśl Wielki	50.20	21.28	80/1811
+Recz	53.26	15.55	87/3202
+Ryn	53.94	21.55	85/2806
+Węgliniec	51.29	15.23	72/0225
+Sztutowo	54.33	19.18	82/2210
+Zubrzyca Górna	49.56	19.65	77/1211
+Margonin	52.97	17.09	86/3001
+Myszyniec	53.38	21.35	78/1415
+Kaniów	49.94	19.05	83/2402
+Zagórów	52.17	17.90	86/3023
+Osobowice-Rędzin	51.17	16.98	72/0264
+Zagórze	50.09	19.40	77/1203
+Straszyn	54.27	18.58	82/2204
+Rogów	49.99	18.35	83/2415
+Bojanowo	51.71	16.75	86/3022
+Polanów	54.12	16.69	87/3209
+Kałuszyn	52.21	21.81	78/1412	Kaluszyn
+Osina	53.60	15.01	87/3204
+Odrzykoń	49.74	21.74	80/1807
+Wielbark	53.40	20.95	85/2817
+Lwówek	52.45	16.18	86/3015
+Drobin	52.74	19.99	78/1419
+Zielonki	50.12	19.92	77/1206
+Jasień	49.97	20.57	77/1202
+Daleszyce	50.80	20.81	84/2604
+Uniejów	51.97	18.79	74/1011
+Bobrowniki	50.38	18.99	83/2401
+Kamionka Wielka	49.57	20.82	77/1210
+Albigowa	50.01	22.22	80/1810
+Grojec	49.98	19.24	77/1213
+Pilchowice	50.22	18.56	83/2405
+Ryjewo	53.84	18.96	82/2207
+Kaczory	53.10	16.88	86/3019
+Dziwnów	54.03	14.77	87/3207
+Konopiska	50.73	19.01	83/2404
+Bystra	49.65	19.78	77/1215
+Czudec	49.94	21.84	80/1819
+Stróża	49.80	19.92	77/1209
+Zembrzyce	49.78	19.60	77/1215
+Łagiewniki	50.79	16.84	72/0202	Lagiewniki
+Leśnica	50.43	18.19	79/1611
+Trawniki	51.14	23.00	75/0617
+Biała Wschód	49.83	19.06	83/2461	Biala Wschod
+Łącko	49.56	20.44	77/1210	Lacko
+Gaszowice	50.11	18.43	83/2412
+Lubasz	52.85	16.52	86/3002
+Kamieńsk	51.20	19.50	74/1012
+Łęgowo	54.23	18.64	82/2204	Legowo
+Poniec	51.76	16.81	86/3004
+Dopiewo	52.36	16.68	86/3021
+Cegłów	52.15	21.74	78/1412	Ceglow
+Osięciny	52.63	18.72	73/0411
+Pieniężno	54.24	20.13	85/2802
+Jankowice	50.00	18.99	83/2410
+Sonina	50.06	22.27	80/1810
+Sulmierzyce	51.61	17.53	86/3012
+Przechlewo	53.80	17.25	82/2203
+Nowe Miasteczko	51.69	15.73	76/0804
+Jawornik	49.86	19.89	77/1209
+Wilamowice	49.92	19.15	83/2402
+Pełczyce	53.04	15.30	87/3202	Pelczyce
+Chorzele	53.26	20.90	78/1422
+Kamesznica	49.56	19.02	83/2417
+Kurów	51.39	22.19	75/0614
+Kłomnice	50.92	19.36	83/2404	Klomnice
+Ryglice	49.88	21.14	77/1216
+Brzeźnica	50.10	21.48	80/1803
+Głogoczów	49.89	19.87	77/1209	Glogoczow
+Iłowo -Osada	53.17	20.29	85/2803	Ilowo -Osada
+Kasina Wielka	49.73	20.14	77/1207
+Komprachcice	50.64	17.83	79/1609
+Medyka	49.81	22.92	80/1813
+Pysznica	50.57	22.13	80/1818
+Radziszów	49.94	19.82	77/1206
+Tworków	50.01	18.24	83/2411
+Łambinowice	50.54	17.56	79/1607	Lambinowice
+Łętownia	49.70	19.87	77/1215	Letownia
+Frydrychowice	49.90	19.42	77/1218
+Smolec	51.07	16.88	72/0223
+Boronów	50.67	18.91	83/2407
+Radłów	50.08	20.85	77/1216	Radlow
+Wąsosz	51.56	16.69	72/0204
+Wyszogród	52.39	20.19	78/1419
+Izbica Kujawska	52.42	18.76	73/0418
+Sławięcice	50.37	18.32	79/1603	Slawiecice
+Rudy	50.19	18.45	83/2411
+Międzylesie	50.15	16.67	72/0208
+Bardo	50.51	16.74	72/0224
+Walim	50.70	16.44	72/0221
+Polskich Skrzydeł	49.81	19.00	83/2461	Polskich Skrzydel
+Knyszyn	53.31	22.92	81/2008
+Złoty Stok	50.44	16.88	72/0224	Zloty Stok
+Rogoźnik	50.39	19.04	83/2401
+Czernikowo	52.95	18.94	73/0415
+Nowy Wiśnicz	49.91	20.46	77/1201
+Wola Filipowska	50.13	19.58	77/1206
+Dębe Wielkie	52.20	21.44	78/1412
+Wąchock	51.07	21.01	84/2611
+Kwilcz	52.56	16.09	86/3014
+Książ Wielkopolski	52.06	17.24	86/3026
+Wysoka	53.18	17.08	86/3019
+Bełżec	50.38	23.44	75/0618	Belzec
+Stoczek Łukowski	51.96	21.97	75/0611	Stoczek Lukowski
+Wręczyca Wielka	50.85	18.92	83/2406
+Psary	50.38	19.12	83/2401
+Golczewo	53.82	14.98	87/3207
+Pogórska Wola	50.02	21.16	77/1216
+Bukowina Tatrzańska	49.34	20.11	77/1217
+Horyniec-Zdrój	50.19	23.36	80/1809
+Kamień	50.34	22.14	80/1816
+Krynki	53.26	23.77	81/2011
+Lubicz Dolny	53.03	18.75	73/0415
+Nawojowa	49.57	20.74	77/1210
+Skarżysko Kościelne	51.14	20.91	84/2610
+Tolkmicko	54.32	19.53	85/2804
+Tymbark	49.73	20.33	77/1207
+Iwkowa	49.82	20.59	77/1202
+Michałowice	52.17	20.88	78/1421	Michalowice
+Rzeszotary	49.95	19.97	77/1206
+Rydzyna	51.79	16.67	86/3013
+Miłakowo	54.01	20.07	85/2815	Milakowo
+Prószków	50.58	17.87	79/1609
+Chwaszczyno	54.44	18.42	82/2205
+Mierzęcice	50.45	19.13	83/2401
+Milejów	51.23	22.92	75/0610
+Majdan Królewski	50.38	21.75	80/1806
+Piekoszów	50.88	20.46	84/2604
+Białowieża	52.70	23.87	81/2005	Bialowieza
+Czyżew	52.80	22.31	81/2013
+Krzemienica	50.06	22.18	80/1810
+Rejon ulicy Borowskiej-Południe	51.08	17.03	72/0264	Rejon ulicy Borowskiej-Poludnie
+Mikuszowice Krakowskie	49.79	19.08	83/2461
+Chełmiec	49.63	20.66	77/1210	Chelmiec
+Cybinka	52.19	14.80	76/0805
+Janów Podlaski	52.19	23.21	75/0601
+Annopol	50.89	21.86	75/0607
+Kowale	51.13	17.10	72/0264
+Kłecko	52.63	17.43	86/3003	Klecko
+Sławatycze	51.76	23.55	75/0601	Slawatycze
+Niechobrz	49.99	21.88	80/1816
+Rudnik	49.85	19.85	77/1209
+Czeremcha	52.52	23.35	81/2005
+Święciechowa	51.86	16.50	86/3013
+Gościno	54.05	15.65	87/3208
+Piaski	51.14	22.85	75/0617
+Letnica	54.39	18.65	82/2261
+Długołęka	51.18	17.19	72/0223	Dlugoleka
+Różan	52.89	21.39	78/1411
+Mirosławiec	53.34	16.09	87/3217	Miroslawiec
+Czerniejewo	52.43	17.49	86/3003
+Biała	50.39	17.66	79/1610	Biala
+Mogilany	49.94	19.89	77/1206
+Ryczów	49.98	19.55	77/1218
+Łukowa	50.37	22.94	75/0602	Lukowa
+Białośliwie	53.10	17.13	86/3019	Bialosliwie
+Bielsk	52.67	19.80	78/1419
+Długie	49.58	22.04	80/1817	Dlugie
+Siennica	52.09	21.62	78/1412
+Skawica	49.68	19.62	77/1215
+Brzostek	49.88	21.41	80/1803
+Krupski Młyn	50.57	18.62	83/2413	Krupski Mlyn
+Wolbórz	51.50	19.83	74/1010
+Banino	54.39	18.41	82/2205
+Mszana Górna	49.66	20.10	77/1207
+Koszyce Wielkie	49.98	20.95	77/1216
+Brody	49.87	19.70	77/1218
+Moszczenica	51.50	19.72	74/1010
+Pawłowice-Kłokoczyce	51.16	17.10	72/0264	Pawlowice-Klokoczyce
+Łęknica	51.54	14.74	76/0811	Leknica
+Przytkowice	49.92	19.69	77/1218
+Rybno	53.38	19.93	85/2803
+Dziergowice	50.24	18.29	79/1603
+Góra	49.98	19.10	83/2410
+Zarzecze	50.53	22.20	80/1812
+Biała Północ	49.84	19.06	83/2461	Biala Polnoc
+Białka	49.69	19.67	77/1215	Bialka
+Prostki	53.70	22.43	85/2805
+Ludwikowice Kłodzkie	50.62	16.46	72/0208	Ludwikowice Klodzkie
+Pasym	53.65	20.79	85/2817
+Koszarawa	49.64	19.40	83/2417
+Lipnica Mała	49.52	19.63	77/1211	Lipnica Mala
+Koprzywnica	50.59	21.58	84/2609
+Frombork	54.36	19.68	85/2802
+Miedzno	50.97	18.98	83/2406
+Borek Wielkopolski	51.92	17.24	86/3004
+Osie	53.60	18.34	73/0414
+Wola Batorska	50.05	20.27	77/1219
+Juszczyn	49.69	19.69	77/1215
+Tychowo	53.93	16.26	87/3201
+Grzechynia	49.71	19.65	77/1215
+Kotuń	52.18	22.07	78/1426
+Bolesław	50.30	19.48	77/1212	Boleslaw
+Bralin	51.29	17.90	86/3008
+Damasławek	52.84	17.50	86/3028	Damaslawek
+Dobre	52.68	18.58	73/0411
+Duczki	52.36	21.29	78/1434
+Gardeja	53.61	18.95	82/2207
+Karsin	53.91	17.92	82/2206
+Mieścisko	52.74	17.33	86/3028
+Miękinia	51.19	16.74	72/0218
+Niebieszczany	49.50	22.16	80/1817
+Nienadowa	49.83	22.43	80/1813
+Poręba Spytkowska	49.94	20.55	77/1202
+Rokietnica	49.90	22.64	80/1804
+Rzezawa	49.99	20.52	77/1201
+Teresin	52.20	20.42	78/1428
+Trzebież	53.66	14.52	87/3211
+Połomia	49.99	18.55	83/2415	Polomia
+Wilkołaz	51.01	22.35	75/0607	Wilkolaz
+Osiedle-Nowiny	50.82	20.54	84/2661
+Zaborze	50.02	19.24	77/1213
+Koziegłowy	50.60	19.16	83/2409	Kozieglowy
+Czarna	50.07	21.26	80/1803
+Komorowice Śląskie	49.85	19.03	83/2461
+Świerzawa	51.01	15.90	72/0226
+Niedźwiada	49.99	21.52	80/1815
+Torzym	52.31	15.08	76/0807
+Trzcińsko Zdrój	52.96	14.61	87/3206
+Lipsk	53.73	23.40	81/2001
+Bisztynek	54.09	20.90	85/2801
+Książenice	50.16	18.60	83/2412
+Mogielnica	51.69	20.72	78/1406
+Niegowonice	50.39	19.42	83/2416
+Zabłudów	53.01	23.34	81/2002	Zabludow
+Wydminy	53.98	22.03	85/2806
+Ołpiny	49.81	21.20	77/1216	Olpiny
+Pruchna	49.87	18.68	83/2403
+Radwanice	51.05	17.11	72/0223
+Kobylanka	49.67	21.22	77/1205
+Gorzyce	49.96	18.40	83/2415
+Drawno	53.22	15.76	87/3202
+Herby	50.75	18.89	83/2407
+Józefów	50.48	23.05	75/0602
+Stawiski	53.38	22.15	81/2006
+Radków	50.50	16.40	72/0208
+Pielgrzymowice	49.91	18.65	83/2410
+Budzów	49.78	19.67	77/1215
+Doruchów	51.42	18.08	86/3018
+Lubenia	49.93	21.93	80/1816
+Ludźmierz	49.47	19.98	77/1211
+Popielów	50.83	17.74	79/1609
+Przytoczna	52.58	15.68	76/0803
+Trzcinica	49.74	21.42	80/1805
+Wysoka	50.04	22.26	80/1810
+Złotniki Kujawskie	52.90	18.15	73/0407	Zlotniki Kujawskie
+Podwilk	49.55	19.74	77/1211
+Ciężkowice	49.79	20.97	77/1216
+Ujsoły	49.48	19.14	83/2417	Ujsoly
+Maniowy	49.46	20.26	77/1211
+Dobroszyce	51.27	17.34	72/0214
+Wzgórze Mickiewicza	54.34	18.61	82/2261
+Człopa	53.09	16.12	87/3217	Czlopa
+Rychwał	52.07	18.17	86/3010	Rychwal
+Dobrzany	53.36	15.43	87/3214
+Międzybórz	51.40	17.67	72/0214
+Siedliska	49.87	21.00	77/1216
+Łyse	53.36	21.56	78/1415	Lyse
+Zbrosławice	50.42	18.75	83/2413	Zbroslawice
+Gnojnik	49.89	20.61	77/1202
+Żarki-Letnisko	50.62	19.28	83/2409
+Kamień Krajeński	53.53	17.52	73/0413
+Łaszczów	50.53	23.73	75/0618	Laszczow
+Waksmund	49.48	20.08	77/1211
+Wiązów	50.81	17.20	72/0217
+Żelistrzewo	54.68	18.42	82/2211
+Dobra	53.59	15.31	87/3218
+Miłomłyn	53.76	19.84	85/2815	Milomlyn
+Szepietowo	52.87	22.54	81/2013
+Trzciel	52.37	15.87	76/0803
+Olsztyn	50.75	19.27	83/2404
+Raczki	53.99	22.78	81/2012
+Żurowa	49.83	21.17	77/1216
+Miedziana Góra	50.94	20.55	84/2604
+Piekielnik	49.48	19.77	77/1211
+Mrzezino	54.65	18.43	82/2211
+Bieńkówka	49.78	19.77	77/1215
+Branice	50.05	17.79	79/1602
+Dywity	53.84	20.48	85/2814
+Gorzów Śląski	51.03	18.42	79/1608
+Niechanowo	52.47	17.68	86/3003
+Padew Narodowa	50.44	21.50	80/1811
+Pruszcz	53.33	18.20	73/0414
+Trzciana	50.07	21.84	80/1816
+Wola Radziszowska	49.91	19.79	77/1206
+Paniówki	50.23	18.78	83/2405
+Przystajń	50.88	18.69	83/2406
+Młyniska	54.38	18.63	82/2261	Mlyniska
+Lubichowo	53.85	18.40	82/2213
+Dobrzyń nad Wisłą	52.64	19.32	73/0408	Dobrzyn nad Wisla
+Kaliska	53.91	18.22	82/2213
+Międzyrzecze Górne	49.84	18.94	83/2402
+Czchów	49.84	20.68	77/1202
+Kowale-Popiele	51.13	17.10	72/0264
+Lubiana	54.11	17.87	82/2206
+Stanowice	50.13	18.67	83/2412
+Godziszów	50.75	22.50	75/0605
+Zalas	50.08	19.62	77/1206
+Pietrowice Wielkie	50.08	18.09	83/2411
+Połajewo	52.80	16.73	86/3002	Polajewo
+Szerzyny	49.81	21.25	77/1216
+Bachowice	49.96	19.49	77/1218
+Filipów	54.18	22.62	81/2012
+Kisielice	53.61	19.26	85/2807
+Jerzmanowice	50.21	19.75	77/1206
+Bodzentyn	50.94	20.96	84/2604
+Obrzycko	52.70	16.53	86/3024
+Godziszka	49.71	19.08	83/2402
+Grodzisko Górne	50.19	22.44	80/1808
+Łukowica	49.61	20.48	77/1207	Lukowica
+Wysoka Głogowska	50.16	22.02	80/1816	Wysoka Glogowska
+Suchowola	53.58	23.11	81/2011
+Biały Bór	53.90	16.84	87/3215	Bialy Bor
+Kowale Oleckie	54.16	22.42	85/2813
+Końskowola	51.41	22.05	75/0614
+Nowa Wieś Wielka	52.97	18.09	73/0403
+Ostrów Lubelski	51.49	22.85	75/0608
+Somonino	54.28	18.20	82/2205
+Jedwabne	53.29	22.30	81/2007
+Prusice	51.37	16.96	72/0220
+Jerzmanowo-Jarnołtów-Strachowice-Osiniec	51.12	16.86	72/0264	Jerzmanowo-Jarnoltow-Strachowice-Osiniec
+Białka Tatrzańska	49.39	20.11	77/1217	Bialka Tatrzanska
+Białobrzegi	50.10	22.32	80/1810	Bialobrzegi
+Bystrzyca	50.96	17.40	72/0215
+Golcowa	49.77	22.03	80/1802
+Lipka	53.50	17.25	86/3031
+Raniżów	50.26	21.97	80/1806
+Sobolew	51.74	21.66	78/1403
+Stanisławów	52.29	21.55	78/1412	Stanislawow
+Stężyca	54.21	17.96	82/2205
+Szaflary	49.43	20.03	77/1211
+Trzemeśnia	49.83	20.02	77/1209
+Zaniemyśl	52.16	17.16	86/3025
+Wysoka Strzyżowska	49.83	21.74	80/1819
+Klecza Dolna	49.88	19.54	77/1218
+Nowa Wieś Lęborska	54.56	17.73	82/2208
+Tomice	49.90	19.48	77/1218
+Mielno	54.26	16.06	87/3209
+Sieniawa	50.18	22.61	80/1814
+Sawin	51.27	23.43	75/0603
+Bujaków	49.85	19.19	83/2402
+Grabiszyn	51.09	16.98	72/0264
+Hażlach	49.81	18.65	83/2403
+Łękawica	49.72	19.26	83/2417	Lekawica
+Lipinki	49.67	21.29	77/1205
+Gromadka	51.36	15.76	72/0201
+Krzanowice	50.02	18.12	83/2411
+Szczerbice	50.09	18.45	83/2412
+Trąbki	51.95	21.60	78/1403
+Tyszowce	50.62	23.70	75/0618
+Witkowice	49.91	19.28	77/1213
+Stanisław Dolny	49.90	19.65	77/1218	Stanislaw Dolny
+Błaszki	51.65	18.43	74/1014	Blaszki
+Osieczna	51.90	16.68	86/3013
+Piątek	52.07	19.48	74/1004
+Błażowa	49.89	22.10	80/1816	Blazowa
+Staroźreby	52.63	19.99	78/1419
+Biała Śródmieście	49.82	19.05	83/2461	Biala Srodmiescie
+Lelów	50.68	19.63	83/2404
+Rogowo	52.72	17.65	73/0419
+Żerków	52.07	17.56	86/3006
+Dukla	49.56	21.68	80/1807
+Świątniki Górne	49.93	19.95	77/1206
+Lachowice	49.72	19.47	77/1215
+Zagórnik	49.84	19.38	77/1218
+Rejowiec	51.09	23.28	75/0603
+Zalewo	53.85	19.61	85/2807
+Koczała	53.90	17.07	82/2203	Koczala
+Pierściec	49.83	18.81	83/2403
+Słubice	52.37	19.94	78/1419	Slubice
+Stryszów	49.83	19.62	77/1218
+Adamów	51.74	22.26	75/0611
+Bojano	54.47	18.38	82/2215
+Brzezinka	50.04	19.19	77/1213
+Czernica	50.08	18.40	83/2412
+Duszniki	52.45	16.41	86/3024
+Janowice Wielkie	50.88	15.92	72/0206
+Jasienica Rosielna	49.75	21.94	80/1802
+Lanckorona	49.84	19.72	77/1218
+Mirzec	51.13	21.06	84/2611
+Naprawa	49.65	19.88	77/1215
+Ochotnica Dolna	49.53	20.34	77/1211
+Ochotnica Górna	49.51	20.24	77/1211
+Radwanice	51.57	15.95	72/0216
+Stare Kurowo	52.86	15.68	76/0806
+Walce	50.37	18.00	79/1605
+Wola Krzysztoporska	51.34	19.58	74/1010
+Żórawina	50.98	17.04	72/0223
+Narol	50.35	23.33	80/1809
+Kobierzyce	50.97	16.94	72/0223
+Leśna	49.67	19.13	83/2417
+Przeginia	50.24	19.69	77/1206
+Drogomyśl	49.87	18.76	83/2403
+Filipowice	50.16	19.57	77/1206
+Kosów Lacki	52.60	22.15	78/1429
+Gorzyczki	49.95	18.40	83/2415
+Nowogród	53.23	21.88	81/2007
+Rząska	50.10	19.85	77/1206
+Myślachowice	50.19	19.48	77/1203
+Ustronie Morskie	54.22	15.76	87/3208
+Raszków	51.72	17.73	86/3017
+Straszydle	49.90	21.98	80/1816
+Gorzyce Wielkie	51.64	17.73	86/3017
+Drohiczyn	52.40	22.66	81/2010
+Lipusz	54.10	17.78	82/2206
+Stepnica	53.65	14.63	87/3204
+Wilcza	50.19	18.60	83/2405
+Garbów	51.36	22.33	75/0609
+Trzebunia	49.79	19.85	77/1209
+Izdebnik	49.87	19.77	77/1218
+Wesoła	49.80	22.10	80/1802	Wesola
+Truskolasy	50.87	18.83	83/2406
+Sępopol	54.27	21.01	85/2801
+Warlubie	53.59	18.63	73/0414
+Jabłonna	51.09	22.59	75/0609	Jablonna
+Granowo	52.22	16.53	86/3005
+Osiek	50.52	21.44	84/2612
+Dolice	53.19	15.20	87/3214
+Długosiodło	52.76	21.59	78/1435	Dlugosiodlo
+Ochaby	49.84	18.77	83/2403
+Brzeziny	50.77	20.57	84/2604
+Pogorzela	51.82	17.23	86/3004
+Sulików	51.08	15.07	72/0225
+Szadek	51.69	18.98	74/1019
+Sławoborze	53.89	15.71	87/3216	Slawoborze
+Krzyżanowice	49.98	18.27	83/2411
+Rozbórz	50.06	22.55	80/1814
+Dąbie	52.09	18.82	86/3009
+Ińsko	53.44	15.55	87/3214
+Nieszawa	52.83	18.90	73/0401
+Bliżyn	51.11	20.76	84/2610
+Dębowiec	49.68	21.46	80/1805
+Gniechowice	50.99	16.83	72/0223
+Gołuchów	51.85	17.93	86/3020	Goluchow
+Husów	49.98	22.29	80/1810
+Jasienica	52.41	21.41	78/1434
+Kleszczów	51.22	19.30	74/1001
+Klimontów	50.66	21.46	84/2609
+Kobyla Góra	51.38	17.84	86/3018
+Koleczkowo	54.49	18.34	82/2215
+Lubowidz	53.12	19.85	78/1437
+Maciejowice	51.69	21.55	78/1403
+Miejsce Piastowe	49.63	21.79	80/1807
+Miętne	51.92	21.57	78/1403
+Miłkowice	51.26	16.07	72/0209	Milkowice
+Nowe Miasto	52.66	20.63	78/1420
+Nurzec-Stacja	52.46	23.09	81/2010
+Odrzywół	51.52	20.56	78/1423	Odrzywol
+Otrębusy	52.13	20.76	78/1421
+Przybyszówka	50.05	21.93	80/1863
+Ryczywół	52.81	16.83	86/3016	Ryczywol
+Sadki	53.16	17.45	73/0410
+Sanniki	52.33	19.87	78/1404
+Sidzina	49.99	19.87	77/1261
+Strzegowo	52.89	20.29	78/1413
+Studzionka	49.96	18.77	83/2410
+Tylicz	49.40	21.02	77/1210
+Wierzchlas	51.20	18.67	74/1017
+Wilczyce	51.13	17.15	72/0223
+Wilków	51.09	15.93	72/0226
+Wohyń	51.76	22.79	75/0615
+Święta Katarzyna	51.03	17.11	72/0223
+Świętajno	53.57	21.22	85/2817
+Pilica	50.47	19.66	83/2416
+Radocza	49.92	19.47	77/1218
+Partynice	51.07	17.01	72/0264
+Sadlinki	53.67	18.87	82/2207
+Ostroróg	52.63	16.45	86/3024
+Podłęże	50.01	20.17	77/1219	Podleze
+Stegna	54.33	19.11	82/2210
+Ślemień	49.72	19.37	83/2417
+Kowale	54.31	18.56	82/2204
+Międzylesie	52.14	15.38	76/0808
+Kamieniec Wrocławski	51.07	17.18	72/0223	Kamieniec Wroclawski
+Banie	53.10	14.66	87/3206
+Grabów nad Prosną	51.51	18.12	86/3018
+Sokolniki	50.64	21.81	80/1820
+Żołędowo	53.22	18.06	73/0403	Zoledowo
+Kaszów	50.04	19.72	77/1206
+Meszna	49.75	19.06	83/2402
+Goniądz	53.49	22.74	81/2008
+Libertów	49.97	19.89	77/1206
+Główczyce	54.62	17.37	82/2212	Glowczyce
+Sochocin	52.69	20.47	78/1420
+Kochanowice	50.71	18.75	83/2407
+Miechów Charsznica	50.40	19.95	77/1208
+Orzech	50.43	18.92	83/2413
+Subkowy	54.00	18.77	82/2214
+Gniewino	54.72	18.02	82/2215
+Korfantów	50.49	17.60	79/1607
+Huta Stara B	50.74	19.13	83/2404
+Zebrzydowice	49.89	19.67	77/1218
+Lipnica Wielka	49.70	20.87	77/1210
+Cieszanów	50.25	23.13	80/1809
+Ostrowy nad Okszą	50.98	19.05	83/2406
+Radzyń Chełmiński	53.39	18.94	73/0406	Radzyn Chelminski
+Izbica	50.89	23.15	75/0606
+Bieżuń	52.96	19.89	78/1437
+Sieniawa	49.54	19.93	77/1211
+Biskupiec	53.50	19.35	85/2812
+Niedomice	50.11	20.90	77/1216
+Czarków	50.02	18.91	83/2410
+Lubniewice	52.52	15.25	76/0807
+Obora	51.42	16.14	72/0211
+Godów	49.92	18.48	83/2415
+Tuczno	53.19	16.15	87/3217
+Łapczyca	49.96	20.38	77/1201	Lapczyca
+Serby	51.69	16.11	72/0203
+Grzęska	50.08	22.45	80/1814
+Golina	51.91	17.48	86/3006
+Garcz	54.35	18.10	82/2205
+Jutrosin	51.65	17.17	86/3022
+Tykocin	53.21	22.77	81/2002
+Modliborzyce	50.75	22.33	75/0605
+Chodecz	52.41	19.03	73/0418
+Podegrodzie	49.58	20.59	77/1210
+Biszcza	50.40	22.65	75/0602
+Bieliny	50.85	20.94	84/2604
+Brzyska	49.82	21.39	80/1805
+Gomunice	51.17	19.49	74/1012
+Kodeń	51.91	23.60	75/0601
+Krzczonów	49.74	19.92	77/1209
+Krzyszkowice	49.88	19.92	77/1209
+Okocim	49.95	20.60	77/1202
+Rokietnica	52.51	16.75	86/3021
+Stężyca	51.58	21.77	75/0616
+Wiśniowa	49.79	20.12	77/1209
+Górno	50.28	22.14	80/1816
+Gorliczyna	50.09	22.49	80/1814
+Brok	52.70	21.86	78/1416
+Kiszkowo	52.59	17.27	86/3003
+Dobieszowice	50.40	19.01	83/2401
+Świnna	49.66	19.25	83/2417
+Pleśna	49.93	20.95	77/1216
+Siemiechów	49.85	20.91	77/1216
+Wleń	51.02	15.67	72/0212
+Regulice	50.08	19.53	77/1203
+Mniów	51.01	20.48	84/2604
+Lyski	50.12	18.39	83/2412
+Wrząsowice	49.96	19.95	77/1206
+Iwonicz-Zdrój	49.56	21.79	80/1807
+Wieszowa	50.38	18.76	83/2413
+Gardawice	50.12	18.80	83/2408
+Lisków	51.83	18.40	86/3007
+Poręba Wielka	50.01	19.28	77/1213
+Kwaczała	50.06	19.49	77/1203	Kwaczala
+Szpetal Górny	52.68	19.10	73/0418
+Zawichost	50.81	21.85	84/2609
+Pogórze	49.80	18.84	83/2403
+Skarbimierz Osiedle	50.85	17.42	79/1601
+Kończyce Wielkie	49.84	18.64	83/2403
+Mordy	52.21	22.52	78/1426
+Zbuczyn	52.09	22.44	78/1426
+Stare Pole	54.06	19.21	82/2209
+Toporzysko	49.62	19.80	77/1215
+Mikstat	51.53	17.97	86/3018
+Lubomierz	49.61	20.20	77/1207
+Mosty	54.61	18.50	82/2211
+Laszki	50.02	22.90	80/1804
+Pszczew	52.48	15.78	76/0803
+Wiśniowa	49.87	21.66	80/1819
+Pecna	52.18	16.80	86/3021
+Przędzel	50.49	22.22	80/1812
+Jodłówka	49.89	22.47	80/1804	Jodlowka
+Aleksandrowice	49.81	19.01	83/2461
+Rytwiany	50.53	21.21	84/2612
+Kluszkowce	49.45	20.30	77/1211
+Piastowskie	49.82	19.02	83/2461
+Bolęcin	50.12	19.48	77/1203
+Lubomierz	51.01	15.51	72/0212
+Młynary	54.19	19.72	85/2804	Mlynary
+Wielowieś	50.51	18.62	83/2405
+Łobodno	50.93	18.99	83/2406	Lobodno
+Baboszewo	52.68	20.26	78/1420
+Cieszków	51.63	17.36	72/0213
+Gostycyn	53.49	17.81	73/0416
+Górki	49.64	22.04	80/1802
+Jednorożec	53.14	21.05	78/1422
+Jeżów Sudecki	50.94	15.74	72/0206
+Kamionka	51.47	22.46	75/0608
+Koźminek	51.80	18.34	86/3007
+Krośnice	51.48	17.36	72/0213
+Lipinki Łużyckie	51.64	15.00	76/0811	Lipinki Luzyckie
+Lubycza Królewska	50.34	23.52	75/0618
+Luszowice	50.17	19.40	77/1203
+Oleśnica	50.45	21.06	84/2612
+Ostrów	49.97	22.79	80/1804
+Ostrówek	52.39	21.37	78/1434
+Pawłosiów	50.00	22.65	80/1804	Pawlosiow
+Piątnica	53.20	22.10	81/2007
+Połomia	49.90	21.89	80/1819	Polomia
+Reńska Wieś	50.32	18.13	79/1603
+Rozdrażew	51.78	17.50	86/3012
+Rzekuń	53.05	21.62	78/1415
+Siedlisko	51.77	15.81	76/0804
+Siekierczyn	51.12	15.19	72/0210
+Sietesz	49.99	22.35	80/1814
+Stare Juchy	53.92	22.17	85/2805
+Urzejowice	50.01	22.46	80/1814
+Wińsko	51.47	16.61	72/0222
+Wólka Niedźwiedzka	50.24	22.19	80/1816
+Przyborów	49.62	19.39	83/2417
+Sarnów	50.37	19.15	83/2401
+Mrozy	52.02	20.37	78/1438
+Skalmierzyce	51.70	17.96	86/3017
+Dębowiec	49.81	18.72	83/2403
+Strzyżowice	50.39	19.08	83/2401
+Rotmanka	54.27	18.60	82/2204
+Przedecz	52.33	18.90	86/3009
+Pępowo	51.77	17.13	86/3004
+Zacisze	51.12	17.07	72/0264
+Józefów	52.19	20.70	78/1432
+Widawa	51.17	17.02	72/0264
+Binarowa	49.76	21.23	77/1205
+Koszyce	49.97	20.94	77/1216
+Dziemiany	54.01	17.77	82/2206
+Kłodawa	52.79	15.21	76/0801	Klodawa
+Przyborów	50.03	20.66	77/1202
+Nowe Brzesko	50.13	20.38	77/1214
+Jeżewo	53.51	18.49	73/0414
+Michów	51.53	22.31	75/0608
+Kuźnica	53.51	23.65	81/2011
+Brody	51.02	21.22	84/2611
+Chróścina	50.62	17.37	79/1607
+Rączna	50.01	19.77	77/1206
+Wielichowo	52.12	16.35	86/3005
+Panki	50.88	18.75	83/2406
+Rajgród	53.73	22.71	81/2004
+Rudniki	50.88	19.25	83/2404
+Zagnańsk	50.98	20.66	84/2604
+Krosno	52.22	16.83	86/3021
+Dwikozy	50.74	21.79	84/2609
+Ciasna	50.75	18.61	83/2407
+Szczurowa	50.12	20.64	77/1202
+Trzebinia	49.65	19.22	83/2417
+Rudawa	50.12	19.71	77/1206
+Liszki	50.04	19.77	77/1206
+Witów	49.32	19.83	77/1217
+Cekcyn	53.57	18.01	73/0416
+Janowice	49.88	19.09	83/2402
+Olesno	50.20	20.93	77/1204
+Czernichów	49.99	19.68	77/1206
+Janków Przygodzki	51.60	17.79	86/3017
+Kościelec	50.90	19.22	83/2404
+Cisownica	49.72	18.76	83/2403
+Stary Wiśnicz	49.93	20.49	77/1201
+Mstów	50.83	19.29	83/2404
+Sieraków Śląski	50.80	18.58	83/2407
+Bukowsko	49.48	22.06	80/1817
+Chocz	51.98	17.87	86/3020
+Grodzisko Dolne	50.16	22.46	80/1808
+Jaroszowice	49.86	19.52	77/1218
+Jaroszowiec	50.34	19.60	77/1212
+Jedlińsk	51.51	21.12	78/1425
+Korzenna	49.69	20.84	77/1210
+Kramsk	52.26	18.42	86/3010
+Lisewo	53.30	18.69	73/0404
+Ostrówek	52.55	21.76	78/1433
+Owczarnia	52.11	20.70	78/1421
+Podgórzyn	50.83	15.68	72/0206
+Przybiernów	53.76	14.79	87/3204
+Siedliska	49.95	21.95	80/1816
+Strzeleczki	50.46	17.86	79/1605
+Szczepanów	51.20	16.61	72/0218
+Ujazd	51.60	19.92	74/1016
+Wapno	52.91	17.48	86/3028
+Wiązownica	50.08	22.71	80/1804
+Zabierzów Bocheński	50.07	20.32	77/1219
+Łomazy	51.90	23.18	75/0601	Lomazy
+Łucka	51.44	22.64	75/0608	Lucka
+Łęki Górne	49.97	21.17	80/1803	Leki Gorne
+Kroczyce	50.56	19.57	83/2416
+Olza	49.95	18.34	83/2415
+Chałupki	49.93	18.32	83/2411	Chalupki
+Juszczyna	49.63	19.22	83/2417
+Bojanowo Stare	51.99	16.58	86/3011
+Sośnicowice	50.27	18.53	83/2405
+Boguty-Pianki	52.72	22.42	78/1416
+Zubrzyca Dolna	49.53	19.67	77/1211
+Łaziska	49.94	18.45	83/2415	Laziska
+Cewice	54.44	17.73	82/2208
+Ułęż	51.59	22.11	75/0616	Ulez
+Kuryłówka	50.30	22.47	80/1808	Kurylowka
+Przywidz	54.20	18.32	82/2204
+Baranów	51.56	22.14	75/0614
+Mrzeżyno	54.14	15.29	87/3205
+Targowisko	49.98	20.29	77/1219
+Łabunie	50.66	23.37	75/0620	Labunie
+Kalej	50.84	18.98	83/2406
+Sopotnia Wielka	49.57	19.28	83/2417
+Łagów	52.33	15.30	76/0808	Lagow
+Krakowiec-Górki Zachodnie	54.36	18.75	82/2261
+Skomlin	51.17	18.39	74/1017
+Trzebieszów	51.99	22.56	75/0611
+Grzegorzew	52.20	18.73	86/3009
+Solec Nad Wisłą	51.14	21.77	78/1409	Solec Nad Wisla
+Chruszczobród	50.41	19.33	83/2416
+Rozprza	51.30	19.65	74/1010
+Drawsko	52.85	16.03	86/3002
+Szemud	54.49	18.22	82/2215
+Wola Uhruska	51.32	23.63	75/0619
+Ujazd	50.39	18.35	79/1611
+Nowa Góra	50.17	19.59	77/1206
+Moryń	52.86	14.39	87/3206
+Rudziniec	50.35	18.41	83/2405
+Krzywiń	51.96	16.82	86/3011
+Łagów	50.78	21.08	84/2604	Lagow
+Dobre	52.32	21.68	78/1412
+Zagrodno	51.19	15.87	72/0226
+Władysławów	52.10	18.48	86/3027	Wladyslawow
+Skrwilno	53.02	19.62	73/0412
+Cedynia	52.88	14.20	87/3206
+Frydman	49.45	20.23	77/1211
+Tyniec Mały	51.02	16.92	72/0223	Tyniec Maly
+Łopuszka Wielka	49.93	22.39	80/1814	Lopuszka Wielka
+Brudzew	52.10	18.60	86/3027
+Zakrzewo	53.41	17.15	86/3031
+Rudna	51.51	16.26	72/0211
+Krzeszów	49.76	19.49	77/1215
+Łubniany	50.79	18.00	79/1609	Lubniany
+Malanów	51.95	18.39	86/3027
+Rycerka Górna	49.44	19.02	83/2417
+Wola Dębińska	49.98	20.69	77/1202
+Dębno	49.97	20.72	77/1202
+Bozkow	50.51	16.58	72/0208
+Brody-Parcele	52.48	20.75	78/1414
+Czarna	50.11	22.18	80/1810
+Darłówko	54.44	16.38	87/3213	Darlowko
+Dydnia	49.69	22.17	80/1802
+Długomiłowice	50.28	18.15	79/1603	Dlugomilowice
+Gronowo Elbląskie	54.09	19.31	85/2804
+Gruta	53.45	18.96	73/0406
+Kraszewice	51.52	18.22	86/3018
+Lipnik	49.79	20.08	77/1209
+Maków	51.95	20.05	74/1015
+Markuszów	51.37	22.26	75/0614
+Michałowice	50.16	19.98	77/1206	Michalowice
+Mokobody	52.27	22.11	78/1426
+Niedzica	49.41	20.30	77/1211
+Nowosielce	50.06	22.41	80/1814
+Osieczany	49.84	19.98	77/1209
+Pisarzowice	51.14	15.23	72/0210
+Przemęt	52.01	16.30	86/3029
+Raciążek	52.86	18.81	73/0401
+Racławice Śląskie	50.31	17.78	79/1610	Raclawice Slaskie
+Rzozów	49.95	19.80	77/1206
+Rząśnik	52.71	21.37	78/1435
+Secemin	50.77	19.84	84/2613
+Skawinki	49.82	19.71	77/1218
+Swiętajno	54.00	22.32	85/2813
+Wojsławice	50.92	23.55	75/0603	Wojslawice
+Wąsosz	53.52	22.32	81/2004
+Łosiów	50.79	17.57	79/1601	Losiow
+Przecław	50.19	21.48	80/1811	Przeclaw
+Pokrówka	51.09	23.46	75/0603
+Rzeczyca	51.60	20.29	74/1016
+Wilkowice	51.89	16.53	86/3013
+Zarzecze	49.99	22.54	80/1814
+Łączany	49.98	19.58	77/1218	Laczany
+Miedźna	49.98	19.05	83/2410
+Chrościna	50.67	17.82	79/1609
+Łęki Dukielskie	49.60	21.68	80/1807	Leki Dukielskie
+Babice	50.06	19.20	77/1213
+Chmielno	54.33	18.10	82/2205
+Brzozie	53.33	19.60	73/0402
+Murów	50.86	17.95	79/1609
+Morawica	50.75	20.62	84/2604
+Kostomłoty Pierwsze	50.92	20.59	84/2604	Kostomloty Pierwsze
+Rzeczenica	53.76	17.11	82/2203
+Stawiszyn	51.92	18.11	86/3007
+Rogalinek	52.25	16.90	86/3021
+Niwiska	50.22	21.63	80/1806
+Radostowice	50.00	18.88	83/2410
+Wisznice	51.79	23.21	75/0601
+Czermin	50.34	21.33	80/1811
+Jastrzębia	49.80	20.88	77/1216
+Pewel Ślemieńska	49.69	19.33	83/2417
+Stare Miasto	50.29	22.43	80/1808
+Gać	50.03	22.36	80/1814
+Orzechówka	49.73	21.95	80/1802
+Dygowo	54.13	15.72	87/3208
+Pewel Wielka	49.67	19.37	83/2417
+Stopnica	50.44	20.94	84/2601
+Ochla	51.88	15.47	76/0862
+Nowe Miasto nad Wartą	52.09	17.41	86/3025
+Zgłobień	50.01	21.85	80/1816	Zglobien
+Bestwinka	49.93	19.07	83/2402
+Wierzchowo	53.46	16.10	87/3203
+Gidle	50.96	19.47	74/1012
+Racławice	50.19	19.68	77/1206	Raclawice
+Górzyca	52.49	14.66	76/0805
+Paprotnia	52.21	20.42	78/1428
+Wierzchucino	54.79	18.00	82/2211
+Zakliczyn	49.86	20.81	77/1216
+Ożarowice	50.46	19.04	83/2413
+Marciszów	50.84	16.02	72/0207
+Masłów	50.90	20.72	84/2604	Maslow
+Dolsk	51.98	17.06	86/3026
+Krzeszów	50.73	16.07	72/0207
+Lutoryż	49.97	21.91	80/1816
+Łęczyce	54.59	17.86	82/2215	Leczyce
+Kostomłoty Drugie	50.93	20.57	84/2604	Kostomloty Drugie
+Ulanów	50.49	22.26	80/1812
+Bystra	49.66	21.09	77/1205
+Harbutowice	49.81	19.78	77/1209
+Bąków	49.89	18.71	83/2403
+Bolechowice	50.15	19.79	77/1206
+Węgrzce Wielkie	50.01	20.11	77/1219
+Rekowo Dolne	54.63	18.36	82/2215
+Puńców	49.72	18.66	83/2403
+Łopuszna	49.47	20.13	77/1211	Lopuszna
+Czarna Góra	49.38	20.13	77/1217
+Babiak	52.35	18.67	86/3009
+Banie Mazurskie	54.25	22.04	85/2818
+Baranów	51.26	18.00	86/3008
+Białaczów	51.30	20.30	74/1007	Bialaczow
+Bolesławiec	51.20	18.19	74/1018	Boleslawiec
+Boćki	52.65	23.04	81/2003
+Chmielowice	50.65	17.87	79/1609
+Chodel	51.11	22.13	75/0612
+Ciechów	51.13	16.57	72/0218
+Dmosin	51.92	19.76	74/1021
+Dębno	50.20	22.52	80/1808
+Gaworzyce	51.63	15.88	72/0216
+Grudusk	53.06	20.62	78/1402
+Grębocice	51.60	16.17	72/0216
+Górno	50.85	20.83	84/2604
+Głuchów	50.08	22.27	80/1810	Gluchow
+Handzlówka	50.00	22.22	80/1810
+Izabelin C	52.30	20.80	78/1432
+Jabłonna Lacka	52.48	22.44	78/1429	Jablonna Lacka
+Jasienica	49.82	19.84	77/1209
+Jonkowo	53.83	20.31	85/2814
+Kikół	52.91	19.12	73/0408	Kikol
+Konieczkowa	49.84	21.93	80/1819
+Kramarzówka	49.86	22.50	80/1804
+Krzywaczka	49.89	19.83	77/1209
+Lutomiersk	51.75	19.21	74/1008
+Mokrsko	51.18	18.49	74/1017
+Ostrów	50.10	21.59	80/1815
+Policzna	51.46	21.63	78/1436
+Rogów	51.82	19.89	74/1021
+Rusiec	51.32	18.99	74/1001
+Rzeczyca	51.96	22.75	75/0601
+Stare Miasto	52.18	18.21	86/3010
+Sulęczyno	54.23	17.77	82/2205
+Słupno	52.38	21.16	78/1434	Slupno
+Tarnawa Dolna	49.78	19.57	77/1215
+Tuplice	51.68	14.83	76/0811
+Wysoka	49.91	19.60	77/1218
+Wólka Pełkińska	50.10	22.62	80/1804	Wolka Pelkinska
+Wólka Podleśna	50.12	22.11	80/1816
+Zamch	50.32	23.03	75/0602
+Zębowice	50.76	18.34	79/1608
+Łęki Dolne	49.97	21.25	80/1803	Leki Dolne
+Ślesin	53.17	17.70	73/0410
+Śniadowo	53.04	21.99	81/2007
+Świnice Warckie	52.04	18.92	74/1004
+Żegocina	49.81	20.42	77/1201
+Pawonków	50.69	18.58	83/2407
+Marszowice	51.17	16.88	72/0264
+Ochojno	49.95	19.97	77/1206
+Dołhobyczów	50.59	24.04	75/0604	Dolhobyczow
+Rokiciny	49.57	19.92	77/1211
+Włosienica	50.02	19.32	77/1213	Wlosienica
+Cisek	50.28	18.20	79/1603
+Michałów	50.55	23.60	75/0618	Michalow
+Murzasichle	49.30	20.04	77/1217
+Tarnowiec	49.98	20.99	77/1216
+Gwoźnica Górna	49.83	22.00	80/1819
+Kobylnica	52.45	17.08	86/3021
+Mircze	50.65	23.90	75/0604
+Stara Kiszewa	53.99	18.17	82/2206
+Ciecierzyn	51.32	22.61	75/0609
+Niebocko	49.68	22.10	80/1802
+Sękowa	49.62	21.20	77/1205
+Rycerka Dolna	49.48	19.06	83/2417
+Szczaniec	52.27	15.68	76/0808
+Kamień	50.01	19.59	77/1206
+Klikuszowa	49.52	19.98	77/1211
+Baligród	49.33	22.29	80/1821
+Dziekanów Leśny	52.35	20.85	78/1432
+Suchań	53.28	15.33	87/3214
+Stawiguda	53.66	20.40	85/2814
+Krzczonów	51.01	22.71	75/0609
+Trzciana	49.84	20.37	77/1201
+Fajsławice	51.10	22.96	75/0606	Fajslawice
+Kamienica Polska	50.67	19.12	83/2404
+Gałków Mały	51.73	19.71	74/1006	Galkow Maly
+Skołyszyn	49.75	21.34	80/1805	Skolyszyn
+Krzeczów	49.99	20.49	77/1201
+Wólka Tanewska	50.50	22.26	80/1812
+Borowa	50.39	21.35	80/1811
+Dobra	51.92	18.62	86/3027
+Sokoły	52.99	22.70	81/2013	Sokoly
+Stare Bogaczowice	50.85	16.19	72/0221
+Łętownia	50.32	22.23	80/1808	Letownia
+Trablice	51.35	21.13	78/1425
+Rajsko	50.01	19.19	77/1213
+Truskaw	52.30	20.78	78/1432
+Konstantynów	52.21	23.09	75/0601
+Słupia pod Kępnem	51.24	18.04	86/3008	Slupia pod Kepnem
+Olszówka	49.61	20.03	77/1207
+Czaszyn	49.45	22.22	80/1817
+Lututów	51.37	18.43	74/1018
+Nakło	50.58	18.12	79/1609	Naklo
+Paszowice	51.01	16.15	72/0205
+Polska Cerekiew	50.23	18.13	79/1603
+Psary	50.17	19.53	77/1203
+Żerniki Wrocławskie	51.03	17.06	72/0223	Zerniki Wroclawskie
+Baranów Sandomierski	50.50	21.54	80/1820
+Wielka Wieś	51.07	20.97	84/2611
+Daszewice	52.30	16.96	86/3021
+Nowa Słupia	50.86	21.09	84/2604	Nowa Slupia
+Mosty	53.55	14.96	87/3204
+Wiskitki	52.09	20.39	78/1438
+Rozogi	53.49	21.36	85/2817
+Mieszka I	49.83	19.03	83/2461
+Mikołajki Pomorskie	53.85	19.17	82/2216	Mikolajki Pomorskie
+Potęgowo	54.48	17.49	82/2212
+Frampol	50.67	22.67	75/0602
+Kleszczele	52.57	23.33	81/2005
+Małdyty	53.92	19.74	85/2815	Maldyty
+Obrowo	52.97	18.88	73/0415
+Mętków	50.05	19.38	77/1203
+Sośnica	49.90	22.87	80/1804
+Leńcze	49.90	19.74	77/1218
+Trąbki Wielkie	54.17	18.54	82/2204
+Nowy Żmigród	49.60	21.52	80/1805
+Sączów	50.44	19.03	83/2401
+Linia	54.45	17.93	82/2215
+Mirocin	50.04	22.56	80/1814
+Osiek	50.24	19.60	77/1212
+Sułów	51.50	17.17	72/0213	Sulow
+Gozdowo	52.72	19.69	78/1427
+Łapsze Niżne	49.40	20.24	77/1211	Lapsze Nizne
+Rejon ulicy Saperów	51.09	17.00	72/0264
+Latowicz	52.03	21.81	78/1412
+Maszkienice	49.99	20.69	77/1202
+Adamowizna	52.08	20.62	78/1405
+Dzikowiec	50.27	21.84	80/1806
+Dąbrowa Chełmińska	53.18	18.31	73/0403	Dabrowa Chelminska
+Dąbrówno	53.43	20.04	85/2815
+Gowarczów	51.28	20.44	84/2605
+Grodziec	52.04	18.06	86/3010
+Gąsawa	52.77	17.76	73/0419
+Jeżów	51.81	19.97	74/1021
+Jodłówka	49.99	20.55	77/1201	Jodlowka
+Klenica	51.99	15.78	76/0809
+Konotop	51.93	15.90	76/0804
+Kotla	51.75	16.04	72/0203
+Krośnica	49.45	20.34	77/1211
+Krzeszyce	52.58	15.01	76/0807
+Krzywda	51.80	22.20	75/0611
+Krzyżowa	49.59	19.34	83/2417
+Krzęcin	49.94	19.74	77/1206
+Miedzna	52.47	22.09	78/1433
+Narew	52.91	23.52	81/2005
+Niedźwiedź	49.62	20.08	77/1207
+Odrzechowa	49.54	21.98	80/1817
+Pogorzyce	50.10	19.42	77/1203
+Pokój	50.90	17.84	79/1606
+Poraż	49.49	22.23	80/1817
+Pątnów	51.14	18.62	74/1017
+Radziłów	53.41	22.41	81/2004	Radzilow
+Rudka	52.72	22.73	81/2003
+Rzepedź	49.37	22.11	80/1817
+Skomielna Czarna	49.73	19.84	77/1209
+Skoroszyce	50.60	17.38	79/1607
+Skulsk	52.48	18.33	86/3010
+Srokowo	54.21	21.52	85/2808
+Stubno	49.90	22.96	80/1813
+Sulmierzyce	51.18	19.20	74/1009
+Trzebiel	51.63	14.82	76/0811
+Uherce Mineralne	49.46	22.40	80/1821
+Wierzchosławice	52.87	18.36	73/0407	Wierzchoslawice
+Wola Rębkowska	51.90	21.56	78/1403
+Zakrzówek	50.95	22.38	75/0607
+Świdnica	51.89	15.39	76/0809
+Żyraków	50.09	21.40	80/1803
+Żyrzyn	51.50	22.09	75/0614
+Klimontów	50.23	20.32	77/1214
+Zapolice	51.54	18.88	74/1019
+Jaraczewo	51.97	17.30	86/3006
+Kiełpin	52.36	20.86	78/1432	Kielpin
+Dźwierzuty	53.70	20.96	85/2817
+Lubsza	50.92	17.52	79/1601
+Orle	54.64	18.17	82/2215
+Szlichtyngowa	51.71	16.24	76/0812
+Bierawa	50.28	18.24	79/1603
+Babice	50.07	19.45	77/1203
+Złota	49.88	20.69	77/1202	Zlota
+Kokotów	50.01	20.08	77/1219
+Tuchomie	54.12	17.34	82/2201
+Borowno	50.93	19.27	83/2404
+Mała Wieś	52.46	20.10	78/1419	Mala Wies
+Barwałd Średni	49.87	19.59	77/1218	Barwald Sredni
+Kryspinów	50.04	19.80	77/1206
+Sąspów	50.23	19.77	77/1206
+Jarnołtów-Jerzmanowo	51.12	16.87	72/0264	Jarnoltow-Jerzmanowo
+Górzno	53.20	19.64	73/0402
+Gorenice	50.21	19.62	77/1212
+Łąck	52.47	19.61	78/1419	Lack
+Kryry	50.02	18.81	83/2410
+Grzmiąca	53.84	16.44	87/3215
+Grzybowo	54.16	15.49	87/3208
+Potok Górny	50.38	22.56	75/0602
+Krynica Morska	54.38	19.44	82/2210
+Nidek	49.90	19.32	77/1218
+Rudniki	50.52	19.43	83/2416
+Szarów	50.00	20.27	77/1219
+Kępie Żaleszańskie	50.64	21.88	80/1818
+Sól	49.49	19.04	83/2417
+Wołowice	49.99	19.73	77/1206	Wolowice
+Dzięgielów	49.72	18.70	83/2403
+Maszewo Duże	52.58	19.63	78/1419
+Baranowo	52.44	16.79	86/3021
+Tryńcza	50.16	22.55	80/1814
+Rzepiennik Strzyżewski	49.81	21.04	77/1216
+Dzików Stary	50.25	22.93	80/1809
+Pozezdrze	54.14	21.86	85/2819
+Kuków	49.73	19.48	77/1215
+Starokrzepice	50.95	18.65	83/2406
+Michałów-Reginów	52.42	20.97	78/1408	Michalow-Reginow
+Rudna Wielka	50.09	21.95	80/1816
+Boleszkowice	52.72	14.57	87/3210
+Kołaczyce	49.81	21.43	80/1805	Kolaczyce
+Zabłocie	49.90	18.78	83/2403	Zablocie
+Skierbieszów	50.85	23.36	75/0620
+Gorzyce	50.13	22.58	80/1814
+Wielka Wieś	49.94	20.82	77/1216
+Choczewo	54.74	17.89	82/2215
+Smęgorzów	50.23	21.00	77/1204
+Psary	50.61	18.97	83/2407
+Ostroszowice	50.65	16.64	72/0202
+Legnickie Pole	51.14	16.24	72/0209
+Zalesie i Stadion	51.12	17.09	72/0264
+Bledzew	52.52	15.41	76/0803
+Bodzanów	52.50	20.03	78/1419
+Czarnocin	51.59	19.68	74/1010
+Czarnożyły	51.29	18.56	74/1017	Czarnozyly
+Dąbrowice	52.31	19.08	74/1002
+Grabów	52.13	19.00	74/1004
+Iwaniska	50.73	21.28	84/2606
+Jarocin	50.56	22.32	80/1812
+Jasionów	49.66	21.98	80/1802
+Kamienica	50.45	16.95	79/1607
+Komarówka Podlaska	51.80	22.94	75/0615
+Krasnopol	54.12	23.20	81/2009
+Krasnosielc	53.03	21.16	78/1411
+Lipnica	50.29	21.89	80/1806
+Mędrzechów	50.28	20.95	77/1204
+Nowe Sioło	50.23	23.16	80/1809	Nowe Siolo
+Nozdrzec	49.77	22.20	80/1802
+Ostrowite	53.07	19.29	73/0412
+Pawłowiczki	50.25	18.05	79/1603	Pawlowiczki
+Rogów	51.20	20.43	84/2605
+Rokiciny-Kolonia	51.66	19.78	74/1016
+Rutki-Kossaki	53.09	22.44	81/2014
+Rychtal	51.15	17.85	86/3008
+Ryczywół	51.69	21.42	78/1407	Ryczywol
+Sośnie	51.47	17.63	86/3017
+Stanisławice	49.99	20.35	77/1201	Stanislawice
+Starowa Góra	51.69	19.48	74/1006
+Susiec	50.42	23.20	75/0618
+Sypniewo	53.37	17.33	73/0413
+Sypniewo	53.47	16.61	86/3031
+Tarnówka	53.34	16.85	86/3031
+Trzciana	50.31	21.34	80/1811
+Waganiec	52.80	18.88	73/0401
+Widawa	51.44	18.94	74/1003
+Widuchowa	53.13	14.39	87/3206
+Wizna	53.20	22.38	81/2007
+Wola Jachowa	50.85	20.86	84/2604
+Wymiarki	51.51	15.08	76/0810
+Zwierzyń	52.83	15.57	76/0806
+Łajski	52.43	20.95	78/1408	Lajski
+Łazy	52.08	20.87	78/1418	Lazy
+Łubowo	53.59	16.39	87/3215	Lubowo
+Dalachów	51.08	18.58	79/1608
+Jastrząb	50.67	19.18	83/2409
+Lubień Kujawski	52.41	19.16	73/0418
+Skalbmierz	50.32	20.40	84/2603
+Młodzieszyn	52.30	20.20	78/1428	Mlodzieszyn
+Przodkowo	54.38	18.29	82/2205
+Pilchowo	53.50	14.48	87/3211
+Brzeźnica	49.96	19.62	77/1218
+Lisewo Malborskie	54.10	18.83	82/2209
+Janowice	49.89	20.86	77/1216
+Zamarski	49.78	18.67	83/2403
+Łopuszno	50.95	20.25	84/2604	Lopuszno
+Głuszyca Górna	50.67	16.38	72/0221	Gluszyca Gorna
+Ostrowsko	49.48	20.10	77/1211
+Bobowo	53.88	18.56	82/2213
+Gronowo Górne	54.14	19.46	85/2804
+Łąka Prudnicka	50.31	17.53	79/1610	Laka Prudnicka
+Borzęta	49.86	19.98	77/1209
+Stare Babice	52.26	20.83	78/1432
+Zahutyń	49.53	22.23	80/1817
+Modlnica	50.13	19.86	77/1206
+Ulhówek	50.45	23.80	75/0618
+Cerkwica	54.01	15.11	87/3205
+Grojec	50.09	19.56	77/1203
+Przeworno	50.69	17.17	72/0217
+Kaniów	50.99	20.66	84/2604
+Czapury	52.32	16.91	86/3021
+Żabia Wola	52.03	20.69	78/1405
+Porąbka Uszewska	49.94	20.69	77/1202
+Stara Kamienica	50.92	15.57	72/0206
+Gierałtowice	49.94	19.39	77/1218	Gieraltowice
+Jabłoń	51.73	23.09	75/0613	Jablon
+Baranowo	53.18	21.30	78/1415
+Żelazków	51.85	18.17	86/3007
+Brojce	53.96	15.36	87/3205
+Włodowice	50.56	19.45	83/2416	Wlodowice
+Borucin	50.01	18.16	83/2411
+Domecko	50.62	17.86	79/1609
+Żurawiczki	50.01	22.50	80/1814
+Wysoka	50.43	19.35	83/2416
+Czarnochowice	50.00	20.07	77/1219
+Kamyk	50.90	19.03	83/2406
+Dębów	50.04	22.44	80/1814
+Pantalowice	49.95	22.44	80/1814
+Damnica	54.50	17.27	82/2212
+Malec	49.92	19.25	77/1213
+Gąsocin	52.74	20.71	78/1402
+Ponikiew	49.83	19.47	77/1218
+Racławice	50.51	22.17	80/1812	Raclawice
+Zbytków	49.92	18.73	83/2403
+Kołczygłowy	54.24	17.23	82/2201	Kolczyglowy
+Miękinia	50.16	19.61	77/1206
+Starcza	50.66	19.04	83/2404
+Brzączowice	49.87	20.04	77/1209
+Michałów	50.74	23.02	75/0620	Michalow
+Przyrów	50.80	19.53	83/2404
+Choroń	50.68	19.26	83/2409
+Osjaków	51.29	18.79	74/1017
+Pogrzebień	50.07	18.30	83/2411
+Swojczyce	51.12	17.13	72/0264
+Gilowice	50.00	19.10	83/2410
+Opatów	50.96	18.82	83/2406
+Woźniki	49.94	19.49	77/1218
+Mników	50.06	19.73	77/1206
+Bukowiec	53.43	18.24	73/0414
+Dobroń	51.64	19.25	74/1008
+Orchowo	52.51	18.02	86/3023
+Puńsk	54.25	23.18	81/2009
+Białobrzegi	52.44	21.05	78/1408	Bialobrzegi
+Adamówka	50.26	22.70	80/1814
+Elizówka	51.30	22.58	75/0609
+Wierzbna	50.03	22.60	80/1804
+Babica	49.93	21.87	80/1819
+Balice	50.09	19.79	77/1206
+Barwałd Górny	49.86	19.62	77/1218	Barwald Gorny
+Bobrowniki	52.06	20.02	74/1005
+Bojadła	51.95	15.81	76/0809	Bojadla
+Bojanów	50.43	21.95	80/1818
+Borek	50.02	20.53	77/1201
+Brenno	51.92	16.21	86/3013
+Brzóza Stadnicka	50.20	22.28	80/1810
+Bytnica	52.15	15.17	76/0802
+Chrząstowice	50.67	18.07	79/1609
+Cielmice	50.09	19.02	83/2477
+Ciepłowody	50.67	16.91	72/0224	Cieplowody
+Cyców	51.30	23.14	75/0610
+Czerwińsk Nad Wisłą	52.40	20.31	78/1420	Czerwinsk Nad Wisla
+Dobrzyniewo Duże	53.20	23.01	81/2002
+Drzycim	53.51	18.31	73/0414
+Dys	51.32	22.59	75/0609
+Galewice	51.34	18.26	74/1018
+Gródek	53.50	18.36	73/0414
+Jadów	52.48	21.63	78/1434
+Jawornik	49.85	21.89	80/1819
+Kolonia Opacz	52.18	20.90	78/1421
+Kup	50.81	17.88	79/1609
+Lewin Kłodzki	50.41	16.29	72/0208	Lewin Klodzki
+Leśnica	49.40	20.06	77/1217
+Lipce Reymontowskie	51.90	19.94	74/1015
+Lniano	53.53	18.21	73/0414
+Mirków	51.16	17.17	72/0223
+Nowe Lipiny	52.36	21.27	78/1434
+Nowe Warpno	53.72	14.29	87/3211
+Nowosielce-Gniewosz	49.57	22.07	80/1817
+Opatów	51.21	18.15	86/3008
+Orońsko	51.31	20.99	78/1430
+Ostrowy	52.30	19.17	74/1002
+Otyń	51.85	15.71	76/0804
+Pamiątkowo	52.55	16.68	86/3024
+Pawlikowice	49.95	20.05	77/1219
+Piekary	50.02	19.80	77/1206
+Przyborów	51.80	15.77	76/0804
+Pławno	50.98	19.46	74/1012	Plawno
+Radowo Małe	53.67	15.45	87/3218	Radowo Male
+Rogóźno	50.07	22.37	80/1810
+Sadowne	52.64	21.85	78/1433
+Siedlec	52.14	16.00	86/3029
+Skorogoszcz	50.76	17.68	79/1601
+Sokolniki	51.31	18.33	74/1018
+Sosnówka	50.82	15.72	72/0206
+Stanowice	50.93	16.37	72/0219
+Stronie	49.83	19.67	77/1218
+Szlachta	53.77	18.11	82/2213
+Szreńsk	53.01	20.12	78/1413
+Tarnowiec	49.73	21.58	80/1805
+Trąbki	49.96	20.14	77/1219
+Wawrów	52.75	15.30	76/0801
+Wijewo	51.92	16.19	86/3013
+Wilczyn	52.49	18.16	86/3010
+Zarzecze	50.37	19.70	77/1212
+Złota	50.38	20.59	84/2608	Zlota
+Łukowa	50.09	20.98	77/1216	Lukowa
+Cynków	50.56	19.12	83/2409
+Wilczogóra	52.47	18.17	86/3010
+Lubomino	54.07	20.24	85/2809
+Sarnaki	52.32	22.89	78/1410
+Bojszowy Nowe	50.05	19.05	83/2414
+Dąbie	51.11	17.08	72/0264
+Korbielów	49.57	19.35	83/2417
+Gruszów Wielki	50.19	21.03	77/1204
+Czernica	51.05	17.25	72/0223
+Grodziec	49.80	18.87	83/2402
+Radzanowo	52.57	19.89	78/1419
+Poręba	49.80	20.02	77/1209
+Pracze Odrzańskie-Janówek	51.19	16.91	72/0264
+Wola Zabierzowska	50.07	20.33	77/1219
+Lipno	51.92	16.57	86/3013
+Stanisławów Pierwszy	52.37	21.05	78/1408	Stanislawow Pierwszy
+Dziadowa Kłoda	51.24	17.71	72/0214	Dziadowa Kloda
+Raków	50.67	21.05	84/2604
+Uście Gorlickie	49.52	21.14	77/1205
+Brzeźnica	49.96	20.49	77/1201
+Zalesie	50.01	22.53	80/1814
+Sucha	51.62	20.95	78/1401
+Rusocice	50.00	19.61	77/1206
+Miasteczko Krajeńskie	53.10	17.00	86/3019
+Dziećmorowice	50.77	16.35	72/0221
+Stary Targ	53.92	19.17	82/2216
+Witanowice	49.92	19.53	77/1218
+Bażanowice	49.74	18.70	83/2403
+Grabowo Kościerskie	54.17	18.15	82/2206
+Sanka	50.07	19.65	77/1206
+Tłuchowo	52.75	19.47	73/0408	Tluchowo
+Trzcinica	51.17	18.00	86/3008
+Przecieszyn	49.98	19.17	77/1213
+Tereszpol	50.58	22.88	75/0602
+Księżomierz	50.91	21.99	75/0607
+Rogóźno	50.46	23.39	75/0618
+Bierzwnik	53.04	15.66	87/3202
+Rudziczka	50.04	18.76	83/2410
+Siedleczka	49.96	22.38	80/1814
+Brzeźnio	51.49	18.62	74/1014
+Dubiecko	49.83	22.39	80/1813
+Manasterz	49.94	22.35	80/1814
+Modlniczka	50.12	19.86	77/1206
+Księżpol	50.42	22.74	75/0602
+Śmiłowo	53.14	16.92	86/3019	Smilowo
+Sieradza	50.13	20.93	77/1216
+Purda	53.71	20.71	85/2814
+Gniazdów	50.60	19.11	83/2409
+Pacanów	50.40	21.04	84/2601
+Łąg	53.83	18.07	82/2202	Lag
+Michałów	50.50	20.46	84/2608	Michalow
+Zakrzów	49.83	19.65	77/1218
+Witonia	52.15	19.30	74/1004
+Bieniewice	52.18	20.56	78/1432
+Wielka Wieś	50.16	19.84	77/1206
+Żabieniec	52.06	21.05	78/1418
+Jedwabno	53.53	20.73	85/2817
+Krasocin	50.89	20.12	84/2613
+Pogórze	54.56	18.48	82/2262
+Jawornik Polski	49.89	22.29	80/1814
+Zarzecze	49.72	19.18	83/2417
+Czułów	50.06	19.70	77/1206	Czulow
+Horodło	50.89	24.04	75/0604	Horodlo
+Jodłówka-Wałki	50.05	21.13	77/1216	Jodlowka-Walki
+Olszanica	51.21	15.80	72/0226
+Słupiec	50.33	21.19	77/1204	Slupiec
+Wola Sernicka	51.45	22.68	75/0608
+Osiek	51.37	16.23	72/0211
+Moszczanka	50.30	17.49	79/1610
+Piskorowice	50.24	22.53	80/1808
+Sułów	50.91	22.36	75/0607	Sulow
+Jagiełła	50.09	22.57	80/1814	Jagiella
+Miłoradz	54.01	18.92	82/2209	Miloradz
+Gnieżdżewo	54.75	18.38	82/2211
+Czarna Dąbrówka	54.36	17.56	82/2201
+Granica	52.13	20.80	78/1421
+Rymań	53.94	15.53	87/3208
+Brańszczyk	52.63	21.59	78/1435
+Jasieniec	51.82	20.94	78/1406
+Godziszów Pierwszy	50.76	22.48	75/0605
+Guzów	52.12	20.34	78/1438
+Olszana	49.57	20.52	77/1210
+Nowe Grocholice	52.16	20.91	78/1421
+Milanów	51.70	22.89	75/0613
+Lipie	51.01	18.80	83/2406
+Broniszewice	51.97	17.82	86/3020
+Dąbrowa	52.75	17.94	73/0409
+Potok Złoty	50.71	19.43	83/2404	Potok Zloty
+Zarszyn	49.58	22.01	80/1817
+Barciany	54.22	21.35	85/2808
+Bogdaniec	52.69	15.07	76/0801
+Brąszewice	51.50	18.45	74/1014
+Budzów	50.59	16.71	72/0224
+Burzenin	51.46	18.83	74/1014
+Chwałowice	50.77	21.89	80/1818	Chwalowice
+Czajków	51.49	18.33	86/3018
+Deszczno	52.67	15.32	76/0801
+Domaszowice	51.04	17.89	79/1606
+Dąbrowa	50.68	17.75	79/1609
+Fałków	51.14	20.11	84/2605	Falkow
+Gielniów	51.40	20.48	78/1423
+Izbicko	50.57	18.16	79/1611
+Jabłonka	49.69	22.12	80/1802	Jablonka
+Jenin	52.70	15.10	76/0801
+Konary	51.66	17.04	86/3022
+Kruklanki	54.09	21.92	85/2806
+Kunice	51.22	16.25	72/0209
+Licheń Stary	52.31	18.36	86/3010
+Lublewo Gdańskie	54.28	18.50	82/2204
+Milejczyce	52.52	23.13	81/2010
+Mrozów	51.19	16.79	72/0218
+Olszanica	49.48	22.44	80/1821
+Orla	52.71	23.33	81/2003
+Palcza	49.80	19.74	77/1215
+Parysów	51.98	21.68	78/1403
+Pawłów	50.96	21.12	84/2611	Pawlow
+Przedmieście Dubieckie	49.84	22.37	80/1813
+Przytoczno	51.62	22.27	75/0608
+Ratowice	51.03	17.27	72/0223
+Rozwadza	50.43	18.10	79/1605
+Rąbino	53.87	15.94	87/3216
+Siemkowice	51.20	18.90	74/1009
+Sieniawa	52.36	15.38	76/0808
+Skrzydlna	49.75	20.19	77/1207
+Stoszowice	50.60	16.74	72/0224
+Strachocina	49.61	22.09	80/1817
+Strzelce Wielkie	51.14	19.15	74/1009
+Sułkowice	51.92	21.09	78/1406	Sulkowice
+Szumowo	52.92	22.08	81/2014
+Wadowice Górne	50.26	21.30	80/1811
+Walichnowy	51.30	18.38	74/1018
+Winów	50.64	17.91	79/1661
+Wodzisław	50.52	20.19	84/2602	Wodzislaw
+Wojcieszków	51.77	22.32	75/0611
+Węglówka	49.73	20.09	77/1209
+Zbójna	53.24	21.79	81/2007
+Zmiennica	49.68	21.97	80/1802
+Złotniki	52.49	16.84	86/3021	Zlotniki
+Łabowa	49.53	20.85	77/1210	Labowa
+Łubnice	51.16	18.29	74/1018	Lubnice
+Łysomice	53.09	18.62	73/0415	Lysomice
+Łyszkowice	51.99	19.91	74/1005	Lyszkowice
+Błędów	51.78	20.70	78/1406	Bledow
+Kamieniec	52.17	16.46	86/3005
+Szydłów	50.59	21.01	84/2612	Szydlow
+Bełsznica	49.98	18.36	83/2415	Belsznica
+Łagów	51.16	15.04	72/0225	Lagow
+Rokitno Szlacheckie	50.43	19.43	83/2416
+Bębło	50.18	19.79	77/1206	Beblo
+Biskupice Radłowskie	50.12	20.86	77/1216	Biskupice Radlowskie
+Januszkowice	50.39	18.14	79/1605
+Zdziechowice Drugie	50.78	22.11	80/1818
+Czerwonka	53.92	20.90	85/2814
+Sieniawa Żarska	51.64	15.06	76/0811
+Chlewiska	51.24	20.77	78/1430
+Stara Kornica	52.18	22.94	78/1410
+Łęki	49.81	21.66	80/1807	Leki
+Sosnowice	49.94	19.72	77/1218
+Słotowa	49.95	21.29	80/1803	Slotowa
+Lasek	49.51	19.98	77/1211
+Pobierowo	54.06	14.93	87/3205
+Kielanówka	50.03	21.93	80/1816
+Wielgie	52.74	19.26	73/0408
+Lelkowo	54.32	20.22	85/2802
+Sieniawa	49.57	21.93	80/1807
+Świekatowo	53.42	18.10	73/0414
+Jabłonica Polska	49.70	21.90	80/1802	Jablonica Polska
+Ruda-Huta	51.24	23.59	75/0603
+Górażdże	50.53	18.01	79/1605
+Bierdzany	50.82	18.16	79/1609
+Brody	51.79	14.77	76/0811
+Gietrzwałd	53.75	20.24	85/2814	Gietrzwald
+Kortowo	53.76	20.46	85/2862
+Chyżne	49.43	19.67	77/1211
+Chłapowo	54.80	18.37	82/2211	Chlapowo
+Jastrzębia Góra	54.83	18.31	82/2211
+Raszczyce	50.12	18.30	83/2412
+Osiek	52.93	18.81	73/0415
+Strzelno	54.79	18.33	82/2211
+Bieliny	50.44	22.30	80/1812
+Pakosław	51.61	17.06	86/3022	Pakoslaw
+Serokomla	51.70	22.33	75/0611
+Międzyrzecze Dolne	49.85	18.95	83/2402
+Większyce	50.34	18.10	79/1603
+Hornówek	52.29	20.81	78/1432
+Ostrężnica	50.19	19.57	77/1206
+Grzybowa Góra	51.13	20.96	84/2610
+Liniewo	54.08	18.23	82/2206
+Mały Płock	53.30	22.03	81/2006	Maly Plock
+Brdów	52.35	18.73	86/3009
+Brójce	52.32	15.67	76/0803
+Goraj	50.72	22.67	75/0602
+Wierzbno	50.94	17.18	72/0215
+Dziewin	50.08	20.45	77/1201
+Komarów-Osada	50.63	23.48	75/0620
+Dubienka	51.05	23.89	75/0603
+Raszowa	50.40	18.18	79/1611
+Wąwolnica	51.29	22.15	75/0614
+Działoszyce	50.37	20.35	84/2608	Dzialoszyce
+Turze Pole	49.66	22.00	80/1802
+Laliki	49.53	19.01	83/2417
+Turobin	50.82	22.74	75/0602
+Krzyżowice	49.99	18.67	83/2410
+Giebułtów	50.15	19.88	77/1206	Giebultow
+Nowy Korczyn	50.30	20.81	84/2601
+Józefów nad Wisłą	51.04	21.83	75/0612	Jozefow nad Wisla
+Twardawa	50.34	17.99	79/1610
+Czerniewice	52.51	19.09	73/0418
+Podebłocie	51.64	21.74	78/1403	Podeblocie
+Czastary	51.26	18.32	74/1018
+Kowala	51.33	21.07	78/1425
+Krzeczowice	49.99	22.46	80/1814
+Rudna Mała	50.10	21.96	80/1816	Rudna Mala
+Sidzina	50.57	17.45	79/1607
+Czernichów	49.75	19.21	83/2417
+Kozłów	50.48	20.02	77/1208	Kozlow
+Frydek	50.00	19.07	83/2410
+Parchowo	54.21	17.67	82/2201
+Psary	51.19	17.03	72/0220
+Hańsk	51.41	23.40	75/0619
+Ostaszewo	54.21	18.95	82/2210
+Stanisław Górny	49.91	19.63	77/1218	Stanislaw Gorny
+Uciechów	50.75	16.68	72/0202
+Pierzchnica	50.70	20.75	84/2604
+Sieroszewice	51.63	17.97	86/3017
+Sulbiny Górne	51.87	21.63	78/1403
+Bęczarka	49.88	19.87	77/1209
+Lecka	49.88	22.01	80/1816
+Ożarów	51.14	18.51	74/1017
+Bronów	49.88	18.92	83/2402
+Lubiewo	53.47	18.03	73/0416
+Osiek	53.72	18.49	82/2213
+Radomin	53.09	19.19	73/0405
+Augustówka	51.99	21.50	78/1417
+Jastrzębia	51.50	21.24	78/1425
+Węgry	50.74	18.02	79/1609
+Cedry Wielkie	54.25	18.85	82/2204
+Brodła	50.04	19.59	77/1203	Brodla
+Zaborze	49.87	18.80	83/2403
+Jadowniki Mokre	50.17	20.73	77/1216
+Domaszowice	50.87	20.68	84/2604
+Urszulin	51.39	23.19	75/0619
+Mykanów	50.92	19.20	83/2404
+Jabłonna	52.21	16.21	86/3005	Jablonna
+Bircza	49.69	22.48	80/1813
+Cielądz	51.72	20.34	74/1013
+Drohobyczka	49.86	22.36	80/1813
+Dzietrzkowice	51.16	18.33	74/1018
+Dąbrowa Biskupia	52.78	18.54	73/0407
+Dłutów	51.56	19.39	74/1008	Dlutow
+Elgiszewo	53.06	18.92	73/0405
+Firlej	51.56	22.51	75/0608
+Głuchów	51.78	20.08	74/1015	Gluchow
+Jachówka	49.76	19.69	77/1215
+Janowiec	51.32	21.89	75/0614
+Janowo	53.32	20.67	85/2811
+Jordanów Śląski	50.86	16.87	72/0223
+Kanie	52.14	20.77	78/1421
+Kolsko	51.96	15.96	76/0804
+Kołaczkowo	53.03	17.78	73/0410	Kolaczkowo
+Krasne	52.92	20.97	78/1422
+Krzywa	50.10	21.73	80/1815
+Lipnica	52.57	16.48	86/3024
+Lubsza	50.60	19.00	83/2407
+Lutynia	51.14	16.78	72/0218
+Miastkowo	53.15	21.82	81/2007
+Międzywodzie	54.00	14.70	87/3207
+Orły	49.87	22.80	80/1813	Orly
+Osiecznica	51.33	15.42	72/0201
+Ostrożnica	50.24	18.08	79/1603
+Powidz	52.41	17.92	86/3023
+Przybędza	49.63	19.13	83/2417
+Przychojec	50.30	22.40	80/1808
+Reguły	52.18	20.86	78/1421	Reguly
+Rzeczyca Ziemiańska	50.84	22.18	75/0607
+Sarnów	51.86	22.30	75/0611
+Siedlisko	52.99	16.39	86/3002
+Siennica Różana	51.00	23.32	75/0606
+Sobótka	51.78	17.86	86/3017
+Stare Bielice	54.18	16.12	87/3209
+Strawczyn	50.94	20.42	84/2604
+Tarnawatka	50.53	23.40	75/0618
+Unieście	54.27	16.10	87/3209
+Wilga	51.85	21.38	78/1403
+Wilkowo	52.25	15.47	76/0808
+Zaleszany	50.65	21.89	80/1818
+Złotoria	53.18	22.93	81/2002	Zlotoria
+Łapanów	49.87	20.29	77/1201	Lapanow
+Łukta	53.81	20.08	85/2815	Lukta
+Zarzecze	49.68	21.48	80/1805
+Biesiekierz	54.13	16.04	87/3209
+Miedzyświec	49.78	18.76	83/2403
+Pińczyce	50.54	19.23	83/2409
+Lubrza	52.30	15.44	76/0808
+Cychry	52.69	14.70	87/3210
+Kobyła	50.09	18.30	83/2411	Kobyla
+Suraż	52.95	22.96	81/2002
+Borek Szlachecki	49.96	19.78	77/1206
+Dąbrowa	50.01	20.25	77/1219
+Lubanowo	53.13	14.61	87/3206
+Mełgiew	51.23	22.78	75/0617	Melgiew
+Morawica	50.08	19.75	77/1206
+Osiek	53.17	19.39	73/0402
+Pielnia	49.54	22.05	80/1817
+Potworów	51.51	20.72	78/1423
+Przytyk	51.47	20.91	78/1425
+Płośnica	53.27	20.01	85/2803	Plosnica
+Rachanie	50.54	23.55	75/0618
+Świerże	51.22	23.74	75/0603
+Domaradz	50.95	17.86	79/1606
+Gogołowa	49.99	18.59	83/2415	Gogolowa
+Lubrza	50.34	17.63	79/1610
+Swarzewo	54.76	18.40	82/2211
+Gać	53.08	22.25	81/2007
+Simoradz	49.81	18.76	83/2403
+Smołdzino	54.66	17.21	82/2212	Smoldzino
+Kiczyce	49.82	18.80	83/2403
+Szastarka	50.86	22.32	75/0607
+Batorz	50.85	22.49	75/0605
+Udanin	51.04	16.45	72/0218
+Bobrowniki	52.78	18.96	73/0408
+Buczek	51.50	19.16	74/1003
+Choceń	52.49	19.01	73/0418
+Mielnik	52.33	23.04	81/2010
+Osiek	51.37	18.20	74/1018
+Rusocin	54.23	18.63	82/2204
+Sośno	53.39	17.69	73/0413
+Wiązowna	52.17	21.29	78/1417
+Rudniki	51.04	18.60	79/1608
+Sieciechowice	50.24	19.97	77/1206
+Czarnogłowy	53.77	14.91	87/3204	Czarnoglowy
+Kozłów	50.31	18.56	83/2405	Kozlow
+Orawka	49.51	19.72	77/1211
+Pakosław	51.19	21.18	78/1425	Pakoslaw
+Wiżajny	54.37	22.87	81/2012
+Lichnowy	54.12	18.91	82/2209
+Wojciechów	50.90	18.39	79/1608
+Jodłownik	49.78	20.24	77/1207	Jodlownik
+Brzeżno	53.70	15.79	87/3216
+Grobla	50.13	20.43	77/1201
+Kmiecin	54.19	19.15	82/2210
+Kowale	51.08	18.47	79/1608
+Osiecznica	52.08	15.05	76/0802
+Zatory	52.60	21.18	78/1424
+Pokrzywnica	50.33	18.06	79/1603
+Przeginia Duchowna	50.02	19.65	77/1206
+Skórzec	52.11	22.13	78/1426
+Karniewo	52.84	20.99	78/1411
+Kruszyna	50.97	19.28	83/2404
+Babice	50.35	22.90	75/0602
+Łęki	49.84	20.02	77/1209	Leki
+Janów	50.72	19.43	83/2404
+Drzonowo	54.10	15.44	87/3208
+Dubeninki	54.29	22.56	85/2818
+Dębogórze	54.59	18.46	82/2211
+Kąty Opolskie	50.56	17.97	79/1609
+Pępowo	54.37	18.39	82/2205
+Płoki	50.21	19.51	77/1203	Ploki
+Bielawa	52.11	21.13	78/1418
+Dobroszyce	51.14	19.41	74/1012
+Gościeradów	50.87	22.01	75/0607
+Korczyna	49.71	21.25	77/1205
+Marcyporęba	49.94	19.61	77/1218
+Pakosław	52.43	16.25	86/3015	Pakoslaw
+Pawłów	51.15	23.21	75/0603	Pawlow
+Rogóźno	53.54	18.93	73/0406
+Rzepin Drugi	50.98	21.12	84/2611
+Gołków	52.04	20.97	78/1418	Golkow
+Gwoździec	49.89	20.76	77/1216
+Rewal	54.08	15.01	87/3205
+Zawady	51.02	18.92	83/2406
+Świedziebnia	53.15	19.55	73/0402
+Okleśna	50.03	19.53	77/1203
+Zwardoń	49.50	18.98	83/2417
+Zawidz	52.83	19.87	78/1427
+Osieck	51.97	21.42	78/1417
+Rudniki	54.35	18.71	82/2261
+Łubianka	53.14	18.48	73/0415	Lubianka
+Nowa Wieś Szlachecka	50.03	19.70	77/1206
+Łoniowa	49.92	20.69	77/1202	Loniowa
+Łubowo	52.51	17.45	86/3003	Lubowo
+Dobra	53.49	14.39	87/3211
+Frysztak	49.84	21.61	80/1819
+Juszkowo	54.26	18.60	82/2204
+Klonowa	51.42	18.42	74/1014
+Nagłowice	50.68	20.11	84/2602	Naglowice
+Oblęgórek	50.95	20.48	84/2604
+Przybysławice	51.71	17.71	86/3017	Przybyslawice
+Tymień	54.20	15.85	87/3209
+Zabór	51.95	15.72	76/0809
+Szczepanów	50.01	20.65	77/1202
+Bystra	49.62	19.19	83/2417
+Rębków	51.88	21.55	78/1403
+Węglew	52.23	18.16	86/3010
+Bystrzyca	49.98	21.73	80/1815
+Borkowice	50.94	18.16	79/1604
+Chłopice	49.95	22.67	80/1804	Chlopice
+Cholerzyn	50.06	19.76	77/1206
+Iwierzyce	50.03	21.75	80/1815
+Jantar	54.34	19.03	82/2210
+Tarnawa Dolna	49.48	22.26	80/1817
+Węgierka	49.89	22.56	80/1804
+Brudzeń Duży	52.67	19.50	78/1419
+Wiślinka	54.34	18.80	82/2204
+Karwodrza	49.93	21.07	77/1216
+Odrowąż	49.50	19.85	77/1211
+Rokitno	50.58	19.78	83/2416
+Słupia	50.60	19.97	84/2602	Slupia
+Dzwola	50.70	22.57	75/0605
+Pomiechówek	52.47	20.73	78/1414
+Karwia	54.83	18.21	82/2211
+Bogoria	50.65	21.26	84/2612
+Bolimów	52.08	20.16	74/1015
+Kiernozia	52.27	19.87	74/1005
+Lgota	50.21	19.56	77/1203
+Obryte	52.72	21.25	78/1424
+Ostrowy Tuszowskie	50.32	21.65	80/1806
+Radzanów	52.94	20.09	78/1413
+Malinówka	49.70	21.93	80/1802
+Niechorze	54.10	15.08	87/3205
+Olszyny	49.89	20.82	77/1216
+Skwierzynka	54.23	16.21	87/3209
+Rokitnica	54.27	18.68	82/2204
+Grabowiec	50.82	23.55	75/0620
+Lisowice	51.29	16.35	72/0209
+Godzianów	51.90	20.04	74/1015
+Górki Śląskie	50.14	18.39	83/2411
+Mieleszyn	52.67	17.50	86/3003
+Stara Słupia	50.88	21.12	84/2604	Stara Slupia
+Bystrzyca	50.99	22.41	75/0607
+Chrzypsko Wielkie	52.63	16.23	86/3014
+Goszczyn	51.73	20.85	78/1406
+Klembów	52.41	21.33	78/1434
+Nielisz	50.80	23.04	75/0620
+Radecznica	50.75	22.83	75/0620
+Sztabin	53.68	23.10	81/2001
+Trzebiechów	52.02	15.74	76/0809
+Tuszów Narodowy	50.37	21.46	80/1811
+Wojciechów	51.24	22.25	75/0609
+Zabawa	50.12	20.82	77/1216
+Zawonia	51.32	17.20	72/0220
+Jasienica Dolna	50.52	17.50	79/1607
+Bogumiłowice	50.01	20.87	77/1216	Bogumilowice
+Rudnik	50.13	18.19	83/2411
+Glinka	49.46	19.16	83/2417
+Górki	53.73	18.96	82/2207
+Gałków Duży	51.74	19.72	74/1006	Galkow Duzy
+Pakoszówka	49.62	22.11	80/1817
+Odporyszów	50.15	20.91	77/1216
+Zakrzew	51.92	17.54	86/3006
+Jaktorów	52.08	20.55	78/1405
+Marianowo	53.38	15.27	87/3214
+Pielgrzymka	51.12	15.81	72/0226
+Żukowice	51.67	15.98	72/0203
+Adamowice	50.13	18.33	83/2412
+Gózd	51.38	21.38	78/1425
+Stromiec	51.65	21.09	78/1401
+Jasiorówka	52.55	21.70	78/1433
+Domaniewice	52.01	19.80	74/1005
+Objazda	54.61	17.04	82/2212
+Rewa	54.63	18.51	82/2211
+Przybysławice	51.37	22.28	75/0609	Przybyslawice
+Kopytkowo	53.74	18.65	82/2213
+Koziegłówki	50.59	19.18	83/2409	Kozieglowki
+Borzytuchom	54.20	17.37	82/2201
+Gródków	50.36	19.11	83/2401
+Pyzówka	49.51	19.94	77/1211
+Śledziejowice	50.00	20.08	77/1219
+Andrzejewo	52.83	22.20	78/1416
+Baczyna	52.76	15.12	76/0861
+Biertowice	49.87	19.79	77/1209
+Borów	50.88	16.99	72/0217
+Brzoskwinia	50.09	19.71	77/1206
+Drelów	51.91	22.87	75/0601
+Gródek Nad Dunajcem	49.75	20.73	77/1210
+Kalisz Pomorski	54.04	17.80	82/2206
+Kościelec	52.17	18.57	86/3009
+Leśna Podlaska	52.13	23.03	75/0601
+Nieborów	52.08	20.07	74/1005
+Solec-Zdrój	50.37	20.89	84/2601
+Turawa	50.74	18.08	79/1609
+Tyrawa Wołoska	49.58	22.37	80/1817	Tyrawa Woloska
+Wilków	51.10	17.66	79/1606
+Urzędów	50.99	22.14	75/0607
+Tarnogóra	50.37	22.32	80/1808
+Niegosławice	51.59	15.71	76/0810	Niegoslawice
+Sitno	53.66	16.67	87/3215
+Dobrcz	53.27	18.15	73/0403
+Jastrząb	51.25	20.95	78/1430
+Bakałarzewo	54.09	22.65	81/2012	Bakalarzewo
+Biskupice	49.96	20.12	77/1219
+Grodziczno	53.41	19.76	85/2812
+Lipnica Murowana	49.86	20.53	77/1201
+Oksa	50.73	20.10	84/2602
+Stoczek	52.54	21.90	78/1433
+Zagorzyn	49.58	20.41	77/1210
+Kłoczew	51.72	21.96	75/0616	Kloczew
+Uraz	51.25	16.85	72/0220
+Bobrowice	51.95	15.09	76/0802
+Cholewiana Góra	50.35	22.08	80/1812
+Adamów	51.02	21.15	84/2611
+Białopole	50.99	23.73	75/0603	Bialopole
+Harbutowice	49.78	18.81	83/2403
+Witnica	52.87	14.47	87/3206
+Dąbrowa Zielona	50.84	19.56	83/2404
+Sońsk	52.78	20.70	78/1402
+Budziszewice	51.67	19.94	74/1016
+Komańcza	49.34	22.06	80/1817
+Minkowice Oławskie	51.02	17.46	72/0215	Minkowice Olawskie
+Wielkie Oczy	50.02	23.16	80/1809
+Bejsce	50.24	20.60	84/2603
+Jarczów	50.42	23.59	75/0618
+Mostkowo	52.99	15.06	87/3210
+Brzeźnica	51.71	15.39	76/0810
+Tarnawa Górna	49.46	22.26	80/1817
+Nowy Duninów	52.58	19.48	78/1419
+Kozłów Biskupi	52.19	20.19	78/1428	Kozlow Biskupi
+Słupia Kapitulna	51.61	16.96	86/3022	Slupia Kapitulna
+Uście Solne	50.12	20.51	77/1202
+Kamień	51.10	23.59	75/0603
+Lipowiec Kościelny	53.10	20.18	78/1413
+Nochowo	52.07	16.98	86/3026
+Raciechowice	49.84	20.14	77/1209
+Sobków	50.70	20.45	84/2602
+Strzelce	51.07	17.86	79/1606
+Wierzchosławice	50.89	16.09	72/0205	Wierzchoslawice
+Wiśniew	52.07	22.29	78/1426
+Wiśniowa	50.00	21.75	80/1815
+Świecie nad Osą	53.44	19.10	73/0406
+Żarnów	51.25	20.17	74/1007
+Lusina	49.97	19.93	77/1206
+Chojno	51.63	17.01	86/3022
+Psary	51.66	18.01	86/3017
+Racławice	49.75	21.19	77/1205	Raclawice
+Babice	50.14	18.30	83/2411
+Bądkowo	52.70	18.79	73/0401
+Paszkówka	49.94	19.68	77/1218
+Pieniążkowice	49.50	19.88	77/1211
+Harasiuki	50.48	22.47	80/1812
+Rudnik Wielki	50.66	19.09	83/2404
+Obsza	50.32	22.96	75/0602
+Ogrodzona	49.77	18.73	83/2403
+Zielonki-Wieś	52.25	20.81	78/1432
+Bobrowniki	54.53	17.34	82/2212
+Brzeziny	51.60	18.26	86/3007
+Jasionówka	53.40	23.04	81/2008
+Kornatka	49.85	20.08	77/1209
+Korytnica	50.66	20.51	84/2602
+Lubaszowa	49.86	21.04	77/1216
+Niechlów	51.69	16.37	72/0204
+Ostrowiec	54.28	16.67	87/3213
+Rybno	52.61	17.29	86/3003
+Siedliszcze	51.28	23.64	75/0619
+Dorohusk-Osada	51.17	23.79	75/0603
+Glisno	52.48	15.24	76/0807
+Konary	49.94	19.92	77/1206
+Morzyczyn	53.35	14.92	87/3214
+Chylice	52.08	21.06	78/1418
+Duchnice	52.20	20.80	78/1432
+Wyśmierzyce	51.62	20.81	78/1401
+Ujezna	50.07	22.59	80/1814
+Kije	52.10	15.54	76/0809
+Pałecznica	51.48	22.67	75/0608	Palecznica
+Siedlec Duży	50.63	19.13	83/2409
+Jeziorzany	49.99	19.78	77/1206
+Świątki	53.93	20.24	85/2814
+Czermno	51.11	20.03	84/2605
+Miłoszyce	51.05	17.31	72/0215	Miloszyce
+Przewóz	51.48	14.95	76/0811
+Wielgomłyny	51.01	19.76	74/1012	Wielgomlyny
+Zbiczno	53.33	19.37	73/0402
+Budziska	50.20	18.28	83/2411
+Wylewa	50.19	22.62	80/1814
+Lgota Górna	50.60	19.24	83/2409
+Karniowice	50.15	19.78	77/1206
+Zbójno	53.01	19.16	73/0405
+Baczyn	49.79	19.72	77/1215
+Drewnica	54.29	18.96	82/2210
+Konopnica	51.35	18.82	74/1017
+Rybczewice	51.03	22.85	75/0617
+Sterkowiec	49.99	20.68	77/1202
+Sędziejowice	51.51	19.03	74/1003
+Tanowo	53.54	14.47	87/3211
+Łupowo	52.70	15.12	76/0801	Lupowo
+Miłocice	50.23	20.04	77/1206	Milocice
+Maków	51.35	21.25	78/1425
+Objezierze	52.60	16.76	86/3016
+Strzelce Wielkie	50.09	20.58	77/1202
+Babice	49.82	22.48	80/1813
+Bojanów	50.03	18.17	83/2411
+Suchy Dąb	54.21	18.77	82/2204
+Lutocin	52.98	19.77	78/1437
+Chodów	52.25	19.01	86/3009
+Kostomłoty	51.05	16.61	72/0218	Kostomloty
+Koszyce	50.17	20.58	77/1214
+Krzykawka	50.31	19.42	77/1212
+Mucharz	49.81	19.55	83
+Nowy Dwór	53.63	23.54	81/2011
+Osieczna	53.77	18.20	82/2213
+Polańczyk	49.37	22.42	80/1821
+Wilczyce	50.75	21.66	84/2609
+Maćkówka	50.03	22.52	80/1814
+Przerośl	54.25	22.66	81/2012
+Repki	52.39	22.39	78/1429
+Gorzyce	50.18	20.86	77/1216
+Rudnik Pierwszy	50.96	22.44	75/0607
+Kujawy	50.44	17.81	79/1605
+Goszczanów	51.79	18.51	74/1014
+Żabia Wola	51.12	22.51	75/0609
+Biała Dolna	50.86	19.06	83/2406	Biala Dolna
+Dębno	49.47	20.21	77/1211
+Nowe Żerniki-Kolonie Żernickie	51.14	16.92	72/0264
+Wólka Grodziska	50.19	22.40	80/1808
+Idzikowice	51.15	17.69	79/1606
+Brzezie	50.12	19.82	77/1206
+Goworowo	52.90	21.56	78/1415
+Gralewo	52.75	15.38	76/0801
+Kondratowice	50.77	16.93	72/0217
+Kozłówka	51.45	22.50	75/0608	Kozlowka
+Książ Wielki	50.44	20.14	77/1208
+Olszewo Borki	53.07	21.54	78/1415
+Stanin	51.87	22.20	75/0611
+Łęczyca	52.31	16.88	86/3021	Leczyca
+Kocmyrzów	50.13	20.13	77/1206
+Puchaczów	51.31	22.97	75/0610
+Studzienice	54.09	17.58	82/2201
+Ściejowice	50.00	19.78	77/1206
+Sterdyń	52.58	22.29	78/1429
+Siedliszcze	51.19	23.16	75/0603
+Słupia	51.86	19.97	74/1015	Slupia
+Ceranów	52.63	22.23	78/1429
+Cieszacin Wielki	49.99	22.59	80/1804
+Lubanie	52.75	18.92	73/0418
+Małkowice	49.86	22.83	80/1813	Malkowice
+Łukowa	50.72	20.54	84/2604	Lukowa
+Jankowice	49.96	22.65	80/1804
+Krzykosy	52.11	17.37	86/3025
+Radomyśl	50.68	21.94	80/1818
+Sokolniki	50.64	19.60	83/2409
+Czarlin	54.05	18.76	82/2214
+Kluczewsko	50.93	19.92	84/2613
+Rakowiec-Opatowice	51.09	17.10	72/0264
+Rychliki	53.99	19.53	85/2804
+Skibno	54.24	16.29	87/3209
+Podsarnie	49.55	19.79	77/1211
+Wąpielsk	53.14	19.28	73/0412
+Zakrzewo	52.76	18.63	73/0401
+Bargłów Kościelny	53.77	22.82	81/2001	Barglow Koscielny
+Dobrocin	50.73	16.71	72/0202
+Dobromierz	50.91	16.24	72/0219
+Grabowo	53.47	22.15	81/2006
+Grunwald	53.48	20.09	85/2815
+Karczmiska	51.23	21.98	75/0612
+Kluki	51.34	19.24	74/1001
+Kobiele Wielkie	51.04	19.62	74/1012
+Kosorowice	50.57	18.05	79/1609
+Lubiszyn	52.78	14.95	76/0801
+Magnuszew	51.76	21.38	78/1407
+Marszowice	49.92	20.24	77/1219
+Mieleszyn	51.24	18.20	74/1018
+Mroczków Gościnny	51.38	20.39	74/1007
+Niwiska	51.82	15.39	76/0809
+Pisarowce	49.56	22.10	80/1817
+Sicienko	53.20	17.80	73/0403
+Platerów	52.30	22.82	78/1410
+Golina Wielka	51.70	16.78	86/3022
+Inowłódz	51.53	20.22	74/1016	Inowlodz
+Soborzyce	50.86	19.62	83/2404
+Kalna	49.71	19.10	83/2402
+Słotwina	49.70	19.07	83/2417	Slotwina
+Czarna	49.33	22.66	80/1801
+Nowa Karczma	54.13	18.20	82/2206
+Włodowice	50.58	16.48	72/0208	Wlodowice
+Turze	50.19	18.26	83/2411
+Wielgolas	52.03	21.73	78/1412
+Brzyskorzystewko	52.89	17.69	73/0419
+Kęsowo	53.56	17.72	73/0416
+Lądek	52.21	17.93	86/3023
+Miedniewice	51.96	20.20	74/1015
+Słupno	52.51	19.84	78/1419	Slupno
+Tarłów	51.00	21.71	84/2606	Tarlow
+Żółkiewka	50.91	22.83	75/0606	Zolkiewka
+Czermin	51.95	17.75	86/3020
+Goleniowy	50.63	19.88	83/2416
+Łapalice	54.35	18.13	82/2205	Lapalice
+Łomna	52.38	20.78	78/1414	Lomna
+Dobrzykowice	51.09	17.19	72/0223
+Ploty	51.99	15.41	76/0809
+Poczesna	50.71	19.13	83/2404
+Chorkówka	49.65	21.67	80/1807
+Rogów	51.20	21.01	78/1430
+Stupsk	53.02	20.44	78/1413
+Krokowa	54.78	18.16	82/2211
+Kleszczów	50.35	18.53	83/2405
+Krosinko	52.23	16.81	86/3021
+Wysoka	49.62	19.85	77/1215
+Głowaczów	51.62	21.32	78/1407	Glowaczow
+Jabłonka	53.50	20.56	85/2811	Jablonka
+Jeziorzany	51.60	22.28	75/0608
+Kobylany	50.15	19.76	77/1206
+Lubieszewo	54.19	19.04	82/2210
+Narewka	52.83	23.76	81/2005
+Pawłów	51.25	20.82	78/1430	Pawlow
+Przybyszew	51.66	20.85	78/1401
+Santok	52.74	15.41	76/0801
+Wąsewo	52.87	21.67	78/1416
+Łączna	51.00	20.80	84/2610	Laczna
+Budzistowo	54.16	15.58	87/3208
+Siedlec	49.95	20.32	77/1201
+Rozkochów	50.04	19.49	77/1203
+Polanka	49.86	19.94	77/1209
+Siemianice	51.18	18.14	86/3008
+Wierzchowisko	50.38	19.82	77/1212
+Ciechocin	53.06	18.93	73/0405
+Przyłęk	50.52	16.78	72/0224	Przylek
+Niegowa	50.64	19.48	83/2409
+Perzów	51.28	17.81	86/3008
+Bogunice	50.14	18.37	83/2412
+Karnice	54.03	15.05	87/3205
+Ciepielów	51.25	21.57	78/1409
+Kołczewo	53.97	14.62	87/3207	Kolczewo
+Kórnica	50.40	17.91	79/1605
+Przelewice	53.10	15.08	87/3212
+Sorkwity	53.85	21.14	85/2810
+Warta Bolesławiecka	51.23	15.67	72/0201	Warta Boleslawiecka
+Górki Małe	49.77	18.86	83/2403	Gorki Male
+Kopanka	49.98	19.79	77/1206
+Lubięcin	51.89	15.88	76/0804
+Lasowice Wielkie	50.87	18.23	79/1604
+Maszewo Lęborskie	54.47	17.74	82/2208
+Hanna	51.72	23.50	75/0619
+Damienice	49.99	20.40	77/1201
+Korczew	52.35	22.61	78/1426
+Kostomłoty	51.98	23.66	75/0601	Kostomloty
+Lipinki	53.47	19.32	85/2812
+Manowo	54.13	16.30	87/3209
+Nur	52.67	22.32	78/1416
+Domaniów	50.89	17.13	72/0215
+Masłowice	51.26	18.64	74/1017	Maslowice
+Raciąż	53.66	17.79	73/0416
+Mirów Stary	51.19	21.04	78/1430
+Pilszcz	50.00	17.92	79/1602
+Międzyrzecze	50.02	19.07	83/2414
+Niedźwiada	51.54	22.69	75/0608
+Rogalin	52.24	16.94	86/3021
+Zabawa	50.00	20.09	77/1219
+Baczków	50.03	20.44	77/1201
+Jaworznik	50.61	19.41	83/2409
+Kołaczkowo	52.22	17.62	86/3030	Kolaczkowo
+Zdziechowice	51.10	18.39	79/1608
+Wola Wiśniowa	50.82	20.00	84/2613
+Rusinów	51.44	20.59	78/1423
+Swarzów	50.20	20.96	77/1204
+Baranówka	50.14	20.10	77/1206
+Bielawy	51.77	15.94	76/0804
+Brody	52.06	15.43	76/0809
+Brzezowa	49.86	20.06	77/1209
+Cigacice	52.04	15.61	76/0809
+Dobra	50.45	17.91	79/1605
+Dębowa Łąka	53.26	19.10	73/0417	Debowa Laka
+Janowo	53.14	19.58	73/0402
+Jaworowa	52.14	20.96	78/1421
+Kalinowo	53.87	22.67	85/2805
+Kosakowo	54.59	18.48	82/2211
+Kozubszczyzna	51.22	22.43	75/0609
+Lutowiska	49.25	22.69	80/1801
+Maciejowice	50.50	17.14	79/1607
+Nowa Brzeźnica	51.08	19.18	74/1009
+Ojrzeń	52.77	20.54	78/1402
+Olszyny	50.05	19.45	77/1203
+Sienno	51.09	21.48	78/1409
+Skidziń	49.98	19.20	77/1213
+Szydłowo	53.16	16.61	86/3019	Szydlowo
+Kornowac	50.07	18.33	83/2411
+Miączyn	50.74	23.50	75/0620
+Zdziechowice Pierwsze	50.79	22.11	80/1818
+Świniary	51.20	16.98	72/0264
+Korytnica	52.41	21.85	78/1433
+Kozłów	50.83	20.16	84/2602	Kozlow
+Krzęcin	53.08	15.49	87/3202
+Lipnica	54.00	17.41	82/2201
+Męcinka	51.07	16.10	72/0205
+Rokitno	52.12	23.30	75/0601
+Ubieszyn	50.16	22.58	80/1814
+Wola Idzikowska	51.10	22.98	75/0606
+Dobieszczyzna	52.03	17.67	86/3006
+Przyborów	50.03	21.34	80/1803
+Strzelce	52.31	19.41	74/1002
+Rudno	50.10	19.58	77/1206
+Trzebielino	54.20	17.09	82/2201
+Prusinowice	50.54	17.41	79/1607
+Graboszyce	49.95	19.45	77/1213
+Jankowice	50.04	19.44	77/1203
+Bałtów	51.02	21.54	84/2607	Baltow
+Konopnica	51.23	22.46	75/0609
+Żarnowiec	50.48	19.86	83/2416
+Domasław	51.01	16.96	72/0223	Domaslaw
+Książnice	49.95	20.30	77/1219
+Wiórek	52.30	16.91	86/3021
+Zaborów	52.26	20.68	78/1432
+Krzeszów	50.40	22.34	80/1812
+Nielepice	50.11	19.70	77/1206
+Barwałd Dolny	49.87	19.57	77/1218	Barwald Dolny
+Borki	51.72	22.52	75/0615
+Hadle Szklarskie	49.91	22.30	80/1814
+Naszacowice	49.56	20.56	77/1210
+Lubiń	51.96	16.90	86/3011
+Czerniewice	51.65	20.16	74/1016
+Rząśnia	51.22	19.04	74/1009
+Sidra	53.55	23.45	81/2011
+Suchacz	54.29	19.45	85/2804
+Wieliczki	53.98	22.56	85/2813
+Łupawa	54.42	17.41	82/2212	Lupawa
+Dojazdów	50.12	20.11	77/1206
+Nieciecza	50.15	20.85	77/1216
+Brzezinka	49.84	19.31	77/1218
+Gołotczyzna	52.79	20.69	78/1402	Golotczyzna
+Łęka Opatowska	51.21	18.11	86/3008	Leka Opatowska
+Aleksandrowice	50.08	19.76	77/1206
+Pawłów	50.11	18.13	83/2411	Pawlow
+Gwoździany	50.72	18.53	83/2407
+Brody	52.44	16.29	86/3015
+Przybynów	50.65	19.32	83/2409
+Kampinos	52.27	20.46	78/1432
+Brodnica	52.14	16.89	86/3026
+Gnojno	50.60	20.85	84/2601
+Kazimierz	51.77	19.21	74/1008
+Tresna	49.74	19.21	83/2417
+Brzóstowa	50.89	21.48	84/2607
+Dziekanów Bajkowy	52.36	20.85	78/1432
+Godziesze Wielkie	51.64	18.17	86/3007
+Głębokie	49.55	21.91	80/1807	Glebokie
+Kodrąb	51.10	19.63	74/1012
+Kostarowce	49.59	22.11	80/1817
+Pręgowo	54.25	18.48	82/2204
+Rożwienica	49.95	22.59	80/1804
+Rzepiennik Marciszewski	49.83	21.00	77/1216
+Trzyciąż	50.31	19.77	77/1212
+Zasań	49.82	20.05	77/1209
+Zimna Wódka	50.44	18.32	79/1611
+Pielgrzymka	49.62	21.44	80/1805
+Wola Załężna	51.39	20.32	74/1007	Wola Zalezna
+Złota	50.66	21.68	84/2609	Zlota
+Pierwoszyno	54.60	18.50	82/2211
+Klecza Górna	49.86	19.56	77/1218
+Siedlce	49.69	20.78	77/1210
+Abramów	51.46	22.32	75/0608
+Stare Polichno	52.72	15.43	76/0801
+Szczodre	51.19	17.18	72/0223
+Kąty Rybackie	54.34	19.23	82/2210
+Papowo Biskupie	53.25	18.57	73/0404
+Podlesie Duże	51.63	21.15	78/1401
+Cieplewo	54.23	18.65	82/2204
+Kobylanka	53.34	14.87	87/3214
+Mikoszewo	54.33	18.97	82/2210
+Nowa Iwiczna	52.09	21.00	78/1418
+Ochodza	49.97	19.74	77/1206
+Bładnice	49.78	18.78	83/2403	Bladnice
+Królewo	54.52	16.66	87/3213
+Rudy-Rysie	50.06	20.64	77/1202
+Karsibór	53.85	14.32	87/3263
+Sitno	50.75	23.36	75/0620
+Kamiennik	50.57	17.15	79/1607
+Konin Żagański	51.55	15.20	76/0810
+Wysoka Lelowska	50.64	19.34	83/2409
+Wolanów	51.38	20.98	78/1425
+Boniewo	52.47	18.89	73/0418
+Boża Wola	52.19	20.52	78/1405
+Czarna	52.37	21.23	78/1434
+Czerwin	52.95	21.76	78/1415
+Dębe	51.80	18.19	86/3007
+Garki	51.54	17.64	86/3017
+Gawłuszowice	50.41	21.38	80/1811	Gawluszowice
+Gołymin-Ośrodek	52.81	20.87	78/1402	Golymin-Osrodek
+Jastków	51.30	22.44	75/0609
+Ludwinów	51.35	21.10	78/1425
+Marzęcino	54.24	19.23	82/2210
+Rybnica	50.92	15.62	72/0206
+Sobienie Jeziory	51.93	21.30	78/1417
+Stary Las	50.38	17.41	79/1607
+Turośń Kościelna	53.01	23.06	81/2002
+Wojaszówka	49.78	21.67	80/1807
+Śliwnica	49.86	22.41	80/1813
+Dźwirzyno	54.16	15.41	87/3208
+Rokiciny	51.65	19.80	74/1016
+Ostrowite	53.14	18.98	73/0405
+Spiczyn	51.34	22.75	75/0610
+Warnice	53.25	14.99	87/3212
+Jazgarzew	52.04	21.00	78/1418
+Pilchowice	50.98	15.64	72/0212
+Strachowice-Osiniec	51.11	16.89	72/0264
+Szczytniki	51.69	18.33	86/3007
+Zduny	52.16	19.82	74/1005
+Korytnica	51.77	17.71	86/3017
+Wartkowice	51.98	19.00	74/1011
+Iłów	52.34	20.03	78/1428	Ilow
+Ręczno	51.19	19.85	74/1010
+Wicko	54.67	17.62	82/2208
+Wróblowice	49.88	20.85	77/1216
+Mierczyce	51.09	16.31	72/0205
+Troszyn	53.03	21.73	78/1415
+Krauszów	49.47	19.96	77/1211
+Soblówka	49.44	19.14	83/2417
+Wieniawa	51.36	20.79	78/1423
+Trojanów	51.69	21.81	78/1403
+Łaziska	50.59	18.37	79/1611	Laziska
+Gniewoszów	51.47	21.81	78/1407
+Lubochnia	51.61	20.05	74/1016
+Morzeszczyn	53.84	18.69	82/2214
+Wiślica	49.82	18.78	83/2403
+Jaworsko	49.91	20.75	77/1202
+Dębowiec	50.80	23.33	75/0620
+Tomaszowice	50.14	19.85	77/1206
+Trześń	50.22	21.67	80/1806
+Zławieś Wielka	53.10	18.33	73/0415	Zlawies Wielka
+Rożniatów	49.98	22.52	80/1814
+Jabłonica	49.79	21.33	80/1805	Jablonica
+Jesionka	52.02	20.35	78/1438
+Kosin	50.82	21.91	75/0607
+Kościelec	52.79	18.16	73/0407
+Królewiec	52.20	21.56	78/1412
+Kąkolewnica Wschodnia	51.90	22.71	75/0615
+Osiek Jasielski	49.64	21.49	80/1805
+Rychwałd	49.91	20.94	77/1216	Rychwald
+Wiślica	50.35	20.67	84/2601
+Sieniawka	50.90	14.84	72/0225
+Sosnowica	51.52	23.09	75/0613
+Załuczne	49.49	19.82	77/1211	Zaluczne
+Żytno	50.93	19.63	74/1012
+Wysokie	49.65	20.54	77/1207
+Świnna Poręba	49.84	19.52	77/1218
+Boczów	52.32	14.95	76/0807
+Rzeczniów	51.13	21.44	78/1409
+Wysokie	50.75	23.22	75/0620
+Chyliczki	52.09	21.07	78/1418
+Parzęczew	51.95	19.21	74/1020
+Świercze	52.67	20.76	78/1424
+Łowyń	52.50	15.91	86/3014	Lowyn
+Osiek	50.89	17.29	72/0215
+Przesmyki	52.27	22.58	78/1426
+Złota	51.77	20.16	74/1015	Zlota
+Świerzno	53.96	14.97	87/3207
+Bukowiec Opoczyński	51.42	20.27	74/1007
+Rościszewo	52.90	19.77	78/1427
+Miechów	51.26	17.78	86/3008
+Tarnowa	52.10	18.37	86/3027
+Kamienica	50.64	18.99	83/2407
+Kałków	50.41	17.19	79/1607	Kalkow
+Żmudź	51.02	23.68	75/0603
+Hucisko	50.28	22.30	80/1808
+Kamionka	52.06	20.98	78/1418
+Krasna	49.78	21.85	80/1807
+Szymanowo	51.61	16.89	86/3022
+Słupia Wiełka	52.22	17.22	86/3025	Slupia Wielka
+Wróblew	51.15	18.41	74/1017
+Buchcice	49.89	20.99	77/1216
+Dzierzgowo	53.15	20.66	78/1413
+Fabianki	52.72	19.11	73/0418
+Gostyń	54.03	14.95	87/3207
+Korczowe	49.96	23.08	80/1804
+Sosnówka	50.90	21.09	84/2604
+Zaręby Kościelne	52.76	22.12	78/1416
+Borkowice	51.32	20.68	78/1423
+Widuchowa	50.49	20.80	84/2601
+Wietrzychowice	50.19	20.77	77/1216
+Lelis	53.18	21.56	78/1415
+Bobolice	50.62	16.86	72/0224
+Stanisławów	50.51	23.14	75/0602	Stanislawow
+Trzeszczany	50.82	23.74	75/0604
+Błonie	50.21	21.48	80/1811	Blonie
+Dychów	51.99	15.06	76/0802
+Lipnik	51.23	18.87	74/1009
+Ostrowy Baranowskie	50.34	21.66	80/1806
+Bobrowniki	51.87	15.73	76/0804
+Ożarów	51.29	22.30	75/0609
+Pozowice	49.97	19.70	77/1206
+Przedmość	51.09	18.44	79/1608
+Szudziałowo	53.30	23.65	81/2011	Szudzialowo
+Uchanie	50.91	23.65	75/0604
+Wielka Wieś	51.19	20.59	84/2605
+Wierzbica	51.02	22.11	75/0607
+Wysoka	50.02	17.82	79/1602
+Zielina	50.44	17.79	79/1605
+Brzeźnica	50.54	16.73	72/0224
+Maków	50.11	18.08	83/2411
+Pogorzela	50.79	17.49	79/1601
+Strzyżowice	51.05	22.44	75/0609
+Wioska	52.20	16.25	86/3005
+Górzno	51.85	21.71	78/1403
+Niedźwiedź	50.54	17.00	72/0224
+Łukowe	49.43	22.24	80/1817	Lukowe
+Iskrzyczyn	49.80	18.74	83/2403
+Krasne	50.86	23.17	75/0620
+Grabowo	54.23	22.24	85/2818
+Miłocice	51.05	17.48	72/0215	Milocice
+Moskorzew	50.65	19.94	84/2613
+Jędrzychowice	51.18	15.02	72/0225
+Swarzynice	52.00	15.75	76/0809
+Niedźwiedź	50.22	20.09	77/1206
+Słupia	50.38	21.04	84/2601	Slupia
+Bedlno	52.21	19.58	74/1002
+Grodzisk	52.58	22.74	81/2010
+Kamienica	53.48	17.81	73/0416
+Krasne-Lasocice	49.81	20.23	77/1207
+Kępie	50.46	19.94	77/1208
+Rozkochów	50.37	17.94	79/1605
+Trzebiszewo	52.63	15.40	76/0803
+Gierzwałd	53.54	20.09	85/2815	Gierzwald
+Russocice	52.11	18.48	86/3027
+Stary Zamość	50.82	23.17	75/0620
+Lgota Wielka	51.15	19.33	74/1012
+Paprotnia	52.17	18.42	86/3010
+Łanięta	52.36	19.28	74/1002	Lanieta
+Toporzysko	53.10	18.29	73/0415
+Giby	54.04	23.36	81/2009
+Krzyżowice	50.81	17.46	79/1601
+Lemierzyce	52.57	14.91	76/0807
+Miastków Kościelny	51.88	21.83	78/1403
+Opinogóra Górna	52.91	20.72	78/1402
+Osiek Mały	52.28	18.60	86/3009	Osiek Maly
+Przejazdowo	54.33	18.74	82/2204
+Sobótka	50.80	21.68	84/2606
+Szczawin	51.90	19.49	74/1020
+Troszyn	52.77	14.56	87/3206
+Wodynie	52.04	21.96	78/1426
+Zakrzew	50.89	22.59	75/0609
+Góra	54.63	18.12	82/2215
+Wielgie	51.24	21.50	78/1409
+Chróścina	51.74	16.54	72/0204
+Grabowo Królewskie	52.24	17.62	86/3030
+Radłow	50.93	18.54	79/1608	Radlow
+Rzgów Pierwszy	52.15	18.05	86/3010
+Smyków	50.14	21.13	77/1204
+Kuczbork-Wieś	53.08	20.04	78/1437
+Jastrzębia	49.85	19.76	77/1218
+Kwiatonowice	49.72	21.16	77/1205
+Postomino	54.49	16.71	87/3213
+Buków	49.95	19.85	77/1206
+Poborszów	50.38	18.08	79/1603
+Bielawy	52.08	19.66	74/1005
+Dębno Polskie	51.59	16.88	86/3022
+Lipnica Dolna	49.78	21.38	80/1805
+Sułkowice	51.79	17.04	86/3004	Sulkowice
+Szczutowo	52.94	19.57	78/1427
+Tczów	51.33	21.45	78/1436
+Uścimów Nowy	51.46	22.92	75/0608
+Wądroże Wielkie	51.12	16.33	72/0205
+Gwoździec	50.38	21.99	80/1818
+Stara Dąbrowa	53.42	15.14	87/3214
+Kaliska	52.41	19.12	73/0418
+Ciągowice	50.45	19.36	83/2416
+Solec	52.11	17.33	86/3025
+Wielki Buczek	51.13	17.97	86/3008
+Zduny	54.01	18.63	82/2213
+Grabowo	53.56	19.82	85/2807
+Dobieszowice	50.36	18.03	79/1605
+Jeleniewo	54.21	22.91	81/2012
+Nakło	50.66	19.73	83/2404	Naklo
+Biała	52.61	19.65	78/1419	Biala
+Harmęże	50.02	19.16	77/1213
+Kowale	49.83	18.84	83/2403
+Bobrowniki	51.55	21.93	75/0616
+Dragasz	53.51	18.74	73/0414
+Klukowo	52.78	22.51	81/2013
+Ruda Maleniecka	51.15	20.22	84/2605
+Siedlce	50.74	20.49	84/2604
+Stolno	53.32	18.50	73/0404
+Wojsławice	51.65	18.92	74/1019	Wojslawice
+Łukowa	50.33	22.37	80/1808	Lukowa
+Marcówka	49.79	19.62	77/1215
+Potok Wielki	50.60	20.23	84/2602
+Węgry	50.93	17.04	72/0223
+Rybno	52.24	20.10	78/1428
+Trzcianne	53.35	22.68	81/2008
+Świętoszówka	49.80	18.90	83/2402
+Białka	49.87	22.04	80/1816	Bialka
+Brzezinka	50.14	19.74	77/1206
+Franciszków	52.02	20.33	78/1438
+Ostrowo	54.83	18.24	82/2211
+Lubin	52.94	19.11	73/0408
+Telatyn	50.53	23.84	75/0618
+Facimiech	49.97	19.72	77/1206
+Przyłęk	50.28	21.61	80/1806	Przylek
+Wysokie	50.91	22.67	75/0609
+Baranowo	53.83	21.45	85/2810
+Czarnów	52.06	21.10	78/1418
+Daszyna	52.16	19.18	74/1004
+Drochlin	50.73	19.64	83/2404
+Drwinia	50.10	20.44	77/1201
+Fredropol	49.70	22.75	80/1813
+Frelichów	49.91	18.81	83/2403
+Janików	51.57	21.58	78/1407
+Jerzmanowa	51.60	16.05	72/0203
+Kaczeniec	51.83	15.34	76/0809
+Kościelec	51.91	18.21	86/3007
+Krzywcza	49.80	22.55	80/1813
+Radków	50.71	19.99	84/2613
+Radziechowice Pierwsze	51.07	19.33	74/1012
+Rzepin Pierwszy	50.98	21.08	84/2611
+Sadowie	50.85	21.37	84/2606
+Strzegocice	49.95	21.32	80/1803
+Tomaszkowice	49.98	20.10	77/1219
+Wiśniowa	50.59	21.25	84/2612
+Świniary Stare	50.54	21.53	84/2609
+Żabno	50.68	21.97	80/1818
+Niedźwiedza	49.90	20.72	77/1202
+Dargomyśl	52.71	14.65	87/3210
+Mechowiec	50.29	21.81	80/1806
+Brzeźnica	50.15	18.22	83/2411
+Krasne	51.13	23.19	75/0603
+Jastrzębie	49.59	20.48	77/1207
+Oseredek	50.43	23.16	75/0618
+Bliżyce	50.63	19.56	83/2409
+Niebylec	49.86	21.90	80/1819
+Karczów	50.70	17.78	79/1609
+Psie Pole Północ	51.15	17.11	72/0264	Psie Pole Polnoc
+Swierkle	50.76	17.93	79/1609
+Szczytniki	51.11	17.08	72/0264
+Wysoka	52.78	15.04	76/0801
+Więckowice	50.14	19.76	77/1206
+Czersk	51.96	21.23	78/1418
+Czyże	52.77	23.42	81/2005
+Kolno	54.00	20.99	85/2814
+Krościenko	49.47	22.66	80/1801
+Luborzyca	50.14	20.11	77/1206
+Szczyglice	50.09	19.83	77/1206
+Wola Rakowa	51.67	19.61	74/1006
+Zabrodzie	52.51	21.42	78/1435
+Zelków	50.16	19.80	77/1206
+Żółtnica	53.67	16.81	87/3215	Zoltnica
+Brzozowa Gać	51.40	22.18	75/0614
+Malechowo	54.31	16.52	87/3213
+Zakrzewo	52.39	16.73	86/3021
+Borkowice	50.74	17.72	79/1601
+Rojewo	52.90	18.28	73/0407
+Suchożebry	52.26	22.25	78/1426
+Tomice	52.07	17.74	86/3020
+Bystre	50.38	22.40	80/1812
+Paprotnia	51.63	21.66	75/0616
+Sośnica	51.86	17.68	86/3020
+Godziszów Trzeci	50.74	22.51	75/0605
+Pasiecznik	50.96	15.57	72/0212
+Gizałki	52.04	17.77	86/3020	Gizalki
+Kurów	49.72	19.44	77/1215
+Mysłowice	53.89	15.63	87/3216	Myslowice
+Ostrowite	52.38	18.04	86/3023
+Bystrzyca	51.77	22.31	75/0611
+Niesułowice	50.22	19.56	77/1212	Niesulowice
+Siemień	51.63	22.77	75/0613
+Stary Barcik	52.38	19.83	78/1404
+Sędziszowa	51.03	15.88	72/0226
+Zręczyce	49.89	20.22	77/1219
+Jaświły	53.48	22.95	81/2008	Jaswily
+Kleszczewo	52.33	17.17	86/3021
+Markusy	54.05	19.40	85/2804
+Miłki	53.94	21.88	85/2806	Milki
+Platerówka	51.06	15.17	72/0210
+Siedlec	51.79	17.13	86/3004
+Skrzatusz	53.20	16.58	86/3019
+Komorno	50.36	18.07	79/1603
+Szydłowo	53.08	20.45	78/1413	Szydlowo
+Wólka Łętowska	50.32	22.21	80/1808	Wolka Letowska
+Pogorzel	52.11	21.59	78/1412
+Wojciechowice	50.45	16.71	72/0208
+Barcino	54.28	16.96	82/2212
+Bieńkowice	51.05	17.09	72/0264
+Błonie	49.95	20.90	77/1216	Blonie
+Tuczępy	50.52	20.99	84/2601
+Piła Kościelecka	50.13	19.46	77/1203	Pila Koscielecka
+Szlembark	49.48	20.21	77/1211
+Wymysłów	50.41	18.99	83/2401	Wymyslow
+Olszanka	49.56	20.54	77/1210
+Szczyrzyc	49.78	20.19	77/1207
+Kamiennik Wielki	54.18	19.55	85/2804
+Koneck	52.78	18.72	73/0401
+Sadkowice	51.73	20.51	74/1013
+Sokolniki	52.25	17.71	86/3030
+Krotoszyce	51.15	16.05	72/0209
+Królikowo	52.96	17.62	73/0410
+Książenice	52.08	20.70	78/1405
+Sławno	51.39	21.01	78/1425	Slawno
+Stanisławów	52.41	20.96	78/1408	Stanislawow
+Irządze	50.63	19.68	83/2416
+Krynice	50.59	23.38	75/0618
+Tarnów	50.58	16.79	72/0224
+Kawęczyn	50.67	22.95	75/0620
+Mazowszany	51.34	21.14	78/1425
+Wróblowa	49.79	21.40	80/1805
+Cichawa	49.95	20.27	77/1219
+Łopiennik Górny	51.04	23.02	75/0606	Lopiennik Gorny
+Rzeczków	51.27	21.06	78/1425
+Kiełczygłów	51.24	18.98	74/1009	Kielczyglow
+Lisewo	53.15	19.07	73/0405
+Bielice	53.20	14.73	87/3212
+Draganowa	49.59	21.62	80/1807
+Gózd	50.98	20.77	84/2610
+Jeziora Wielkie	52.53	18.27	73/0409
+Krzywa	51.28	15.81	72/0209
+Pierzchów	49.93	20.28	77/1219
+Trute	49.49	19.97	77/1211
+Winnica	52.64	20.94	78/1424
+Zaborów	50.15	20.69	77/1202
+Łaziska	51.24	15.61	72/0201	Laziska
+Łękińsko	51.22	19.35	74/1001	Lekinsko
+Przyłęk	51.31	21.75	78/1436	Przylek
+Szczytniki	49.97	20.23	77/1219
+Świebodna	49.90	22.44	80/1804
+Kuślin	52.36	16.32	86/3015
+Sarbinowo	54.25	15.96	87/3209
+Góra Włodowska	50.58	19.45	83/2416	Gora Wlodowska
+Przybysławice	50.16	20.80	77/1216	Przybyslawice
+Skąpe	53.22	18.62	73/0415
+Wróblówka	49.45	19.89	77/1211
+Ruszelczyce	49.81	22.52	80/1813
+Żarki Wielkie	51.59	14.76	76/0811
+Brzozie Lubawskie	53.34	19.56	85/2812
+Marcinowice	50.88	16.58	72/0219
+Hucisko Nienadowskie	49.88	22.42	80/1813
+Ostrowite	53.42	19.27	85/2812
+Wielkie Walichnowy	53.92	18.85	82/2214
+Wierzbno	51.64	17.67	86/3017
+Lasowice Małe	50.90	18.26	79/1604	Lasowice Male
+Jodłownik	50.65	16.61	72/0202	Jodlownik
+Rogoźno	52.04	19.81	74/1005
+Jakubów	52.22	21.68	78/1412
+Bartniczka	53.25	19.60	73/0402
+Będków	51.59	19.75	74/1016
+Błonie	52.08	19.14	74/1004	Blonie
+Cielętniki	51.30	17.21	72/0220
+Godziszów Drugi	50.74	22.51	75/0605
+Grójec	50.90	21.47	84/2607
+Krasne	51.42	22.96	75/0608
+Michałow	50.74	17.51	79/1601	Michalow
+Sabaudia	50.47	23.44	75/0618
+Wrzoski	50.68	17.82	79/1661
+Łaziska	52.38	19.88	78/1419	Laziska
+Wiśniowa	50.81	21.09	84/2604
+Dominowo	52.29	17.36	86/3025
+Radziejowice	52.01	20.55	78/1438
+Pałecznica	50.29	20.30	77/1214	Palecznica
+Przeginia Narodowa	50.01	19.66	77/1206
+Świerczów	51.12	20.63	84/2605
+Będzino	54.21	15.99	87/3209
+Pieszcz	54.46	16.78	87/3213
+Zarzyce Wielkie	49.88	19.73	77/1218
+Przecza	50.73	17.66	79/1601
+Płużnica	53.30	18.78	73/0417	Pluznica
+Rudnik	50.88	22.97	75/0606
+Małkowice	51.08	16.82	72/0223	Malkowice
+Brzeźnica Bychawska	51.53	22.75	75/0608
+Baćkowice	50.79	21.23	84/2606
+Iwanowice	50.23	19.96	77/1206
+Janikowo	54.22	20.46	85/2801
+Kościelec	50.20	20.39	77/1214
+Mielno	53.51	20.19	85/2815
+Poręba Górna	50.35	19.79	77/1212
+Psary	50.73	19.82	84/2613
+Rogowo	52.98	19.38	73/0412
+Sarbinowo	52.85	17.67	73/0419
+Bolesław	50.27	20.90	77/1204	Boleslaw
+Nowodwór	51.64	22.10	75/0616
+Gajków	51.06	17.19	72/0223
+Olszanka	51.03	23.02	75/0606
+Gierczyce	49.95	20.34	77/1201
+Harkabuz	49.54	19.84	77/1211
+Kostry	51.70	22.92	75/0613
+Prędocin	51.15	21.33	78/1425
+Zdów	50.60	19.53	83/2416
+Żabno	50.85	22.77	75/0602
+Czyżówek	51.51	15.16	76/0810
+Dąbrówka	52.48	21.30	78/1434
+Wielgie	53.00	19.10	73/0405
+Sieniczno	50.27	19.61	77/1212
+Spręcowo	53.88	20.44	85/2814
+Chotylub	50.24	23.23	80/1809
+Drużbice	51.46	19.39	74/1001
+Huszlew	52.14	22.83	75
+Korycin	53.45	23.09	81/2011
+Ludmiłówka	50.93	22.03	75/0607	Ludmilowka
+Paradyż	51.31	20.11	74/1007
+Psary	52.71	21.19	78/1424
+Zachełmna	49.80	19.69	77/1215	Zachelmna
+Gądki	52.31	17.05	86/3021
+Klwów	51.53	20.64	78/1423
+Kłobuczyn	51.62	15.93	72/0216	Klobuczyn
+Krotoszyn	52.85	17.96	73/0419
+Marcinowice	50.50	20.00	77/1208
+Wilczyce	49.67	20.20	77/1207
+Lędyczek	53.54	16.96	86/3031
+Nieboczowy	50.04	18.26	83/2415
+Ostrowite	53.63	17.67	82/2202
+Rybno	52.57	21.41	78/1435
+Lutom	52.63	16.14	86/3014
+Mniszków	51.37	20.04	74/1007
+Ołtarzew	52.21	20.76	78/1432	Oltarzew
+Konarzyny	53.82	17.38	82/2202
+Leżachów	50.15	22.62	80/1814
+Regimin	52.94	20.55	78/1402
+Trzcinna	52.88	15.01	87/3210
+Bałtów	51.49	22.02	75/0614	Baltow
+Bogusławice	50.96	19.26	83/2404	Boguslawice
+Dąbrowno	50.67	19.54	83/2409
+Kobylnica	51.65	21.58	78/1403
+Jamno	54.25	16.17	87/3261
+Jarosławiec	50.91	23.70	75/0604	Jaroslawiec
+Krzynowłoga Mała	53.16	20.79	78/1422	Krzynowloga Mala
+Moszczanka	51.60	21.97	75/0616
+Ostrówek	51.34	18.62	74/1017
+Police	52.37	18.47	86/3010
+Przykona	51.98	18.61	86/3027
+Sosnówka	51.75	23.34	75/0601
+Stare Czarnowo	53.28	14.78	87/3206
+Miechowice Wielkie	50.19	20.74	77/1216
+Nakło	49.88	22.96	80/1813	Naklo
+Oborzany	52.74	14.67	87/3210
+Łaziska	51.14	21.88	75/0612	Laziska
+Bielin	52.83	14.45	87/3206
+Miechowice Małe	50.17	20.77	77/1216	Miechowice Male
+Obrazów	50.69	21.65	84/2609
+Pawłokoma	49.82	22.28	80/1816	Pawlokoma
+Wisełka	53.97	14.57	87/3207	Wiselka
+Borysławice	51.65	18.43	74/1014	Boryslawice
+Kostkowice	49.79	18.70	83/2403
+Bierkowice	50.47	16.60	72/0208
+Dorohusk	51.15	23.80	75/0603
+Lisewo	52.08	17.69	86/3030
+Moszczanka	51.72	17.74	86/3017
+Kawęczyn	51.71	22.00	75/0616
+Miedniewice	52.08	20.30	78/1438
+Nowe Zduny	52.14	19.81	74/1005
+Witkowo	52.76	19.18	73/0408
+Stare Grabie	52.37	21.32	78/1434
+Wokowice	50.01	20.70	77/1202
+Pietrzykowice	51.06	16.88	72/0223
+Sarbinowo	52.66	14.68	87/3210
+Złotniki	50.60	17.89	79/1609	Zlotniki
+Zarzecze	49.95	21.92	80/1816
+Dobra	51.87	19.56	74/1020
+Godów	50.97	21.19	84/2611
+Masłomiąca	50.16	20.00	77/1206	Maslomiaca
+Myczkowce	49.44	22.41	80/1821
+Pokrzywnica	52.62	21.02	78/1424
+Racławice	50.33	20.24	77/1208	Raclawice
+Rybno	54.68	18.09	82/2215
+Siemyśl	54.03	15.53	87/3208
+Solniki Wielkie	51.16	17.47	72/0214
+Somianka	52.56	21.29	78/1435
+Czarnocin	53.21	22.08	81/2007
+Wólka	51.26	22.64	75/0609
+Bliszczyce	50.08	17.76	79/1602
+Sąsieczno	52.94	18.86	73/0415
+Borkowo Łostowickie	54.30	18.60	82/2204	Borkowo Lostowickie
+Krążkowo	51.80	16.07	76/0812
+Siedlec	50.69	19.37	83/2404
+Łagów	51.37	21.75	78/1436	Lagow
+Ściborzyce Wielkie	50.02	18.03	79/1602
+Janowo	53.35	21.92	81/2006
+Konary	51.04	16.39	72/0218
+Wiśniew	52.26	21.72	78/1412
+Chrząstowice	50.35	19.68	77/1212
+Wilków Wielki	50.75	16.85	72/0202
+Wisznia Mała	51.25	17.04	72/0220	Wisznia Mala
+Wymysłów	50.97	21.34	84/2607	Wymyslow
+Lubieszów	50.26	18.27	79/1603
+Nowe Brusno	50.25	23.32	80/1809
+Bęczyn	49.94	19.66	77/1218
+Czerwonka-Parcel	52.22	20.26	78/1428
+Potok Wielki	50.79	22.22	75/0605
+Hrebenne	50.87	24.01	75/0604
+Jaczków	50.81	16.09	72/0221
+Krempna	49.51	21.50	80/1805
+Pakosławice	50.54	17.37	79/1607	Pakoslawice
+Puszcza Mariańska	51.98	20.35	78/1438
+Zadzim	51.78	18.85	74/1011
+Podedwórze	51.69	23.20	75/0613
+Świerczów	50.96	17.76	79/1606
+Nowe Ostrowy	52.30	19.19	74/1002
+Blizanów	51.90	18.01	86/3007
+Czernice Borowe	53.03	20.72	78/1422
+Jaśliska	49.44	21.81	80/1807
+Sypniewo	53.01	21.31	78/1411
+Samborzec	50.65	21.65	84/2609
+Dębowa Kłoda	51.59	23.01	75/0613	Debowa Kloda
+Żelechlinek	51.71	20.03	74/1016
+Wiśniewo	53.06	20.35	78/1413
+Miedzichowo	52.38	15.96	86/3015
+Cisna	49.21	22.33	80/1821
+Kazanów	51.28	21.47	78/1436
+Maszewo	52.07	14.91	76/0802
+Sułów	50.77	22.96	75/0620	Sulow
+Waśniów	50.90	21.22	84/2607
+Wielka Nieszawka	53.00	18.51	73/0415
+Czarnia	53.36	21.20	78/1415
+Kije	50.61	20.57	84/2608
+Nowogródek Pomorski	52.91	15.03	87/3210
+Łoniów	50.56	21.53	84/2609	Loniow
+Łęki Szlacheckie	51.19	19.80	74/1010	Leki Szlacheckie
+Brzuze	53.05	19.26	73/0412
+Topólka	52.50	18.71	73/0411
+Kraśniczyn	50.93	23.35	75/0606
+Olszanka	50.80	17.48	79/1601
+Dzierzążnia	52.63	20.23	78/1420
+Bobrowo	53.29	19.27	73/0402
+Krasiczyn	49.78	22.65	80/1813
+Olszówka	52.19	18.86	86/3009
+Bytoń	52.56	18.60	73/0411
+Baruchowo	52.49	19.26	73/0418
+Siemiątkowo	52.88	20.03	78/1437
+Gręboszów	50.25	20.78	77/1204
+Skąpe	52.15	15.46	76/0808
+Dąbie	52.01	15.15	76/0802
+Kawęczyn	51.91	18.53	86/3027
+Poświętne	51.53	20.36	74/1007
+Czarnocin	50.34	20.52	84/2603
+Dalików	51.88	19.12	74/1011
+Kołbaskowo	53.34	14.44	87/3211	Kolbaskowo
+Opatowiec	50.24	20.72	84/2603
+Prażmów	51.94	20.95	78/1418
+Załuski	52.51	20.53	78/1420	Zaluski
+Borowie	51.95	21.77	78/1403
+Brochów	52.32	20.26	78/1428
+Chynów	51.90	21.08	78/1406
+Lipnik	50.73	21.49	84/2606
+Kocierzew Południowy	52.22	20.02	74/1005	Kocierzew Poludniowy
+Trzydnik Duży	50.85	22.13	75/0607
+Borzechów	51.09	22.28	75/0609
+Grabica	51.48	19.53	74/1010
+Strachówka	52.43	21.64	78/1434
+Brójce	51.66	19.65	74/1006
+Kończyce	50.43	22.15	80/1812
+Sławno	51.39	20.14	74/1007	Slawno
+Serniki	51.44	22.66	75/0608
+Wierzbinek	52.44	18.51	86/3010
+Sabnie	52.50	22.31	78/1429
+Płoniawy-Bramura	52.98	21.07	78/1411	Ploniawy-Bramura
+Wierzbno	52.31	21.86	78/1433
+Góra Świętej Małgorzaty	52.06	19.32	74/1004	Gora Swietej Malgorzaty
+Radzanów	51.56	20.86	78/1401
+Uścimów Stary	51.47	22.96	75/0608
+Grębków	52.27	21.91	78/1433
+Regnów	51.75	20.39	74/1013
+Wróblew	51.61	18.61	74/1014
+Zakrzew	51.44	21.00	78/1425
+Wieczfnia Kościelna	53.20	20.48	78/1413
+Promna	51.68	20.96	78/1401
+Wojciechowice	50.84	21.59	84/2606
+Chrostkowo	52.94	19.25	73/0408
+Kuczbork-Osada	53.09	20.05	78/1437
+Mochowo	52.77	19.56	78/1427
+Łubnice	50.41	21.15	84/2612	Lubnice
+Domanice	52.04	22.18	78/1426
+Imielno	50.59	20.45	84/2602
+Krzyżanów	52.18	19.46	74/1002
+Rzewnie	52.84	21.34	78/1411
+Poświętne	52.33	21.42	78/1434
+Smyków	51.04	20.40	84/2605
+Słupia	51.01	20.14	84/2605	Slupia
+Chąśno	52.20	19.94	74/1005
+Szelków	52.83	21.22	78/1411
+Oporów	52.26	19.56	74/1002
+Ostrówek	51.58	22.61	75/0608
+Stara Błotnica	51.55	20.97	78/1401	Stara Blotnica
+Chotcza	51.24	21.78	78/1409
+Joniec	52.60	20.58	78/1420
+Bulkowo	52.54	20.12	78/1419
+Gorzków	50.95	23.01	75/0606
+Jakubowice Murowane	51.27	22.63	75/0609
+Wodzierady	51.72	19.15	74/1003
+Gzy	52.74	20.94	78/1424
+Młynarze	52.95	21.41	78/1411	Mlynarze
+Naruszewo	52.53	20.35	78/1420
+Pacyna	52.30	19.71	78/1404
+Wilków	51.26	21.88	75/0612
+Aleksandrów	51.27	19.99	74/1010
+Kowiesy	51.89	20.42	74/1015
+Paprotnia	52.30	22.47	78/1426
+Bielany	52.34	22.25	78/1429
+Czerwonka	52.89	21.21	78/1411
+Kawęczyn Nowy	51.89	20.25	74/1015
+Babice	52.25	20.85	78/1432
+Belsk Duży	51.83	20.81	78/1406
+Biała Róża	51.26	19.55	74/1010	Biala Roza
+Bodzechów	50.91	21.44	84/2607
+Dziadkowice	52.56	22.92	81/2010
+Dzierzkowice	50.96	22.07	75/0607
+Janów	53.47	23.23	81/2011
+Jemielno	51.52	16.54	72/0204
+Kozielice	53.11	14.82	87/3212
+Krzymów	52.19	18.43	86/3010
+Książki	53.33	19.07	73/0417
+Lipkowo	54.00	22.56	85/2813
+Liw	52.38	21.97	78/1433
+Malta	52.60	15.03	76/0807
+Michalowo	53.73	19.37	85/2807
+Mirów	51.20	21.03	78/1430
+Neuhof	54.12	20.54	85/2809
+Perlejewo	52.57	22.56	81/2010
+Pniewy	51.91	20.75	78/1406
+Popów	51.04	18.93	83/2406
+Rossosz	51.86	23.14	75/0601
+Rutki	53.09	22.44	81/2014
+Sadlinki	53.38	19.17	73/0402
+Tuczna	51.88	23.43	75/0601
+Wyszki	52.84	22.98	81/2003
+Zalesie	52.04	23.36	75/0601

@@ -1,0 +1,324 @@
+=01	Abşeron
+=02	Ağcabǝdi
+=03	Ağdam
+=04	Ağdaş
+=05	Ağstafa
+=06	Agsu District
+=07	Shirvan
+=08	Astara
+=09	Baki
+=10	Balakan District
+=11	Barda
+=12	Beyləqan
+=13	Bilasuvar District
+=14	Jabrayil
+=15	Jalilabad
+=16	Daşkǝsǝn
+=17	Shabran
+=18	Fuzuli District
+=19	Gadabay District
+=20	Gǝncǝ
+=21	Goranboy District
+=22	Göyçay
+=23	Hacıqabul
+=24	İmişli
+=25	Ismayilli District
+=26	Kalbajar
+=27	Kurdamir District
+=28	Lachin Rayon
+=29	Lənkəran
+=30	Lankaran Sahari
+=31	Lerik District
+=32	Masally
+=33	Mingacevir City
+=34	Naftalan
+=35	Nakhchivan
+=35/147212	Shahbuz Rayon
+=35/147365	Ordubad Rayon
+=35/147997	Sharur Rayon
+=35/148132	Julfa Rayon
+=35/409387	Sadarak Rayon
+=35/7669114	Babek Rayon
+=35/8014931	Kangarli Rayon
+=36	Neftçala
+=37	Oğuz
+=38	Qabala District
+=39	Qax
+=40	Qazax
+=41	Qobustan
+=42	Quba
+=43	Qubadlı
+=44	Qusar District
+=45	Saatlı
+=46	Sabirabad District
+=47	Shaki
+=48	Shaki City
+=49	Salyan District
+=50	Şamaxı
+=51	Şǝmkir
+=52	Samux
+=53	Siyǝzǝn
+=54	Sumqayit
+=55	Shusha
+=56	Shusha City
+=57	Tartar District
+=58	Tovuz District
+=59	Ucar
+=60	Xaçmaz
+=61	Xankǝndi
+=62	Goygol Rayon
+=63	Xızı
+=64	Khojaly
+=65	Khojavend
+=66	Yardimli District
+=67	Yevlax
+=68	Yevlax City
+=69	Zangilan District
+=70	Zaqatala District
+=71	Zardab
+Baku	40.38	49.89	09	Bacu|Bagu|Baki|Bako|Bakoe|Bakou|Bakue|Bakuo|Bakuu|Baky|Bakı|Baqu|Boku|Mpakou|ba ku|bakku|bakw|bakww|pakku
+Sumgayit	40.59	49.67	54	Sumgait|Sumgajyt|Sumgayıt|Sumgjajet|Sumgojit|Sumqayit|Sumqayyt|Sumqayıt|Sumqoyit|smqayyt|sumaga'ita|sumugaito|swmghayt|swmghayyt
+Ganja	40.68	46.36	20	Abbasabad|Abbasapat|Elisavetpol|Elizavetpol|Elizavetpol'|Elizavetpol’|Gaencae|Gaendz|Gaendzjae|Ganca|Gandja|Gandza|Gandzak|Gandzha|Gandzhe|Ganga|Ganjak|Ganjay|Ganzha|Gence|Gendzakh|Gendze|Gjandzha|Gjanzha|Gyandzha|Gändzjä|Gändž|Gǝncǝ|Kirovabad|Kirowabad|Nkantza|Yelizavetpol'|Yelizavetpol’|gaja|ganija|gngh|gnjh|gyanja|jnja|knjh|zhan gu
+Khirdalan	40.45	49.76	01	Hirdalan|Hırdalan|Khurdalan|Khyrdalan|Xirdalan|khiradalana|kiridalani|kirudaran
+Yevlakh	40.62	47.15	68	Avlakh|Evlak|Evlakh|Evlokh|Jewlach|Yevlax|ievurafu|iyebhalakha|yevalakha|yevilaki|yflakh|ywlakh
+Mingachevir	40.76	47.06	33	Mengechaur|Min'nkatsebir|Mingacevir|Mingaecevir|Mingechaur|Mingechaurges|Mingeczaur|Mingelchaur|Mingǝçevir|migacevira|ming gai qia wu er|mingacebhira|mingacevira|mingachevuiru|minigaceviri|mnjachwyr|mynghashwyr|mynjachwyr|mynjchwyr
+Naxçıvan	39.21	45.41	35/7669114	Naxcivan|Apovatirion|Nachitschewan|Nahcivan|Nahicevan|Nahçıvan|Najchiven|Nakhchivan|Nakhchivon|Nakhchyvan|Nakhichevan'|Nakhichevan’
+Lankaran	38.75	48.85	29	Lencoran|Lenkoran|Lenkoran'|Ljankjaran|Lǝnkǝran|lakarana|lanikarani|lankarana|lnkaran|rankaran
+Qaraçuxur	40.40	49.97	09	Garachukhur|Garadzuchur|Imeni Kaganovicha|Kaganovich|Kaganovicha|Karachekhur|Karachukhur|Karatsousour|Poselok Imeni Kaganovicha|Serebovski|Serebrovski|Serebrovskiy
+Lerik	38.77	48.41	31	lerika|leriki|lryk|lyrk|lyryk|reriku
+Şirvan	39.94	48.93	07	Ali Bairamly|Ali Bayramli|Ali-Bairamli|Ali-Bajramly|Ali-Bayramli|Ali-Bayramly|Aly-Bayramly|Arab Shakhverdi|Arab-Shakhberdy|Arab-Shakhverdy|Shirvan|Zubovka
+Sheki	41.19	47.17	48	Nucha|Nukha|Nuxa|Saki|Seki|Shaki|shky|shyky|Şǝki
+Xaçmaz	41.46	48.81	60	Chatschmas|Hacimaz|Hacmaz|Kegna Khachmas|Kekhna-Khachmaz|Khachmas|Khachmaz|Khachmos|Khuachmaz|Xachmaz|ha qi ma si|hachimazu
+Bakıxanov	40.42	49.97	09	Bakixanov|Bakichanof|Bakichanov|Bakihanov|Bakikhanov|Bakikhanova|Bakıhanov|Razin|Razın|bakihanovu|baky khanww|bakykhanwf
+Göyçay	40.65	47.74	22	Goeycay|Gekchai|Geokchai|Geokchaj|Geokchay|Geoktschai|Goeychay|Goychay|go'eka'i|go'ekaya|goeikai|goyekaya
+Bilajari	40.44	49.81	09	Baku-Baladshary|Baladjary|Baladzhary|Bilacari
+Barda	40.38	47.13	11	Bard|Bardaa|Barde khot|Barnta|Berde|Bǝrdǝ|Partav|Partaw|ba er da|barada|barida|baruda
+Shamkhir	40.83	46.02	51	Anenfelt|Anino|Annenfel'd|Annenfel’d|Annino|Samkir|Samxor|Shamkhor|Shamkir|samakhora|shamkhwr|shamukoru
+Aghjabadi	40.05	47.46	02	Agcabadi|Agcabedi|Agdzhabedi|Agdzhabedy|Agzhabedi|Aqjabedi|Ağcabǝdi|agajabedi|aghjabydy|agjabedi|agjabydy|agujabedi
+Shamakhi	40.63	48.64	50	Samahi|Samaxi|Schemacha|Shamakha|Shamakhy|Shamokha|Shemakha|samakhi|shamahi|shamaki|shmakhy|Şamahı
+Maştağa	40.53	50.01	09	Mashtaga|Mashtaghy|Mashtagi
+Saray	40.53	49.72	01	Sarai|Saraj|sray
+Aghdam	39.99	46.93	03	Ag'dam|Agdam|Agdamas|Agdom|Agtam|Akn|Akna|Ankntam|a ge da mu|agadama|ageudam|aghdami
+Salyan	39.60	48.98	49	Sal'jan|Sal'yany|Salian|Saljan|Saljon|Sal’yany|Ssaljany|salayana|sali'ana|saliyana|sariyan
+Hövsan	40.37	50.09	09	Chiovsan|Gousan|Gousany|Goussan|Govsan|Hoevsan|Howsan|hovusan|hwsan|hwwsan
+Jalilabad	39.21	48.49	15	Astrahanka|Astrakhan-Bazar|Astrakhanka|Astrakhanovka|Calilaabad|Dzhalil'abad|Dzhalilabad|Dzhalilobod|Jaliloabad|jalilabada|jalilabadi|jarirabado
+Imishli	39.87	48.06	24	Emishti|Imishly|Imisli|amshly|amyshly|imaishli|imisali|imishuri
+Zaqatala	41.63	46.64	70	Sakataly|Zagatala|Zakatala|Zakatali|Zakatalsk|Zakataly|jakatala|zakatara|zaqetala|zaqtala
+Lokbatan	40.33	49.73	09	Lo'kbatan|Loekbatan|Lokbatanas|lwkbatan
+Sabirabad	40.01	48.48	46	Petropavlovka|Petropavlovskoye|Sabirabadas|Sabirabat|Ssabirabad|sa bi la ba de|sabirabada|sabirabadi|sabirabado|sabrabad|sbyr abad
+Haji Zeynalabdin	40.62	49.56	54	Gadzhi-Zejnalabdin|Haci Zeynalabdin|Haci Zeynalabdin Tagiyev|Hacı Zeynalabdin|Hacı Zeynalabdin Tağıyev|Nasoslu|Nasosnaya|Nasosnyy|Nassosny
+Amirdzhan	40.43	49.98	09	Amirabdzhan|Amiradzhan|Amiradzhany|Amircan|Əmircan
+Ismayilli	40.78	48.15	25	Ismaili|Ismailli|Ismaillisi|Ismailly|Ismaily|Ismanlli|Ismayylly|Ismoylly|Jsmailly|asmyly|isama'ili|isama'illi
+Siyazan	41.08	49.12	53	Siazan'|Siazan’|Siyǝzǝn|kyzyl brwn|qyzyl bwrwn
+Fuzuli	39.60	47.15	18	Fizuli|Karjagino|Karyagino|Sardar|fdwly|fizuri|fyzwly|phijuli
+Buzovna	40.52	50.11	09	Busovny|Busowny|Buzouvna|Buzovny|bu zuo fu na|bwzwwna
+Biny Selo	40.45	50.09	09	Bina|Bina Staraya|Bina'|Bine|Binǝ|bynh
+Ağdaş	40.65	47.47	04	Ag'dash|Ag-Tas|Agdasas|Agdasch|Agdash|Aghdash|Agtas|Akdash|a ge da shen|agadasa|aghdashi|agudasu
+Divichibazar	41.20	48.99	17	Davachi|Davaci|Divachi|Divichi|Divichibazor|Dǝvǝçi|Sabran|Shabran|dibhicibajara|divicibajara|divicibazara|divicibazari
+Hacıqabul	40.04	48.94	23	Haciqabul|Adshikabul|Adzha-Kabul|Adzhikabul|Aja Kabul|Kasi-Mahomed|Kazi Mahomed|Kazi-Magomed|Kazi-Magomet|Khachmas|Qazimammad|Qazımǝmmǝd
+Quba	41.36	48.51	42	Guba|Kuba|Kuuba|Kuuval|Kuwa|ku ba|mdynt qwba|qwba|qwbh
+Aghsu	40.57	48.40	06	Agsu|Akhsu|Aksu|Aqsu|agasu|aghasu|aghsw|agusu
+Zabrat	40.48	49.94	09	Sabrat|zaburato|zbrat|zbrt
+Sabunçu	40.44	49.95	09	Sabunchi|Sabunchy
+Gazakh	41.09	45.37	40	Agkeynak|Gazax|Kasach|Kasachisee|Kazachas|Kazah|Kazak|Kazakh|Qazakh|Qazax|Qazox|Xazax
+Mehdiabad	40.50	49.85	01	Mekhdiabad|mehdiabadi
+Tartar	40.34	46.93	57	Mir Bashir|Mir Basir|Mir-Bashir|Mirbashir|Terter|Tǝrtǝr|taratara|tartara|teriteri|teruteru|trtr
+Saatlı	39.93	48.37	45	Saatli|Saatly|Saotly|Sotli|satali|satili|satly|satori
+Goygol	40.59	46.32	62	Elendorf|Elenendorf|Elenenfeld|Gejgel'|Gjojgjol'|Goeygoel|Gyoygyol|Helenendorf|Khanlar|Kol-Yelendorf|Xanlar|Yelenendorf
+Shusha	39.76	46.75	55	Choucha|Shoushi|Shushe|Shushi|Susa|Suse|Susha|Susi|Szusza|shwshy|swsa|swsh
+Kyurdarmir	40.34	48.16	27	Kiordamir|Kjurdamir|Kuerdemir|Kurdamir|Kurdemir|Kyurdamir|Kürdǝmir|ki'uradaramira|kiyuridarimiri|kwrdamyr|kyudarumiru|kyuradaramira
+Neftçala	39.38	49.25	36	Neftchala|Neftchola|Neftechala|Nephte Chala|Poselok Tresta|nefutochara|nephatacala|nephtacala|nftchala|nftjala
+Jorat	40.57	49.71	54	Corat|Dzhorat|Tsorat|jorati|jwrat
+Pushkino	39.46	48.55	13	Biljasuvar|Pushkin|Puskin|Puskino|bwshkynw|pusakino|pushukino|pwshkynw
+Gobu	40.40	49.71	01	Kobi|Kobu|Qobu|qbw|qwbw
+Hokmali	40.43	49.74	01	Gekmaly|Geokmaly|Hoekmaeli|Hoekmali|Hoekmeli|Hökmeli|Kh'okmali|hiokmali
+Əhmədbəyli	39.88	48.39	45	Ahmadbayli|Ahmedbeyli|Tel'mankend|Telmankand|Tel’mankend
+Nehram	39.12	45.46	35/7669114	Negram
+Yeni Suraxanı	40.43	50.04	09	Yeni Suraxani|Imeni Kirova|Jeni Surakhani|Kirov Adina|Kirov Adına|Kirova|Poselok Imeni Kirova|Rasulzada|Yeni-Surakhany|ieni-surakhani|yyny swrakhany
+Qusar	41.43	48.43	44	Kusar|Kusary|kusara|kusari|kusaru|qwsar
+Ujar	40.52	47.65	59	Ucar|Udshary|Udzhar|Udzhara|Udzhary|Uzhar|Uzhor|ajar|awjar|ujara|ujaru
+Govlar	40.95	45.73	58	Gaular|Kovlar|Kovlyar|Koylyar|Kular|Qovlar|kovlari|qwwlar
+Beylagan	39.78	47.62	12	Bejlagan|Beylaganli|Beylaganliq|Beylaganlı|Beylaqan|Jdanov|Zhdanov|Zhdanovsk|be'ilagana|beiragan|belagana|beyalagana
+Mardakan	40.49	50.14	09	Mardakjan|Mardakyan|Mardakyany|Mǝrdǝkan
+Astara	38.46	48.87	08	Azerbaydzhanskaya Astara|a si ta la|asatara|aseutala|astart|asutara
+Belokany	41.73	46.40	10	Balakan|Balakon|Balakǝn|Belokan|Belokan'|Belokani|Belokanj|berokani|blwkany|bylwkany
+Gadabay	40.57	45.81	19	Getabak|Getabek|Gǝdǝbǝy|Kedabek|Kedabeko|Kedalek|Kiadabak|Kjadabek|Kyadabek|ki'adabeka|kiyadabeka|kiyadabeki
+Binagadi	40.47	49.83	09	Binagady|Binaghad|Binaqadi|Binǝqǝdi|Bonogady
+Julfa	38.95	45.63	35/148132	Culfa|Dzhul'fa|Dzhul’fa|Jolfa|Jolfa-ye Nakhjavan|Juga|Jugha|jlfa|jlfay nkhjwan|jurufa|kulafa|kulapha
+Xudat	41.63	48.68	60	Hudat|Khodat|Khudaf|Khudat|Khudot|fudatou|hu da te|khudata|khudati|khwdat
+Pirallahı	40.47	50.32	09	Pirallahi|Artem-Ostrov|Artyom|Imeni Dvadtsati Shesti|Imeni Artema|Poselok Imeni Dvadtsati Shesti
+Qobustan	40.08	49.41	09	Duvannaya|Duvanni|Duvanny|Duvannyy|Duvannı|Duyannaya|Gobustan|Kobustan|ge bu si tan|gobusutan|qbwstan  bakw|qwbwstan
+Geytepe	39.12	48.59	15	Goytapa|Prishib|Prishibinske|Prishibinskoe|Prishibinskoye|Prisib
+Tovuz	40.99	45.63	58	Tauz|Tavus|Tovyz|tobhuja|tovuza|tovuzu|twfwz|twwz|twz
+Aghstafa	41.12	45.45	05	Agastew|Agstafa|Agstew|Akstafa|Akstafal|Aqstafa|agasatapha|aghastapha|agstapha|agusutafa
+Qax	41.42	46.92	39	Kah|Kakh|Kakhi|Kaxawan|Qakh|kakha|kaku|qahi
+Qabala	40.98	47.85	38	Gabala|Kabala|Kutkashen|Kutkashin|Qutqasen|Qutqashen|kabara|qbala
+Badamdar	40.34	49.80	09
+Samukh	40.76	46.41	52	Nabiagali|Nǝbiağalı|Sabarkend|Sabir|Sabira|Safarabad|Safaraliev|Safaraliyav|Safaraliyeb|Safaraliyev|Samux|samkh
+Balakhani	40.46	49.92	09	Balaban|Balachany|Baladzary|Balakhany|Balaxani|Balaxanı
+Ordubad	38.91	46.02	35/147365	Ordoubad|Ordoubat|Orduar|Ordubadas|Ordubat|ao er du ba de|aradubada|ardubada|ardwbad|awrdwbad|ordubada|orudoubado
+Jahri	39.35	45.42	35/7669114	Cahri|Cahuk|Dzhagri|Dzhagry|Dzhakhri|jhry
+Zardob	40.22	47.71	71	Zardab|Zǝrdab|jardoba|zaradoba|zardoba|zardwb|zaridobi|zarudobu
+Dashkasan	40.52	46.08	16	Dashkesan|Dashkezan|Daskasan|Daşkǝsǝn|Verkhniy Dashkesan|Yukari-Daskesen|Yukarı-Daşkesen|Yukhary-Dashkesan|Yuqori-Dashkesan|i'ukhari-dasakesana|yukari-dashikesani|yukhari-dasakesana
+Gobustan	40.53	48.93	41	Kubustan|Maraza|Marazi|Marazy|Mǝrǝzǝ|Qobustan|kobusatana|kobustana|kobusutan|qobusitani|qwbwstan
+Zyrya	40.37	50.29	09	Zira|Zira'|Zirja|Zirya|Zirǝ|zyra|zyrh
+Digah	40.49	49.87	01	Digakh|Digjakh|Digyakh|Dygya|digahi|dygah
+Hindarkh	40.07	47.21	02	Gindarch|Gindarkh|Hindarx|Kassian|Kazian
+Kur	40.91	46.19	51	Kjur|Kyur
+Türkan	40.36	50.22	09	Tiourkan|Tjurkan|Tjurkjan|Tu'rkan|Tuerkan|Turkyany|Tyurkend|Tyurkyan|Tyurkyany|trkan|twrkan
+Masally	39.04	48.67	32	Masala|Masali|Masalli|Masallı|Masalı|Massaly|masaly|masari|msaly
+Jabrayil	39.40	47.03	14	Cabrayil|Cebrail|Djebrail|Dzhebrail|Jabrail|Jabrayyl|Jebraiele|Jebrail|Jebrayil|Jrakan|Mekhakavan|Mexakavan
+Jeyranbatan	40.54	49.66	01	Ceyranbatan|Dzhejranbatan|Dzheyranbatan|Tseiranmpatan|jeiranbatani|jyyran batan|sranbatan
+Goranboy	40.61	46.79	21	Geran'boy|Geranboj|Geran’boy|Geronboj|Kasum-Ismailov|Kasum-Ismailovo|Kasum-Izmaylovo|Qasim Ismayilov|Qasym Ismayylov|Qasım Ismayılov|goranabaya|goranabo'e
+Aliabad	41.48	46.63	70	Əliabad
+Bilajer	40.56	50.04	09	Bil'gjakh|Bil'gya|Bil'gyakh|Bil'gykh|Bilgah|Bilgǝh|Bil’gya|Bil’gyakh|Bil’gykh|bylgh
+Ramana	40.44	49.98	09
+Naftalan	40.51	46.82	34	nafatalana|naftalana|nafutaran|naphtalana|nftalan
+Yaycı	38.94	45.73	35/148132	Yayci|Eayici|Jajdzhi|Yaji-ye Azarbayjan|Yaydzhi|Yaydzhy|Yayji|iaiji|yajy adhrbayjan|yayjy|yky
+Kalbajar	40.11	46.04	26	K'arvacharr|Kalbazhar|Kel'badzhar|Kelbadshar|Kelbajar|Kel’badzhar|Kerbakhiar|K’arvacharr|kalabajara|kalabazara|karubajaru
+Zayam	40.90	45.89	51	Dzagam|Dzegam|Dzegan|Guseynbeili|Guseynbeyli|Pzegam|Star Agozam|Za'ja'm|Zǝyǝm|zgam  shmkwr|zym
+Ashaghi Guzdak	40.48	49.67	01	Asagi Guzdak|Ashagy Gyuzdek|Verkhniy Guzdak
+Horadiz	39.45	47.33	18	Garadyz|Geradiz|Goradiz|Gorodiz|horadizi|horadizu|huo la di zi|hwradyz|hwradz
+Nardaran	40.56	50.01	09	Nartaran|na er da lan|narudaran
+Qalaqayın	39.98	48.48	46	Qalaqayin|Kalagain|Kalagayny|Qalagayin|Qalağayın
+Yardımlı	38.91	48.24	66	Yardimli|Iardymly|Jardimli|Jardymly|Yardymly|iyardimali|yaradimali|yardimali|yardmly|yarudimuri
+Gizilhajili	40.58	46.86	21	Kizil-Gajali|Kizilchatsili|Kyzylgadzhily|Kyzylgadzhyly|Qizilhacili|Qızılhacılı|qyzyl hajyly
+Sharur City	39.55	44.98	35/147997	Bash-Norashen|Basnorasen|Charur|Il'ichevsk|Ilich|Ilyichevsk|Il’ichëvsk|Norasen|Norashen|Sarur|Sharur|Vash-Norashen
+Zangilan	39.08	46.66	69	Icari|Ikari|Kovsakan|Zangelan|Zangilak|Zengilan|jangilana|zangilana|zangiran|zanigilani|znjylan
+Bahramtepe	39.74	47.95	24	Agakhanly|Bahramtapa|Bakhramtepe|Bechramtepe|Bir May|Pervomayskoye|Pervoye Maya
+Chinarli	40.78	46.11	51	Cinarli|Georgievsk|Lenin|Leninfel'd|Leninfel’d|Leninkend|chnarly  shmkwr|chynarly|Çinarlı
+28 May	40.46	49.64	01
+Severo-Vostotchnyi Bank	39.41	49.25	36	Bank|Banka|Banka'|Banke|Bankov|Imeni Kirova|Rybokombinat Imeni Kirova|Severo-Vostochnyy Bank|bankh
+Qubadlı	39.34	46.58	43	Qubadli|Ghubat'ly|Ghubat’ly|Koubatly|Kubadli|Kubadly|Kubadlı|Kubatli|Kubatlu|Kubatly|Qubadly|Sanasar
+Aran	40.63	46.98	67	28-oe Aprelja
+Kyurdakhany	40.55	49.92	09	Kjurdakhany|Kourntechani|Ku'rda'khani|Kurdaxani|Kürdǝxanı|kwrdkhany
+Oğuz	41.07	47.47	37	Bartashen|Gouuz|Gouz|Guz|O'guz|Vardasen|Vartasen|Vartashen|Vartashin|aghwz|awghwz|awghz
+Çinarlı	41.47	46.92	39	Cinarli|Chinar|Chinarli|Chinarly|Lenin|chnarly  qakh
+Givrag	39.40	45.12	35/8014931	Kivrag|Kivrakh|Kivraq|Kyvrak|Kyvrakh|Qivraq|Qıvraq|kibharaka|kivaraka|kiviraqi|kivuraku|qyfraq
+Mincivan	39.03	46.72	69	Midzhnavan|Midzjnavan|Mijnavan|Mincevan|Mindshewan|Mindzhevan'|Mindzhevan’|Mindzhivan|Mindzhyvan|Mindzivan|Mindzivanas|Minjevan
+Garayeri	40.79	46.31	52	Cirdaxan|Cırdaxan|Dzhirdakhan|Garajeri|Karaeri|Karayeri|Qarayeri|qarayry
+Babak	39.15	45.44	35/7669114	Babek|Babekskiy|Tazakand|Tazakend|Tazakent|tajakenda|tazakenda|tazakendo|tazakenidi|tazaknd
+Dünyamalılar	39.77	47.76	12	Dunyamalilar|Du'njamalilar|Duenyamalilar|Dun'yamalylar|Dunyamallar|Dun’yamalylar|diuniamalilari|dwnyamalylar
+Boradigah	38.93	48.71	32	Baradigyakh|Boradigjakh|Boradigyakh|Boradygia|Boradygiya|Boradygyakh|Vardygya|boradigahi|bradygah|bwradygah
+Khojaly	39.91	46.79	64	Ay-Khodzhaly|Daerah Khojali|Distrito ng Khojali|Hocali Rayonu|Hocalı Rayonu|Hogali|Hojali|Ivanyan|Joyali|Khodgalou|Khodjaly|Khodzali
+Avşar	39.97	47.42	02	Avshar|Uzeirkend|Uzejirkand
+Dallar	40.86	46.03	51	Dalilar|Dalljar|Dallyar|Dolyar|Dǝlilǝr
+Dalimammadli	40.69	46.57	21	Dal'mamedli|Dal'mamedly|Dalimamedli|Dal’mamedli|Dal’mamedly|Dǝlimǝmmǝdli
+Bum	41.01	47.78	38
+Khojasan	40.41	49.77	09	Gadzhi-Gasan|Khodzha'sa'n|Khodzhagasan|Khodzhasan|Khodzhi-Gasan|Xocasan
+Dollyar-Dzhagir	40.88	46.04	51	Dalilar|Dalilar Cayir|Dallar Cayir|Dallardzhagir|Dallyar|Dallyar-Dzhagir|Dallyar-Dzheir
+Shahbuz	39.41	45.57	35/147212
+Kizhaba	38.53	48.81	08
+Novxanı	40.53	49.78	01	Novxani
+Mughan	40.10	48.82	23
+Sovetabad	39.34	49.21	36
+Deste	38.88	45.91	35/147365
+Qaraçala	39.82	48.94	49
+Sanqaçal	40.17	49.46	09
+Sabir	40.59	48.71	50
+Xıllı	39.43	49.10	36	Xilli
+Khojavend	39.79	47.11	65
+Hajimalik	40.63	46.41	62
+Alakol	40.91	45.77	58
+Dondar Quşçu	40.95	45.62	58
+Yuxarı Salahlı	41.24	45.27	40	Yuxari Salahli
+Gilazi	40.87	49.34	63
+Guzdak	40.37	49.68	01
+Mahmudlu	40.85	46.16	51
+Guzanli	40.16	47.17	03
+Shahriyar	40.61	48.64	50
+Vurghun	41.10	45.47	05
+Çatax	40.73	45.56	58
+Qaraxanlı	41.04	45.66	58	Qaraxanli
+Muxtariyyat	40.82	46.11	51
+Qaxbaş	41.43	46.96	39
+Qax İngiloy	41.42	46.94	39
+Qala	40.44	50.17	09
+Böyük Qaramurad	40.58	45.64	19
+Arıqıran	40.54	45.61	19	Ariqiran
+Madrasa	40.61	48.56	06
+Yanıqlı	40.84	45.68	58	Yaniqli
+Novosaratovka	40.60	45.60	19
+Heydarabad	39.72	44.85	35/409387
+Karkijahan	39.80	46.74	61
+Laçın	39.64	46.55	28	Lacin
+Qaramanlı	40.48	46.99	67	Qaramanli
+Arıqdam	40.59	45.80	19	Ariqdam
+Mamrux	41.54	46.77	70
+Khankendi	39.82	46.75	61
+Shorabad	40.82	49.47	63
+Korgöz	40.30	49.62	09
+Haftoni	38.76	48.76	29
+Goradil	40.55	49.83	01
+Institut	40.72	46.41	52
+Birinci Aşıqlı	39.82	47.68	12	Birinci Asiqli
+Aghlavashli	40.81	46.26	51
+Ikinji Zobujug	39.56	47.40	18
+Yukhari Dashkasan	40.49	46.07	16
+Abrakunis	39.14	45.64	35/148132
+Sedarak	39.71	44.88	35/409387
+Tikanlı	41.02	47.76	38	Tikanli
+Fatmayı	40.53	49.84	01	Fatmayi
+Poylu	41.23	45.44	05
+Saloghlu	41.28	45.35	05
+Faldarlı	41.47	46.52	70	Faldarli
+Samur	41.64	48.43	44
+Hacıhüseynli	41.46	48.65	42	Hacihuseynli
+Altiaghaj	40.86	48.94	63
+Uchunju Zobujug	39.57	47.39	18
+Baş Göynük	41.33	47.11	47
+Qandax	41.48	46.54	70
+Askyaran	39.94	46.83	64
+Samuxlu	40.51	47.17	11
+Yuxarı Aran	39.73	47.66	12	Yuxari Aran
+Dordunju Zobujug	39.57	47.40	18
+Garaaghajli	40.94	46.38	52
+Khizi	40.91	49.07	63
+Çobansığnaq	40.75	45.71	58	Cobansignaq
+Orjonikidze	39.64	47.71	12
+Basgal	40.76	48.39	25
+Birinji Zobujug	39.56	47.41	18
+Chaikenary	41.49	48.67	60
+Alabashli	40.78	46.26	52
+Gamzali	41.00	47.80	38
+Bucaq	41.08	47.37	37
+Vank	40.05	46.54	26
+Beshinji Zobujug	39.58	47.40	18
+Aşağı Küngüt	41.06	47.25	47	Asagi Kuenguet
+Qabaqçöl	41.70	46.26	10
+Daşüz	41.10	47.08	47	Dasuez
+Gilgilçay	41.14	49.09	53
+Bahar	39.73	47.73	12
+Ashaghi Aghjakand	40.42	46.56	21
+Samad Vurghun	40.92	46.19	51
+Soyugbulag	41.32	45.27	05
+Nadil	40.74	46.29	62
+Sumbatan-diza	38.95	45.83	35/147365
+Puta	40.30	49.66	09
+Alvand	40.11	47.87	71
+Birinci Guzanli	40.16	47.22	03
+Ashagy Aylis	38.93	45.99	35/147365
+Kyalakhan	38.65	48.34	31
+Arafsa	39.29	45.79	35/148132
+Calut	41.07	47.43	37
+Neft Daşları	40.25	50.84	09	Neft Daslari
+Gazanbulag	40.62	46.65	21
+Gizilgaya	40.64	46.34	62
+Turshsu	39.69	46.64	55
+Qudula	41.15	47.04	47
+Begimli	40.25	47.82	71
+Şirvanlı	41.02	47.50	37	Sirvanli
+Fuzuli	40.82	46.13	51
+Lahij	40.85	48.38	25
+Shikharkh	40.33	46.89	57
+Qaraçı	41.44	48.84	60	Qaraci
+Filfili	41.12	47.60	37
+Shongar	40.32	49.60	09
+Gyurgyan	40.40	50.34	09
+Alunitdagh	40.53	46.05	16
+Badamli	39.45	45.53	35/147212
+Banovshalar	40.13	47.08	03
+Garayazi	41.31	45.24	05
+Mollalı	40.97	47.63	37	Mollali
+Kyudyurlyu	41.08	47.13	47
+Qarabaldır	40.98	47.44	37	Qarabaldir

@@ -1,0 +1,18 @@
+=010	Saint Croix Island
+=010/20800	Christiansted
+=010/38800	Frederiksted
+=010/73900	Southcentral
+=020	Saint John Island
+=020/27100	Coral Bay
+=020/28900	Cruz Bay
+=030	Saint Thomas Island
+=030/17200	Charlotte Amalie
+=030/78400	Tutu
+Saint Croix	17.73	-64.75	010/73900	Agay|Ay Ay|Ay-Ay|Ayay|Cibuguiera|Cibuquiera|Eylandet Saint Croix|L'Isle de Sainte Croix|Sainte Croix|Sainte-Croix|Sanct Croix|Sancta Crux
+Charlotte Amalie	18.34	-64.93	030/17200	Amalienborg|Amalienburg|Carlota Amalia|Carlotamalio|Charlotte Amalia|Charlotte Amalie pa Dei amerikanske Jomfruoyane|Charlotte Amalie på Dei amerikanske Jomfruøyane|Di Dorp|Dorp|Het Dorp|Saint Thomas|Saint Thomas City
+Tutu	18.34	-64.89	030/78400	Anna's Retreat|Hacienda del Retiro de Ana
+Cruz Bay	18.33	-64.79	020/28900
+Christiansted	17.75	-64.71	010/20800
+Altona	18.34	-64.95	030/17200
+Coral Bay	18.35	-64.71	020/27100
+Frederiksted	17.71	-64.88	010/38800

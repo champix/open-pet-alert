@@ -1,0 +1,528 @@
+=02	Kampong Cham
+=02/0301	Srŏk Bathéay
+=02/0302	Chamkar Leu
+=02/0303	Cheung Prey
+=02/0305	Kampong Cham
+=02/0306	Kampong Siem
+=02/0307	Kang Meas
+=02/0308	Kaoh Soutin
+=02/0313	Prey Chhor
+=02/0315	Steung Trang
+=03	Kampong Chhnang
+=03/0401	Baribour
+=03/0403	Kampong Chhnang
+=03/0404	Kampong Leaeng
+=03/0405	Kampong Tralach
+=03/0406	Rolea B'ier
+=03/0408	Tuek Phos
+=04	Kampong Speu Province
+=04/0501	Srŏk Basedth
+=04/0502	Krŏng Chbar Mon
+=04/0504	Aoral
+=04/0505	Srŏk Ŏdŏngk
+=04/0506	Phnum Sruoch
+=04/0508	Thpong
+=05	Kampong Thom
+=05/0601	Baray
+=05/0602	Srŏk Kâmpóng Svay
+=05/0603	Stueng Saen
+=05/0606	Sandan
+=05/0607	Santuk
+=05/0608	Srŏk Stoŭng
+=07	Kandal
+=07/0801	Kandal Stueng
+=07/0804	Kaoh Thum
+=07/0805	Leuk Daek
+=07/0806	Lvea Aem
+=07/0807	Mukh Kampul
+=07/0810	S'ang
+=07/0811	Krŏng Ta Khmau
+=08	Koh Kong
+=08/0901	Srŏk Batum Sakôr
+=08/0902	Kiri Sakor
+=08/0903	Koh Kong
+=08/0904	Krŏng Khémârâ Phumĭn
+=08/0905	Srŏk Môndôl Seima
+=08/0906	Srae Ambel
+=08/0907	Thma Bang
+=09	Kratie
+=09/1001	Chhloung
+=09/1002	Kracheh
+=09/1003	Preaek Prasab
+=09/1004	Sambour
+=09/1005	Snuol
+=09/1006	Srŏk Chĕt Bŭri
+=10	Mondolkiri
+=10/1101	Srŏk Kaev Seima
+=10/1102	Khaoh Neaek
+=10/1103	Ou Reang
+=10/1104	Srŏk Pech Chreada
+=10/1105	Krŏng Sênmônoŭrôm
+=12	Pursat
+=12/1501	Bakan
+=12/1503	Krakor
+=12/1504	Phnum Kravanh
+=12/1505	Pursat
+=12/1506	Srŏk Véal Vêng
+=13	Preah Vihear
+=13/1302	Srŏk Chhêb
+=13/1303	Choam Khsant
+=13/1304	Srŏk Kulén
+=13/1305	Srŏk Rôviĕng
+=13/1306	Sangkom Thmei
+=13/1308	Krŏng Preăh Vĭhéar
+=14	Prey Veng
+=14/1403	Kampong Trabaek
+=14/1404	Kanhchriech
+=14/1405	Srŏk Mésang
+=14/1406	Peam Chor
+=14/1407	Peam Ro
+=14/1409	Srŏk Preăh Sdéch
+=14/1410	Krong Prey Veng
+=14/1412	Sithor Kandal
+=14/1413	Srŏk Svay Ântôr
+=17	Stung Treng
+=17/1901	Srŏk Srêsén
+=17/1903	Siem Pang
+=17/1904	Stueng Traeng
+=17/1905	Thala Barivat
+=18	Svay Rieng
+=18/2001	Chantrea
+=18/2003	Rumduol
+=18/2004	Romeas Haek
+=18/2006	Krong Svay Rieng
+=18/2007	Svay Teab
+=18/2008	Krŏng Bavĕt
+=19	Takeo
+=19/2101	Srŏk Ângkôr Borei
+=19/2102	Bati
+=19/2103	Srŏk Borei Cholsar
+=19/2104	Kiri Vong
+=19/2108	Krŏng Doun Kaev
+=19/2109	Tram Kak
+=21	Kampot
+=21/0701	Angkor Chey
+=21/0702	Banteay Meas
+=21/0703	Chhouk District
+=21/0704	Srŏk Chŭm Kiri
+=21/0705	Srŏk Dângtóng
+=21/0706	Kampong Tranch
+=21/0707	Srŏk Tœ̆k Chhu
+=21/0708	Kampong Bay
+=22	Phnom Penh
+=22/1204	Khan Tuŏl Koŭk
+=22/1205	Khan Dângkaô
+=22/1207	Khan Rœssei Kêv
+=22/1209	Khan Chey Por Senchey
+=22/1212	Chbar Ampov
+=22/1213	Boeng Keng Kang
+=22/1214	Khan Kamboul
+=23	Ratanakiri
+=23/1601	Srŏk Ândong Méas
+=23/1602	Srŏk Ban Lŭng
+=23/1603	Srŏk Bâ Kêv
+=23/1604	Srŏk Koun Mom
+=23/1605	Lumphat
+=23/1606	Srŏk Ou Chum
+=23/1607	Srŏk Ou Ya Dav
+=23/1608	Srŏk Ta Vêng
+=23/1609	Veun Sai
+=24	Siem Reap
+=24/1701	Angkor Chum
+=24/1702	Srŏk Ângkôr Thum
+=24/1703	Banteay Srei
+=24/1704	Chi Kraeng
+=24/1706	Kralanh
+=24/1707	Srŏk Puŏk
+=24/1709	Srŏk Prasat Bakong
+=24/1710	Siem Reap
+=24/1711	Soutr Nkom
+=24/1712	Srei Snam
+=24/1713	Svay Leu
+=24/1714	Varin
+=25	Banteay Meanchey
+=25/0102	Mongkol Borei
+=25/0103	Phnom Srok
+=25/0104	Preah Netr Preah
+=25/0105	Ou Chrov District
+=25/0106	Serei Saophoan
+=25/0107	Srŏk Thmâ Pôk
+=25/0108	Srŏk Svay Chék
+=25/0110	Krŏng Paôy Pêt
+=26	Kep
+=26/2301	Srŏk Dâmnăk Châng’aeur
+=26/2302	Krong Kaeb
+=27	Ŏtâr Méanchey
+=27/2201	Srŏk Ânlóng Vêng
+=27/2202	Srŏk Bântéay Âmpĭl
+=27/2203	Chong Kal
+=27/2204	Srŏk Sâmraông
+=27/2205	Srŏk Trâpeăng Prasat
+=28	Preah Sihanouk
+=28/1801	Krong Preah Sihanouk
+=28/1802	Prey Nob
+=29	Battambang
+=29/0201	Srŏk Banăn
+=29/0202	Srŏk Thmâ Koŭl
+=29/0203	Krong Battambang
+=29/0204	Srŏk Bâvĭl
+=29/0205	Srŏk Âk Phnŭm
+=29/0206	Moung Ruessei
+=29/0207	Srŏk Rotanak Mondol
+=29/0208	Sangkae
+=29/0209	Srŏk Sâmlot
+=29/0211	Srok Phnum Proek
+=29/0212	Srŏk Kâmriĕng
+=29/0213	Srŏk Koăs Krâlâ
+=30	Pailin
+=30/2401	Khan Pailĭn
+=30/2402	Khan Sala Krau
+=31	Tboung Khmum
+=31/2502	Srŏk Kroch Chhmar
+=31/2503	Srŏk Mémót
+=31/2506	Krŏng Suŏng
+=31/2507	Srŏk Tbong Khmŭm
+Phnom Penh	11.56	104.92	22	Krong Chaktomuk|Nam Van|Nam-Vang|Nom Pen|Phnom Pen|Phnom-Penh|Phnompen|Phnompenh|Phnum Penh|Phnum Peny|Phon Phen|Pnampen'|Pnom Pehn'|Pnom Pen|Pnom Pen'ch|Pnom Pene|Pnom Penh|Pnompen|Pnompen'|Pnompena|Pnompenis|Pnompeno|Ville de Phnom Penh|bnwm bnh|fnwm pn|jin bian|namapenha|panoma pena|peunompen|phnm pen|phnmpey|pnwm pn|punom pen|punonpen
+Takeo	10.99	104.78	19/2108	Prasat|Takev|take'o|takeyo|takyw
+Siem Reap	13.36	103.86	24/1710	Ciudad de Siem Riep|Khett Siem Reab|Siem Reab|Siem-Reap|Siemrap|Siemreab|Siemreabas|Siemreap|Sijem Reap|Sziemreap|Xiem Riep|ciyem rip|seiy mrath|shemuriappu|si'ama ri'apa|siemleapeu|siemlib|sima ripa|siyema ripa|ssiemlib|syam ryb|sym ryp|syym ryp|syym ryyp|xian li sheng|xian li shi
+Battambang	13.10	103.20	29/0203	Bat Dambang|Batambang|Batambangas|Batdamban|Batdambang|Battamban|Battampan'nk|Ciudad de Battambang|Khett Batdambang|Phratabong|batamabanga|batambanj|batanban|battamabanga|btam bang|byatamabam|ma de wang|pattampan|phra tabxng
+Paoy Paet	13.66	102.56	25/0110	Paoy Pet|Phum Paoy Pet|Phumi Paoy Pet|Poipet|Pojpet
+Dangkao	11.51	104.89	22/1205	Khum Dangkao|Rung
+Kampong Chhnang	12.25	104.67	03/0403	Kampong Chkhnang|Kampong Chnang|Kampongchnang|Kompon Chnang|Kompong Chhang|Kompong Chhnang|Phumi Kampong Chhnang|kambwnj tshhnanj|kamponga chahananga|kampwng chhnang|kaponga chahananga|kmpwnj tshhnanj
+Sihanoukville	10.61	103.53	28/1801	Ciudad de Sihanoukville|Kampong Saom|Kampong Semville|Kampong Som|Kampong Somville|Kom Pong Song|Kompong Som|Kompong Somville|Krong Preah Seihanu|Krong Preah Sihanouk|Port de Sihanoukville|Preah Seihanouk
+Preaek Prasab	12.35	106.04	09/1003	Phumi Prek Prasab|Phumi Prek Prasap
+Kampong Cham	11.99	105.46	02/0305	Compon-lina|Kampongtjam|Kompon Cam|Kompong Cham|kambwnj tsham|kamponga cama|kampwng cham|kaponga cama|kmpwng cham|kmpwnj cham|konponchamu|kyampam cama
+Anlong Veaeng	14.23	104.08	27/2201	Anlong Veng|Anlung Veng|Srok Anlongweng
+Pursat	12.54	103.92	12/1505	Porsat|Pousat|Pouthisat|bwrsat|prsat|purasata|purusatto|pwrsat
+Ta Khmau	11.48	104.95	07/0811	Ta Kmau|Takhman|Takhmau|Takkhmau|ta khama'o|ta khama'u|ta khmaw
+Phumĭ Yoŭl Toŭng	11.28	104.74	19/2102	Yol Tong
+Phumĭ Véal Srê	10.98	104.78	19/2108	Veal Sre
+Bavet	11.06	106.14	18/2008	Phum Bavet|Phumi Bavet (1)
+Kep	10.48	104.32	26/2302	Kaeb|Krong Keb|Krong Kep|kepa|keppu|kyb|kyp
+Kandoeng	11.29	104.84	19/2102	Phumi Kandoeng Toch|Youd
+Kampong Speu	11.45	104.52	04/0502	Kampong Spoe|Kompon Spu|Kompong Speu|Kâmpóng Spœ|kambwnj sbyw|kamponga spe'u|kampwng aspyw|kaponga sapu|kmpwng spyw|kmpwnj spyw|konponsupeu|kyampam spe'u
+Koh Kong	11.62	102.98	08/0904	Kaoh Kong|Khemarak Phoumin|Khemarak Phoumin Ville|Khemareah Phumint|Kokhkong|Koville|Krong Kao Kong|Krong Kaoh Kong|Krong Khemarak Phoumin|Krong Khemoreah Phumint|Krong Koh Kong|koha kam
+Prey Veng	11.49	105.33	14/1410	Prei Veng|Prej Veng|bry fynj|pre bhem|pre vaga|pre venga|pry wyng|pry wynj|pureiben
+Suong	11.91	105.66	31/2506	Phumi Suong|su'om|su'onga|suon|swng|swywng|swywnj
+Smach Mean Chey	11.55	103.04	08/0904
+Phumĭ Véal Tônsay	11.70	104.58	04/0505	Phumi Veal Tunsay|Veal Ansal|Yeal Ansai
+Stung Treng	13.53	105.97	17/1904	Stoeng Treng|Stung Teeng|Stung-treng|astwng trng|satanga taraga|stum trem|stunga trenga|stwnj trbnj|sutanputorengu
+Boeng Kak Pir	11.57	104.89	22/1204
+Tbeng Meanchey	13.81	104.98	13/1308	Kampong Preng|Kimpong Pranak|Kompong Pranak|Kompong Prena|Kompong Preng|Phnom Tbeng Meanchey|Phnom Thbeng Meanchey|Phnom Thbeng Neanchey|Phnum Tbeng Meanchey|Phom Thbeng Meanchey|Phumi Thbeng Meanchey|Tbaeng Mean Chey
+Svay Rieng	11.09	105.80	18/2006	Phumi Svay Rieng|Soai Rieng|Soei Rieng|Svai Rieng|Svaj Rieng|save riyaga|sbe riyem|sfay ryynj|suvuairien|svaya ri'enga|sway ryang
+Sisophon	13.59	102.97	25/0106	Serei Saophoan|Sesopone|Sisobhon|Sisofon|shisofon|sisophana|sisophona|sswfwn|syswfwn
+Chrang Chamreh Muoy	11.63	104.89	22/1207
+Dar	11.79	106.09	31/2503	Khum Dar|Phum Dar
+Kampot	10.61	104.18	21/0708	Compong Bai|Kampat|Kampot Lalawigan|Kampotas|Kamput|Kompong Bai|Krong Kampot|gong bu|kambwt|kampota|kampoteu|kampwt
+Phumĭ Tnaôt	12.95	104.57	05/0608	Inot
+Kratié	12.49	106.02	09/1002	Kracheh|Krati|kirati|kraty|kreti|kurache
+Kampong Thom	12.71	104.89	05/0603	Kampong Thum|Kampong Thun|Kampong Tom|Kompong Thom|kambwnj twm|kamponga thoma|kampwng tm|kaponga thauma|kmpwnj twm|konpontomu|kyampam tama
+Lumphat	13.49	106.98	23/1605	Lomphat
+Samraong	14.18	103.52	27/2204	Phumi Samraong|Phumi Samrong|Phumi Samroung|Samrong|Somrong|samara'onga|samaram|samrawnj|samuraon|smrawng|smrawnj
+Pailin	12.85	102.61	30/2401	Ciudad de Pailin|Krong Pailin|baylyn|pa'ilina|pailina|pairin|paylyn|pylyn
+Mémót	11.83	106.18	31/2503	Memut|Mimot|Phumi Memot|Phumi Memut
+Banlung	13.74	106.99	23/1602	Ban Lung|Bong Long|Boung Long|Bung Lung|Krong Ban Lung|Phumi Bung Lung|Soung Long|banalum|banalunga|banlng|banlwng|banlwnj
+Phum Ânlŭng Vĭl	13.08	103.24	29/0208	Anlong Vil|Anlung Vil|Phumi Anlong Vil|Phumi Anlung Vil
+Snuol	12.07	106.42	09/1005	Phumi Snuol|Shoul|Shuol|Snoul|Sooul
+Yeang	13.55	103.61	24/1707	Phum Yeang
+Phumĭ Âmpĭl Leu	12.01	105.43	02/0306	Ampil Leu
+Ângk Tasaôm	11.01	104.67	19/2109	Ang Tasaom|Angtasom|Angtassom|Antassom|Phumi Angk Tasaom
+Ou Bei Choan	13.77	102.74	25/0105	Ou Beichoan
+Veal Sbov	11.54	104.98	22/1212	Khum Veal Sbov|Veal Sbou
+Ou Char	13.11	103.19	29/0203	Phum Prey Chen
+Boeng Kak Muoy	11.58	104.90	22/1204	Toul Kork|Tuol Kok|Tuol Kork
+Phumĭ Ânhchaeum	11.85	105.71	31/2507	Anhchaeum|Phum Anchoeum|Phum Anchœum
+Tăng Krâsăng	12.57	105.05	05/0607	Phumi Tang Krasang|Taing Krasaing
+Ampil Pram Daeum	13.26	102.77	29/0204	Ampil Pram Dem|Khum Ampil Pram Doeum|Phum Ampil Pram Doem|Phumi Ampil Pram Daeum|Phumi Ampil Pram Deum
+Ou Ruessei	12.50	106.04	09/1002
+Otdam Souriya	11.06	104.71	19/2109
+Phumĭ Ângkôr Borei	10.99	104.97	19/2101	Angkor Borei|Phum Angkor
+Andoung Khmaer	10.61	104.17	21/0708	Andoung Khmer|Phumi Dong Khmei
+Khnach Romeas	13.26	102.95	29/0204	Phumi Khnach Romeas
+Ream	10.59	103.65	28/1802
+Rung	11.73	106.21	31/2503	Doung|Khum Rung|Phumi Rung
+Ou Smach	14.42	103.70	27/2204
+Angkor Sar	11.25	105.62	14/1405	Angkor Sa|Phum Angkor Sar|Phumi Angkor Sa
+Preaek Khsay Kha	11.26	105.29	14/1407	Neak-Luong|Phum Prek Neak Luong|Phum Prek Neal Luong|Phumi Prek Khsay|Phung Phek Neak Luong|Prek Neak Luong
+Longveaek	11.87	104.75	03/0405	Khum Peam Lovek|Khum Peam Lvek|Longvek|Lovek|Peam Lovek|Phumi Peam Lovek|luo wei|ron'vueku
+Svay Rumpea	11.21	104.58	04/0501	Svay Rumpear
+Anlong Thnaot	12.53	104.20	12/1503
+Tœ̆k L’ák	11.57	104.90	22/1204	Toek L'ak|Toek Loak|Tuk Laak|Vat Tuk Laak
+Koun Sat	10.60	104.28	21/0707	Khum Kaunsat|Phumi Kon Sat|Phumi Kon Satv
+Damrei Phong	12.17	106.08	09/1001	Phum Damrey Phong|Phumi Damrei Phong
+Preaek Saman	12.28	106.03	09/1001	Phum Prek Samann|Phumi Prek Saman
+Ou Svay	14.33	104.32	27/2205
+Roka Khnaor	12.25	105.76	31/2502	Phum Kandal Phumi|Phum Rocar Khnor Kandal|Phumi Kandal Phumi
+Phumĭ Khchau	11.92	105.14	02/0307	Khchau
+Angkoul	10.47	104.39	26/2301	Khum Angkol|Phum Angkol|Phumi Angkoui|Phumi Angkoul
+Kampong Trabaek	11.14	105.48	14/1403	Kampong Trabek|Kompong Trabek|Phumi Kampong Trabek
+Ŏdŏngk	11.82	104.74	05	Ciudad de Udong|Ciutat d'Udong|Odong|Oudong|Phsar Oudong|Phsar-Oudond|Phum Sar Oudong|Phumi Odong|Phumi Odongk|Udon|Udong|wu dong
+Sen Monorom	12.46	107.19	10/1105	Krong Saen Monourom|Mondul Kiri|Saen Monourom|Sen Monorum|Sen Moronom|Senmanorum|Senmonorom|Senmonourom|sena monorama|sena monoroma|sn mwnwrwm|syn mnwrwm
+Boeung Trakoun	13.99	102.86	25/0107	Phum Boeung Trakoun
+Yeang Dangkum	13.75	102.76	25/0105	Ban Yang|Phumi Yeang Dangkum (1)
+Tuek Kraham	14.21	104.95	13/1303	Phum Tuk Kraham|Phumi Toek Kraham
+Pongro	12.26	105.92	09/1001	Phum Pongro
+Phumĭ Tnaôt Chŭm	12.52	105.06	05/0601	Thnot Chum|Tnot Chum
+Khŭm Ângkôr Ban	11.96	105.21	02/0307	Angkor Ban|Phumi Angkor Ban|Vat Angkor Ban
+Khŭm Ânsaông	11.13	105.54	14/1403	Ansaong|Phumi Anasong
+Tuŏl Tumpung	11.55	104.91	22/1213	Toul Tapeung
+Ampov Prey	11.39	104.88	07/0801	Ampou Prey|Khum Ampou Prey|Phumi Ampou Prey
+Ou Krasar	10.56	104.29	26/2301	Phum O Krasa|Phumi O Kasa
+Areaks Tnaot	12.37	105.64	02/0315	Arah Thnot|Arah Thout|Arak Tenot|Arak Thnot|Phumi Arak Tnaot (1)|Phumi Araks Tnaot
+Angkor Meas	10.77	104.38	21/0705
+Chealea	11.91	104.93	02/0301	Phumi Chealea
+Damrei Choan Khla	12.69	104.90	05/0603
+Ph’av	12.03	104.96	02/0301	Ph'av|P'a Av|Pha Ao|Pha Av|Phaav|Phumi Phaav|P’a Av
+Andoung Thma	10.67	103.80	28/1802
+Banteay Meas Khang Kaeut	10.62	104.65	21/0702
+L’ang	10.74	104.35	21/0705	L'ang
+Kuttasat	13.59	102.76	25/0105
+Kampong Damrei	12.11	106.08	09/1001
+Kak	11.20	104.54	04/0501
+Lvea Leu	12.34	105.28	02/0302
+Phumĭ Koŭk Kóng	11.73	105.58	14/1404	Kouk Kong|Phum Kok Kong
+Chhloung	12.26	105.97	09/1001	Chhlong|Chlong|Phum Chhlong|Phumi Chhlong
+Phumĭ Ândong Snay	12.17	104.67	03/0406	An Don Sray|Phumi Andong Chrey
+Damnak Khchas	13.50	103.41	24/1706	Phum Damnak Chas|Phumi Damnak Chas
+Han Chey	12.26	105.95	09/1001	Phum Hanchey|Phum Hanchey Leu|Phumi Hanchey Leu
+Trapeang Chan	12.47	104.41	03/0401	Phum Trapeang Chan|Phumi Trapeang Chan|Trepang Chan
+Andoung Trabaek	11.58	105.77	18/2004	Phumi Andong Trabek
+Chhnok Tru	12.52	104.45	03	Chhnok-Trou|Phumi Chhnok Tru|Snoc Tru|Snoctrou|Snok Tru
+Aachar Leak	12.73	104.89	05/0603	Phum Achaleak|Phumi Achar Lerk|Phumi Achary Leak
+Doun Yay	10.78	104.44	21/0703	Khum Daun Yay|Phum Daun Yay|Phumi Don Yay
+Kampong Thkov	13.60	103.42	24/1706	Phum Kampong Thkov|Phumi Thkov
+Kdol	12.24	104.28	03/0408	Phum Kdol|Phumi Kdol|Phumi Ktol
+Siem Reab	11.40	104.86	24	Phumi Siem Reab|Phumi Siem Reap|Siem Reap
+Kouk Trab	11.40	104.85	07/0801
+Chŏng Kal	13.96	103.57	27/2203	Ghong Kal
+Voat Angk Khang Tboung	10.72	104.53	21/0702
+Khpob Ateav	11.06	105.19	07/0805	Phum Khpop A Teav|Phumi Khpob A Teav|Phumi Khpop A Teav
+Kanhchor	12.31	106.04	09/1001	Kanchor|Phum Kanhchor
+Anhchanh Rung	12.35	104.43	03/0401	Anchang Tung|Anchanh Bung|Phum Anchang Rung|Phum Anhchanh Rung|Phumi Anhchanh Rung
+Haong Samnam	11.57	104.23	04/0504
+Kantueu Pir	12.93	103.14	29/0201
+Voat Angk Khang Cheung	10.74	104.52	21/0702
+Sdach Kong Khang Cheung	10.61	104.55	21/0702	Phumi Chrung Salau
+Anlong Reab	12.28	103.02	12/1506
+Angkor Angk	11.16	105.31	14/1406	Phumi Angkor Ang
+Phumĭ Ândong Poŭthĭ	11.36	105.81	18/2004	Andaung Por|Phum Andaung Pau|Phum Andaung Por|Phum Andong Por|Phumi Andong Pou
+Roka Kandal	12.46	106.03	09/1002	Ph Roka Kandal|Phum Roca Kandal
+Anlong Romiet	11.42	104.80	07/0801
+Andaeuk Haeb	12.86	102.97	29/0207
+Ovlaok	11.57	104.75	22/1214
+Han Chey	12.14	105.53	02/0306
+Sdach Kong Khang Lech	10.63	104.54	21/0702
+Reaksmei Sameakki	11.60	104.18	04/0504
+Anlong Run	13.17	103.03	29/0202
+Krang Pongro	11.45	104.80	22/1205
+Trapeang Sala Khang Lech	10.72	104.60	21/0702
+Lech	12.42	104.75	03/0404
+Tuk Meas Khang Kaeut	10.67	104.61	21/0702
+Banteay Ampil	14.24	103.13	27/2202
+Chob Ta Trav	13.63	103.82	24/1702
+Anlong Phe	13.54	105.61	17/1905
+Ângkôr Chey	10.83	104.65	21/0701
+Phum Krâkôr	12.50	106.02	09/1002
+Kokor	11.94	105.37	02/0306
+Kaoh Mitt	11.95	105.44	02/0306
+Andoung Pou	12.28	105.12	05/0601
+Trapeang Sala Khang Kaeut	10.70	104.62	21/0702
+Bet Trang	10.61	103.62	28/1802
+Ou Andoung	12.94	102.56	30/2402
+Kou Loab	12.54	106.06	09/1006
+Damnak Sokram	10.74	104.45	21/0705
+Spean Thma	11.47	104.89	22/1205
+Roluos	11.44	104.87	22/1205
+Âmleăng	11.80	104.34	03
+Sak Sampov	11.46	104.86	22/1205
+Mlu Prey Muoy	13.81	105.28	13/1302
+Khsach Andaet	12.25	105.87	09/1001
+Rumchek	12.09	105.51	02/0306
+Damrei Slab	12.90	104.69	05/0602
+Srae Chan	11.98	104.37	03/0408
+Aekakpheap	14.29	104.12	27/2201
+Tien	11.44	104.85	07
+Ou Kanthor	12.70	104.84	05/0603
+Ou Svay	13.88	106.00	17/1905
+Kien Chrey	12.07	105.50	02/0306
+Chouk Chey	13.76	102.71	25/0105
+Phumĭ Nĭpéch	12.92	104.78	05/0602
+Ou Bak Roteh	11.15	103.98	08
+Kaoh Samraong	12.06	105.52	31
+Dak Por	11.45	104.19	04/0506
+Phumĭ Katê Vat	13.81	107.25	23/1603
+Boeng Mealea	13.47	104.23	24/1713
+Stueng Chhay	10.94	103.80	08
+Daeum Doung	10.70	104.65	21/0701
+Neang Sav	12.55	104.49	05/0602
+Nang Khi Lik	13.30	107.15	10/1102
+Lvea	13.48	103.71	24/1707
+Kaoh Tontuem	11.93	105.40	02/0306
+Mlu Prey Pir	13.78	105.27	13/1302
+Phumĭ Rôméas	12.07	104.52	03/0408
+Kong Noy	11.44	104.84	22/1205
+Chey Chouk	10.69	105.03	19/2103
+Sangkae	13.78	105.36	13/1302
+Phumĭ Trâpeăng Môntrei	10.70	104.58	21/0702
+Kaoh Kaev	11.44	105.23	07/0806
+Lvea Sa	11.46	105.19	07/0806
+Kouk Thlok	10.90	105.03	19/2101
+Sangkae Pir	13.76	105.30	13/1302
+Aekapheap	13.75	107.10	23/1606
+Varin	13.87	103.83	24/1714
+Andoung Tuek	11.18	103.46	08/0901
+Phumĭ Achén	12.88	105.94	09/1004
+Phumĭ Âu Lœ̆k	13.52	105.07	05	Phumi Au Loek
+Phumĭ Prey Chék	10.65	104.57	21/0702
+Phumĭ Srê Kăn	10.67	104.61	21/0702
+Phumĭ Yoŭl Toŭng	12.88	105.86	09/1004
+Phum Pir	13.71	106.99	23/1602
+Nokor Pheas	13.65	103.73	24/1701
+Dang Phlet	13.90	105.46	13/1302
+Samraong Kraom	10.72	104.57	21/0702
+Ampil	14.05	103.55	27/2203
+Phum Ti Muoy	11.53	102.99	08/0905
+Dak Dam	12.42	107.31	10/1103
+Chrak Khley	10.68	104.53	21/0702
+Phum Kaôh Trŭng	12.50	105.99	09/1002
+Ou Reang	12.33	107.17	10/1103
+Banteay Srei	13.60	103.96	24/1703
+Lung Khung	13.67	107.15	23/1603
+Ban Hvang	13.98	106.82	23/1609
+Pak Thum	13.74	107.44	23/1607
+Preaek Khsach	11.25	103.07	08/0902
+Chrouy Pras	11.35	103.10	08/0903
+Phaknam	14.01	106.91	23/1609
+Phum Buon	13.73	106.97	23/1602
+Pa Tang	13.53	106.98	23/1605
+Saom Klueng	13.71	107.38	23/1607
+Ka Lan	13.96	106.79	23/1609
+Ban Pong	13.97	106.84	23/1609
+Pa Chon Thum	13.75	107.07	23/1602
+Kaoh Peak	14.03	106.91	23/1609
+Kâmlôt	11.47	103.71	08/0906
+Phum Muoy	13.57	106.74	23/1604
+Prey Chan	13.82	102.75	25/0105
+Ou Chum	13.80	106.99	23/1606
+Phum Băh Kê	13.99	106.65	17
+Kong Thum	13.68	107.32	23/1607
+Phumĭ Rônteăh	12.94	105.42	05/0606
+Saom Trak	13.71	107.41	23/1607
+Trom	13.69	107.18	23/1603
+Hat Pak	13.85	106.70	23/1609
+Lam	13.68	107.49	23/1607
+Phumĭ Ta Vêng	14.05	107.11	23/1608
+Un	13.68	107.34	23/1607
+Sakmut Leu	13.52	107.19	23/1605
+Ou Plong	13.58	106.78	23/1604
+Pa Kalan	13.95	106.76	23/1609
+Thmei	13.46	107.01	23/1605
+La Pou	13.74	107.01	23/1602
+Rovieng Tboung	13.35	105.12	13/1305
+Phum Pakhlé	12.96	106.35	09/1004
+Srae Pok Touch	13.47	106.87	23/1604
+Phum Bei	13.74	106.96	23/1602
+Phumĭ Arâng Khnay	12.96	105.49	05/0606
+Sakmut Kraom	13.53	107.21	23/1605
+Yaem	13.66	107.23	23/1603
+Tharang Chong	13.79	106.99	23/1606
+Tang Se	13.88	107.35	23/1601
+Ten Ngol	13.67	107.42	23/1607
+Veun Sai	13.98	106.81	23/1609
+Aek Phnum	13.16	103.23	29/0205
+Andoung Meas	13.87	107.30	23/1601
+Angkor Chum	13.68	103.65	24/1701
+Angkor Thum	13.48	103.87	24/1702
+Aoral	11.69	104.13	04/0504
+Bak Khlang	11.57	102.96	08/0905
+Bakan	12.60	103.79	12/1501
+Bakong	13.35	103.99	24/1709
+Banan	12.94	103.14	29/0201
+Banteay Meas	10.67	104.56	21/0702
+Bar Kaev	13.69	107.21	23/1603
+Baray	12.39	105.08	05/0601
+Baribour	12.44	104.46	03/0401
+Basedth	11.15	104.54	04/0501
+Bat Dambang	13.26	103.09	29/0202
+Batheay	11.99	104.94	02/0301
+Bavel	13.25	102.88	29/0204
+Botum Sakor	11.19	103.47	08/0901
+Bourei Cholsar	10.83	105.02	19/2103
+Chamkar Leu	12.31	105.28	02/0302
+Chantrea	10.98	106.12	18/2001
+Cheung Prey	12.06	105.07	02/0303
+Chhuk	10.84	104.46	21/0703
+Chi Kraeng	13.12	104.35	24/1704
+Chum Kiri	10.93	104.42	21/0704
+Damnak Chang’aeur	10.53	104.37	26/2301	Damnak Chang'aeur
+Dangkao	11.56	104.86	22/1209
+Kaev Seima	12.19	106.88	10/1101
+Kampong Leaeng	12.27	104.73	03/0404
+Kampong Leav	11.49	105.34	14/1410
+Kampong Seila	11.09	103.90	08
+Kampong Trach	10.56	104.47	21/0706
+Kampot	10.60	104.26	21/0707
+Kamrieng	13.09	102.49	29/0212
+Kandal Stueng	11.41	104.83	07/0801
+Kang Meas	11.95	105.27	02/0307
+Kaoh Soutin	11.89	105.43	02/0308
+Kiri Vongs	10.64	104.87	19/2104
+Koah Thum	11.12	105.06	07/0804
+Koas Krala	12.76	103.26	29/0213
+Koun Mom	13.58	106.77	23/1604
+Kralanh	13.61	103.42	24/1706
+Kuleaen	13.82	104.70	13/1304
+Leuk Daek	11.18	105.23	07/0805
+Me Sang	11.33	105.55	14/1405
+Mean Chey	11.53	104.94	22/1212
+Mittakpheap	10.62	103.52	28/1801
+Mondul Seima	11.62	102.95	08/0905
+Mongkol Borei	13.54	103.03	25/0102
+Moung Ruessei	12.77	103.45	29/0206
+Mukh Kampul	11.74	104.98	07/0807
+Odongk	11.68	104.70	04/0505
+Ou Chrov	13.64	102.58	25/0110
+Ou Ya Dav	13.67	107.35	23/1607
+Pal Hal	13.79	104.98	13/1308
+Peam Chor	11.10	105.22	14/1406
+Peam Ro	11.31	105.28	14/1407
+Pechreada	12.55	107.42	10/1104
+Phnum Kravanh	12.35	103.77	12/1504
+Phnum Proek	13.22	102.40	29/0211
+Phnum Srok	13.74	103.34	25/0103
+Phnum Sruoch	11.38	104.37	04/0506
+Ponhea Lueu	11.66	104.87	22/1207
+Preah Netr Preah	13.62	103.18	25/0104
+Preah Sdach	11.10	105.38	14/1409
+Prey Chhor	12.06	105.26	02/0313
+Prey Nob	10.71	103.82	28/1802
+Prey Veaeng	11.57	105.42	14/1413
+Ruessei Kaev	11.62	104.91	22/1207
+Rumduol	11.16	105.82	18/2003
+Sala Krau	12.96	102.61	30/2402
+Samlout	12.62	102.86	29/0209
+Sampov Lun	13.43	102.38	25
+Sandan	13.10	105.25	05/0606
+Sangkae	13.08	103.24	29/0208
+Sangkom Thmei	13.58	104.91	13/1306
+Sesan	13.55	106.09	17/1901
+Siem Pang	14.12	106.39	17/1903
+Sithor Kandal	11.77	105.38	14/1412
+Soutr Nikom	13.24	104.14	24/1711
+Srae Ambel	11.12	103.75	08/0906
+Srei Snam	13.83	103.51	24/1712
+Stoung	12.94	104.57	05/0608
+Stueng Saen	12.71	104.89	05/0603
+Stueng Trang	12.26	105.54	02/0315
+Svay Chek	13.81	102.96	25/0108
+Svay Teab	11.05	105.89	18/2007
+S’ang	11.36	105.01	07/0810	S'ang
+Ta Khmau	11.45	104.95	07/0811
+Ta Loas	12.81	103.46	29/0206
+Thma Bang	11.63	103.53	08/0907
+Thma Puok	13.94	103.05	25/0107
+Thpong	11.75	104.43	04/0508
+Tram Kak	11.01	104.68	19/2109
+Trapeang Prasat	14.19	104.36	27/2205
+Varin	13.79	103.76	24/1714
+Veal Veaeng	12.30	103.10	12/1506

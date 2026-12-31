@@ -1,0 +1,3177 @@
+=01	Burgenland
+=01/101	Eisenstadt
+=01/102	Rust
+=01/103	Eisenstadt-Umgebung
+=01/104	Politischer Bezirk Güssing
+=01/105	Politischer Bezirk Jennersdorf
+=01/106	Politischer Bezirk Mattersburg
+=01/107	Politischer Bezirk Neusiedl am See
+=01/108	Politischer Bezirk Oberpullendorf
+=01/109	Politischer Bezirk Oberwart
+=02	Carinthia
+=02/201	Klagenfurt am Wörthersee
+=02/202	Villach Stadt
+=02/203	Politischer Bezirk Hermagor
+=02/204	Politischer Bezirk Klagenfurt Land
+=02/205	Politischer Bezirk Sankt Veit an der Glan
+=02/206	Politischer Bezirk Spittal an der Drau
+=02/207	Politischer Bezirk Villach Land
+=02/208	Politischer Bezirk Völkermarkt
+=02/209	Politischer Bezirk Wolfsberg
+=02/210	Politischer Bezirk Feldkirchen
+=03	Lower Austria
+=03/301	Krems an der Donau
+=03/302	Sankt Pölten Stadt
+=03/303	Waidhofen an der Ybbs Stadt
+=03/304	Wiener Neustadt Stadt
+=03/305	Politischer Bezirk Amstetten
+=03/306	Politischer Bezirk Baden
+=03/307	Politischer Bezirk Bruck an der Leitha
+=03/308	Politischer Bezirk Gänserndorf
+=03/309	Politischer Bezirk Gmünd
+=03/310	Politischer Bezirk Hollabrunn
+=03/311	Politischer Bezirk Horn
+=03/312	Politischer Bezirk Korneuburg
+=03/313	Politischer Bezirk Krems
+=03/314	Politischer Bezirk Lilienfeld
+=03/315	Politischer Bezirk Melk
+=03/316	Politischer Bezirk Mistelbach
+=03/317	Politischer Bezirk Mödling
+=03/318	Politischer Bezirk Neunkirchen
+=03/319	Politischer Bezirk Sankt Pölten
+=03/320	Politischer Bezirk Scheibbs
+=03/321	Politischer Bezirk Tulln
+=03/322	Politischer Bezirk Waidhofen an der Thaya
+=03/323	Politischer Bezirk Wiener Neustadt
+=03/325	Politischer Bezirk Zwettl
+=04	Upper Austria
+=04/401	Linz Stadt
+=04/402	Steyr Stadt
+=04/403	Wels Stadt
+=04/404	Politischer Bezirk Braunau am Inn
+=04/405	Politischer Bezirk Eferding
+=04/406	Politischer Bezirk Freistadt
+=04/407	Politischer Bezirk Gmunden
+=04/408	Politischer Bezirk Grieskirchen
+=04/409	Politischer Bezirk Kirchdorf an der Krems
+=04/410	Politischer Bezirk Linz-Land
+=04/411	Politischer Bezirk Perg
+=04/412	Politischer Bezirk Ried im Innkreis
+=04/413	Politischer Bezirk Rohrbach
+=04/414	Politischer Bezirk Schärding
+=04/415	Politischer Bezirk Steyr-Land
+=04/416	Politischer Bezirk Urfahr-Umgebung
+=04/417	Politischer Bezirk Vöcklabruck
+=04/418	Wels-Land
+=05	Salzburg
+=05/501	Salzburg Stadt
+=05/502	Politischer Bezirk Hallein
+=05/503	Politischer Bezirk Salzburg-Umgebung
+=05/504	Politischer Bezirk Sankt Johann im Pongau
+=05/505	Politischer Bezirk Tamsweg
+=05/506	Politischer Bezirk Zell am See
+=06	Styria
+=06/601	Graz Stadt
+=06/603	Politischer Bezirk Deutschlandsberg
+=06/606	Politischer Bezirk Graz-Umgebung
+=06/610	Politischer Bezirk Leibnitz
+=06/611	Politischer Bezirk Leoben
+=06/612	Politischer Bezirk Liezen
+=06/614	Politischer Bezirk Murau
+=06/616	Politischer Bezirk Voitsberg
+=06/617	Politischer Bezirk Weiz
+=06/620	Politischer Bezirk Murtal
+=06/621	Politischer Bezirk Bruck-Mürzzuschlag
+=06/622	Politischer Bezirk Hartberg-Fürstenfeld
+=06/623	Politischer Bezirk Südoststeiermark
+=07	Tyrol
+=07/701	Innsbruck Stadt
+=07/702	Politischer Bezirk Imst
+=07/703	Politischer Bezirk Innsbruck Land
+=07/704	Politischer Bezirk Kitzbühel
+=07/705	Politischer Bezirk Kufstein
+=07/706	Politischer Bezirk Landeck
+=07/707	Politischer Bezirk Lienz
+=07/708	Politischer Bezirk Reutte
+=07/709	Politischer Bezirk Schwaz
+=08	Vorarlberg
+=08/801	Politischer Bezirk Bludenz
+=08/802	Politischer Bezirk Bregenz
+=08/803	Politischer Bezirk Dornbirn
+=08/804	Politischer Bezirk Feldkirch
+=09	Vienna
+=09/900	Wien Stadt
+Vienna	48.21	16.37	09/900	Bec|Bech|Becs|Bienne|Dunaj|Fiena|Veen|Vena|Viden|Viden'|Vieden|Vien|Viena|Vienne|Vieno|Viin|Vin|Vinarborg|Vindobona|Vine|Viyana|Vjena|Vjenna|Vyana|Wean|Wene|Wenen|Wieden|Wien|Wjedzyn|bienna|bin|fyyna|uin|wei ye na|weiynna|wyn|wynh
+Graz	47.07	15.44	06/601	Grac|Graca|Gracas|Graco|Gradac|Gradec|Graecia|Gratz|Nkrats|Qras|Styrsky Hradec|ge la ci|geulacheu|ghrats|graja|grats|gratsa|gratsi|graza|guratsu|kras
+Linz	48.31	14.29	04/401	Lentia|Linc|Linca|Lincas|Linec|Lints|lin ci|linaja|linaza|lincheu|lins|lintsa|lintsi|linza|lnz|lynts|lyntz|lynz|rintsu
+Favoriten	48.16	16.38	09/900
+Donaustadt	48.23	16.46	09/900
+Floridsdorf	48.25	16.40	09/900
+Salzburg	47.80	13.04	05/501	Estado de Salzburgo|Ijolati Zaltsburg|Lungsod ng Salzburg|Saizburg|Salcburg|Salcburk|Salisburgh|Salisburgium|Salisburgo|Salisburgu|Salisburgum|Saltsmpournk|Saltzburg|Salzborg|Salzbourg|Salzburgi liidumaa|Salzburgo|Salzbursko|Sałisburgo|Zal'cburg|Zalcburg|Zalcburga|Zalcburgas|Zaltsburq|chai er ci bei ge|jalcheubuleukeu|jaltsaburga|sa er ci bao|sa er si bao|salajaburga|salazabaraga|saljhabarga|sals bur k|salzaborga|salzbrg|salzbwrgh|zaltsburgi|zaltsbwrg|zarutsuburuku|zlzbwrg
+Innsbruck	47.26	11.39	07/701	Innschbruck|Insbruc|Insbruk|Insbruka|Insbrukas|Insmprouk|Inzbruk|Oenipontum|Pons Aeni|ansbrwk|anzbrk|aynsbrwk|inasabruka|insabruka|inseubeulukeu|insuburukku|xin s brukh|yin si bei lu ke|yin si bu lu ke
+Ottakring	48.22	16.30	09/900
+Simmering	48.18	16.43	09/900
+Klagenfurt am Wörthersee	46.62	14.31	02/201	Klagenfurt am Woerthersee|Celovac|Celovec|Celovec na Vrbskem jezeru|Clagenfurtum|Klagenfurt|Klagenfurt-am-Vjorterzee|Klagenfurte|ke la gen fu|klagenaphurata aima varatharasi|klagenaphurta ama oyartharsi|klaghnfwrt am fyrtirsy|klaghnfwrt am wrtrh sy|klagnfwrt am wrtirsh|klajenapharta ema vartharsi|kuragenfuruto|qlgnpwrt
+Landstraße	48.20	16.39	09/900	Landstrasse
+Penzing	48.20	16.27	09/900	Hutteldorf
+Meidling	48.17	16.33	09/900
+Brigittenau	48.24	16.38	09/900
+Fünfhaus	48.20	16.32	09/900	Fuenfhaus
+Döbling	48.25	16.33	09/900	Doebling|Sievering
+Villach	46.61	13.86	02/202	Beljak|Filachas|Filakh|Fillach|Fillaha|Fillakh|Santicum|Vilac|Villaco|bhilaca|fei la he|fil lakh
+Hernals	48.23	16.31	09/900
+Margareten	48.19	16.35	09/900
+Hietzing	48.19	16.30	09/900
+Dornbirn	47.41	9.74	08/803	Dornbirnas|Ntornmpirn|doleunbileun|dornbirni|dorunbirun|duo en bi en|dwrnbyrn
+Währing	48.23	16.34	09/900	Waehring
+Aspern	48.22	16.48	09/900	Aspern an der Donau
+Wiener Neustadt	47.80	16.23	03/304	Becko Novo Mjesto|Becsujhely|Becsujvaros|Dunajsko Novo mesto|Nemet-Ujhely|Nova civitas Vindobonensis|Videnske Nove Mesto|Viedenske Nove Mesto|Viner Noistat|Viner Nojshhat|Viner Nojshtat|Viner-Nojshtadt
+Alsergrund	48.22	16.36	09/900
+Steyr	48.04	14.42	04/402	Shhajr|Shtajr|Stagier|Steiras|Steyer|Steyr Stadt|ashtayr|shi tai er|shutaia|styyr|syutaieo
+Feldkirch	47.24	9.60	08/804	Fel'dkirkh|ferutokiruhi|fldkyrsh|fyldkrch|fyldkyrsh|pheladakiraca|pheldakarca|pheldakirca|pldqyrk
+Hötting	47.27	11.37	07/701	Hoetting
+Pradl	47.27	11.42	07/701
+Jakomini	47.05	15.45	06/601
+Neubau	48.20	16.35	09/900
+Mariahilf	48.20	16.35	09/900
+Lend	47.08	15.42	06/601
+Gries	47.06	15.42	06/601
+Bregenz	47.50	9.75	08/802	Bregenc|Bregenca|Bregencas|Bregence|Bregencja|Brehgenc|Brenkentz|Brigantium|ber ken s|beulegencheu|bregenja|bregenjha
+Baden	48.01	16.23	03/306	Baden bei Wien|Badenas|Badene pie Vines|badenbaibin|badeni|badn nzdyk bh wyn|wei ye na ba deng
+Geidorf	47.08	15.44	06/601
+Lustenau	47.43	9.66	08/803	lu si te nao|luseutenau|rusutenau
+Sankt Pölten	48.21	15.64	03/302	Sankt Poelten|Cetium|Poelten|Pölten|Saint Poelten|Saint Pölten|Sankt P'olten|Sankt Pelten|Sankt Peltenas|Sankt Polton|Sankt-Pel'ten|Sankt-Pjol'tehn
+Josefstadt	48.21	16.35	09/900
+Essling	48.21	16.52	09/900
+Mödling	48.09	16.29	03/317	Moedling|Medling|Medlingas|Mjodling|mdlyng|medlingi|mo de lin|mwdlyng
+Eggenberg	47.07	15.40	06/601
+Sankt Peter	46.63	14.34	02/201	10.Bezirk|Klagenfurt 10.Bez.:St. Peter|St. Peter-Welzenegg
+Sankt Martin	46.62	14.28	02/201	Smartin pri Celovcu- Otoce|St. Martin-Waidmannsdorf|XII St. Martin
+Andritz	47.11	15.42	06/601
+Wels	48.17	14.03	04/403	Ovilava|Vel's|fls|fyls|oyelasa|velasa|velsa|vuerusu|wls|wyls|wylz
+Hohenems	47.36	9.69	08/803	Gogenems|Khoehnems|Khoenems|ho-enemseu|hoenemsi|hoenemusu|huo en ai mu si|hwhnms
+Wilten	47.26	11.39	07/701
+Stockerau	48.38	16.22	03/312	Shhokerau|Shtokerau|Shtokkerau|Stokerau|astwkrayw|shi tuo ke lao
+Innere Stadt	48.21	16.37	09/900	Inner City
+Klosterneuburg	48.31	16.33	03/321	Klostehrnojburg|Klosterneuberg|Klosternoiburgas|Klosternojburg|Vajdlingbakh-und-Shajblinshtajn|ke luo si te xin bao|klwstrnwybwrg|kurosutanoiburuku
+Straßgang	47.03	15.40	06/601	Strassgang
+Telfs	47.31	11.07	07/703	Tel'fs|tai er fu si|tlfs|tlps
+Sankt Leonhard	47.07	15.46	06/601
+Wetzelsdorf	47.05	15.40	06/601
+Amstetten	48.12	14.87	03/305	Amshheten|Amshteten|Amshtetten|Amsteta|Aumstettn|a mu shi tai teng|amshttn|amsyuteten|amushutetten
+Schwechat	48.14	16.48	03/307	Nova Schwechat|Shvekhat|shi wei xia te|shwkhat
+Sankt Peter	47.05	15.47	06/601	Sankt Peter bei Graz
+Krems an der Donau	48.41	15.61	03/301	Krems|Krems-na-Dunae|qrms
+Perchtoldsdorf	48.12	16.27	03/317	Paedaschduaf|Perkhtol'dsdorf|Perkhtoldzdorf|Petersdorf|Pädaschduaf|pei xi tuo er ci duo fu|prshtwlsdwrf
+Schwaz	47.35	11.71	07/709	Shvac|Shvaz|savaza|sbaja|shi wa ci|shuvuatsu|shvatsi|shwats|shwaz|svaza|syuwacheu
+Liebenau	47.03	15.47	06/601
+Wörgl	47.49	12.06	07/705	Woergl|V'orgul|Vergl|Vergl'|Vernkl|Vjorgl'|vergli|vueruguru|wo ge er
+Bludenz	47.15	9.82	08/801	Bljudenc|Bludenc|baludenja|bludenja|bludentsi|bludenza|blwdnts|blwdnz|bu lu deng ci|burudentsu
+Hall in Tirol	47.28	11.52	07/703	Gall'-in-Tirol'|Hall|Hall en Tyrol|Khal in Tirol|Khal u Tirolu|Khall'-in-Tirol'|Salina in Aeni Valle|Solbad Hall|Solbad Hall in Tirol|di luo er zhou huo er|hal ayn tyrwl|hal-intilol
+Hard	47.48	9.68	08/802
+Korneuburg	48.35	16.33	03/312	Korneubourg|Kornojburg|ke er xin bao|krnwybwrg
+Gmunden	47.92	13.80	04/407	Gmunden an der Traun|Gmundn|ge meng deng|geumunden|gmundeni|gmwndn|gumunden
+Ried im Innkreis	48.21	13.49	04/412	Reid|Riad im Innkreis|Rid (Inkrajs)|Rid u Inkrajsu|Rid-im-Innkrajs|Ried|Rydas|li de yin ke rui si|ryd aym aynkrays
+Spittal an der Drau	46.80	13.50	02/206	Shpital|Shpittal'-an-der-Drau|Spital|Spital ob Dravi|Spittal|Spittal na Dravi|ashpytal an dr drayw|de lao he pan si pi ta er
+Götzis	47.33	9.63	08/804	Goetzis|G'ocis|Gecis|Getcis|Gjotcis|ge qi si|getsuisu|gwtsyz
+Tulln	48.33	16.06	03/321	Tul'n|Tulln an der Donau|tln|tourun|tulana|tulna|twln
+Gänserndorf	48.34	16.72	03/308	Gaenserndorf|Genzerndorf|Unterganserndorf
+Strasshof an der Nordbahn	48.32	16.67	03/308	Shtrasskhof-an-der-Nordban|Strasshof
+Rankweil	47.27	9.64	08/804	Rankvajl|Rankvajl'|lan ke wei er
+Waltendorf	47.07	15.47	06/601
+Traun	48.22	14.24	04/410
+Brunn am Gebirge	48.11	16.28	03/317	Brun am Gebirge|Brun-am-Gebirge|Brunn|Brunn-am-Gebirge|brwn am gbyrgh|shan lu bu lun
+Lienz	46.83	12.77	07/707	Lianz|Lienc|Lijenc|Linc|li en ci|liencheu|lientsi|lyynts|lyynz|rientsu
+Knittelfeld	47.22	14.82	06/620	Knitelfeld|Knitelfelnt|Knittel'fel'd|ke ni te er fei er de|keunitelpelteu|kunitteruferuto
+Neunkirchen	47.72	16.08	03/318
+Arzl	47.28	11.43	07/701
+Annabichl	46.65	14.32	02/201
+Gösting	47.10	15.40	06/601	Goesting
+Imst	47.25	10.74	07/702	Imscht|imusuto|yi mu si te
+Lauterach	47.48	9.73	08/802
+Kufstein	47.58	12.17	07/705	Kuffstein|Kufshhajn|Kufshtajn|Kufsstein|Kufsteinas|Kufstoa|ku fu shi tai yin|kufushutain|kupeusyutain|qwpstyyn
+Eisenstadt	47.85	16.52	01/101	Aizenstat|Ajzenshhat|Ajzenshtadt|Ajzenshtat|Ayzenstad|Ayzenstadt|Eisnstod|Eizenstatas|Eizenstate|Ferreum Castrum|Kismarton|Stadt Eisenstadt
+Sankt Veit an der Glan	46.77	14.36	02/205	Sankt Fajt an der Glan|Sankt Fajt na Glanu|Sankt Veit|Sankt-Fajt-an-der-Glan|Sankt-Vajt-an-der-Glan|Sentvid ob Glini|St. Veit an der Glan|ge lan he pan sheng fa yi te|sainkata ve'ita ana dera galana|sainkta vita ena dera glana|sankt fayt an dr jlan|sankta bhe'ita ena dera glyana
+Purkersdorf	48.21	16.18	03/319	pu er ke er si duo fu
+Sankt Johann in Tirol	47.52	12.42	07/704	Sankt Johann|Sankt-Jokhann (Tirol')|St. Johann in Tirol
+Weiz	47.22	15.62	06/617	Vajc|fayts|wei ci
+Marchtrenk	48.19	14.11	04/418	Markhtrenk|ma xi te lun ke|marshtrnk
+Laakirchen	47.98	13.82	04/407	Laakircha|Lakirkhen|la ji xing
+Wiener Neudorf	48.08	16.31	03/317	Vienos Noidorfas|Viner-Nojdorf|wei ye na xin cun
+Mariatrost	47.10	15.47	06/601
+Enns	48.21	14.48	04/410
+Leibnitz	46.78	15.54	06/610	Lajbnic|Leibnitz  Stiria|Leibnitz  Styria|Lipnica|lai bu ni ci|laipeunicheu|laybnytz|raipunittsu
+Rum	47.28	11.45	07/703
+Voitsberg	47.04	15.15	06/616	Fojtsberg|wo ci bo ge
+Gerasdorf bei Wien	48.29	16.47	03/312	Gerasdorf|Gerasdorf-Vin|Gerasdorf-baj-Vin|Gerasdorfas|wei ye na fu jin ge la si duo fu
+Guntramsdorf	48.05	16.31	03/317	gong te la mu si duo fu
+Viktring	46.59	14.27	02/201
+Deutsch-Wagram	48.30	16.57	03/308	Dojch-Vagram|Nemecky Ogru|Nemecky Ogrun|Nimski Ogrun|Vahram|de yi zhi wa ge la mu
+Sankt Valentin	48.17	14.52	03/305	St. Valentin
+Neu-Guntramsdorf	48.06	16.32	03/317
+Saalfelden am Steinernen Meer	47.43	12.85	05/506	Saafelden|Saalfelden|Salfelden|Zal'fel'den-am-Shtajnernen-Meer
+Wolfurt	47.47	9.75	08/802	Kirchdorf|Vol'furt|Volfurt|wlfwrt|wo er fu te
+Bruck an der Mur	47.41	15.26	06/621	Bruck|Bruck an da Mur|Bruk an der Mur|Bruk na Muri|Bruk-an-der-Mur|Brukk-an-der-Mur|beulukeuandeeomuleu|brwk an dr mwr|mu er he pan bu lu ke
+Maria Enzersdorf	48.10	16.28	03/317	Marija-Ehncersdorf|ma li ya en ce si duo fu
+Attnang-Puchheim	48.01	13.72	04/417	Atnang-Pukhkhajm|Attnang-Buachham|a te nan-pu he hai mu
+Neusiedl am See	47.95	16.84	01/107	Neisiedl am See|Neusiedl|Nezsider|Niuzalj|Nojzidl am Zee|Nojzidl na Jezeru|Nojzidl'-am-Ze|Nojzidl'-am-Zee|Nojzidul am Zee|bin hu xin xi de er|n'yusidala ema si|ni'usidala ama si
+Berndorf	47.95	16.11	03/306
+Puntigam	47.03	15.43	06/601
+Höchst	47.46	9.64	08/802	Hoechst
+Villach-Innere Stadt	46.61	13.85	02/202
+Haid	48.20	14.25	04/410	Haid bei Ansfelden
+Deutschlandsberg	46.82	15.21	06/603	Deutschlandberg|Dojchlandsberg|Lonc|de yi zhi lan ci bei ge|doichillancheubeleukeu|doichurantsuberuku
+Villacher Vorstadt	46.62	14.29	02/201	8.Bezirk|Klagenfurt 08.Bez.:Villacher Vorstadt
+Finkenstein am Faaker See	46.56	13.87	02/207	Bekstanj|Finkenshhajn am Faaker Zee|Finkenshtajn-am-Faker-Ze|Finkenshtajn-am-Faker-Zee|fa ke er hu pan fen ken shi tai yin
+Leoben	47.38	15.09	06/611	Leobenas|Leobene|Leompen|Liupina|lai ao ben|le-oben|leobeni|lywbn|reoben
+Zirl	47.27	11.24	07/703	Cirl
+Kitzbühel	47.45	12.39	07/704	Kitzbuehel|Kicbil|Kicbiuhelis|Kicbjuehl'|Kicbjuel|Kicbjuel'|Kitzbichl|ji ci bi e er|kicheubwil|kittsubyuru|ktsbwyl|qyzbyl
+Bad Vöslau	47.97	16.21	03/306	Bad Voeslau|Bad Fezlau|Bad-Fjoslau|Bad-Vjoslau|Voslau|ba te fu si lao|bad fwslayw|bad-peslau
+Seiersberg	47.00	15.40	06/606	Zajersberg|sai er si bei ge
+Wattens	47.29	11.59	07/703	Vatens|Vattens|wa teng si
+Langenzersdorf	48.30	16.36	03/312	Langencersdorf|lang gen ce si duo fu
+Vorchdorf	48.00	13.92	04/407	Forkhdorf|fu er xi duo fu
+Judenburg	47.17	14.67	06/620	you deng bao|yudenbuleukeu|yudenburuku|ywdnbwrg|ywdnbwrgh
+Bischofshofen	47.42	13.22	05/504	Behofn|Bischofhofen|Bischofshogen|Bishofsgofen|Bishofskhofen|bi shao fu si huo fen|bishofusuhofen|bisyopeusyopen
+Oberwart	47.29	16.21	01/109	Felsoor|Gornja Borta|Obervart|Owawart|Zgornja Borta|awbrwart|awbyrfart|obara'oyarta|oberavarata|oberavarta|oberuwaruto|shang wa te
+Landeck	47.14	10.57	07/706
+Mattighofen	48.11	13.15	04/404	Mattigkhofen|Mattigkofen|ma di xi huo fen
+Bruck an der Leitha	48.02	16.78	03/307	Bruck|Bruck-Leitha|Bruk na Lajti|Bruk-an-der-Lajta|Brukk-an-der-Lajta|lai ta he pan bu lu ke
+Freistadt	48.51	14.50	04/406	Frajshhat|Frajshtadt|frayshtat|fu lai shi ta te
+Jenbach	47.39	11.77	07/709	Enbakh|Jenbakh|yan ba he
+Vösendorf	48.12	16.34	03/317	Voesendorf|Fezendorf|Fjozendorf|fu sen duo fu
+Hollabrunn	48.55	16.08	03/310	Kholabrun|Khollabrun|Khollabrunn|Oberhollabrunn|Vizel'sfel'd|holabruni|huo la bu lun|hwlabrwn
+Trofaiach	47.43	15.01	06/611	Trofajakh|te luo fa yi ya he
+Zell am See	47.32	12.80	05/506	Cel am Ze|Cel am Zee|Cell'-am-Ze|Cell'-am-Zee|Zaei am See|Zell in the Pinzgau|Zäi am See|bin hu cai er|chel-amje|tsyl am zyh
+Sankt Ruprecht	46.60	14.32	02/201	11.Bezirk|Blace|Klagenfurt 11.Bez.:St. Ruprecht
+Reutte	47.48	10.72	07/708	Reutte in Tirol|Rojte|Rojtte|luo yi te
+Kottingbrunn	47.95	16.23	03/306	ke ting bu lun|kwtnjbrn
+Absam	47.30	11.51	07/703	Abzam
+Ternitz	47.72	16.04	03/318	Ternic|tai er ni ci|trntyts|trnyz
+Völs	47.25	11.33	07/703	Voels
+Eugendorf	47.87	13.13	05/503	Eingdorf|Ojgendorf|ao yi gen duo fu
+Groß-Enzersdorf	48.20	16.55	03/308	Gross-Enzersdorf|Genzersdorf|Gros-Encersdorf|Grosehncersdorf|da en ce si duo fu
+Hallein	47.68	13.10	05/502	Gallajn|Khalajn|Khallajn|Salinae|ha lai yin|halaini|halayn|hallain|harain
+Altach	47.35	9.65	08/804	Al'takh|Altachas|Altakh|a er te a he|altaheu|arutahha
+Sankt Martin	48.23	14.27	04/410	Sankt Martin bei Traun|Sankt Martin-Traun
+Spratzern	48.17	15.62	03/302
+Hainburg an der Donau	48.15	16.95	03/307	Gajnburg-na-Dunai|Hainburg|Hainburgo ce Danubo|Khajnburg|Khajnburg-an-der-Donau|duo nao he pan hai en bao
+Kremsmünster	48.05	14.13	04/409	Kremsmuenster|Cremifanum|Kremsmjunster|ke lei mu si ming si te
+Mistelbach	48.57	16.58	03/316	Mistel'-Bakh|Mistelbach an der Zaya
+Neuhofen an der Krems	48.14	14.23	04/410	Neuhofen|Nojkhofen-an-der-Krems|Nojkhofen-na-Kremse|ke lei mu he pan nuo yi huo fen
+Perg	48.25	14.63	04/411	byrgh|parga|pei er ge|peraga|perga|peruku|prg
+Gleisdorf	47.11	15.71	06/617	Glajsdorf|ge lai si duo fu
+Gratkorn	47.13	15.35	06/606	ge la te ke en
+Mattersburg	47.73	16.40	01/106	Matersburg|Matersburgas|Mattasburg|Mattersdorf|Nagymarton|Walbersdorf|ma te si bao|maitarasabaraga|maitarsabarga|mateleuseubuleukeu|matrsbwrg|matterusuburuku
+Lochau	47.53	9.75	08/802	Lochau am Bodensee|Lokhau|luo hao
+Gallneukirchen	48.35	14.42	04/416	Gal'nojkirkhen|Goineikircha|jia er nuo yi ji xing
+Hörbranz	47.55	9.75	08/802	Hoerbranz|Gerbranc|Kh'orbranc|Khjorbranc|Khjornbranc|Kirchdorf|he er bu lan ci
+Frastanz	47.22	9.63	08/804	Frashtanc|Frastanc|fu la si tan ci
+Fürstenfeld	47.05	16.08	06/622	Fuerstenfeld|Firshtenfeld|Fjurstenfel'd|Foeloestoem|Fölöstöm|fei er si teng fei er de
+Wilhelmsburg	48.11	15.61	03/319
+Traiskirchen	48.01	16.29	03/306
+Pressbaum	48.18	16.08	03/319	Presbaum|pu lei si bao mu
+Auen	46.60	13.84	02/202	Villach-Auen
+Liezen	47.57	14.23	06/612	Licen|Lizen|li cen
+Wimpassing	48.17	13.98	04/403
+Kalsdorf bei Graz	46.97	15.48	06/606	Kal'sdorf|Kal'sdorf-baj-Grac|Kalsdorf|ge la ci fu jin ka er si duo fu
+Lichtenegg	48.15	14.00	04/403
+Kirchbichl	47.52	12.10	07/705	Kirchbichi|Kirkhbikhl'|Kirkhbikhul|ji xi bi xi er
+Oberndorf bei Salzburg	47.94	12.95	05/503	Oberndorf|Oberndorf baj Zalcburg|Oberndorf-Zal'cburg|Oberndorf-baj-Zal'cburg|Owandorf ba Soizburg|ou ben duo fu
+Kirchenviertel	47.13	15.35	06/606
+Haag	48.11	14.57	03/305
+Breitenfurt bei Wien	48.13	16.15	03/317	Brajtenfurt-Vin|Brajtenfurt-baj-Vin|Breitenfurt|Breitenfurth|wei ye na fu jin bu lai teng fu te
+Bad Hall	48.04	14.21	04/415	Bad-Khall'|Bod Hoi|ba te ha er
+Himberg	48.08	16.43	03/307
+Micheldorf in Oberösterreich	47.88	14.13	04/409	Micheldorf in Oberoesterreich|Micheldorf|Mikhel'dorf|Mikhel'dorf (Verkhnjaja Avstrija)|shang ao de li zhou mi xie er duo fu
+Ries	47.08	15.48	06/601
+Hafendorf	47.46	15.32	06/621
+Hart	48.27	14.26	04/410
+Gfangen	47.38	16.10	01/109
+Laahen	48.17	14.01	04/403
+Fischamend	48.12	16.61	03/307	Fishamend
+Mühlau	47.28	11.40	07/701	Muehlau
+Amras	47.26	11.43	07/701	Ambras
+Hopfgarten im Brixental	47.45	12.16	07/704	Gopfgarten-im-Briksental'|Hopfgarten|Hopfgarten in Nordtirol|Hopfgarten-Markt|Khopfgarten-im-Briksental'|bu li ke sen gu de huo pu fu jia er teng
+Neuzeug	48.05	14.33	04/415
+Ebreichsdorf	47.96	16.41	03/306	Ebrajkhsdorf|Ehbrajkhsdorf|ai bu lai xi si duo fu
+Leopoldsdorf	48.12	16.39	03/307	Leopoldsdorf bei Wien
+Hart bei Graz	47.04	15.52	06/606
+Deuchendorf	47.47	15.32	06/621
+Pinkafeld	47.37	16.12	01/109	Pinkafel'd|Pinkafelj|Pinkafo|Pinkafoed|Pinkaföd|ping ka fei er te
+Kindberg	47.51	15.45	06/621	jin de bei ge
+Sollenau	47.90	16.25	03/323	Zollenau|suo lei nao
+Horn	48.66	15.66	03/311
+Völkendorf	46.61	13.83	02/202	Voelkendorf|Villach-Voelkendorf|Villach-Völkendorf
+Mürzzuschlag	47.61	15.67	06/621	Muerzzuschlag|Mircushlag|Mjurccushlag|Murssuschalg|mi er ci chu shi la ge
+Leobersdorf	47.93	16.22	03/306	lai ao bo er si duo fu
+Haag	48.27	14.27	04/410
+Oberwaltersdorf	47.98	16.32	03/306
+Parndorf	48.00	16.86	01/107	Pandorfalu|Pandrof|pa en duo fu|parundorufu
+Wölfnitz	46.67	14.26	02/201	Woelfnitz
+Axams	47.23	11.28	07/703	Aksams|a ke sa mu si|aksamz
+Kirchberg in Tirol	47.45	12.32	07/704	Kirchberg|Kirkhberg (Tirol')
+Schärding	48.45	13.44	04/414	Schaerding|Scharing|Sherding|Shkhering|se'aradiga|seradinga|seyardim|shardyng|shardynj|shearudingu|shyrdng|xie er ding
+Lind	46.62	13.85	02/202	Villach-Lind
+Landskron	46.63	13.88	02/202
+Gablitz	48.23	16.15	03/319	Gablic|jia bu li ci
+Henndorf am Wallersee	47.90	13.18	05/503	Genndorf-am-Vallerze|Heedorf am Wallersee|Henndorf|Khenndorf-am-Vallerze|Khenndorf-am-Vallerzee
+Judendorf	47.40	15.10	06/611
+Pottendorf	47.90	16.38	03/306	bo teng duo fu
+Eggendorf	47.86	16.32	03/323
+Bürmoos	47.98	12.92	05/503	Buermoos|Bjurmos|bi er mo si
+Gloggnitz	47.67	15.94	03/318	Glognic|Vajsenbakh|ge luo ge ni ci|glognitsi
+Oberhaid	48.18	14.01	04/403
+Kirchdorf an der Krems	47.91	14.12	04/409	Kirchdorf|Kirchdorf ad Cremisam|Kirchdorf an da Grems|Kirkhdof-an-der-Krems|Kirkhdorf na Kremsu|Kirkhdorf-an-der-Krems|Kirkhdorf-na-Kremse|ke lei mu si he pan ji xi duo fu
+Neudörfl	47.80	16.30	01/106	Neudoerfl|Lajtaszentmiklos|Nojderfl'|Nojdjorfl'|xin de er fu
+Neustift im Stubaital	47.12	11.32	07/703	Neustift|Nojshtift|Nojshtift-im-Shtubajtal'|shi tu bai gu de xin shi di fu te
+Nüziders	47.17	9.80	08/801	Nueziders|Njuciders|nu qi de si
+Koblach	47.33	9.60	08/804
+WÖS	48.17	14.04	04/403	WOES
+Feldbach	46.95	15.89	06/623
+Wieselburg	48.13	15.13	03/320
+Längenfeld	47.07	10.97	07/702	Laengenfeld
+Sankt Johann im Pongau	47.35	13.20	05/504
+Bruck an der Großglocknerstraße	47.28	12.82	05/506	Bruck an der Grossglocknerstrasse
+Schwanenstadt	48.06	13.78	04/417
+Bernardin	48.16	14.01	04/403
+Vasoldsberg	47.02	15.56	06/606
+Neumarkt am Wallersee	47.95	13.23	05/503
+Pottschach	47.70	16.01	03/318
+Grieskirchen	48.23	13.83	04/408
+Viehofen	48.23	15.64	03/302
+Laa an der Thaya	48.72	16.38	03/316
+Langenlois	48.47	15.67	03/313
+Oberwagram	48.20	15.65	03/302
+Altenmarkt im Pongau	47.38	13.42	05/504
+Fischamend-Markt	48.12	16.60	03/307
+Leonding	48.28	14.25	04/410
+Völkermarkt	46.66	14.63	02/208	Voelkermarkt
+Kössen	47.67	12.41	07/704	Koessen
+Ferlach	46.53	14.30	02/204
+Nenzing	47.18	9.71	08/801
+Altmünster	47.90	13.76	04/407	Altmuenster
+Fieberbrunn	47.48	12.54	07/704
+Thalheim bei Wels	48.15	14.03	04/418
+Felixdorf	47.88	16.24	03/323
+Wolkersdorf im Weinviertel	48.38	16.52	03/316
+Völkermarkter Vorstadt	46.62	14.32	02/201	Voelkermarkter Vorstadt
+Möllersdorf	48.03	16.31	03/306	Moellersdorf
+Eferding	48.31	14.02	04/405
+Bärnbach	47.07	15.13	06/616	Baernbach
+Ybbs an der Donau	48.17	15.08	03/315
+Gmünd	48.77	14.98	03/309	Gmuend
+Bad Schallerbach	48.23	13.92	04/408
+Altheim	48.25	13.23	04/404
+Seekirchen am Wallersee	47.90	13.13	05/503
+Mils bei Solbad Hall	47.28	11.53	07/703
+Thaur	47.29	11.48	07/703
+Zeltweg	47.18	14.75	06/620
+Strasswalchen	47.98	13.26	05/503
+Sierning	48.04	14.31	04/415
+Kundl	47.47	11.98	07/705
+Mäder	47.35	9.62	08/804	Maeder
+Melk	48.23	15.33	03/315
+Walding	48.35	14.16	04/416
+Theresienfeld	47.85	16.23	03/323
+Hartberg	47.28	15.97	06/622
+Bisamberg	48.33	16.36	03/312
+Vöcklabruck	48.00	13.66	04/417	Voecklabruck
+Spielberg bei Knittelfeld	47.22	14.78	06/620
+Gunskirchen	48.13	13.95	04/418
+Puch bei Hallein	47.72	13.09	05/502
+Scheibbs	48.00	15.17	03/320
+Braunau am Inn	48.26	13.04	04/404
+Asten	48.22	14.42	04/410
+Inzing	47.27	11.20	07/703
+Obertrum am See	47.94	13.08	05/503
+Götzens	47.24	11.31	07/703	Goetzens
+Sankt Georgen an der Gusen	48.27	14.45	04/411
+Oberalm	47.70	13.10	05/502
+Bramberg am Wildkogel	47.27	12.34	05/506
+Köflach	47.07	15.08	06/616	Koeflach
+Bleiburg/Pliberk	46.59	14.80	02/208
+Fußach	47.48	9.66	08/802	Fussach
+Waidhofen an der Thaya	48.82	15.28	03/322
+Gumpoldskirchen	48.05	16.28	03/317
+Schwertberg	48.27	14.58	04/411
+Sankt Veit im Pongau	47.33	13.15	05/504
+Ebensee	47.81	13.78	04/407
+Stadl-Traun	48.08	13.86	04/418
+Neulengbach	48.20	15.90	03/319
+Schruns	47.08	9.92	08/801
+Volders	47.28	11.57	07/703
+Mondsee	47.86	13.35	04/417
+Lieboch	46.97	15.34	06/606
+Seebach	46.62	13.87	02/202
+Gols	47.90	16.91	01/107
+Schwarzach	47.45	9.76	08/802
+Zwettl Stadt	48.61	15.17	03/325
+Kittsee	48.09	17.06	01/107
+Wals	47.78	12.97	05/503
+Bad Gastein	47.12	13.13	05/504
+Taxach	47.73	13.07	05/502
+Grossarl	47.23	13.20	05/504
+Göss	47.36	15.10	06/611	Goess
+Mayrhofen	47.17	11.87	07/709
+Innere Stadt	47.07	15.44	06/601
+Gainfarn	47.96	16.19	03/306
+Sankt Stefan im Rosental	46.90	15.71	06/623
+Söll	47.50	12.19	07/705	Soell
+Lambach	48.09	13.87	04/418
+Westendorf	47.43	12.21	07/704
+Ludesch	47.20	9.78	08/801
+Langholzfeld	48.24	14.25	04/410
+Trumau	47.99	16.34	03/306
+Gratwein	47.12	15.32	06/606
+Haidershofen	48.08	14.46	03/305
+Leitring	46.78	15.56	06/610
+Althofen	46.87	14.47	02/205
+St. Veiter Vorstadt	46.63	14.31	02/201
+Ober-Grafendorf	48.15	15.55	03/319
+Hof bei Salzburg	47.82	13.21	05/503
+Tribuswinkel	48.01	16.27	03/306
+Grödig	47.74	13.04	05/503	Groedig
+Seefeld in Tirol	47.33	11.19	07/703
+Waidhofen an der Ybbs	47.96	14.77	03/303
+Gramatneusiedl	48.03	16.49	03/307
+Neualm	47.69	13.09	05/502
+Neufeld an der Leitha	47.87	16.38	01/103
+Pichling bei Köflach	47.05	15.07	06/616	Pichling bei Koeflach
+Münster	47.42	11.83	07/705	Muenster
+Ebergassing	48.05	16.52	03/307
+Pöchlarn	48.21	15.21	03/315	Poechlarn
+Schärding Vorstadt	48.45	13.44	04/414	Schaerding Vorstadt
+Tamsweg	47.13	13.81	05/505
+Mannersdorf am Leithagebirge	47.97	16.60	03/307
+Mattsee	47.97	13.10	05/503
+Schwarzach im Pongau	47.32	13.15	05/504
+Voldöpp	47.44	11.88	07/705	Voldoepp
+Wördern	48.33	16.21	03/321	Woerdern
+Unterwaltersdorf	47.96	16.43	03/306
+Untere Fellach	46.63	13.83	02/202
+Vomp	47.33	11.68	07/709
+Burgfried	47.68	13.11	05/502
+Ternberg	47.95	14.36	04/415
+Viktringer Vorstadt	46.62	14.31	02/201
+Hausmannstätten	46.99	15.51	06/606	Hausmannstaetten
+Traisen	48.04	15.61	03/314
+Pfaffstätten	48.02	16.26	03/306	Pfaffstaetten
+Bürs	47.15	9.80	08/801	Buers
+Zams	47.16	10.59	07/706
+Krumpendorf	46.63	14.22	02/204
+Schladming	47.39	13.69	06/612
+Seitenstetten Markt	48.03	14.65	03/305
+Sankt Florian	48.21	14.38	04/410
+Alberschwende	47.45	9.83	08/802
+Sankt Georgen im Attergau	47.94	13.48	04/417
+Göfis	47.23	9.63	08/804	Goefis
+Ennsdorf	48.21	14.50	03/305
+Mauerbach	48.25	16.17	03/319
+Hornstein	47.88	16.44	01/103
+Ottensheim	48.33	14.17	04/416
+Kaltenleutgeben	48.12	16.20	03/317
+Hinterbrühl	48.09	16.25	03/317	Hinterbruehl
+Pregarten	48.35	14.53	04/406
+Donawitz	47.38	15.06	06/611
+Attnang	48.02	13.72	04/417
+Eisenerz	47.54	14.89	06/611
+Weidling	48.29	16.31	03/321
+Ebbs	47.63	12.22	07/705
+Gröbming	47.44	13.90	06/612	Groebming
+Münchendorf	48.03	16.38	03/317	Muenchendorf
+Herzogenburg	48.28	15.69	03/319
+Siezenheim	47.82	12.99	05/503
+Fulpmes	47.15	11.35	07/703
+St. Agathen und Perau	46.61	13.86	02/202
+Frohnleiten	47.27	15.32	06/606
+Oberperfuss	47.24	11.25	07/703
+Timelkam	48.00	13.61	04/417
+Kematen in Tirol	47.25	11.27	07/703
+Krieglach	47.55	15.56	06/621
+Sankt Dionysen	48.22	14.25	04/410
+Elixhausen	47.87	13.07	05/503
+Langenwang	47.57	15.62	06/621
+Loosdorf	48.20	15.40	03/315
+Biedermannsdorf	48.08	16.35	03/317
+Schrems	48.79	15.07	03/309
+Mitterndorf an der Fischa	48.00	16.47	03/306
+Kaprun	47.27	12.76	05/506
+Strobl	47.72	13.48	05/503
+Kierling	48.31	16.28	03/321
+Laab	48.26	13.05	04/404
+Bergheim	47.85	13.03	05/503
+Fernitz	46.97	15.50	06/606
+Purbach am Neusiedler See	47.91	16.70	01/103
+Fliess	47.12	10.62	07/706
+Weyer	47.86	14.66	04/415
+Seeboden	46.82	13.51	02/206
+Rannersdorf	48.13	16.46	03/307
+Klaus	47.36	9.88	08/802
+Leobendorf	48.38	16.32	03/312
+Klaus	47.31	9.65	08/804
+Kleinhöflein im Burgenland	47.84	16.50	01/101	Kleinhoeflein im Burgenland
+Laxenburg	48.07	16.36	03/317
+Kapellerfeld	48.32	16.50	03/312
+Steyregg	48.29	14.37	04/416
+Doppl	48.25	14.25	04/410
+Wienersdorf	48.01	16.29	03/306
+Eggenburg	48.64	15.82	03/311
+Oedt	48.21	14.21	04/410
+Bad Häring	47.51	12.12	07/705	Bad Haering
+Haselbach	48.25	13.06	04/404
+Pöttsching	47.80	16.37	01/106	Poettsching
+Rechnitz	47.30	16.44	01/109
+Brandln	48.15	14.00	04/403
+Gralla	46.81	15.56	06/610
+Katzelsdorf	47.78	16.27	03/323
+Oberndorf an der Melk	48.06	15.22	03/320
+Werndorf	46.92	15.49	06/606
+Steinbrunn	47.83	16.42	01/103
+Lichtenwörth	47.83	16.30	03/323	Lichtenwoerth
+Siegendorf im Burgenland	47.78	16.54	01/103
+Priel	46.83	14.83	02/209
+Traismauer	48.35	15.73	03/319
+Frauenkirchen	47.84	16.93	01/107
+Ellmau	47.51	12.30	07/705
+Feldkirchen in Kärnten	46.72	14.10	02/210	Feldkirchen in Kaernten
+Zistersdorf	48.54	16.76	03/308
+Lenzing	47.97	13.61	04/417
+Puchheim	48.00	13.72	04/417
+Kirchdorf in Tirol	47.56	12.45	07/704
+Mautern	48.39	15.58	03/313
+Böheimkirchen	48.20	15.76	03/319	Boeheimkirchen
+Niederndorf	47.65	12.22	07/705
+Lassnitzhöhe	47.07	15.58	06/606	Lassnitzhoehe
+Maurach	47.42	11.75	07/709
+Andorf	48.37	13.57	04/414
+Bad Hofgastein	47.17	13.10	05/504
+Ramsau am Dachstein	47.42	13.66	06/612
+Gössendorf	47.00	15.49	06/606	Goessendorf
+Vandans	47.10	9.87	08/801
+Wagnitz	46.98	15.47	06/606
+Steinach am Brenner	47.08	11.47	07/703
+Kapfenberg	47.44	15.29	06/621
+Leitendorf	47.37	15.08	06/611
+Reding	46.82	14.85	02/209
+Wöllersdorf	47.87	16.17	03/323	Woellersdorf
+Tarrenz	47.27	10.77	07/702
+Waldhausen im Strudengau	48.27	14.95	04/411
+Euratsfeld	48.08	14.93	03/305
+Raaba	47.03	15.50	06/606
+Sankt Georgen am Leithagebirge	47.85	16.55	01/101
+Bruckneudorf	48.02	16.78	01/107
+Aldrans	47.25	11.45	07/703
+Forchtenstein	47.71	16.35	01/106
+Pasching	48.26	14.20	04/410
+Deutschkreutz	47.60	16.63	01/108
+Seewalchen	47.95	13.58	04/417
+Sankt Wolfgang im Salzkammergut	47.74	13.45	04/407
+Satteins	47.22	9.67	08/804
+Pörtschach am Wörthersee	46.64	14.15	02/204	Poertschach am Woerthersee
+Wiesen	47.74	16.34	01/106
+Fohnsdorf	47.21	14.68	06/620
+Fügen	47.35	11.85	07/709	Fuegen
+Stegersbach	47.17	16.17	01/104
+Igls	47.23	11.41	07/701
+Bad Erlach	47.73	16.21	03/323
+Hohenau an der March	48.60	16.90	03/308
+Grosspetersdorf	47.24	16.32	01/109
+Weigelsdorf	47.95	16.40	03/306
+Strassengel	47.12	15.33	06/606
+Grossgmain	47.72	12.91	05/503
+Sulz	47.29	9.65	08/804
+Brixen im Thale	47.45	12.25	07/704
+Dürnau	48.00	13.64	04/417	Duernau
+Poysdorf	48.67	16.63	03/316
+Sankt Margarethen im Burgenland	47.80	16.61	01/103
+Puchberg am Schneeberg	47.79	15.91	03/318
+Reiterndorf	47.70	13.63	04/407
+Purgstall	48.06	15.13	03/320
+Rohrbach bei Mattersburg	47.71	16.43	01/106
+Mauerkirchen	48.19	13.13	04/404
+Puchenau	48.31	14.24	04/416
+Spillern	48.38	16.25	03/312
+Pottenbrunn	48.23	15.70	03/302
+Andelsbuch	47.41	9.89	08/802
+Kritzendorf	48.33	16.30	03/321
+Egg	47.43	9.90	08/802
+Schwoich	47.55	12.14	07/705
+Ehrwald	47.40	10.92	07/708
+Kematen an der Ybbs	48.03	14.76	03/305
+Zell	47.58	12.15	07/705
+Bludesch	47.20	9.73	08/801
+Leopoldsdorf im Marchfelde	48.22	16.69	03/308
+Pfunds	46.97	10.55	07/706
+Neukirchen	47.88	13.71	04/407
+Unterpremstätten	46.96	15.40	06/606	Unterpremstaetten
+Lassee	48.22	16.82	03/308
+Pottenstein	47.96	16.09	03/306
+Wildon	46.89	15.52	06/610
+Thalgau	47.84	13.25	05/503
+Debant	46.83	12.82	07/707
+Güssing	47.06	16.32	01/104	Guessing
+Elsbethen	47.76	13.08	05/503
+Sankt Lorenzen im Mürztal	47.48	15.37	06/621	Sankt Lorenzen im Muerztal
+Silz	47.27	10.93	07/702
+Wolfern	48.08	14.37	04/415
+Radstadt	47.38	13.45	05/504
+Thal	47.08	15.36	06/606
+Weerberg	47.30	11.67	07/709
+Berndorf	47.42	15.27	06/621
+Hirtenberg	47.93	16.18	03/306
+Rietz	47.29	11.03	07/702
+Ebenfurth	47.88	16.37	03/323
+Leutasch	47.37	11.14	07/703
+Weiden am See	47.93	16.87	01/107
+Absdorf	48.40	15.98	03/321
+Radfeld	47.45	11.91	07/705
+Schlins	47.20	9.70	08/804
+Buch in Tirol	47.37	11.75	07/709
+Haiming	47.25	10.88	07/702
+Meiningen	47.30	9.58	08/804
+Matrei in Osttirol	47.00	12.53	07/707
+Pirka	47.00	15.39	06/606
+Viehhausen	47.78	12.98	05/503
+Königstetten	48.30	16.14	03/321	Koenigstetten
+Alpbach	47.40	11.94	07/705
+Weistrach	48.05	14.58	03/305
+Blindenmarkt	48.13	14.99	03/315
+Pernitz	47.90	15.96	03/323
+Molln	47.89	14.26	04/409
+Wagna	46.77	15.56	06/610
+Gießhübl	48.10	16.23	03/317	Giesshuebl
+Schwadorf	48.07	16.58	03/307
+Hörtendorf	46.63	14.40	02/201	Hoertendorf
+Hörsching	48.23	14.18	04/410	Hoersching
+Kaindorf an der Sulm	46.79	15.54	06/610
+Rohrbach in Oberösterreich	48.57	13.99	04/413	Rohrbach in Oberoesterreich
+Haus im Ennstal	47.41	13.77	06/612
+Velden am Wörther See	46.61	14.04	02/207	Velden am Woerther See
+Endach	47.57	12.16	07/705
+Eben im Pongau	47.40	13.40	05/504
+Oetz	47.20	10.90	07/702
+Sankt Martin	47.45	15.28	06/621
+Sankt Martin	46.62	13.83	02/202
+Bartholomäberg	47.09	9.91	08/801	Bartholomaeberg
+Oberhausen	48.18	16.59	03/308
+Dietersdorf	47.21	14.66	06/620
+Deutschfeistritz	47.20	15.34	06/606
+Trieben	47.49	14.49	06/612
+Frankenmarkt	47.98	13.42	04/417
+Mauer bei Amstetten	48.10	14.80	03/305
+Retz	48.76	15.95	03/310
+Bad Sauerbrunn	47.77	16.33	01/106
+Heidenreichstein	48.87	15.12	03/309
+Jennersdorf	46.94	16.14	01/105
+Freindorf	48.23	14.30	04/410
+Marchegg	48.26	16.91	03/308
+Markt Piesting	47.87	16.13	03/323
+Oberndorf in Tirol	47.50	12.38	07/704
+Nussbach	47.97	14.16	04/409
+Windischgarsten	47.72	14.33	04/409
+Gföhl	48.52	15.48	03/313	Gfoehl
+Haag am Hausruck	48.18	13.64	04/408
+Biberbach	48.03	14.71	03/305
+Nassereith	47.32	10.83	07/702
+Ranshofen	48.23	13.02	04/404
+Schattendorf	47.71	16.51	01/106
+Reith im Alpbachtal	47.42	11.88	07/705
+Glanegg	47.75	13.00	05/503
+Zurndorf	47.98	17.00	01/107
+Thüringen	47.20	9.77	08/801	Thueringen
+Krumbach Markt	47.52	16.19	03/323
+Unterwagram	48.21	15.65	03/302
+Niklasdorf	47.39	15.15	06/611
+Illmitz	47.76	16.80	01/107
+Bad Fischau	47.83	16.17	03/323
+Warmbad-Judendorf	46.60	13.82	02/202
+Sistrans	47.23	11.45	07/703
+Röthis	47.29	9.65	08/804	Roethis
+Sommerein	47.98	16.65	03/307
+Ernsthofen	48.13	14.48	03/305
+Sölden	46.97	11.00	07/702	Soelden
+Weiler	47.30	9.65	08/804
+Ansfelden	48.21	14.29	04/410
+Maria Lanzendorf	48.10	16.42	03/307
+Peggau	47.20	15.35	06/606
+Achenkirch	47.53	11.71	07/709
+Andau	47.77	17.03	01/107
+Orth an der Donau	48.15	16.70	03/308
+Schafwiesen	48.17	14.07	04/403
+Steinabrückl	47.87	16.20	03/323	Steinabrueckl
+Wolfsbach	48.08	14.67	03/305
+Weissach	47.57	12.16	07/705
+Reinbach	47.35	13.19	05/504
+Tschagguns	47.07	9.90	08/801
+Adlwang	47.99	14.22	04/415
+Vöcklamarkt	48.00	13.48	04/417	Voecklamarkt
+Allhartsberg	48.03	14.79	03/305
+Pitten	47.72	16.18	03/318
+Garsten	48.02	14.41	04/415
+Ostermiething	48.05	12.83	04/404
+Breitenbach am Inn	47.48	11.97	07/705
+Wallsee	48.17	14.72	03/305
+Natters	47.23	11.37	07/703
+Sankt Michael im Lungau	47.10	13.63	05/505
+Mank	48.11	15.34	03/315
+Mönchhof	47.88	16.94	01/107	Moenchhof
+Enzersdorf an der Fischa	48.09	16.61	03/307
+Wenns	47.17	10.73	07/702
+Oberau	47.44	12.05	07/705
+Fritzens	47.31	11.59	07/703
+Mörbisch am See	47.75	16.67	01/103	Moerbisch am See
+Eggersdorf bei Graz	47.12	15.60	06/606
+Mannswörth	48.15	16.51	03/307	Mannswoerth
+Golling an der Salzach	47.60	13.17	05/502
+Sieghartskirchen	48.26	16.01	03/321
+Piesendorf	47.29	12.72	05/506
+Trausdorf an der Wulka	47.81	16.56	01/103
+Oberpullendorf	47.50	16.50	01/108
+Podersdorf am See	47.85	16.84	01/107
+Rohrendorf bei Krems	48.42	15.66	03/313
+Frankenburg	48.07	13.49	04/417
+Wispl	48.16	14.00	04/403
+Bad Goisern	47.64	13.62	04/407
+Grein	48.23	14.86	04/411
+Stans	47.37	11.72	07/709
+Bezau	47.38	9.90	08/802
+Braunau Neustadt	48.25	13.04	04/404
+Bad Vigaun	47.67	13.13	05/502
+Waidring	47.58	12.57	07/704
+Admont	47.58	14.46	06/612
+Grosshöflein	47.84	16.48	01/103	Grosshoeflein
+Brixlegg	47.43	11.88	07/705
+Lechaschau	47.49	10.71	07/708
+Arnoldstein	46.55	13.71	02/207
+Leonstein	47.90	14.23	04/409
+Kuchl	47.63	13.14	05/502
+Auersthal	48.37	16.64	03/308
+Diemlach	47.43	15.28	06/621
+Riezlern	47.36	10.19	08/802
+Grünau im Almtal	47.85	13.96	04/407	Gruenau im Almtal
+Marz	47.72	16.42	01/106
+Seeham	47.97	13.08	05/503
+Strassham	48.28	14.15	04/405
+Matzen	48.40	16.70	03/308
+Murau	47.11	14.17	06/614
+Oberndorf in der Ebene	48.27	15.69	03/319
+Schönkirchen-Reyersdorf	48.35	16.69	03/308	Schoenkirchen-Reyersdorf
+Hagenbrunn	48.33	16.40	03/312
+Umhausen	47.14	10.93	07/702
+Anif	47.75	13.07	05/503
+Sankt Leonhard	46.63	13.86	02/202
+Stein an der Donau	48.40	15.58	03/301
+Pöllau	47.30	15.83	06/622	Poellau
+Mieders	47.17	11.38	07/703
+Wallern an der Trattnach	48.23	13.95	04/408
+Hainfeld	48.03	15.77	03/314
+Au an der Traun	48.18	14.11	04/418
+Kappl	47.07	10.38	07/706
+Unterlangkampfen	47.55	12.10	07/705
+Mittersill	47.28	12.48	05/506
+Rottenmann	47.53	14.36	06/612
+Tillmitsch	46.81	15.52	06/610
+Lanzendorf	48.11	16.45	03/307
+Penz	48.03	14.48	03/305
+Gallspach	48.21	13.81	04/408
+Mühldorf bei Feldbach	46.94	15.91	06/623	Muehldorf bei Feldbach
+Lerchenfeld	48.41	15.63	03/301
+Oberhofen im Inntal	47.30	11.09	07/703
+Hausmening	48.07	14.81	03/305
+Roppen	47.22	10.82	07/702
+Bad Deutsch-Altenburg	48.13	16.91	03/307
+Abtissendorf	47.00	15.46	06/606
+Wartberg	47.53	15.48	06/621
+Sankt Peter in der Au Markt	48.04	14.62	03/305
+Friesach	46.96	14.41	02/205
+Fisching	48.22	14.43	04/410
+Breitenbrunn	47.94	16.73	01/103
+Sankt Ulrich am Pillersee	47.53	12.57	07/704
+Blumau	47.92	16.29	03/306
+Maishofen	47.37	12.80	05/506
+Neurisshof	47.93	16.30	03/306
+Schwarzenberg	47.41	9.85	08/802
+Großweikersdorf	48.47	15.98	03/321	Grossweikersdorf
+Zeillern	48.13	14.81	03/305
+Arzl im Pitztal	47.21	10.76	07/702
+Aschach an der Donau	48.36	14.02	04/405
+Wulkaprodersdorf	47.80	16.50	01/103
+Rust	47.80	16.67	01/102
+Mitterdorf im Mürztal	47.53	15.52	06/621	Mitterdorf im Muerztal
+Gaming	47.93	15.09	03/320
+Haidl	48.17	14.05	04/403
+Sankt Pantaleon	48.21	14.57	03/305
+Rinn	47.25	11.50	07/703
+Tux	47.16	11.73	07/709
+Grambach	47.01	15.50	06/606
+Bad Sankt Leonhard im Lavanttal	46.96	14.79	02/209
+Stainz	46.89	15.27	06/603
+Bergland	48.16	15.19	03/315
+Teesdorf	47.95	16.28	03/306
+Neufurth	48.08	14.81	03/305
+Gaißau	47.47	9.60	08/802	Gaissau
+Münzkirchen	48.48	13.57	04/414	Muenzkirchen
+Stumm	47.29	11.89	07/709
+Stattersdorf	48.18	15.63	03/302
+Hagenberg im Mühlkreis	48.37	14.52	04/406	Hagenberg im Muehlkreis
+Prutz	47.08	10.67	07/706
+Schöndorf	48.00	13.66	04/417	Schoendorf
+Kematen an der Krems	48.11	14.19	04/410
+Schlierbach	47.94	14.12	04/409
+Gschwandt	47.94	13.85	04/407
+Gars am Kamp	48.60	15.66	03/311
+Ferschnitz	48.09	14.98	03/305
+Aigen im Mühlkreis	48.65	13.97	04/413	Aigen im Muehlkreis
+Ampass	47.26	11.46	07/703
+Frankenfels	47.98	15.33	03/319
+Mitterndorf	47.58	12.17	07/705
+Donnerskirchen	47.89	16.65	01/103
+Burgfried	48.52	14.30	04/416
+Gosau	47.58	13.53	04/407
+Halbturn	47.87	16.98	01/107
+Kirchberg am Wechsel	47.61	15.99	03/318
+Groß-Siegharts	48.79	15.40	03/322	Gross-Siegharts
+Aschau im Zillertal	47.27	11.90	07/709
+Kennelbach	47.48	9.77	08/802
+Bad Ischl	47.71	13.62	04/407
+Matzendorf	47.89	16.21	03/323
+Weer	47.30	11.64	07/709
+Saalbach	47.39	12.64	05/506
+Wolfsgraben	48.16	16.12	03/319
+Velm	48.03	16.43	03/307
+Nickelsdorf	47.94	17.07	01/107
+Pucking	48.19	14.19	04/410
+Aspang Markt	47.55	16.08	03/318
+Moosbrunn	48.02	16.45	03/307
+Stainach	47.53	14.11	06/612
+Kleinedling	46.81	14.83	02/209
+Zell am Ziller	47.23	11.88	07/709
+Rehberg	48.43	15.59	03/301
+Uttendorf	47.28	12.57	05/506
+Fehring	46.94	16.01	06/623
+Rudersdorf	47.05	16.12	01/105
+Obersiebenbrunn	48.27	16.71	03/308
+Schalchen	48.12	13.16	04/404
+Liesingtal	47.35	15.01	06/611
+Plankenau	47.33	13.19	05/504
+Schwendau	47.20	11.86	07/709
+Schönwies	47.20	10.66	07/706	Schoenwies
+Pischelsdorf in der Steiermark	47.17	15.81	06/617
+Reith bei Kitzbühel	47.47	12.35	07/704	Reith bei Kitzbuehel
+Georgenberg	47.63	13.15	05/502
+Kumberg	47.16	15.53	06/606
+Lamprechtshausen	47.99	12.95	05/503
+Untersiebenbrunn	48.26	16.75	03/308
+Seyring	48.33	16.48	03/312
+Haslach an der Mühl	48.58	14.04	04/413	Haslach an der Muehl
+Lunz am See	47.86	15.03	03/320
+Günselsdorf	47.94	16.26	03/306	Guenselsdorf
+Oggau	47.83	16.67	01/103
+Birkfeld	47.35	15.68	06/617
+Achau	48.08	16.39	03/317
+Dürnkrut	48.47	16.85	03/308	Duernkrut
+Hall bei Admont	47.59	14.46	06/612
+Ramsau im Zillertal	47.20	11.88	07/709
+Aschach an der Steyr	48.01	14.34	04/415
+Furth bei Göttweig	48.37	15.61	03/313	Furth bei Goettweig
+Fuschl am See	47.80	13.30	05/503
+Muntlix	47.28	9.66	08/804
+Obernberg am Inn	48.32	13.33	04/412
+Sankt Stefan	46.81	14.85	02/209
+Apetlon	47.74	16.83	01/107
+Aschbach Markt	48.07	14.75	03/305
+Sankt Andrä vor dem Hagenthale	48.32	16.21	03/321	Sankt Andrae vor dem Hagenthale
+Mariapfarr	47.15	13.75	05/505
+Traunkirchen	47.84	13.79	04/407
+Reisenberg	47.99	16.52	03/306
+Peuerbach	48.35	13.77	04/408
+Tulfes	47.26	11.53	07/703
+Mutters	47.23	11.38	07/703
+Feldkirchen bei Graz	47.02	15.45	06/606
+Wimpassing an der Leitha	47.92	16.43	01/103
+Prinzersdorf	48.20	15.52	03/319
+Klausen-Leopoldsdorf	48.09	16.02	03/306
+Windhag	47.98	14.80	03/303
+Neumarkt in Steiermark	47.07	14.43	06/614
+Radenthein	46.80	13.71	02/206
+Maria Lankowitz	47.06	15.07	06/616
+Losenstein	47.92	14.44	04/415
+Hof am Leithaberge	47.95	16.58	03/307
+Jois	47.96	16.80	01/107
+Ratzersdorf an der Traisen	48.23	15.67	03/302
+Pinsdorf	47.93	13.77	04/407
+Wiesing	47.40	11.80	07/709
+Kolsass	47.30	11.63	07/703
+Tullnerbach-Lawies	48.19	16.09	03/319
+Hellmonsödt	48.43	14.30	04/416	Hellmonsoedt
+Sankt Lorenz	47.83	13.35	04/417
+Schörfling	47.95	13.60	04/417	Schoerfling
+Strass	48.47	15.73	03/313
+Kremsdorf	48.20	14.26	04/410
+Ernstbrunn	48.53	16.36	03/312
+Judendorf	47.12	15.35	06/606
+Sankt Oswald bei Freistadt	48.50	14.58	04/406
+Werfen	47.48	13.19	05/504
+Fels am Wagram	48.43	15.82	03/321
+Riedlingsdorf	47.35	16.13	01/109
+Anthering	47.88	13.02	05/503
+Götzendorf an der Leitha	48.02	16.58	03/307	Goetzendorf an der Leitha
+Sankt Paul im Lavanttal	46.70	14.88	02/209
+Rosental an der Kainach	47.05	15.12	06/616
+Eberschwang	48.16	13.56	04/412
+Straß in Steiermark	46.73	15.62	06/610	Strass in Steiermark
+Gresten	47.99	15.03	03/320
+Niederstraß	48.01	13.73	04/417	Niederstrass
+Petzenkirchen	48.15	15.15	03/315
+St Anton am Arlberg	47.13	10.26	07/706
+Adnet	47.70	13.13	05/502
+Obersdorf	48.37	16.52	03/316
+Maria Neustift	47.93	14.60	04/415
+Esch	47.84	13.09	05/503
+Feistritz an der Drau	46.70	13.66	02/207
+Zwölfaxing	48.11	16.46	03/307	Zwoelfaxing
+Aschau	47.27	11.90	07/709
+Gaweinstal	48.48	16.59	03/316
+Wallern im Burgenland	47.73	16.94	01/107
+Hittisau	47.46	9.96	08/802
+Kronstorf	48.14	14.46	04/410
+Sankt Leonhard am Forst	48.14	15.28	03/315
+Hochpoint	48.16	14.04	04/403
+Sautens	47.21	10.86	07/702
+Grosssulz	46.95	15.49	06/606
+Telfes im Stubai	47.17	11.37	07/703
+Hadersdorf am Kamp	48.46	15.72	03/313
+Niederalm	47.73	13.06	05/503
+Gaaden	48.05	16.20	03/317
+Glasenbach	47.77	13.08	05/503
+Haiden	47.72	13.57	04/407
+Mittelberg	47.35	10.17	08/802
+Sillian	46.75	12.42	07/707
+Wimpassing im Schwarzatale	47.70	16.03	03/318
+Gaumberg	48.28	14.27	04/410
+Stams	47.28	10.98	07/702
+Schlitters	47.38	11.84	07/709
+Alland	48.06	16.08	03/306
+Bad Gleichenberg	46.88	15.91	06/623
+Gramastetten	48.38	14.19	04/416
+Obermieming	47.31	10.97	07/702
+Lingenau	47.45	9.92	08/802
+Ybbsitz	47.95	14.89	03/305
+Sankt Ulrich bei Steyr	48.02	14.44	04/415
+Ziersdorf	48.53	15.93	03/310
+Mühldorf	47.90	13.95	04/407	Muehldorf
+Sankt Marien	48.15	14.28	04/410
+Waldprechting	47.90	13.12	05/503
+Mariatal	47.45	11.87	07/705
+Reith bei Seefeld	47.30	11.20	07/703
+Hallwang	47.85	13.08	05/503
+Schwarzau am Steinfeld	47.73	16.17	03/318
+Hermagor	46.63	13.37	02/203
+Obdach	47.07	14.69	06/620
+Margarethen am Moos	48.03	16.60	03/307
+Naarn im Machlande	48.23	14.61	04/411
+Tiefgraben	47.87	13.31	04/417
+Harland	48.16	15.64	03/302
+Kemeten	47.25	16.15	01/109
+Kühnsdorf	46.62	14.64	02/208	Kuehnsdorf
+Nauders	46.89	10.50	07/706
+Pixendorf	48.29	15.98	03/321
+Luftenberg an der Donau	48.27	14.41	04/411
+Breitenau	47.73	16.14	03/318
+Tragwein	48.33	14.62	04/406
+Lech	47.21	10.14	08/801
+Gattendorf	48.02	16.98	01/107
+Maria-Anzbach	48.19	15.93	03/319
+Weitra	48.70	14.88	03/309
+Wiesmath	47.62	16.28	03/323
+Jochberg	47.38	12.42	07/704
+Pettenbach	47.96	14.02	04/409
+Ried im Traunkreis	48.03	14.07	04/409
+Heiligenkreuz am Waasen	46.96	15.59	06/610
+Scheffau am Wilden Kaiser	47.53	12.25	07/705
+Göllersdorf	48.49	16.12	03/310	Goellersdorf
+Sierndorf	48.43	16.17	03/312
+Müllendorf	47.84	16.46	01/103	Muellendorf
+Markt Allhau	47.28	16.08	01/109
+Ufer	48.25	14.50	04/411
+Passail	47.28	15.52	06/617
+Sankt Marein im Mürztal	47.47	15.37	06/621	Sankt Marein im Muerztal
+Gamlitz	46.72	15.55	06/610
+Hausleiten	48.38	16.10	03/312
+Kötschach	46.68	13.01	02/203	Koetschach
+Neckenmarkt	47.60	16.55	01/108
+Hartmannsdorf	47.05	15.84	06/617
+Kainbach	47.08	15.52	06/606
+Hart	48.15	15.62	03/302
+Ötztal-Bahnhof	47.23	10.85	07/702	OEtztal-Bahnhof
+Vils	47.55	10.63	07/708
+Hönigsberg	47.58	15.64	06/621	Hoenigsberg
+Fürnitz	46.56	13.82	02/207	Fuernitz
+Spital am Pyhrn	47.66	14.34	04/409
+Winklarn	48.09	14.85	03/305
+Wolfau	47.25	16.10	01/109
+Hennersdorf	48.11	16.36	03/317
+Eching	47.97	12.89	05/503
+Tattendorf	47.96	16.30	03/306
+Schönau an der Triesting	47.93	16.25	03/306	Schoenau an der Triesting
+Zell-Arzberg	47.95	14.79	03/303
+Mureck	46.71	15.77	06/623
+Bad Radkersburg	46.69	15.99	06/623
+Brückl	46.75	14.54	02/205	Brueckl
+Nöstlbach	48.17	14.25	04/410	Noestlbach
+Alkoven	48.29	14.11	04/405
+Raab	48.35	13.65	04/414
+Angern an der March	48.38	16.83	03/308
+Ebenthal	46.61	14.36	02/204
+Kirchberg am Wagram	48.43	15.90	03/321
+Grinzens	47.23	11.25	07/703
+Tristach	46.82	12.79	07/707
+Berg	48.29	14.25	04/410
+Obsteig	47.30	10.93	07/702
+Steinhaus	48.12	14.02	04/418
+Birgitz	47.24	11.30	07/703
+Grafenwörth	48.41	15.78	03/321	Grafenwoerth
+Hutten	48.18	15.99	03/319
+Olbendorf	47.18	16.20	01/104
+Groß-Engersdorf	48.36	16.57	03/316	Gross-Engersdorf
+Oberpremstätten	46.97	15.40	06/606	Oberpremstaetten
+Heiligeneich	48.30	15.89	03/321
+Kirchschlag in der Buckligen Welt	47.50	16.30	03/323
+Dietach	48.09	14.42	04/415
+Neukirchen am Großvenediger	47.25	12.28	05/506	Neukirchen am Grossvenediger
+Erpersdorf	48.34	15.92	03/321
+Katsdorf	48.32	14.47	04/411
+Kaltenbach	47.71	13.61	04/407
+Sulzberg	47.52	9.91	08/802
+Karlstetten	48.26	15.57	03/319
+Lannach	46.95	15.34	06/603
+Langenlebarn-Oberaigen	48.33	16.11	03/321
+Pamhagen	47.70	16.91	01/107
+Wagrain	48.01	13.67	04/417
+Schützen am Gebirge	47.85	16.62	01/103	Schuetzen am Gebirge
+Grünbach am Schneeberg	47.80	15.99	03/318	Gruenbach am Schneeberg
+Finkenstein	46.56	13.87	02/207
+Neutillmitsch	46.82	15.53	06/610
+Rufling	48.28	14.22	04/410
+Sankt Ruprecht an der Raab	47.15	15.66	06/617
+Neumarkt im Hausruckkreis	48.27	13.73	04/408
+Schweinbach	48.34	14.42	04/416
+Himmelreich	47.79	12.99	05/503
+Sankt Gallenkirch	47.02	9.97	08/801
+Neumarkt an der Ybbs	48.14	15.06	03/315
+Scharnitz	47.39	11.26	07/703
+Au	47.70	13.07	05/502
+Markersdorf an der Pielach	48.18	15.50	03/319
+Lengfelden	47.85	13.05	05/503
+Langenrohr	48.30	16.01	03/321
+Sankt Magdalen	46.62	13.88	02/202
+Gaspoltshofen	48.14	13.74	04/408
+Prottes	48.39	16.74	03/308
+Hatting	47.28	11.17	07/703
+Munderfing	48.07	13.18	04/404
+Hohenweiler	47.58	9.78	08/802
+Schalchham	48.00	13.67	04/417
+Uttendorf	48.16	13.12	04/404
+Großvassach	46.63	13.85	02/202	Grossvassach
+Langen	47.52	9.82	08/802
+Wartberg an der Krems	47.99	14.12	04/409
+Michelhausen	48.29	15.94	03/321
+Breitenwang	47.49	10.73	07/708
+Lengenfeld	48.47	15.60	03/313
+Albersdorf	47.12	15.70	06/617
+Obergäu	47.59	13.18	05/502	Obergaeu
+Grins	47.14	10.51	07/706
+Groß-Schweinbarth	48.41	16.63	03/308	Gross-Schweinbarth
+Hirschegg	47.35	10.17	08/802
+Berndorf bei Salzburg	48.00	13.06	05/503
+Medraz	47.14	11.34	07/703
+Tausendblum	48.19	15.87	03/319
+Trins	47.08	11.42	07/703
+Weitendorf	46.90	15.47	06/610
+Bad Zell	48.35	14.67	04/406
+Haderswörth	47.74	16.22	03/323	Haderswoerth
+Zeiselmauer	48.33	16.18	03/321
+Pinggau	47.44	16.07	06/622
+Sankt Andrä am Zicksee	47.78	16.94	01/107	Sankt Andrae am Zicksee
+Dietachdorf	48.08	14.43	04/415
+Waizenkirchen	48.33	13.86	04/408
+Mötz	47.28	10.95	07/702	Moetz
+Stoob	47.53	16.48	01/108
+Winden am See	47.95	16.76	01/107
+Hippach	47.20	11.87	07/709
+Stetten	48.37	16.38	03/312
+Lembach im Mühlkreis	48.50	13.90	04/413	Lembach im Muehlkreis
+Türnitz	47.93	15.49	03/314	Tuernitz
+Hinterleiten	48.17	15.97	03/319
+Ried im Oberinntal	47.05	10.65	07/706
+Ried in der Riedmark	48.27	14.53	04/411
+Diesseits	48.29	13.44	04/412
+Ladendorf	48.53	16.48	03/316
+Sellrain	47.22	11.22	07/703
+Vorderthiersee	47.58	12.10	07/705
+Ohlsdorf	47.96	13.79	04/407
+Vorau	47.41	15.89	06/622
+Scharnstein	47.90	13.96	04/407
+Mittertreffling	48.34	14.37	04/416
+Eibiswald	46.69	15.25	06/603
+Erpfendorf	47.58	12.47	07/704
+Pöls	47.22	14.58	06/620	Poels
+Hof	47.87	13.32	04/417
+Sankt Andrä	46.77	14.82	02/209	Sankt Andrae
+Flaurling	47.29	11.12	07/703
+Eberstalzell	48.04	13.98	04/418
+Horitschon	47.59	16.55	01/108
+Niederschöckl	47.15	15.50	06/606	Niederschoeckl
+Pfaffenhofen	47.30	11.08	07/703
+Sattledt	48.07	14.05	04/418
+Mitterberghütten	47.40	13.22	05/504	Mitterberghuetten
+Kilb	48.10	15.41	03/315
+Schwanberg	46.76	15.21	06/603
+Gneixendorf	48.44	15.62	03/301
+Viechtwang	47.92	13.96	04/407
+Gries am Brenner	47.04	11.48	07/703
+Ledenitzen	46.57	13.96	02/207
+Stallhofen	47.05	15.22	06/616
+Bad Pirawarth	48.45	16.60	03/308
+Langenstein	48.25	14.48	04/411
+Altlichtenberg	48.36	14.26	04/416
+Sankt Margarethen an der Raab	47.05	15.75	06/617
+Ortgraben	47.45	16.05	06/622
+Hochfilzen	47.47	12.62	07/704
+Bergern	48.17	14.11	04/418
+Neudau	47.18	16.10	06/622
+Oslip	47.83	16.62	01/103
+Plainfeld	47.83	13.18	05/503
+Sankt Georgen am Ybbsfelde	48.13	14.95	03/305
+Hof	47.35	13.32	05/504
+Mellau	47.35	9.88	08/802
+Sankt Martin im Mühlkreis	48.42	14.04	04/413	Sankt Martin im Muehlkreis
+Kaltenbach	47.28	11.87	07/709
+Vitis	48.76	15.18	03/322
+Hofkirchen im Traunkreis	48.14	14.38	04/410
+Allentsteig	48.70	15.33	03/325
+Winzendorf	47.81	16.11	03/323
+Loipersbach im Burgenland	47.70	16.48	01/106
+Persenbeug	48.19	15.09	03/315
+Döbriach	46.78	13.66	02/206	Doebriach
+Höfen	47.47	10.68	07/708	Hoefen
+Waldneukirchen	48.00	14.26	04/415
+Semriach	47.22	15.40	06/606
+Eggendorf	48.13	15.62	03/302
+Freidorf an der Laßnitz	46.82	15.25	06/603	Freidorf an der Lassnitz
+Gmünd	46.91	13.53	02/206	Gmuend
+Wartberg ob der Aist	48.35	14.51	04/406
+Wolfsthal	48.13	17.00	03/307
+Steinfeld	46.76	13.25	02/206
+Launsdorf	46.77	14.45	02/205
+Mühlbach am Hochkönig	47.38	13.13	05/504	Muehlbach am Hochkoenig
+Pama	48.05	17.03	01/107
+Neumarkt im Mühlkreis	48.43	14.48	04/406	Neumarkt im Muehlkreis
+Taugl	47.65	13.20	05/502
+Großlobming	47.18	14.80	06/620	Grosslobming
+Möllbrücke	46.84	13.37	02/206	Moellbruecke
+Pill	47.32	11.68	07/709
+Anger	47.16	13.11	05/504
+Bockfließ	48.36	16.60	03/316	Bockfliess
+Drassburg	47.75	16.49	01/106
+Bergham	48.28	14.23	04/410
+Niederbreitenbach	47.53	12.08	07/705
+Brunn an der Schneebergbahn	47.82	16.16	03/323
+Abtenau	47.56	13.35	05/502
+Kirchberg an der Pielach	48.03	15.43	03/319
+Göttelsberg	47.22	15.60	06/617	Goettelsberg
+Leithaprodersdorf	47.93	16.48	01/103
+Petronell-Carnuntum	48.11	16.87	03/307
+Ischgl	47.01	10.29	07/706
+Schönering	48.30	14.16	04/410	Schoenering
+Baumkirchen	47.30	11.57	07/703
+Litschau	48.94	15.04	03/309
+Rohr im Kremstal	48.07	14.19	04/415
+Ertl	47.98	14.63	03/305
+Gries	46.83	14.85	02/209
+Reichenau an der Rax	47.70	15.85	03/318
+Sankt Lambrecht	47.07	14.30	06/614
+Prambachkirchen	48.32	13.90	04/405
+Scheffau am Tennengebirge	47.59	13.22	05/502
+Sankt Aegyd am Neuwalde	47.85	15.57	03/314
+Stadl-Hausruck	48.08	13.85	04/418
+Höflein	48.07	16.78	03/307	Hoeflein
+See	47.08	10.47	07/706
+Lofer	47.58	12.69	05/506
+Sieggraben	47.65	16.38	01/106
+Ried im Zillertal	47.30	11.87	07/709
+Pillichsdorf	48.35	16.53	03/316
+Angerberg	47.51	12.04	07/705
+Laussa	47.95	14.45	04/415
+Pichl	47.28	12.85	05/506
+Weissenbach am Lech	47.44	10.64	07/708
+Muckendorf an der Donau	48.33	16.16	03/321
+Irrsdorf	47.97	13.28	05/503
+Sankt Gallen	47.69	14.62	06/612
+Serfaus	47.04	10.60	07/706
+Barwies	47.30	10.97	07/702
+Eberndorf	46.59	14.64	02/208
+Weißkirchen in Steiermark	47.15	14.74	06/620	Weisskirchen in Steiermark
+Neubau	48.22	14.19	04/410
+Altenfelden	48.49	13.97	04/413
+Audorf	48.22	14.28	04/410
+Lans	47.24	11.43	07/703
+Farrach	47.18	14.73	06/620
+Kaindorf	47.23	15.91	06/622
+Königswiesen	48.40	14.84	04/406	Koenigswiesen
+Oberneukirchen	48.46	14.22	04/416
+Batschuns	47.28	9.67	08/804
+Greinsfurth	48.11	14.84	03/305
+Zell an der Pram	48.32	13.63	04/414
+Zillingdorf	47.85	16.33	03/323
+Finkenberg	47.15	11.82	07/709
+Frohsdorf	47.75	16.26	03/323
+Kleinsöding	47.00	15.28	06/616	Kleinsoeding
+Aurolzmünster	48.25	13.46	04/412	Aurolzmuenster
+Ampflwang	48.08	13.57	04/417
+Mauterndorf	47.13	13.68	05/505
+Oehling	48.10	14.80	03/305
+Weißenbach bei Liezen	47.57	14.20	06/612	Weissenbach bei Liezen
+Ilz	47.09	15.93	06/622
+Strengen	47.13	10.46	07/706
+Pyhra	48.16	15.69	03/319
+Klingenbach	47.75	16.54	01/103
+Neuhofen an der Ybbs	48.06	14.85	03/305
+Deutsch Kaltenbrunn	47.09	16.11	01/105
+Langenegg	47.47	9.90	08/802
+Schenkenfelden	48.50	14.36	04/416
+Altlengbach	48.15	15.93	03/319
+Oeynhausen	47.99	16.29	03/306
+Sankt Gilgen	47.77	13.37	05/503
+Virgen	47.00	12.46	07/707
+Stinatz	47.20	16.13	01/104
+Köstendorf	47.95	13.20	05/503	Koestendorf
+Wimsbach	48.07	13.90	04/418
+Landersdorf	48.42	15.63	03/301
+Ellbögen	47.17	11.45	07/703	Ellboegen
+Itter	47.47	12.14	07/704
+Grafendorf bei Hartberg	47.34	15.99	06/622
+Polling in Tirol	47.28	11.15	07/703
+Rohrbach an der Gölsen	48.05	15.74	03/314	Rohrbach an der Goelsen
+Gugging	48.31	16.25	03/321
+Straßburg-Stadt	46.89	14.33	02/205	Strassburg-Stadt
+Tannheim	47.50	10.52	07/708
+Bodensdorf	46.69	13.97	02/210
+Zagersdorf	47.76	16.51	01/103
+Höf	47.13	15.49	06/606	Hoef
+Mitterpullendorf	47.49	16.52	01/108
+Schleedorf	47.95	13.15	05/503
+Inzersdorf im Kremstal	47.93	14.08	04/409
+Abwinden	48.26	14.43	04/411
+Zederhaus	47.16	13.51	05/505
+Gutau	48.42	14.61	04/406
+Hofstetten	48.10	15.51	03/319
+Sammersdorf	48.18	14.17	04/410
+Sigless	47.78	16.40	01/106
+Rosenau am Sonntagberg	48.01	14.74	03/305
+Gaschurn	46.99	10.03	08/801
+Kobersdorf	47.60	16.39	01/108
+Mariazell	47.77	15.32	06/621
+Groß-Gerungs	48.57	14.96	03/325	Gross-Gerungs
+Oberschützen	47.35	16.21	01/109	Oberschuetzen
+Reitberg	47.85	13.16	05/503
+Krottendorf bei Ligist	47.01	15.21	06/616
+Dörfl	48.01	13.65	04/417	Doerfl
+Patsch	47.21	11.42	07/703
+Mitterhofen	47.38	12.80	05/506
+Niederau	47.45	12.08	07/705
+Vogau	46.73	15.61	06/610
+Ysper	48.29	15.06	03/315
+Parschlug	47.48	15.29	06/621
+Etsdorf am Kamp	48.44	15.74	03/313
+Neutal	47.55	16.45	01/108
+Payerbach	47.69	15.86	03/318
+Lasberg	48.47	14.54	04/406
+Sankt Leonhard	47.73	13.05	05/503
+Ulrichsberg	48.67	13.91	04/413
+Au	47.32	9.98	08/802
+Großdorf	47.43	9.92	08/802	Grossdorf
+Moosburg	46.66	14.17	02/204
+Innerschwand	47.83	13.40	04/417
+Münzbach	48.27	14.71	04/411	Muenzbach
+Ranggen	47.26	11.21	07/703
+Brandenberg	47.49	11.89	07/705
+Pettneu	47.15	10.34	07/706
+Sankt Oswald	48.27	15.03	03/315
+Zellerndorf	48.70	15.96	03/310
+Oberwölbling	48.32	15.59	03/319	Oberwoelbling
+Spitz	48.37	15.41	03/313
+Ehrenhausen	46.72	15.59	06/610
+Litzelsdorf	47.21	16.17	01/109
+Neu-Feffernitz	46.69	13.68	02/207
+Zell-Markt	47.96	14.78	03/303
+Krumnussbaum	48.21	15.16	03/315
+Wilfleinsdorf	48.02	16.72	03/307
+Weikendorf	48.34	16.77	03/308
+Prellenkirchen	48.07	16.95	03/307
+Aurach	47.41	12.43	07/704
+Waiern	46.73	14.08	02/210
+Faak am See	46.57	13.91	02/207
+Asparn an der Zaya	48.58	16.50	03/316
+Hirm	47.79	16.45	01/106
+Maria Saal	46.68	14.35	02/204
+Deutsch Schützen-Eisenberg	47.17	16.45	01/109	Deutsch Schuetzen-Eisenberg
+Fiecht	47.35	11.70	07/709
+Großebersdorf	48.36	16.47	03/316	Grossebersdorf
+Lackenbach	47.59	16.47	01/108
+Allerheiligen bei Wildon	46.91	15.55	06/610
+Tadten	47.76	16.99	01/107
+Utschtal	47.40	15.20	06/621
+Kirnberg an der Mank	48.07	15.32	03/315
+Pettnau	47.29	11.16	07/703
+Sarleinsbach	48.55	13.90	04/413
+Weichstetten	48.12	14.32	04/410
+Krumegg	47.02	15.63	06/606
+Eggelsberg	48.08	12.99	04/404
+Wilfersdorf	48.58	16.63	03/316
+Schachen bei Vorau	47.38	15.86	06/622
+Bad Waltersdorf	47.17	16.01	06/622
+Bizau	47.37	9.93	08/802
+Habach	47.82	13.16	05/503
+Krumbach	47.48	9.94	08/802
+Landegg	47.90	16.40	03/306
+Mautern in Steiermark	47.40	14.83	06/611
+Schönberg im Stubaital	47.18	11.42	07/703	Schoenberg im Stubaital
+Seewalchen	47.90	13.13	05/503
+Nußdorf am Haunsberg	47.96	13.01	05/503	Nussdorf am Haunsberg
+Stuhlfelden	47.29	12.53	05/506
+Schrick	48.50	16.62	03/316
+Mariahof	47.10	14.40	06/614
+Weikersdorf am Steinfelde	47.81	16.14	03/323
+Kraubath an der Mur	47.30	14.93	06/611
+Maria Ellend	48.11	16.68	03/307
+Altenberg bei Linz	48.37	14.35	04/416
+Lockenhaus	47.41	16.42	01/108
+Neusiedl an der Zaya	48.60	16.78	03/308
+Tulbing	48.29	16.12	03/321
+Rauris	47.23	12.99	05/506
+Grossraming	47.88	14.55	04/415
+Feldkirchen an der Donau	48.35	14.05	04/416
+Offenhausen	48.15	13.83	04/418
+Maria Rain	46.55	14.30	02/204
+Enzersfeld	48.36	16.42	03/312
+Hautzendorf	46.98	15.40	06/606
+Laab im Walde	48.15	16.17	03/317
+Walserberg	47.77	12.96	05/503
+Kirchberg an der Raab	46.99	15.77	06/623
+St. Martin of Tennengebirge	47.47	13.38	05/504
+Unterdorf	47.84	13.23	05/503
+Weisskirchen an der Traun	48.16	14.12	04/418
+Stephanshart	48.15	14.82	03/305
+Ulrichskirchen	48.40	16.48	03/316
+Innerbraz	47.15	9.92	08/801
+Übelbach	47.23	15.24	06/606	UEbelbach
+Aflenz Kurort	47.54	15.24	06/621
+Reidling	48.32	15.82	03/321
+Hartheim	48.28	14.11	04/405
+Hochtregist	47.10	15.13	06/616
+Untereisenfeld	48.17	14.04	04/403
+Stollhofen	48.35	15.76	03/319
+Grafenstein	46.61	14.47	02/204
+Heiligenblut	47.04	12.84	02/206
+Thumersbach	47.33	12.82	05/506
+Niederdorf	46.62	14.40	02/204
+Rain	46.61	14.39	02/204
+Riefensberg	47.50	9.96	08/802
+Sankt Kathrein am Offenegg	47.30	15.58	06/617
+Pernau	48.17	14.04	04/403
+Weppersdorf	47.58	16.43	01/108
+Lermoos	47.40	10.88	07/708
+Sooss	47.98	16.22	03/306
+Burgau	47.14	16.10	06/622
+Rabensburg	48.65	16.90	03/316
+Steinfeld	47.71	13.63	04/407
+Natternbach	48.40	13.75	04/408
+Ruprechtshofen	48.14	15.28	03/315
+Sachsenburg	46.83	13.36	02/206
+Klein-Pöchlarn	48.22	15.22	03/315	Klein-Poechlarn
+Sankt Johann	46.82	14.87	02/209
+Neusiedl	47.89	15.96	03/323
+Proleb	47.40	15.13	06/611
+Würflach	47.78	16.05	03/318	Wuerflach
+Hitzendorf	47.03	15.30	06/606
+Walserfeld	47.79	12.98	05/503
+Zillingtal	47.81	16.41	01/103
+Dickerldorf	48.18	14.06	04/403
+Heimschuh	46.76	15.49	06/610
+Roitham	48.02	13.82	04/407
+Altenberg	48.34	16.23	03/321
+Gniebing	46.96	15.86	06/623
+Hinterglemm	47.38	12.60	05/506
+Kristein	48.22	14.45	04/410
+Neudorf im Weinviertel	48.72	16.49	03/316
+Dorfgastein	47.24	13.10	05/504
+Brunn	47.89	13.13	05/503
+Dölsach	46.83	12.85	07/707	Doelsach
+Mitterndorf im Steirischen Salzkammergut	47.56	13.93	06/612
+Falkenburg	47.50	14.08	06/612
+Mehrnbach	48.21	13.44	04/412
+Schleinbach	48.42	16.48	03/316
+Niederneukirchen	48.16	14.34	04/410
+Sankt Jakob-Breitenau	47.39	15.43	06/621
+Zwentendorf	48.35	15.91	03/321
+Lebern	47.00	15.45	06/606
+Rainbach im Mühlkreis	48.56	14.47	04/406	Rainbach im Muehlkreis
+Puchkirchen am Trattberg	48.04	13.57	04/417
+Doren	47.49	9.88	08/802
+Schöngrabern	48.60	16.05	03/310	Schoengrabern
+Hinterberg	47.36	15.07	06/611
+Katzelsdorf	48.28	16.11	03/321
+Maria Alm am Steinernen Meer	47.41	12.90	05/506
+Brunn	46.73	15.30	06/603
+Loipersdorf im Burgenland	47.33	16.08	01/109
+Unternberg	47.11	13.74	05/505
+Hartkirchen	48.36	14.00	04/405
+Edelschrott	47.02	15.05	06/616
+Tillmitsch Links der Laßnitz	46.81	15.52	06/610	Tillmitsch Links der Lassnitz
+Oberlangkampfen	47.52	12.09	07/705
+Eichelwang	47.60	12.19	07/705
+Wildermieming	47.32	11.02	07/703
+Fiss	47.06	10.62	07/706
+Föderlach I	46.60	13.96	02/207	Foederlach I
+Reichenfels	47.01	14.74	02/209
+Ungerdorf	47.08	15.67	06/617
+Großkrut	48.64	16.72	03/316	Grosskrut
+Torren	47.60	13.15	05/502
+Sinabelkirchen	47.10	15.83	06/617
+Walchen	47.29	12.69	05/506
+Lebring	46.85	15.54	06/610
+Paldau	46.94	15.80	06/623
+Maschl	47.37	13.20	05/504
+Mürzhofen	47.48	15.38	06/621	Muerzhofen
+Sankt Pantaleon	48.01	12.89	04/404
+Gleinstätten	46.75	15.37	06/610	Gleinstaetten
+Gschwendt	47.18	15.57	06/606
+Pfaffstätt	48.08	13.14	04/404	Pfaffstaett
+Bad Aussee	47.61	13.78	06/612
+Grünburg	47.97	14.26	04/409	Gruenburg
+Ausserbraz	47.15	9.90	08/801
+Preising	47.99	13.71	04/417
+Ardagger Stift	48.15	14.83	03/305
+Hetzendorf	47.18	14.68	06/620
+Lafnitz	47.37	16.01	06/622
+Raffelstetten	48.24	14.40	04/410
+Sankt Peter am Wimberg	48.50	14.08	04/413
+Antiesenhofen	48.34	13.40	04/412
+Großrußbach	48.47	16.42	03/312	Grossrussbach
+Haag	48.19	15.90	03/319
+Angath	47.51	12.07	07/705
+Böhlerwerk	47.98	14.75	03/305	Boehlerwerk
+Ottnang am Hausruck	48.10	13.66	04/417
+Neue Heimat	48.25	13.04	04/404
+Sankt Martin am Ybbsfelde	48.16	15.02	03/315
+Flirsch	47.15	10.40	07/706
+Sankt Stefan ob Leoben	47.32	14.98	06/611
+Droß	48.46	15.58	03/313	Dross
+Seebenstein	47.70	16.14	03/318
+Kropfing	48.09	13.90	04/418
+Sankt Peter-Freienstein	47.40	15.03	06/611
+Sipbachzell	48.10	14.11	04/418
+Öblarn	47.46	13.99	06/612	OEblarn
+Pflach	47.52	10.72	07/708
+Treibach	46.87	14.47	02/205
+Oberhart	48.18	14.05	04/403
+Ausserweg	47.13	11.48	07/703
+Feistritz im Rosental	46.52	14.17	02/204
+Grafenschachen	47.36	16.07	01/109
+Lassnitz	46.83	15.24	06/603
+Niederkreuzstetten	48.48	16.48	03/316
+Würnitz	48.43	16.42	03/312	Wuernitz
+Kapfing	47.33	11.85	07/709
+Purgstall	47.13	15.57	06/606
+Reichraming	47.88	14.45	04/415
+Schleissheim	48.16	14.07	04/418
+Spannberg	48.46	16.74	03/308
+Groß Sankt Florian	46.82	15.32	06/603	Gross Sankt Florian
+Dalaas	47.12	9.99	08/801
+Lendorf	46.84	13.43	02/206
+Plesching	48.32	14.34	04/416
+Flachau	47.34	13.39	05/504
+Berg	48.10	17.04	03/307
+Göttlesbrunn	48.05	16.73	03/307	Goettlesbrunn
+Reichenthal	48.54	14.38	04/416
+Spatenhof	46.96	15.36	06/606
+Greifenburg	46.75	13.18	02/206
+Piberbach	48.12	14.23	04/410
+Sankt Johann in der Haide	47.28	16.03	06/622
+Lehen	47.87	13.02	05/503
+Obere Klaus	47.39	13.65	06/612
+Scheifling	47.15	14.41	06/614
+Klein Sankt Paul	46.84	14.54	02/205
+Rohrbach	48.22	14.35	04/410
+Finsing	47.33	11.86	07/709
+Lerchenreith	47.60	13.77	06/612
+Walchsee	47.65	12.32	07/705
+Sankt Georgen	46.63	13.80	02/202
+Wolfsegg am Hausruck	48.11	13.67	04/417
+Engelhartstetten	48.18	16.88	03/308
+Putzmannsdorf	47.69	16.00	03/318
+Lind ob Velden	46.60	14.00	02/207
+Penningberg	47.42	12.13	07/704
+Rotenturm an der Pinka	47.25	16.25	01/109
+Wagram	48.24	14.23	04/410
+Dörfla	47.00	15.47	06/606	Doerfla
+Senftenberg	48.45	15.54	03/313
+Au am Leithaberge	47.92	16.56	03/307
+Hoheneich	48.77	15.03	03/309
+Oberstraß	48.00	13.71	04/417	Oberstrass
+Drassmarkt	47.52	16.40	01/108
+Grimmenstein	47.62	16.13	03/318
+Erlauf	48.18	15.18	03/315
+Unterweitersdorf	48.37	14.47	04/406
+Bairisch Kölldorf	46.87	15.93	06/623	Bairisch Koelldorf
+Oberdorf im Burgenland	47.22	16.22	01/109
+Ollersdorf im Burgenland	47.18	16.17	01/104
+Berg bei Rohrbach	48.58	13.99	04/413
+Kammern im Liesingtal	47.39	14.90	06/611
+Garnei	47.65	13.13	05/502
+Ottenheim	48.18	15.98	03/319
+Steindorf	47.96	13.57	04/417
+Pulkau	48.70	15.86	03/310
+Sommer	47.57	15.53	06/621
+Sankt Michael in Obersteiermark	47.34	15.02	06/611
+Schardenberg	48.52	13.50	04/414
+Gailitz	46.56	13.70	02/207
+Obervogau	46.74	15.58	06/610
+Bernstein	47.41	16.26	01/109
+Eisbach	47.12	15.27	06/606
+Sankt Jakob	46.83	14.83	02/209
+Sankt Stefan ob Stainz	46.93	15.26	06/603
+Au an der Donau	48.23	14.58	04/411
+Hohenruppersdorf	48.46	16.65	03/308
+Linzerberg	48.34	14.41	04/416
+Trautmannsdorf an der Leitha	48.02	16.63	03/307
+Poggersdorf	46.65	14.45	02/204
+Schoppernau	47.31	10.02	08/802
+Bruckberg	47.30	12.78	05/506
+Sankt Martin bei Lofer	47.57	12.70	05/506
+Auffach	47.40	12.03	07/705
+Haslau an der Donau	48.12	16.72	03/307
+Hörgas	47.15	15.30	06/606	Hoergas
+Strallegg	47.41	15.73	06/617
+Schwemmberg	47.40	13.48	05/504
+Riedersbach	48.02	12.85	04/404
+Fressnitz	47.54	15.53	06/621
+Mühldorf	46.86	13.35	02/206	Muehldorf
+Neuberg im Burgenland	47.17	16.26	01/104
+Turnau	47.56	15.34	06/621
+Burk	47.29	12.49	05/506
+Deutschbrodersdorf	47.94	16.47	03/306
+Eidenberg	48.39	14.23	04/416
+Markgrafneusiedl	48.27	16.63	03/308
+Matrei am Brenner	47.13	11.45	07/703
+Niedernsill	47.28	12.65	05/506
+Rohrbach an der Lafnitz	47.38	16.00	06/622
+Grafenweg	47.45	12.11	07/704
+Maissau	48.57	15.83	03/310
+Paudorf	48.35	15.62	03/313
+Preding	46.86	15.41	06/603
+Rohrmoos	47.38	13.67	06/612
+Unterweissenbach	48.44	14.78	04/406
+Dobl	46.95	15.38	06/606
+Penzendorf	47.30	15.97	06/622
+Wünschendorf	47.10	15.72	06/617	Wuenschendorf
+Edlitz	47.60	16.14	03/318
+Guttaring	46.89	14.51	02/205
+Mauthausen	48.24	14.52	04/411
+Mörtelsdorf	47.13	13.79	05/505	Moertelsdorf
+Riederberg	48.25	16.10	03/321
+Kinderdorf Sankt Isidor	48.26	14.27	04/410
+Altenmarkt bei Wies	46.72	15.25	06/603
+Egelsee	48.42	15.56	03/301
+Herrnbaumgarten	48.70	16.68	03/316
+Uderns	47.32	11.87	07/709
+Jerzens	47.15	10.75	07/702
+Schwendt	47.63	12.39	07/704
+Vordernberg	47.49	14.99	06/611
+Weissenbach an der Triesting	47.98	16.04	03/306
+Hausbrunn	48.63	16.83	03/316
+Keuschen	47.83	13.30	04/417
+Nestelbach bei Graz	47.06	15.61	06/606
+Bierbaum	46.96	15.42	06/606
+Pöggstall	48.32	15.20	03/315	Poeggstall
+Raiding	47.57	16.53	01/108
+Schönau im Mühlkreis	48.39	14.73	04/406	Schoenau im Muehlkreis
+Ort im Innkreis	48.32	13.43	04/412
+Baumgarten am Tullnerfeld	48.28	16.03	03/321
+Irdning	47.51	14.10	06/612
+Natschbach	47.71	16.10	03/318
+Forchtenau	48.26	13.45	04/412
+Schwarzenbach	47.64	16.35	03/323
+Weinzierl	48.13	15.13	03/320
+Ritzing	47.61	16.50	01/108
+Sankt Ruprecht	46.73	14.10	02/210
+Kefermarkt	48.44	14.54	04/406
+Roith	47.78	13.75	04/407
+Sankt Marienkirchen bei Schärding	48.39	13.45	04/414	Sankt Marienkirchen bei Schaerding
+Schlüsslberg	48.22	13.87	04/408	Schluesslberg
+Waidach	47.69	13.14	05/502
+Klein-Neusiedl	48.09	16.61	03/307
+Steinakirchen am Forst	48.07	15.05	03/320
+Gschwandt	47.74	13.40	05/503
+Schneegattern	48.02	13.29	04/404
+Kollerschlag	48.61	13.84	04/413
+Nötsch	46.58	13.62	02/207	Noetsch
+Zwettl an der Rodl	48.47	14.27	04/416
+Gusen	48.26	14.46	04/411
+Pfarrkirchen bei Bad Hall	48.03	14.20	04/415
+Aspach	48.19	13.30	04/404
+Innervillgraten	46.81	12.37	07/707
+Feyregg	48.03	14.19	04/415
+Mittelberg	47.21	9.64	08/801
+Neufelden	48.48	14.00	04/413
+Ottendorf an der Rittschein	47.05	15.90	06/622
+Ebenthal	48.43	16.78	03/308
+Schadendorf	46.98	15.32	06/606
+Am Feuersang	47.37	13.40	05/504
+Eugenbach	47.87	13.13	05/503
+Petersdorf II	47.00	15.68	06/606
+Baumgarten im Burgenland	47.74	16.50	01/106
+Steinerkirchen an der Traun	48.08	13.96	04/418
+Grafenbach	47.68	16.01	03/318
+Irenental	48.21	16.10	03/319
+Oberlienz	46.85	12.73	07/707
+Ulmerfeld	48.08	14.82	03/305
+Unterradlberg	48.25	15.68	03/302
+Ardning	47.59	14.36	06/612
+Millstatt	46.80	13.58	02/206
+Sulz im Wienerwald	48.10	16.14	03/317
+Thaling	48.18	14.47	04/410
+Fünfing bei Sankt Ruprecht an der Raab	47.14	15.66	06/617	Fuenfing bei Sankt Ruprecht an der Raab
+Dorfwerfen	47.46	13.21	05/504
+Weißenkirchen in der Wachau	48.40	15.47	03/313	Weissenkirchen in der Wachau
+Reichersberg	48.34	13.36	04/412
+Selzthal	47.55	14.31	06/612
+Ring	47.29	15.96	06/622
+Kohfidisch	47.17	16.36	01/109
+Wimberg	47.72	13.15	05/502
+Wolfpassing	48.31	16.18	03/321
+Bad Eisenkappel	46.49	14.59	02/208
+Haus	47.41	13.77	06/612
+Hürm	48.16	15.41	03/315	Huerm
+Sankt Margarethen im Lavanttal	46.85	14.80	02/209
+Haugsdorf	48.71	16.08	03/310
+Stratzing	48.45	15.60	03/313
+Krimml	47.22	12.17	05/506
+Landschach	47.20	14.83	06/620
+Oberhehenfeld	47.93	13.62	04/417
+Ragelsdorf	48.24	15.64	03/302
+Kürnberg	48.00	14.53	03/305	Kuernberg
+Ollersdorf	48.40	16.80	03/308
+3.Bezirk	46.62	14.31	02/201
+Aussertreffling	48.33	14.35	04/416
+Hart im Zillertal	47.35	11.86	07/709
+Krottendorf	47.20	15.63	06/617
+Niederland	47.67	12.73	05/506
+Steinbach am Ziehberg	47.89	14.03	04/409
+Kalwang	47.43	14.75	06/611
+Pruggern	47.42	13.87	06/612
+Steinbach an der Steyr	47.97	14.27	04/409
+Wampersdorf	47.92	16.42	03/306
+Ebersdorf	47.20	15.96	06/622
+Kirchbach in Steiermark	46.93	15.66	06/623
+Liebensdorf	46.98	15.57	06/610
+Bad Dürrnberg	47.67	13.09	05/502	Bad Duerrnberg
+Gnadenwald	47.32	11.57	07/703
+Pichling bei Stainz	46.91	15.28	06/603
+Hochwolkersdorf	47.66	16.28	03/323
+Kolsassberg	47.28	11.65	07/703
+Laßnitzthal	47.08	15.65	06/617	Lassnitzthal
+Sulzau	47.50	13.17	05/504
+Zillingdorf-Bergwerk	47.84	16.38	03/323
+Freßnitzviertel	47.17	15.38	06/606	Fressnitzviertel
+Kirchham	47.97	13.90	04/407
+Lanzenkirchen	47.74	16.24	03/323
+Schiefling am See	46.60	14.10	02/204
+Unterach (Attersee)	47.80	13.49	04/417
+Bsuch	47.40	12.84	05/506
+Sankt Valentin-Landschach	47.68	16.02	03/318
+Schaldorf	47.47	15.37	06/621
+Drösing	48.54	16.90	03/308	Droesing
+Reichenau im Mühlkreis	48.46	14.35	04/416	Reichenau im Muehlkreis
+Feistritz am Wechsel	47.60	16.05	03/318
+Sankt Margarethen bei Knittelfeld	47.22	14.87	06/620
+Kirchschlag bei Linz	48.41	14.28	04/416
+Eitzing	48.24	13.43	04/412
+Fischbach	47.44	15.65	06/617
+Taxenbach	47.29	12.96	05/506
+Julbach	48.66	13.87	04/413
+Oberrohrbach	48.40	16.30	03/312
+Reith	48.27	14.24	04/410
+Oberndorf	47.62	12.22	07/705
+Reifnitz	46.61	14.18	02/204
+Heiligenkreuz im Lafnitztal	46.99	16.26	01/105
+Spital am Semmering	47.61	15.75	06/621
+Sankt Marienkirchen an der Polsenz	48.27	13.93	04/405
+Sankt Veit am Vogau	46.75	15.63	06/610
+Steinberg bei Ligist	46.98	15.22	06/616
+Baierdorf-Umgebung	47.29	15.71	06/617
+Silbertal	47.09	9.98	08/801
+Felben	47.28	12.48	05/506
+Antau	47.77	16.48	01/106
+Dobldorf	46.95	15.37	06/606
+Bildstein	47.45	9.77	08/802
+Hofmarkt	47.31	13.30	05/504
+Imsterberg	47.21	10.70	07/702
+Rutzenmoos	47.97	13.71	04/417
+Unterrohr	47.25	16.05	06/622
+Dürndorf	47.96	14.02	04/409	Duerndorf
+Hofkirchen an der Trattnach	48.22	13.74	04/408
+Stotzing	47.91	16.55	01/103
+Thening	48.26	14.17	04/410
+Sankt Jakob in Haus	47.50	12.55	07/704
+Sankt Agatha	48.39	13.88	04/408
+Auen	46.88	14.82	02/209
+Schrattenberg	48.72	16.72	03/316
+Strass im Zillertal	47.40	11.82	07/709
+Guntersdorf	48.65	16.05	03/310
+Güttenbach	47.16	16.29	01/104	Guettenbach
+Anger	47.27	15.69	06/617
+Neuhofen im Innkreis	48.19	13.47	04/412
+Regau	47.99	13.69	04/417
+St. Sebastian	47.78	15.31	06/621
+Rettenstein	47.35	13.22	05/504
+Taiskirchen im Innkreis	48.26	13.57	04/412
+Vorderstoder	47.71	14.23	04/409
+Kleinarl	47.28	13.32	05/504
+Köttmannsdorf	46.56	14.23	02/204	Koettmannsdorf
+Neustift an der Lafnitz	47.37	16.03	01/109
+Piringsdorf	47.45	16.42	01/108
+Wiesfleck	47.38	16.15	01/109
+Kleingaisfeld	47.03	15.21	06/616
+Urgental	47.41	15.24	06/621
+Hönigthal	47.08	15.57	06/606	Hoenigthal
+Rohrbach	47.05	15.29	06/606
+Statzing	48.27	14.43	04/411
+Wullersdorf	48.63	16.10	03/310
+Lanzendorf	48.56	16.58	03/316
+Lanzendorf	48.57	16.57	03/316
+Wolfsberg	46.84	14.84	02/209
+Edelstal	48.10	16.99	01/107
+Forst	46.98	15.45	06/606
+Kledering	48.13	16.44	03/307
+Mühlgraben	47.67	12.18	07/705	Muehlgraben
+Oberloisdorf	47.45	16.51	01/108
+Rabenstein an der Pielach	48.07	15.47	03/319
+Unteraigen	48.33	16.13	03/321
+Walpersbach	47.72	16.23	03/323
+Grossveitsch	47.59	15.47	06/621
+Staudach	47.31	15.95	06/622
+Duttendorf	48.15	12.85	04/404
+Lengau	48.01	13.22	04/404
+Rein	47.13	15.28	06/606
+Selpritsch	46.60	14.03	02/207
+Breitenwaida	48.52	16.07	03/310
+Dorfheim	47.43	12.84	05/506
+Gölsen	48.04	15.74	03/314	Goelsen
+Judenau	48.28	16.01	03/321
+Walbersdorf	47.74	16.42	01/106
+Hohenberg	47.91	15.62	03/314
+Schwarzenau	48.74	15.26	03/325
+Mitterndorf	47.95	14.00	04/409
+Muttendorf	46.93	15.37	06/606
+Untergroßau	47.10	15.81	06/617	Untergrossau
+Breitensee	48.24	16.88	03/308
+Sankt Michael am Bruckbach	48.02	14.60	03/305
+Wörschach	47.55	14.15	06/612	Woerschach
+Alt Lenzing	47.97	13.62	04/417
+Bleiberg-Kreuth	46.63	13.64	02/207
+Lindl	46.72	14.10	02/210
+Obersaifen	47.32	15.80	06/622
+Liebenfels	46.74	14.29	02/205
+Ossarn	48.27	15.72	03/319
+Unterpuchenau	48.33	14.23	04/416
+Gschaid bei Birkfeld	47.35	15.70	06/617
+Hofkirchen im Mühlkreis	48.48	13.81	04/413	Hofkirchen im Muehlkreis
+Strassen	46.75	12.48	07/707
+Hatzendorf	46.98	16.00	06/623
+Kleinwolkersdorf	47.75	16.25	03/323
+Kirchstetten	48.18	15.82	03/319
+Prebensdorf	47.13	15.78	06/617
+Wildendürnbach	48.76	16.50	03/316	Wildenduernbach
+Wundschuh	46.93	15.45	06/606
+Gampern	47.99	13.55	04/417
+Rauchenwarth	48.08	16.53	03/307
+Bernhardsthal	48.69	16.87	03/316
+Gurk	46.87	14.29	02/205
+Sankt Marein bei Graz-Umgebung	47.02	15.70	06/606
+Friedburg	48.02	13.25	04/404
+Hessenberg	47.40	15.02	06/611
+Raabs an der Thaya	48.85	15.50	03/322
+Bocksdorf	47.14	16.18	01/104
+Kleinstübing	47.18	15.32	06/606	Kleinstuebing
+Markt Sankt Martin	47.56	16.43	01/108
+Neukirchen am Walde	48.41	13.78	04/408
+Erla	48.20	14.57	03/305
+Galtür	46.97	10.18	07/706	Galtuer
+Weyregg	47.90	13.57	04/417
+Gerlos	47.22	12.03	07/709
+Ramseiden	47.42	12.87	05/506
+Gnas	46.87	15.83	06/623
+Höflein an der Donau	48.35	16.27	03/321	Hoeflein an der Donau
+Hörmsdorf	46.69	15.26	06/603	Hoermsdorf
+Mehrn	47.42	11.88	07/705
+Rapperswinkel	48.21	14.26	04/410
+Wattenberg	47.28	11.60	07/703
+Fügenberg	47.35	11.84	07/709	Fuegenberg
+Obere Fellach	46.63	13.81	02/202
+Schnifis	47.22	9.73	08/804
+Treffen	46.67	13.86	02/207
+Nitscha	47.13	15.75	06/617
+Allerheiligen	48.47	13.44	04/414
+Kobenz	47.25	14.85	06/620
+Niederrußbach	48.45	16.03	03/312	Niederrussbach
+Probstdorf	48.17	16.62	03/308
+Sankt Margarethen bei Lebring	46.86	15.53	06/610
+Neu-Anif	47.74	13.05	05/503
+Windorf	46.99	15.40	06/606
+Fraxern	47.31	9.67	08/804
+Lacken	48.38	14.09	04/416
+Würmla	48.25	15.86	03/321	Wuermla
+Panzendorf	46.75	12.47	07/707
+Untergrünburg	47.97	14.26	04/409	Untergruenburg
+Arnfels	46.68	15.40	06/610
+Lochen	48.01	13.18	04/404
+Öhndorf	48.21	14.19	04/410	OEhndorf
+Alberndorf in der Riedmark	48.41	14.41	04/416
+Zaubertal	48.30	14.25	04/410
+Oed	48.18	14.88	03/305
+Sankt Michael im Burgenland	47.13	16.27	01/104
+Weinburg	48.11	15.53	03/319
+Rehmen	47.32	10.00	08/802
+Sankt Radegund bei Graz	47.18	15.49	06/606
+Ainet	46.87	12.69	07/707
+Kleinsemmering	47.19	15.58	06/617
+Königsdorf	47.00	16.17	01/105	Koenigsdorf
+Griffen	46.70	14.73	02/208
+Fladnitz im Raabtal	46.99	15.79	06/623
+Utzenaich	48.28	13.46	04/412
+Filzmoos	47.43	13.52	05/504
+Weibern	48.18	13.70	04/408
+Taufkirchen an der Pram	48.41	13.54	04/414
+Bad Tatzmannsdorf	47.33	16.23	01/109
+Sebersdorf	47.19	15.99	06/622
+Ottenschlag	48.42	15.22	03/325
+Wipfing	48.05	13.99	04/418
+Schlatten	47.65	16.25	03/323
+Affental	47.24	15.59	06/617
+Allhaming	48.15	14.17	04/410
+Sankt Andrä	46.64	13.89	02/202	Sankt Andrae
+Sankt Veit im Mühlkreis	48.47	14.16	04/413	Sankt Veit im Muehlkreis
+Ardagger Markt	48.18	14.82	03/305
+Hartl	47.18	15.92	06/622
+Haslach	48.36	14.34	04/416
+Unterwald	48.02	14.47	04/415
+Annaberg im Lammertal	47.51	13.43	05/502
+Echsenbach	48.72	15.22	03/325
+Gobelsburg	48.46	15.70	03/313
+Pöckau	46.55	13.74	02/207	Poeckau
+Zemendorf	47.76	16.45	01/106
+Bad Leonfelden	48.52	14.29	04/416
+Kelchsau	47.38	12.13	07/704
+Söchau	47.03	16.02	06/622	Soechau
+Pertlstein	46.94	15.96	06/623
+Gaflenz	47.90	14.72	04/415
+Sankt Margarethen im Lungau	47.08	13.70	05/505
+Bad Kreuzen	48.27	14.81	04/411
+Burgauberg	47.15	16.12	01/104
+Lieserbrücke	46.83	13.48	02/206	Lieserbruecke
+Wienerherberg	48.06	16.55	03/307
+Krössenbach	47.28	12.82	05/506	Kroessenbach
+Loipersbach	47.72	16.12	03/318
+Oberschöckl	47.15	15.48	06/606	Oberschoeckl
+Rekawinkel	48.18	16.02	03/319
+Innermanzing	48.13	15.91	03/319
+Laimach	47.22	11.87	07/709
+Schweiggers	48.67	15.07	03/325
+Zöbing	48.49	15.69	03/313	Zoebing
+Arbing	48.23	14.70	04/411
+Dienersdorf	47.24	15.90	06/622
+Gaißau	47.71	13.20	05/502	Gaissau
+Gusswerk	47.74	15.31	06/621
+Hausmanning	47.91	14.12	04/409
+Königsbrunn im Weinviertel	48.35	16.41	03/312	Koenigsbrunn im Weinviertel
+Leiben	48.25	15.27	03/315
+Pöttelsdorf	47.75	16.44	01/106	Poettelsdorf
+Tösens	47.02	10.61	07/706	Toesens
+Grosssöding	47.00	15.30	06/616	Grosssoeding
+Nußdorf	46.83	12.80	07/707	Nussdorf
+Trautmannsdorf in Oststeiermark	46.88	15.88	06/623
+Unterolberndorf	48.43	16.48	03/316
+Buchkirchen	48.22	14.02	04/418
+Kreutern	47.72	13.59	04/407
+Rabnitz	47.15	15.52	06/606
+Rainfeld	48.05	15.71	03/314
+Sankt Andrä im Lungau	47.15	13.78	05/505	Sankt Andrae im Lungau
+Steinberg an der Rabnitz	47.47	16.49	01/108
+Gnies	47.10	15.85	06/617
+Göpfritz an der Wild	48.72	15.40	03/325	Goepfritz an der Wild
+Sankt Oswald bei Plankenwarth	47.09	15.28	06/606
+Sankt Peter am Ottersbach	46.80	15.76	06/623
+Södingberg	47.11	15.17	06/616	Soedingberg
+Unterwart	47.26	16.23	01/109
+Emmersdorf an der Donau	48.24	15.34	03/315
+Leitersdorf im Raabtal	46.94	15.93	06/623
+Oberfeistritz	47.26	15.70	06/617
+Dietenberg	47.00	15.22	06/616
+Tumeltsham	48.23	13.50	04/412
+Vorderweissenbach	48.55	14.22	04/416
+Kellau	47.61	13.18	05/502
+Waldzell	48.14	13.43	04/412
+Pöllau bei Gleisdorf	47.07	15.80	06/617	Poellau bei Gleisdorf
+Eggendorf im Traunkreis	48.13	14.14	04/410
+Hainzenberg	47.22	11.90	07/709
+Sankt Veit an der Gölsen	48.04	15.67	03/314	Sankt Veit an der Goelsen
+Dobermannsdorf	48.60	16.82	03/308
+Enzenreith	47.67	15.95	03/318
+Preding	47.18	15.65	06/617
+Siegersdorf	47.90	16.35	03/306
+Annenheim	46.66	13.90	02/207
+Löffelbach	47.28	15.93	06/622	Loeffelbach
+Summerau	48.55	14.44	04/406
+Alberndorf	48.70	16.10	03/310
+Sankt Leonhard im Pitztal	47.07	10.85	07/702
+Unternalb	48.74	15.96	03/310
+Steindorf	47.96	13.24	05/503
+Röschitz	48.67	15.89	03/311	Roeschitz
+Safenau	47.27	15.98	06/622
+Übersbach	47.02	16.06	06/622	UEbersbach
+Jainzen	47.72	13.62	04/407
+Lödersdorf I	46.96	15.95	06/623	Loedersdorf I
+Neuberg	47.45	13.48	05/504
+Neufellach	46.62	13.81	02/202
+Niederthan	48.18	14.00	04/403
+Siegenfeld	48.04	16.18	03/306
+Tresdorf	48.38	16.35	03/312
+Sankt Nikolai ob Draßling	46.81	15.66	06/610	Sankt Nikolai ob Drassling
+Sankt Peter in der Au Dorf	48.05	14.64	03/305
+Altlichtenwarth	48.64	16.80	03/316
+Brand	47.10	9.74	08/801
+Eibesthal	48.58	16.60	03/316
+Peisching	47.73	16.11	03/318
+Jabing	47.24	16.28	01/109
+Thüringerberg	47.21	9.78	08/801	Thueringerberg
+Wilfersdorf	48.28	16.10	03/321
+2.Bezirk	46.63	14.31	02/201
+Geinberg	48.26	13.29	04/412
+Gottsdorf	48.19	15.11	03/315
+Pankrazberg	47.32	11.82	07/709
+Gallbrunn	48.05	16.63	03/307
+Loipersdorf bei Fürstenfeld	47.00	16.10	06/622	Loipersdorf bei Fuerstenfeld
+Grosswilfersdorf	47.08	15.98	06/622
+Wagram ob der Traisen	48.36	15.71	03/319
+Paasdorf	48.53	16.53	03/316
+Rötz	47.12	15.32	06/606	Roetz
+Thaya	48.85	15.29	03/322
+Gemeinlebarn	48.34	15.81	03/319
+Weng im Innkreis	48.24	13.18	04/404
+Ebersberg	48.20	15.89	03/319
+Flöcking	47.09	15.67	06/617	Floecking
+Ludersdorf	47.10	15.69	06/617
+Altenmarkt bei Sankt Gallen	47.72	14.65	06/612
+Asperhofen	48.25	15.93	03/319
+Teufenbach	47.13	14.36	06/614
+Vordersee	47.75	13.25	05/503
+Sankt Anton im Montafon	47.12	9.87	08/801
+Au am Anzbach	48.20	15.92	03/319
+Dreistetten	47.86	16.10	03/323
+Kartitsch	46.73	12.50	07/707
+Palt	48.38	15.61	03/313
+Berg	46.75	13.13	02/206
+Brunn im Felde	48.43	15.70	03/313
+Goldwörth	48.33	14.10	04/416	Goldwoerth
+Graschuh	46.88	15.27	06/603
+Kukmirn	47.08	16.21	01/104
+Obergrünburg	47.95	14.25	04/409	Obergruenburg
+Reichersdorf	48.34	15.70	03/319
+Riegersbach	47.42	15.90	06/622
+Gerersdorf	48.20	15.56	03/319
+Mauthen	46.67	13.00	02/203
+Enzersberg	47.85	13.20	05/503
+Münichsthal	48.38	16.47	03/316	Muenichsthal
+Neudorf bei Parndorf	48.02	16.93	01/107
+Suben	48.41	13.43	04/414
+Pöllach	47.78	13.35	05/503	Poellach
+Ollersbach	48.19	15.84	03/319
+Leibsdorf	46.65	14.48	02/204
+Treubach	48.20	13.21	04/404
+Waisenegg	47.39	15.68	06/617
+Nikitsch	47.54	16.66	01/108
+Reichersdorf	46.60	14.37	02/204
+Mining	48.28	13.16	04/404
+Pertisau	47.44	11.69	07/709
+Blumegg	46.93	15.32	06/603
+Löbenau	47.38	13.48	05/504	Loebenau
+Raggal	47.21	9.84	08/801
+Dienten am Hochkönig	47.38	13.00	05/506	Dienten am Hochkoenig
+Heinrichsbrunn	48.24	14.53	04/411
+Karrösten	47.23	10.77	07/702	Karroesten
+Ringelsdorf	48.56	16.87	03/308
+Sankt Ulrich	46.61	13.92	02/202
+Wildenau	48.21	13.32	04/404
+Ehenbichl	47.47	10.70	07/708
+Hintersdorf	48.30	16.22	03/321
+Sankt Josef (Weststeiermark)	46.91	15.34	06/603
+Stadtschlaining	47.32	16.27	01/109
+Ligist	46.99	15.21	06/616
+Niederwaldkirchen	48.45	14.09	04/413
+Oberneuberg	47.32	15.87	06/622
+Hiesendorf	48.19	14.48	04/410
+Maiersdorf	47.82	16.06	03/323
+Kollmitzberg	48.18	14.87	03/305
+Lohnsburg	48.14	13.41	04/412
+Mellach	46.93	15.52	06/606
+Pernegg an der Mur	47.36	15.34	06/621
+Sigmundsherberg	48.68	15.75	03/311
+Untertweng	46.79	13.74	02/206
+Außervillgraten	46.79	12.43	07/707	Ausservillgraten
+Engerwitzdorf	48.35	14.44	04/416
+Gallzein	47.37	11.77	07/709
+Kirchenviertel	47.49	15.72	06/617
+Rutzing	48.21	14.19	04/410
+Oedt bei Feldbach	46.94	15.86	06/623
+Spielfeld	46.71	15.64	06/610
+Pachfurth	48.05	16.82	03/307
+Sankt Ulrich am Waasen	46.93	15.53	06/610
+Außerschmirn	47.08	11.53	07/703	Ausserschmirn
+Dobersberg	48.92	15.32	03/322
+Mollram	47.76	16.09	03/318
+Sankt Georgen	46.72	14.92	02/209
+Wanzenöd	48.05	14.48	03/305	Wanzenoed
+Winklern	46.87	12.87	02/206
+Pellendorf	48.10	16.45	03/307
+Pichl bei Wels	48.19	13.90	04/418
+Niederleis	48.55	16.40	03/316
+Stubenberg	47.24	15.80	06/622
+Atzenbrugg	48.29	15.91	03/321
+Raasdorf	48.25	16.57	03/308
+Werfenweng	47.46	13.26	05/504
+Zöbern	47.51	16.13	03/318	Zoebern
+Dietmanns	48.75	14.95	03/309
+Bischofstetten	48.12	15.47	03/315
+Haschendorf	47.89	16.34	03/323
+Unzmarkt	47.20	14.45	06/620
+Amaliendorf	48.83	15.08	03/309
+Potzneusiedl	48.05	16.95	01/107
+Hofkirchen	47.23	15.88	06/622
+Jakling	46.76	14.85	02/209
+Enzenkirchen	48.39	13.65	04/414
+Saxen	48.21	14.79	04/411
+Sonnberg	47.42	13.32	05/504
+Zeil-Pöllau	47.32	15.84	06/622	Zeil-Poellau
+Kleinreifling	47.82	14.63	04/415
+Weissbriach	46.68	13.25	02/203
+Willendorf am Steinfelde	47.79	16.06	03/318
+Holzhausen	48.22	14.10	04/418
+Rosenthal	47.25	12.25	05/506
+Stiwoll	47.10	15.22	06/606
+Bruckmühl	47.53	14.35	06/612	Bruckmuehl
+Eberstein	46.81	14.56	02/205
+Micheldorf	46.91	14.43	02/205
+Ravelsbach	48.55	15.85	03/310
+Gurten	48.24	13.34	04/412
+Putzleinsdorf	48.52	13.87	04/413
+Mils bei Imst	47.21	10.67	07/702
+Ramsau	47.84	14.26	04/409
+Grieselstein	46.95	16.12	01/105
+Kleinvassach	46.63	13.85	02/202
+Neuzeltweg	47.19	14.74	06/620
+Reitdorf	47.37	13.38	05/504
+Sittendorf	48.08	16.16	03/317
+Dellach im Drautal	46.74	13.08	02/206
+Guggenberg	47.88	13.33	04/417
+Hadres	48.71	16.13	03/310
+Schottwien	47.66	15.87	03/318
+Unteramt	48.00	15.04	03/320
+Dürnberg	48.34	14.21	04/416	Duernberg
+Edelsbach bei Feldbach	46.99	15.84	06/623
+Forstviertel	47.15	15.35	06/606
+Grasberg	47.88	13.73	04/407
+Heissingfelding	47.16	13.11	05/504
+Liesfeld	47.48	12.00	07/705
+Niederhollabrunn	48.45	16.30	03/312
+Obergänserndorf	48.42	16.37	03/312	Obergaenserndorf
+Jedenspeigen	48.50	16.87	03/308
+Mühling	48.10	15.13	03/320	Muehling
+4.Bezirk	46.62	14.31	02/201
+Gemmersdorf	46.75	14.92	02/209
+Sulzbach	47.70	13.62	04/407
+Kaumberg	48.02	15.90	03/314
+Nöchling	48.22	14.98	03/315	Noechling
+Pratsdorf	47.96	14.05	04/409
+Steinberg	47.07	15.32	06/606
+Paternion	46.71	13.64	02/207
+Hippach-Schwendberg	47.20	11.85	07/709
+Windhaag bei Perg	48.29	14.68	04/411
+Mooskirchen	46.98	15.28	06/616
+Reuthe	47.37	9.89	08/802
+Eitweg	46.77	14.88	02/209
+Edelsgrub	47.03	15.60	06/606
+Hart bei Eggersdorf	47.15	15.57	06/606
+Oberndorf bei Schwanenstadt	48.06	13.76	04/417
+Feistritz bei Knittelfeld	47.27	14.89	06/620
+Edramsberg	48.31	14.17	04/410
+Gortipohl	47.01	10.00	08/801
+Sonnberg	47.45	12.73	05/506
+Tumpen	47.17	10.90	07/702
+Kleinzell	47.98	15.74	03/314
+Mühlbach	48.30	14.19	04/410	Muehlbach
+Oberweg	47.13	11.52	07/703
+Zell am Moos	47.90	13.32	04/417
+Sarasdorf	48.02	16.68	03/307
+Schwaighofen	47.83	13.14	05/503
+Tal	47.27	9.70	08/804
+Burgkirchen	48.20	13.10	04/404
+Esternberg	48.54	13.57	04/414
+Golling	48.20	15.18	03/315
+Hundsheim	48.12	16.94	03/307
+Sankt Marein bei Graz-Markt	47.02	15.69	06/606
+Karnburg	46.69	14.31	02/204
+Dorf Au	48.07	15.46	03/319
+Anger	47.77	13.23	05/503
+Rosenau am Hengstpass	47.71	14.39	04/409
+Arbesbach	48.49	14.95	03/325
+Baumgartenberg	48.21	14.74	04/411
+Jormannsdorf	47.35	16.22	01/109
+Altenhof am Hausruck	48.13	13.68	04/408
+Dorf	47.90	13.95	04/407
+Nötsch bei Bleiberg	46.62	13.65	02/207	Noetsch bei Bleiberg
+Sitzendorf an der Schmida	48.60	15.94	03/310
+Eggendorf	47.30	16.01	06/622
+Dörnbach	48.28	14.20	04/410	Doernbach
+Untermieming	47.29	10.98	07/702
+Innertreffling	48.35	14.38	04/416
+Strem	47.04	16.41	01/104
+Thernberg	47.65	16.18	03/318
+Arzberg	47.89	14.48	04/415
+Dechantskirchen	47.42	16.02	06/622
+Haringsee	48.19	16.79	03/308
+Kraig	46.81	14.37	02/205
+Mitterhausleiten	48.08	14.72	03/305
+Riegersburg	47.00	15.93	06/623
+Großklein	46.74	15.44	06/610	Grossklein
+Klein-Engersdorf	48.33	16.38	03/312
+Sankt Jakob	46.55	14.06	02/207
+Lenzing	47.45	12.82	05/506
+Oberhaag	46.69	15.33	06/610
+Feistritz an der Gail	46.58	13.61	02/207
+Hirnsdorf	47.19	15.83	06/622
+Land-Übelbach	47.22	15.26	06/606	Land-UEbelbach
+Tolleterau	48.23	13.78	04/408
+Bruck am Ziller	47.39	11.85	07/709
+Krenglbach	48.21	13.96	04/418
+Pittermann	47.42	15.78	06/622
+Deutsch Jahrndorf	48.01	17.11	01/107
+Oberwang	47.87	13.43	04/417
+Laimbach am Ostrong	48.32	15.12	03/315
+Gschwandt	47.63	13.62	04/407
+Mogersdorf	46.95	16.23	01/105
+Feld am See	46.78	13.75	02/207
+Kaunertal	47.03	10.75	07/706
+Rückersdorf	48.39	16.37	03/312	Rueckersdorf
+Scheiblingkirchen	47.66	16.13	03/318
+Siebenhaus	47.93	16.23	03/306
+Abfaltersbach	46.76	12.53	07/707
+Unterfreundorf	48.26	13.94	04/405
+Unterlamm	46.98	16.06	06/623
+Biberwier	47.38	10.90	07/708
+Heiligkreuz	47.29	11.49	07/703
+Weitersfeld	48.78	15.81	03/311
+Sankt Konrad	47.91	13.89	04/407
+Stronsdorf	48.65	16.30	03/316
+Unterweissenbach	46.95	15.85	06/623
+Gaisberg	47.85	13.34	04/417
+Obervellach	46.94	13.20	02/206
+Unterfrauenhaid	47.57	16.50	01/108
+Übersaxen	47.25	9.67	08/804	UEbersaxen
+Kliening	46.95	14.77	02/209
+Neuda	48.20	15.18	03/315
+Strengberg	48.14	14.65	03/305
+Wiesen	47.95	13.75	04/407
+Gleichenberg Dorf	46.88	15.90	06/623
+Saubersdorf	47.79	16.12	03/318
+Hub	47.15	15.42	06/606
+Mitterlimberg	46.74	15.24	06/603
+Gries im Sellrain	47.20	11.16	07/703
+Schiltern	48.52	15.62	03/313
+Stangental	48.01	15.58	03/314
+Viehdorf	48.15	14.89	03/305
+Gossendorf	46.91	15.93	06/623
+Lackendorf	47.59	16.50	01/108
+Sankt Peter am Kammersberg	47.19	14.18	06/614
+Harmannsdorf	48.40	16.37	03/312
+Neuhaus	48.00	16.05	03/306
+Sonnberg	48.54	16.06	03/310
+Jadorf	47.64	13.15	05/502
+Lumplgraben	47.87	14.53	04/415
+Miesenbach	47.84	15.98	03/323
+Sandl	48.56	14.64	04/406
+Baldramsdorf	46.80	13.45	02/206
+Pram	48.24	13.61	04/408
+Gois	47.77	12.97	05/503
+Langau	48.83	15.72	03/311
+Peilstein im Mühlviertel	48.62	13.90	04/413	Peilstein im Muehlviertel
+Ratschendorf	46.74	15.82	06/623
+Vornholz	47.40	15.83	06/622
+Zeil	47.26	15.81	06/622
+Karres	47.22	10.78	07/702
+Konradsheim	47.95	14.72	03/303
+Lixlau	47.99	13.66	04/417
+Obertressen	47.62	13.78	06/612
+Stein	48.19	15.98	03/319
+Hauskirchen	48.61	16.76	03/308
+Krensdorf	47.79	16.41	01/106
+Unterretzbach	48.77	16.00	03/310
+Puch bei Weiz	47.22	15.73	06/617
+Trasdorf	48.31	15.88	03/321
+Wängle	47.49	10.69	07/708	Waengle
+Edelhof	48.12	14.56	03/305
+Kematen am Innbach	48.18	13.86	04/408
+Maierhof	48.16	13.57	04/412
+Wald am Arlberg	47.13	10.03	08/801
+Gösselsdorf	46.57	14.64	02/208	Goesselsdorf
+Leombach	48.12	14.08	04/418
+Suetschach	46.53	14.16	02/204
+Vorstadt	47.20	14.28	06/614
+Zilling	47.85	13.10	05/503
+Wolfpassing	48.08	15.06	03/320
+Wolfsberg im Schwarzautal	46.84	15.66	06/610
+Wernberg	46.62	13.93	02/207
+Ehrenschachen	47.41	16.05	06/622
+Krummnußbaum an der Donauuferbahn	48.22	15.17	03/315	Krummnussbaum an der Donauuferbahn
+Raggendorf	48.39	16.66	03/308
+Seibersdorf	47.96	16.52	03/306
+Sigharting	48.40	13.60	04/414
+Flattendorf	47.27	15.92	06/622
+Landscha bei Weiz	47.23	15.63	06/617
+Niederwölz	47.15	14.37	06/614	Niederwoelz
+Obertraun	47.56	13.69	04/407
+Viehhofen	47.37	12.73	05/506
+Mönichkirchen	47.51	16.03	03/318	Moenichkirchen
+Schöfens	47.13	11.46	07/703	Schoefens
+Mettmach	48.17	13.34	04/412
+Wald	47.20	10.77	07/702
+Weißenbach	47.42	13.78	06/612	Weissenbach
+Eck	47.92	13.78	04/407
+Puch	46.67	13.76	02/207
+Bad Gams	46.87	15.22	06/603
+Neu-Terfens	47.32	11.64	07/709
+Oberpiesting	47.88	16.10	03/323
+Nestelbach im Ilztal	47.09	15.88	06/622
+Oberzeiring	47.25	14.48	06/620
+Pirching am Traubenberg	46.95	15.60	06/623
+Fraham	48.28	14.03	04/405
+Fölz	47.53	15.23	06/621	Foelz
+Karlstein	48.88	15.40	03/322
+Krakaudorf	47.18	14.02	06/614
+Leitzersdorf	48.42	16.25	03/312
+Sankt Andrä an der Traisen	48.30	15.72	03/319	Sankt Andrae an der Traisen
+Ebersdorf	46.58	14.78	02/208
+Langschlag	48.57	14.88	03/325
+Sankt Jakob	47.14	10.29	07/706
+Sankt Margarethen an der Sierning	48.16	15.49	03/319
+Gries bei Oberndorf	48.07	15.21	03/320
+Schmitten	47.33	12.78	05/506
+Thenneberg	48.02	15.97	03/306
+Wasenbruck	47.99	16.56	03/307
+Loidesthal	48.48	16.75	03/308
+Raabau	46.96	15.91	06/623
+Elsbach	48.25	16.05	03/321
+Grosssteinbach	47.15	15.88	06/622
+Grub	48.08	16.11	03/317
+Göritz	47.49	15.33	06/621	Goeritz
+Pichling bei Mooskirchen	47.01	15.27	06/616
+Bürserberg	47.15	9.78	08/801	Buerserberg
+Takern Zwei	47.03	15.77	06/617
+Goldgeben	48.39	16.12	03/312
+Grünbach	48.54	14.54	04/406	Gruenbach
+Pichl	47.39	13.61	06/612
+Sankt Andrä	47.02	12.37	07/707	Sankt Andrae
+Gersdorf an der Feistritz	47.16	15.85	06/617
+Alt-Dietmanns	48.79	15.38	03/322
+Engabrunn	48.45	15.76	03/313
+Rien	47.97	14.75	03/303
+Sankt Michael ob Bleiburg	46.58	14.74	02/208
+Schlossberg	46.65	15.48	06/610
+Altenmarkt bei Fürstenfeld	47.07	16.05	06/622	Altenmarkt bei Fuerstenfeld
+Obersulz	48.50	16.67	03/308
+Pistorf	46.77	15.37	06/610
+Atzing	47.36	12.80	05/506
+Ramsau	48.00	15.80	03/314
+Kaisersdorf	47.54	16.39	01/108
+Sankt Leonhard bei Freistadt	48.44	14.68	04/406
+Steindorf	47.29	12.64	05/506
+Unterhart	48.20	14.08	04/418
+Hüttschlag	47.18	13.23	05/504	Huettschlag
+Mantscha	47.03	15.36	06/606
+Oberschauersberg	48.13	14.01	04/418
+Palbersdorf	47.52	15.24	06/621
+Ranten	47.16	14.08	06/614
+Großkufhaus	47.92	13.74	04/407	Grosskufhaus
+Seibersdorf am Hammerwald	47.33	15.99	06/622
+Hirschegg	47.02	14.96	06/616
+Lutzmannsburg	47.46	16.64	01/108
+Strienzing	47.98	14.10	04/409
+Fresach	46.72	13.69	02/207
+Laa	46.95	15.42	06/606
+Raglitz	47.75	16.05	03/318
+Warth	47.65	16.12	03/318
+Rax	46.94	16.17	01/105
+Sankt Martin	47.10	13.65	05/505
+Artstetten	48.25	15.21	03/315
+Boder	47.53	14.38	06/612
+Erl	47.68	12.18	07/705
+Ferndorf	46.74	13.63	02/207
+Königsberg	47.58	16.13	03/318	Koenigsberg
+Höfen	48.15	13.13	04/404	Hoefen
+Kautzen	48.93	15.24	03/322
+Unterbuch	47.23	15.99	06/622
+Vorderschneeberg	47.14	13.11	05/504
+Weissenstein	46.69	13.73	02/207
+Wernstein am Inn	48.51	13.46	04/414
+Wettmannstätten	46.83	15.39	06/603	Wettmannstaetten
+Ramingstein	47.07	13.84	05/505
+Gaishorn	47.49	14.55	06/612
+Halbenrain	46.72	15.95	06/623
+Vomperbach	47.33	11.67	07/709
+Mühlbach	47.92	13.02	05/503	Muehlbach
+Stanz bei Landeck	47.15	10.55	07/706
+Vorderbruck	47.88	15.91	03/323
+Altnagelberg	48.85	15.00	03/309
+Fötschach	46.67	15.49	06/610	Foetschach
+Goritschach	46.61	13.81	02/202
+Neuaigen	48.35	16.02	03/321
+Sankt Ulrich	46.75	14.12	02/210
+Statz	47.12	11.45	07/703
+Buch	47.49	9.82	08/802
+Gassing	47.47	15.34	06/621
+Niederaigen	47.57	15.50	06/621
+Rabenwald	47.40	15.90	06/622
+Reichendorf	47.19	15.76	06/617
+Stummerberg	47.28	11.92	07/709
+Durchholzen	47.63	12.28	07/705
+Kopfing im Innkreis	48.44	13.66	04/414
+Matzing	47.95	13.07	05/503
+Gradenberg	47.08	15.07	06/616
+Niederthalheim	48.10	13.77	04/417
+Palterndorf	48.58	16.82	03/308
+Pians	47.13	10.51	07/706
+Sankt Martin an der Raab	46.92	16.13	01/105
+Göstling an der Ybbs	47.81	14.94	03/320	Goestling an der Ybbs
+Sankt Peter	46.67	14.18	02/204
+Ahorn	47.71	13.60	04/407
+Feuersbrunn	48.44	15.79	03/321
+Fladnitz an der Teichalm	47.29	15.48	06/617
+Jaritzberg	47.08	15.26	06/606
+Mitterland	47.59	12.10	07/705
+Reith	48.29	14.18	04/410
+Rohrberg	47.23	11.92	07/709
+Zellach	46.86	14.85	02/209
+Kaufing	48.06	13.80	04/417
+Oberpetersdorf	47.62	16.38	01/108
+Kallham	48.28	13.71	04/408
+Kothvogel	46.88	15.25	06/603
+Mannersdorf an der Rabnitz	47.43	16.53	01/108
+Niederabsdorf	48.57	16.85	03/308
+Pischeldorf	46.68	14.45	02/204
+Schärding Innere Stadt	48.46	13.43	04/414	Schaerding Innere Stadt
+Sankt Georgen an der Stiefing	46.87	15.58	06/610
+Laintal	47.43	15.04	06/611
+Moosdorf	48.04	12.99	04/404
+Sankt Lorenzen ob Murau	47.10	14.09	06/614
+Schönberg	48.52	15.70	03/313	Schoenberg
+Wang	48.05	15.03	03/320
+Bergheim	48.36	14.05	04/416
+Malta	46.95	13.51	02/206
+Tainach	46.63	14.53	02/208
+Dellach	46.66	13.08	02/203
+Hofstätten an der Raab	47.08	15.74	06/617	Hofstaetten an der Raab
+Lammertal	47.50	13.37	05/504
+Obermillstatt	46.81	13.60	02/206
+Burgfried	46.88	15.83	06/623
+Kautendorf	48.67	16.48	03/316
+Markt	47.74	13.45	04/407
+Oberaich	47.40	15.22	06/621
+Steyrling	47.81	14.13	04/409
+Tauplitz	47.56	14.01	06/612
+Groß Sierning	48.19	15.46	03/319	Gross Sierning
+Neudauberg	47.17	16.12	01/104
+Seckau	47.27	14.79	06/620
+Faistenau	47.78	13.23	05/503
+Hirnreit	47.43	12.78	05/506
+Kirchbach	48.29	16.20	03/321
+Großkadolz	48.71	16.19	03/310	Grosskadolz
+Möderbrugg	47.28	14.48	06/620	Moederbrugg
+Pubersdorf	46.65	14.43	02/204
+Drasenhofen	48.75	16.65	03/316
+Lind	46.77	13.36	02/206
+Pfons	47.14	11.46	07/703
+Sankt Johann am Wimberg	48.49	14.13	04/413
+Wittau	48.18	16.60	03/308
+Brunn	46.95	16.02	06/623
+Graben	48.10	13.90	04/418
+Pilgersdorf	47.44	16.35	01/108
+Steinhaus am Semmering	47.62	15.80	06/621
+Wolfpassing an der Hochleithen	48.45	16.53	03/316
+Haid	47.41	12.82	05/506
+Limbach im Burgenland	47.07	16.17	01/104
+Loimersdorf	48.17	16.83	03/308
+Mauer bei Melk	48.23	15.42	03/315
+Neußerling	48.43	14.17	04/416	Neusserling
+Sankt Georgen am Walde	48.36	14.90	04/411
+Schleifen	46.83	14.83	02/209
+Frauenburg	47.20	14.43	06/620
+Mainsdorf	46.77	15.20	06/603
+Neusiedl	47.08	16.18	01/104
+Neustadtl-Markt	48.19	14.90	03/305
+Weitersfeld an der Mur	46.70	15.72	06/610
+Weng	47.32	13.08	05/504
+Eschenau	48.05	15.57	03/314
+Heiligenkreuz	48.06	16.12	03/306
+Losensteinleiten	48.12	14.36	04/415
+Mettersdorf am Saßbach	46.81	15.71	06/623	Mettersdorf am Sassbach
+Stixneusiedl	48.05	16.68	03/307
+Ebendorf	48.56	16.60	03/316
+Egelsdorf	47.12	15.82	06/617
+Großmugl	48.50	16.23	03/312	Grossmugl
+Häselgehr	47.32	10.50	07/708	Haeselgehr
+Möggers	47.56	9.82	08/802	Moeggers
+Siedlung	48.08	13.56	04/417
+Altenmarkt an der Triesting	48.02	16.00	03/306
+Getzersdorf	48.33	15.70	03/319
+Stöttera	47.77	16.46	01/106	Stoettera
+Bubing	48.45	13.46	04/414
+Imbach	48.44	15.57	03/313
+Maierhof	48.24	13.46	04/412
+Klösterle	47.13	10.08	08/801	Kloesterle
+Kristen	47.24	11.29	07/703
+Nikolsdorf	46.79	12.91	07/707
+Rettenschöss	47.66	12.27	07/705	Rettenschoess
+Unken	47.65	12.73	05/506
+Vorderschroffenau	47.80	13.19	05/503
+Oberletzen	47.52	10.70	07/708
+Mauern	47.10	11.47	07/703
+Obritz	48.70	16.15	03/310
+Christkindl	48.04	14.39	04/415
+Kaltschach	46.62	13.95	02/207
+Mittlern	46.60	14.72	02/208
+Theiss	48.40	15.69	03/313
+Wankham	48.00	13.73	04/417
+Forstau	47.38	13.56	05/504
+Mühlgang	48.14	15.62	03/302	Muehlgang
+Pattigham	48.16	13.48	04/412
+Friedrichsdorf	48.17	13.06	04/404
+Sankt Johann in Engstetten	48.07	14.62	03/305
+Unterneuberg	47.32	15.85	06/622
+Unterstinkenbrunn	48.67	16.35	03/316
+Heiterwang	47.45	10.75	07/708
+Ladis	47.07	10.65	07/706
+Neuhofen	47.55	13.93	06/612
+Rüstorf	48.04	13.79	04/417	Ruestorf
+Kleinraming	48.00	14.48	04/415
+Pischelsdorf	48.00	16.57	03/307
+Puchen	47.63	13.76	06/612
+Brodersdorf	47.11	15.65	06/606
+Glaubendorf	48.51	15.94	03/310
+Limbach	48.15	14.66	03/305
+Wilfersdorf bei Gleisdorf	47.11	15.67	06/617
+Himmelberg	46.76	14.03	02/210
+Höch	47.37	13.38	05/504	Hoech
+Maria Gail	46.59	13.88	02/202
+Ipfdorf	48.23	14.40	04/410
+Schönfeld	48.19	15.86	03/319	Schoenfeld
+Weng im Gesäuse	47.60	14.50	06/612	Weng im Gesaeuse
+Felgitsch	46.94	15.58	06/610
+Hollenstein an der Ybbs	47.80	14.77	03/305
+Mailberg	48.67	16.18	03/310
+Leitersdorf bei Hartberg	47.15	16.03	06/622
+Markstein	46.70	14.11	02/210
+Sankt Kathrein am Offenegg I Viertel	47.30	15.58	06/617
+Ursprung	47.13	15.43	06/606
+Kirchenviertel	47.47	15.79	06/622
+Rohrbrunn	47.12	16.12	01/105
+Aufhausen	47.30	12.76	05/506
+Beschling	47.19	9.68	08/801
+Blindendorf	48.27	14.49	04/411
+Falkenstein	48.72	16.58	03/316
+Kauns	47.08	10.69	07/706
+Nussdorf ob der Traisen	48.35	15.70	03/319
+Pfalzau	48.16	16.06	03/319
+Grosspertholz	48.63	14.82	03/309
+Hanfthal	48.70	16.37	03/316
+Seggauberg	46.77	15.52	06/610
+Unterbergern	48.37	15.55	03/313
+Grünbichl	48.35	14.52	04/406	Gruenbichl
+Sankt Peter am Hart	48.25	13.10	04/404
+Wörtherberg	47.21	12.98	05/506	Woertherberg
+Loretto	47.92	16.52	01/103
+Otterthal	47.62	15.93	03/318
+Sankt Georgen in der Klaus	47.98	14.70	03/303
+Sankt Jakob am Thurn	47.73	13.10	05/502
+Oberlangenberg	47.64	13.19	05/502
+Sankt Peter im Sulmtal	46.76	15.25	06/603
+Semmering	47.63	15.83	03/318
+Wasserhofen	46.62	14.62	02/208
+Matzleinsdorf	48.20	15.27	03/315
+Puchegg	47.38	15.89	06/622
+Gansbach	48.31	15.47	03/315
+Kleinsölk	47.39	13.94	06/612	Kleinsoelk
+Maria Elend	46.53	14.09	02/207
+Stallhof	46.88	15.28	06/603
+Zeller-Fusch	47.23	12.83	05/506
+Helfenstein	47.33	11.87	07/709
+Marktl	48.02	15.60	03/314
+Rudersbach	48.45	14.30	04/416
+Wartmannstetten	47.69	16.08	03/318
+Hargelsberg	48.15	14.43	04/410
+Kirchdorf	47.37	15.33	06/621
+Wirts	47.93	14.76	03/303
+Entschendorf bei Gleisdorf	47.05	15.70	06/617
+Langwies	47.77	13.72	04/407
+Leisach	46.81	12.75	07/707
+Mitterfladnitz	47.01	15.80	06/623
+Muthmannsdorf	47.84	16.11	03/323
+Sonntagberg	48.00	14.76	03/305
+Weidlingbach	48.27	16.25	03/321
+Deutsch Tschantschendorf	47.11	16.29	01/104
+Irnfritz	48.74	15.56	03/311
+Ritzing	46.85	14.84	02/209
+Sankt Kathrein am Offenegg II Viertel	47.33	15.57	06/617
+Dörfl	48.02	15.60	03/314	Doerfl
+Eltendorf	47.01	16.20	01/105
+Lind bei Scheifling	47.16	14.40	06/614
+Oberndorf	47.95	13.85	04/407
+Plankenwarth	47.09	15.31	06/606
+Steinhäusl	48.16	15.95	03/319	Steinhaeusl
+Teufelhof	48.19	15.61	03/302
+Grafendorf	46.66	13.11	02/203
+Käferheim	47.78	12.95	05/503	Kaeferheim
+Obernalb	48.75	15.94	03/310
+Rindbach	47.81	13.79	04/407
+Au	47.56	13.34	05/502
+Dörfl im Burgenland	47.48	16.48	01/108	Doerfl im Burgenland
+Empersdorf	47.00	15.60	06/610
+Neustift im Mühlkreis	48.53	13.76	04/413	Neustift im Muehlkreis
+Nikelsdorf	46.71	13.65	02/207
+Sankt Lorenzen bei Knittelfeld	47.25	14.90	06/620
+Wörterberg	47.22	16.10	01/104	Woerterberg
+Schwand im Innkreis	48.18	12.97	04/404
+Kehlhof	47.57	13.35	05/502
+Laaben	48.11	15.88	03/319
+Nussdorf am Attersee	47.88	13.52	04/417
+Amlach	46.82	12.76	07/707
+Eichberg-Trautenburg	46.69	15.45	06/610
+Föhrenau	47.74	16.20	03/318	Foehrenau
+Göttsbach	48.17	15.07	03/315	Goettsbach
+Ibm	48.07	12.97	04/404
+Neubach	47.49	13.40	05/502
+Rothenthurm	47.17	14.61	06/620
+Veichter	48.37	14.52	04/406
+Buchschachen	47.32	16.10	01/109
+Hohenzell	48.19	13.54	04/412
+Rettenegg	47.53	15.78	06/617
+Bichlbach	47.42	10.79	07/708
+Drosendorf	48.87	15.62	03/311
+Gosdorf	46.73	15.79	06/623
+Rinnegg	47.16	15.49	06/606
+Stollhof	47.83	16.07	03/323
+Windhaag bei Freistadt	48.59	14.56	04/406
+Lend	47.30	13.05	05/506
+Oberpuchenau	48.32	14.22	04/416
+Sankt Michael	46.83	14.80	02/209
+Vals	47.05	11.53	07/703
+Weifersdorf	48.13	14.23	04/410
+Frojach	47.13	14.31	06/614
+Hitzing	48.27	14.20	04/410
+Timmersdorf	47.38	14.96	06/611
+Zehetner	47.96	14.28	04/409
+Bachmanning	48.13	13.79	04/418
+Karnerviertel	47.47	15.89	06/622
+Neudorf bei Ilz	47.08	15.95	06/622
+Stetteldorf am Wagram	48.41	16.02	03/312
+Bad Blumau	47.12	16.05	06/622
+Grosswarasdorf	47.54	16.55	01/108
+Kleinsöll	47.49	11.99	07/705	Kleinsoell
+Pfaffendorf	47.18	14.73	06/620
+Stanzach	47.38	10.57	07/708
+Thor	47.42	12.84	05/506
+Arbesthal	48.07	16.70	03/307
+Klaus an der Pyhrnbahn	47.83	14.16	04/409
+Latschach ober dem Faakersee	46.56	13.93	02/207
+Leutschach	46.67	15.47	06/610
+Katsch an der Mur	47.15	14.28	06/614
+Leogang	47.44	12.76	05/506
+Moosham	47.94	13.83	04/407
+Mönchdorf	48.36	14.79	04/406	Moenchdorf
+Untersee	47.62	13.65	04/407
+Hirschbach	48.74	15.13	03/309
+Köppling	47.01	15.24	06/616	Koeppling
+Mitterperwend	48.21	14.09	04/418
+Weitensfeld	46.85	14.19	02/205
+Altneudörfl	46.70	15.97	06/623	Altneudoerfl
+Oberbairing	48.37	14.30	04/416
+Riegersdorf	46.55	13.78	02/207
+Lindenthal	47.57	13.38	05/502
+Oberkrimml	47.22	12.17	05/506
+Tarsdorf	48.08	12.83	04/404
+Trattenbach	47.60	15.87	03/318
+Ollern	48.27	16.08	03/321
+Sankt Bartholomä	47.05	15.26	06/606	Sankt Bartholomae
+See	47.30	10.97	07/702
+Absdorf	48.31	15.62	03/319
+Dietersdorf bei Fürstenfeld	47.02	16.10	06/622	Dietersdorf bei Fuerstenfeld
+Haselsdorfberg	46.98	15.33	06/606
+Kettlasbrunn	48.55	16.65	03/316
+Schiedlberg	48.09	14.26	04/415
+Türkstetten	48.37	14.21	04/416	Tuerkstetten
+Grosshart	47.17	15.95	06/622
+Hautzendorf	48.44	16.49	03/316
+Rudmanns	48.60	15.21	03/325
+Schildbach	47.27	15.95	06/622
+Schiltern	47.70	16.17	03/318
+Wimpassing an der Pielach	48.22	15.48	03/319
+Hinterthiersee	47.58	12.07	07/705
+Kirchberg	48.26	14.16	04/410
+Urscha	47.09	15.71	06/617
+Fresen	47.27	15.71	06/617
+Groß-Inzersdorf	48.53	16.76	03/308	Gross-Inzersdorf
+Kronberg	48.42	16.52	03/316
+Raning	46.85	15.82	06/623
+Markt Neuhodis	47.30	16.40	01/109
+Wollsdorf	47.14	15.69	06/617
+Großriedenthal	48.48	15.87	03/321	Grossriedenthal
+Hüttendorf	48.56	16.54	03/316	Huettendorf
+Kirchbach	46.64	13.18	02/203
+Unterschützen	47.32	16.20	01/109	Unterschuetzen
+Edlbach	47.71	14.34	04/409
+Guggenthal	47.82	13.10	05/503
+Wagerberg	47.17	16.03	06/622
+Friedersbach	48.58	15.27	03/325
+Nachdemsee	47.87	13.77	04/407
+Neulandskron	46.63	13.87	02/202
+Sankt Lorenzen am Wechsel	47.44	15.95	06/622
+Sulz bei Gleisdorf	47.07	15.73	06/617
+Unterfriesach	47.17	15.33	06/606
+Prätis	47.35	15.81	06/622	Praetis
+Sankt Georgen bei Neumarkt	47.07	14.44	06/614
+Sautern	47.71	16.15	03/318
+Hasenufer	48.20	14.22	04/410
+Hohenbrugg an der Raab	46.95	16.07	06/623
+Innere Stadt	46.62	14.31	02/201
+Kleinreith	47.94	13.80	04/407
+Landl	47.58	12.03	07/705
+Lichendorf	46.71	15.70	06/610
+Schwaighof	47.36	13.33	05/504
+Zettling	46.95	15.43	06/606
+Aistersheim	48.19	13.74	04/408
+Muntigl	47.85	13.01	05/503
+Eckartsau	48.15	16.80	03/308
+Garsten Nord	48.03	14.39	04/415
+Herzogsdorf	48.43	14.11	04/416
+Jesdorf	47.28	12.65	05/506
+Oberradlberg	48.24	15.67	03/302
+Schalkham	47.93	13.22	05/503
+Wanghausen	48.15	12.82	04/404
+Mannersdorf an der March	48.39	16.84	03/308
+Niederottensheim	48.34	14.19	04/416
+Traboch	47.38	14.99	06/611
+Bad Schönau	47.49	16.23	03/323	Bad Schoenau
+Mischendorf	47.19	16.31	01/109
+Sankt Kathrein am Hauenstein	47.49	15.69	06/617
+Tobadill	47.13	10.51	07/706
+Kirchberg am Walde	48.72	15.09	03/309
+Sankt Blasen	47.08	14.30	06/614
+Wald am Schoberpaß	47.45	14.68	06/611	Wald am Schoberpass
+Hollenthon	47.59	16.26	03/323
+Oberweg	47.15	14.63	06/620
+Hieflau	47.61	14.75	06/612
+Rohrau	48.07	16.85	03/307
+Gerlosberg	47.22	11.93	07/709
+Rastenfeld	48.57	15.33	03/313
+Waldkirchen an der Thaya	48.93	15.35	03/322
+Hernstein	47.89	16.11	03/306
+Kasten bei Böheimkirchen	48.15	15.78	03/319	Kasten bei Boeheimkirchen
+Sibratsgfäll	47.43	10.04	08/802	Sibratsgfaell
+Arzberg	47.25	15.52	06/617
+Steindorf am Ossiacher See	46.70	14.01	02/210
+Gams bei Hieflau	47.67	14.78	06/612
+Mariastein	47.53	12.05	07/705
+Reinsberg	47.99	15.07	03/320
+Schildorn	48.15	13.46	04/412
+Stall	46.89	13.04	02/206
+Schäffern	47.48	16.11	06/622	Schaeffern
+Altenburg	48.65	15.59	03/311
+Hofamt Priel	48.20	15.08	03/315
+Hollersbach im Pinzgau	47.28	12.42	05/506
+Sankt Georgen an der Leys	48.03	15.23	03/320
+Atzbach	48.08	13.70	04/417
+Neuhaus am Klausenbach	46.87	16.03	01/105
+Gschnitz	47.04	11.35	07/703
+Eggern	48.91	15.15	03/309
+Martinsberg	48.38	15.15	03/325
+Krakauhintermühlen	47.18	13.98	06/614	Krakauhintermuehlen
+Metnitz	46.98	14.22	02/205
+Rosegg	46.59	14.02	02/207
+Großsölk	47.42	13.97	06/612	Grosssoelk
+Koppl	47.81	13.16	05/503
+Schlaiten	46.88	12.65	07/707
+Stein	47.00	16.09	06/622
+Studenzen	47.01	15.75	06/623
+Desselbrunn	48.02	13.77	04/417
+Geboltskirchen	48.15	13.63	04/408
+Obertilliach	46.71	12.61	07/707
+Sankt Nikolai im Sölktal	47.32	14.05	06/612	Sankt Nikolai im Soelktal
+Bierbaum am Auersbach	46.83	15.79	06/623
+Michaelnbach	48.29	13.83	04/408
+Hohenau an der Raab	47.30	15.55	06/617
+Rattenberg	47.44	11.89	07/705
+Großharras	48.66	16.25	03/316	Grossharras
+Oberdorf am Hochegg	46.98	15.72	06/623
+Attendorf	47.00	15.34	06/606
+Scharndorf	48.09	16.80	03/307
+Aibl	46.68	15.23	06/603
+Viktorsberg	47.30	9.67	08/804
+Greisdorf	46.93	15.22	06/603
+Gedersdorf	48.43	15.69	03/313
+Düns	47.22	9.72	08/804	Duens
+Mallnitz	46.99	13.17	02/206
+Floing	47.26	15.75	06/617
+Kainach bei Voitsberg	47.14	15.10	06/616
+Keutschach am See	46.59	14.19	02/204
+Pramet	48.14	13.49	04/412
+Neustift bei Güssing	47.02	16.26	01/104	Neustift bei Guessing
+Mariasdorf	47.37	16.23	01/109
+Pabneukirchen	48.32	14.82	04/411
+Wildalpen	47.65	14.98	06/612
+Wendling	48.23	13.67	04/408
+Geras	48.80	15.67	03/311
+Pusterwald	47.31	14.38	06/620
+Niederöblarn	47.48	14.02	06/612	Niederoeblarn
+Perwang am Grabensee	48.01	13.08	04/404
+Gutenbrunn	48.37	15.12	03/325
+Eichberg	47.38	15.97	06/622
+Oberwölz Stadt	47.20	14.28	06/614	Oberwoelz Stadt
+Gaubitsch	48.65	16.38	03/316
+Rohr im Gebirge	47.89	15.74	03/323
+Aurach am Hongar	47.95	13.67	04/417
+Labuch	47.07	15.68	06/617
+Schachendorf	47.27	16.43	01/109
+Michaelerberg	47.41	13.89	06/612
+Hannersdorf	47.23	16.38	01/109
+Ottenthal	48.76	16.58	03/316
+Ragnitz	46.84	15.59	06/610
+Eichenberg	47.53	9.78	08/802
+Hafnerbach	48.22	15.49	03/319
+Rangersdorf	46.86	12.95	02/206
+Stadl an der Mur	47.08	13.97	06/614
+Sankt Johann im Saggautal	46.70	15.40	06/610
+Edelstauden	46.98	15.62	06/623
+Terfens	47.32	11.64	07/709
+Klaffer am Hochficht	48.70	13.88	04/413
+Weiten	48.29	15.27	03/315
+Hüttau	47.42	13.31	05/504	Huettau
+Allerheiligen im Mühlkreis	48.30	14.65	04/411	Allerheiligen im Muehlkreis
+Kapfenstein	46.89	15.97	06/623
+Schöder	47.18	14.10	06/614	Schoeder
+Kapellen	47.65	15.63	06/621
+Irschen	46.76	13.03	02/206
+Kappel am Krappfeld	46.84	14.49	02/205
+Kirchberg ob der Donau	48.44	13.94	04/413
+Berwang	47.41	10.75	07/708
+Pack	46.98	14.98	06/616
+Sankt Corona am Wechsel	47.58	16.00	03/318
+Haunoldstein	48.20	15.45	03/319
+Thomasberg	47.57	16.13	03/318
+Aggsbach	48.29	15.40	03/313
+Nesselwängle	47.48	10.62	07/708	Nesselwaengle
+Attersee	47.92	13.54	04/417
+Aigen im Ennstal	47.52	14.14	06/612
+Gabersdorf	46.78	15.58	06/610
+Holzgau	47.26	10.34	07/708
+Klöch	46.76	15.97	06/623	Kloech
+Zellberg	47.23	11.85	07/709
+Diex	46.74	14.62	02/208
+Röns	47.22	9.70	08/804	Roens
+Waldenstein	48.73	15.01	03/309
+Eberau	47.11	16.46	01/104
+Hackerberg	47.20	16.11	01/104
+Waidmannsfeld	47.87	15.98	03/323
+Obernberg am Brenner	47.02	11.42	07/703
+Sankt Georgen ob Judenburg	47.21	14.50	06/620
+Grafenschlag	48.50	15.17	03/325
+Musau	47.53	10.67	07/708
+Grän	47.50	10.55	07/708	Graen
+Neukirchen an der Vöckla	48.04	13.54	04/417	Neukirchen an der Voeckla
+Jaidhof	48.53	15.48	03/313
+Mühlgraben	46.89	16.04	01/105	Muehlgraben
+Wald im Pinzgau	47.25	12.23	05/506
+Elbigenalp	47.29	10.44	07/708
+Sallingberg	48.47	15.23	03/325
+Wagrain	47.34	13.30	05/504
+Waldegg	47.87	16.05	03/323
+Eisgarn	48.92	15.10	03/309
+Arriach	46.73	13.85	02/207
+Flattach	46.94	13.13	02/206
+Breitenfeld an der Rittschein	47.03	15.96	06/623
+Merkendorf	46.86	15.90	06/623
+Glinzendorf	48.25	16.64	03/308
+Kaibing	47.20	15.83	06/622
+Zerlach	46.95	15.65	06/623
+Weitersfelden	48.48	14.73	04/406
+Blons	47.22	9.83	08/801
+Wies	46.72	15.27	06/603
+Oepping	48.60	13.95	04/413
+Wörth an der Lafnitz	47.21	16.08	06/622	Woerth an der Lafnitz
+Dietersdorf am Gnasbach	46.81	15.81	06/623
+Auersbach	47.02	15.87	06/623
+Gnesau	46.78	13.96	02/210
+Lilienfeld	48.01	15.60	03/314
+Taufkirchen an der Trattnach	48.25	13.75	04/408
+Going	47.51	12.33	07/704
+Rohr im Burgenland	47.12	16.17	01/104
+Moschendorf	47.06	16.48	01/104
+Palfau	47.70	14.80	06/612
+Deutsch Goritz	46.75	15.83	06/623
+Rennweg am Katschberg	47.02	13.62	02/206
+Sankt Leonhard am Hornerwald	48.60	15.53	03/313
+Maria Schmolln	48.14	13.22	04/404
+Sankt Peter ob Judenburg	47.18	14.59	06/620
+Deutsch Griffen	46.86	14.08	02/205
+Redlham	48.02	13.75	04/417
+Jagerberg	46.85	15.74	06/623
+Kleinlobming	47.15	14.85	06/620
+Muggendorf	47.91	15.94	03/323
+Oberdrauburg	46.74	12.97	02/206
+Sankt Marein bei Neumarkt	47.07	14.43	06/614
+Veitsch	47.58	15.49	06/621
+Randegg	48.01	14.97	03/320
+Sankt Johann bei Herberstein	47.20	15.80	06/622
+Brunn an der Wild	48.69	15.52	03/311
+Friedberg	47.43	16.05	06/622
+Rassach	46.86	15.27	06/603
+Weingraben	47.51	16.36	01/108
+Lavant	46.80	12.84	07/707
+Schwarzenbach an der Pielach	47.93	15.38	03/319
+Mannsdorf an der Donau	48.15	16.67	03/308
+Pernersdorf	48.70	16.02	03/310
+Dorfbeuern	48.02	13.02	05/503
+Meggenhofen	48.18	13.80	04/408
+Elmen	47.34	10.54	07/708
+Glödnitz	46.87	14.12	02/205	Gloednitz
+Gastern	48.89	15.22	03/322
+Anras	46.77	12.56	07/707
+Damüls	47.28	9.89	08/802	Damuels
+Rappottenstein	48.52	15.08	03/325
+Bärnkopf	48.39	15.00	03/325	Baernkopf
+Gutenstein	47.88	15.89	03/323
+Schandorf	47.24	16.42	01/109
+Unterfladnitz	47.18	15.67	06/617
+Schrattenthal	48.72	15.91	03/310
+Hof bei Straden	46.80	15.93	06/623
+Inzenhof	47.02	16.32	01/104
+Eichfeld	46.73	15.77	06/623
+Weinburg am Saßbach	46.75	15.72	06/610	Weinburg am Sassbach
+Treglwang	47.47	14.59	06/612
+Sankt Georgen ob Murau	47.10	14.10	06/614
+Altaussee	47.64	13.76	06/612
+Sankt Gotthard im Mühlkreis	48.38	14.13	04/416	Sankt Gotthard im Muehlkreis
+Sankt Lorenzen bei Scheifling	47.15	14.41	06/614
+Perlsdorf	46.91	15.81	06/623
+Grabersdorf	46.84	15.82	06/623
+Gallizien	46.55	14.52	02/208
+Kapelln	48.26	15.76	03/319
+Lichtenegg	47.60	16.20	03/323
+Windigsteig	48.77	15.28	03/322
+Lorüns	47.13	9.85	08/801	Loruens
+Sankt Nikolai im Sausal	46.82	15.45	06/610
+Schwarzau im Schwarzautal	46.88	15.66	06/610
+Bromberg	47.67	16.21	03/323
+Bad Traunstein	48.44	15.12	03/325
+Ratsch an der Weinstraße	46.69	15.57	06/610	Ratsch an der Weinstrasse
+Winklern bei Oberwölz	47.20	14.23	06/614	Winklern bei Oberwoelz
+Sankt Marein bei Knittelfeld	47.27	14.86	06/620
+Thurn	46.85	12.77	07/707
+Lavamünd	46.64	14.95	02/209	Lavamuend
+Mühldorf	48.37	15.35	03/313	Muehldorf
+Jungholz	47.57	10.45	07/708
+Raxendorf	48.34	15.28	03/315
+Rachau	47.22	14.90	06/620
+Altmelon	48.46	14.97	03/325
+Bretstein	47.33	14.42	06/620
+Schrems bei Frohnleiten	47.28	15.36	06/606
+Blaindorf	47.17	15.87	06/622
+Handenberg	48.13	13.01	04/404
+Retznei	46.73	15.57	06/610
+Fendels	47.05	10.68	07/706
+Hohentauern	47.43	14.48	06/620
+Tobaj	47.08	16.30	01/104
+Dürnstein	48.40	15.52	03/313	Duernstein
+Marbach an der Donau	48.22	15.15	03/315
+Mühlen	47.03	14.51	06/614	Muehlen
+Perchau am Sattel	47.10	14.45	06/614
+Stallehr	47.14	9.86	08/801
+Feistritz ob Bleiburg	46.56	14.76	02/208
+Statzendorf	48.31	15.64	03/319
+Kohlberg	46.90	15.78	06/623
+Thomatal	47.07	13.75	05/505
+Hainersdorf	47.12	15.94	06/622
+Siegersdorf bei Herberstein	47.21	15.78	06/622
+Sankt Oswald ob Eibiswald	46.71	15.15	06/603
+Donnersbach	47.46	14.13	06/612
+Maria Taferl	48.23	15.16	03/315
+Stambach	47.33	15.93	06/622
+Hintersee	47.70	13.28	05/503
+Badersdorf	47.20	16.37	01/109
+Neukirchen bei Lambach	48.10	13.82	04/418
+Eppenstein	47.13	14.74	06/620
+Pierbach	48.35	14.76	04/406
+Gundersdorf	46.95	15.23	06/603
+Vorderhornbach	47.37	10.54	07/708
+Furth an der Triesting	47.97	15.97	03/306
+Hüttenberg	46.94	14.55	02/205	Huettenberg
+Oberrettenbach	47.15	15.80	06/617
+Sankt Katharein an der Laming	47.47	15.16	06/621
+Straden	46.81	15.87	06/623
+Tieschen	46.79	15.94	06/623
+Gressenberg	46.80	15.12	06/603
+Stössing	48.12	15.81	03/319	Stoessing
+Kulm am Zirbitz	47.06	14.49	06/614
+Maria Laach am Jauerling	48.30	15.34	03/313
+Krakauschatten	47.18	13.97	06/614
+Unterbergla	46.81	15.32	06/603
+Pötting	48.28	13.77	04/408	Poetting
+Untertauern	47.30	13.51	05/504
+Buchbach	47.70	15.98	03/318
+Gerolding	48.25	15.42	03/315
+Forchach	47.42	10.58	07/708
+Poppendorf	46.86	15.86	06/623
+Prigglitz	47.70	15.93	03/318
+Sankt Aegidi	48.48	13.74	04/414
+Globasnitz	46.56	14.70	02/208
+Mörtschach	46.92	12.92	02/206	Moertschach
+Sankt Margareten im Rosental	46.54	14.42	02/204
+Schnepfau	47.35	9.95	08/802
+Preitenegg	46.94	14.93	02/209
+Soboth	46.68	15.08	06/603
+Trössing	46.82	15.82	06/623	Troessing
+Haugschlag	49.00	15.06	03/309
+Eichgraben	48.17	15.98	03/319
+Kirchschlag	48.39	15.22	03/325
+Schönbach	48.45	15.03	03/325	Schoenbach
+Unterperfuss	47.27	11.25	07/703
+Fornach	48.02	13.43	04/417
+Krusdorf	46.84	15.86	06/623
+Steeg	47.24	10.29	07/708
+Gnadendorf	48.62	16.40	03/316
+Sankt Ilgen	47.55	15.17	06/621
+Hengsberg	46.87	15.45	06/610
+Krumau am Kamp	48.59	15.45	03/313
+Zöblen	47.51	10.48	07/708	Zoeblen
+Stainz bei Straden	46.82	15.89	06/623
+Glanegg	46.72	14.20	02/210
+Weinzierl am Walde	48.43	15.43	03/313
+Japons	48.79	15.57	03/311
+Mitterlabill	46.89	15.64	06/610
+Naas	47.25	15.60	06/617
+Ebenau	47.79	13.18	05/503
+Unterauersbach	46.87	15.77	06/623
+Sankt Martin am Grimming	47.49	13.98	06/612
+Hopfgarten in Defereggen	46.92	12.54	07/707
+Salla	47.10	14.97	06/616
+Dürnstein in der Steiermark	46.99	14.39	06/614	Duernstein in der Steiermark
+Kohlschwarz	47.12	15.12	06/616
+Mitterdorf an der Raab	47.17	15.60	06/617
+Stockenboi	46.72	13.49	02/207
+Heiligenbrunn	47.03	16.42	01/104
+Kleinmürbisch	47.03	16.32	01/104	Kleinmuerbisch
+Thörl	47.52	15.22	06/621	Thoerl
+Aderklaa	48.28	16.53	03/308
+Heugraben	47.12	16.19	01/104
+Unterkohlstätten	47.38	16.32	01/109	Unterkohlstaetten
+Zell am Pettenfirst	48.08	13.60	04/417
+Geistthal	47.17	15.17	06/616
+Hohenthurn	46.56	13.66	02/207
+Schröcken	47.26	10.09	08/802	Schroecken
+Pennewang	48.13	13.85	04/418
+Ruden	46.66	14.78	02/208
+Stenzengreith	47.20	15.52	06/617
+Oppenberg	47.48	14.27	06/612
+Mölbling	46.85	14.43	02/205	Moelbling
+Untertilliach	46.70	12.68	07/707
+Altendorf	47.65	16.02	03/318
+Frannach	46.91	15.63	06/623
+Loich	48.00	15.40	03/319
+Flatschach	47.22	14.75	06/620
+Pernegg	48.74	15.63	03/311
+Breitenfeld am Tannenriegel	46.85	15.63	06/610
+Ottenschlag im Mühlkreis	48.47	14.38	04/416	Ottenschlag im Muehlkreis
+Zeutschach	47.07	14.37	06/614
+Hollenegg	46.79	15.21	06/603
+Lang	46.84	15.50	06/610
+Röthelstein	47.32	15.37	06/606	Roethelstein
+Apfelberg	47.20	14.83	06/620
+Waldhausen	48.52	15.26	03/325
+Oberhofen am Irrsee	47.95	13.30	04/417
+Baumgarten bei Gnas	46.92	15.77	06/623
+Modriach	46.95	15.05	06/616
+Weilbach	48.28	13.37	04/412
+Ungenach	48.05	13.61	04/417
+Ludmannsdorf	46.54	14.13	02/204
+Mortantsch	47.21	15.58	06/617
+Steinbach am Attersee	47.83	13.55	04/417
+Reingers	48.97	15.13	03/309
+Schwarzau im Gebirge	47.81	15.71	03/318
+Trahütten	46.83	15.16	06/603	Trahuetten
+Mitterkirchen im Machland	48.19	14.70	04/411
+Pongrazen bei Hartberg	47.34	15.91	06/622
+Gallmannsegg	47.18	15.07	06/616
+Parbasdorf	48.28	16.60	03/308
+Warth	47.25	10.18	08/802
+Waldkirchen am Wesen	48.44	13.82	04/414
+Raach am Hochgebirge	47.64	15.93	03/318
+Wippenham	48.22	13.38	04/412
+Sittersdorf	46.54	14.61	02/208
+Fallbach	48.65	16.42	03/316
+Steuerberg	46.79	14.11	02/210
+Trebesing	46.89	13.51	02/206
+Garanas	46.77	15.12	06/603
+St. Georgen am Längsee	46.78	14.43	02/205	St. Georgen am Laengsee
+Puchenstuben	47.93	15.29	03/320
+Röhrenbach	48.65	15.50	03/311	Roehrenbach
+Freiland bei Deutschlandsberg	46.83	15.13	06/603
+Schlatt	48.07	13.79	04/417
+Aichkirchen	48.11	13.79	04/418
+Andlersdorf	48.18	16.67	03/308
+Piberegg	47.09	15.12	06/616
+Wernersdorf	46.72	15.21	06/603
+Arnreit	48.53	13.99	04/413
+Oberstorcha	46.97	15.80	06/623
+Pitschgau	46.70	15.29	06/603
+Johnsbach	47.53	14.58	06/612
+Nebelberg	48.63	13.85	04/413
+Gasen	47.38	15.57	06/617
+Maria Wörth	46.62	14.16	02/204	Maria Woerth
+Maierdorf	46.89	15.85	06/623
+Osterwitz	46.86	15.09	06/603
+Schattwald	47.51	10.46	07/708
+Pitzenberg	48.07	13.72	04/417
+Triebendorf	47.12	14.23	06/614
+Sankt Georgen bei Obernberg am Inn	48.29	13.33	04/412
+Ahorn	48.52	14.17	04/413
+Neidling	48.24	15.55	03/319
+Weichselbaum	46.94	16.19	01/105
+Doppl	48.28	14.57	04/411
+Hainsdorf im Schwarzautal	46.84	15.64	06/610
+Manning	48.09	13.67	04/417
+Gaal	47.27	14.67	06/620
+Großhofen	48.26	16.62	03/308	Grosshofen
+Krispl	47.72	13.18	05/502
+Sulztal an der Weinstraße	46.68	15.55	06/610	Sulztal an der Weinstrasse
+Neuhaus	46.63	14.88	02/208
+Ossiach	46.67	13.98	02/210
+Pfaffing	48.02	13.48	04/417
+Weiden bei Rechnitz	47.30	16.35	01/109
+Ganz	47.58	15.68	06/621
+Kloster	46.88	15.08	06/603
+Tweng	47.18	13.60	05/505
+Oberkurzheim	47.23	14.58	06/620
+Mürzsteg	47.68	15.49	06/621	Muerzsteg
+Palting	48.02	13.13	04/404
+Sankt Georgen am Fillmannsbach	48.13	13.01	04/404
+Frauenberg	47.43	15.34	06/621
+Hardegg	48.85	15.85	03/310
+Seitenberg	46.75	14.09	02/210
+Dünserberg	47.23	9.72	08/804	Duenserberg
+Haibach im Mühlkreis	48.44	14.34	04/416	Haibach im Muehlkreis
+Tschanigraben	47.01	16.32	01/104
+Mautbrücken	46.72	14.19	02/210	Mautbruecken
+Wudmath	46.60	13.98	02/207
+Atzesberg	48.54	13.87	04/413
+Mühlbachl	47.13	11.45	07/703	Muehlbachl
+Reifling	47.13	14.67	06/620
+Pühret	48.03	13.72	04/417	Puehret
+Gramais	47.27	10.53	07/708
+Schrattenbach	47.78	15.99	03/318
+Glojach	46.87	15.67	06/623
+Rutzenham	48.06	13.72	04/417
+Schleben	46.62	13.93	02/207
+Weißenkirchen im Attergau	47.95	13.42	04/417	Weissenkirchen im Attergau
+Namlos	47.35	10.67	07/708
+Edt bei Lambach	48.12	13.88	04/418
+Wagnergraben	48.02	13.02	05/503
+Tiefenbach	47.54	16.21	03/323
+Fresen	46.71	14.05	02/210
+Höfling	48.05	15.04	03/320	Hoefling
+Draschen	46.77	14.07	02/210
+Frauenstein	46.81	14.29	02/205
+Unterjosefstal	48.29	14.58	04/411
+Aich	47.42	13.82	06/612
+Allerheiligen im Mürztal	47.48	15.40	06/621	Allerheiligen im Muerztal
+Annaberg	47.87	15.38	03/314
+Assling	46.79	12.64	07/707
+Bad Kleinkirchheim	46.82	13.78	02/206
+Behamberg	48.02	14.48	03/305
+Berg im Drautal	46.75	13.14	02/206
+Dorfstetten	48.33	14.98	03/315
+Eben am Achensee	47.41	11.76	07/709
+Goldegg	47.32	13.10	05/504
+Grafenegg	48.43	15.75	03/313
+Großkirchheim	46.97	12.90	02/206	Grosskirchheim
+Gössenberg	47.42	13.82	06/612	Goessenberg
+Heinfels	46.75	12.45	07/707
+Hochburg-Ach	48.13	12.88	04/404
+Hochleithen	48.45	16.53	03/316
+Illitsch	46.54	13.87	02/207
+Kals am Großglockner	47.00	12.65	07/707	Kals am Grossglockner
+Kitzeck im Sausal	46.78	15.45	06/610
+Klaffenegg	47.52	15.76	06/617
+Klausner	47.58	14.35	06/612
+Kramsach	47.44	11.88	07/705
+Kreuzstetten	48.48	16.47	03/316
+Landl	47.66	14.73	06/612
+Langegg bei Graz	47.05	15.63	06/606
+Langkampfen	47.55	12.10	07/705
+Lassing	47.53	14.26	06/612
+Loitzenberg	48.27	14.55	04/411
+Lödersdorf	46.96	15.94	06/623	Loedersdorf
+Mauer	46.74	14.23	02/205
+Micheldorf in Kärnten	46.91	14.43	02/205	Micheldorf in Kaernten
+Mieming	47.30	10.98	07/702
+Miesenbach bei Birkfeld	47.37	15.76	06/617
+Mitterbach am Erlaufsee	47.81	15.30	03/314
+Muhr	47.10	13.50	05/505
+Mönichwald	47.45	15.88	06/622	Moenichwald
+Navis	47.13	11.54	07/703
+Neuberg an der Mürz	47.66	15.57	06/621	Neuberg an der Muerz
+Nofels	47.25	9.58	08/804
+Opponitz	47.88	14.82	03/305
+Pfarrwerfen	47.46	13.21	05/504
+Prägraten	47.02	12.38	07/707	Praegraten
+Pöllauberg	47.32	15.85	06/622	Poellauberg
+Ratten	47.48	15.72	06/617
+Sankt Anna am Aigen	46.83	15.97	06/623
+Sankt Jakob im Walde	47.47	15.78	06/622
+Sankt Jakob in Defereggen	46.92	12.33	07/707
+Sankt Johann am Tauern	47.35	14.47	06/620
+Sankt Marein bei Graz	47.02	15.68	06/606
+Sankt Martin im Innkreis	48.29	13.44	04/412
+Sankt Martin im Sulmtal	46.76	15.30	06/603
+Sankt Roman	48.48	13.61	04/414
+Sankt Veit in Defereggen	46.93	12.43	07/707
+Schmirn	47.08	11.57	07/703
+Sonnberg im Mühlkreis	48.46	14.31	04/416	Sonnberg im Muehlkreis
+Sonntag	47.24	9.90	08/801
+St. Ruprecht-Falkendorf	47.10	14.02	06/614
+Staatz	48.68	16.49	03/316
+Stadl-Paura	48.08	13.87	04/418
+Stattegg	47.13	15.42	06/606
+Sticklberg	47.53	15.78	06/617
+Thiersee	47.59	12.12	07/705
+Wasserburg	48.27	14.56	04/411
+Wildschönau	47.41	12.04	07/705	Wildschoenau

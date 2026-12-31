@@ -1,0 +1,63 @@
+=04	Beirut
+=05	Mount Lebanon
+=05/10119971	Keserwan District
+=06	South Governorate
+=06/7735345	Caza de Saida
+=07	Nabatieh
+=07/276591	Caza de Bent Jbaïl
+=08	Bekaa
+=09	North Lebanon
+=10	Akkar
+=11	Baalbek-Hermel Governorate
+Beirut	33.89	35.50	04	Baeyrut|Bairut|Bayrut|Beiriut|Beiroet|Beirot|Beirots|Beirout|Beiruta|Beirutas|Beirute|Bejrut|Bejrut oshs'|Bejruti|Bejruto|Berut|Berytos|Berytus|Bewout|Beyrouth|Beyrut|Birut|bairuta|bei lu te|beiluteu|beiruti|beiruto|beruta|beyaruta|beyruta|biruta|byrwt|byyrwt|peyrut
+Ra’s Bayrūt	33.90	35.48	04	Ra's Bayrut|Ras-Bejrut
+Tripoli	34.43	35.84	09	Tarabulus|Trablous|Trablussam|Tripol|Tripole|Tripoli i Libanon|Tripolis|Tripolo|Tripuli|Trypali|Trypolis|de li bo li|teulipolli|toripori|trabls|trabls alsham|trippeali|trypwly
+Sidon	33.56	35.37	06/7735345	Cidono|Saida|Sajda|Sayda|Sido|Sidona|Sidonas|Sidone|Sidoni|Sidun|Sydon|Szidon|sai da|si dxn|sidana|syda|zydwn
+Tyre	33.27	35.19	06	Es Sur|Sor|Sour|Sur|Surru|Tir|Tiro|Tyr|Tyras|Tyros|Tyrus|Tyuros|alswr|swr|tai er|tirusu|zwr
+Aley	33.81	35.60	05	Aaley|Alajkh|Alayh|Alei|Alej|Alia|Aliye|Alley|`Alayh|`Aleih|`Aliyah
+Nabatîyé et Tahta	33.38	35.48	07	An Nabatiyah at Tahta|NABATIEH TAHTA|Nabatieh|Nabatija i Takhta|Nabatija va Takhta|Nabatija zhana Takhta|Nabatiye va Tahta|Nabatiye ve Tahta|alnbtyt walthta|nabati'e eta tahata|nabatiye eta tahata|nabatiye ke tahita|nbtyh w thta|nbtyh walthta
+Habboûch	33.41	35.48	07	Habboush|Habbush|Khabbushe|hbwsh
+Jounieh	33.98	35.62	05/10119971	Ciwni|Cuenye|Cünye|Djounie|Dzhunija|Dzunije|Jounie|Juniyah|Tzounigia|g'wnyh|jwnyh
+Zahlé	33.85	35.90	08	Sahla|Zachle|Zahla|Zahlah|Zahleh|Zakhla|Zakhle|jahale|jaheulle|zahale|zahile|zare
+Aarsâl	34.18	36.42	11	`Arsal|`Irsal
+Ghazieh	33.52	35.37	06/7735345	Al Ghaziyah|El Ghaziye|El Rhaziye|Gazije|Ghazie|Ghaziye|Ghaziyeh|alghazyt
+Baalbek	34.01	36.22	11	Ba`albak|Ba`labak|Ba`labakk|Baal'bek|Baalbeck|Baalbekas|Baalmpek|Baglabek|Heliopolis|ba lei bei ke|ba'alabeka|baalbekeu
+Chmistâr	33.96	36.02	11	Chemestar|Shmistar|shmstar
+En Nâqoûra	33.12	35.14	06	An Naqurah|An-Nakura|Ehn-Nakura|En Nakura|En Naqura|En-Nakura|En-Naqourah|Enn Naqoura|Nakura|Naqoura|Naqura|alnaqwrh
+El Hermel	34.39	36.38	11	Al Harmal|Al Hirmil|Hermel|Hermil|Hirmil|Hurmal|alhrml
+Byblos	34.12	35.65	05	Bibl|Biblo|Biblos|Biblos (Biblos)|Biblus|Bueblosz|Byblus|Büblosz|Cuebeyl|Cübeyl|Djebail|Dschubail
+Bsharri	34.25	36.01	09	Basharri|Bcharre|Bcharreh|Bcharri|Becharri|Besherri|Bisari|Bischarri|Biserri|Bishari|Bisharri|Bsari
+Sarafand	33.45	35.30	06	As Sarafand|Es-Sarafand|alsrfnd|srfnd
+Batroûn	34.26	35.66	09	Al Batrun|Batrun|Botrys|albtrwn
+Aajaltoûn	33.97	35.68	05	Aajeltoun|Ajaltoun|Ajeltoun|`Ajaltun
+Qâna	33.21	35.30	06	Cana|Kana|Kanao
+Baabda	33.83	35.54	05	B`abda|Babda|ba bo da|baabuda|babada|babeuda|babida
+Boudaï	34.06	36.06	11	Bouday|Boudaye|Buda'i|Buday|Būdā’ī
+Hrajel	34.02	35.79	05/10119971	Harajil|hrajl
+Aaïtanît	33.56	35.67	08	Aitanit|Aitanite|`Aitaneet|`Ayn Tanit|`Aytanit
+Chaat	34.14	36.23	11	Chaate|Sha`th
+Deïr el Ahmar	34.13	36.13	11	Dayr al Ahmar|DeirelAhmar
+Kfar Kila	33.28	35.55	07	Kafr Kila|Kfarkila|kfr kla
+Bhamdoûn el Mhatta	33.81	35.66	05	Bagamdun|Bahamdun|Bhamdoun|Bhamdun al Mahattah|bhmdwn
+Tebnine	33.19	35.41	07/276591	Tebnin|Tibnin|Tibnine|tbnyn
+Srîfa	33.28	35.40	06
+Halba	34.54	36.08	10
+Brîtel	33.93	36.15	11
+Aïnâta	34.19	36.08	11
+Aanjar	33.73	35.93	08
+Ain Ebel	33.11	35.40	07
+Bhamdoun	33.80	35.65	05
+Aalma ech Chaab	33.10	35.18	06
+Kfar Shouba	33.33	35.69	07
+Fadous	34.23	35.66	09
+Amioûn	34.30	35.81	09
+Bent Jbaïl	33.12	35.43	07
+Beït ed Dîne	33.69	35.58	05
+Hasbaya	33.40	35.69	07
+Jdaidet el Matn	33.89	35.57	05
+Jezzine	33.54	35.58	06
+Joubb Jannîne	33.63	35.78	08
+Marjayoun	33.36	35.59	07
+Râchaïya el Ouadi	33.50	35.84	08
+Sîr ed Danniyé	34.39	36.03	09
+Zghartā	34.40	35.89	09

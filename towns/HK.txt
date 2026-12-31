@@ -1,0 +1,343 @@
+=HCW	Central and Western
+=HEA	Eastern District
+=HSO	Southern District
+=HWC	Wan Chai
+=KKC	Kowloon City
+=KKT	Kwun Tong District
+=KSS	Sham Shui Po District
+=KWT	Wong Tai Sin District
+=KYT	Yau Tsim Mong District
+=NIS	Islands
+=NKT	Kwai Tsing District
+=NNO	North District
+=NSK	Sai Kung District
+=NST	Sha Tin
+=NTM	Tuen Mun
+=NTP	Tai Po
+=NTW	Tsuen Wan
+=NYL	Yuen Long
+Hong Kong	22.28	114.17		Chon'nk Kon'nk|Gankong|Gon Kong|Gonkong|Heung Gong|Hiong-geng|Hongkong|Honkong|Honkongo|Khongkong|Khonkong|Victoria|Xianggang|ankan|hamga kamga|hanakana|hang kang|hang kang nagaram|hangakanga|hankam|heankean|hng kng|hon'ga kon'ga|hongakonga|honkongu|hwng kwng|hwng qwng|hwngh kwngh|hwnj kwnj|hxngkng|shyanggang|xiang gang
+New Territories	22.42	114.11	00	New Territory Hong Kong|Novye Territorii|Xinjie|xin jie
+Kowloon	22.32	114.18	00	Chiu-lung|Czjulun|Kaulunas|Koulun|jiu long|julung
+Hong Kong Island	22.26	114.18	00	Hong Kong|Ostrov Gonkong|Xianggangdao|xiang gang dao
+Victoria	22.29	114.14	HCW	Victoria City|Viktoria
+Tuen Mun	22.39	113.97	NTM	Tuenmen|tun men
+Sha Tin	22.38	114.18	NST	Sha Tin New Town|Shatin|sha tian
+Sham Shui Po	22.33	114.16	KSS	Sam shui po|Shamshuipo|Shan Shin Po|shen shui bu qu
+Wong Tai Sin	22.35	114.18	KWT	Vong Tai Sin|huang da xian
+Kowloon City	22.33	114.19	KKC	Chiu-lung-ku-ch'eng|Chiu-lung-ku-ch’eng|Jiulongcheng|Kau Lung Sheng|Kovlun|Kowloon|jiu long cheng
+Tseung Kwan O	22.33	114.25	NSK	Ceung Kvan O|Chan ji|Cheung Kwan|Cheung Kwan O
+Kwai Chung	22.37	114.14	NKT	Chung Kwai Chung|Kuichong|Kvai Chung|kui yong
+Tsuen Wan	22.37	114.11	NTW	Ch'uan-wan|Ch’üan-wan|Cuen Van|Tsun Wan|Tsun Wan Wai|quan wan
+Tin Shui Wai	22.46	114.00	NYL	Tianshui Wei|Tin Shui Vai|tian shui tong|tian shui wei|tyn shwy way
+Tai Po	22.45	114.17	NTP	Tai Po Market|Tai Po New Town|Tai Po Old Market|Tai Po Town|Tai-po-hui|Tai-wo-shi|Taipo NT|Taj Po|da bu|da bu xu|dapu
+Fanling	22.49	114.14	NNO	Fan Leng|Fen-ling
+Ma On Shan	22.41	114.24	NST	Ma On Shan Tsuen|Ma'an Shan|Ma'an Shan Cun|Ma’an Shan|Ma’an Shan Cun|ma an shan|ma an shan cun
+Yuen Long	22.45	114.03	NYL	Juen Long|Un Long|Un long hui|Yuan-lang-hsu|Yuanlang|Yuanlang Xu|Yuen Long Old Town|Yuen long kou hui|yuan lang|yuan lang xu
+Yuen Long San Hui	22.43	114.03	NYL	Juen Long San Khui|Yuan-lang-hsin-hsu|Yuanlang|Yuanlang Xinxu|Yuen Long|Yuen Long Market|Yuen Long Town|yuan lang|yuan lang xin xu
+Kowloon City Centre	22.33	114.19	KKC	Kovlun centr goroda
+Tsing Yi Town	22.35	114.10	NKT	Cinui|Tsing Yi|qing yi
+Yuen Long Kau Hui	22.45	114.03	NYL	Juen Long Kau Khui|Yuanlang Jiuxu|yuan lang jiu xu|yuan lang xu
+Wan Chai	22.28	114.17	HWC	Van'chaj|Wanchai|wan zi
+Aberdeen	22.25	114.15	HSO	Aberdeen Harbour|Aberdin|Aburdijn|Heung Kong Tsai|Shekpaiwan|abrdyn|aebeodin|xiang gang zi
+San Tung Chung Hang	22.28	113.94	NIS	New Tung Chung Hang|Old Tung Chung Hang|San Tung Chung Khang|Tung Chung|Tung Chung Hang|Xindongchongkeng|xin dong yong keng
+Tung Chung	22.29	113.94	NIS	dong yong
+Sha Tin Wai	22.38	114.20	NST	Sha Tin|Shatian|Shatianwei|Shatjan'vehj|sha tian|sha tian wei
+Shap Pat Heung	22.42	114.04	NYL
+Pok Fu Lam	22.27	114.13	HSO	Pokfolum
+Nam Cheong	22.33	114.15	KSS
+Kowloon West End	22.33	114.19	KKC
+Mong Kok	22.32	114.17	KYT	Argyle|Mong Kok Tsui|Mongkok|Wangjiao|wang jiao
+Siu Lek Yuen	22.38	114.21	NST	Siu Lik Yuen|Xiaoliyuan|xiao li yuan
+Sau Mau Ping	22.32	114.23	KKT	Xiumaoping|xiu mao ping
+Tiu Keng Leng	22.30	114.25	KKT	Rennie's Mill|Rennie's Mill Camp|Rennie's Mill Village|Rennie’s Mill|Rennie’s Mill Camp|Rennie’s Mill Village|Tiaojingling|Tiu Keng Wan|diao jing ling
+LOHAS Park	22.29	114.27	NSK
+Mei Foo	22.34	114.14	KSS	Meifoo|mei fu
+Ping Shan	22.44	114.01	NYL	P'ing-shan-hsu|P’ing-shan-hsü
+Kai Tak	22.32	114.20	KKC	qi de
+Jordan	22.31	114.17	KYT	zuo dui
+Pat Heung	22.45	114.09	NYL
+Whampoa	22.31	114.19	KKC
+Choi Wan	22.33	114.21	KWT
+Kennedy Town	22.28	114.13	HCW	Jiannidecheng|jian ni de cheng
+Mei Foo Sun Chuen	22.34	114.14	KSS
+Tsz Wan Shan	22.35	114.20	KWT	Ciyunshan|ci yun shan
+Hang Hau	22.32	114.27	NSK	Hang Hau Town|Kengkou|keng kou
+Sai Kung	22.38	114.27	NSK	Sai Gon|xi gong
+Tai Koo	22.28	114.22	HEA
+Taikoo Shing	22.29	114.22	HEA
+Yau Tong	22.30	114.24	KKT	you tang
+Tai Kok Tsui	22.32	114.16	KYT	Dajiaozui|Ta-chiao Tsui|Tai Kok Tsu|da jiao ju
+Shek Lei	22.37	114.14	NKT	Shili|shi li
+Whampoa Garden	22.31	114.19	KKC
+Yau Ma Tei	22.31	114.17	KYT	Yau Ma Ti|Youmadi|you ma de
+Lower Wong Tai Sin Estate (I & II)	22.34	114.19	KWT	Lower Wong Tai Sin Estate
+South Horizons	22.24	114.15	HSO
+South Horizons (Estate)	22.24	114.15	HSO
+Leighton Hill	22.28	114.18	HWC	Lidunshan|li dun shan
+Chuk Yuen	22.35	114.19	KWT	Chuk Un|Zhuyuan|zhu yuan
+Lei Tung	22.24	114.16	HSO	li dong
+Wah Fu	22.25	114.14	HSO	Huafu Cun|Wah Fu Estate|hua fu cun
+Sham Tseng	22.37	114.05	NTW	Sam Cheung|Shan Tseng|Shenjing|shen jing
+Shek Kip Mei Estate	22.33	114.17	KSS
+Choi Wan Estate (I & II)	22.33	114.21	KWT
+Tsim Sha Tsui	22.30	114.17	KKC	Chimsachjoj|Cimsacuj|Tiem Sa Chuy|Tsim Sa Tsoui|Tsimshatsui|cim ca cuyi|cim sa cuy|jian sha ju|jian sha zui|jimsajeoi|tsym sha tswy
+Wu Kai Sha	22.43	114.24	NST
+Laguna City	22.31	114.23	KKT
+Shuen Wan	22.47	114.21	NTP	Chuanwan|chuan wan
+Fo Tan	22.40	114.19	NST	Huotan|huo tan
+Kam Tin	22.44	114.06	NYL	Jitianshi|Kam Tin Hui|Kamtinhu|jin tian
+Tsz Ching Estate	22.35	114.20	KWT
+Ha Tsuen	22.45	113.99	NYL	Ha Tsuen Shi|Xiacun Shi|sha cun shi
+Tai Wo Hau	22.37	114.12	NKT	Dawokoucun|Tai Wo Hau Estate|Tai Wo Hau Resettlement Area|da wo kou|da wo kou cun
+Chek Chue	22.22	114.21	HSO	Chik Chu|Chiktsui|Port Stanley|Stanley|Stanley Village|Stehnli|chegchwi|chi zhu
+Shek O	22.23	114.25	HSO	Shek O Village|Shek-O|Shi'ao Cun|Shi’ao Cun|shi ao|shi ao cun
+Sheung Shui	22.52	114.12	NNO	Shangshui|Sheung Shui Tsuen|shang shui
+Hong Lok Yuen	22.46	114.16	NTP	kang le yuan
+Fairview Park	22.47	114.05	NYL
+Ma Tau Wai	22.32	114.19	KKC	gu jin wei|ma tou wei
+Tai Wai	22.37	114.18	NST	da wei
+Ho Man Tin	22.32	114.18	KKC	Hewentian|he wen tian
+Cheung Chau	22.21	114.03	NIS
+Shui Chuen O	22.37	114.20	NST
+San Tin	22.50	114.07	NYL	Xintian|xin tian
+Tuen Mun San Hui	22.40	113.98	NTM	Han Hui|San Hui|Tunmen Xinxu|tun men xin xu
+Olympic	22.32	114.16	KYT
+Discovery Bay	22.30	114.02	NIS	Yi-kin-van|diseukeobeoli bei|yu jing wan
+The Peak	22.26	114.16	HCW	shan ding
+Sung Wong Toi	22.32	114.19	KKC	Song Huang Tai|Sungwongtoi
+So Uk	22.34	114.16	KSS	su wu
+Kowloon Tong	22.33	114.18	KKC	Jiulongtang|Kau Lung Tong|jiu long tang
+Siu Sai Wan Estate	22.26	114.25	HEA	Siu Sai Wan
+Sai Wan Ho	22.28	114.22	HEA	Xiwanhe|xi wan he
+So Uk Estate	22.34	114.16	KSS
+Tak Long Estate	22.33	114.20	KKC
+Keng Hau	22.37	114.17	NST
+Un Chau Estate	22.34	114.16	KSS
+Lam Tin	22.31	114.24	KKT	lan tian
+Lei Tung Estate	22.24	114.16	HSO
+San Po Kong	22.34	114.20	KWT	xin pu gang
+Hok Yuen	22.31	114.19	KKC
+Laguna Verde	22.31	114.19	KKC
+Shek Kip Mei	22.33	114.17	KSS	Shek Kip Mi Resettlement Area|Shek Kip Mi Village|Shep Kip Mei|shi xia wei
+Heng Fa Chuen	22.28	114.24	HEA
+Aldrich Bay	22.28	114.22	HEA
+Choi Hung Estate	22.34	114.21	KWT
+Tai Shui Hang	22.41	114.22	NST	Dashuikeng|da shui keng
+Wo Che	22.39	114.19	NST	Ha Wo Che|he she
+Tai Mei Tuk	22.47	114.23	NTP	Dameidu|Tai Po Hoi Bun|da bu hai bin|da mei du
+Kadoorie	22.32	114.18	KKC	jia dao li
+Oi Man Estate	22.31	114.18	KKC	Oi Man
+Discovery Park	22.38	114.11	NTW
+Ting Kau	22.37	114.08	NTW	Dingjiu|Ting Kaw|Tingkao|ting jiu
+Chuk Yuen North Estate	22.35	114.19	KWT
+Wang Tau Hom	22.34	114.19	KKC
+Pak Tin Estate	22.34	114.17	KSS
+Tin Wan	22.25	114.15	HSO	tian wan
+Wang Tau Hom Estate	22.34	114.19	KWT
+Kwun Tong	22.31	114.22	KKT	Guantang|Kon Tong|Koon Tong|Kuan T'ang|Kuan T’ang|Kun Tong|Kung Tong|guan tang|gwantang
+Kam Ying	22.42	114.24	NST
+San Tin	22.37	114.18	NST	San Tin Wai|Xintian|xin tian
+Sun Tin Wai	22.37	114.19	NST
+Sam Shing	22.38	113.98	NTM
+Wong Chuk Hang	22.24	114.17	HSO
+Yeung Uk Tsuen	22.45	114.02	NTW	Yeung Uk
+Braemar Hill	22.28	114.20	HEA
+Hoi Lai Estate	22.33	114.15	KSS
+Mount Davis	22.28	114.12	HCW
+Pok Hong	22.38	114.20	NST
+Fu Cheong Estate	22.33	114.15	KSS
+To Kwa Wan	22.32	114.19	KKC	Tok Wah Wan|tu gua wan
+Lee On	22.43	114.24	NST
+Butterfly	22.38	113.96	NTM
+Prince Edward	22.32	114.18	KKC
+Fortress Hill	22.29	114.19	HEA	fotoresuhiru|pao tai shan
+Mid Levels	22.28	114.15	HCW	Mid-levels
+Tung Tau Estate	22.33	114.19	KWT
+City One	22.39	114.20	NST	City One - Shatin|City One Shatin|Sha Tin City One|Shatin City One|di yi cheng
+City Garden	22.29	114.19	HEA
+Yiu Tung Estate	22.28	114.22	HEA
+Cheung Sha Wan	22.33	114.16	KSS	Changsha Wan|zhang sha wan
+Yu Chui	22.38	114.21	NST
+Shek Pai Wan Estate	22.25	114.16	HSO	Shipai Wan Cun|shi pai wan cun
+Choi Hung	22.34	114.21	KWT
+Che Ha	22.43	114.26	NTP	Shexia|she xia
+Sai Wan	22.28	114.13	HCW	xi huan
+So Kwun Wat	22.38	114.01	NTM	Saoguanhu|So Kun Wat|sao guan hu
+Jardine's Lookout	22.27	114.19	HWC	Jardines Lookout|Zhadianshan|zha dian shan
+Ma Wan	22.35	114.06	NIS	Mawan
+Ma Tau Kok	22.32	114.19	KKC	ma tou jiao
+Hing Wah Estate (I & II)	22.26	114.24	HEA
+Kau Wa Keng	22.35	114.14	NKT	Jiuhuajing|Kau Pa Kang|Kau Wa Kang|Kau Wah Keng|jiu hua jing
+Lok Fu	22.34	114.19	KWT
+Luk Yeung	22.37	114.12	NTW
+Chuk Yuen South Estate	22.34	114.19	KWT
+Yau Yat Chuen	22.33	114.17	KSS	Yau Yat|Yau Yat Tsuen|Yauyattsuen|you yi cun
+Tung Tau Tsuen	22.45	114.03	NYL	Dongtoucun|dong tou cun
+Hung Hom	22.31	114.19	KKC	Hongkan|Hung-k'an|Hung-k’an|Hunghom|hon ham|hong kan
+Tai Yuen Estate	22.46	114.17	NTP	da yuan cun
+Sai Ying Pun	22.29	114.14	HCW	Sai Ying Poon|Sei Ying Poon|xi ying pan
+Tin Hau	22.28	114.19	HEA
+Victoria Park	22.28	114.19	HEA
+Fuk Loi	22.37	114.11	NTW
+Shau Kei Wan	22.28	114.23	HEA	Sai|Saiki|Sau Ke Wan|Sau Ki Wan|Shaojiwan|Shau Ki Wan|shao ji wan
+Wah Kwai	22.25	114.14	HSO
+Happy Valley	22.27	114.19	HWC	K'uai-huo Ku|K’uai-huo Ku|Wong Nai Phong Valley|pao ma de
+Kowloon Bay	22.33	114.21	KKT	jiu long wan
+Kornhill	22.28	114.22	HEA
+Wu King	22.38	113.97	NTM
+Causeway Bay	22.28	114.19	HEA	Kozuehj-Bej|Tong Lo Wan|Tongluo Wan|Tung Lo Wan|kavucave kuta|kojeuwei bei|tong luo wan
+Tai Wo	22.45	114.16	NTP	Tai Wo Market|tai he
+Laguna Verde (Estate)	22.31	114.19	KKC
+Yuet Wu	22.38	113.97	NTM
+Mount Parker	22.27	114.22	HEA
+Ho Man Tin Estate	22.31	114.18	KKC
+Siu Hei	22.37	113.97	NTM
+Shek Wai Kok	22.38	114.12	NTW	shi wei jiao
+Upper Wong Tai Sin Estate	22.34	114.19	KWT
+Fung Tak Estate	22.34	114.20	KWT
+Pak Shek Kok	22.43	114.20	NST	Baishijiao|bai shi jiao
+Ap Lei Chau Estate	22.24	114.15	HSO
+Kai Ching Estate	22.33	114.20	KKC
+Hung Shui Kiu	22.43	113.99	NYL
+Kwong Yuen	22.38	114.21	NST
+Tai Mong Tsai	22.40	114.30	NSK	Dawangzai|da wang zi
+Tai Hang	22.28	114.19	HEA	Dakeng|Tai Hang Village|Tai hang tsun|da keng
+Charming Garden	22.31	114.16	KYT
+Lei Cheng Uk Estate	22.34	114.16	KSS
+Quarry Bay	22.29	114.21	HEA	Zeiyuchong|zei yu yong
+Central	22.28	114.16	HCW	Central'nyj|Centralo|Chung Wan|City of Victoria|Victoria|Victoria City|jjung-wan|maiyam|sntral|sntrl|zhong huan
+Lai Tsui Court	22.33	114.16	KSS
+Tsui Chuk Garden	22.35	114.19	KWT
+Lok Fu Estate	22.34	114.19	KWT
+Chi Fu Fa Yuen	22.26	114.14	HSO
+Hoi Fu Court	22.32	114.16	KYT
+Wan Tsui Estate	22.26	114.24	HEA
+Jat Min Chuen	22.38	114.19	NST
+Wah Kwai Estate	22.25	114.14	HSO
+Fullview Garden	22.26	114.25	HEA
+Oi Tung Estate	22.28	114.23	HEA
+Island Resort	22.27	114.25	HEA
+Rhythm Garden	22.34	114.20	KWT
+Residence Bel-air	22.25	114.13	HSO
+Lok Man Sun Chuen	22.32	114.19	KKC
+Aldrich Garden	22.28	114.23	HEA
+Tin Wan Estate	22.25	114.15	HSO
+Aberdeen Centre	22.25	114.15	HSO
+Yue Wan Estate	22.27	114.24	HEA
+Metro Harbour	22.32	114.16	KYT
+Peng Chau	22.28	114.03	NIS	Peang|Ping Chau
+The Belcher's	22.28	114.13	HCW
+Tai Hang Estate (East & West)	22.33	114.17	KSS
+Hoi Lok Court	22.33	114.15	KSS
+Tsz Hong Estate	22.35	114.20	KWT
+Nam Fung Sun Chuen	22.28	114.21	HEA
+Chong Chien Court - Wyler Gardens	22.32	114.19	KKC
+Hung Hom Estate	22.31	114.19	KKC
+Harbour Place	22.30	114.19	KKC
+Harmony Garden	22.27	114.25	HEA
+Whampoa Estate	22.31	114.19	KKC
+Ka Wai Chuen	22.31	114.19	KKC
+Grand View Garden	22.34	114.21	KWT
+Lung Poon Court	22.34	114.20	KWT
+Banyan Garden	22.33	114.15	KSS
+Lei King Wan	22.28	114.22	HEA
+Tsui Wan Estate	22.27	114.24	HEA
+Tung Hei Court	22.28	114.22	HEA
+Island Harbourview	22.32	114.16	KYT
+Lai Tak Tsuen	22.28	114.19	HEA
+Nam Shan Estate	22.33	114.17	KSS
+Lai Kok Estate	22.33	114.16	KSS
+Kwun Lung Lau	22.28	114.13	HCW
+Hing Tung Estate	22.28	114.22	HEA
+Greenwood Terrace	22.27	114.23	HEA
+Tin Ma Court	22.34	114.19	KWT
+Liberte	22.33	114.15	KSS
+Siu Chik Sha	22.30	114.27	NSK	Xiaochisha|xiao chi sha
+Yung Shue Wan	22.23	114.11	NIS	Rongshu Wan|Yung Shu Wan|rong shu wan
+Hing Man Estate	22.27	114.23	HEA
+Galaxia	22.34	114.20	KWT
+Tsz Man Estate	22.35	114.20	KWT
+Sorrento	22.31	114.16	KYT
+Kingsford Terrace	22.34	114.21	KWT
+Sky Tower	22.32	114.19	KKC
+Kornhill Garden	22.29	114.22	HEA
+The Pacifica	22.33	114.15	KSS
+Fu Shan Estate	22.34	114.21	KWT
+Mui Wo Kau Tsuen	22.27	113.99	NIS	Meiwo Jiucun|Mui Wo|Pak Ngau Heung|mei wo|mei wo jiu cun
+Cheerful Garden	22.26	114.25	HEA
+Baguio Villa	22.26	114.13	HSO
+Ming Wah Dai Ha	22.28	114.23	HEA
+Tung Wui Estate	22.33	114.19	KWT
+Healthy Village	22.29	114.21	HEA
+Cullinan West	22.33	114.15	KSS
+Yue On Court	22.24	114.16	HSO
+So Kwun Wat Tsuen	22.38	114.00	NTM	Saoguanhucun|So Kwun Wat San Tsuen|sao guan hu cun
+Sok Kwu Wan	22.20	114.13	NIS	Pichic Bay|Picnic Bay|Sok-Kvu-Van|Suogu Wan|suo gu wan
+Tung Yuk Court	22.28	114.23	HEA
+Cosmopolitan Estate	22.32	114.16	KYT
+Admiralty	22.28	114.16	HCW	jin zhong
+Parc Oasis	22.33	114.17	KSS
+Nai Chung	22.43	114.26	NST	Niyong|ni yong
+Ngong Ping	22.26	113.90	NIS	ang ping
+Pui O	22.25	113.98	NIS	Bei Ao|Lo Pui O|Pui O Kau Tsuen|Pui O San Tsuen|San Tsun
+Sha Tau Kok	22.55	114.22	NNO	Sha-t'ou-chiao|Sha-t’ou-chiao|Shatoujiao|sha tou jiao
+Ma Tau Wai Estate	22.32	114.19	KKC
+Chun Man Court	22.32	114.18	KKC
+Provident Centre	22.29	114.20	HEA
+Grand Promenade	22.28	114.22	HEA
+Nam Cheong Estate	22.33	114.16	KSS
+Park Avenue	22.32	114.16	KYT
+Fortune Estate	22.34	114.15	KSS
+Tai On Lau	22.28	114.22	HEA
+The Long Beach	22.32	114.16	KYT
+New Jade Garden	22.26	114.24	HEA
+Lok Hin Terrace	22.26	114.24	HEA
+Mei Tung Estate	22.33	114.19	KWT
+Grand Waterfront	22.32	114.19	KKC
+Royal Peninsula	22.30	114.18	KKC
+Aqua Marine	22.33	114.15	KSS
+Prosperous Garden	22.31	114.17	KYT
+Broadview Court	22.24	114.17	HSO
+The Waterfront	22.30	114.16	KYT
+King Shan Court	22.34	114.21	KWT
+Bedford Garden	22.29	114.20	HEA
+Kai Tak Garden	22.34	114.19	KWT
+Choi Fai Estate	22.34	114.22	KWT
+Chak On Estate	22.34	114.16	KSS
+Ka Lung Court	22.25	114.14	HSO
+The Central Park	22.32	114.16	KYT
+Fortress Garden	22.29	114.19	HEA
+Wing Cheong Estate	22.33	114.16	KSS
+Chai Wan Estate	22.26	114.24	HEA
+Fu Keung Court	22.34	114.18	KWT
+Lai On Estate	22.33	114.16	KSS
+Tung Tao Court	22.28	114.23	HEA
+Hoi Ying Estate	22.33	114.15	KSS
+Mei King Mansion	22.32	114.19	KKC
+Hoi Tat Estate	22.33	114.15	KSS
+Kai Tsui Court	22.26	114.25	HEA
+Harbour Green	22.32	114.16	KYT
+Fung Wah Estate	22.26	114.23	HEA
+Tai O	22.26	113.86	NIS
+Celestial Heights	22.32	114.19	KKC
+The Latitude	22.33	114.20	KWT
+Tung Chun Court	22.28	114.22	HEA
+Cheung Sha Wan Estate	22.33	114.16	KSS
+Mantin Heights	22.32	114.18	KKC
+Manhattan Hill	22.33	114.14	KSS
+Sha Tin Pass Estate	22.35	114.20	KWT
+Braemar Hill Mansions	22.29	114.20	HEA
+Yue Fai Court	22.25	114.16	HSO
+Pokfulam Gardens	22.26	114.14	HSO
+Metropole Building	22.29	114.20	HEA
+South Wave Court	22.24	114.17	HSO
+On Wo Yuen	22.32	114.19	KKC
+One Kai Tak	22.33	114.20	KKC
+Yue Kwong Chuen	22.25	114.16	HSO
+Queen's Terrace	22.29	114.15	HCW
+Healthy Gardens	22.29	114.20	HEA
+The Merton	22.28	114.13	HCW
+Lau Fau Shan	22.28	113.93	NIS
+Ting Kok	22.47	114.22	NTP
+Shouson Hill	22.25	114.18	HSO

@@ -1,0 +1,119 @@
+Singapore	1.29	103.85		Danmaxi|Garden City|Little Red Dot|Sin-ka-po|Singapore City|Singapour|Singapur|Singapura|Sinkapoure|Syonan-to|Temasek|Tumasik|cinkappur|prathes singkhpor|shingaporu|sigapura|sing-gapol|sing-gapoleu|singkh por|sngapwr|snghafwrt|syngpwr|xin jia po|xing jia po
+Bedok New Town	1.33	103.94	04	Bedok|Bedok Novyj gorod|Bedok Village|Pitok|wu luo
+Ulu Bedok	1.33	103.93	00	Ulu Bedok Village
+Sengkang New Town	1.39	103.89	02	Sengkang|Sengkang Novyj gorod|Sheng Gang|cenkan
+Tampines Estate	1.36	103.94	00	Tampines
+Jurong Town	1.33	103.72	05	Bandar Baharu Jurong|Dzhurong|Jurong|Jurong New Town|Jurong Village|Yulang|juron|yu lang
+Tampines New Town	1.35	103.95	00	Tampines|Tampines Novyj gorod|dan bin ni
+Woodlands	1.44	103.79	03	Vudlands|Woodlands New Town|WuLan|wu lan
+Jurong West	1.35	103.72	00	Dzhurong Vest|Jurong West New Town|yu lang xi
+Yishun New Town	1.43	103.83	03	Dzhishun Novyj gorod|Nee Soon|Yishun|yi shun|yicun putiya nakaram
+Hougang New Town	1.36	103.89	00	Hougang|Khougang Novyj gorod
+Punggol	1.41	103.91	02	Bang'e|Ponggol|Punggol Village|bang e|ponkol|pwngl
+Choa Chu Kang New Town	1.38	103.75	03	Cai Cuo Gang|Chhoa Chhu Kang|Choa Chu Kang|Choa Chu Kang Novyj gorod|Chua Chu Kang|cuva cu kan
+Ang Mo Kio New Town	1.38	103.84	02	Ang Mo Kio|Ang Mo Kio Novyj gorod|hong mao qiao
+Bukit Batok New Town	1.36	103.76	00	Bu-kit Ba-tok|Bukit Batok|Bukit Batok Novyj gorod|wu ji ba du|wujibadu
+Bukit Merah Estate	1.28	103.82	00	Bukit Merakh Estate
+Kampong Pasir Ris	1.38	103.93	00	Baisha|Baxili|Pacir ris|Pasir Ris|ba xi li|bai sha
+Bukit Panjang New Town	1.38	103.76	05	Bt Panjang|Bukit Panjang|Bukit Panjang Novyj gorod|Wujibanrang|pukkittu pancan|wu ji ban rang
+Kembangan	1.32	103.91	00
+Toa Payoh New Town	1.34	103.85	00	Toa Pajokh Novyj gorod|Toa Payoh|da ba yao
+Serangoon	1.36	103.90	00	Serangoon Village|Serangun
+Serangoon New Town	1.35	103.87	00	Serangoon|Serangun Novyj gorod|Shilonggang
+Geylang	1.32	103.89	00	Gejlang|Geylang Serai|Geylang Serai Village|geiran|gylang|ya long
+Sembawang Estate	1.45	103.83	00	Sanbawang|Sembavang Estate|Sembawang|Sembawang Village|Tambuwang|san ba wang
+Queenstown Estate	1.29	103.80	00	Kueenstovn Estate|Queenstown|Queenstown New Town|nu huang zhen
+Kallang	1.33	103.87	00	Ga-laahng|Jialeng|Ka-leng|Kalang|jia leng
+Clementi Housing Estate	1.32	103.76	00	Clementi|Clementi New Town|Sit Estate
+Bishan New Town	1.35	103.85	00	Bishan
+Bukit Timah	1.33	103.79	00	Bukit Timah Estate|Bukit Timah Village|wu ji zhi ma
+Jurong East	1.33	103.74	04	Jurong East New Town|yu lang dong
+Pasir Ris New Town	1.37	103.95	04	Pasir Ris|Pasir Ris Village
+Novena	1.32	103.84	02	novina|nuo wei na
+Matilda Estate	1.40	103.90	00
+Marine Parade	1.30	103.91	03	Ma-lim Pah-liat|Malin Bailie|Marine Parade Estate|ma lin bai lie|marin paret|maryn pryd  sngapwr
+Simei New Town	1.34	103.96	00	Simei|Simei Estate
+Keat Hong Village	1.38	103.74	00	Keat Hong|ji feng
+Yew Tee	1.40	103.75	03	Yew Tee Village|Youchi|Yow Toe|you chi
+Kaki Bukit Estate	1.34	103.91	00	Kaki Bukit
+Serangoon Garden	1.36	103.86	00	Taman Serangoon|hong sha li|shi long gang hua yuan
+Peng Siang	1.38	103.74	
+Eunos	1.32	103.90		Geylang East|Geylang Timur|kelan kilakku|ya long dong
+Jelebu	1.38	103.76	
+Boon Lay	1.31	103.69	00	Bun Le|pun le|wen li/wen li
+Thomson	1.35	103.84	00	Thomson Rise Estate|Thomson Village
+Yio Chu Kang	1.39	103.85	00	Yio Chu Kang Village|yang cuo gang
+MacPherson	1.33	103.88	01	MacPherson Estate|Maiboshen|mai bo shen|makpercon
+Fajar	1.38	103.77		Dawn|Fajia|fa jia
+Hong Kah	1.36	103.72	00	Hong Kah Village
+Saujana	1.38	103.77		sang jia na
+Teck Whye	1.38	103.75	
+Margaret Drive	1.30	103.81		ma ge lie tong dao
+Senja	1.39	103.76		xin jia
+Anak Bukit	1.34	103.77		Small Hill|an na wu ji
+Marsiling	1.43	103.77	03	ma xi ling
+Tanglin	1.32	103.82	00	City West|Dongling|Tang-leng|dong ling|tanlin
+Bangkit	1.38	103.77		Rise|Wanji|wan ji
+Sungai Simpang	1.44	103.83	03	Sungei Simpang Village|Xinbang|xin bang
+Brickworks Estate	1.29	103.81	00
+Telok Blangah	1.27	103.81	00	Telok Blanga|Telok Blangah Estate|Telok Blangah New Town|Teluk Blangah|teluk pilanka|zhi luo bu lan ya
+Outram Park	1.28	103.84	00
+Paya Lebar	1.35	103.89	00
+Kampong Loyang	1.38	103.96	00	Kampong Loya|Loyang|luo yang
+Loyang	1.38	103.97	00	Lokvang|Lokyang|Lokyang Village
+Tiong Bahru Estate	1.28	103.83	01	Tiong Baharu
+Bukit Ho Swee Estate	1.29	103.83	00
+Admiralty	1.44	103.80	
+Tai Seng	1.34	103.90	00
+Alexandra Estate	1.29	103.82	00	Alexandra
+Henderson Estate	1.29	103.82	00
+Ghim Moh	1.31	103.79	00	jin mao
+Rochor	1.30	103.85	
+Holland Drive	1.31	103.79	
+Kampong Ubi	1.32	103.90	00	Ubi|Wu Mei
+Kampong Potong Pasir	1.33	103.87	00
+Woodlands North Coast	1.45	103.78	
+Dover	1.30	103.78		du fu
+Kampong Ulu Pandan	1.35	103.75	00
+Pandan Valley	1.32	103.78	00
+Holland Village	1.31	103.79	00	Holland
+Tanglin Halt	1.30	103.80	00	lian bang
+Kampong Java Teban	1.33	103.73	00	Teban|Teban Gardnes
+River Valley	1.30	103.84		Lembah Sungai|li ba ba li
+Braddell Heights Estate	1.35	103.87	00
+Lavender	1.31	103.86	
+Hillcrest Park	1.33	103.81	00
+Bulim	1.37	103.72	00	Bulim Village
+Newton	1.31	103.84	01
+Dairy Farm	1.37	103.77		niu ru chang
+Lucky Hills	1.33	103.95	00
+Sennett Estate	1.33	103.87	00
+West Coast Village	1.32	103.75	00	Pantai Barat|West Coast|xi hai an
+Sembawang Hills Estate	1.37	103.83	00
+Leedon Park	1.32	103.79	00
+Faber Hills	1.32	103.76	00
+Pasir Panjang	1.29	103.77	00
+Nature Reserve	1.37	103.78	
+Leonie Hill	1.30	103.83	
+Institution Hill	1.30	103.83	
+HarbourFront	1.27	103.82	01
+Lam San Village	1.38	103.73	00
+Marina Bay	1.28	103.86	
+Farrer Park	1.31	103.85	
+Radin Mas	1.27	103.82	00
+One Tree Hill	1.30	103.83	00
+Kent Ridge	1.29	103.78	00
+Bukit Mandai Village	1.41	103.76	00
+Sentosa	1.25	103.83	
+Changi Village	1.39	103.99	04
+Somapah	1.34	103.96	00
+Mount Emily Park	1.30	103.85	00
+Oxley	1.30	103.84	
+Bencoolen	1.30	103.85	
+Mount Vernon	1.34	103.90	00
+Bugis	1.30	103.85	
+One North	1.30	103.79	
+Orchard	1.30	103.83	01
+Tanjong Pagar	1.28	103.83	01
+Chia Keng	1.36	103.89	00
+Tyersall Park	1.31	103.81	00

@@ -1,0 +1,217 @@
+=01	Chuquisaca Department
+=01/0101	Provincia Oropeza
+=01/0102	Provincia Azurduy
+=01/0103	Provincia Zudáñez
+=01/0104	Provincia Tomina
+=01/0105	Provincia Hernando Siles
+=01/0106	Provincia Yamparáez
+=01/0107	Provincia Nor Cinti
+=01/0108	Provincia Belisario Boeto
+=01/0109	Sur Cinti
+=01/0110	Provincia Luis Calvo
+=02	Cochabamba
+=02/0303	Provincia Ayopaya
+=03	Beni Department
+=03/0802	Provincia Vaca Diez
+=03/3915596	Provincia General José Ballivián
+=04	La Paz Department
+=04/0206	Provincia Larecaja
+=04/0208	Provincia Ingavi
+=04/0212	Provincia Los Andes
+=04/11184247	Caranavi
+=05	Oruro
+=05/11184250	Litoral de Atacama
+=06	Pando
+=06/3915598	Federico Román
+=07	Potosí Department
+=08	Santa Cruz Department
+=08/0704	Provincia Ichilo
+=08/0705	Provincia Chiquitos
+=08/0712	Provincia Ángel Sandoval
+=08/0713	Provincia Manuel María Caballero
+=09	Tarija Department
+=09/0603	Provincia Gran Chaco
+La Paz	-16.50	-68.15	04	A Paz|Chukiyawu|Chuqi Yapu|Chuqiyapu|Ciudad La Paz|La Pas|La Pasas|La-Pas|La-Pas shaary|La-Pazo|Lapasa|Nuestra Senora de La Paz|Pax|Soukre/La Paz|la ba si|la paja|la pajha|la pasa|labaz|lapaja|lapas|lapaseu|lapaz|rapasu
+Santa Cruz de la Sierra	-17.79	-63.18	08	Ciudad Santa Cruz|Ciudad de Santa Cruz de la Sierra|Santa Cruz|Santa Cruz da Serra|Santa Kruz de la Sijera|Santa-Krus-de-la-S'erra|Santa-Krus-de-la-Sierra|Santa-Krus-deh-la-S'era|Santa-Kruzo|santa karuza de la si'era|santa kruja de la siyera|santa kruza di la si'era|santa krwz dy la syra|santakurusu|snth qrws dh lh syyrh
+El Alto	-16.50	-68.16	04	ai er a er tuo
+Cochabamba	-17.38	-66.16	02	Ciudad Cochabamba|Kocabamb|Kocabamba|Kochabamba|Kuchawampa|Quchapampa|ke qia ban ba|ko cha bam ba|kochabanba|kwchabamba|kwtshabamba|qwzbmbh
+Sucre	-19.03	-65.26	01	Chuqichaka|Ciudad Sucre|Ijoloti Sukre|Sik|Soukre|Sucre toertenelmi ovarosa|Sucre történelmi óvárosa|Sukre|Sukreh|Sukri|Sukro|su ke lei|su ker|sukare|sukeule|sukure|swkrh|swkry|swqrh
+Oruro	-17.97	-67.09	05	Ciudad Oruro|Gruro|Oruras|Uru Uru|Ururu|ao lu luo|awrwrw|awrwrw  bwlywya|olulo
+Sacaba	-17.40	-66.04	02	Sakaba|Sakampa|Sakawa|cak apa|sa ka wa|sa kha ba|sikaba
+Quillacollo	-17.39	-66.28	02	Ciudad Quillacollo|Ciudad de quillacollo|Kijakolo|Kil'jakol'o|Kiljakoljas|Kiljakoljo|Killaqullu|Kouilakolo|Kviljakoljo|ji ya ke yue|khiw la khol lo|ki'ullakalo|kiyakoyo|kkiyakkoyo|kullak ollo|kvilaikolo|kvilakolo|kvileko|kvillakollo|kyakwyw|qwylakwlw
+Tarija	-21.54	-64.73	09	Ciudad Tarija|Taricha|Tarikha|Tarixa|ta li ha|taliha|tariha|taryja|tarykha
+Potosí	-19.58	-65.75	07	Ciudad Potosi|Putusi|bo tuo xi|bwtwsy|patosi|po to si|potoshi|pwtwsy
+Riberalta	-11.01	-66.05	03/0802	Riberal'ta|li wei la er ta|libelalta|riberaruta
+Montero	-17.34	-63.25	08	Monteras|Vibora|meng te luo|montelo
+Viacha	-16.65	-68.30	04/0208	Viaca|Vijacha|Wiyacha|bi ya cha|biacha
+Trinidad	-14.83	-64.90	03	Ciudad Trinidad|Kimsantin llaqta|La Santisima Trinidad|Trinidadas|te li ni da|teulinidadeu|tirinidadi|torinida|trinidada|trynydad|trynydd
+Yacuiba	-22.02	-63.68	09/0603	Jakuiba
+Tiquipaya	-17.34	-66.22	02	Taquipaya|Tikipaya|Tinquipaya|di ji pa ya|tykwyypaya
+Vinto	-17.39	-66.32	02	Wint'u|bhintu|bin tuo|binto|fyntw|fyntw  bwlyfya|vinato|win tan|wyntw
+Colcapirhua	-17.39	-66.24	02	Colcapirua|Kol'kapirua|Kolkapiroua|Kolkapirua|Qullqapirwa|kalakapihoya|ke er ka pi er wa|ko l kapi raw|kokapirahu'a|kolkapileuhua|kolkapirahu'a|kolkapiraku'a
+Sipe Sipe	-17.45	-66.36	02
+Caranavi	-15.83	-67.57	04/11184247	Karanavis|Qaranawi|ka la na wei
+Villamontes	-21.26	-63.47	09	Ciudad de Villa Montes|Vil'ja-Montes|Villa Montes|bi ya meng te si
+Guayaramerín	-10.83	-65.36	03/0802	Guajara-Mirim|Guajaramerin|Guajaramerina|Guajaramerinas|Nkouagiaramerin|Puerto Sucre|Wayaramirin|ghwayaramyryn|goyaramerina|gu'aramerina|gua ya la mei lin|guaiaramerini
+Bermejo	-22.73	-64.34	09	Panti llaqta|bei er mei huo|bermekho
+Mizque	-17.94	-65.34	02	Ciudad Mizque|Ciudad de Mizqu|Ciudad de Mizque|Misk'i llaqta|Miske|mi si ke|misuke|mysqh|myzkh
+Villazón	-22.09	-65.59	07	Vil'jason|Viljasonas|Willasun|bi ya song|biryason|biyason|viliasoni
+Llallagua	-18.42	-66.58	07	Llallawa|la la gua
+Camiri	-20.04	-63.52	08	Kamiri|Refineria Camiri|ka mi li
+Cobija	-11.03	-68.77	06	Cobila|Cobya|Kobicha|Kobikha|Kuwiha|Kuwixa|Puerto Cobija|ke wei ha|kobiha|kobija|kwbyja|kwbykha
+San Borja	-14.85	-66.75	03	San Borcha|San-Borkha|san bwrkha|sheng bo er ha|sn bwrkha
+San Ignacio de Velasco	-16.38	-60.96	08	San Ignacio|San Ignacio Velasco|San Ignacio de Loyola|San Ignasio de Velaskas|San Inasyu|sheng yi ge na xi ao
+Tupiza	-21.44	-65.72	07	Toupiza|Tupisa|Turpiza|thu phi sa|toupisa|tu pi sa|tupija|tupijha|twbyza|twpyza
+Warnes	-17.52	-63.17	08	Varnes|varnesi|wa er nei si
+Achocalla	-16.57	-68.15	04
+Ascención de Guarayos	-15.89	-63.19	08
+Cotoca	-17.82	-63.05	08
+Villa Yapacaní	-17.40	-63.83	08	Yapacani
+Laja	-16.53	-68.38	04/0212	Laia
+El Torno	-18.00	-63.39	08	Santiago del Torno|Torno
+Huanuni	-18.29	-66.84	05	Khuanuni|Uanuni|Villa Huanuni|Wanuni|wa nu ni
+Punata	-17.54	-65.83	02	Ciudad Punata|Pounata|bwnata|bwnata  bwlyfya|ponata|pu na ta|puna ta|pwnata
+Ascensión	-15.70	-63.08	08	Anez|Ascencion|Asencion
+Mineros	-17.12	-63.23	08
+Ckochas	-19.91	-64.86	07
+Mecapaca	-16.67	-68.02	04	Miqapaka|mai ka pa ka
+Santa Ana de Yacuma	-13.74	-65.43	03	Santa Ana
+Puerto Suárez	-18.97	-57.80	08	Puehrto-Suares|Puerto Suaresas|Puerto-Suares|pueleutosualeseu|su ya lei si gang
+Okinawa Uno	-17.22	-62.90	08	Colonia Okinawa
+Patacamaya	-17.24	-67.91	04	Patacmaya|Patakamaya|pa ta ka ma ya
+Colchani	-20.30	-66.93	07	Kol'chani|ke er cha ni (bo tuo xi)
+Rurrenabaque	-14.44	-67.53	03	Rurenabake|Rurre|Rurrenabake|lu lei na wa ke|rwrynabakwy
+Portachuelo	-17.35	-63.40	08	bo er qiu ai luo
+Puerto Quijarro	-17.78	-57.77	08
+Uyuni	-20.46	-66.83	07	Ujuni|Ujunis|awywny|wu you ni
+San Ignacio de Moxo	-14.99	-65.64	03	San Ignacio
+Roboré	-18.33	-59.76	08/0705	El Rabore|Fortin Robore|Ruburiy|asco tu dtpo|luo wo lei
+Pailón	-17.66	-62.72	08	El Pailon|Puerto Ibanez|pai long
+Uncía	-18.47	-66.57	07
+Cliza	-17.59	-65.93	02	Klisa|Villa Cliza|ke li sa|klyza|kurisa
+Desaguadero	-16.57	-69.03	04	Risawariru
+Achacachi	-16.05	-68.69	04	Acakacis|Achakachi|Jach'ak'achi|Villa Lealtad|a cha ka qi|achakachy|akasachy|atshakatshy
+Vallegrande	-18.49	-64.11	08	Ciudad de Vallegrande|Vajegrande|Valjegrande|ba ye ge lan de|bajegurande|falyjrand|valiegrande|walagrandy
+Monteagudo	-19.80	-63.96	01	Montegaudo|Sauces|Villa Monteagudo|meng te a gu duo|mwntyagwdw  bwlywy
+Aiquile	-18.20	-65.18	02
+Tarata	-17.61	-66.02	02	T'arata|ta la ta|tarata  kwchabama
+Challapata	-18.90	-66.77	05	Ch'allapata|Chal'japata|Chalapata|cha ya pa ta|chayapata
+San Julian	-17.78	-62.87	08
+Reyes	-14.30	-67.34	03/3915596
+Concepción	-16.43	-60.90	08
+San Matías	-16.36	-58.40	08/0712
+Copacabana	-16.17	-69.08	04	Capacabana|Kopakabana|Kopakampana|Qupakawana|Qupaqhawana|ke pa ka wa na
+Porco	-21.05	-66.43	07
+Ixiamas	-13.77	-68.13	04	ikushiamasu|yi xi ya ma si
+La Bélgica	-17.55	-63.22	08	la bei er ji ka|la bylgyka
+Pucarani	-16.40	-68.48	04	Villa Pucarani|Villa de Pucarani
+Santa Rosa del Sara	-17.11	-63.60	08	Santa Rosa
+Capinota	-17.71	-66.26	02
+Chimoré	-16.99	-65.15	02	Chimuriy|chymwrh|qi mo lei
+San Pedro	-16.24	-68.85	04	San Pedro de Tiquina|San Pidru Tikina|sana pedro de tikina
+Okinawa Número Uno	-17.23	-62.82	08
+Betanzos	-19.55	-65.45	07
+Camargo	-20.64	-65.21	01/0107
+Santa Rosa de Yacuma	-14.08	-66.79	03
+Comarapa	-17.92	-64.53	08/0713
+San Ramón	-13.27	-64.62	03
+Mairana	-18.12	-63.96	08
+Buena Vista	-17.46	-63.67	08/0704
+San Carlos	-17.40	-63.73	08
+Jorochito	-18.06	-63.43	08
+Campamento Colquiri	-17.39	-67.13	04
+Colomi	-17.35	-65.87	02
+Arani	-17.57	-65.77	02
+Mocomoco	-15.46	-69.00	04
+San Juan del Surutú	-17.48	-63.70	08
+Huatajata	-16.21	-68.70	04
+Limoncito	-18.03	-63.40	08
+Samaipata	-18.18	-63.88	08
+Urubichá	-15.39	-62.95	08
+San Pablo de Tiquina	-16.22	-68.84	04
+Lahuachaca	-17.38	-67.67	04
+Boyuibe	-20.43	-63.28	08
+Los Negros	-17.73	-63.43	08
+Tiahuanaco	-16.55	-68.68	04
+Charagua	-19.79	-63.20	08
+San Pedro	-18.29	-59.82	08
+Irpa Irpa	-17.72	-66.27	02
+Chulumani	-16.41	-67.53	04
+Padilla	-19.31	-64.30	01
+Entre Ríos	-21.53	-64.17	09
+Puerto Pailas	-17.67	-62.79	08
+Batallas	-16.30	-68.53	04
+Mapiri	-15.25	-68.17	04
+Yumani	-16.04	-69.15	04
+Santa Rita	-17.98	-63.37	08
+Santa Bárbara	-20.92	-66.05	07
+Tarabuco	-19.18	-64.92	01/0106
+Abapó Viejo	-18.89	-63.38	08
+Quime	-16.98	-67.22	04
+Eucaliptus	-17.58	-67.52	04
+Coroico	-16.19	-67.73	04
+Amarete	-15.24	-68.99	04
+Paurito	-17.88	-62.94	08
+Sorata	-15.77	-68.65	04
+Coripata	-16.30	-67.60	04
+Machacamarca	-18.17	-67.02	05
+Santiago de Cotagaita	-20.82	-65.66	07
+Viloco	-16.95	-67.55	04
+Atocha	-20.94	-66.22	07
+Puerto Villarroel	-16.84	-64.80	02
+Poopó	-18.38	-66.97	05
+Colquechaca	-18.70	-66.00	07
+Totoral	-18.50	-66.87	05
+Huarina	-16.19	-68.60	04
+Curahuara de Carangas	-17.84	-68.41	05
+Totora	-17.73	-65.19	02
+Calchani	-17.32	-66.69	02
+Santiváñez	-17.55	-66.25	02
+Belen	-17.37	-67.55	04
+Cañada Hornillos	-17.69	-65.14	02
+Morochata	-17.23	-66.53	02
+Andamarca	-18.78	-67.51	05
+Azurduy	-20.11	-64.41	01/0102
+Camatindi	-20.98	-63.43	01/0110
+Carandayti	-20.75	-63.07	01/0110
+Chaunaca	-19.02	-65.47	01/0101
+Chuqui Chuqui	-18.82	-65.07	01/0101
+Cotoca	-17.75	-62.83	08
+Cruz de Machacamarca	-18.88	-68.42	05
+Culpina	-20.82	-64.94	01/0109
+Guanay	-15.50	-67.88	04/0206
+Huachacalla	-18.79	-68.26	05/11184250
+Huajlaya	-20.60	-64.55	01/0107
+Huata	-19.02	-65.25	01/0101
+Huayllas	-19.17	-65.33	01/0101
+Independencia	-17.08	-66.82	02/0303
+La Cueva	-20.93	-64.90	01/0109
+Las Carreras	-21.21	-65.21	01/0109
+Las Carreras	-21.25	-65.28	01/0109
+Lintaca	-20.77	-65.33	01/0107
+Maragua	-19.05	-65.43	01/0101
+Mojocoya	-18.76	-64.62	01/0103
+Mojotoro	-18.92	-65.07	01/0101
+Nueva Manoa	-9.72	-65.40	06/3915598
+Pilaya	-20.95	-64.75	01/0109
+Piocera	-18.75	-65.40	01/0101
+Pocpo	-18.83	-65.37	01/0101
+Potolo	-19.01	-65.53	01/0101
+Presto	-18.93	-64.94	01/0103
+Puearto Pailas	-17.66	-62.81	08
+Pulqui	-19.23	-65.22	01/0101
+Rosario del Ingre	-20.58	-63.90	01/0105
+Salitre	-20.88	-64.92	01/0109
+San Francisco	-20.72	-64.70	01/0109
+San Juan	-21.27	-65.30	01/0109
+San Julian	-17.81	-62.90	08
+San Pedro	-19.62	-64.50	01/0102
+Santa Elena	-20.55	-64.78	01/0107
+Santa Fe	-17.91	-63.04	08
+Sapirangui	-19.93	-63.78	01/0110
+Sotomayor	-19.34	-65.00	01/0106
+Tomina	-19.18	-64.53	01/0104
+Villa Charcas	-20.72	-64.88	01/0107
+Villa Serrano	-19.12	-64.32	01/0108
+Yamparáez	-19.19	-65.12	01/0106
+Yotala	-19.16	-65.26	01/0101

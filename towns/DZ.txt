@@ -1,0 +1,637 @@
+=01	Algiers
+=01/12952478	Bab El Oued
+=01/12952479	Cheraga
+=01/12952480	Zeralda
+=01/12952561	Bir Mourad Rais
+=01/12952565	Draria
+=01/12952570	Baraki
+=01/12952572	Rouiba
+=01/2500886	Daïra de Dar el Beïda
+=03	Batna
+=03/12952473	N'gaous
+=03/12952553	Ain Djasser
+=03/12952579	Ain Touta
+=03/12952583	Ras El Aioun
+=03/12952588	Tazoult
+=03/12952590	Timgad
+=03/12952591	Tkout
+=03/2487880	Daïra de Merouana
+=03/2505627	Daïra de Barika
+=03/2506402	Daïra d’Arris
+=04	Constantine
+=04/12952483	Hamma Bouziane
+=04/12952660	Ain Abid
+=04/12952662	El Khroub
+=04/12952663	Zighoud Youcef
+=06	Medea
+=06/12952534	Ain Boucif
+=06/12952720	Chellalat El Adhaoura
+=06/12952721	Aziz
+=06/12952722	Berrouaghia
+=06/12952724	Chahbounia
+=06/12952726	Medea
+=06/12952733	Ouzera
+=06/2491321	Daïra de Ksar el Boukhari
+=07	Mostaganem
+=09	Oran
+=09/12952430	Ain Turk
+=09/12952431	Arzew
+=09/12952432	Bethioua
+=09/12952433	Boutlelis
+=09/12952500	Gdyel
+=09/12952752	Bir El Djir
+=09/12952756	Es Senia
+=10	Saida
+=10/12952786	Ain El Hadjar
+=12	Sétif
+=12/12952792	Ain Arnat
+=12/12952794	Ain Azel
+=12/12952796	Babor
+=12/12952803	Salah Bey
+=12/2503153	Daïra de Bougaa
+=12/2507978	Aïn Oulmene
+=13	Tiaret
+=13/12952539	Mahdia
+=13/12952839	Ksar Chellala
+=13/12952846	Ain Deheb
+=13/12952847	Ain Kermes
+=13/12952856	Sougueur
+=13/2496230	Daïra de Frenda
+=14	Tizi Ouzou
+=14/12952450	Maatkas
+=14/12952514	Ouaguenoun
+=14/12952515	Tizi Rached
+=14/12952541	Ain El Hammam
+=14/12952865	Boghni
+=14/12952869	Beni Douala
+=14/12952870	Draa Ben Khedda
+=14/12952871	Makouda
+=14/12952872	Mekla
+=14/12952874	Ouadhias
+=14/12952876	Tizi-Ghenif
+=14/2491040	Daïra de L’Arbaa Naït Irathen
+=14/2499101	Daïra de Draa el Mizan
+=14/2506041	Daïra d’Azazga
+=15	Tlemcen
+=15/12952542	Hennaya
+=15/12952543	Mansourah
+=15/12952880	Bensekrane
+=15/12952881	Chetouane
+=15/12952883	Nedroma
+=15/12952884	Ouled Mimoun
+=15/12952885	Remchi
+=15/2482209	Daïra de Sebdou
+=15/2490582	Daïra de Maghnia
+=15/2496040	Daïra de Ghazaouet
+=18	Béjaïa
+=18/12952529	Amizour
+=18/12952584	Barbacha
+=18/12952592	Chemini
+=18/12952594	Seddouk
+=18/12952597	El Kseur
+=18/2507644	Daïra d’Akbou
+=19	Biskra
+=19/12952422	Zeribet El Oued
+=19/12952444	Ourlal
+=19/12952608	Sidi Okba
+=19/12952609	Tolga
+=20	Blida
+=20/12952470	Boufarik
+=20/12952472	Bouinan
+=20/12952610	El Affroun
+=20/12952611	Bougara
+=20/12952612	Larbaa
+=20/12952613	Meftah
+=20/12952614	Mouzaia
+=20/12952615	Oued El Alleug
+=20/12952616	Ouled Yaich
+=20/2503767	Daïra de Blida
+=21	Bouira
+=21/12952627	Ain Bessem
+=21/12952633	M'chedallah
+=21/2479159	Daïra de Sour el Ghozlane
+=21/2491132	Daïra de Lakhdaria
+=22	Djelfa
+=22/12952655	Birine
+=22/12952657	Charef
+=22/12952659	Dar Chioukh
+=22/12952661	El Idrissia
+=22/12952665	Hassi Bahbah
+=22/12952666	Messaad
+=22/12952667	Ain El Ibel
+=22/12952669	Faidh El Botma
+=22/2507970	Daïra d’‘Aïn Oussera
+=23	Guelma
+=23/12952494	Heliopolis
+=23/12952533	Oued Zenati
+=23/12952687	Ain Makhlouf
+=23/12952689	Guelaat Bousbaa
+=24	Jijel
+=24/12952699	Ziamah Mansouriah
+=24/2497507	Daïra d’El Milia
+=25	Laghouat
+=25/2508735	Daïra d’Aflou
+=26	Mascara
+=26/12952713	Bouhanifia
+=26/12952717	Oued El Abtal
+=26/12952718	Sig
+=26/2476698	Daïra de Tighennif
+=26/2487291	Daïra de Mohammadia
+=27	M'Sila
+=27/12952535	Ain El Hadjel
+=27/12952748	Ain El Melh
+=27/12952753	Hammam Dalaa
+=27/12952760	Sidi Aissa
+=27/2502382	Daïra de Bou Saâda
+=29	Oum el Bouaghi
+=29/12952502	Ain Fekroun
+=29/12952537	Ain Kercha
+=29/12952772	Meskiana
+=29/2508001	Daïra d’Aïn M’lila
+=30	Sidi Bel Abbès
+=30/12952804	Ain El Berd
+=30/12952811	Sfisef
+=31	Skikda
+=31/12952816	Azzaba
+=31/12952818	El Harrouch
+=31/12952823	Tamalous
+=31/2501159	Daïra de Collo
+=33	Tébessa
+=33/12952829	Bir Mokadem
+=33/12952838	Bir El Ater
+=33/12952840	Cheria
+=33/12952844	Ouenza
+=33/2498664	Daïra d’El Aouinet
+=34	Adrar
+=34/12952467	Zaouiat Kounta
+=34/12952474	Tsabit
+=34/12952518	Fenoughil
+=34/12952519	Reggane
+=34/12952545	Aoulef
+=34/2508809	Daïra d’Adrar
+=35	Aïn Defla
+=35/12952477	Khemis
+=35/12952522	El Attaf
+=35/12952544	Hammam Righa
+=35/12952547	Ain Lechiakh
+=35/12952554	Djendel
+=35/12952556	El Abadia
+=35/2487442	Daïra de Miliana
+=36	Aïn Témouchent
+=36/12952421	El Amria
+=36/12952559	Ain Temouchent
+=36/12952562	Ain Kihel
+=36/12952564	El Maleh
+=36/12952567	Hammam Bou Hadjar
+=36/2504579	Daïra de Beni Saf
+=37	Annaba
+=37/12952437	El Hadjar
+=37/12952550	El Bouni
+=37/12952576	Berrahal
+=38	Béchar
+=38/12952593	Abadla
+=38/2505528	Daïra de Béchar
+=39	Bordj Bou Arréridj
+=39/12952481	Bordj Zemmoura
+=39/12952620	Bordj Ghedir
+=39/12952623	Mansourah
+=39/12952624	Medjana
+=39/12952626	Ras El Oued
+=40	Boumerdes
+=40/12952635	Boudouaou
+=40/12952638	Dellys
+=40/12952639	Isser
+=40/12952640	Khemis El Khechna
+=40/12952641	Naciria
+=40/12952643	Thenia
+=40/2503639	Daïra de Bordj Menaïel
+=41	Chlef
+=41/12952487	Ain Merane
+=41/12952644	Abou El Hassane
+=41/12952646	Boukadir
+=41/12952647	Oued Fodda
+=41/12952650	El Karimia
+=41/12952656	Ouled Fares
+=41/2477145	Daïra de Ténès
+=42	El Bayadh
+=42/12952676	Brezina
+=42/12952678	Labiodh Sidi Cheikh
+=43	El Oued
+=43/12952439	Robbah
+=43/12952490	Debila
+=43/12952491	Guemar
+=43/12952527	Reguiba
+=43/12952682	Mih Ouensa
+=44	El Tarf
+=44/11204517	Dréan District
+=44/12952683	Ben M'hidi
+=44/12952684	Besbes
+=44/12952685	Bouhadjar
+=44/2497985	Daïra d’El Kala
+=45	Ghardaia
+=45/12952631	Metlili
+=45/12952672	Berriane
+=45/12952675	El Guerrara
+=46	Illizi
+=47	Khenchela
+=47/12952704	Kais
+=48	Mila
+=48/11204560	Chelghoum Laïd District
+=48/12952449	Ferdjioua
+=48/12952732	Rouached
+=48/12952734	Sidi Merouane
+=48/12952736	Tadjenanet
+=48/12952740	Grarem Gouga
+=48/12952742	Teleghma
+=49	Naama
+=49/2489863	Daïra de Mecheria
+=49/2507940	Daïra d’‘Aïn Sefra
+=50	Ouargla
+=50/12952764	Hassi Messaoud
+=50/2485797	Daïra d’Ouargla
+=51	Relizane
+=51/12952504	Mazouna
+=51/12952777	Djidiouia
+=51/12952778	Ammi Moussa
+=51/12952785	Zemmoura
+=51/2485580	Daïra d’Oued Ghiou
+=52	Souk Ahras
+=52/12952827	M'daourouche
+=52/12952834	Sedrata
+=53	Tamanrasset
+=54	Tindouf
+=55	Tipaza
+=55/12952509	Bou Ismail
+=55/12952512	Kolea
+=55/12952851	Hadjout
+=55/2501438	Daïra de Cherchell
+=56	Tissemsilt
+=56/12952864	Lardjem
+=56/2476913	Daïra de Theniet el Had
+=BA	Beni Abbes
+=BA/2504753	Daïra de Beni Abbes
+=BB	Bordj Badji Mokhtar
+=DJ	Djanet
+=EM	El Menia
+=EM/11203916	El Ménia District
+=IG	In Guezzam
+=IS	In Salah
+=MG	El Mghair
+=OD	Ouled Djellal
+=TG	Touggourt
+=TM	Timimoun
+=TM/10303657	Charouine
+=TM/12952841	Aougrout
+Algiers	36.73	3.09	01	Al Jazair|Al-jezair|Alcher|Alge|Algeirsborg|Alger|Algeri|Algero|Algier|Algir|Alg·èr|Alje|Aljer|Aljir|Alse|Alxer|Alzer|Alzhir|Alzhir khot|Alzhir shaary|Alzhyr|Alziir|Alzir|Alzira|Alzirs|Alzyras|Argel|Argier|Arhel|Arjel|Arxel|Caesair|Cathair na hAilgeire|Cezayir|Cäsair|Icosium|Jazoir|Zzayer|a er ji er|ala-jaza'ira|alajiyarsa|alji'ersa|aljiyars|aljiyarsa|aljyrz|aljzayr|aljzayr (mdynt)|aljzyrh|alzhiri|aruje|mdynt aljzayr|yaljyr
+Oran	35.70	-0.64	09	Aran|Ora|Orana|Oranas|Orano|Ouahran|Wahran|Waradinne|Wehran|olang|orani|vahirana|wa he lan|whran|whran  aljzayr|wlayt whran|xx ran
+Constantine	36.37	6.61	04	Cirta|Constantina|Konstantina|Konstantini|jun shi tan ding|kanastantina|kanstainta'ina|konasatainta'ina|konsutantinu|kwenisitanitini|qsntynh|qsntynt|qwnstntyn
+Annaba	36.90	7.77	37	Aanavaen|Anaba|Annaba - syaht|Bona|Bone|Hippo|Hippo Regius|an na ba|an'naba
+Blida	36.47	2.83	20	Al-Bulajda|Bilda|Buleyde|Dilida|El Bouleida|alblydh|alblydt|b li da|balida|beullida|bo li da|burida
+Batna	35.56	6.17	03	Batina|Batna City|Batnah|Tbatent|Wilaya de Batna|ba te na|batana|bateuna|batnh  aljzayr|batnt|batona|wlayt batnt
+Bab Ezzouar	36.73	3.18	01/2500886	Le Retour de la Chasse|bab alzwar
+Djelfa	34.67	3.26	22	Dzhelfa|Dzilfa|Jelfa|aljlft|dajelapha|jelapha|jerufa|jlfh|wlayt aljlft
+Sétif	36.19	5.41	12	Sathif|Satif|Setifas|Setyf|Sitifis|Stif|sai ti fu|setifu|setipeu|setipha|stf|styf|styp|wlayt styf
+Sidi Bel Abbes	35.19	-0.63	30	Sid Bel Abbes|Sidi Bel Abbas|Sidi Bel Abes|Sidi Belabbas|Sidi Bilabbas|Sidi Bu-l-Abbas|Sidi bel Abesas|Sidi-Bal-Abbes|Sidi-Bel'-Abbes|Sidi-Bel-Abbes|Sidy-Bel'-Abes|sidi bela abasa|sidi bela abbasa|sidi bela abbesa|sidibel-abeseu|xi di bei lei a ba si
+Biskra	34.85	5.73	19	Biskira|Briskra|Tibeskert|bi si ke la|bisakara|bisakra|biseukeula|bisikira|bisukura|bskrh|bskrt|wlayt bskrt
+Tébessa	35.40	8.12	33	Tebesa|Theveste|Tibissa|tai bei sa|tbsh  aljzayr|tbst|tebes'sa
+El Oued	33.36	6.86	43	Al-Wadi|Ehl'-Uehd|El Qued|Oued Souf|Uedas|ala vadi|alwady|ela oyeda|wa de|wady|wady swf
+Skikda	36.88	6.91	31	Philippeville|Phillippville|Sukaikida|Sukajkida|Sukaykida|fylybfyl|sakikada|seukigda|si ji ke da|sikikida|skikada|skykdh|skykdt|sukikuda
+Tiaret	35.37	1.32	13	Tiaretas|Tijarat|ti ya lei te|ti'areta|tiareto|tiyareta|tiyareti|tyart
+Chlef	36.17	1.33	41	Castellum Tingitanum|Ech Cheliff|Ech Chlef|El Asnam|Hlef|Khlef|Orleansville|Selifas|Shlef|Szalif|al-Asnam|alasnam|alshlf|as-Salif|asch-Schalif|ash-Shalif|awrlyanfyl|calepha|chalepha|halepha|kastylywm tanjytanywm|kstlm tnjytanm|shlf|shurefu|xie li fu
+Béjaïa	36.76	5.08	18	Bedzaja|Bedzhaja|Bejayd|Bidschaya|Bigaya|Bijaya|Bougie|Bugia|beja'i'a|beja'iya|bejaya|bjayh|bjayt
+Tlemcen	34.88	-1.31	15	Pomaria|Termicen|Tilimsan|Tilimsen|Tlemsen|Tlemsenas|Tremecen|Wilaya ya Tlemcen|te lai mu sen|teullemsen|tlem sen|tlemasena|tlmsan|toremusen
+Ouargla	31.95	5.33	50	Quargla|Uargla|Varcla|Warkala|Warqla|oyargala|ualeugeulla|varagala|varagla|wa er ge la|war kla|warugura|wrqlh  aljzayr|wrqlt
+Béchar	31.62	-2.22	38/2505528	Basyar|Baszszar|Besar|Besaras|Beshar|Beshare|Bexar|Colomb-Bechar|Wilaya de Beshar|becara|becari|bei sha er|besharu|besyaleu|bshar|bshar  aljzayr|byshar
+Mostaganem	35.93	0.09	07	Mastaganeam|Mostaganemas|Mustaghanam|Mustaghanim|mosataganema|mostaganema|mostaghanemi|mosutaganemu|mstaghanm|mstghanm|mu si ta jia nai mu
+Bordj Bou Arreridj	36.07	4.76	39	Bordj Bou Arerridj|Bordj-Bou-Arreridj|BordjBouArreridj|Bordzh-Bu-Arreridzh|Borj Bu Arrerij|Burdz Bu Urajridz|boraja bu arerija|borja bu arerija|borja bu arrerija
+El Achir	36.06	4.63	39/12952624	alyshyr
+Souk Ahras	36.29	7.95	52	Souk-Ahras|Soukaras|Souq Ahras|Suk Aharas|Suk Ahras|Suk Ahrasas|Suk Aras|Suk-Akhras|Suq Ahras|Szuk Ahrasz|Tagaste|sauka aharasa|su ge ai he la si|sukeualaseu|swq ahras|swq ahras  aljzayr
+Médéa	36.26	2.75	06	Al-Madijja|Lambdia|Lemdiyyet|Medeah|Medeja|almdyh  aljzayr|almdyt|mai di ya|medi'a|media|mediya
+El Eulma	36.15	5.69	12	Ehl'-Ehulma|Saint-Arnaud
+Touggourt	33.11	6.07	TG	Tougourt|Tuggurt|Tugurtas|Tukkurt|tauggaurata|tauggaurta|tougura|tqrt|tqwrt  aljzayr|tu gu er te|tuguleuteu|twqrt
+Ghardaïa	32.49	3.67	45	Gardaia|Gardaja|Gardaya|Ghardaja|Jimbo ya Ghardaia|Qardaya|Rhardaia|Tagerdayt|gai er da ye|galeudaia|garidaya|garudaia|gharada'i'a|gharadaya|ghardaya|ghrdayh|ghrdayt|wlayt ghrdayt
+Saïda	34.83	0.15	10	Sa'ida|Sajda|Sa’ida|sai yi da|sayida
+Laghouat	33.80	2.87	25	Al-Aghwat|Lagoat|Lagouat|Laguat|Laguatas|Lagvat|Larhouat|aghwat|ai ge wa te|alaghwat|alaghwat  aljzayr|lagaweti|lagho'ata|lagoyata|ragoatto
+M'Sila	35.71	4.54	27	MSila|M’Sila|aima'sila|almsylt|ema'sila|mosila|msylh|mushira
+Jijel	36.82	5.76	24	Cical|Djedjelli|Djidjelli|Dzhidzhel'|Dzidzelis|Dzidzili|Giger|Igilgili|Jijelli|Yiyel|ji jie lei|jijela|jijeru|jyjl|jyjl  aljzayr
+Relizane	35.74	0.56	51	Ighil Izane|Prowincja Relizane|Relizan|ghlyzan|relijena|relizani|rerizan|wlayt ghlyzan
+Bordj el Kiffan	36.75	3.19	01/2500886	Bordj El Kifan|Burdzh-ehl'-Kiffan|Fort de l'Eau|Fort de l’Eau|brj alkyfan
+Guelma	36.46	7.43	23	Calama|Galma|Gel'ma|Gelma|Kalima|gai lei ma|gu'elama|gu'elma|gueruma|guyelama|qalmh  aljzayr|qalmt|valmt
+Rouiba	36.74	3.28	01/12952572	alrwybt
+Aïn Beïda	35.80	7.39	29	Aine Beida|Ajn-Bejda
+Khenchela	35.44	7.14	47	Jenchela|Krenchela|Xencela|kenchera|khencela|khnshlh|khnshlt|qinithela
+Bou Saâda	35.21	4.17	27/2502382	Bou Sada|Bu Sada|Bu-Saada
+Mascara	35.40	0.14	26	Maskara|Mu'askar|Muaskar|Mu’askar|masakara|maseukala|masikara|masukara|mskrh|mu a si kai er
+Baraki	36.67	3.10	01/12952570	braqy
+Tizi Ouzou	36.71	4.05	14	Tizi Uzou|Tizi Uzu|Tizi Wuzu|Tizi-Ouzou|Tizi-Uzu|ti ji wu zu|tiji o'uju|tiji uju|tijiuju|tizi ozu|tyzy wzw
+Barika	35.39	5.37	03/2505627	brykt
+Aïn Oussera	35.45	2.91	22/2507970	El Oussera|Paul Cazelles|bwl kazyl
+Messaad	34.15	3.50	22/12952666	Messad
+Aflou	34.11	2.10	25/2508735	Aflu
+Beni Mered	36.52	2.86	20/12952616
+El Khroub	36.26	6.69	04/12952662	El-Kroub|Kroubs|Le Khroub|Le Kroub
+Maghnia	34.85	-1.73	15/2490582	Lalla Maghnia|Marnia
+El Bayadh	33.68	1.02	42	Ehl'-Bajad|El-Bayadh|Geryville|Prowincja El Bayadh|Wilaya de El Bayadh|ala bayada|ala bayadha|alblydh|albyad|albyd|ela bayadha|wlayt albyd
+Hamma Bouziane	36.41	6.60	04/12952483	Hamma|Hamma Bouniane|Hamma-Plaisance|Le Hamma|Le Hamma-Plaisance
+Tamanghasset	22.79	5.52	53	Fort Laperine|Fort Laperrine|Tamahrasset|Tamanraset|Tamanrasetas|Tamanrasset|Tamanrassete|Tamenghasset|ta man la sai te|tamanghaseta|tamanigaseti|tamanlaseteu
+Rouissat	31.92	5.35	50/2485797
+Khemis Miliana	36.26	2.22	35/12952477	Affreville|El Khemis|El Khemis Miliana|afrfyl|alkhmys|alkhmys mlyant|khmys mlyant
+Hassi Bahbah	35.07	3.03	22/12952665
+Birkhadem	36.71	3.05	01/12952561	Birkadem|byr khadm
+Sougueur	35.19	1.50	13/12952856	Nadhora|Nador|Trezel
+Aïn Temouchent	35.30	-1.14	36	Aebura|Ain Temonchent|Ain Temoucheni|Ain Temushent|Aine Temouchent|Albulae|Ehjn-Temushent|a'ina temocenta|aa'ina temausenta|aaina temosenta
+Bir el Ater	34.74	8.06	33/12952838
+Bouïra	36.37	3.90	21	Buira|albwyrt|bau'ira|bo'ira|bowira|bu'ira|bwyrh
+Adrar	27.87	-0.29	34	Adraras|a de la er|adarara|adeulaleu|adoraru|adrar  aljzayr|adrara|xa drar
+Bir el Djir	35.72	-0.55	09/12952752	Arcole
+Oum el Bouaghi	35.88	7.11	29	Canrobert|Oum-el-Bouachi|Umm al-Bawaqui|Umm el Bawaqui|Umm el Buvayi|Umm-ehl'-Buvaji|am albwaqy|oma ela bu'aghi|oma ela buyagi|uma ela bu'aghi
+Sidi Aïssa	35.89	3.77	27/12952760	Sid Aissa|Sidi-Aissa
+Besbes	36.70	7.85	44/12952684	Randon
+Cheria	35.27	7.75	33/12952840
+Tissemsilt	35.61	1.81	56	Tissemsil|Vialar|fyalar|tis'semasilta|tisemasilata|tisemushiruto|tsmsylt|tysmsylt
+Aïn M’Lila	36.04	6.57	29/2508001	Ain M'Lila|Aine Mlila
+Mecheria	33.54	-0.28	49/2489863	Mechria
+Ali Mendjeli	36.25	6.57	04/12952662
+Mila	36.45	6.26	48	milla|mira|mylh|mylt
+Mohammadia	35.59	0.07	26/2487291	Perregaux
+Kolea	36.64	2.77	55/12952512
+Sig	35.53	-0.19	26/12952718	Saint-Denis-du-Sig
+District of Taher	36.77	5.90	24
+Ech Chettia	36.20	1.26	41/12952656	Ech Chetia
+Ksar el Boukhari	35.89	2.75	06/2491321	Boghari|Borhari
+Guerara	32.79	4.50	45/12952675	Guerrara|Guerrera
+Ouled Djellal	34.43	5.06	OD	Oulad Djellal|Oulad Jellal|Uled-Dzhellal'|awlad jlal|awladjlal|o'uleda jelala|o'uleda jellala|oleda jelala
+Larbaâ	36.56	3.15	20/12952612	Arba|El-Arba|L'Arba|Larba|L’Arba
+Arzew	35.85	-0.32	09/12952431	Arzen|Arzeu|Saint-Leu|arzyw|san lw
+El Menia	30.58	2.88	EM/11203916	Al-Mania|Ehl'-Golea|Ehl'-Menija|El Golea|El Meniaa|ElMeniaa|Goleja|ala meni'a|ala meniya|almnyh|ela meniya|gu lai a
+Boufarik	36.57	2.91	20/12952470
+Boudouaou	36.73	3.41	40/12952635	Alma|L'Alma|L’Alma|bwdwaw
+Berrouaghia	36.14	2.91	06/12952722	Berrouarhia
+Aïn Touta	35.38	5.90	03/12952579	Mac Mahon
+Oued Rhiou	35.96	0.92	51/2485580	Inkermann|Oued Riou|wady arhyw|wady rhyw
+Aïn Defla	36.26	1.97	35	Duperre|Ehjn-Defla|a'ina dephala|aa'ina dephala|aaina dephala
+Drean	36.68	7.75	44/11204517	Mondovi
+Reghaïa	36.74	3.34	01/12952572	La Reghaia|La Reghia-Alma
+Boghni	36.54	3.95	14/12952865	Boghari|Borhni|Bughni|Bugni|bwghny
+Chelghoum el Aïd	36.16	6.17	48/11204560	Chateaudun|Chateaudun de Rhumel|Chateaudun-du Rummel|Chateaudun-du-Rhumel|Chateaudun-du-Rhummel|Ghelghoum Elaid|Ghelgoum Elaid
+Assi Bou Nif	35.69	-0.50	09/12952752	Hassi Bou Nif
+Bordj el Bahri	36.79	3.25	01/2500886	Cap Matifou|Matifou|brj albhry|kab matyfw|matyfw|ras matyfw
+Mansoûra	34.86	-1.34	15/12952543	Mansourah|Mansura
+En Nedjma	35.65	-0.57	09/12952756	Chteibo|L'Etoile|L’Étoile
+Ksar Chellala	35.21	2.32	13/12952839	Chellala|Chellala-Reibell|Reibel|Reibell|Shelala
+Aïn Oulmene	35.92	5.30	12/2507978	Colbert
+Tolga	34.72	5.38	19/12952609
+Frenda	35.07	1.05	13/2496230
+Aïn Fakroun	35.97	6.87	29/12952502	Aine Fakroun
+Guemar	33.49	6.80	43/12952491
+Merouana	35.63	5.91	03/2487880	Corneille
+Aïn Sefra	32.75	-0.58	49/2507940	Aine Sefra
+Ouenza	35.95	8.13	33/12952844	Quenza
+Khemis el Khechna	36.65	3.33	40/12952640	Fondouk|Khemis El Khechma|Le Fondouk
+Douéra	36.67	2.94	01/12952565	Ddwira|bldyt dwyrt
+El Milia	36.75	6.27	24/2497507
+Tindouf	27.67	-8.15	54	Provinsi Tindouf|Tinduf|Tindufas|tinadaupha|tindaupha|tindoufu|tindupeu|ting du fu|tndwf|tyndwf
+Sedrata	36.13	7.53	52/12952834
+Sidi Amar	36.82	7.72	37/12952437
+Râs el Oued	35.94	5.03	39/12952626	Ras-ehl'-Uehd|Rass el Oued|Tocqueville|ras alwad|ras alwady|twkfyl
+Bordj Menaïel	36.74	3.72	40/2503639
+Oued Fodda	36.19	1.53	41/12952647	wad alfdt|wad fdt|wady alfdt|wady fdt
+Hassi Messaoud	31.68	6.07	50/12952764	Khasi Mesaud|Khassi-Messaud|ha xi mai sa wu de|hasimesaudeu
+Boû Arfa	36.46	2.81	20/2503767
+Sour el Ghozlane	36.15	3.69	21/2479159	Aumale|Aumale-d'Algerie|Aumale-d’Algérie|Aumate
+Miliana	36.31	2.22	35/2487442	Milianah|mlyant
+Lakhdaria	36.56	3.59	21/2491132	Palestro|alakhdryh|alakhdryt|balystrw|lkhdryt
+Tadjenanet	36.12	5.99	48/12952736	Saint-Donat
+Tazoult-Lambese	35.48	6.26	03/12952588	Lambese|Tazoult
+Draa el Mizan	36.54	3.83	14/2499101	Dra el Mizan|Dra el Mizane|Dra-ehl'-Mizan
+Timizart	36.80	4.27	14/12952514
+Tebesbest	33.12	6.08	TG
+Bou Ismaïl	36.64	2.69	55/12952509	Bou Ismael|Bu-Ismail|Castiglione
+Meftah	36.62	3.22	20/12952613	Meftakh|Rivet
+Souma	36.52	2.91	20/12952470
+Ouled Moussa	36.68	3.37	40/12952640	Saint Pierre|Saint-Pierre-Saint-Paul
+Rouached	36.46	6.04	48/12952732
+Héliopolis	36.50	7.44	23/12952494
+Tighenif	35.42	0.33	26/2476698	Palikao|Tighennif
+Beni Saf	35.30	-1.38	36/2504579	Bani Saf|Beni Sat|bny saf
+El Hadjira	32.61	5.51	50
+Metlili Chaamba	32.27	3.63	45/12952631	Metlili|Metlili-les Chaamba|Mettlili Chaamba
+El Abiodh Sidi Cheikh	32.89	0.55	42/12952678	El Abiod Sidi Cheikh|El Abiod Sidi Cheiki|El Abiod Sidi Cheikr|El Abiodh|El Abrod Sidi Cheikr|El-Abiod-Sidi-Cheik|Sidi Cheikh
+El Meghaïer	33.95	5.92	MG	Ehl'-Megajer|El M'Ghair|El Meghair|ElMeghaier|M'Raier|Meraieur|Mrhaier|M’Raïer|ala megha'ira|ala meghayara|almghyr|ela meghayera
+Es Senia	35.65	-0.62	09/12952756	As-Saniyya|La Senia
+Sidi Khaled	34.39	4.99	OD	Sidi Kraled|sydy khald
+Bougara	36.54	3.08	20/12952611	Bouguera|Bouguerra|Rovigo
+Akbou	36.46	4.53	18/2507644	Aqbu|Metz|aqbw
+’Aïn Azel	35.82	5.51	12/12952794	'Ain Azel|Ajn-Azel'|Ampere
+Dar el Beïda	36.71	3.21	01/2500886	Dar El Baida|Dar-ehl'-Bejda|La Maison Blanche|Maison Blanche
+Aïn el Bya	35.80	-0.30	09/12952432	'Ain el Bia|Damesme|’Aïn el Bia
+Debila	33.52	6.95	43/12952490
+Chetouane	34.92	-1.30	15/12952881	Negrier
+Arris	35.26	6.35	03/2506402
+M’Daourouch	36.08	7.82	52/12952827	M'Daourouch|Dourouche|Madauros|Montesquieu
+’Aïn el Turk	35.74	-0.77	09/12952430	'Ain el Turk|Ain-et-Turk|Aine et Turk|Ajn-ehl'-Terk
+’Aïn Deheb	34.84	1.55	13/12952846	'Ain Deheb|El Ousseukh|El Ousseukhr|El Ousseukr|La Fontaine
+Sidi ech Chahmi	35.66	-0.52	09/12952756	Sidi Chami|Sidi Chamy
+El Kala	36.90	8.44	44/2497985	Ehl'-Kaly|La Calle|Port de la Calle|alqalt
+El Affroun	36.47	2.63	20/12952610	El Afroun|El Alfroun
+Djamaa	33.53	5.99	MG	Djama|Djemaa
+Makouda	36.79	4.06	14/12952871	Macouda
+’Aïn Merane	36.16	0.97	41/12952487	'Ain Merane|Aine Merane|Rabelais
+Cherchell	36.60	2.19	55/2501438	Caesarea Iol|Cercal|Cherche|Cherchel|Cherchez|Iol Caesarea|Sersel|Sersell|Sharshal|Shehrshehl'|Shershel|Shershel'
+Râs el Aïoun	35.67	5.65	03/12952583	Ras el Ayoun|Rass el Aioun
+Bordj Ghdir	35.90	4.90	39/12952620	Bordj R'dir|Bordj Redir|Bordj Rhedir|Bordj R’dir
+Beni Tamou	36.54	2.82	20/12952615
+Hadjout	36.51	2.41	55/12952851	Marengo
+Azzaba	36.74	7.11	31/12952816	Jemmapes|jmab
+Beni Douala	36.62	4.08	14/12952869	Beni Doula
+Aïn Taya	36.79	3.29	01/2500886	Aine Taya
+El Attaf	36.22	1.67	35/12952522	Ehl'-Attafom|Les Attafs|Les Attats|Les Attefs
+El Arrouch	36.65	6.84	31/12952818
+Reggane	26.72	0.17	34/12952519	Reggan|Zaouiet Reggan|Zaouiet Reggane|rqan
+El Aouinet	35.87	7.89	33/2498664	Aouinet-ed-Dieb|Aouinet-el-Dieb|Clairefontaine|Clairfontaine
+’Aïn el Melh	34.84	4.16	27/12952748	'Ain el Melh|Ain Melah|Ain Melh|Ain Mellah|Aine Melah|Ajn-ehl'-Mel'kh
+Gdyel	35.78	-0.43	09/12952500	Gdeyel|Gudhiel|Saint-Cloud|Saint-Cloud-d'Algerie|Saint-Cloud-d’Algérie|qdyl|san klw
+Kaïs	35.49	6.92	47/12952704	Edgar-Ouinet|Edgar-Quinet
+Tamalous	36.84	6.64	31/12952823	tmalws
+Sebdou	34.64	-1.33	15/2482209
+Aïn Bessem	36.29	3.67	21/12952627
+In Salah	27.20	2.48	IS	Ain Sala|Ajn Salih|Ajn-Salakh|In Saleh|an salh|insalla|insara|yin sa la he
+Aïn Smara	36.27	6.50	04/12952662	Aine Smara
+Djidiouia	35.93	0.83	51/12952777	Djidioua|Djidjiouia|Jdiouia|Saint-Aime
+Barbacha	36.57	4.97	18/12952584	Souk et Tleta|brbasht|mrbasht mrbasht
+Bougaa	36.33	5.09	12/2503153	Lafayette
+’Aïn el Bell	34.34	3.22	22/12952667	'Ain el Bell|Ain el Ibel|Ajn-ehl'-Bella|Fontaine des Chameaux
+el hed	36.65	4.77	18/12952597	El Maten|Il Maten|Il Matene|Il Matten|Timezrit Il Maten|alhd|almathn|tymyzart almathn
+Remchi	35.06	-1.43	15/12952885	Montagnac|alrmshy|mwntnyak
+Megarine	33.19	6.09	TG	Meggarine
+Mehdia daira de meghila	35.43	1.76	13/12952539	Burdeau|Mahdia|Makhdija|Mehdia
+’Aïn Benian	36.80	2.92	01/12952479	'Ain Benian|Ain Berrian|Bou Ismail|Castiglione|Cuyotville|Guyotville|Guyoville
+Freha	36.75	4.32	14/2506041	Freda
+Sidi Moussa	36.61	3.09	01/12952570
+L’Arbaa Naït Irathen	36.63	4.20	14/2491040	L'Arbaa Nait Irathen|Fort National|L'Arbaa Irathen Nait|Larbaa Nath Iraten|L’Arbaa Irathen Naït
+Aïn Kercha	35.92	6.70	29/12952537	Ain Kercka|Aine Kercha
+Oued Sly	36.10	1.20	41/12952646	Malakoff|Malakoft|Oued Sli|malakf|wad sly|wady sly
+Robbah	33.28	6.91	43/12952439
+Bouinan	36.53	2.99	20/12952472	Bouinane
+Berriane	32.83	3.77	45/12952672	Berrian
+Meskiana	35.63	7.67	29/12952772	La Meskiana
+Lardjem	35.75	1.55	56/12952864
+Rais Hamidou	36.82	3.01	01/12952478	Pointe-Pescade|alrays hmydw|alryys hmydw|bldyt alryys hmydw|bwant bskad|la bwant bskad|rays hmydw
+El Idrissia	34.45	2.53	22/12952661	Zenina
+Sidi Amrane	33.50	6.01	MG
+Ahmed Bel Hadj	36.80	7.61	37/12952550	Ahmed el Hadj|Ahmet Bel Hadj
+Mekla	36.68	4.26	14/12952872	Maqla'
+Sidi Okba	34.75	5.90	19/12952608
+’Aïn Abid	36.23	6.94	04/12952660	'Ain Abid|Aine Abid
+N’Gaous	35.55	5.61	03/12952473	N'Gaous|nqaws
+Draa Ben Khedda	36.73	3.96	14/12952870	Dra Ben Khedda|Draa Ben Kheda|Draa Ben Kredda|Mirabeau
+Collo	37.01	6.56	31/2501159	alql
+Ténès	36.51	1.31	41/2477145	Tenez
+Ouled Haddaj	36.71	3.34	40/12952635	Ouled Haddadj
+Boumerdas	36.77	3.48	40	Bou-Merdes|Bumerdas|Bumerdes|Cite de Boumerdes|Le Rocher Noir|Roche Noire|Rocher Noir|abw mrdas|baumaradasa|baumardasa|bumeradasa|bumurudasu
+Zighout Youcef	36.53	6.71	04/12952663	Conde-Smendou|Zighet-Youssef|Zighoud Youcef|Zirout-Youcef
+Ain el Hadjel	35.67	3.88	27/12952535	Aine el Hadjel|Selamate|`Ain el Hadjel
+Boukadir	36.07	1.13	41/12952646	Bou Kadir|Bu-Kadir|Charon|Charron|Oued Ben Kader|bwqadyr
+Mouzaïa	36.47	2.69	20/12952614	Mouzaiaville
+Grarem	36.52	6.33	48/12952740
+Hammamet	35.45	7.95	33/12952829	Gidjel|Khammamet|Youks-les-Bains|Youks-les-Banins
+Ghazaouet	35.10	-1.86	15/2496040	Ghazouet|Ghazout|Nemours|Nemours-d'Algerie|Nemours-d’Algérie
+Ben Mehidi	36.77	7.91	44/12952683	Morris
+’Aïn el Hammam	36.56	4.31	14/12952541	'Ain el Hammam|Ain El Hamman|Ain-el-Hamam|Aine el Hammam|Ajn-ehl'-Khammam|Michelet
+Tizi Gheniff	36.59	3.77	14/12952876	Tizi Ghenif|Tizi R'Nif|Tizi Renif|Tizi Rniff|Tizi R’Nif|Tizi-Reniff
+Sfizef	35.23	-0.24	30/12952811	Mercier-Lacombe|Sfisef|Sfissef|sfyzf
+Cheraga	36.77	2.96	01/12952479	Cheragas
+Nedroma	35.01	-1.75	15/12952883
+Charef	34.62	2.80	22/12952657	Charet
+Theniet el Had	35.87	2.03	56/2476913	Teniet el Haad|Teniet el Had|Teniet-el-Ha
+Bou Hanifia el Hamamat	35.31	-0.05	26/12952713	Bou Hanifia|Bou Hanifia el Hammamet|Bou Hanifia-les Thermes|Sidi Bou Hanifia
+Ouled Slama Fouaga	36.55	3.11	20/12952611	Ouled Slama Fouaka
+Ammi Moussa	35.87	1.11	51/12952778
+Oued Zenati	36.32	7.16	23/12952533
+El Abadia	36.27	1.69	35/12952556	Al Abadia|Carnot
+Kerkera	36.93	6.59	31/12952823	El Achra|Karkira|alkrkrt
+Feidh el Botma	34.50	3.77	22/12952669
+Birine	35.63	3.23	22/12952655	Birin
+Dar Chioukh	34.90	3.49	22/12952659	Diar el Chioukh
+Sidi Akkacha	36.46	1.30	41/2477145	Montenotte|Sidi Akacha
+Azazga	36.74	4.37	14/2506041	Agagza|Agazza
+Hennaya	34.95	-1.37	15/12952542	Eugene Etienne|Eugene-Etienne Hennaya
+El Amria	35.52	-1.02	36/12952421	El Amiria|Lourmel|Lurmel|lwrmal|lwrml
+Dellys	36.92	3.91	40/12952638	Delis|dls
+Tirmitine	36.65	3.98	14/12952870	thyrmythyn|thyrmythyn awfla|tyrmtyn
+Telerghma	36.12	6.35	48/12952742	Telergma
+Fedj M’Zala	36.41	5.94	48/12952449	Fedj M'Zala|Ferdj M'Zala|Ferdj M’Zala
+Bou Tlelis	35.57	-0.90	09/12952433
+Maâtkas	36.60	3.98	14/12952450
+Chellalat el Adhaouara	35.94	3.42	06/12952720	Ain Chellala|Ain Chellala des Adaouras|Challaba|Challalat El Adhaoura|Chellala-des-Adaouras|Chellalat El Adhouara|Maginot
+El Hadjar	36.80	7.74	37/12952437	Duzerville
+El Kseur	36.68	4.86	18/12952597	El-Kseur|Leqser|alqsr
+Hammam Bou Hadjar	35.38	-0.97	36/12952567	Hamman Bou Habjar|Hommam Bou Hadjar|hmam abw hjr|hmam bw hjar|hmam bwhjr
+Amizour	36.64	4.90	18/12952529	Colmar|Oued Amizour|amyzwr|klmar|kwlmar|wady amyzwr
+Didouche Mourad	36.45	6.64	04/12952483	Bizot
+Melouza	35.98	4.19	27/12952753	Melouda|Ouan Ougha|Souk el Tleta
+Ouled Mimoun	34.90	-1.03	15/12952884	Altava|Lamariciere|Lamoriciere|Lemoriciere
+Aïn Arnat	36.19	5.31	12/12952792	Aine Arnat|Arnat
+Reguiba	33.56	6.70	43/12952527	alrqybt
+Sidi Mérouane	36.52	6.26	48/12952734	Sidi Merouan
+Abou el Hassan	36.42	1.20	41/12952644	Abou el Hassen|Beni Madoun|Bordj Abou el Hassen|Cavaignac|dayrt abw alhsn
+Arhribs	36.79	4.31	14/2506041	Aghribs
+Sidi Abdelli	35.07	-1.14	15/12952880	Les Abdellys|Les Abdelys
+Salah Bey	35.85	5.29	12/12952803	Dzeira|Pascal|baskal|bskal|dzyrt|salh albay|salh bay
+Chiffa	36.46	2.74	20/12952614	La Chiffa
+Zeribet el Oued	34.68	6.51	19/12952422	Zribet el Oued
+Boumahra Ahmed	36.46	7.51	23/12952689	Petit
+Oued el Abtal	35.46	0.69	26/12952717	Torki-le-Djuk|Uzes-le-Duc|Uzes-le-Due
+Tizi-n-Tleta	36.55	4.06	14/12952874
+Mazouna	36.12	0.90	51/12952504
+Mansourah	36.09	4.45	39/12952623	Mansoura|Mansur
+Timimoun	29.26	0.24	TM	Timimun|Timmoun|timimauna|timimuni|tmymwn|tymymwn
+Zemoura	35.72	0.76	51/12952785	Zemmora
+Aoulef	26.97	1.08	34/12952545	Aoulef el Arab|awlf
+Feraoun	36.56	4.85	18/12952529
+Chemini	36.60	4.62	18/12952592	Azerou Ait Chemini|Azrou-n-Ait Chemini
+Bensekrane	35.07	-1.22	15/12952880	Ben Sokrane|Pont de l'Isser|Pont de l’Isser
+Oued el Alleug	36.56	2.79	20/12952615	Oued Alleug|Oued el Alleng
+Taïbet	33.09	6.39	TG	Taibet el Gueblia
+Tadmaït	36.74	3.90	14/12952870	Camp du Marechal
+Boudjima	36.80	4.15	14/12952871
+Chorfa	36.37	4.33	21/12952633	Cheurfa
+Mers el Kebir	35.73	-0.71	09/12952430	Mers el Kabir|Mers-ehl'-Kebir|Saint Andre de Mers-el-Kebir|bldyt almrsy alkbyr
+Chebli	36.58	3.01	20/12952472	alshbly
+Seddouk	36.55	4.69	18/12952594	sdwq
+Beni Mester	34.87	-1.42	15/12952543
+Bordj Zemoura	36.27	4.86	39/12952481	Zemmoura|Zemmours|Zemoura|Zemours
+Chabet el Ameur	36.64	3.69	40/12952639	Chabet -el -Ameuro
+El Malah	35.39	-1.09	36/12952564	El Melah|Rio Salado|Zfissaf|almalh|ryw saladw
+Berrahal	36.84	7.45	37/12952576	Ain Mokra|Aine Mokra
+Brezina	33.10	1.26	42/12952676	Brexina
+Babor	36.49	5.54	12/12952796	Babor - Ville|Babur|Baladiyyat Babur|babwr|bldyt babwr
+Beni Amrane	36.67	3.59	40/12952643	Ait Belaid|At Ɛemran|Beni Amran
+Tizi Rached	36.67	4.19	14/12952515
+Zeralda	36.71	2.84	01/12952480
+Arbatache	36.64	3.37	40/12952640	Arbatach|L'Arbatach|L'Arbetache|Larbatache|L’Arbatach|L’Arbetache|Marechal Foch
+Saoula	36.70	3.02	01/12952561
+’Aïn el Berd	35.36	-0.51	30/12952804	'Ain el Berd|Oued Imbert
+Bou Hadjar	36.50	8.11	44/12952685	Lamy
+Thenia	36.73	3.56	40/12952643	Menerville|Theniet Beni Aicha
+Naciria	36.75	3.83	40/12952641	Azib Zamoun|Haussonviller|Haussonvillers
+Tipasa	36.59	2.45	55	Tipaza|Tipazo|ti pa sa|tipaja|tybast|tybazt
+Ighram	36.46	4.51	18/2507644	Irhram
+Naama	33.27	-0.32	49	nama
+Bougzoul	35.71	2.85	06/12952724	Boughzoul
+Aïn Lechiakh	36.16	2.41	35/12952547	'Ain Lechiakh|Voltaire|’Aïn Lechiakh
+Abadla	31.02	-2.72	38/12952593	Ksar el Abadla
+El Tarf	36.77	8.31	44	Ehl'-Taraf|Le Tarf|ala tarapha|altarf|ela tarapha
+Illizi	26.48	8.47	46	Fort Polignac|Fort de Polignac|Polignac|alyzy|ilalizi|illiji|iriji
+’Aïn el Hadjar	34.76	0.15	10/12952786	'Ain el Hadjar|Aine el Hadjar
+Ouzera	36.25	2.85	06/12952733	Hassen Ben Ali|Loverdo|Ourcaz
+Ziama Mansouria	36.67	5.48	24/12952699	Cova|Mansouria|Ziama|Ziama Mansouriah|bldyt zyamt mnswryt|kwfa|mnswryt|zyamt|zyamt almnswryt|zyamt mnswryt
+Aziz	35.82	2.45	06/12952721	Es Sebt|Sebt Aziz
+’Aïn Boucif	35.89	3.16	06/12952534	'Ain Boucif|Aine Boucif|Bordj Ain Boucif
+Timgad	35.49	6.47	03/12952590	Marciana Traiana Thamugadi|Thamugadi|Timgadas|timugaddo|tingad|tymqad
+Sidi Ben Adda	35.31	-1.18	36/12952559	3 Marabouts|Les Trois Marabouts|Trois Marabouts
+Béni Abbès	30.13	-2.17	BA/2504753	Beni Abbas|Beni-Abbes|BeniAbbes|beni ababasa|beni abbesa
+Oumache	34.69	5.68	19/12952444	Oumach|Umash
+Hammam Righa	36.38	2.40	35/12952544	Ham-r-irha|Hammam Rira|Hammam Rirha
+Boumagueur	35.51	5.55	03/12952473	bwmqr
+Kasbate El Djena	27.02	1.05	34/12952545
+Sidi Senoussi سيدي سنوسي	35.00	-1.09	15/12952880	Sidi Senoussi sydy snwsy
+Draâ Esmar	36.27	2.72	06/12952726	Lodi
+Aougrout	28.70	0.34	TM/12952841	Augrut|awqrwt
+Aghlal	35.20	-1.07	36/12952562	Arhlal|De Malherbe
+In Guezzam	19.57	5.77	IG	I-n-Guezzam|In Gezzam|In Guezam|In Guezzane|an gyzam|anqzam|ayn gyzam|ina gezzama|ina gu'ezazama|ina guyejjama
+Oued el Alennda	33.23	6.76	43/12952682	El Alennda
+Tilouline	27.04	-0.09	34/12952467	Tiouliline|Tiouririne|tylwlyn
+Tinerkouk	29.72	0.71	TM
+Zaouiet ed Debarh	29.70	0.71	TM	Zauija-Debag|zawyt dbagh
+Draa Klalouche	35.79	5.98	03/12952553	Mechta Rhalouch|Mechta Rhlalouch
+Djebilet Rosfa	34.86	0.83	13/12952847
+Barbouche	36.11	2.48	35/12952554
+Tamentit	27.76	-0.26	34/12952518
+Timiaouine	20.44	1.81	BB
+In Zghmir	27.10	-0.11	34/12952467
+Tidmaine	27.08	-0.11	34/12952467
+Tit	26.94	1.49	34/12952545
+Akabli	26.71	1.38	34/12952545
+Smala	35.72	0.75	51/12952785
+Sali	26.97	-0.04	34/12952519
+Ouled Ahmed Timmi	27.84	-0.29	34/2508809
+Oulad Saïd	29.42	0.24	TM
+Fatis	29.73	0.66	TM
+Tarhit Ouled Hellal	35.08	6.33	03/12952591
+Zaouia	26.70	1.39	34/12952545
+Bouda	28.00	-0.42	34/2508809
+Deldoul	28.77	0.05	TM/12952841
+Charouine	29.01	-0.26	TM
+Oulad Aïssa	29.42	-0.09	TM
+Metarfa	28.58	-0.15	TM
+Timokten	27.02	1.01	34/12952545
+Tsabit	28.35	-0.22	34/12952474
+Tamest	27.43	-0.24	34/12952518
+Talmine	29.33	-0.50	TM/10303657
+Ksar Kaddour	29.59	0.37	TM
+Berrahab	36.21	7.10	23/12952687
+Rouachdia	35.71	0.73	51/12952785
+Ait Yahia	36.59	4.34	14
+Commune des Béni Bou Attab	36.00	1.62	41/12952650
+Djanet	24.56	9.48	DJ

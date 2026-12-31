@@ -1,0 +1,29 @@
+=01	Central
+=01/09	Naitasiri Province
+=01/12	Rewa Province
+=01/13	Serua Province
+=02	Eastern
+=02/05	Lau Province
+=03	Northern
+=03/03	Cakaudrove Province
+=04	Rotuma
+=05	Western
+=05/01	Ba Province
+=05/08	Nandronga and Navosa Province
+=05/11	Ra Province
+Nasinu	-18.07	178.51	01/09
+Suva	-18.14	178.43	01/12	Souba|Souva|Sufa|Suv|Suva City|Suvae|Suvo|Suwa|cuva|su wa|suba|subha
+Lautoka	-17.62	177.45	05	Lautok|lao tuo ka|lawtwka|lutokka|lwtwqh|rautoka
+Nadi	-17.80	177.42	05/01	Nadis|Nandi|Nanti Fitzi|nady|nan di|nanti
+Labasa	-16.43	179.36	03	Lambasa|Lambasa Mill|Lambase|Lambassa
+Lami	-18.11	178.41	01
+Sigatoka	-18.14	177.51	05/08	Na Singatoka|Nasigatoka|Singatoka|Singatoke
+Ba	-17.53	177.67	05/01	Mba|impa
+Tavua	-17.44	177.86	05/01	Tarua
+Levuka	-18.07	179.32	02
+Savusavu	-16.78	179.34	03/03
+Vaileka	-17.38	178.15	05/11	Rakiraki Town|Vailaka
+Navua	-18.22	178.17	01/13
+Vatukoula	-17.50	177.85	05	batoukoura
+Ahau	-12.50	177.05	04
+Tubou	-18.24	-178.81	02/05

@@ -1,0 +1,70 @@
+=C	Central Region
+=C/06	Dedza District
+=C/07	Dowa District
+=C/09	Kasungu District
+=C/11	Lilongwe District
+=C/13	Mchinji District
+=C/16	Ntcheu District
+=C/18	Nkhotakota District
+=C/20	Ntchisi District
+=C/22	Salima District
+=N	Northern Region
+=N/04	Chitipa District
+=N/08	Karonga District
+=N/15	Mzimba District
+=N/17	Nkhata Bay District
+=N/21	Rumphi District
+=N/27	Likoma District
+=S	Southern Region
+=S/02	Chikwawa District
+=S/03	Chiradzulu District
+=S/05	Thyolo District
+=S/12	Mangochi District
+=S/19	Nsanje District
+=S/23	Zomba District
+=S/24	Blantyre District
+=S/25	Mwanza District
+=S/26	Balaka District
+=S/28	Machinga District
+=S/29	Mulanje District
+=S/30	Phalombe District
+=S/31	Neno District
+Lilongwe	-13.97	33.79	C/11	Lilon'nkoue|Lilonguee|Lilongve|Lilongveh|Lilongvo|Lilongüe|Lilonhue|Lilonqve|li lang wei|li long gui|li lxng we|lilamgve|lilangave|lillong-gwe|lilonve|lylwnghwy|lylwngwh|lylwngwwh|rironguue
+Blantyre	-15.78	35.01	S/24	Blantair|Blantairas|Blantajer|Blantajr|Blantajur|Blantire|Blantjiro|Blantyre-Limbe|Kapeni|balanta'ira|beullaentaieo|bilanitayeri|blamtayara|blantayara|blantayr|blantayr  malawy|blantyyr|blntyyr|blyantayara|bu lan tai er|burantaiya
+Mzuzu	-11.47	34.02	N/15	Kaningina|Mzouzou|Mzuzo|eumjuju|majuju|mazuzu|mjuju|mu zu zu|muzuzu|mzwzw
+Zomba	-15.39	35.32	S/23	jomba|song ba|zonba|zwmba  malawy
+Karonga	-9.93	33.93	N/08
+Kasungu	-13.03	33.48	C/09
+Mangochi	-14.48	35.26	S/12	Fort Johnston|Mangoche|Mponda
+Salima	-13.78	34.46	C/22
+Liwonde	-15.07	35.23	S/28	Livonde|Old Liwonde Boma|li weng dai|lywwndh|riuonde
+Balaka	-14.98	34.96	S/26	Balakas|Palaka
+Dedza	-14.38	34.33	C/06
+Nkhotakota	-12.93	34.30	C/18	Kota Kota|en ke ta ke ta|eunkotakota|nkhwtakwta
+Mchinji	-13.80	32.88	C/13	Chimji|Fort Manning
+Nsanje	-16.92	35.26	S/19	Chimombi|Port Herald
+Mzimba	-11.90	33.60	N/15
+Mponela	-13.53	33.74	C/07	mpwnla
+Rumphi	-11.02	33.86	N/21	Rumpi|Rumpi Boma
+Ntcheu	-14.82	34.64	C/16	Ncheu|Nitcheu
+Mwanza	-15.60	34.52	S/25
+Chitipa	-9.70	33.27	N/04	Chipita|Fort Hill
+Monkey Bay	-14.08	34.92	S/12	Lusumbwe
+Mulanje	-16.03	35.50	S/29	Mlange|Mlanje|Mlanje Boma
+Nkhata Bay	-11.61	34.29	N/17	Nkata|Nkata Bay
+Luchenza	-16.01	35.31	S/05	Luchenya|Lughenza
+Chipeni	-13.40	33.91	C/20
+Thyolo	-16.07	35.14	S/05	Cholo
+Dowa	-13.65	33.94	C/07
+Ngabu	-16.49	34.91	S/02
+Ntchisi	-13.53	33.91	C/20	Nchisi|Nchisi Boma
+Likoma	-12.07	34.73	N/27
+Chipoka	-13.99	34.52	C/22
+Phalombe	-15.81	35.65	S/30	Palombe|Palombe Market
+Chikwawa	-16.03	34.80	S/02
+Livingstonia	-10.61	34.11	N/21	Kondowe|Livingstonia Mission
+Chisumulu	-12.03	34.62	N/27
+Chiradzulu	-15.67	35.14	S/03
+Machinga	-15.17	35.30	S/28
+Makata	-15.79	35.03	S/24
+Neno	-15.40	34.65	S/31

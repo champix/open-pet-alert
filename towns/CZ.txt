@@ -1,0 +1,2903 @@
+=52	Prague
+=52/8378769	Praha 1
+=52/8378770	Praha 2
+=52/8378771	Praha 3
+=52/8378772	Praha 4
+=52/8378773	Praha 5
+=52/8378774	Praha 6
+=52/8378775	Praha 7
+=52/8378776	Praha 8
+=52/8378777	Praha 9
+=52/8378778	Praha 10
+=52/8378779	Praha 11
+=52/8378780	Praha 12
+=52/8378781	Praha 13
+=52/8378782	Praha 14
+=52/8378784	Praha 15
+=52/8378785	Praha 16
+=52/8378787	Praha 17
+=52/8378788	Praha 18
+=52/8378789	Praha 19
+=52/8378790	Praha 20
+=52/8378792	Praha 21
+=52/8378793	Praha 22
+=78	South Moravian
+=78/0641	Okres Blansko
+=78/0642	Město Brno
+=78/0643	Okres Brno-venkov
+=78/0644	Okres Břeclav
+=78/0645	Okres Hodonín
+=78/0646	Okres Vyškov
+=78/0647	Okres Znojmo
+=79	South Bohemian Region
+=79/0311	Okres České Budějovice
+=79/0312	Okres Český Krumlov
+=79/0313	Okres Jindřichův Hradec
+=79/0314	Okres Písek
+=79/0315	Okres Prachatice
+=79/0316	Okres Strakonice
+=79/0317	Okres Tábor
+=80	Vysocina
+=80/0631	Okres Havlíčkův Brod
+=80/0632	Okres Jihlava
+=80/0633	Okres Pelhřimov
+=80/0634	Okres Třebíč
+=80/0635	Okres Žďár nad Sázavou
+=81	Carlsbad Region
+=81/0411	Okres Cheb
+=81/0412	Okres Karlovy Vary
+=81/0413	Okres Sokolov
+=82	Hradec Králové Region
+=82/0521	Okres Hradec Králové
+=82/0522	Okres Jičín
+=82/0523	Okres Náchod
+=82/0524	Okres Rychnov nad Kněžnou
+=82/0525	Okres Trutnov
+=83	Liberec Region
+=83/0511	Okres Česká Lípa
+=83/0512	Okres Jablonec nad Nisou
+=83/0513	Okres Liberec
+=83/0514	Okres Semily
+=84	Olomouc Region
+=84/0711	Okres Jeseník
+=84/0712	Okres Olomouc
+=84/0713	Okres Prostějov
+=84/0714	Okres Přerov
+=84/0715	Okres Šumperk
+=85	Moravian-Silesian Region
+=85/0801	Okres Bruntál
+=85/0802	Okres Frýdek-Místek
+=85/0803	Okres Karviná
+=85/0804	Okres Nový Jičín
+=85/0805	Okres Opava
+=85/0806	Okres Ostrava-město
+=86	Pardubice Region
+=86/0531	Okres Chrudim
+=86/0532	Okres Pardubice
+=86/0533	Okres Svitavy
+=86/0534	Okres Ústí nad Orlicí
+=87	Plzeň Region
+=87/0321	Okres Domažlice
+=87/0322	Okres Klatovy
+=87/0323	Okres Plzeň-město
+=87/0324	Okres Plzeň-jih
+=87/0325	Okres Plzeň-sever
+=87/0326	Okres Rokycany
+=87/0327	Okres Tachov
+=88	Central Bohemia
+=88/0201	Okres Benešov
+=88/0202	Okres Beroun
+=88/0203	Okres Kladno
+=88/0204	Okres Kolín
+=88/0205	Okres Kutná Hora
+=88/0206	Okres Mělník
+=88/0207	Okres Mladá Boleslav
+=88/0208	Okres Nymburk
+=88/0209	Okres Praha-východ
+=88/020A	Okres Praha-západ
+=88/020B	Okres Příbram
+=88/020C	Okres Rakovník
+=89	Ústí nad Labem Region
+=89/0421	Okres Děčín
+=89/0422	Okres Chomutov
+=89/0423	Okres Litoměřice
+=89/0424	Okres Louny
+=89/0425	Okres Most
+=89/0426	Okres Teplice
+=89/0427	Okres Ústí nad Labem
+=90	Zlín
+=90/0721	Okres Kroměříž
+=90/0722	Okres Uherské Hradiště
+=90/0723	Okres Vsetín
+=90/0724	Okres Zlín
+Prague	50.09	14.42	52	Praag|Prag|Praga|Pragae|Prago|Praha|bragh|bu la ge|peulaha|prak|prg|puraha
+Brno	49.20	16.61	78/0642	Berno|Brno osh|Bruenn|Bruna|Brunn|Burno|Mprno|barano|beuleuno|bexr no|birino|brano|brnw|bryn|bu er nuo|buruno
+Ostrava	49.83	18.28	85/0806	Maehrisch-Ostrau|Mährisch-Ostrau|Ostraba|Ostrawa|ao si te la wa|astrafa|awstrafa|awstrava|e si te la fa|osatrava|oseuteulaba|ostrabha|osutoravua
+Pilsen	49.75	13.38	87/0323	P'lzen|Pil'zen'|Pilsna|Pilzen|Pilzenas|Pilzno|Pl'zen'|Plzen|Plzena|bi er sen|blzn|peil sen|pelaja'ina|peuljen|pilasena|pilsana|plsn|plzn|puruzeni|pylzn
+Liberec	50.77	15.06	83/0513	Liberac|Liberec'|Libereca|Liberecas|Liberets|Limperets|Reichenberg|Reichenberga|lbryk|li bei lei ci|libareka|libelecheu|libereki|liberetsi|lybrts|lybrz|lybyryts|riberetsu
+Olomouc	49.60	17.25	84/0712	Aebura|Eburum|Olamauc|Olmic|Olmuetz|Olmütz|Olomouca|Olomoucas|Olomouch|Olomouts|Olomucium|Olomuniec
+České Budějovice	48.97	14.47	79/0311	Boehmisch Budweis|Bohemo Budvicium|Budejovice|Budweis|Böhmisch Budweis|Ceske Budejovicai|Cheshke Budjejovice|Cheske Budejovice|Cheske-Budejovice|Cheski-Budejovice|Czeskie Budziejowice|Tseske Mpountegiobitse
+Hradec Králové	50.21	15.83	82/0521	Chrantets Kralove|Gradac Kralove|Gradec Kralove|Gradec'-Kralove|Gradec-Kralove|Gradets Kralove|Gradets-Kralove|Gradzec-Kralave|Khradec Kralove|Koeniggraetz|Kraljicin Gradac|Königgrätz
+Ústí nad Labem	50.66	14.03	89/0427	Aussig|Aussig an der Elbe|Auszig|Usti|Usti-nad-Labem|Ustibi-nad-Labem|Ustina Labe|awsty nad labm|awsty nad labym|usati nada labema|usti nad labom|usti nada labema
+Pardubice	50.04	15.78	86/0532	Pardubices|Pardubicy|Pardubitse|Pardubitz|Parntoumpitse|bardwbytsh|pa er du bi cai|paleudubiche|par du bit se|paradubisa|pardubisa|pardwbys
+Brno střed	49.19	16.61	78/0642	Brno-stred
+Havířov	49.78	18.44	85/0803	Chavirov|Gavirsov|Gavirzhau|Gavirzhov|Havirzova|Havirzovas|Hawierzow|Khavirzhov|ha wei ruo fu|ha weiychxf|habileujopeu|hafrwf
+Zlín	49.23	17.67	90/0724	Gottvoldov|Gottwald|Gottwaldov|Z'lin|jlina|zalina|zlina|zlyn|zurin
+Kladno	50.15	14.10	88/0203	Cladna|Kladna|Kladnas|Klantno|ke la de nuo|keulladeuno|klad no|kladnw|klandw|kuradono
+Most	50.50	13.64	89/0425	Bruex|Brüx
+Stodůlky	50.05	14.32	52/8378781
+Žižkov	50.08	14.45	52/8378771	Zhizhkov|Zhyzhkau|zhyzhkwf
+Opava	49.94	17.90	85/0805	Opawa|Oppavia|Troppau|Uopawa|ao pa wa|awbafa|awpawa|opaba|opavua
+Frýdek-Místek	49.68	18.35	85/0802	Fridek-Mistek|Fridekmisteka|Friedeck|Friedek|Frydak-Mistak|Frydek|Frydek Mystekas|fri dek-mi s tek|frydk-mystk|fu li dai ke-mi si tai ke|furideku=misuteku|peulidekeumiseutekeu
+Teplice	50.64	13.82	89/0426	Cieplice|Teplice-Sanov|Teplitse|Teplitz|Teplitz-Schoenau|Teplitz-Schönau|tblytsh|te pu li cai|tepeulliche|tepuritsue|tplytsh|tplyzh
+Jihlava	49.40	15.59	80/0632	Iglau|Iglawa|Igława|Jiglava|Jikhlava|jifuravua|jihalabha|jihalava|jihilava|jyhlafa|jyhlawa
+Chodov	50.04	14.50	52/8378779
+Královské Vinohrady	50.07	14.44	52/8378770	Koenigliche Weinberge|Königliche Weinberge|Prague-Vinohrady
+Karviná	49.85	18.54	85/0803	Freistadt|Fristat|Frystat|Frysztat|Karvina 1
+Mladá Boleslav	50.41	14.90	88/0207	Jungbunzlau|Mlada Boleslaz|Mlada-Boleslav
+Chomutov	50.46	13.42	89/0422	Chomutovas|Khomutov|Komotau|homutofu|homutopeu|huo mu tuo fu|khmwtw|khwmtw|khwmwtwf
+Děčín	50.78	14.21	89/0421	Dechin|Decina|Decynas|Djechin|Dzechyn|Tetschen|Tetschen-Bodenbach|dechini|dychyn|dytshyn|dyychyn|jechin
+Jablonec nad Nisou	50.72	15.17	83/0512	Gablonz|Gablonz an der Neisse|Jablonec|Jablonec nad Nysa|Jablonecas prie Nisos|yabeullonecheunateunisou
+Karlovy Vary	50.23	12.87	81/0412	Carlsbad|Karl Vary|Karlavy Vary|Karlove Vari|Karlove Vary|Karlovi Varai|Karlovi Vari|Karlovi Vary|Karlovi-Vari|Karlovı Varı|Karlowe Ware|Karlowe Wary
+Prostějov	49.47	17.11	84/0713	Prosciejow|Prosnitz|Prossnitz|Prostejova|Prostejovas|Prostjejov|Prosznitz|brwstywf|peuloseuteyopeu|prwstyw|prwstywb|prxs teiy yxf
+Přerov	49.46	17.45	84/0714	Prerau|Prserova|Prserovas|Prsherov|Przerow|Psherov|brshyrwf|peuleujelopeu|przhrw|pu re luo fu|purujerofu|pzhyrw
+Staré Strašnice	50.08	14.51	52/8378778	Alt-Straschnitz|Strasnice
+Holešovice	50.10	14.45	52/8378775	Holesovice Bubny
+Vršovice	50.07	14.46	52/8378778
+Česká Lípa	50.69	14.54	83/0511	Boehmisch-Leipa|Böhmisch-Leipa|Cheshka Lipa|Cheska Lipa|Cheska-Lipa|Czeska Lipa|Lipa|chska lypa|jie ke li pa
+Libeň	50.11	14.47	52/8378776
+Znojmo	48.86	16.05	78/0647	Znaim|Znain|Znaym|Znoimas|Znojma|Znoyma|jeunoimo|zi nuo yi mo|znwymw|znymw|zunoimo
+Záběhlice	50.06	14.50	52/8378778	Sabechlitz
+Nusle	50.06	14.44	52/8378772
+Smíchov	50.07	14.40	52/8378773	Smikhov|seumihopeu
+Třebíč	49.21	15.88	80/0634	Trebitsch-Stadt|Trshebich|toshebichi
+Tábor	49.41	14.66	79/0317	Tabar|Taboras|ta bo er|taboleu|taboru|tabwr
+Modřany	50.01	14.41	52/8378780	Modran|Modrzhany
+Třinec	49.68	18.67	85/0802	Trshinec|Trsineca|Trsinecas|Trzyniec|te ri nei ci|trzhynts
+Kolín	50.03	15.20	88/0204	Koeln an der Elbe|Kolynas|Köln an der Elbe|ke lin|klyn|kollin|korin|kwlyn
+Cheb	50.08	12.37	81/0411	Chebas|Eger|Egra|Kheb|hai bu|hepeu|hepu|khb|khp
+Příbram	49.69	14.01	88/020B	Prshibram|Prsybramas|Przybram|Pshibram|bshybram|peuleujibeulam|przhybram|pu ri bu la mu
+Písek	49.31	14.15	79/0314	Piseca|Pysekas|bysk|pi sai ke|pisekeu|piseku|pysk
+Trutnov	50.56	15.91	82/0525	Trautenau|Trutnau|Trutnovas|te lu te nuo fu|trtnwf|trwtnw
+Kroměříž	49.30	17.39	90/0721	Kremsier|Kromerzhizh|Kromerziza|Kromerzyzas|Kromieryz|Kromjerzhizh|Kromnerzhizh|ke luo mei ri shen|keulomeleujisi|krwmyshrysh
+Orlová	49.85	18.43	85/0803	Orlau|Orlowa|Orłowa|ao er luo wa|arlwa
+Krč	50.04	14.45	52/8378772
+Nové Město	50.08	14.42	52/8378770	Citta Nuova|New Town|Nieuwe Stad|Nova Urbo|Nove-Mesta|Nove-Mesto|Nowe Miasto|Pragako Hiri Berria|Prager Neustadt|Ujvaros|bu la ge xin cheng|nobemeseuto
+Kobylisy	50.12	14.45	52/8378776
+Břeclav	48.76	16.88	78/0644	Brecizlavia|Brzeclava|Brzeclavas|Brzeclavs|Brzeclaw|Brzecław|Brzheclav|Lundenburg|beuleujecheullapeu|brytslaf|brzhtslaw|bu re ci la fu
+Český Těšín	49.75	18.63	85/0803	Ceski Tesina|Ceski Tjesin|Cesky Tesynas|Chehski-Ceshyn|Ches'kij Teshin|Cheshki Tjeshin|Cheski-Teshin|Czeski Cieszyn|Teschen|Tesin|Tschechisch Teschen|cheseukitesin
+Vsetín	49.34	18.00	90/0723	Vsetina|Vsetynas|Wsetin|Wszetyn|fsytyn|fu sai ting|wstyn
+Uherské Hradiště	49.07	17.46	90/0722	Magyarhradis|Ugarsko Gradishte|Ugerske-Gradishte|Ungarisch Hradisch|Ungarisch-Hradisch
+Bystrc	49.23	16.53	78/0642	Bisterz|Brno-Bystrc|Bystre
+Líšeň	49.21	16.69	78/0642	Brno-Lisen|Loesch|Lösch
+Litoměřice	50.53	14.13	89/0423	Leitmeritz|Litamerzhycy|Litomericium|Litomerzhice|Litomerzices|Litomierzyce|Litomjerzhice|li tuo mei ri cai|litomeleujiche|lytwmyrytsh|ritomunyejitsue
+Šumperk	49.97	16.97	84/0715	Maehrisch-Schoenberg|Mährisch-Schönberg|Shumperk|Sumperka|Sumperkas|shumuperuku|shun pei er ke|shwmbyrk|shwmprk|syumpeleukeu
+Královo Pole	49.23	16.59	78/0642	Brno-Kral'ovo|Brno-Kralovo Pole|Brno-Kráľovó|Koenigsfeld|Königsfeld
+Chrudim	49.95	15.80	86/0531	Chrudimas|Crudim|Hrudima|Khrudim|Khrudzim|he lu di mu|khrwdym
+Hlubočepy	50.04	14.40	52/8378773
+Dejvice	50.10	14.39	52/8378774	Dejwitz
+Havlíčkův Brod	49.61	15.58	80/0631	Deutsch Brod|Gavlichkov Brod|Gavlichkuv-Brod|Nemecky Brod
+Hodonín	48.85	17.13	78/0645	Goding|Godonin
+Starý Bohumín	49.92	18.34	85/0803	Bogumin|Bohumin|Oderberg
+Klatovy	49.40	13.30	87/0322	Klatovai|Klatovi|Klattau|ke la tuo wei|klatwfy|klatwy
+Nový Jičín	49.59	18.01	85/0804	Neutitschein
+Valašské Meziříčí	49.47	17.97	90/0723	Mezirzhichi|Valashke Mezirzhichi|Valashki Mezirichi|Valashske-Mezirzhichi|Valasske Mezirzici|Valasske Mezirzyciai|Walachison Mesiritsch|Wallachisch Meseritsch|falashsky myzyrytshy|wa la shen si kai mei ji ri qi|walashskh mzyrzhychy
+Černý Most	50.10	14.58	52/8378782
+Řepy	50.07	14.30	52/8378787
+Krnov	50.09	17.70	85/0801	Jaegerndorf|Jägerndorf|Karniow|Karnuw|Krnova|Krnovas|Kurnov|ke er nuo fu|keuleunopeu|krnw
+Strakonice	49.26	13.90	79/0316	Strakonitse|Strakonitz|si te la ke ni cai|straknytsh
+Litvínov	50.60	13.62	89/0425	Litvynovas|Oberleutensdorf|li te wei nuo fu|lytwynw
+Háje	50.04	14.53	52/8378779
+Sokolov	50.18	12.64	81/0413	Faiknov|Falkenau|Falkenau an der Eger|Falknov|Falknov nad Ohri|Sokalau|Sokolov nad Ohri|Sokolovas|sklw|sokollopeu|suo ke luo fu|swkwlwf
+Kutná Hora	49.95	15.27	88/0205	Kutna Gora|Kutna Khora|Kutna-Gora|Kuttenberg|ku te na huo la|kuteunahola|kwtna hra|kwtna hwra|qwtnh hwrh
+Beroun	49.96	14.07	88/0202	Beraun|Verona|bei long|byrwn
+Letňany	50.13	14.52	52/8378788	Letnan
+Michle	50.05	14.46	52/8378772
+Náchod	50.42	16.16	82/0523
+Kopřivnice	49.60	18.14	85/0804	Koprshivnicakh|Koprshivnice|Koprsivnice|Koprsivnices|Koprzhivnice|Nesselsdorf|ke pu ri fu ni cai|kopeuleujibeuniche|kprzhywnytsh
+Brandýs nad Labem-Stará Boleslav	50.19	14.66	88/0209	Brandis na Labi-Stara Boleslav|Brandis-nad-Labem-Stara-Boleslav
+Vyškov	49.28	17.00	78/0646	Vyshkov|Wischau
+Jindřichův Hradec	49.14	15.00	79/0313	Indrzhikhuv Khradec|Indrzhikhuv-Gradec|Jindrikhov Gradac|Jindrzhikhuv Gradec|Jindrzhikhuv-Gradec|Jindrzhykhuu-Gradzec|Jindrzichuv Hradecas|Neuhaus|yin de ri he cheng bao|yndrykhwf hradts|yyndrzhykhww hradts
+Bohumín	49.90	18.36	85/0803	Bogumin|Bohumina|Bohumynas|Bokhumin|bhwmyn
+Mělník	50.35	14.47	88/0206	Mel'nik|mlnyk
+Žďár nad Sázavou	49.56	15.94	80/0635	Zgar nad Sazavou|Mesto Zd'ar|Mesto Zd'ar a Zamek Zd'ar|Město Žďar|Město Žďár a Zámek Žďár|Saar|Sar|Zd'ar|Zdar|Zdiaras prie Sazavos|Zdjara pie Sazavas|Zdziar nad Sazawa
+Blansko	49.36	16.64	78/0641
+Žabovřesky	49.21	16.57	78/0642	Brno-Zabovresky
+Hostivař	50.05	14.52	52/8378784
+Jirkov	50.50	13.45	89/0422	Gorkau|Jirkovas|yi er ke fu|yyrkw
+Žatec	50.33	13.55	89/0424	Saaz|Zhatec|jatetsu|zha tai ci
+Židenice	49.20	16.65	78/0642	Brno-Zidenice|Schimitz
+Kadaň	50.38	13.27	89/0422	Kaaden|Kadan'
+Louny	50.36	13.80	89/0424	Laun|Louni|luo wu ni|lwny
+Hranice	49.55	17.73	84/0714	Granice|Hranice na Morave|Hranices|Khranice|Mahrisch Weisskirchen|he la ni cai|heulaniche
+Braník	50.03	14.42	52/8378772
+Vysočany	50.11	14.52	52/8378777	Vysocan|Wysocan
+Kralupy nad Vltavou	50.24	14.31	88/0206	Kralup|Kralupi|Kralupi na Vltavi|Kralupi-na-Vltavi|Kralupi-nad-Vltavou|Kralupy|Kralupy nad Weltawa|Kralupy nad Wełtawą|keulallupinateubeultabou
+Říčany	49.99	14.65	88/0209	Richani|Rzhichani|ri qia ni
+Slaný	50.23	14.09	88/0203	Schlan|Slani
+Otrokovice	49.21	17.54	90/0724	Kvitkovice|ao te luo ke wei cai|oteulokobiche
+Rožnov pod Radhoštěm	49.46	18.14	90/0723	Rozhnov pod Radkhoshtjem|Rozhnov-pod-Radgoshtem|Roznau|Roznov|Roznova pie Radhostja
+Benešov	49.78	14.69	88/0201	Beneschau|Beneshov|Benesovas|bei nei shao fu|beneshofu|benesyopeu|bnshwf|bynyshwf
+Prosek	50.12	14.50	52/8378777
+Bohnice	50.13	14.42	52/8378776	Bohnitz
+Uherský Brod	49.03	17.65	90/0722	Magyarbrod|Ugers'kij Brod|Ugerski-Brod|Uherski Broda|Uhersky Brodas|Ukherski Brod|Ungarisch Brod|Vehersky Brod|wu he er bu luo de
+Neratovice	50.26	14.52	88/0206	Nerarovice|Neratowitz|nei la tuo wei cai
+Pelhřimov	49.43	15.22	80/0633	Pilgram
+Košíře	50.07	14.36	52/8378773
+Jičín	50.44	15.35	82/0522	Gitschin|Gitzinum|Jichin|Jiczyn|Jitschin|Titschein|ichin|yi qin
+Svitavy	49.76	16.47	86/0533	Svitave|Svitavi|Zwittau|si wei ta wei
+Nymburk	50.19	15.04	88/0208	Neuenberg|Nimburg|Nimburk|ning bu er ke|nymbwrk
+Střížkov	50.13	14.49	52/8378777
+Rakovník	50.10	13.73	88/020C	Rakonitz
+Ostrov	50.31	12.94	81/0412	Ostrov nad Ohri|Ostrovas|Schlackenwerth|ao si te luo fu
+Dvůr Králové nad Labem	50.43	15.81	82/0525	Dvur Kralove|Dvur Kralove na Labi|Dvur Kralove prie Labes|Dvur-Kralaveh-nad-Labehm|Dvur-Kralove|Dvur-Kralove-nad-Labem|Koniginhof an der Elbe|la bei he pan huang gong zhen
+Horní Měcholupy	50.05	14.57	52/8378784
+Poděbrady	50.14	15.12	88/0208	Podebrad|Podebradai|Podebradi|Podiebrady|Podjebradi|bo jie bu la di
+Česká Třebová	49.90	16.44	86/0534	Bohmisch-Trubau|Ceska Trsebova|Cheshka Trebova|Cheska-Trshebova|jie ke te re bo wa
+Bruntál	49.99	17.46	85/0801	Freudenthal
+Varnsdorf	50.91	14.62	89/0421	Warnocicy|Warnsdorf|wa en si duo fu
+Milovice	50.23	14.89	88/0208	Milowitz
+Turnov	50.58	15.15	83/0514	Turnau|Turnovas|tu er nuo fu|tuleunopeu
+Bílina	50.55	13.78	89/0426	Bilin|bi li na
+Tachov	49.80	12.63	87/0327	Reichental|Tachau|Tachof|Tachovas|Tachovia|Tahova|Takhau|Takhov|ta huo fu|takhwf
+Troja	50.12	14.42	52/8378775
+Horní Počernice	50.11	14.61	52/8378790	Ober Pocernitz
+Rokycany	49.74	13.59	87/0326	Rokicanai|Rokicani|Rokitzan|Rokycan|luo ji cha ni|rwkytsany
+Hloubětín	50.11	14.54	52/8378782	Hlaupetin
+Ústí nad Orlicí	49.97	16.39	86/0534	Uscie nad Orlica|Usti na Orlici|Usti pie Orlices|Usti-nad-Orlici|Ustin Orl|Wildenschwert|ao er li cai he pan wu si ji|awsty nad awrlytsy
+Klášterec nad Ohří	50.39	13.18	89/0422	Klashterec na Okhri|Klashterec-nad-Ogrzhi|Klosterle an der Eger
+Mariánské Lázně	49.96	12.70	81/0411	Marians'ki Lazni|Marianske Laznes|Marianske-Lazne|Marianskie Laznie|Mariańskie Łaźnie|Marienbad|Marijanske Lazne|ma li ya wen quan shi|malianseukelajeune
+Krupka	50.68	13.86	89/0426	Graupen|ke lu pu ka
+Bohunice	49.17	16.58	78/0642	Brno-Bohunice
+Podolí	50.06	14.42	52/8378772	Podol
+Řečkovice	49.25	16.58	78/0642	Brno-Reckovice a Mokra Hora
+Hlučín	49.90	18.19	85/0805	Gluchin|Hlucina|Hulczyn|Hultschin|Khluchin|he lu qin
+Šternberk	49.73	17.30	84/0712	Shternberk|Sternberg|Sternberka|shi teng bei ke
+Zábřeh	49.88	16.87	84/0715	Azbreh|Hohenstadt|Zabreh na Morave|Zabrekh|Zabrzeha|Zabrzheg|Zabrzhekh|Zebreh|zha bu re he
+Vysoké Mýto	49.95	16.16	86/0534	Hohenmauth|Visoke Mito|Visoke-Mito|Visoko Mito|Vyskoe Myto|shang mi tuo
+Aš	50.22	12.19	81/0411	Asch|Ash|a shen|ashu|asi
+Český Krumlov	48.81	14.32	79/0312	Boehmisch Krumau|Böhmisch Krumau|Ceske Krumlov|Ceski Krumlov|Cesky Krumlovas|Chehski-Krumlau|Ches'kij Krumlov|Cheshki Krumlov|Cheski Krumlov|Cheski-Krumlov|Crumlovia|Krumau
+Chodov	50.24	12.75	81/0413	Chodau|Chodovas|Khodov|hodofu|hodopeu|huo duo fu
+Roudnice nad Labem	50.43	14.26	89/0423	Raudnitz a.d. Elbe|Roudnice na Labi|Roudnice-nad-Labem|la bei he pan luo wu de ni cai
+Jaroměř	50.36	15.92	82/0523	Jaromerzas|Jaromerzh|Jaromjerzh|ya luo mei ri
+Čelákovice	50.16	14.75	88/0209	Celakowitz|Celakoyice|Cellakovice
+Boskovice	49.49	16.66	78/0641	Boskowitz|bo si ke wei cai
+Karlín	50.09	14.45	52/8378776	Karolinenthal
+Vrchlabí	50.63	15.61	82/0525	Hohenelbe|Vrchlabis|Vrkhlabi|fu er he la bi
+Čakovice	50.15	14.52	52/8378788	Cakowice|Gross Cakowitz
+Kuřim	49.30	16.53	78/0643	Gurein|Kurzhim|Kurzima|ku ri mu
+Velké Meziříčí	49.36	16.01	80/0635	Gross-Meseritsch|Grossmeseritsch|Großmeseritsch|Vel'ke-Mezirzhichi|Veliki Mezirichi|Velke Mezerici|Velke Mezirzici|da mei ji ri qi
+Rychnov nad Kněžnou	50.16	16.27	82/0524	Reichenau an der Knieschna|Richnovas prie Kneznos|Rikhnov na Knezhnoj|Rikhnov-nad-Knezhnou|rykhnwf nad knyjnw
+Kohoutovice	49.19	16.54	78/0642	Brno-Kohoutovice
+Holešov	49.33	17.58	90/0721	Goleshov|Holesova|Holleschau|Kholeshov|huo lai shao fu
+Starý Lískovec	49.16	16.56	78/0642	Brno-Stary Liskovec
+Humpolec	49.54	15.36	80/0633	Gumpolec|Humpoleca|Humpoletz|Khumpolec|hong bo lai ci
+Vlašim	49.71	14.90	88/0201	Vlashim|Wlaschim|fu la xi mu
+Nový Bor	50.76	14.56	83/0511	Haida|Novi Bor|Novi-Bor|Novy Boras|xin bo er
+Malešice	50.08	14.51	52/8378778
+Vinohrady	49.21	16.66	78/0642	Brno-Vinohrady
+Vokovice	50.10	14.34	52/8378774	Wokowitz
+Uničov	49.77	17.12	84/0712	Maehrisch Neustadt|Mahrisch Neustadt|Unichov|Unicova|wu ni qiao fu
+Prachatice	49.01	14.00	79/0315	Prachatitz|Prakhacicy|Prakhatice|brakhatytsh|pu la ha ji cai
+Uhříněves	50.03	14.60	52/8378793	Aurinowes
+Domažlice	49.44	12.93	87/0321	Taus|Tausz
+Rumburk	50.95	14.56	89/0421	Rumburg|lun bu er ke
+Sušice	49.23	13.52	87/0322	Schuttenhofen|Sushice|su xi cai|susiche
+Králův Dvůr	49.95	14.03	88/0202	Konigshof|Kraluv-Dvur|wang gong cun
+Jesenice	49.97	14.51	88/020A	Jessenitz
+Veselí nad Moravou	48.95	17.38	78/0645	Veseli Na Moravi|Veseli pie Moravas|Veseli-nad-Moravoju|Wessely an der March|besellinateumolabou|mo la wa he pan wei sai li
+Kyjov	49.01	17.12	78/0645	Gaya|Kijov|Kijova|ji yue fu
+Frenštát pod Radhoštěm	49.55	18.21	85/0804	Frankstadt|Frankstadt am Radhost|Frenstat
+Újezd nad Lesy	50.08	14.66	52/8378792
+Litomyšl	49.87	16.31	86/0533	Leitomischl|Litomishl'|Litomisl|Litomisla|Litomislas|Litomyshl'|li tuo mi shen er|litomisyul|lytwmyshl|ritomishuru
+Jeseník	50.23	17.20	84/0711	Freiwaldau|Fryvaldov
+Přelouč	50.04	15.56	86/0532	Prelauc
+Kunratice	50.01	14.48	52/8378772	Kunratitz
+Kyje	50.10	14.55	52/8378782
+Čáslav	49.91	15.39	88/0205	Caslau|Chaslau|Chaslav|Czaslau|Tschaslau|qia si la fu
+Ivančice	49.10	16.38	78/0643	Eibenschitz|Ivanchice|yi wan qi cai
+Mohelnice	49.78	16.92	84/0715	Mokhelnice|Mueglitz|Müglitz|mo hai er ni cai
+Lanškroun	49.91	16.61	86/0534	Landskron/Schoenhengstgau|Landskron/Schönhengstgau|Lanshkroun|Lanskrouna|lan shen ke long
+Frýdlant nad Ostravicí	49.59	18.36	85/0802	Fridlant na Ostravici|Fridlant-nad-Ostravici|Fridlanta pie Ostravices|Friedland an der Ostrawitza|Frydland|Frydlant|Frydlant n Ostroh|Frydlant nad Ostrawica|Frydlant-na-Ostravicy|ao si te la wei cai he pan fu li de lan te
+Zbraslav	49.98	14.39	52/8378785	Praag-Zbraslav|Zbraslaw|Zbrasław
+Nové Město na Moravě	49.56	16.07	80/0635	Neustadtl
+Nové Město nad Metují	50.34	16.15	82/0523	Neustadt an der Mettau|Nove Mestas prie Metujes|Nove Mjesto na Metuji|Nowe Miasto nad Metuja|mei tu ye he pan xin cheng
+Nový Lískovec	49.18	16.56	78/0642	Brno-Novy Liskovec
+Hlinsko	49.76	15.91	86/0531	Glinsko|Hlinsko v Cechach|Khlinsko|he lin si ke
+Litovel	49.70	17.08	84/0712	Litovela|Littau|li tuo wei er
+Moravská Třebová	49.76	16.66	86/0533	Mahrisch Trubau|Morauska-Trshehbava|Moravska Trsebova|Moravska-Trshebova|mo la wa te re bo wa
+Milevsko	49.45	14.36	79/0314	Milovicium|Muehlhausen|Muhlhausen|mi lai fu si ke
+Tišnov	49.35	16.42	78/0643	Tischnowitz|Tishnov|Tisnova|ji shen nuo fu
+Hostivice	50.08	14.26	88/020A	Hostiwitz
+Nová Paka	50.49	15.52	82/0522	Neu Paka|Nova-Paka|xin pa ka
+Studénka	49.72	18.08	85/0804	Stauding
+Štětí	50.45	14.37	89/0423	Wegstadtl
+Roztoky	50.16	14.40	88/020A	Rostok|Rostoki|Roztoki|Roztoky u Prahy|luo zi tuo ji
+Mnichovo Hradiště	50.53	14.97	88/0207	Mnikhovo Gradishte|Mnikhovo Khradishte|Mnikhovo-Gradishte|Muenchengraetz|Münchengrätz|mu ni hei cheng bao
+Chotěboř	49.72	15.67	80/0631	Hoteborza|Khotjeborzh|chwtbwr|huo jie bo ri|tshwtbwr
+Slatina	49.18	16.69	78/0642	Brno-Slatina|Larein|Latein
+Zlíčín	50.06	14.29	52/8378787
+Polička	49.71	16.27	86/0533	Polichka|bo li qi ka
+Bystřice nad Pernštejnem	49.52	16.26	80/0635	Bistrice na Pernshtejnu|Bistrsice pie Pernstejnas|Bystrice pod Pernstynem|Bystritz am Pernstein|Bystritz-ober-Pernstein
+Dobříš	49.78	14.17	88/020B	Dobrish|Dobrzhish|duo bu ri shen
+Příbor	49.64	18.14	85/0804	Freiberg|Primpor|Prshibor|Prshybar|Prsibora|pu ri bo er
+Lovosice	50.52	14.05	89/0423	Lavosice|Lobositz|luo wo xi cai|rovuoshitsue
+Duchcov	50.60	13.75	89/0426	Dukhcov|Dux|doufutsuofu|dshkwf|du he zuo fu|duhochopeu
+Choceň	50.00	16.22	86/0534	Checen|Chotzen|Hocena|Khocen|Khocen'|huo cai ni
+Nejdek	50.32	12.73	81/0412	Neudek in Boehmen|Neudek in Böhmen|nei dai ke
+Radotín	49.99	14.37	52/8378785
+Červený Kostelec	50.48	16.09	82/0523	Cherveni Kostelec|Rothkosteletz|qie er wei ni ke si tai lai ci
+Hořice	50.37	15.63	82/0522	Horice v Podkrkonosi|Horitz|Horzices|Khorzhice|huo ri cai
+Týn nad Vltavou	49.22	14.42	79/0311	Moldauthein|Tin Na Vltavi|Tyn na Vltava|fu er ta wa he pan di en
+Třeboň	49.00	14.77	79/0313	Trshebon'|Trzebon|Trzhebon'|Wittingau|te re bang
+Hořovice	49.84	13.90	88/0202	Gorzhovice|Horowitz|Horschowitz|Khorzhovice|huo ruo wei cai|hwrwbyz|hwrwytz
+Lysá nad Labem	50.20	14.83	88/0208	Lisa na Labi|Lisa-nad-Labem|Lissa an der Elbe|la bei he pan li sa
+Ruzyně	50.09	14.31	52/8378774	Rusun
+Dubí	50.69	13.79	89/0426	Eichwald|doubi|du bi
+Vimperk	49.06	13.78	79/0315	Winterberg|wen pei er ke
+Hrádek nad Nisou	50.85	14.84	83/0513	Grodek nad Nysa|Grottau|Khradek Na Nisi|ni si he pan he la de ke
+Semily	50.60	15.34	83/0514	Semil
+Benátky nad Jizerou	50.29	14.82	88/0207	Benatki na Jizeri|Benatki-nad-Jizerou|Benatky|Neu Benatek|Nove Benatky|benateukinateu-ijelou|yi ze la he pan bei na te ji
+Lipník nad Bečvou	49.53	17.59	84/0714	Lipnik|Lipnik na Bechvi|Lipnik-nad-Bechvou|Lipnika pie Becvas|bei qi wa he pan li pu ni ke
+Bystřice pod Hostýnem	49.40	17.67	90/0721	Bistrice Pod Khostinom|Bistrsice pie Hostina|Bystritz-am-Hostein
+Sedlčany	49.66	14.43	88/020B	Sedl'chani|Sedlchani|Selcan|sai de er qia ni
+Rychvald	49.87	18.38	85/0803	Rychwald
+Černošice	49.96	14.32	88/020A
+Stříbro	49.76	13.00	87/0327	Mies|Shtribro|Strshibro|si te ri bu luo
+Rýmařov	49.93	17.27	85/0801	Rimarzhov|Rimarzova|Romerstadt|li ma ruo fu
+Brno-jih	49.17	16.62	78/0642	Brno-South
+Jinonice	50.05	14.38	52/8378773	Jinonitz
+Mikulov	48.81	16.64	78/0644	Mekoluovs|Mikulova|Nickolsburg|Nikolov|Nikolsburg|mi ku luo fu|mikurofu|myqwlwb
+Kaplice	48.74	14.49	79/0312	Kaplitz|ka pu li cai
+Úvaly	50.07	14.73	88/0209	Auwal
+Vratimov	49.77	18.31	85/0806	Rattimau
+Vodňany	49.15	14.18	79/0316	Vodnani|Wodnan|wo de ni ya ni
+Sezimovo Ústí	49.39	14.68	79/0317	Alt Tabor
+Odry	49.66	17.83	85/0804	Odrau
+Český Brod	50.07	14.86	88/0204	Bohmisch Brod|Cheshki Brod|jie ke bu luo de
+Petřvald	49.83	18.39	85/0803
+Bílovec	49.76	18.02	85/0804	Bielowiec|Biloveca|Wagstadt|bi luo wei ci
+Frýdlant	50.92	15.08	83/0513	Fridlant|Friedland|Friedland in Bohmen|Frydlant v Cechach|fu li de lan te
+Soběslav	49.26	14.72	79/0317	Sobeslau|Sobjeslav|suo bie si la fu
+Slavkov u Brna	49.15	16.88	78/0646	Austerlitz|Slaukovia|Slavkov kraj Burno|Slavkov-u-Brna|Slavkova pie Brno|Slavkovas prie Brno|Slawkow|Sławków|bu er nuo fu jin si la fu ke fu|seullabeukopeuubeuleuna
+Komín	49.22	16.55	78/0642	Brno-Komin
+Kbely	50.13	14.55	52/8378789
+Nový Bydžov	50.24	15.49	82/0521	Neubidschow|Novi Bidzov|Novy Budzov|xin bi jiao fu
+Dačice	49.08	15.44	79/0313	Dachice|Datschitz|da qi cai
+Šlapanice	49.17	16.73	78/0643	Lapanz|Schlapanitz|Schlappanitz|Shlapanice|shen la pa ni cai
+Dobruška	50.29	16.16	82/0524	Dobruschka
+Moravské Budějovice	49.05	15.81	80/0634	Mahrisch-Budwitz|Moravske Budjejovice|Moravske-Budejovice|Morawskie Budziejowice|mo la wa bu jie yue wei cai|molapeuseukebudeyobiche
+Letovice	49.55	16.57	78/0641	Lettowitz|lai tuo wei cai
+Broumov	50.59	16.33	82/0523	Braunau|Brunoviensis civitas|bu lao mo fu
+Nýřany	49.71	13.21	87/0325	Nuerschan|Nürschan
+Napajedla	49.17	17.51	90/0724	Napajedl|na pa ye de la
+Bučovice	49.15	17.00	78/0646	Buchovice|Butschowitz|bu qiao wei cai
+Suchdol	50.14	14.38	52/8378774	Sukdol
+Rosice	49.18	16.39	78/0643	Rosice u Brna|Rossitz|luo xi cai
+Kravaře	49.93	18.00	85/0805	Deutsch|Krawarn
+Černovice	49.18	16.64	78/0642	Brno-Cernovice|Czernowitz
+Blatná	49.42	13.88	79/0316	bu la te na
+Šenov	49.79	18.38	85/0806
+Odolena Voda	50.23	14.41	88/0209	Wodolka
+Veleslavín	50.09	14.36	52/8378774
+Střešovice	50.10	14.38	52/8378774	Streschowitz
+Čimice	50.14	14.43	52/8378776
+Staré Město	49.08	17.43	90/0722	Altstadt|Stare Mesto u Uherskeho Hradiste|Stare Mjesto|Stare-Mesto|si ta lei mei si tuo
+Veselí nad Lužnicí	49.18	14.70	79/0317	Mezimosti|Mezimosti nad Nezarkou|Veseli na Luzhnici|Weseli|lu ri ni cai he pan wei sai li
+Hronov	50.48	16.18	82/0523	Hronow
+Železný Brod	50.64	15.25	83/0512	Eisenbrod
+Hulín	49.32	17.46	90/0721	Gulin|Hulina|Hullein|Khulin|hu lin
+Kojetín	49.35	17.30	84/0714	Koetin|Kojetein|Kojetina|ke ye ting
+Světlá nad Sázavou	49.67	15.40	80/0631	Svetla pie Sazavas|Svetla-nad-Sazavou|Svjetla na Sazavi|Swetla|sa zha wa he pan si wei te la
+Hustopeče	48.94	16.74	78/0644	Auspitz|Hostuopece|Khustopeche|hu si tuo pei qie
+Mníšek pod Brdy	49.87	14.26	88/020A	Mnischek|Mnisek|Mnishek pod Brdom|Mnishek-pod-Brdi
+Kraslice	50.32	12.52	81/0413	Graslitz|ke la si li cai
+Přeštice	49.57	13.33	87/0324	Preshtice|Prestitz|Prsheshtice|pu re shen ji cai
+Malá Strana	50.09	14.40	52/8378769	Kisoldal|Mala-Strana|Malgranda Kvartalo|Prager Kleinseite|bu la ge xiao cheng
+Letohrad	50.04	16.50	86/0534	Geiersberg|Kysperk|Letograd|Supi Hora
+Týniště nad Orlicí	50.15	16.08	82/0524	Tinischt|Tyniste
+Mimoň	50.66	14.72	83/0511	Mimon'|Mimonjecy|Niemes|mi meng
+Staré Město	50.09	14.42	52/8378769	Cidade Velha|Citta Vecchia|Ciudad vieja|Malnova Urbo|Old Town|Oude Stad|Ovaros|Pragako Hiri Zaharra|Prager Altstadt|Praski stari grad|Stara-Mesta|Stare Miasto
+Podbořany	50.23	13.41	89/0424	Podborzhani|Podersam|bo de bo zha ni
+Holice	50.07	15.99	86/0532	Holitz
+Vítkov	49.77	17.75	85/0805	Wigstadtl
+Kostelec nad Orlicí	50.12	16.21	82/0524	Adler-Kosteletz|Kostelec na Orlici|Kostelec-nad-Orlici|Podnebi Kostelec nad Orlici|ao er li cai he pan ke si tai lai ci
+Dubňany	48.92	17.09	78/0645	Dubnain
+Slavičín	49.09	17.87	90/0724	Mladotitz|Slavichin|Slavicin-Mladotice|Slavicina|Slawitschin|si la wei qin
+Pohořelice	48.98	16.52	78/0643	Pogorzhelice|Pohorzelice|Pohrlitz|Pokhorzhelice|bo huo re li cai
+Chrastava	50.82	14.97	83/0513	Khrastava|Kratzau|he la si ta wa
+Ledeč nad Sázavou	49.70	15.28	80/0631	Ledec|Ledec na Sazave|Ledeca pie Sazavas|Ledech Na Sazavi|sa zha wa he pan lai dai qi
+Lomnice nad Popelkou	50.53	15.37	83/0514	Lomnice|Lomnitz an der Popelka
+Rousínov	49.20	16.88	78/0646	Neu Raussnitz|Neu Raußnitz|Neuraussnitz|Rousinova|luo wu xi nuo fu
+Tanvald	50.74	15.31	83/0512	Tannwald|tan wa er de
+Horní Slavkov	50.14	12.81	81/0413	Gorni-Slavkov|Khorni Slavkov|Schlaggenwald|shang si la fu ke fu
+Třešť	49.29	15.48	80/0632	Triesch
+Dobřany	49.65	13.29	87/0324	Dobrani|Dobrzan|Dobrzhani|duo bu zha ni
+Jilemnice	50.61	15.51	83/0514	yi lai mu ni cai
+Žamberk	50.09	16.47	86/0534	Senftenberg|Zamberka|Zhamberk|jambeleukeu|ran bei er ke
+Modřice	49.12	16.60	78/0643	Modritz|Modrzice|mo de ri cai
+Petrovice	50.03	14.55	52/8378784
+Týnec nad Sázavou	49.83	14.59	88/0201	Tejnitz
+Horažďovice	49.32	13.70	87/0322	Horazgovice|Gorazhdjovice|Horazdowitz|Khorazhdjovice|huo la ri jiao wei cai
+Šluknov	51.00	14.45	89/0421	Schluckenau|Shluknov|shen lu ke nuo fu
+Nové Strašecí	50.15	13.90	88/020C	Neustraschitz|Nove Strasheci|Nove-Strasheci|xin si te la xie qi
+Hluboká nad Vltavou	49.05	14.43	79/0311	Frauenberg|Gluboka-nad-Vltavaj|Gluboka-nad-Vltavoj|Gluboka-nad-Vltavou|Khluboka na Vltavi|fu er ta wa he pan he lu bo ka
+Moravský Krumlov	49.05	16.31	78/0647	Mahrisch Kromau|Moravski Krumlov|Moravski Krumlova|Moravski-Krumlov
+Žebětín	49.21	16.49	78/0642	Brno-Zebetin|Schebetein
+Třebechovice pod Orebem	50.20	15.99	82/0521	Hohenbruck|Trebechovice
+Františkovy Lázně	50.12	12.35	81/0411	Franzensbad
+Chlumec nad Cidlinou	50.15	15.46	82/0521	Chlumec|Chlumec na Cidline|Chlumecas prie Cidlinos|Khlumec na Cidlini|Khlumec-nad-Cidlinou|qi de li na he pan he lu mei ci
+Zubří	49.47	18.09	90/0723
+Maloměřice	49.22	16.66	78/0642	Brno-Malomerice a Obrany|Malomeritz
+Horoměřice	50.13	14.34	88/020A	Horomeritz
+Rudná	50.04	14.23	88/020A
+Libuš	50.01	14.46	52/8378780	Libusch
+Stochov	50.15	13.96	88/0203
+Velká Bíteš	49.29	16.23	80/0635	Gross Bittesch|Velka Bitesa|Velka Bitesh|da bi tai shen
+Česká Kamenice	50.80	14.42	89/0421	Bohmisch Kamnitz|Cheshka Kamenica|Cheska-Kamenice|jie ke ka mei ni cai
+Fulnek	49.71	17.90	85/0804	Ful'nek|Fulneka|fu er nei ke
+Kunovice	49.04	17.47	90/0722	Kunowitz|ku nuo wei cai
+Planá	49.87	12.74	87/0327	Plan|Plana u Marianskych Lazni|pu la na
+Úpice	50.51	16.02	82/0525	Eipel|wu pi cai
+Hradec nad Moravicí	49.87	17.88	85/0805	Gratz|Hradec
+Starý Plzenec	49.70	13.47	87/0323	Alt Pilsenetz|Stari Plzenec|Stari-Pl'zenec|jiu pu er ze nei ci
+Česká Skalice	50.39	16.04	82/0523	Boehmisch Skalitz|Böhmisch Skalitz|Cheshka Skalica|Scalis|jie ke si ka li cai
+Brumov-Bylnice	49.09	18.02	90/0724
+Bakov nad Jizerou	50.48	14.94	88/0207	Bakow
+Dolní Lutyně	49.90	18.43	85/0803	Nemecka Lutyne
+Habartov	50.18	12.55	81/0413	Habersbirk
+Jílové	50.76	14.10	89/0421	Eulau
+Polná	49.49	15.72	80/0632	Pol'na|bo er na
+Unhošť	50.09	14.13	88/0203	Unhoscht|Unkhosht|weng huo shen ji
+Strážnice	48.90	17.32	78/0645	Strassnitz|Strazhnice|Straßnitz|seuteulajuniche|si te la ri ni cai
+Bystřice	49.64	18.72	85/0802	Bystrzyca
+Jílové u Prahy	49.90	14.49	88/020A	Eule|Jilove
+Jablunkov	49.58	18.76	85/0802	Jablonkow|Jablunkau|Jablunkova|Jabłonków|jblnkww|ya bu lun ke fu
+Medlánky	49.24	16.57	78/0642	Brno-Medlanky|Medlanka
+Chropyně	49.36	17.36	90/0721	Chropin|Hropine|Khropine|he luo pi nie
+Chýně	50.06	14.23	88/020A
+Telč	49.18	15.45	80/0632	Tehl'ch|Tel'ch|Telca|Telcas|Telch|Telcz|Teltsch|tai er qi|telchi|teruchi|tlz
+Tuřany	49.15	16.67	78/0642	Brno-Turany|Turas
+Třemošná	49.82	13.39	87/0325	Tremoschna
+Doksy	50.56	14.66	83/0511	Doksi|Hirschberg|Hirschberg in Bohmen|duo ke xi
+Nýrsko	49.29	13.14	87/0322	Neuern|Nirsko|ni er si ke
+Skuteč	49.84	16.00	86/0531	Skuteca|Skutech|Skutsch|si ku tai qi
+Kdyně	49.39	13.04	87/0321
+Luhačovice	49.10	17.76	90/0724
+Petrovice u Karviné	49.90	18.55	85/0803
+Ludgeřovice	49.89	18.24	85/0805
+Zruč nad Sázavou	49.74	15.11	88/0205
+Postoloprty	50.36	13.70	89/0424
+Horšovský Týn	49.53	12.94	87/0321
+Těrlicko	49.75	18.49	85/0803
+Pečky	50.09	15.03	88/0204
+Oslavany	49.12	16.34	78/0643
+Valašské Klobouky	49.14	18.01	90/0724
+Heřmanův Městec	49.95	15.66	86/0531
+Bor	49.71	12.78	87/0327
+Dolní Břežany	49.96	14.46	88/020A
+Bělá pod Bezdězem	50.50	14.80	88/0207
+Protivín	49.20	14.22	79/0314
+Votice	49.64	14.64	88/0201
+Bechyně	49.30	14.47	79/0317
+Pacov	49.47	15.00	80/0633
+Bojkovice	49.04	17.81	90/0722
+Náměšť nad Oslavou	49.21	16.16	80/0634
+Řeporyje	50.03	14.32	52/8378781
+Trhové Sviny	48.84	14.64	79/0311
+Holýšov	49.59	13.10	87/0321
+Vrbno pod Pradědem	50.12	17.38	85/0801
+Meziboři	50.62	13.60	89/0425
+Vamberk	50.12	16.29	82/0524
+Adamov	49.30	16.65	78/0641
+Cvikov	50.78	14.63	83/0511
+Nehvizdy	50.13	14.73	88/0209
+Kynšperk nad Ohří	50.12	12.53	81/0413
+Uherský Ostroh	48.99	17.39	90/0722
+Vizovice	49.22	17.85	90/0724
+Osek	50.62	13.69	89/0426
+Dětmarovice	49.89	18.46	85/0803
+Vendryně	49.67	18.71	85/0802
+Vracov	48.98	17.21	78/0645
+Horní Bříza	49.84	13.36	87/0325
+Kostelec nad Labem	50.23	14.59	88/0206
+Klimkovice	49.79	18.13	85/0806
+Sezemice	50.07	15.85	86/0532
+Jundrov	49.21	16.55	78/0642
+Horní Suchá	49.80	18.48	85/0803
+Psáry	49.94	14.51	88/020A
+Police nad Metují	50.54	16.23	82/0523
+Bzenec	48.97	17.27	78/0645
+Dolní Benešov	49.92	18.11	85/0805
+Jemnice	49.02	15.57	80/0634
+Nová Role	50.27	12.78	81/0412
+Rožmitál pod Třemšínem	49.60	13.86	88/020B
+Hluk	48.99	17.53	90/0722
+Šestajovice	50.11	14.68	88/0209
+Bolatice	49.95	18.08	85/0805
+Borovany	48.90	14.64	79/0311
+Hlubočky	49.62	17.39	84/0712
+Chlumec	50.70	13.94	89/0427
+Kostelec nad Černými lesy	49.99	14.86	88/0209
+Hostinné	50.54	15.72	82/0525
+Horní Těrlicko	49.75	18.48	85/0803
+Slatiňany	49.92	15.81	86/0531
+Rajhrad	49.09	16.60	78/0643
+Zdiby	50.17	14.45	88/0209
+Jaroměřice nad Rokytnou	49.09	15.89	80/0634
+Baška	49.65	18.37	85/0802
+Zdice	49.91	13.98	88/0202
+Králíky	50.08	16.76	86/0534
+Velešín	48.83	14.46	79/0312
+Klecany	50.18	14.41	88/0209
+Přibyslav	49.58	15.74	80/0631
+Buštěhrad	50.16	14.19	88/0203
+Bystřice	49.73	14.67	88/0201
+Lišov	49.02	14.61	79/0311
+Kamenický Šenov	50.77	14.47	83/0511
+Ratíškovice	48.92	17.17	78/0645
+Zlaté Hory	50.26	17.40	84/0711
+Jiříkov	51.00	14.57	89/0421
+Návsí	49.59	18.76	85/0802
+Blovice	49.58	13.54	87/0324
+Zbýšov	49.16	16.35	78/0643
+Brtnice	49.31	15.68	80/0632
+Větřní	48.77	14.29	79/0312
+Velké Bílovice	48.85	16.89	78/0644
+Paskov	49.73	18.29	85/0802
+Fryšták	49.29	17.68	90/0724
+Kosmonosy	50.44	14.93	88/0207
+Dobřichovice	49.93	14.27	88/020A
+Strání	48.90	17.71	90/0722
+Sázava	49.87	14.90	88/0201
+Albrechtice	49.79	18.52	85/0803
+Stráž pod Ralskem	50.70	14.80	83/0511
+Lom	50.59	13.66	89/0425
+Rájec-Jestřebí	49.41	16.64	78/0641
+Velká Bystřice	49.59	17.37	84/0712
+Mutěnice	48.90	17.03	78/0645
+Bílovice nad Svitavou	49.25	16.67	78/0643
+Nové Město pod Smrkem	50.92	15.23	83/0513
+Jablonné v Podještědí	50.77	14.76	83/0513
+Volary	48.91	13.89	79/0315
+Kamenice nad Lipou	49.30	15.08	80/0633
+Lázně Bělohrad	50.43	15.58	82/0522
+Mosty u Jablunkova	49.53	18.75	85/0802
+Krásná Lípa	50.91	14.51	89/0421
+Březnice	49.56	13.95	88/020B
+Židlochovice	49.04	16.62	78/0643
+Suchdol nad Lužnicí	48.89	14.88	79/0313
+Město Albrechtice	50.16	17.57	85/0801
+Nový Malín	49.94	17.03	84/0715
+Libochovice	50.41	14.04	89/0423
+Lanžhot	48.72	16.97	78/0644
+Brušperk	49.70	18.22	85/0802
+Velké Přílepy	50.16	14.31	88/020A
+Hodkovičky	50.02	14.41	52/8378772
+Řevnice	49.91	14.24	88/020A
+Libčice nad Vltavou	50.20	14.36	88/020A
+Valtice	48.74	16.75	78/0644
+Libušín	50.17	14.05	88/0203
+Štěpánov	49.68	17.22	84/0712
+Moravany	49.15	16.58	78/0643
+Svatobořice-Mistřín	48.98	17.09	78/0645
+Palkovice	49.63	18.32	85/0802
+Hrušovany u Brna	49.04	16.59	78/0643
+Nepomuk	49.49	13.58	87/0324
+Stod	49.64	13.16	87/0324
+Benešov nad Ploučnicí	50.74	14.31	89/0421
+Zruč-Senec	49.80	13.42	87/0325
+Desná	50.76	15.30	83/0512
+České Velenice	48.77	14.96	79/0313
+Štramberk	49.59	18.12	85/0804
+Toužim	50.06	12.99	81/0412
+Kralovice	49.98	13.49	87/0325
+Rohatec	48.88	17.18	78/0645
+Smržovka	50.74	15.25	83/0512
+Tlučná	49.72	13.24	87/0325
+Zliv	49.07	14.37	79/0311
+Velké Opatovice	49.61	16.68	78/0641
+Dolní Chabry	50.15	14.45	52/8378776
+Nivnice	48.97	17.65	90/0722
+Újezd u Brna	49.10	16.76	78/0643
+Vrahovice	49.49	17.15	84/0713
+Nová Bystřice	49.02	15.10	79/0313
+Ostrožská Nová Ves	49.00	17.44	90/0722
+Lázně Bohdaneč	50.08	15.68	86/0532
+Rapotín	50.01	17.03	84/0715
+Hrušovany nad Jevišovkou	48.83	16.40	78/0647
+Štěpánov	50.16	16.92	84/0715
+Líbeznice	50.19	14.49	88/0209
+Sadská	50.14	14.99	88/0208
+Střelice	49.15	16.50	78/0643
+Jirny	50.12	14.70	88/0209
+Třemošnice	49.87	15.58	86/0531
+Dobrá	49.67	18.41	85/0802
+Libina	49.88	17.08	84/0715
+Vestec	49.98	14.50	88/020A
+Háj ve Slezsku	49.90	18.10	85/0805
+Chvaletice	50.03	15.42	86/0532
+Velký Týnec	49.55	17.33	84/0712
+Zeleneč	50.13	14.66	88/0209
+Kobeřice	49.99	18.05	85/0805
+Chrast	49.90	15.93	86/0531
+Luka nad Jihlavou	49.37	15.70	80/0632
+Opočno	50.27	16.11	82/0524
+Kozlovice	49.59	18.26	85/0802
+Budišov nad Budišovkou	49.80	17.63	85/0805
+Bludov	49.94	16.93	84/0715
+Štěpánkovice	49.96	18.04	85/0805
+Žirovnice	49.25	15.19	80/0633
+Planá nad Lužnicí	49.35	14.70	79/0317
+Smiřice	50.30	15.87	82/0521
+Chrlice	49.13	16.65	78/0642
+Uhlířské Janovice	49.88	15.06	88/0205
+Žacléř	50.66	15.91	82/0525
+Jablonné nad Orlicí	50.03	16.60	86/0534
+Zašová	49.47	18.04	90/0723
+Velvary	50.28	14.24	88/0203
+Loštice	49.74	16.93	84/0715
+Velké Pavlovice	48.90	16.82	78/0644
+Dolní Bojanovice	48.86	17.03	78/0645
+Lutín	49.56	17.14	84/0712
+Bašť	50.21	14.48	88/0209
+Ždírec nad Doubravou	49.70	15.81	80/0631
+Kaznějov	49.89	13.38	87/0325
+Loket	50.19	12.75	81/0413
+Volyně	49.17	13.89	79/0316
+Klášter	49.97	12.88	81/0411
+Spálené Poříčí	49.61	13.61	87/0324
+Staňkov	49.55	13.07	87/0321
+Miroslav	48.95	16.31	78/0647
+Teplá	49.98	12.86	81/0411
+Kamenice	49.90	14.58	88/0209
+Morkovice-Slížany	49.25	17.21	90/0721
+Srubec	48.95	14.54	79/0311
+Ivanovice na Hané	49.31	17.09	78/0646
+Stará Ves nad Ondřejnicí	49.73	18.19	85/0806
+Křemže	48.90	14.31	79/0312
+Sedlec-Prčice	49.57	14.53	88/020B
+Čeladná	49.55	18.34	85/0802
+Opatovice nad Labem	50.15	15.79	86/0532
+Dolany	49.65	17.32	84/0712
+Vlčnov	49.01	17.58	90/0722
+Dobrovice	50.37	14.96	88/0207
+Vrdy	49.92	15.47	88/0205
+Jedovnice	49.34	16.76	78/0641
+Kunštát	49.51	16.52	78/0641
+Podivín	48.83	16.85	78/0644
+Slušovice	49.25	17.80	90/0724
+Červená Voda	50.04	16.74	86/0534
+Čerčany	49.85	14.70	88/0201
+Vnorovy	48.93	17.35	78/0645
+Městec Králové	50.21	15.30	88/0208
+Zákupy	50.68	14.65	83/0511
+Suchdol nad Odrou	49.66	17.93	85/0804
+Strančice	49.95	14.68	88/0209
+Mokrá-Horákov	49.23	16.75	78/0643
+Lužice	48.84	17.07	78/0645
+Postřelmov	49.91	16.91	84/0715
+Šťáhlavy	49.68	13.50	87/0323
+Plasy	49.93	13.39	87/0325
+Dolní Němčí	48.97	17.59	90/0722
+Rychnov u Jablonce nad Nisou	50.68	15.15	83/0512
+Trmice	50.64	13.99	89/0427
+Velké Losiny	50.03	17.04	84/0715
+Kostelec na Hané	49.51	17.06	84/0713
+Terezín	50.51	14.15	89/0423
+Průhonice	50.00	14.55	88/020A
+Břidličná	49.91	17.37	85/0801
+Veverská Bítýška	49.28	16.44	78/0643
+Rtyně v Podkrkonoší	50.51	16.07	82/0525
+Hanušovice	50.08	16.94	84/0715
+Jevíčko	49.63	16.71	86/0533
+Březová	50.15	12.65	81/0413
+Golčův Jeníkov	49.82	15.48	80/0631
+Vřesina	49.82	18.13	85/0806
+Litvínovice	48.96	14.45	79/0311
+Meziměstí	50.62	16.24	82/0523
+Raspenava	50.90	15.11	83/0513
+Velká nad Veličkou	48.88	17.52	78/0645
+Moravský Beroun	49.79	17.44	84/0712
+Vejprty	50.49	13.03	89/0422
+Velké Hamry	50.71	15.32	83/0512
+Rotava	50.30	12.57	81/0413
+Koryčany	49.11	17.16	90/0721
+Hejnice	50.88	15.18	83/0513
+Sulice	49.93	14.56	88/0209
+Nový Hrozenkov	49.34	18.20	90/0723
+Proboštov	50.67	13.84	89/0426
+Trojanovice	49.52	18.24	85/0804
+Slavonice	49.00	15.35	79/0313
+Hrádek	49.71	13.65	87/0326
+Mladá Vožice	49.53	14.81	79/0317
+Vrané nad Vltavou	49.94	14.38	88/020A
+Kelč	49.48	17.82	90/0723
+Košťany	50.66	13.76	89/0426
+Český Dub	50.66	15.00	83/0513
+Kamenný Újezd	48.90	14.45	79/0311
+Moravská Nová Ves	48.80	17.01	78/0644
+Chotěšov	49.65	13.20	87/0324
+Horka nad Moravou	49.64	17.21	84/0712
+Úštěk	50.58	14.34	89/0423
+Hodkovice nad Mohelkou	50.67	15.09	83/0513
+Dobrá Voda u Českých Budějovic	48.97	14.53	79/0311
+Tišice	50.27	14.55	88/0206
+Vyšší Brod	48.62	14.31	79/0312
+Vejprnice	49.73	13.28	87/0325
+Konice	49.59	16.89	84/0713
+Mokrá Hora	49.26	16.59	78/0642
+Tovačov	49.43	17.29	84/0714
+Nové Hrady	48.79	14.78	79/0311
+Luže	49.89	16.03	86/0531
+Horní Bludovice	49.75	18.44	85/0803
+Hovorčovice	50.18	14.52	88/0209
+Hať	49.95	18.24	85/0805
+Dolní Dobrouč	49.99	16.50	86/0534
+Ždánice	49.07	17.03	78/0645
+Bohušovice nad Ohří	50.49	14.15	89/0423
+Javorník	50.39	17.00	84/0711
+Ledenice	48.93	14.62	79/0311
+Bohuňovice	49.66	17.29	84/0712
+Nové Sedlo	50.21	12.74	81/0413
+Jince	49.79	13.98	88/020B
+Zbiroh	49.86	13.77	87/0326
+Štítná nad Vláří-Popov	49.07	17.98	90/0724
+Město Touškov	49.78	13.25	87/0325
+Přezletice	50.16	14.58	88/0209
+Všetaty	50.28	14.59	88/0206
+Zastávka	49.19	16.36	78/0643
+Netolice	49.05	14.20	79/0315
+Ruda nad Moravou	49.98	16.88	84/0715
+Buchlovice	49.09	17.34	90/0722
+Rokytnice nad Jizerou	50.73	15.43	83/0514
+Klobouky u Brna	49.00	16.86	78/0644
+Kunčice pod Ondřejníkem	49.55	18.26	85/0802
+Chýnov	49.41	14.81	79/0317
+Černilov	50.26	15.92	82/0521
+Tlumačov	49.25	17.50	90/0724
+Studená	49.19	15.29	79/0313
+Mikulovice	50.30	17.32	84/0711
+Vranovice	48.97	16.61	78/0643
+Batelov	49.31	15.39	80/0632
+Janovice nad Úhlavou	49.35	13.22	87/0322
+Počátky	49.26	15.24	80/0633
+Nová Včelnice	49.24	15.07	79/0313
+Strašice	49.74	13.76	87/0326
+Fryčovice	49.67	18.22	85/0802
+Kryry	50.17	13.43	89/0424
+Stráž nad Nisou	50.79	15.03	83/0513
+Libiš	50.27	14.50	88/0206
+Nučice	50.02	14.23	88/020A
+Pozořice	49.21	16.79	78/0643
+Bosonohy	49.18	16.53	78/0642
+Horní Bečva	49.43	18.29	90/0723
+Komárov	49.81	13.86	88/0202
+Mořkov	49.54	18.06	85/0804
+Starý Jičín	49.58	17.96	85/0804
+Dolní Kounice	49.07	16.46	78/0643
+Drnovice	49.28	16.95	78/0646
+Rudolfov	48.99	14.54	79/0311
+Chlumčany	49.63	13.31	87/0324
+Krmelín	49.73	18.24	85/0802
+Mikulášovice	50.97	14.36	89/0421
+Velká Chuchle	50.01	14.39	52/8378785
+Ořechov	49.11	16.52	78/0643
+Halenkov	49.32	18.15	90/0723
+Čejkovice	48.91	16.94	78/0645
+Neveklov	49.75	14.53	88/0201
+Jinočany	50.03	14.27	88/020A
+Velké Karlovice	49.36	18.28	90/0723
+Karolinka	49.35	18.24	90/0723
+Kněžmost	50.49	15.04	88/0207
+Chabařovice	50.67	13.94	89/0427
+Hovězí	49.30	18.06	90/0723
+Ostravice	49.54	18.39	85/0802
+Luštěnice	50.32	14.94	88/0207
+Břasy	49.84	13.58	87/0326
+Líně	49.69	13.26	87/0325
+Veltrusy	50.27	14.33	88/0206
+Povrly	50.67	14.16	89/0427
+Bělkovice-Lašťany	49.67	17.32	84/0712
+Pyšely	49.88	14.68	88/0201
+Brandýsek	50.19	14.16	88/0203
+Hošťálková	49.35	17.87	90/0723
+Mladé Buky	50.61	15.83	82/0525
+Kvasice	49.24	17.47	90/0721
+Dolní Bousov	50.44	15.13	88/0207
+Velké Poříčí	50.46	16.19	82/0523
+Sobotka	50.47	15.18	82/0522
+Plumlov	49.47	17.02	84/0713
+Škvorec	50.05	14.73	88/0209
+Rakvice	48.86	16.81	78/0644
+Lány	50.12	13.95	88/0203
+Česká Ves	50.26	17.23	84/0711
+Mnichovice	49.94	14.71	88/0209
+Dolní Černilov	50.26	15.96	82/0521
+Náměšť na Hané	49.60	17.07	84/0712
+Jáchymov	50.36	12.93	81/0412
+Včelná	48.92	14.45	79/0311
+Valašská Bystřice	49.42	18.11	90/0723
+Boršice	49.06	17.35	90/0722
+Mirošov	49.69	13.66	87/0326
+Zlonice	50.29	14.09	88/0203
+Kopidlno	50.33	15.27	82/0522
+Dobšice	48.85	16.08	78/0647
+Velim	50.06	15.11	88/0204
+Kardašova Řečice	49.18	14.85	79/0313
+Ralsko	50.61	14.79	83/0511
+Markvartovice	49.91	18.24	85/0805
+Velká Polom	49.86	18.09	85/0806
+Horní Benešov	49.97	17.60	85/0801
+Staříč	49.69	18.27	85/0802
+Nelahozeves	50.26	14.30	88/0206
+Týnec nad Labem	50.04	15.36	88/0204
+Moravský Písek	48.99	17.33	78/0645
+Holubice	50.20	14.29	88/020A
+Žlutice	50.09	13.16	81/0412
+Chlum u Třeboně	48.96	14.93	79/0313
+Nechanice	50.24	15.63	82/0521
+Prušánky	48.83	16.98	78/0645
+Staré Nechanice	50.24	15.62	82/0521
+Bánov	48.99	17.72	90/0722
+Lednice	48.80	16.80	78/0644
+Velká Hleďsebe	49.96	12.67	81/0411	Velka Hlegsebe
+Hroznětín	50.31	12.87	81/0412
+Krhová	49.49	18.00	90/0723
+Huslenky	49.30	18.09	90/0723
+Hřebeč	50.14	14.16	88/0203
+Lešná	49.52	17.93	90/0723
+Dolní Počernice	50.09	14.57	52/8378782
+Vacenovice	48.95	17.17	78/0645
+Horoušany	50.11	14.74	88/0209
+Hovorany	48.95	16.99	78/0645
+Borohrádek	50.10	16.09	82/0524
+Šardice	48.96	17.03	78/0645
+Velký Osek	50.10	15.19	88/0204
+Luby	50.25	12.41	81/0411
+Proseč	49.81	16.12	86/0531
+Tuchlovice	50.14	13.99	88/0203
+Žebrák	49.88	13.90	88/0202
+Vinařice	50.18	14.09	88/0203
+Nižbor	50.00	14.00	88/0202
+Slavkov	49.92	17.84	85/0805
+Lhenice	48.99	14.15	79/0315
+Syrovice	49.08	16.55	78/0643
+Šitbořice	49.01	16.78	78/0644
+Václavovice	49.76	18.37	85/0806
+Černá Hora	49.41	16.58	78/0641
+Lhenice	50.58	13.87	89/0426
+Nupaky	49.99	14.60	88/0209
+Květnice	50.06	14.68	88/0209
+Píšť	49.98	18.19	85/0805
+Rokytnice v Orlických Horách	50.16	16.47	82/0524
+Dýšina	49.78	13.49	87/0323
+Peruc	50.34	13.96	89/0424
+Boršov nad Vltavou	48.92	14.43	79/0311
+Drásov	49.33	16.48	78/0643
+Solnice	50.20	16.24	82/0524
+Novosedlice	50.66	13.82	89/0426
+Říčany	49.21	16.39	78/0643
+Šenov u Nového Jičína	49.61	17.99	85/0804
+Staré Hradiště	50.07	15.78	86/0532
+Bečov	50.45	13.72	89/0425
+Veleň	50.17	14.55	88/0209
+Hranice	50.30	12.18	81/0411
+Satalice	50.12	14.57	52/8378789
+Tvrdonice	48.76	16.99	78/0644
+Vikýřovice	49.98	17.01	84/0715
+Raškovice	49.62	18.47	85/0802
+Zdounky	49.23	17.32	90/0721
+Milín	49.63	14.05	88/020B
+Janovice	49.62	18.41	85/0802
+Jistebnice	49.49	14.53	79/0317
+Obrnice	50.50	13.70	89/0425
+Nýdek	49.66	18.76	85/0802
+Hýskov	49.99	14.05	88/0202
+Blučina	49.05	16.64	78/0643
+Loděnice	49.99	14.16	88/0202
+Stará Paka	50.51	15.49	82/0522
+Lipová-lázně	50.23	17.14	84/0711
+Křelov-Břuchotín	49.61	17.19	84/0712
+Lelekovice	49.29	16.58	78/0643
+Veřovice	49.54	18.11	85/0804
+Okříšky	49.25	15.77	80/0634
+Jablůnka	49.38	17.95	90/0723
+Vysoký Újezd	49.99	14.21	88/0202
+Rudník	50.60	15.73	82/0525
+Troubky	49.43	17.35	84/0714
+Hrob	50.66	13.73	89/0426
+Lužná	50.12	13.77	88/020C
+Kobylí	48.93	16.89	78/0644
+Smečno	50.19	14.04	88/0203
+Velký Šenov	50.99	14.37	89/0421
+Čebín	49.31	16.48	78/0643
+Dlouhá Loučka	49.82	17.19	84/0712
+Hutisko-Solanec	49.43	18.22	90/0723
+Mikulčice	48.82	17.05	78/0645
+Brodek u Přerova	49.48	17.34	84/0714
+Lysice	49.45	16.54	78/0641
+Jablonec nad Jizerou	50.70	15.43	83/0514
+Svitávka	49.50	16.60	78/0641
+Budyně nad Ohří	50.40	14.13	89/0423
+Zvole	49.93	14.42	88/020A
+Dolní Újezd	49.83	16.25	86/0533
+Horní Jiřetín	50.57	13.55	89/0425
+Velké Březno	50.66	14.14	89/0427
+Loučovice	48.62	14.26	79/0312
+Svoboda nad Úpou	50.63	15.82	82/0525
+Loučná nad Desnou	50.07	17.09	84/0715
+Horní Planá	48.77	14.03	79/0312
+Dolní Poustevna	50.98	14.29	89/0421
+Milotice	48.96	17.14	78/0645
+Polešovice	49.03	17.34	90/0722
+Plaňany	50.05	15.03	88/0204
+Holubice	49.18	16.81	78/0646
+Pustiměř	49.32	17.03	78/0646
+Velké Popovice	49.92	14.64	88/0209
+Chrást	49.79	13.49	87/0323
+Cerhenice	50.07	15.07	88/0204
+Hukvaldy	49.62	18.22	85/0802
+Dolní Bečva	49.45	18.19	90/0723
+Hrádek	49.62	18.74	85/0802
+Řepiště	49.73	18.32	85/0802
+Kostomlaty nad Labem	50.19	14.96	88/0208
+Vyšehrad	50.07	14.42	52/8378770
+Měřín	49.39	15.88	80/0635
+Žandov	50.71	14.40	83/0511
+Hněvotín	49.57	17.18	84/0712
+Němčice nad Hanou	49.34	17.21	84/0713
+Blatnice pod Svatým Antonínkem	48.95	17.46	78/0645
+Dolní Roveň	50.03	15.97	86/0532
+Hrochův Týnec	49.96	15.91	86/0531
+Jeseník nad Odrou	49.61	17.91	85/0804
+Vroutek	50.18	13.38	89/0424
+Štíty	49.96	16.77	84/0715
+Plesná	50.22	12.35	81/0411
+Zbůch	49.68	13.23	87/0325
+Mšené-lázně	50.36	14.13	89/0423
+Velké Němčice	48.99	16.67	78/0644
+Písek	49.56	18.80	85/0802
+Dobronín	49.48	15.65	80/0632
+Dalovice	50.25	12.90	81/0412
+Skalná	50.17	12.36	81/0411
+Bochov	50.15	13.05	81/0412
+Horní Cerekev	49.32	15.33	80/0633
+Kostice	48.75	16.98	78/0644
+Nový Šaldorf-Sedlešovice	48.83	16.06	78/0647
+Kájov	48.81	14.26	79/0312
+Ivanovice	49.26	16.57	78/0642
+Olšany u Prostějova	49.54	17.16	84/0713
+Černovice	49.37	14.96	80/0633
+Želechovice nad Dřevnicí	49.22	17.74	90/0724
+Radnice	49.86	13.61	87/0326
+Troubelice	49.82	17.08	84/0712
+Velké Hoštice	49.94	17.97	85/0805
+Sloupnice	49.92	16.32	86/0533
+Bystřany	50.63	13.86	89/0426
+Chyňava	50.03	14.07	88/0202
+Křižanov	49.39	16.11	80/0635
+Mníšek	50.83	15.06	83/0513
+Jenštejn	50.15	14.61	88/0209
+Prostřední Bečva	49.44	18.25	90/0723
+Troubsko	49.17	16.51	78/0643
+Lidečko	49.20	18.05	90/0723
+Bělá nad Radbuzou	49.59	12.72	87/0321
+Horní Jelení	50.05	16.08	86/0532
+Drahanovice	49.58	17.08	84/0712
+Bukovany	50.17	12.57	81/0413
+Kozmice	49.91	18.16	85/0805
+Teplice nad Metují	50.59	16.17	82/0523
+Bohuslavice	49.94	18.13	85/0805
+Horní Branná	50.61	15.57	83/0514
+Dašice	50.03	15.91	86/0532
+Kunín	49.63	17.99	85/0804
+Heřmanova Huť	49.71	13.10	87/0325
+Chodová Planá	49.89	12.73	87/0327
+Doudleby nad Orlicí	50.11	16.26	82/0524
+Metylovice	49.61	18.34	85/0802
+Lánov	50.62	15.66	82/0525
+Hrotovice	49.11	16.06	80/0634
+Chotoviny	49.48	14.68	79/0317
+Nový Knín	49.79	14.29	88/020B
+Kouřim	50.00	14.98	88/0204
+Libouchec	50.76	14.04	89/0427
+Libhošť	49.62	18.07	85/0804
+Poličná	49.47	17.94	90/0723
+Pěnčín	50.69	15.24	83/0512
+Lukov	49.29	17.73	90/0724
+Davle	49.89	14.40	88/020A
+Šumice	49.03	17.72	90/0722
+Zásmuky	49.95	15.03	88/0204
+Sokolnice	49.11	16.72	78/0643
+Kamenice	49.37	15.78	80/0632
+Senice na Hané	49.62	17.09	84/0712
+Babice	49.12	17.48	90/0722
+Dubá	50.54	14.54	83/0511
+Ropice	49.71	18.61	85/0802
+Ostopovice	49.16	16.55	78/0643
+Hustopeče Nad Bečvou	49.53	17.87	84/0714
+Stonava	49.82	18.53	85/0803
+Pchery	50.19	14.12	88/0203
+Horní Sloupnice	49.92	16.34	86/0533
+Křenovice	49.14	16.83	78/0646
+Studenec	50.55	15.55	83/0514
+Dolní Sloupnice	49.93	16.29	86/0533
+Hostavice	50.09	14.56	52/8378782
+Vrbátky	49.51	17.20	84/0713
+Petřvald	49.71	18.16	85/0804
+Sedliště	49.72	18.37	85/0802
+Třebenice	50.48	13.99	89/0423
+Ratiboř	49.37	17.91	90/0723
+Tuchoměřice	50.14	14.28	88/020A
+Dolní Dunajovice	48.85	16.59	78/0644
+Medlov	49.79	17.06	84/0712
+Jalubí	49.12	17.43	90/0722
+Kralice na Hané	49.46	17.18	84/0713
+Moravany	50.00	15.94	86/0532
+Malšice	49.36	14.58	79/0317
+Bělá pod Pradědem	50.16	17.20	84/0711
+Halenkovice	49.17	17.47	90/0724
+Lety	49.92	14.26	88/020A
+Hodslavice	49.54	18.02	85/0804
+Nasavrky	49.84	15.80	86/0531
+Spytihněv	49.14	17.50	90/0724
+Seč	49.85	15.66	86/0531
+Všenory	49.93	14.30	88/020A
+Drnholec	48.86	16.49	78/0644
+Držovice	49.49	17.13	84/0713
+Horní Moštěnice	49.41	17.46	84/0714
+Vřesina	49.95	18.19	85/0805
+Vlachovo Březí	49.08	13.96	79/0315
+Košťálov	50.57	15.40	83/0514
+Telnice	49.10	16.72	78/0643
+Ronov nad Doubravou	49.89	15.53	86/0531
+Staré Město	50.16	16.95	84/0715
+Žabčice	49.01	16.60	78/0643
+Lomnice nad Lužnicí	49.08	14.72	79/0313
+Mirovice	49.52	14.04	79/0314
+Měnín	49.08	16.69	78/0643
+Libeř	49.92	14.48	88/020A
+Hrušky	48.79	16.97	78/0644
+Smržice	49.51	17.11	84/0713
+Červený Újezd	50.07	14.17	88/020A
+Hodonice	48.84	16.16	78/0647
+Libáň	50.38	15.22	82/0522
+Rožďalovice	50.30	15.17	88/0208	Rozgalovice
+Lázně Kynžvart	50.01	12.62	81/0411
+Mostkovice	49.47	17.05	84/0713
+Hostouň	50.11	14.20	88/0203
+Mochov	50.14	14.79	88/0209
+Mýto	49.79	13.73	87/0326
+Šumvald	49.83	17.13	84/0712
+Předměřice nad Labem	50.26	15.82	82/0521
+Lučany nad Nisou	50.74	15.22	83/0512
+Jesenice	50.10	13.47	88/020C
+Bílovice	49.10	17.55	90/0722
+Nedakonice	49.03	17.38	90/0722
+Bělotín	49.59	17.81	84/0714
+Krucemburk	49.69	15.85	80/0631
+Plánice	49.39	13.47	87/0322
+Koloděje	50.06	14.64	52/8378792
+Stěžery	50.22	15.75	82/0521
+Šilheřovice	49.93	18.27	85/0805
+Skalice u České Lípy	50.75	14.53	83/0511
+Oloví	50.25	12.56	81/0413
+Červené Pečky	49.98	15.21	88/0204
+Kamenné Žehrovice	50.13	14.02	88/0203
+Zdíkov	49.08	13.70	79/0315
+Čkyně	49.12	13.83	79/0315
+Vidče	49.44	18.09	90/0723
+Častolovice	50.13	16.18	82/0524
+Velké Heraltice	49.97	17.73	85/0805
+Chvalčov	49.39	17.71	90/0721
+Olešnice	49.56	16.42	78/0641
+Zlechov	49.07	17.38	90/0722
+České Meziříčí	50.29	16.04	82/0524
+Kamenný Přívoz	49.86	14.50	88/020A
+Bartošovice	49.67	18.05	85/0804
+Malé Svatoňovice	50.53	16.05	82/0525
+Hamry nad Sázavou	49.57	15.90	80/0635
+Statenice	50.14	14.32	88/020A
+Tichá	49.57	18.22	85/0804
+Hradec nad Svitavou	49.71	16.48	86/0533
+Čechovice	49.47	17.08	84/0713
+Švihov	49.48	13.28	87/0322
+Železná Ruda	49.14	13.24	87/0322
+Rajhradice	49.09	16.63	78/0643
+Slatinice	49.56	17.10	84/0712
+Svatava	50.19	12.63	81/0413
+Ochoz u Brna	49.25	16.74	78/0643
+Šakvice	48.90	16.71	78/0644
+Husinec	50.17	14.38	88/0209
+Želetava	49.14	15.67	80/0634
+Poříčany	50.11	14.92	88/0204
+Ohrobec	49.94	14.43	88/020A
+Zaječí	48.87	16.77	78/0644
+Bystré	49.63	16.35	86/0533
+Starý Kolín	50.01	15.29	88/0204
+Horní Stropnice	48.76	14.74	79/0311
+Hrdějovice	49.02	14.48	79/0311
+Březolupy	49.12	17.58	90/0722
+Tršice	49.54	17.42	84/0712
+Přimda	49.67	12.67	87/0327
+Nová Ves	50.22	14.54	88/0209
+Liptál	49.29	17.92	90/0723
+Dolní Beřkovice	50.39	14.45	88/0206
+Zádveřice-Raková	49.22	17.80	90/0724
+Topolná	49.12	17.54	90/0722
+Bohutín	49.66	13.94	88/020B
+Lubenec	50.13	13.31	89/0424
+Poběžovice	49.51	12.80	87/0321
+Štoky	49.50	15.59	80/0631
+Březí	48.82	16.57	78/0644
+Stařeč	49.20	15.83	80/0634
+Svratka	49.71	16.03	80/0635
+Všestary	50.26	15.76	82/0521
+Grygov	49.54	17.31	84/0712
+Rokytnice	49.47	17.39	84/0714
+Vlachovice	49.12	17.94	90/0724
+Janov nad Nisou	50.77	15.17	83/0512
+Rybitví	50.06	15.70	86/0532
+Otice	49.92	17.87	85/0805
+Smidary	50.29	15.48	82/0521
+Lužec nad Vltavou	50.32	14.40	88/0206
+Březová nad Svitavou	49.64	16.52	86/0533
+Staré Město	49.67	18.36	85/0802
+Lipůvka	49.34	16.55	78/0641
+Třebotov	49.97	14.29	88/020A
+Bouzov	49.70	16.89	84/0712
+Hazlov	50.16	12.27	81/0411
+Jindřichov	50.25	17.52	85/0801
+Lázně Toušeň	50.17	14.72	88/0209
+Vítězná	50.49	15.80	82/0525
+Moravský Žižkov	48.83	16.93	78/0644
+Náklo	49.65	17.13	84/0712
+Hnojník	49.68	18.54	85/0802
+Hostomice	49.83	14.05	88/0202
+Nezamyslice	49.33	17.17	84/0713
+Ostrožská Lhota	48.98	17.47	90/0722
+Hostěradice	48.95	16.26	78/0647
+Řevničov	50.18	13.81	88/020C
+Dambořice	49.04	16.92	78/0645
+Dub nad Moravou	49.48	17.28	84/0712
+Kunžak	49.12	15.19	79/0313
+Brodek u Prostějova	49.37	17.09	84/0713
+Valdice	50.46	15.38	82/0522
+Dolní Bukovsko	49.17	14.58	79/0311
+Hošťka	50.49	14.34	89/0423
+Přáslavice	49.59	17.38	84/0712
+Lomnice	49.40	16.41	78/0643
+Předklášteří	49.35	16.40	78/0643
+Červenka	49.72	17.08	84/0712
+Kovářov	49.52	14.28	79/0314
+Brumovice	50.02	17.75	85/0805
+Nezvěstice	49.64	13.52	87/0323
+Vrbice	49.88	18.32	85/0803
+Francova Lhota	49.20	18.11	90/0723
+Babice nad Svitavou	49.28	16.70	78/0643
+Ráječko	49.39	16.64	78/0641
+Jistebník	49.75	18.13	85/0804
+Valdice	50.58	15.41	83/0514
+Březová-Oleško	49.91	14.41	88/020A
+Světice	49.97	14.67	88/0209
+Řehlovice	50.61	13.95	89/0427
+Holoubkov	49.78	13.69	87/0326
+Chřibská	50.86	14.48	89/0421
+Předboj	50.23	14.48	88/0209
+Byšice	50.31	14.61	88/0206
+Stěbořice	49.94	17.81	85/0805
+Prachovice	49.89	15.63	86/0531
+Poříčí nad Sázavou	49.84	14.67	88/0201
+Oldřišov	49.99	17.96	85/0805
+Božice	48.84	16.29	78/0647
+Brandýs nad Orlicí	50.00	16.29	86/0534
+Zaječov	49.77	13.84	88/0202
+Osek	49.78	13.59	87/0326
+Zbuzany	50.02	14.29	88/020A
+Zborovice	49.25	17.28	90/0721
+Dřevohostice	49.43	17.59	84/0714
+Velemín	50.54	13.98	89/0423
+Městečko Trnávka	49.71	16.73	86/0533
+Černčice	50.36	13.85	89/0424
+Holasice	49.08	16.61	78/0643
+Losiná	49.67	13.45	87/0323
+Zlonín	50.22	14.51	88/0209
+Kladruby	49.71	12.98	87/0327
+Podolí	49.19	16.72	78/0643
+Mšeno	50.44	14.63	88/0206
+Velký Újezd	49.58	17.48	84/0712
+Chotěbuz	49.77	18.57	85/0803
+Otnice	49.09	16.81	78/0646
+Čechtice	49.62	15.05	88/0201
+Žitenice	50.56	14.16	89/0423
+Mratín	50.20	14.55	88/0209
+Bavorov	49.12	14.08	79/0316
+Liběšice	50.57	14.29	89/0423
+Štěnovice	49.67	13.40	87/0324
+Strmilov	49.16	15.20	79/0313
+Kunčina	49.79	16.63	86/0533
+Určice	49.43	17.07	84/0713
+Drnovice	49.47	16.54	78/0641
+Krouna	49.77	16.03	86/0531
+Lipov	48.90	17.46	78/0645
+Dřiteň	49.14	14.35	79/0311
+Zlatníky-Hodkovice	49.97	14.48	88/020A
+Bukovec	49.55	18.83	85/0802
+Kolinec	49.30	13.44	87/0322
+Letonice	49.18	16.96	78/0646
+Mohelno	49.11	16.19	80/0634
+Viničné Šumice	49.21	16.83	78/0643
+Zbraslavice	49.81	15.18	88/0205
+Štěchovice	49.85	14.41	88/020A
+Loučeň	50.29	15.02	88/0208
+Nosislav	49.01	16.65	78/0643
+Kožlany	49.99	13.54	87/0325
+Nová Ves I	50.05	15.14	88/0204
+Okrouhlice	49.63	15.49	80/0631
+Postupice	49.73	14.78	88/0201
+Vacov	49.14	13.73	79/0315
+Křešice	50.52	14.21	89/0423
+Rovensko pod Troskami	50.54	15.26	83/0514
+Staré Hodějovice	48.95	14.52	79/0311
+Kašperské Hory	49.14	13.56	87/0322
+Račice-Pístovice	49.28	16.88	78/0646
+Ostroměř	50.37	15.55	82/0522
+Rosice	49.92	15.95	86/0531
+Divišov	49.79	14.88	88/0201
+Hevlín	48.75	16.38	78/0647
+Holasovice	50.00	17.81	85/0805
+Opařany	49.40	14.48	79/0317
+Řečany nad Labem	50.04	15.48	86/0532
+Vysoké nad Jizerou	50.69	15.40	83/0514
+Darkovice	49.94	18.22	85/0805
+Petrovice	49.55	14.34	88/020B
+Harrachov	50.77	15.43	83/0514
+Brniště	50.73	14.70	83/0511
+Osek nad Bečvou	49.51	17.53	84/0714
+Řitka	49.89	14.30	88/020A
+Kosova Hora	49.65	14.47	88/020B
+Frymburk	48.66	14.17	79/0312
+Háj u Duchcova	50.63	13.71	89/0426
+Jeneč	50.09	14.21	88/020A
+Sviadnov	49.69	18.33	85/0802
+Dobřív	49.72	13.69	87/0326
+Křinec	50.26	15.14	88/0208
+Těšetice	49.59	17.13	84/0712
+Zadní Mostek	50.50	15.70	82/0525
+Hromnice	49.85	13.44	87/0325
+Kvasiny	50.21	16.26	82/0524
+Hrádek	49.26	13.50	87/0322
+Bílá Třemešná	50.44	15.74	82/0525
+Lomnice	50.21	12.63	81/0413
+Višňová	50.97	15.02	83/0513
+Sepekov	49.43	14.42	79/0314
+Pomezí	49.71	16.32	86/0533
+Újezd	49.76	17.18	84/0712
+Dobřejovice	49.98	14.58	88/0209
+Husinec	49.05	13.99	79/0315
+Katovice	49.27	13.83	79/0316
+Dolní Rychnov	50.16	12.65	81/0413
+Světlá Hora	50.05	17.40	85/0801
+Hlohovec	48.77	16.76	78/0644
+Lichnov	49.56	18.17	85/0804
+Nedašov	49.11	18.07	90/0724
+Nedvědice	49.46	16.33	78/0643
+Dobroměřice	50.37	13.79	89/0424
+Radomyšl	49.32	13.93	79/0316
+Čelechovice na Hané	49.52	17.09	84/0713
+Valašská Polanka	49.26	18.00	90/0723
+Sedlnice	49.66	18.09	85/0804
+Brozany nad Ohří	50.45	14.15	89/0423
+Dolní Čermná	49.98	16.56	86/0534
+Strážov	49.30	13.25	87/0322
+Milíkov	49.59	18.72	85/0802
+Velehrad	49.11	17.39	90/0722
+Čížkovice	50.48	14.03	89/0423
+Lochovice	49.85	13.98	88/0202
+Žiželice	50.13	15.39	88/0204
+Hradištko	49.87	14.41	88/020A
+Kasejovice	49.46	13.74	87/0324
+Kovářská	50.44	13.05	89/0422
+Pustá Polom	49.85	18.00	85/0805
+Samotíšky	49.63	17.33	84/0712
+Horní Lideč	49.18	18.06	90/0723
+Morávka	49.60	18.52	85/0802
+Velký Beranov	49.41	15.67	80/0632
+Miřetice	49.84	15.88	86/0531
+Církvice	49.95	15.34	88/0205
+Pecka	50.48	15.61	82/0522
+Příkazy	49.64	17.14	84/0712
+Dolní Lhota	49.84	18.09	85/0806
+Březová	49.79	17.87	85/0805
+Věrovany	49.46	17.29	84/0712
+Habry	49.76	15.48	80/0631
+Křepice	49.00	16.72	78/0644
+Sadov	50.27	12.90	81/0412
+Otaslavice	49.39	17.07	84/0713
+Petrov	48.88	17.28	78/0645
+Veltruby	50.07	15.18	88/0204
+Hostouň	49.56	12.77	87/0321
+Těšany	49.04	16.77	78/0643
+Dlouhá Třebová	49.94	16.42	86/0534
+Lenešice	50.38	13.77	89/0424
+Bořetice	48.91	16.85	78/0644
+Mukařov	49.99	14.74	88/0209
+Doubravice nad Svitavou	49.44	16.63	78/0641
+Ševětín	49.10	14.57	79/0311
+Středokluky	50.13	14.23	88/020A
+Bořitov	49.43	16.59	78/0641
+Zbraslav	49.22	16.29	78/0643
+Želešice	49.12	16.58	78/0643
+Chuchelná	49.99	18.12	85/0805
+Oskava	49.90	17.13	84/0715
+Štítina	49.91	18.01	85/0805
+Úhonice	50.04	14.19	88/020A
+Krumvíř	48.99	16.91	78/0644
+Dolní Studénky	49.94	16.97	84/0715
+Příšovice	50.58	15.08	83/0513
+Žihle	50.04	13.38	87/0325
+Tečovice	49.22	17.59	90/0724
+Klenčí pod Čerchovem	49.43	12.81	87/0321
+Herálec	49.69	15.99	80/0635
+Jaroslavice	48.76	16.23	78/0647
+Žleby	49.89	15.49	88/0205
+Paseka	49.80	17.22	84/0712
+Velká Dobrá	50.11	14.07	88/0203
+Rybí	49.60	18.08	85/0804
+Ladná	48.81	16.87	78/0644
+Bernartice	49.37	14.38	79/0314
+Radiměř	49.70	16.44	86/0533
+Trhový Štěpánov	49.71	15.01	88/0201
+Volduchy	49.78	13.62	87/0326
+Benešov nad Černou	48.73	14.63	79/0312
+Bohdíkov	50.01	16.90	84/0715
+Chrášťany	50.05	14.26	88/020A
+Černožice	50.32	15.87	82/0521
+Šanov	48.80	16.38	78/0647
+Čejč	48.95	16.97	78/0645
+Sudoměřice	48.87	17.26	78/0645
+Leština	49.87	16.93	84/0715
+Chvalšiny	48.85	14.21	79/0312
+Staré Křečany	50.95	14.50	89/0421
+Potštát	49.64	17.65	84/0714
+Hostomice	50.59	13.81	89/0426
+Petrov nad Desnou	50.01	17.04	84/0715
+Nové Veselí	49.52	15.91	80/0635
+Blížkovice	49.00	15.83	78/0647
+Dolní Dvořiště	48.66	14.45	79/0312
+Doloplazy	49.57	17.41	84/0712
+Dolní Cerekev	49.34	15.46	80/0632
+Kněžice	49.27	15.67	80/0632
+Strunkovice nad Blanicí	49.08	14.06	79/0315
+Lukavice	50.06	16.48	86/0534
+Kačice	50.16	13.99	88/0203
+Provodov-Šonov	50.39	16.11	82/0523
+Vladislav	49.21	15.99	80/0634
+Stachy	49.10	13.67	79/0315
+Brněnec	49.63	16.52	86/0533
+Tasovice	48.84	16.16	78/0647
+Březno	50.40	13.42	89/0422
+Hudlice	49.96	13.97	88/0202
+Meclov	49.51	12.88	87/0321
+Sedlice	48.77	14.39	79/0312
+Libice nad Cidlinou	50.13	15.18	88/0208
+Sedlice	49.38	13.94	79/0316
+Přemyslovice	49.56	16.96	84/0713
+Brantice	50.06	17.63	85/0801
+Herink	49.97	14.57	88/0209
+Velká Losenice	49.58	15.84	80/0635
+Město Libavá	49.72	17.52	84/0712
+Dvorce	49.83	17.55	85/0801
+Rouchovany	49.07	16.11	80/0634
+Pilníkov	50.53	15.82	82/0525
+Velešovice	49.18	16.85	78/0646
+Chroustovice	49.96	15.99	86/0531
+Jimramov	49.64	16.23	80/0635
+Radim	50.07	15.01	88/0204
+Dolní Žandov	50.02	12.55	81/0411
+Újezd	49.17	17.91	90/0724
+Šatov	48.79	16.01	78/0647
+Dolní Podluží	50.88	14.60	89/0421
+Osečná	50.69	14.92	83/0513
+Lipovec	49.38	16.81	78/0641
+Nová Cerekev	49.42	15.12	80/0633
+Radonice	50.30	13.28	89/0422
+Vidnava	50.37	17.19	84/0711
+Vojkovice	49.05	16.61	78/0643
+Pozlovice	49.13	17.77	90/0724
+Chlebičov	49.96	17.97	85/0805
+Úsov	49.80	17.01	84/0715
+Sudkov	49.92	16.95	84/0715
+Hrabyně	49.88	18.05	85/0805
+Moravičany	49.76	16.96	84/0715
+Lučina	49.72	18.45	85/0802
+Mistřice	49.09	17.54	90/0722
+Prusinovice	49.38	17.59	90/0721
+Vápenná	50.28	17.10	84/0711
+Žďár	50.54	15.08	88/0207	Zgar
+Velké Albrechtice	49.75	18.04	85/0804
+Polepy	50.51	14.26	89/0423
+Jaroměřice	49.63	16.75	86/0533
+Mostek	50.49	15.70	82/0525
+Obecnice	49.72	13.95	88/020B
+Braňany	50.54	13.70	89/0425
+Zátor	50.03	17.59	85/0801
+Budišov	49.27	16.00	80/0634
+Jevišovice	48.99	15.99	78/0647
+Novosedly	48.84	16.49	78/0644
+Radonice	50.14	14.61	88/0209
+Tvarožná	49.19	16.77	78/0643
+Skrbeň	49.64	17.18	84/0712
+Stará Huť	49.78	14.20	88/020B
+Borek	49.02	14.50	79/0311
+Doksy	50.12	14.05	88/0203
+Závišice	49.61	18.10	85/0804
+Sobotín	50.01	17.09	84/0715
+Bedihošť	49.45	17.17	84/0713
+Hroznová Lhota	48.91	17.42	78/0645
+Mrákov	49.40	12.95	87/0321
+Nalžovské Hory	49.33	13.54	87/0322
+Želiv	49.53	15.22	80/0633
+Bechlín	50.42	14.34	89/0423
+Bystřec	50.01	16.62	86/0534
+Žlutava	49.20	17.49	90/0724
+Bílá Lhota	49.71	16.98	84/0712
+Stehelčeves	50.17	14.19	88/0203
+Zabrušany	50.60	13.79	89/0426
+Březina	49.28	16.75	78/0643
+Mokré Lazce	49.90	18.03	85/0805
+Dolní Životice	49.90	17.78	85/0805
+Manětín	49.99	13.23	87/0325
+Záryby	50.22	14.63	88/0209
+Benecko	50.67	15.55	83/0514
+Dubné	48.98	14.36	79/0311
+Horní Počaply	50.42	14.39	88/0206
+Kout na Šumavě	49.40	13.00	87/0321
+Moutnice	49.05	16.74	78/0643
+Traplice	49.13	17.44	90/0722
+Dolní Újezd	49.55	17.54	84/0714
+Višňové	48.98	16.15	78/0647
+Březnice	49.19	17.66	90/0724
+Osoblaha	50.28	17.72	85/0801
+Hodějice	49.14	16.91	78/0646
+Malonty	48.69	14.58	79/0312
+Vintířov	50.23	12.72	81/0413
+Nesovice	49.15	17.08	78/0646
+Čechy pod Kosířem	49.55	17.04	84/0713
+Žulová	50.31	17.10	84/0711
+Doubrava	49.86	18.48	85/0803
+Velké Svatoňovice	50.53	16.03	82/0525
+Kyšice	49.75	13.49	87/0323
+Kanice	49.26	16.71	78/0643
+Měčín	49.48	13.40	87/0322
+Uherčice	48.97	16.65	78/0644
+Komorní Lhotka	49.66	18.53	85/0802
+Trnava	49.30	17.84	90/0724
+Merklín	50.33	12.86	81/0412
+Tupesy	49.08	17.37	90/0722
+Býšť	50.13	15.91	86/0532
+Mirotice	49.43	14.04	79/0314
+Jehnice	49.27	16.60	78/0642
+Dolní Loućky	49.36	16.36	78/0643
+Dřísy	50.26	14.64	88/0209
+Radslavice	49.48	17.52	84/0714
+Březová	48.93	17.74	90/0722
+Machov	50.50	16.28	82/0523
+Olšany	49.97	16.86	84/0715
+Straškov-Vodochody	50.36	14.25	89/0423
+Suchdol	49.95	15.17	88/0205
+Poniklá	50.66	15.46	83/0514
+Opatov	49.83	16.50	86/0533
+Vrbovec	48.80	16.10	78/0647
+Postřekov	49.46	12.81	87/0321
+Třanovice	49.71	18.53	85/0802
+Kokory	49.49	17.38	84/0714
+Týnec	48.78	17.01	78/0644
+Čermná nad Orlicí	50.07	16.13	82/0524
+Sedlec	49.96	15.29	88/0205
+Ptení	49.51	16.96	84/0713
+Černošín	49.82	12.88	87/0327
+Protivanov	49.48	16.84	84/0713
+Sivice	49.20	16.78	78/0643
+Tuklaty	50.08	14.77	88/0204
+Železnice	50.47	15.38	82/0522
+Únanov	48.90	16.06	78/0647
+Halže	49.83	12.58	87/0327
+Rebešovice	49.11	16.64	78/0643
+Jindřichov	50.10	16.99	84/0715
+Krásná Hora nad Vltavou	49.60	14.28	88/020B
+Ostrov u Macochy	49.38	16.76	78/0641
+Radvanice	50.57	16.06	82/0525
+Domamyslice	49.47	17.07	84/0713
+Hlušovice	49.64	17.28	84/0712
+Kněžpole	49.10	17.52	90/0722
+Rozdrojovice	49.25	16.51	78/0643
+Sibřina	50.06	14.67	88/0209
+Špindlerův Mlýn	50.73	15.61	82/0525
+Lichnov	50.01	17.63	85/0801
+Majetín	49.50	17.33	84/0712
+Ondřejov	49.90	14.78	88/0209
+Olomučany	49.33	16.67	78/0641
+Chrustenice	50.01	14.15	88/0202
+Měšice	50.20	14.52	88/0209
+Verneřice	50.66	14.30	89/0421
+Bravantice	49.76	18.08	85/0804
+Dubicko	49.83	16.96	84/0715
+Pržno	49.61	18.36	85/0802
+Herálec	49.53	15.46	80/0631
+Suchá Loz	48.97	17.71	90/0722
+Plavy	50.70	15.32	83/0512
+Blažovice	49.17	16.79	78/0643
+Vrbice	48.92	16.90	78/0644
+Hvozdná	49.25	17.75	90/0724
+Tymákov	49.72	13.51	87/0323
+Bohdalov	49.48	15.88	80/0635
+Písečná	49.57	18.79	85/0802
+Bošovice	49.05	16.84	78/0646
+Tři Sekery	49.94	12.62	81/0411
+Jarošov nad Nežárkou	49.19	15.07	79/0313
+Malá Skála	50.65	15.20	83/0512
+Přerov nad Labem	50.16	14.83	88/0208
+Chyšky	49.52	14.43	79/0314
+Kníničky	49.24	16.53	78/0642
+Šaratice	49.12	16.80	78/0646
+Albrechtice nad Orlicí	50.14	16.06	82/0524
+Branka u Opavy	49.89	17.88	85/0805
+Písečná	50.27	17.25	84/0711
+Křenice	50.03	14.67	88/0209
+Pstruží	49.56	18.35	85/0802
+Všemina	49.28	17.88	90/0724
+Netvořice	49.82	14.52	88/0201
+Osík	49.84	16.28	86/0533
+Skuhrov nad Bělou	50.23	16.29	82/0524
+Stráž	49.67	12.78	87/0327
+Ohrazenice	50.60	15.13	83/0514
+Jakartovice	49.92	17.68	85/0805
+Vlkoš	48.99	17.16	78/0645
+Kojetice	50.24	14.51	88/0206
+Olbramovice	48.98	16.40	78/0647
+Roztoky	50.03	13.87	88/020C
+Dobratice	49.66	18.49	85/0802
+Čimelice	49.47	14.07	79/0314
+Kněždub	48.89	17.40	78/0645
+Načeradec	49.61	14.91	88/0201
+Žeravice	49.02	17.24	78/0645
+Janov	49.84	16.39	86/0533
+Brloh	48.93	14.22	79/0312
+Údlice	50.44	13.46	89/0422
+Záhorovice	49.02	17.78	90/0722
+Merklín	49.56	13.20	87/0324
+Rataje	49.27	17.34	90/0721
+Staré Město	49.79	16.67	86/0533
+Blížejov	49.50	12.99	87/0321
+Vilémov	49.82	15.54	80/0631
+Cítov	50.37	14.40	88/0206
+Bohuslavice	50.31	16.09	82/0523
+Měcholupy	50.27	13.54	89/0424
+Skřipov	49.82	17.91	85/0805
+Josefův Důl	50.78	15.23	83/0512
+Řež	50.18	14.36	88/0209
+Albrechtice nad Vltavou	49.25	14.30	79/0314
+Domanín	49.00	17.28	78/0645
+Lípa	49.55	15.54	80/0631
+Malhostovice	49.33	16.50	78/0643
+Perštejn	50.38	13.11	89/0422
+Všeruby	49.84	13.23	87/0325
+Vilémov	49.54	15.38	80/0633
+Nová Ves	50.31	14.31	88/0206
+Pavlíkov	50.06	13.74	88/020C
+Jedlová	49.66	16.31	86/0533
+Kralice nad Oslavou	49.20	16.20	80/0634
+Suchohrdly	48.87	16.09	78/0647
+Horní Město	49.91	17.21	85/0801
+Popice	48.93	16.67	78/0644
+Vilémov	50.99	14.34	89/0421
+Brumovice	48.96	16.90	78/0644
+Horní Čermná	49.97	16.61	86/0534
+Český Rudolec	49.07	15.32	79/0313
+Klobuky	50.29	13.99	88/0203
+Česká	49.28	16.57	78/0643
+Chotěvice	50.52	15.77	82/0525
+Soláň	49.40	18.25	90/0723
+Lubná	49.77	16.22	86/0533
+Luleč	49.25	16.92	78/0646
+Staré Sedliště	49.74	12.69	87/0327
+Hradčovice	49.05	17.58	90/0722
+Bochoř	49.42	17.43	84/0714
+Popovice	49.05	17.53	90/0722
+Přibice	48.96	16.57	78/0643
+Skřivany	50.27	15.50	82/0521
+Pustějov	49.70	18.00	85/0804
+Rudoltice	49.90	16.57	86/0534
+Červená Řečice	49.51	15.18	80/0633
+Bělčice	49.50	13.88	79/0316
+Horní Beřkovice	50.36	14.35	89/0423
+Dublovice	49.67	14.36	88/020B
+Huštěnovice	49.11	17.46	90/0722
+Starovice	48.95	16.71	78/0644
+Studnice	50.42	16.09	82/0523
+Žichlínek	49.88	16.64	86/0534
+Hněvošice	50.00	18.01	85/0805
+Bořanovice	50.18	14.48	88/0209
+Chocerady	49.87	14.80	88/0201
+Nekoř	50.06	16.55	86/0534
+Nový Rychnov	49.38	15.37	80/0633
+Srch	50.08	15.76	86/0532
+Koloveč	49.49	13.11	87/0321
+Střítež	49.68	18.57	85/0802
+Bečváry	49.96	15.08	88/0204
+Obříství	50.30	14.48	88/0206
+Příchovice	49.56	13.34	87/0324
+Babičky	50.01	14.73	88/0209
+Tísek	49.79	18.01	85/0804
+Knínice	49.54	16.70	78/0641
+Nošovice	49.66	18.43	85/0802
+Třemešná	50.21	17.57	85/0801
+Rudice	49.34	16.73	78/0641
+Dolní Domaslavice	49.71	18.48	85/0802
+Josefov	50.09	14.42	52/8378769
+Bečov nad Teplou	50.08	12.84	81/0412
+Vitice	50.03	14.91	88/0204
+Strachotice	48.80	16.17	78/0647
+Zápy	50.16	14.68	88/0209
+Bohdalice-Pavlovice	49.22	17.04	78/0646
+Liběchov	50.41	14.45	88/0206
+Vraňany	50.32	14.36	88/0206
+Libštát	50.56	15.42	83/0514
+Světlá pod Ještědem	50.71	14.99	83/0513
+Kostelec u Holešova	49.37	17.51	90/0721
+Potštejn	50.08	16.31	82/0524
+Kněževes	50.15	13.64	88/020C
+Tmaň	49.91	14.03	88/0202
+Pernink	50.37	12.78	81/0412
+Tetčice	49.17	16.41	78/0643
+Žarošice	49.04	16.97	78/0645
+Deblín	49.32	16.35	78/0643
+Dražovice	49.19	16.94	78/0646
+Lukavec	49.57	14.99	80/0633
+Slapy	49.82	14.40	88/020A
+Soběšovice	49.73	18.46	85/0802
+Karlovice	50.11	17.45	85/0801
+Korytná	48.94	17.67	90/0722
+Ořech	50.02	14.30	88/020A
+Opatovice	49.08	16.64	78/0643
+Sloup	49.41	16.74	78/0641
+Kramolna	50.42	16.14	82/0523
+Liteň	49.90	14.15	88/0202
+Sebranice	49.77	16.25	86/0533
+Koberovy	50.62	15.23	83/0512
+Havlíčkova Borová	49.64	15.78	80/0631
+Bystřička	49.42	17.97	90/0723
+Ostřetín	50.04	16.03	86/0532
+Spořice	50.44	13.39	89/0422
+Blšany	50.22	13.47	89/0424
+Břest	49.35	17.44	90/0721
+Holubov	48.89	14.32	79/0312
+Všemyslice	49.22	14.36	79/0311
+Cítoliby	50.33	13.81	89/0424
+Heršpice	49.12	16.91	78/0646
+Kozolupy	49.76	13.25	87/0325
+Raduň	49.89	17.94	85/0805
+Tachlovice	50.01	14.24	88/020A
+Mochtín	49.36	13.36	87/0322
+Čeperka	50.13	15.77	86/0532
+Jiřice	49.55	15.32	80/0633
+Kounice	50.11	14.86	88/0208
+Výprachtice	49.99	16.66	86/0534
+Česká Bělá	49.64	15.69	80/0631
+Cerhovice	49.85	13.83	88/0202
+Radostín nad Oslavou	49.46	15.96	80/0635
+Kropáčova Vrutice	50.33	14.72	88/0207
+Čestice	49.17	13.80	79/0316
+Světec	50.58	13.81	89/0426
+Prakšice	49.07	17.63	90/0722
+Břehy	50.05	15.58	86/0532
+Dolní Branná	50.59	15.59	82/0525
+Kateřinice	49.38	17.89	90/0723
+Úvalno	50.05	17.74	85/0801
+Lukavice	49.82	16.92	84/0715
+Roztoky u Jilemnice	50.56	15.50	83/0514
+Švábenice	49.28	17.12	78/0646
+Brodce	50.33	14.87	88/0207
+Starý Poddvorov	48.87	16.99	78/0645
+Stříbrná Skalice	49.90	14.85	88/0209
+Horní Maršov	50.66	15.82	82/0525
+Jasenná	49.25	17.89	90/0724
+Kořenov	50.76	15.37	83/0512
+Semice	50.16	14.87	88/0208
+Černuc	50.30	14.20	88/0203
+Habrovany	49.23	16.88	78/0646
+Hladké Životice	49.68	17.96	85/0804
+Zaječice	49.91	15.88	86/0531
+Bezdružice	49.91	12.97	87/0327
+Břežany	48.87	16.34	78/0647
+Loukov	49.42	17.72	90/0721
+Sopotnice	50.06	16.35	86/0534
+Kunvald	50.13	16.50	86/0534
+Pitín	49.04	17.85	90/0722
+Kotvrdovice	49.36	16.78	78/0641
+Stonařov	49.28	15.59	80/0632
+Strážek	49.44	16.19	80/0635
+Nové Syrovice	49.02	15.77	80/0634
+Víchová nad Jizerou	50.63	15.49	83/0514
+Kolová	50.19	12.90	81/0412
+Břežany II	50.09	14.81	88/0204
+Hartmanice	49.17	13.45	87/0322
+Louka	48.92	17.49	78/0645
+Tvarožná Lhota	48.88	17.36	78/0645
+Dolní Kralovice	49.64	15.18	88/0201
+Praskačka	50.17	15.74	82/0521
+Velhartice	49.27	13.39	87/0322
+Kly	50.31	14.50	88/0206
+Borová	49.74	16.16	86/0533
+Spálov	49.70	17.72	85/0804
+Vysoká	50.41	14.54	88/0206
+Kuchařovice	48.88	16.08	78/0647
+Třebařov	49.83	16.70	86/0533
+Vavřinec	49.40	16.72	78/0641
+Dolní Lomná	49.55	18.69	85/0802
+Senomaty	50.10	13.65	88/020C
+Choltice	49.99	15.62	86/0532
+Nemojany	49.25	16.91	78/0646
+Zvoleněves	50.23	14.18	88/0203
+Konstantinovy Lázně	49.88	12.98	87/0327
+Mrákotín	49.19	15.38	80/0632
+Staré Město	50.00	17.43	85/0801
+Žinkovy	49.48	13.49	87/0324
+Senohraby	49.90	14.72	88/0209
+Čížová	49.36	14.09	79/0314
+Chuchelna	50.60	15.30	83/0514
+Nová Ves nad Nisou	50.73	15.21	83/0512
+Kostomlaty pod Milešovkou	50.56	13.87	89/0426
+Bobrová	49.47	16.12	80/0635
+Brankovice	49.16	17.13	78/0646
+Braškov	50.10	14.10	88/0203
+Hrabětice	48.80	16.39	78/0647
+Klášterec nad Orlicí	50.11	16.55	86/0534
+Strahovice	50.00	18.09	85/0805
+Jankov	49.65	14.73	88/0201
+Bernartice	50.64	15.97	82/0525
+Miletín	50.40	15.68	82/0522
+Luká	49.65	16.95	84/0712
+Svratouch	49.72	16.03	86/0531
+Pražmo	49.61	18.49	85/0802
+Střítež nad Bečvou	49.46	18.05	90/0723
+Zahořany	49.43	13.00	87/0321
+Hrádek	48.77	16.27	78/0647
+Lačnov	49.18	18.02	90/0723
+Němčice	49.89	16.34	86/0533
+Ostřešany	49.99	15.81	86/0532
+Čistá	50.03	13.57	88/020C
+Hajnice	50.48	15.91	82/0525
+Ostrov nad Oslavou	49.49	15.99	80/0635
+Archlebov	49.04	17.00	78/0645
+Bulovka	50.97	15.12	83/0513
+Mirošovice	49.91	14.71	88/0209
+Přišimasy	50.05	14.76	88/0204
+Moravské Bránice	49.08	16.44	78/0643
+Pačlavice	49.26	17.17	90/0721
+Třebětín	49.56	16.59	78/0641
+Homole	48.94	14.43	79/0311
+Krabčice	50.41	14.30	89/0423
+Vigantice	49.44	18.18	90/0723
+Podolí	49.04	17.53	90/0722
+Růžďka	49.39	18.00	90/0723	Ruzgka
+Kašava	49.30	17.79	90/0724
+Starý Hrozenkov	48.97	17.86	90/0722
+Řenče	49.58	13.41	87/0324
+Kostelany nad Moravou	49.05	17.41	90/0722
+Vrchotovy Janovice	49.67	14.58	88/0201
+Podlesí	49.69	13.98	88/020B
+Javornice	50.17	16.35	82/0524
+Sobůlky	49.02	17.08	78/0645
+Letkov	49.73	13.46	87/0323
+Malešov	49.91	15.22	88/0205
+Vráž	49.98	14.13	88/0202
+Citice	50.16	12.61	81/0413
+Miličín	49.57	14.66	88/0201
+Kudlovice	49.13	17.46	90/0722
+Nížkov	49.53	15.81	80/0635
+Přísnotice	49.00	16.61	78/0643
+Skotnice	49.66	18.13	85/0804
+Vendolí	49.74	16.41	86/0533
+Vranov nad Dyjí	48.89	15.81	78/0647
+Běrunice	50.19	15.33	88/0208
+Konopiště	49.78	14.66	88/0201
+Neplachovice	49.99	17.81	85/0805
+Polerady	50.20	14.59	88/0209
+Prštice	49.12	16.47	78/0643
+Střelské Hoštice	49.30	13.76	79/0316
+Dlouhá Ves	49.20	13.51	87/0322
+Újezdeček	50.65	13.79	89/0426
+Branky	49.46	17.89	90/0723
+Kosoř	49.99	14.33	88/020A
+Staňkovice	50.35	13.57	89/0424
+Měchenice	49.91	14.39	88/020A
+Všechovice	49.46	17.76	84/0714
+Bezděkov	49.38	13.23	87/0322
+Jiříkovice	49.17	16.76	78/0643
+Nebovidy	49.14	16.55	78/0643
+Slatina nad Zdobnicí	50.14	16.39	82/0524
+Jílovice	48.89	14.73	79/0311
+Kožušany-Tážaly	49.54	17.25	84/0712
+Horní Štěpánov	49.55	16.79	84/0713
+Čistá	49.83	16.33	86/0533
+Boleradice	48.97	16.81	78/0644
+Štarnov	49.69	17.27	84/0712
+Tři Dvory	50.03	15.26	88/0204
+Trhová Kamenice	49.79	15.82	86/0531
+Krajková	50.22	12.53	81/0413
+Osvětimany	49.06	17.25	90/0722
+Libčeves	50.45	13.84	89/0424
+Prace	49.14	16.77	78/0643
+Těmice	49.00	17.26	78/0645
+Nepolisy	50.19	15.46	82/0521
+Ženklava	49.56	18.11	85/0804
+Bohutín	49.95	16.88	84/0715
+Havlovice	50.49	16.03	82/0525
+Týn nad Bečvou	49.52	17.62	84/0714
+Všeruby	49.34	12.98	87/0321
+Družec	50.10	14.05	88/0203
+Stružnice	50.70	14.45	83/0511
+Vysoké Veselí	50.33	15.44	82/0522
+Černá v Pošumaví	48.74	14.11	79/0312
+Hrubčice	49.45	17.19	84/0713
+Přepeře	50.58	15.11	83/0514
+Dukovany	49.08	16.19	80/0634
+Libice nad Doubravou	49.74	15.70	80/0631
+Senožaty	49.57	15.20	80/0633
+Chotyně	50.84	14.87	83/0513
+Rokytnice nad Rokytnou	49.18	15.77	80/0634
+Střítež nad Ludinou	49.61	17.74	84/0714
+Tatenice	49.87	16.70	86/0534
+Služovice	49.99	17.99	85/0805
+Rybník	49.89	16.47	86/0534
+Čejetice	49.25	14.02	79/0316
+Frýdštejn	50.65	15.16	83/0512
+Jenišovice	50.63	15.14	83/0512
+Dolní Město	49.63	15.38	80/0631
+Vražné	49.63	17.87	85/0804
+Chornice	49.67	16.74	86/0533
+Dobré	50.27	16.26	82/0524
+Holohlavy	50.31	15.86	82/0521
+Hrobčice	50.52	13.79	89/0426
+Mikulovice	49.99	15.78	86/0532
+Pňovice	49.72	17.16	84/0712
+Dlouhoňovice	50.07	16.44	86/0534
+Radějov	48.86	17.34	78/0645
+Velký Borek	50.35	14.52	88/0206
+Útěchov	49.29	16.63	78/0642
+Jeníkov	50.63	13.75	89/0426
+Nová Ves	49.11	16.31	78/0643
+Bezno	50.37	14.80	88/0207
+Doubravník	49.42	16.35	78/0643
+Hrabišín	49.91	17.04	84/0715
+Oleška	49.97	14.92	88/0209
+Oldřichov v Hájích	50.85	15.08	83/0513
+Těškovice	49.81	18.02	85/0805
+Besednice	48.79	14.56	79/0312
+Chotětov	50.34	14.80	88/0207
+Strachotín	48.91	16.65	78/0644
+Dyjákovice	48.77	16.30	78/0647
+Přílepy	49.32	17.62	90/0721
+Vodochody	50.21	14.40	88/0209
+Štěkeň	49.27	14.01	79/0316
+Kostelec	49.36	15.49	80/0632
+Benešov u Semil	50.60	15.37	83/0514
+Hostěnice	49.24	16.78	78/0643
+Řícmanice	49.26	16.69	78/0643
+Neslovice	49.14	16.39	78/0643
+Nové Dvory	49.97	15.33	88/0205
+Tučapy	49.29	14.80	79/0317
+Borkovany	49.03	16.81	78/0644
+Kobylnice	49.14	16.73	78/0643
+Velké Přítočno	50.12	14.13	88/0203
+Ejpovice	49.75	13.51	87/0326
+Mšec	50.21	13.90	88/020C
+Žďárná	49.47	16.76	78/0641	Zgarna
+Dolní Třebonín	48.86	14.41	79/0312
+Nová Říše	49.14	15.56	80/0632
+Krhanice	49.86	14.56	88/0201
+Křižanovice	49.14	16.94	78/0646
+Pohořelice	49.18	17.54	90/0724
+Šebetov	49.55	16.71	78/0641
+Kolešovice	50.14	13.61	88/020C
+Mikulůvka	49.41	17.93	90/0723
+Veverské Knínice	49.24	16.40	78/0643
+Klenovice na Hané	49.40	17.21	84/0713
+Kyjovice	49.83	18.04	85/0805
+Tlustice	49.85	13.89	88/0202
+Kamýk nad Vltavou	49.64	14.25	88/020B
+Veselíčko	49.53	17.50	84/0714
+Bernartice	50.39	17.08	84/0711
+Klučov	50.10	14.91	88/0204
+Malý Újezd	50.33	14.53	88/0206
+Rozvadov	49.67	12.55	87/0327
+Abertamy	50.37	12.82	81/0412
+Cerekvice nad Loučnou	49.90	16.22	86/0533
+Libá	50.13	12.23	81/0411
+Nížkovice	49.11	16.90	78/0646
+Stráž nad Nežárkou	49.07	14.91	79/0313
+Šebrov-Kateřina	49.33	16.60	78/0641
+Živanice	50.06	15.65	86/0532
+Dolní Hbity	49.66	14.17	88/020B
+Mělnické Vtelno	50.35	14.70	88/0206
+Neurazy	49.44	13.52	87/0324
+Vedrovice	49.02	16.38	78/0647
+Zásada	50.70	15.27	83/0512
+Násedlovice	49.01	16.96	78/0645
+Křtiny	49.30	16.74	78/0641
+Bílá	50.66	15.04	83/0513
+Hnátnice	50.02	16.44	86/0534
+Bílý Kostel nad Nisou	50.82	14.92	83/0513
+Němčany	49.16	16.92	78/0646
+Vrhaveč	49.35	13.30	87/0322
+Běšiny	49.30	13.31	87/0322
+Horní Němčí	48.93	17.62	90/0722
+Praskolesy	49.87	13.93	88/0202
+Trnová	49.86	13.32	87/0325
+Prosenice	49.49	17.48	84/0714
+Třebovice	49.86	16.50	86/0534
+Boršice u Blatnice	48.93	17.57	90/0722
+Vyšní Lhoty	49.64	18.46	85/0802
+Lovčice	49.06	17.05	78/0645
+Mokrovraty	49.80	14.25	88/020B
+Přibyslavice	49.26	15.78	80/0634
+Vysoká Pec	50.52	13.47	89/0422
+Horní Ředice	50.08	15.96	86/0532
+Šlapanov	49.54	15.66	80/0631
+Bystřice pod Lopeníkem	48.97	17.76	90/0722
+Dolní Lukavice	49.60	13.34	87/0324
+Brodek u Konice	49.55	16.83	84/0713
+Třebestovice	50.12	14.96	88/0208
+Vlasatice	48.93	16.48	78/0643
+Vojkovice	49.68	18.47	85/0802
+Vysoký Chlumec	49.62	14.39	88/020B
+Výčapy	49.14	15.88	80/0634
+Babice u Rosic	49.17	16.36	78/0643
+Hvožďany	49.53	13.81	88/020B	Hvozgany
+Nedachlebice	49.10	17.59	90/0722
+Práče	48.88	16.20	78/0647
+Dobromilice	49.36	17.14	84/0713
+Dolní Hořice	49.44	14.85	79/0317
+Jezeřany-Maršovice	49.03	16.43	78/0647
+Bernartice nad Odrou	49.61	17.95	85/0804
+Dolní Ředice	50.08	15.92	86/0532
+Nezdenice	49.02	17.75	90/0722
+Pačejov	49.39	13.63	87/0322
+Perná	48.85	16.62	78/0644
+Broumy	49.96	13.85	88/0202
+Chuderov	50.69	14.05	89/0427
+Jinačovice	49.27	16.53	78/0643
+Kostelec	49.03	17.15	78/0645
+Věž	49.56	15.46	80/0631
+Líšľany	49.83	13.18	87/0325
+Opatov	49.22	15.66	80/0634
+Prosetín	49.83	15.96	86/0531
+Želeč	49.32	14.65	79/0317
+Pavlovice u Přerova	49.47	17.55	84/0714
+Pouzdřany	48.93	16.62	78/0644
+Kácov	49.78	15.03	88/0205
+Sokoleč	50.10	15.11	88/0208
+Cerekvice nad Bystřicí	50.33	15.72	82/0522
+Opolany	50.13	15.22	88/0208
+Verměřovice	50.01	16.56	86/0534
+Vysoké Pole	49.18	17.94	90/0724
+Hořice na Šumavě	48.77	14.18	79/0312
+Budíškovice	49.08	15.53	79/0313
+Záboří	50.03	15.35	88/0205
+Žatčany	49.09	16.73	78/0643
+Malenovice	49.58	18.41	85/0802
+Osová Bítýška	49.33	16.17	80/0635
+Cetkovice	49.58	16.72	78/0641
+Jestřebí	50.61	14.58	83/0511
+Obrataň	49.43	14.94	80/0633
+Chválenice	49.64	13.48	87/0323
+Lhota	49.17	17.60	90/0724
+Komořany	49.22	16.91	78/0646
+Cheznovice	49.78	13.79	87/0326
+Slatina	49.79	17.98	85/0804
+Dymokury	50.25	15.20	88/0208
+Mutějovice	50.19	13.71	88/020C
+Libčany	50.19	15.69	82/0521
+Bratronice	50.07	14.01	88/0203
+Drmoul	49.94	12.67	81/0411
+Katusice	50.45	14.78	88/0207
+Opatovice	49.30	16.95	78/0646
+Vážany nad Litavou	49.13	16.86	78/0646
+Nikolčice	48.99	16.75	78/0644
+Sedlec	48.78	16.69	78/0644
+Kameničky	49.74	15.98	86/0531
+Moravské Knínice	49.29	16.50	78/0643
+Pohled	49.60	15.65	80/0631
+Třebívlice	50.46	13.90	89/0423
+Přítluky	48.85	16.77	78/0644
+Velatice	49.20	16.75	78/0643
+Záchlumí	50.10	16.38	86/0534
+Lhota pod Libčany	50.17	15.70	82/0521
+Nová Ves	48.92	14.53	79/0311
+Opatovice	49.50	17.74	84/0714
+Modlany	50.65	13.90	89/0426
+Charváty	49.52	17.25	84/0712
+Hodice	49.27	15.48	80/0632
+Krakovany	50.07	15.37	88/0204
+Loučka	49.44	17.83	90/0723
+Líšnice	50.08	16.51	86/0534
+Čachovice	50.28	14.95	88/0207
+Chotíkov	49.79	13.32	87/0325
+Pernarec	49.84	13.10	87/0325
+Temelín	49.19	14.35	79/0311
+Vysočany	49.43	16.81	78/0641
+Zvole	49.84	16.91	84/0715
+Bory	49.43	16.03	80/0635
+Větřkovice	49.78	17.82	85/0805
+Dřevčice	50.17	14.63	88/0209
+Hostěrádky-Rešov	49.12	16.78	78/0646
+Luková	49.88	16.61	86/0534
+Čestlice	50.00	14.58	88/0209
+Bukovany	49.04	17.10	78/0645
+Hlušice	50.26	15.40	82/0521
+Litultovice	49.90	17.75	85/0805
+Staré Sedlo	50.18	12.72	81/0413
+Bratřejov	49.22	17.91	90/0724
+Podolí	49.05	17.20	78/0645
+Úžice	50.25	14.38	88/0206
+Žeranovice	49.29	17.60	90/0721
+Krásný Dvůr	50.25	13.37	89/0424
+Sluštice	50.04	14.69	88/0209
+Vraclav	49.97	16.09	86/0534
+Nová Ves pod Pleší	49.83	14.28	88/020B
+Pivín	49.38	17.18	84/0713
+Provodov	49.16	17.74	90/0724
+Sehradice	49.14	17.82	90/0724
+Nadějkov	49.50	14.48	79/0317
+Velichovky	50.36	15.84	82/0523
+Černotín	49.53	17.77	84/0714
+Černý Důl	50.63	15.71	82/0525
+Košetice	49.56	15.12	80/0633
+Pěnčín	49.57	17.01	84/0713
+Sněžné	49.65	16.12	80/0635
+Nová Hradečná	49.84	17.08	84/0712
+Dolany	49.44	13.25	87/0322
+Vysoká nad Labem	50.15	15.82	82/0521
+Žižice	50.25	14.15	88/0203
+Dněsice	49.60	13.26	87/0324
+Korouhev	49.67	16.25	86/0533
+Bobnice	50.22	15.05	88/0208
+Lubná	50.08	13.70	88/020C
+Malšovice	50.74	14.17	89/0421
+Vraný	50.33	14.02	88/0203
+Lukavice	49.89	15.84	86/0531
+Osek	49.82	13.86	88/0202
+Poteč	49.15	18.04	90/0724
+Puklice	49.36	15.65	80/0632
+Záříčí	49.38	17.35	90/0721
+Dolní Holetín	49.80	15.93	86/0531
+Jimlín	50.32	13.75	89/0424
+Sluhy	50.19	14.56	88/0209
+Lhota u Vsetína	49.30	17.96	90/0723
+Miskovice	49.95	15.20	88/0205
+Bohuslavice u Zlína	49.17	17.64	90/0724
+Kostelní Lhota	50.13	15.02	88/0208
+Kravaře	50.63	14.39	83/0511
+Lnáře	49.46	13.78	79/0316
+Mladý Smolivec	49.51	13.74	87/0324
+Ratibořské Hory	49.46	14.77	79/0317
+Tetín	49.95	14.10	88/0202
+Tisá	50.78	14.03	89/0427
+Biskupice	49.08	17.71	90/0724
+Jarcová	49.44	17.97	90/0723
+Kožlí	49.67	15.25	80/0631
+Vlčnov	49.58	17.95	85/0804
+Hrušky	49.13	16.83	78/0646
+Koclířov	49.77	16.54	86/0533
+Ovčáry	50.06	15.24	88/0204
+Horní Podluží	50.88	14.55	89/0421
+Kolšov	49.90	16.95	84/0715
+Rokytno	50.10	15.89	86/0532
+Jamné nad Orlicí	50.04	16.63	86/0534
+Rožná	49.48	16.24	80/0635
+Čisovice	49.86	14.31	88/020A
+Dolní Záhoří	49.35	14.21	79/0314
+Prosiměřice	48.90	16.19	78/0647
+Čakovičky	50.23	14.53	88/0206
+Dětenice	50.37	15.17	82/0522
+Lažánky	49.35	16.71	78/0641
+Moravany	49.04	17.17	78/0645
+Starovičky	48.91	16.78	78/0644
+Pasohlávky	48.90	16.54	78/0643
+Olešnice	48.84	14.70	79/0311
+Rynoltice	50.79	14.82	83/0513
+Holčovice	50.16	17.49	85/0801
+Zakřany	49.17	16.33	78/0643
+Bruzovice	49.72	18.41	85/0802
+Louka u Litvínova	50.59	13.64	89/0425
+Zámrsk	49.99	16.13	86/0534
+Horní Bezděkov	50.08	14.07	88/0203
+Svatý Mikuláš	49.99	15.35	88/0205
+Kovanice	50.17	15.07	88/0208
+Libuň	50.50	15.30	82/0522
+Mladeč	49.71	17.02	84/0712
+Morašice	49.87	16.23	86/0533
+Ostrov	49.93	16.54	86/0534
+Bystrovany	49.60	17.32	84/0712
+Snědovice	50.50	14.39	89/0423
+Královské Poříčí	50.19	12.68	81/0413
+Rynholec	50.14	13.92	88/020C
+Velká Jesenice	50.36	16.04	82/0523
+Opatovec	49.81	16.48	86/0533
+Janová	49.31	18.02	90/0723
+Kestřany	49.27	14.07	79/0314
+Olešník	49.11	14.36	79/0311
+Pravčice	49.32	17.50	90/0721
+Krchleby	50.24	15.02	88/0208
+Ludvíkovice	50.79	14.26	89/0421
+Malá Hraštice	49.81	14.28	88/020B
+Rosovice	49.76	14.11	88/020B
+Vlkoš	49.40	17.42	84/0714
+Hořín	50.34	14.46	88/0206
+Bulhary	48.83	16.75	78/0644
+Pašovice	49.08	17.64	90/0722
+Žilina	50.10	14.01	88/0203
+Cholina	49.66	17.05	84/0712
+Slabce	50.00	13.71	88/020C
+Velká Kraš	50.36	17.15	84/0711
+Římov	48.86	14.49	79/0311
+Brázdim	50.18	14.59	88/0209
+Kobeřice u Brna	49.09	16.88	78/0646
+Vojnův Městec	49.68	15.88	80/0635
+Žádovice	49.01	17.20	78/0645
+Břestek	49.09	17.36	90/0722
+Březová	50.20	12.87	81/0412
+Omice	49.17	16.45	78/0643
+Rovensko	49.91	16.88	84/0715
+Větrušice	50.19	14.38	88/0209
+Sosnová	50.66	14.53	83/0511
+Nové Bránice	49.07	16.44	78/0643
+Rašovice	49.12	16.95	78/0646
+Rybniště	50.88	14.52	89/0421
+Štěpánov nad Svratkou	49.50	16.34	80/0635
+Bžany	50.59	13.88	89/0426
+Huntířov	50.79	14.30	89/0421
+Předín	49.20	15.67	80/0634
+Nová Ves	50.84	15.01	83/0513
+Dobřichov	50.08	15.03	88/0204
+Unkovice	49.02	16.60	78/0643
+Lipová	49.53	16.86	84/0713
+Sloup v Čechách	50.74	14.59	83/0511
+Chrášťany	49.30	14.39	79/0311
+Prusy-Boškůvky	49.26	17.06	78/0646
+Dešenice	49.27	13.17	87/0322
+Myslibořice	49.10	15.98	80/0634
+Červené Janovice	49.83	15.25	88/0205
+Veselá	49.24	17.78	90/0724
+Hluboké Mašůvky	48.92	16.03	78/0647
+Jedlí	49.93	16.79	84/0715
+Tuchořice	50.28	13.66	89/0424
+Dolany	50.22	14.35	88/0206
+Karlštejn	49.94	14.19	88/0202
+Sebranice	49.49	16.59	78/0641
+Ohníč	50.59	13.85	89/0426
+Rozsochy	49.52	16.20	80/0635
+Silůvky	49.11	16.47	78/0643
+Stružinec	50.55	15.36	83/0514
+Úsobí	49.51	15.50	80/0631
+Dalečín	49.59	16.24	80/0635
+Písařov	50.00	16.80	84/0715
+Ledčice	50.34	14.29	88/0206
+Liberk	50.20	16.34	82/0524
+Otvovice	50.21	14.27	88/0203
+Sazovice	49.24	17.57	90/0724
+Uhřice	49.05	16.95	78/0645
+Pec pod Sněžkou	50.69	15.73	82/0525
+Pletený Újezd	50.11	14.12	88/0203
+Slavkov	48.95	17.61	90/0722
+Chudenice	49.47	13.17	87/0322
+Jasenná	50.32	15.99	82/0523
+Křečovice	49.72	14.48	88/0201
+Roštění	49.37	17.54	90/0721
+Velký Ořechov	49.11	17.67	90/0724
+Damníkov	49.87	16.56	86/0534
+Maršovice	49.71	14.56	88/0201
+Počenice-Tetětice	49.27	17.24	90/0721
+Velké Chvojno	50.73	14.04	89/0427
+Krásná	49.58	18.48	85/0802
+Nový Hrádek	50.36	16.24	82/0523
+Předslav	49.45	13.35	87/0322
+Rtyně nad Bílinou	50.60	13.91	89/0426
+Chanovice	49.40	13.72	87/0322
+Deštná	49.27	14.92	79/0313
+Dražice	49.43	14.59	79/0317
+Nečín	49.70	14.23	88/020B
+Čečelice	50.29	14.62	88/0206
+Ivaň	48.93	16.58	78/0643
+Horní Blatná	50.39	12.77	81/0412
+Ježov	49.03	17.21	78/0645
+Karlovice	50.56	15.21	83/0514
+Měrovice nad Hanou	49.34	17.25	84/0714
+Rohle	49.86	17.02	84/0715
+Číměř	49.06	15.07	79/0313
+Šošůvka	49.41	16.75	78/0641
+Bílý Potok	50.87	15.22	83/0513
+Chlístovice	49.89	15.20	88/0205
+Vémyslice	49.02	16.26	78/0647
+Vědomice	50.43	14.25	89/0423
+Sulejovice	50.50	14.04	89/0423
+Martiněves	50.37	14.15	89/0423
+Košice	49.33	14.75	79/0317
+Malé Žernoseky	50.53	14.05	89/0423
+Březník	49.17	16.19	80/0634
+Dubenec	50.38	15.80	82/0525
+Maleč	49.77	15.68	80/0631
+Oleksovice	48.90	16.25	78/0647
+Racková	49.28	17.62	90/0724
+Blatnice	49.72	13.16	87/0325
+Lobodice	49.40	17.29	84/0714
+Roštín	49.19	17.29	90/0721
+Batňovice	50.51	16.05	82/0525
+Choryně	49.50	17.90	90/0723
+Ludkovice	49.11	17.73	90/0724
+Orlické Podhůří	50.00	16.35	86/0534
+Hořiněves	50.31	15.77	82/0521
+Chvalíkovice	49.89	17.91	85/0805
+Dolní Radechová	50.44	16.15	82/0523
+Hostašovice	49.53	18.00	85/0804
+Hosín	49.04	14.48	79/0311
+Lahošť	50.62	13.77	89/0426
+Provodín	50.62	14.60	83/0511
+Skalice nad Svitavou	49.48	16.60	78/0641
+Návojná	49.11	18.05	90/0724
+Oldřiš	49.78	16.01	86/0531
+Rohozná	49.81	15.81	86/0531
+Točná	49.97	14.43	52/8378780
+Oldřiš	49.73	16.19	86/0533
+Vyšehořovice	50.12	14.77	88/0209
+Bratčice	49.07	16.52	78/0643
+Žichovice	49.27	13.63	87/0322
+Dolní Lánov	50.59	15.66	82/0525
+Ledce	49.82	13.33	87/0325
+Nová Ves u Nového Města na Moravě	49.54	16.08	80/0635
+Zlatá Koruna	48.85	14.37	79/0312
+Dobroslavice	49.88	18.14	85/0805
+Kovalovice	49.20	16.82	78/0643
+Louňovice pod Blaníkem	49.64	14.85	88/0201
+Mašťov	50.26	13.28	89/0422
+Jakubov u Moravských Budějovic	49.08	15.76	80/0634
+Petrohrad	50.13	13.45	89/0424
+Rohozná	49.65	16.41	86/0533
+Chotusice	49.95	15.39	88/0205
+Orel	49.92	15.84	86/0531
+Benešov	49.51	16.77	78/0641
+Křivoklát	50.04	13.87	88/020C
+Nedašova Lhota	49.12	18.08	90/0724
+Mošnov	49.69	18.13	85/0804
+Ořechov	49.03	17.30	90/0722
+Albrechtičky	49.70	18.10	85/0804
+Rudíkov	49.29	15.95	80/0634
+Stará Říše	49.18	15.59	80/0632
+Heřmaničky	49.61	14.58	88/0201
+Stárkov	50.53	16.16	82/0523
+Vyskytná nad Jihlavou	49.42	15.51	80/0632
+Černíkovice	50.19	16.21	82/0524
+Chudčice	49.29	16.46	78/0643
+Jakubčovice nad Odrou	49.70	17.79	85/0804
+Radostice	49.13	16.48	78/0643
+Řetová	49.95	16.38	86/0534
+Štítary	48.94	15.84	78/0647
+Chodov	49.42	12.83	87/0321
+Krásno	50.11	12.79	81/0413
+Myslejovice	49.41	17.03	84/0713
+Horní Police	50.70	14.40	83/0511
+Nová Ves nad Popelkou	50.52	15.41	83/0514
+Trnávka	49.68	18.18	85/0804
+Zdechovice	49.91	15.69	86/0531
+Kunice	49.94	14.67	88/0209
+Leskovec	49.28	18.00	90/0723
+Vrchoslav	50.68	13.85	89/0426
+Panenské Břežany	50.21	14.44	88/0209
+Konárovice	50.04	15.28	88/0204
+Pavlov	49.74	16.88	84/0715
+Petrovice	50.79	13.98	89/0427
+Tučapy	49.23	16.92	78/0646
+Věcov	49.62	16.17	80/0635
+Záměl	50.10	16.30	82/0524
+Bolešiny	49.41	13.36	87/0322
+Jezernice	49.55	17.62	84/0714
+Liběšice	50.29	13.62	89/0424
+Ruda	50.14	13.88	88/020C
+Bušovice	49.80	13.53	87/0326
+Kunovice	49.44	17.81	90/0723
+Nový Oldřichov	50.77	14.44	83/0511
+Rostoklaty	50.07	14.80	88/0204
+Bezvěrov	50.00	13.06	87/0325
+Lípa	49.22	17.77	90/0724
+Skorošice	50.31	17.08	84/0711
+Janské Lázně	50.63	15.78	82/0525
+Klášter Hradiště nad Jizerou	50.52	14.94	88/0207
+Martinice	49.31	17.60	90/0721
+Dešná	48.96	15.54	79/0313
+Dolní Rožínka	49.48	16.21	80/0635
+Křižany	50.74	14.91	83/0513
+Lipnice nad Sázavou	49.61	15.41	80/0631
+Rynárec	49.39	15.23	80/0633
+Březí	50.01	14.70	88/0209
+Pržno	49.39	17.94	90/0723
+Semanín	49.87	16.45	86/0534
+Slavkov pod Hostýnem	49.38	17.67	90/0721
+Bojanov	49.84	15.70	86/0531
+Drozdov	49.86	13.84	88/0202
+Hošťálkovy	50.11	17.60	85/0801
+Pičín	49.75	14.06	88/020B
+Volfířov	49.11	15.37	79/0313
+Zdechovice	50.01	15.47	86/0532
+Javorník	48.86	17.53	78/0645
+Sobotovice	49.06	16.56	78/0643
+Žihobce	49.22	13.63	87/0322
+Žďár nad Metují	50.54	16.21	82/0523	Zgar nad Metuji
+Hořátev	50.15	15.04	88/0208
+Hvozd	49.64	16.91	84/0713
+Lovčice	50.17	15.38	82/0521
+Svinařov	50.18	14.05	88/0203
+Horní Dunajovice	48.95	16.16	78/0647
+Lenora	48.92	13.79	79/0315
+Lipová	51.01	14.36	89/0421
+Slaná	50.58	15.33	83/0514
+Voděrady	50.21	16.15	82/0524
+Bukovinka	49.30	16.81	78/0641
+Hejtmánkovice	50.60	16.30	82/0523
+Struhařov	49.77	14.76	88/0201
+Životice u Nového Jičína	49.56	18.05	85/0804
+Beňov	49.42	17.50	84/0714
+Petrovice	49.41	16.70	78/0641
+Předměřice nad Jizerou	50.26	14.78	88/0207
+Roštěnice-Zvonovice	49.24	16.97	78/0646
+Kamenný Újezd	49.72	13.62	87/0326
+Kněževes	50.12	14.26	88/020A
+Malečov	50.63	14.12	89/0427
+Bělá	49.97	18.14	85/0805
+Dobkovice	50.71	14.19	89/0421
+Příbram na Moravě	49.20	16.30	78/0643
+Spešov	49.39	16.63	78/0641
+Vojkovice	50.30	14.38	88/0206
+Chvalkovice	50.41	15.98	82/0523
+Druztová	49.80	13.45	87/0325
+Lišany	50.15	13.74	88/020C
+Jiřetín pod Bukovou	50.76	15.26	83/0512
+Slezské Rudoltice	50.21	17.69	85/0801
+Vyskytná	49.43	15.37	80/0633
+Horní Třešňovec	49.94	16.60	86/0534
+Podsedice	50.47	13.95	89/0423
+Rovečné	49.58	16.36	80/0635
+Mrač	49.83	14.69	88/0201
+Petrovice u Sušice	49.22	13.44	87/0322
+Vír	49.56	16.32	80/0635
+Březůvky	49.15	17.70	90/0724
+Lužany	49.55	13.32	87/0324
+Popůvky	49.18	16.49	78/0643
+Potěhy	49.87	15.42	88/0205
+Děhylov	49.87	18.16	85/0805
+Kunratice u Cvikova	50.77	14.68	83/0511
+Malovice	49.09	14.23	79/0315
+Novosedly nad Nežárkou	49.08	14.82	79/0313
+Chomutice	50.36	15.50	82/0522
+Horní Dubenky	49.26	15.32	80/0632
+Podolanka	50.16	14.61	88/0209
+Strupčice	50.47	13.53	89/0422
+Blíževedly	50.61	14.40	83/0511
+Ketkovice	49.16	16.26	78/0643
+Mladějovice	49.75	17.23	84/0712
+Slatina	50.22	14.22	88/0203
+Svor	50.79	14.60	83/0511
+Štěpánovice	49.00	14.65	79/0311
+Nečtiny	49.97	13.16	87/0325
+Svatý Jan	49.64	14.31	88/020B
+Modrá	49.11	17.40	90/0722
+Podhorní Újezd a Vojice	50.39	15.51	82/0522
+Stružná	50.18	13.01	81/0412
+Sudice	50.03	18.07	85/0805
+Lípa nad Orlicí	50.13	16.10	82/0524
+Rabštejnská Lhota	49.92	15.77	86/0531
+Rozstání	49.40	16.84	84/0713
+Jívová	49.71	17.39	84/0712
+Krásná	50.23	12.17	81/0411
+Trnov	50.24	16.16	82/0524
+Malenice	49.13	13.88	79/0316
+Milešovice	49.08	16.85	78/0646
+Zahrádky	50.63	14.52	83/0511
+Dolany	50.38	15.96	82/0523
+Hořepník	49.51	15.11	80/0633
+Chodouny	50.47	14.25	89/0423
+Zvole	49.49	16.17	80/0635
+Březno	50.41	15.01	88/0207
+Dlouhý Most	50.71	15.08	83/0513
+Pšov	50.05	13.17	81/0412
+Štěnovický Borek	49.65	13.43	87/0323
+Božejov	49.36	15.16	80/0633
+Ruprechtov	49.33	16.85	78/0646
+Závada	49.95	18.17	85/0805
+Čistá	50.47	14.84	88/0207
+Božičany	50.26	12.77	81/0412
+Kladruby nad Labem	50.06	15.49	86/0532
+Linhartice	49.76	16.70	86/0533
+Supíkovice	50.30	17.26	84/0711
+Domoušíce	50.23	13.73	89/0424
+Dětřichov	50.89	15.04	83/0513
+Kozojedy	49.93	13.54	87/0325
+Vřesovice	49.06	17.22	78/0645
+Bukovany	49.82	14.62	88/0201
+Bukovno	50.45	14.84	88/0207
+Hoštice-Heroltice	49.29	17.06	78/0646
+Liboš	49.69	17.23	84/0712
+Melč	49.85	17.76	85/0805
+Bílov	49.73	18.00	85/0804
+Krušovice	50.17	13.78	88/020C
+Martinice v Krkonoších	50.58	15.53	83/0514
+Chvojenec	50.11	15.94	86/0532
+Dolní Kalná	50.54	15.64	82/0525
+Jindřichovice pod Smrkem	50.96	15.25	83/0513
+Medlov	49.04	16.52	78/0643
+Rovná	50.10	12.67	81/0413
+Nová Pec	48.78	13.93	79/0315
+Pavlov	48.87	16.67	78/0644
+Polnička	49.61	15.92	80/0635
+Stádlec	49.38	14.50	79/0317
+Tavíkovice	49.03	16.10	78/0647
+Chrášťany	50.07	14.93	88/0204
+Hradiště	50.25	13.20	81/0412
+Pňov-Předhradí	50.09	15.15	88/0204
+Vranovice-Kelčice	49.40	17.11	84/0713
+Malá Morávka	50.02	17.31	85/0801
+Pěnčín	50.59	15.08	83/0513
+Svárov	50.06	14.15	88/0203
+Bílý Újezd	50.24	16.23	82/0524
+Krahulčí	49.18	15.41	80/0632
+Loučany	49.60	17.08	84/0712
+Střelná	49.18	18.10	90/0723
+Staré Ždánice	50.12	15.72	86/0532
+Chbany	50.33	13.43	89/0422
+Křesetice	49.91	15.26	88/0205
+Okrouhlá	49.51	16.73	78/0641
+Bohutice	48.99	16.36	78/0647
+Smilovice	49.66	18.57	85/0802
+Zbýšov	49.81	15.35	88/0205
+Drysice	49.33	17.06	78/0646
+Osek	49.32	13.96	79/0316
+Vranov	49.31	16.61	78/0643
+Škrdlovice	49.63	15.93	80/0635
+Dobrá Voda u Hořic	50.35	15.60	82/0522
+Nová Lhota	48.86	17.59	78/0645
+Podluhy	49.82	13.91	88/0202
+Pohoří	50.29	16.10	82/0524
+Úžice	49.87	14.97	88/0205
+Modletice	49.97	14.59	88/0209
+Kateřinice	49.67	18.19	85/0804
+Koštice	50.40	13.94	89/0424
+Zlončice	50.23	14.36	88/0206
+Rychnov na Moravě	49.83	16.64	86/0533
+Senetářov	49.35	16.80	78/0641
+Zadní Třebaň	49.92	14.21	88/0202
+Brníčko	49.89	16.97	84/0715
+Trnava	49.25	15.93	80/0634
+Vrchoslavice	49.33	17.22	84/0713
+Věšín	49.62	13.82	88/020B
+Čížkov	49.54	13.68	87/0324
+Choustníkovo Hradiště	50.43	15.88	82/0525
+Němčičky	48.94	16.82	78/0644
+Soběchleby	49.48	17.65	84/0714
+Střeň	49.69	17.15	84/0712
+Těchonín	50.06	16.62	86/0534
+Výšovice	49.42	17.14	84/0713
+Chudenín	49.29	13.10	87/0322
+Nechvalice	49.58	14.40	88/020B
+Stará Ves	49.38	17.49	84/0714
+Uhřičice	49.37	17.29	84/0714
+Vysoké Popovice	49.18	16.28	78/0643
+Hrubá Vrbka	48.87	17.48	78/0645
+Oslavice	49.34	15.99	80/0635
+Střílky	49.14	17.22	90/0721
+Střížovice	49.14	15.16	79/0313
+Lodhéřov	49.22	14.96	79/0313
+Svémyslice	50.15	14.65	88/0209
+Volfartice	50.73	14.45	83/0511
+Horní Bojanovice	48.95	16.80	78/0644
+Mikulovice	48.96	16.09	78/0647
+Otovice	50.26	12.87	81/0412
+Troskotovice	48.92	16.44	78/0643
+Višňová	49.71	14.15	88/020B
+Žabeň	49.71	18.30	85/0802
+Šumná	48.92	15.87	78/0647
+Zlobice	49.30	17.31	90/0721
+Česká Kubice	49.37	12.86	87/0321
+Bradlec	50.45	14.91	88/0207
+Hlavnice	49.92	17.73	85/0805
+Lipová	50.04	12.45	81/0411
+Přepychy	50.24	16.11	82/0524
+Radešínská Svratka	49.51	16.09	80/0635
+Rataje nad Sázavou	49.84	14.96	88/0205
+Vlkaneč	49.81	15.40	88/0205
+Klopina	49.82	17.02	84/0715
+Vidov	48.93	14.49	79/0311
+Hřivice	50.29	13.73	89/0424
+Lesnice	49.88	16.94	84/0715
+Ořešín	49.28	16.61	78/0642
+Pluhův Žd'ár	49.22	14.90	79/0313
+Rokytnice	49.07	17.91	90/0724
+Telnice	50.73	13.96	89/0427
+Čistá u Horek	50.53	15.61	83/0514
+Bystročice	49.54	17.19	84/0712
+Horní Lhota	49.85	18.07	85/0806
+Malý Bor	49.33	13.65	87/0322
+Mezouň	50.00	14.21	88/0202
+Moravskoslezský Kočov	49.96	17.44	85/0801
+Sázava	49.56	15.86	80/0635
+Domašov	49.25	16.34	78/0643
+Markvartice	50.78	14.36	89/0421
+Mořina	49.95	14.21	88/0202
+Stará Červená Voda	50.33	17.20	84/0711
+Libavské Údolí	50.13	12.55	81/0413
+Rusava	49.35	17.69	90/0721
+Slatinky	49.55	17.09	84/0713
+Tasov	49.29	16.09	80/0635
+Třebichovice	50.19	14.08	88/0203
+Daskabát	49.58	17.45	84/0712
+Malá Morava	50.10	16.83	84/0715
+Rychnovek	50.36	15.97	82/0523
+Kunčice nad Labem	50.58	15.62	82/0525
+Letiny	49.54	13.46	87/0324
+Růžová	50.84	14.29	89/0421
+Ústí	49.31	18.00	90/0723
+Jiřetín pod Jedlovou	50.87	14.58	89/0421
+Ostrovačice	49.21	16.41	78/0643
+Ročov	50.25	13.77	89/0424
+Všechlapy	50.22	15.03	88/0208
+Žehušice	49.97	15.41	88/0205
+Ločenice	48.82	14.53	79/0311
+Milavče	49.47	12.98	87/0321
+Písečná	50.05	16.45	86/0534
+Vojkovice	50.30	13.02	81/0412
+Chvatěruby	50.23	14.34	88/0206
+Roudné	48.93	14.49	79/0311
+Tismice	50.06	14.82	88/0204
+Štáblovice	49.88	17.82	85/0805
+Bílé Podolí	49.96	15.49	88/0205
+Chromeč	49.93	16.89	84/0715
+Hradešín	50.04	14.76	88/0204
+Krumsín	49.45	17.00	84/0713
+Lučice	49.66	15.50	80/0631
+Ryžoviště	49.88	17.36	85/0801
+Spomyšl	50.34	14.36	88/0206
+Želeč	49.35	17.10	84/0713
+Chyše	50.10	13.25	81/0412
+Dolní Lhota	49.14	17.81	90/0724
+Jestřebí	49.85	16.87	84/0715
+Kamenná	49.86	17.03	84/0715
+Přehýsov	49.70	13.13	87/0325
+Mysločovice	49.26	17.57	90/0724
+Rohov	50.02	18.07	85/0805
+Stránecká Zhoř	49.38	15.93	80/0635
+Řepov	50.40	14.96	88/0207
+Široká Niva	50.06	17.48	85/0801
+Bubovice	49.97	14.17	88/0202
+Cizkrajov	49.03	15.39	79/0313
+Rádlo	50.70	15.12	83/0512
+Tuněchody	49.98	15.84	86/0531
+Dalešice	49.13	16.08	80/0634
+Písková Lhota	50.37	14.87	88/0207
+Blatec	49.53	17.24	84/0712
+Cvrčovice	50.18	14.15	88/0203
+Hnojice	49.72	17.22	84/0712
+Kyšice	50.09	14.11	88/0203
+Vřesovice	49.40	17.14	84/0713
+Dobřenice	50.15	15.64	82/0521
+Jívka	50.53	16.11	82/0525
+Prasek	50.24	15.55	82/0521
+Sobětuchy	49.93	15.76	86/0531
+Dobrovíz	50.11	14.22	88/020A
+Mistrovice	50.02	16.57	86/0534
+Mlázovice	50.41	15.52	82/0522
+Pila	50.18	12.93	81/0412
+Větrný Jeníkov	49.48	15.48	80/0632
+Žimutice	49.20	14.51	79/0311
+Hvězdlice	49.19	17.08	78/0646
+Rozseč nad Kunštátem	49.52	16.46	78/0641
+Laškov	49.58	17.00	84/0713
+Lešany	49.84	14.52	88/0201
+Slopné	49.16	17.85	90/0724
+Suchdol	49.55	16.90	84/0713
+Vilémov	50.30	13.31	89/0422
+Budiměřice	50.20	15.10	88/0208
+Dolní Řasnice	50.95	15.17	83/0513
+Huzová	49.82	17.30	84/0712
+Lično	50.18	16.17	82/0524
+Lužná	49.24	18.02	90/0723
+Obořiště	49.74	14.15	88/020B
+Pozděchov	49.23	17.96	90/0723
+Přídolí	48.78	14.35	79/0312
+Víceměřice	49.34	17.17	84/0713
+Řepín	50.37	14.63	88/0206
+Dlouhá Loučka	49.70	16.64	86/0533
+Jíloviště	49.93	14.34	88/020A
+Bozkov	50.64	15.34	83/0514
+Bratrušov	50.01	16.95	84/0715
+Kujavy	49.70	17.97	85/0804
+Rasošky	50.32	15.91	82/0523
+Smilovice	50.31	14.96	88/0207
+Tochovice	49.60	13.99	88/020B
+Vanovice	49.57	16.67	78/0641
+Všejany	50.25	14.95	88/0207
+Chrášťany	50.15	13.67	88/020C
+Stráž nad Ohří	50.34	13.05	81/0412
+Chvaleč	50.60	16.04	82/0525
+Držkov	50.69	15.30	83/0512
+Jičíněves	50.37	15.34	82/0522
+Moravské Málkovice	49.26	17.09	78/0646
+Nemile	49.87	16.85	84/0715
+Trstěnice	48.99	16.20	78/0647
+Droužkovice	50.43	13.43	89/0422
+Soběkury	49.58	13.24	87/0324
+Srnojedy	50.04	15.70	86/0532
+Valeč	49.14	16.04	80/0634
+Vícov	49.49	16.96	84/0713
+Hřivínův Újezd	49.12	17.69	90/0724
+Kratonohy	50.17	15.61	82/0521
+Vonoklasy	49.95	14.28	88/020A
+Ústí	49.52	17.77	84/0714
+Hněvkovice	49.68	15.20	80/0631
+Horní Domaslavice	49.70	18.46	85/0802
+Malý Beranov	49.40	15.64	80/0632
+Srbsko	49.94	14.14	88/0202
+Úholičky	50.16	14.34	88/020A
+Chožov	50.40	13.86	89/0424
+Kozojídky	48.92	17.40	78/0645
+Kořenice	49.98	15.14	88/0204
+Lovčičky	49.07	16.85	78/0646
+Písečné	48.96	15.46	79/0313
+Žalkovice	49.37	17.44	90/0721
+Kočí	49.95	15.86	86/0531
+Slatiny	50.37	15.38	82/0522
+Staré Hobzí	49.01	15.45	79/0313
+Bezměrov	49.33	17.33	90/0721
+Jevišovka	48.83	16.47	78/0644
+Cvrčovice	48.99	16.51	78/0643
+Koleč	50.20	14.22	88/0203
+Lhota	50.09	14.01	88/0203
+Ráby	50.07	15.80	86/0532
+Bordovice	49.55	18.15	85/0804
+Bujanov	48.70	14.43	79/0312
+Lutopecny	49.30	17.34	90/0721
+Olešná	49.45	15.26	80/0633
+Trhanov	49.42	12.85	87/0321
+Cholupice	49.99	14.45	52/8378780
+Otvice	50.48	13.45	89/0422
+Polepy	50.00	15.21	88/0204
+Putim	49.26	14.12	79/0314
+Rymice	49.34	17.53	90/0721
+Voděrady	49.48	16.56	78/0641
+Újezd	49.83	13.84	88/0202
+Brod nad Dyjí	48.88	16.54	78/0644
+Mrsklesy	49.60	17.40	84/0712
+Tatce	50.09	14.98	88/0204
+Travčice	50.50	14.19	89/0423
+Čáslavice	49.15	15.77	80/0634
+Radošovice	49.23	13.90	79/0316
+Žďárky	50.47	16.23	82/0523	Zgarky
+Lipí	48.95	14.35	79/0311
+Mladkov	50.10	16.63	86/0534
+Nová Ves u Chotěboře	49.75	15.65	80/0631
+Studenec	49.20	16.06	80/0634
+Libochovany	50.57	14.04	89/0423
+Lidice	50.14	14.19	88/0203
+Lužany	50.43	15.47	82/0522
+Veletiny	49.04	17.56	90/0722
+Vochov	49.76	13.28	87/0325
+Hartvíkovice	49.17	16.09	80/0634
+Hlubočany	49.23	17.00	78/0646
+Kublov	49.94	13.88	88/0202
+Leština u Světlé	49.77	15.40	80/0631
+Strážovice	49.01	17.05	78/0645
+Sázava	49.91	16.64	86/0534
+Útvina	50.07	12.95	81/0412
+Řeka	49.64	18.57	85/0802
+Dolní Habartice	50.75	14.33	89/0421
+Mladotice	49.99	13.36	87/0325
+Nová Ves u Světlé	49.65	15.44	80/0631
+Moravec	49.44	16.14	80/0635
+Velký Bor	49.36	13.70	87/0322
+Štědrá	50.06	13.11	81/0412
+Deštné v Orlických horách	50.30	16.35	82/0524
+Hředle	50.19	13.75	88/020C
+Kařez	49.82	13.78	87/0326
+Komňa	48.99	17.80	90/0722
+Měník	50.22	15.53	82/0521
+Včelákov	49.82	15.88	86/0531
+Želatovice	49.44	17.51	84/0714
+Nové Sedlo	50.34	13.47	89/0424
+Skalička	49.87	16.85	84/0715
+Volenice	49.25	13.75	79/0316
+Lhota	50.24	14.66	88/0209
+Pravonín	49.64	14.94	88/0201
+Skalice	48.96	16.22	78/0647
+Stařechovice	49.53	17.05	84/0713
+Svojšice	50.00	15.04	88/0204
+Kostelec	49.67	13.03	87/0327
+Martínkovice	50.55	16.34	82/0523
+Osvračín	49.51	13.05	87/0321
+Otročín	50.03	12.89	81/0412
+Zděchov	49.26	18.08	90/0723
+Útušice	49.68	13.38	87/0324
+Bolehošť	50.21	16.08	82/0524
+Hlubočec	49.84	17.97	85/0805
+Morašice	49.93	15.71	86/0531
+Skalice	50.28	15.87	82/0521
+Skalička	49.52	17.80	84/0714
+Police	49.46	17.87	90/0723
+Úněšov	49.88	13.15	87/0325
+Citov	49.47	17.33	84/0714
+Horní Bělá	49.89	13.26	87/0325
+Jindřichovice	50.28	12.60	81/0413
+Krásná Hora	49.60	15.47	80/0631
+Lazníky	49.52	17.46	84/0714
+Rapšach	48.88	14.93	79/0313
+Horní Lhota	49.15	17.80	90/0724
+Dětkovice	49.42	17.08	84/0713
+Holín	50.45	15.32	82/0522
+Sruby	50.00	16.17	86/0534
+Staré Hamry	49.47	18.45	85/0802
+Čachrov	49.27	13.30	87/0322
+Dívčice	49.11	14.31	79/0311
+Radějovice	49.95	14.56	88/0209
+Svatá Maří	49.06	13.83	79/0315
+Tuhaň	50.30	14.52	88/0206
+Málkov	50.45	13.33	89/0422
+Pocinovice	49.34	13.13	87/0321
+Tupadly	49.87	15.40	88/0205
+Černá Voda	50.31	17.15	84/0711
+Drahany	49.43	16.90	84/0713
+Olbramice	49.79	18.09	85/0806
+Prackovice nad Labem	50.57	14.03	89/0423
+Lomnice	49.87	17.42	85/0801
+Ludmírov	49.64	16.87	84/0713
+Hluboš	49.75	14.02	88/020B
+Roudnice	50.18	15.65	82/0521
+Seloutky	49.44	17.06	84/0713
+Jámy	49.53	16.01	80/0635
+Lázně Libverda	50.89	15.19	83/0513
+Oskořínek	50.24	15.08	88/0208
+Blatno	50.10	13.39	89/0424
+Hlásná Třebaň	49.92	14.20	88/0202
+Hrdlořezy	50.45	14.88	88/0207
+Partutovice	49.63	17.71	84/0714
+Prosečné	50.56	15.69	82/0525
+Rajnochovice	49.41	17.81	90/0721
+Semín	50.05	15.52	86/0532
+Stará Ves	49.96	17.24	85/0801
+Častrov	49.31	15.18	80/0633
+Klapý	50.43	14.01	89/0423
+Nový Kostel	50.22	12.45	81/0411
+Tatobity	50.57	15.27	83/0514
+Zbyslavice	49.81	18.08	85/0806
+Dolní Zálezly	50.60	14.04	89/0427
+Dubnice	50.73	14.81	83/0511
+Morkůvky	48.97	16.86	78/0644
+Mořice	49.33	17.20	84/0713
+Hospozín	50.31	14.17	88/0203
+Hrubá Skála	50.55	15.21	83/0514
+Kamenné Zboží	50.19	15.00	88/0208
+Mankovice	49.64	17.88	85/0804
+Poříčí u Litomyšle	49.80	16.19	86/0533
+Spojil	50.04	15.82	86/0532
+Straky	50.23	14.96	88/0208
+České Heřmanice	49.93	16.25	86/0534
+Adršpach	50.62	16.11	82/0523
+Skoronice	48.98	17.15	78/0645
+Boharyně	50.20	15.63	82/0521
+Horní Věstonice	48.87	16.63	78/0644
+Kozojedy	50.00	14.81	88/0209
+Křoví	49.31	16.26	80/0635
+Prlov	49.25	17.96	90/0723
+Suchohrdly u Miroslavi	48.94	16.36	78/0647
+Vršovice	49.88	17.94	85/0805
+Dolní Přím	50.24	15.71	82/0521
+Libkovice pod Řípem	50.39	14.34	89/0423
+Machová	49.25	17.54	90/0724
+Ovčáry	50.25	14.61	88/0206
+Dvory	50.21	15.00	88/0208
+Loket	49.66	15.12	88/0201
+Lukovany	49.16	16.30	78/0643
+Čestice	50.13	16.15	82/0524
+Chocenice	49.55	13.52	87/0324
+Doloplazy	49.35	17.16	84/0713
+Razová	49.93	17.53	85/0801
+Čehovice	49.43	17.18	84/0713
+Tursko	50.19	14.32	88/020A
+Všelibice	50.65	14.95	83/0513
+Zlatá Olešnice	50.71	15.35	83/0512
+Choustník	49.33	14.84	79/0317
+Kocbeře	50.45	15.86	82/0525
+Lukavice	50.20	16.29	82/0524
+Slavče	48.80	14.61	79/0311
+Sloveč	50.23	15.33	88/0208
+Studnice	49.38	16.88	78/0646
+Sušice	49.12	17.45	90/0722
+Zdislavice	49.69	14.97	88/0201
+Borotín	49.51	14.61	79/0317
+Neumětely	49.85	14.04	88/0202
+Olešná	50.13	13.70	88/020C
+Pátek	50.17	15.16	88/0208
+Únětice	50.15	14.35	88/020A
+Branišovice	48.96	16.43	78/0643
+Hrabová	49.85	16.95	84/0715
+Hrobce	50.46	14.23	89/0423
+Louňovice	49.98	14.76	88/0209
+Svobodné Heřmanice	49.95	17.67	85/0801
+Kostelní Hlavno	50.26	14.70	88/0209
+Drahlín	49.73	13.97	88/020B
+Lipno nad Vltavou	48.64	14.23	79/0312
+Ratboř	49.98	15.16	88/0204
+Studeněves	50.22	14.04	88/0203
+Uhelná Příbram	49.77	15.59	80/0631
+Želetice	49.01	17.01	78/0645
+Albrechtice	49.93	16.64	86/0534
+Býchory	50.07	15.27	88/0204
+Ledvice	50.59	13.77	89/0426
+Malé Březno	50.67	14.17	89/0427
+Neustupov	49.62	14.70	88/0201
+Olbramkostel	48.92	15.95	78/0647
+Havraň	50.45	13.60	89/0425
+Jesenný	50.66	15.34	83/0514
+Kluky	49.32	14.25	79/0314
+Nalžovice	49.70	14.37	88/020B
+Načešice	49.94	15.63	86/0531
+Nový Jáchymov	49.98	13.94	88/0202
+Zákolany	50.20	14.25	88/0203
+Šanov	49.05	17.90	90/0724
+Horní Kruty	49.92	14.96	88/0204
+Kamenec u Poličky	49.71	16.23	86/0533
+Čelčice	49.41	17.19	84/0713
+Bílovice-Lutotín	49.51	17.04	84/0713
+Lom u Tachova	49.82	12.69	87/0327
+Ratenice	50.09	15.06	88/0204
+Šemnice	50.24	12.98	81/0412
+Drhovle	49.33	14.04	79/0314
+Tovéř	49.64	17.32	84/0712
+Libočany	50.33	13.51	89/0424
+Pravlov	49.06	16.49	78/0643
+Radkov	49.83	17.77	85/0805
+Roudná	49.30	14.72	79/0317
+Adamov	49.00	14.54	79/0311
+Velké Kunětice	50.32	17.26	84/0711
+Běstvina	49.84	15.60	86/0531
+Dyje	48.85	16.12	78/0647
+Kravsko	48.92	15.99	78/0647
+Luběnice	49.58	17.12	84/0712
+Rozsochatec	49.67	15.63	80/0631
+Skuhrov	50.68	15.21	83/0512
+Horní Dvořiště	48.60	14.41	79/0312
+Jesenice	49.61	14.48	88/020B
+Knovíz	50.21	14.14	88/0203
+Ktiš	48.92	14.13	79/0315
+Nemojov	50.47	15.75	82/0525
+Velichov	50.28	13.01	81/0412
+Věteřov	49.03	17.06	78/0645
+Zdemyslice	49.61	13.52	87/0324
+Haňovice	49.68	17.05	84/0712
+Lipno	50.30	13.68	89/0424
+Vráto	48.99	14.53	79/0311
+Žalhostice	50.52	14.09	89/0423
+Lochenice	50.27	15.82	82/0521
+Počepice	49.60	14.38	88/020B
+Vlastějovice	49.73	15.17	88/0205
+Vřesová	50.26	12.70	81/0413
+Bezděkov nad Metují	50.51	16.23	82/0523
+Budišovice	49.86	18.04	85/0805
+Krnsko	50.37	14.86	88/0207
+Lásenice	49.07	14.97	79/0313
+Pavlice	48.97	15.90	78/0647
+Semčice	50.37	15.01	88/0207
+Tasov	48.91	17.43	78/0645
+Hrubý Jeseník	50.25	15.09	88/0208
+Okrouhlo	49.92	14.45	88/020A
+Nemanice	49.44	12.72	87/0321
+Borová Lada	48.99	13.66	79/0315
+Strážná	49.91	16.71	86/0534

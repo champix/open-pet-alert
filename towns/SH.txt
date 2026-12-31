@@ -1,0 +1,9 @@
+=01	Ascension
+=02	Saint Helena
+=03	Tristan da Cunha
+Georgetown	-7.93	-14.41	01	Corctaun|Dzhordzhtaun|Dzordztaun|Dzordztauna|Dzordztaunas|Georgetown pa Ascension|Jorjtown|cxrc thawn|jaraja ta'una|jarj tavun|jarjata'una|jojitaun
+Edinburgh of the Seven Seas	-37.07	-12.31	03
+Half Tree Hollow	-15.94	-5.72	02
+St. Paul's	-15.94	-5.72	02
+Longwood	-15.95	-5.69	02
+Jamestown	-15.92	-5.72	02

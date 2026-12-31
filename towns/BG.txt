@@ -1,0 +1,615 @@
+=38	Blagoevgrad
+=38/BLG01	Obshtina Bansko
+=38/BLG02	Obshtina Belitsa
+=38/BLG03	Obshtina Blagoevgrad
+=38/BLG11	Obshtina Gotse Delchev
+=38/BLG13	Obshtina Garmen
+=38/BLG28	Obshtina Kresna
+=38/BLG33	Obshtina Petrich
+=38/BLG37	Obshtina Razlog
+=38/BLG40	Obshtina Sandanski
+=38/BLG42	Obshtina Satovcha
+=38/BLG44	Obshtina Simitli
+=38/BLG49	Obshtina Strumyani
+=38/BLG52	Hadzhidimovo
+=38/BLG53	Obshtina Yakoruda
+=39	Burgas
+=39/BGS01	Obshtina Aytos
+=39/BGS04	Obshtina Burgas
+=39/BGS06	Obshtina Sredets
+=39/BGS08	Obshtina Kameno
+=39/BGS09	Obshtina Karnobat
+=39/BGS12	Obshtina Malko Tarnovo
+=39/BGS13	Obshtina Tsarevo
+=39/BGS15	Obshtina Nesebar
+=39/BGS17	Obshtina Pomorie
+=39/BGS18	Obshtina Ruen
+=39/BGS21	Obshtina Sozopol
+=39/BGS23	Obshtina Sungurlare
+=39/BGS27	Obshtina Primorsko
+=40	Dobrich
+=40/DOB03	Obshtina Balchik
+=40/DOB12	Obshtina General Toshevo
+=40/DOB17	Obshtina Kavarna
+=40/DOB20	Obshtina Krushari
+=40/DOB27	Obshtina Tervel
+=40/DOB28	Obshtina Dobrich
+=40/DOB29	Obshtina Shabla
+=41	Gabrovo
+=41/GAB05	Obshtina Gabrovo
+=41/GAB12	Obshtina Dryanovo
+=41/GAB29	Obshtina Sevlievo
+=41/GAB35	Obshtina Tryavna
+=42	Sofia-Capital
+=42/SOF46	Stolichna Obshtina
+=43	Haskovo
+=43/HKV09	Obshtina Dimitrovgrad
+=43/HKV11	Obshtina Ivaylovgrad
+=43/HKV17	Obshtina Lyubimets
+=43/HKV18	Obshtina Madzharovo
+=43/HKV19	Obshtina Mineralni Bani
+=43/HKV28	Obshtina Svilengrad
+=43/HKV29	Obshtina Simeonovgrad
+=43/HKV30	Obshtina Stambolovo
+=43/HKV32	Obshtina Topolovgrad
+=43/HKV33	Obshtina Harmanli
+=43/HKV34	Obshtina Haskovo
+=44	Kardzhali
+=44/KRZ02	Obshtina Ardino
+=44/KRZ08	Obshtina Dzhebel
+=44/KRZ14	Obshtina Kirkovo
+=44/KRZ15	Obshtina Krumovgrad
+=44/KRZ16	Obshtina Kardzhali
+=44/KRZ35	Obshtina Chernoochene
+=45	Kyustendil
+=45/KNL04	Obshtina Bobov Dol
+=45/KNL05	Obshtina Boboshevo
+=45/KNL27	Obshtina Kocherinovo
+=45/KNL29	Obshtina Kyustendil
+=45/KNL31	Obshtina Nevestino
+=45/KNL38	Obshtina Rila
+=45/KNL41	Obshtina Sapareva Banya
+=45/KNL48	Obshtina Dupnitsa
+=46	Lovech
+=46/LOV02	Obshtina Apriltsi
+=46/LOV17	Obshtina Letnitsa
+=46/LOV18	Obshtina Lovech
+=46/LOV19	Obshtina Lukovit
+=46/LOV33	Obshtina Teteven
+=46/LOV34	Obshtina Troyan
+=46/LOV36	Obshtina Ugarchin
+=46/LOV38	Obshtina Yablanitsa
+=47	Montana
+=47/MON02	Obshtina Berkovitsa
+=47/MON04	Obshtina Boychinovtsi
+=47/MON07	Obshtina Brusartsi
+=47/MON11	Obshtina Valchedram
+=47/MON12	Obshtina Varshets
+=47/MON14	Obshtina Georgi Damyanovo
+=47/MON24	Obshtina Lom
+=47/MON26	Obshtina Medkovets
+=47/MON29	Obshtina Montana
+=47/MON36	Obshtina Chiprovtsi
+=47/MON38	Obshtina Yakimovo
+=48	Pazardzhik
+=48/PAZ03	Obshtina Batak
+=48/PAZ04	Obshtina Belovo
+=48/PAZ06	Obshtina Bratsigovo
+=48/PAZ08	Obshtina Velingrad
+=48/PAZ14	Obshtina Lesichovo
+=48/PAZ19	Obshtina Pazardzhik
+=48/PAZ20	Obshtina Panagyurishte
+=48/PAZ21	Obshtina Peshtera
+=48/PAZ24	Obshtina Rakitovo
+=48/PAZ29	Obshtina Septemvri
+=48/PAZ32	Obshtina Strelcha
+=49	Pernik
+=49/PER08	Obshtina Breznik
+=49/PER19	Obshtina Zemen
+=49/PER32	Obshtina Pernik
+=49/PER36	Obshtina Radomir
+=49/PER51	Tran
+=50	Pleven
+=50/PVN03	Obshtina Belene
+=50/PVN08	Obshtina Gulyantsi
+=50/PVN10	Obshtina Dolna Mitropolia
+=50/PVN11	Obshtina Dolni Dabnik
+=50/PVN16	Obshtina Levski
+=50/PVN21	Obshtina Nikopol
+=50/PVN23	Obshtina Iskar
+=50/PVN24	Obshtina Pleven
+=50/PVN27	Obshtina Pordim
+=50/PVN37	Obshtina Cherven Bryag
+=50/PVN39	Obshtina Knezha
+=51	Plovdiv
+=51/PDV01	Obshtina Asenovgrad
+=51/PDV07	Obshtina Brezovo
+=51/PDV12	Obshtina Kaloyanovo
+=51/PDV13	Obshtina Karlovo
+=51/PDV15	Obshtina Laki
+=51/PDV22	Obshtina Plovdiv
+=51/PDV23	Obshtina Parvomay
+=51/PDV25	Obshtina Rakovski
+=51/PDV28	Obshtina Sadovo
+=51/PDV33	Obshtina Saedinenie
+=51/PDV37	Obshtina Hisarya
+=51/PDV39	Obshtina Krichim
+=51/PDV40	Obshtina Perushtitsa
+=51/PDV41	Obshtina Stamboliyski
+=52	Razgrad
+=52/RAZ11	Obshtina Zavet
+=52/RAZ14	Obshtina Isperih
+=52/RAZ16	Obshtina Kubrat
+=52/RAZ17	Obshtina Loznitsa
+=52/RAZ26	Obshtina Razgrad
+=52/RAZ29	Obshtina Samuil
+=52/RAZ36	Obshtina Tsar Kaloyan
+=53	Ruse
+=53/RSE03	Obshtina Borovo
+=53/RSE05	Obshtina Vetovo
+=53/RSE08	Obshtina Dve Mogili
+=53/RSE13	Obshtina Ivanovo
+=53/RSE27	Obshtina Ruse
+=53/RSE33	Obshtina Slivo Pole
+=53/RSE37	Obshtina Tsenovo
+=54	Shumen
+=54/SHU07	Obshtina Venets
+=54/SHU10	Obshtina Varbitsa
+=54/SHU11	Obshtina Hitrino
+=54/SHU18	Obshtina Kaolinovo
+=54/SHU19	Obshtina Kaspichan
+=54/SHU21	Obshtina Nikola-Kozlevo
+=54/SHU22	Obshtina Novi Pazar
+=54/SHU23	Obshtina Veliki Preslav
+=54/SHU25	Obshtina Smyadovo
+=54/SHU30	Obshtina Shumen
+=55	Silistra
+=55/SLS01	Obshtina Alfatar
+=55/SLS07	Obshtina Glavinitsa
+=55/SLS10	Obshtina Dulovo
+=55/SLS15	Obshtina Kaynardzha
+=55/SLS31	Obshtina Silistra
+=55/SLS32	Obshtina Sitovo
+=55/SLS34	Obshtina Tutrakan
+=56	Sliven
+=56/SLV11	Obshtina Kotel
+=56/SLV16	Obshtina Nova Zagora
+=56/SLV20	Obshtina Sliven
+=56/SLV24	Obshtina Tvarditsa
+=57	Smolyan
+=57/SML02	Obshtina Banite
+=57/SML05	Obshtina Borino
+=57/SML09	Obshtina Devin
+=57/SML10	Obshtina Dospat
+=57/SML11	Obshtina Zlatograd
+=57/SML16	Obshtina Madan
+=57/SML18	Obshtina Nedelino
+=57/SML27	Obshtina Rudozem
+=57/SML31	Obshtina Smolyan
+=57/SML38	Obshtina Chepelare
+=58	Sofia
+=58/SFO06	Obshtina Bozhurishte
+=58/SFO07	Obshtina Botevgrad
+=58/SFO09	Obshtina Godech
+=58/SFO10	Obshtina Gorna Malina
+=58/SFO16	Obshtina Dragoman
+=58/SFO17	Obshtina Elin Pelin
+=58/SFO18	Obshtina Etropole
+=58/SFO20	Ihtiman
+=58/SFO24	Obshtina Koprivshtitsa
+=58/SFO26	Obshtina Kostinbrod
+=58/SFO34	Obshtina Pravets
+=58/SFO39	Obshtina Samokov
+=58/SFO43	Obshtina Svoge
+=58/SFO45	Obshtina Slivnitsa
+=58/SFO47	Obshtina Zlatitsa
+=58/SFO54	Obshtina Anton
+=58/SFO55	Obshtina Pirdop
+=58/SFO56	Obshtina Mirkovo
+=58/SFO57	Obshtina Chavdar
+=58/SFO58	Obshtina Chelopech
+=58/SFO59	Obshtina Dolna Banya
+=59	Stara Zagora
+=59/SZR04	Obshtina Bratya Daskalovi
+=59/SZR07	Obshtina Galabovo
+=59/SZR12	Obshtina Kazanlŭk
+=59/SZR22	Obshtina Maglizh
+=59/SZR23	Obshtina Opan
+=59/SZR24	Obshtina Pavel Banya
+=59/SZR27	Obshtina Radnevo
+=59/SZR31	Obshtina Stara Zagora
+=59/SZR36	Obshtina Chirpan
+=59/SZR37	Obshtina Gurkovo
+=59/SZR38	Obshtina Nikolaevo
+=60	Targovishte
+=60/TGV02	Obshtina Antonovo
+=60/TGV22	Obshtina Omurtag
+=60/TGV23	Obshtina Opaka
+=60/TGV24	Obshtina Popovo
+=60/TGV35	Obshtina Targovishte
+=61	Varna
+=61/VAR01	Obshtina Avren
+=61/VAR02	Obshtina Aksakovo
+=61/VAR04	Obshtina Beloslav
+=61/VAR05	Obshtina Byala
+=61/VAR06	Obshtina Varna
+=61/VAR08	Obshtina Vetrino
+=61/VAR09	Obshtina Valchidol
+=61/VAR13	Obshtina Dolni Chiflik
+=61/VAR14	Obshtina Devnya
+=61/VAR16	Obshtina Dalgopol
+=61/VAR24	Obshtina Provadia
+=61/VAR26	Obshtina Suvorovo
+=62	Veliko Tarnovo
+=62/VTR04	Obshtina Veliko Tŭrnovo
+=62/VTR06	Obshtina Gorna Oryahovitsa
+=62/VTR13	Obshtina Elena
+=62/VTR14	Obshtina Zlataritsa
+=62/VTR20	Obshtina Lyaskovets
+=62/VTR22	Obshtina Pavlikeni
+=62/VTR26	Obshtina Polski Trambesh
+=62/VTR28	Obshtina Svishtov
+=62/VTR31	Obshtina Strazhitsa
+=62/VTR32	Obshtina Suhindol
+=63	Vidin
+=63/VID01	Obshtina Belogradchik
+=63/VID03	Obshtina Boynitsa
+=63/VID06	Obshtina Bregovo
+=63/VID09	Obshtina Vidin
+=63/VID15	Obshtina Gramada
+=63/VID16	Obshtina Dimovo
+=63/VID22	Obshtina Kula
+=63/VID25	Obshtina Makresh
+=63/VID30	Obshtina Novo Selo
+=63/VID33	Obshtina Ruzhintsi
+=63/VID37	Obshtina Chuprene
+=64	Vratsa
+=64/VRC05	Obshtina Borovan
+=64/VRC08	Obshtina Byala Slatina
+=64/VRC10	Obshtina Vratsa
+=64/VRC20	Obshtina Kozloduy
+=64/VRC21	Obshtina Krivodol
+=64/VRC27	Obshtina Mezdra
+=64/VRC28	Obshtina Mizia
+=64/VRC31	Obshtina Oryahovo
+=64/VRC32	Obshtina Roman
+=64/VRC35	Obshtina Hayredin
+=65	Yambol
+=65/JAM03	Obshtina Bolyarovo
+=65/JAM07	Obshtina Elhovo
+=65/JAM22	Obshtina Straldzha
+=65/JAM26	Obshtina Yambol
+Sofia	42.70	23.32	42/SOF46	Safija|Serdica|Sofi|Sofiae|Sofie|Sofii|Sofij|Sofija|Sofija osh|Sofijo|Sofio|Sofiya|Sofja|Sofya|Soifia|Sophia|Sredets|Suofeje|Szofia|Ulpia Serdica|cohviya|saphiya|seaphiya|sofeiy|sofi'a|sophiya|sopia|suo fei ya|swfya|swfyh|swpyh
+Plovdiv	42.15	24.75	51/PDV22	Eumolpias|Filiba|Filibe|Filipe|Filipopol|Filipopul|Filippopol|Filippopol'|Filippopoli|Flavia|Julia|Philippopel|Philippopoli|Philippopolis|Philippoupole|Pinople|Plodin|Ploudin|Plovdin|Plovdiva|Plovdivas|Plowdiw|Poulpoudeva|Płowdiw|Sinople|Trimontium|Ulpia|Vinipoppolis|blwfdyf|peullobeudipeu|phlx fdif|plobhadibha|plovadiva|plovhadivha|plwbdyb|plwdyw|plwwdyf|plwwdyw|pu luo fu di fu|purovudifu
+Varna	43.22	27.91	61/VAR06	Barna|Odessos|Odessus|Stalin|Varna khot|Varnae|Warna|baleuna|bharna|farna|varana|varina|vharna|vuaruna|wa er na|war na
+Burgas	42.51	27.47	39/BGS04	Boergas|Bourgas|Bournkas|Burgas khot|Burgasa|Burgasas|Burgaso|Burgasz|Burgaz|Burghaz|Burqas|Mpournkas|bargasa|brgas|bu er jia si|buleugaseu|buragasa|burgasi|burigasi|burugasu|bwrgas|bwrghas|bwrgs
+Stara Zagora	42.43	25.64	59/SZR31	Eski Zagra|Stara Sagora|Stara-Zagora|Stara-Zagorae|astara zagwra|jiu zha ge la|satara zagora|seutalajagola|sitara zagora|stara jagora|stara zaghwra|stara zagwra
+Ruse	43.85	25.95	53/RSE27	Roese|Rouse|Rousse|Roustchouk|Ruschuk|Ruschuq|Rusciuk|Rusclink|Ruscuk|Rushchuk|Rushtuk|Russe|Rustcuk|Rustschuk|Rusze|Ruzo|Saray-Makhle|Sexantaprista|lu sai|luse|ru se|rwsh|rwsh  blgharstan
+Pleven	43.42	24.62	50/PVN24	Plevenas|Plevna|Plevne|Plewen|Plyeven|blfn|peulleben|plbn|plebhena|plevena|plwn|plwyn
+Sliven	42.69	26.33	56/SLV20	Islimea|Islimiye|Islimje|Slivenas|Slivno|Sliwen|aslmyh|aslywn|salivena|seulliben|si li wen|siliveni
+Pernik	42.60	23.03	49/PER32	Dimitrovo|Pernikas|brnyk|paranika|parnika|pei er ni ke|peleunikeu|per nik|pernika|peruniku|prnk|prnyk
+Shumen	43.27	26.92	54/SHU30	Choumen|Kolarovgrad|Schumen|Shoumen|Shumla|Sjumen|Sumen|Sumla|Sumnu|shumeni|shwmn|sumena
+Dobrich	43.56	27.83	40/DOB28	Bazargic|Dobric|Dobrici|Dobricius|Dobricz|Dobritch|Dobritj|Dobrits|Dobritsch|Dobritsj|Dobritx|Dobrych
+Blagoevgrad	42.01	23.10	38/BLG03	Blagoeugrad|Blagoewgrad|Blagojevgrad|Blagojevgradas|Blagojewgrad|Blankoevnkrant|Blaqoyevqrad|Błagojewgrad|Djumaja|Dzhumaya|Dzuma|Dzumaja
+Haskovo	41.93	25.56	43/HKV34	Chaskoi|Chaskovas|Chaskovo|Chaskowo|Haskioj|Haskoy|Khaskava|Khaskovo|ha si ke wo|hasakovo|haseukobo|haskobho
+Yambol	42.48	26.50	65/JAM26	Iambol|Jambol|Jamboli|Yampolis|iyambala|yamabola|yambwl|yanboru
+Veliko Tŭrnovo	43.08	25.63	62/VTR04	Tarnovo|Tarnowo|Ternovo|Tirnovo|Trnova|Trnovo|Turnovo|Veliko Trnovo|Veliko Tarnovo|Veliko Tirnovo|Veliko Tyrnovo|Veliko Tırnovo
+Pazardzhik	42.20	24.33	48/PAZ19	Pasardschik|Pasardshik|Pazarcik|Pazarcık|Pazardjik|Pazardsjik|Pazardzik|Pazardzikas|Pazardzjik|Pazari|Pazartzik|Tatar Bazardzik
+Asenovgrad	42.02	24.87	51/PDV01	Assenovgrad|Assenovgrade|Assenowgrad|Stanimaka
+Vratsa	43.21	23.56	64/VRC10	Ivraca|Vraca|Vracae|Vrata|Vratca|Vrattsa|Vratza|Wraca|Wraza|beulacha|bhratsa|fratsa
+Gabrovo	42.87	25.32	41/GAB05	Gabrava|Gabrova|Gabrovas|Gabrowo|Nkamprovo|gabarovo|gabeulobo|gabirovo|gabrobho|gabrww|gabrwww|gaburovuo
+Kazanlak	42.62	25.40	59/SZR12	Kasanlak|Kazanlk|Kazanlako|Kazanlek|Kazanlik|Kazanluk|Kazanlyk|Kazanlık|Kazanłyk
+Montana	43.41	23.22	47/MON29	Ferdinand|Ferdinandovo|Golyama Kutlovitsa|Khristo Mikhaylov|Kutlovica|Kutlu Vice|Mikhailovgrad|Mikhaylovgrad|Montanae|Velika Kutlovica|mantana|meng ta na
+Kyustendil	42.28	22.69	45/KNL29	Keustendil|Kioustendil|Kioustentil|Kjustendil|Koestendil|Kostendil|Kuestendil|Kustendil|ki'usatendila|ki'ustendila|kyustendila|kyusutendiru
+Kardzhali	41.65	25.37	44/KRZ16	Exrdzhali|Kardjali|Kardschali|Kardshali|Kardzali|Kardzjali|Kartzali|Kerdzalai|Kerdzhali|Kerjali|Kircaali|Kirdjalu
+Dimitrovgrad	42.05	25.60	43/HKV09	Dimitrovgradas|Dimitrowgrad|Ntimitrovnkrant|dimiteulobeugeuladeu|dymytrwfgrad  blgharstan|ji mi te luo fu ge lei
+Vidin	43.99	22.88	63/VID09	Vidinas|Vidine|Vidinu|Vintin|Widin|Widyn|bhidina|bidin|fydn|vidina|vidini|vuidin
+Targovishte	43.25	26.57	60/TGV35	Eski Cuma|Eski Djoumaia|Eski Dschumaja|Eski Dzhumaya|Eski Dzuma|Eski Dzumaja|Eski Dzumaya|Targovichte|Targovisjte|Targoviste|Targovixte|Targowischte
+Dupnitsa	42.26	23.12	45/KNL48	Doepnitsa|Doupnitsa|Doupnitza|Dubnica|Dupnica|Dupnicja|Dupnita|Dupnitza|Dupniza|Marek|Ntoupnitsa|Stanke Dimitrov
+Gorna Oryahovitsa	43.13	25.70	62/VTR06	Gorna Orehovica|Gorna Orehovitsa|Gorna Orehovitza|Gorna Orekhovitsa|Gorna Oriahovica|Gorna Orjakhovica|Gorna Orjechovica|Gorna Oryakhovitsa|Gorna-Orechowiza|Gorna-Oryekhovitsa|Gorno Oryakhovitsa
+Petrich	41.40	23.21	38/BLG33	Petric|Petrich'|Petrici|Petricius|Petricz|Petritch|Petrits|Petritsch|Petritsi|Petritsj|bytrytsh|pei te li qi
+Smolyan	41.57	24.71	57/SML31	Paschmaklii|Pashmakla|Pashmakli|Pasmakli|Pasmakly|Smolian|Smoljan|samoli'ana|smoliyana|smolyana|smwlyan|smwlyn
+Karlovo	42.63	24.80	51/PDV13	Grad Karlove|Karliova|Karlovas|Karlowo|Karlıova|Karłowo|Levskigrad|ka er luo wo|kaleullobo|karlwww|karurovuo|qrlwbw
+Svishtov	43.62	25.35	62/VTR28	Novae|Novensis Moesia Civitas|Sistov|Sistova|Staklen|Steklen|Sveyestov|Svisclov|Svishhov|Svislova|Svistov|Svistovo
+Silistra	44.12	27.26	55/SLS31	Dristra|Durostorum|Silistrae|Silistre|Silistria|Szilisztra|shirisutora|si li s tra|silisitira|silistara|silliseuteula|sylstra
+Razgrad	43.53	26.52	52/RAZ26	Rasgrad|Razgradas|Raznkrant|la zi ge lei|lajeugeuladeu|rajagrada|razghrad|razugurato
+Sandanski	41.57	23.28	38/BLG40	Sveti Vrac|Sveti Vrach|Sveti-Vratch|Sweti Wratsch|Xanne Sandanski|Yane Sandanski
+Lovech	43.13	24.72	46/LOV18	Lavech|Lofca|Lovca|Lovcha|Lovec|Lovecas|Loveci|Lovetch|Lovetj|Lovets|Lovetsj|Lowecz
+Asparuhovo	43.18	27.89	61/VAR06	Asparukhovo
+Samokov	42.34	23.56	58/SFO39	Samakov|Samokow|Samovkov
+Sevlievo	43.02	25.10	41/GAB29	Savlievo|Seljvi|Selvi|Sevelijevo|Sevlijevo|Sewliewo
+Nova Zagora	42.48	26.02	56/SLV16	Eni Zagra|Ienizagra|Jeni Saghra|Jeni Zagra|Nova-Zagora|Nowa Sagora|Nowa Zagora|Yeni Sagra|Yeni Zagra|nobajagola|nwwa zagwra|xin zha ge la
+Troyan	42.89	24.72	46/LOV34	Comuna Troian|Gmina Trojan|Obshhina Trojan|Troian|Trojan|Troyan Municipality|te luo yang shi
+Aytos	42.70	27.25	39/BGS01	Aitos|Ajtos
+Botevgrad	42.91	23.79	58/SFO07	Orchanie|Orhanie|Orhanje|Orkhanie
+Gotse Delchev	41.57	23.73	38/BLG11	Ano Nevrokopi|Goce Delcev|Goce Delcevas|Goce Delchev|Goce Delczew|Goce Dełczew|Goce-Delchev|Gote Delcev|Gotse Deltchev|Gotse Deltsev|Gotse Deltsjev|Gotsi Delchev
+Velingrad	42.03	23.99	48/PAZ08	Velingradas|Velinkrant|Welingrad|bellingeuladeu|bhelinagrada|fylynghrad|velinagrada|vueringurato|wei lin ge lei|wlyngrad|wylngrad
+Karnobat	42.65	26.98	39/BGS09	Karnabat|Karnobatski prokhod|Poljanovgrad|Polyanovgrad
+Panagyurishte	42.50	24.19	48/PAZ20	Otalkioj|Panaghiourichte|Panaghurichte|Panagiuriste|Panagjurisce|Panagjurischte|Panagjurishe|Panagjurishhe|Panagjuriste|Panagyurishche|banaghywryshty|panagi'urisate
+Harmanli	41.93	25.90	43/HKV33	Charmanlii|Harmanlii|Harmanlu|Harmanly|Hermanli|Kharmanli|Kharmanlii|Kharmanliy
+Peshtera	42.03	24.30	48/PAZ21	Momarsko|Pechtera|Pescera|Peschtera|Peshchera|Peshhera|Pestera|byshtyra|pesatera|peshutera|pyshtyra
+Lom	43.83	23.24	47/MON24	Aligina Makhala|Dzhembek Makhala|Kalen Potok|Lom Palanka|Nikolaevo|Nikolaewo|lama|loma|lwm|romu
+Parvomay	42.10	25.22	51/PDV23	Borisograd|Borisovgrad|Borissograd|Borissovgrade|Borissowgrad|Hadzi Ejles|Hadzi-Eles|Hadzi-Jeiles|Khadzhi Eiles|Khadzhi-Eles|Pervomaj|Purvomai
+Svilengrad	41.77	26.20	43/HKV28
+Popovo	43.35	26.23	60/TGV24	Popkioj|Popkioy|Popovas|Popowo|bo bo wo|pwpwbw|pwpwww  blgharstan
+Rakovski	42.29	24.97	51/PDV25	General Nikolaevo|Kaluchlii|Kilicli|Kılıçlı
+Chirpan	42.20	25.33	59/SZR36	Cirpan|Tchirpan|Tschirpan
+Berkovitsa	43.24	23.13	47/MON02	Berkovica|Berkovich|Berkovitsa Municipality|Berkovitsay|Berkovitza|Berkowiza|Comuna Berkovita|Gmina Berkowica|Obshhina Berkovica|Obstina Berkovica|bei er ke wei cha shi|brkwfytsa
+Radnevo	42.30	25.93	59/SZR27	Radne Machale|Radne Makhle|Radne-Makhala|Radnewo
+Radomir	42.55	22.97	49/PER36	Radomiras|la duo mi er|ladomileu|radomiru|radwmyr
+Ihtiman	42.44	23.82	58/SFO20	Ichtiman|Ikhitman|Ikhtiman
+Tryavna	42.87	25.50	41/GAB35	Treavna|Trevna|Trewna|Triavna|Trjavna|Trjawna|Tryevna|te li ya fu na|toryavuna|tryawna
+Provadia	43.18	27.44	61/VAR24	Pravodi|Provadidija|Provadija|Provadiya|Prowadija
+Pomorie	42.56	27.63	39/BGS17	Ahiolo|Akhillo|Akhilu|Akhiolo|Anchialo|Anchialos|Anchijelo|Anchilejo|Anhialo|Anhiolo|Ankhelu|Ankhialo
+Nesebar	42.66	27.74	39/BGS15	Mesembria|Mesembrija|Mesemvria|Mesemvrija|Mesemvriya|Messemvria|Messemvrija|Messemwria|Misevrin|Misivri|Misivria|Missevriya
+Novi Pazar	43.35	27.20	54/SHU22	Eni Bazar|Eni Pazar|Jenibazar|Novi-Paza|Nowi Pasar
+Balchik	43.42	28.16	40/DOB03	Balchiq|Balcic|Baltchik|Baltschik
+Cherven Bryag	43.28	24.08	50/PVN37	Cerven-Breg|Cherven Breg|Cherven brjag|Cherven-Breg|Cherven-Bryeg|Cherveni Bryag|Cherveni-Bjerg|Kizil Cay|Kızıl Çay|Qizil Cay|Qızıl Çay|Tcherven Bryag
+Razlog	41.89	23.47	38/BLG37	Mahomia|Mehomia|Mekhomija|Mekhomiya|Pazlog|Raslog|Raslug|Razlogas|Razłog|la zi luo ge|razlwg|razlwgh
+Kostinbrod	42.82	23.22	58/SFO26
+Stamboliyski	42.13	24.53	51/PDV41	Gara Krichim|Krichim|Novi Krichim|Stambolijski|Stamoboliyski
+Mezdra	43.14	23.71	64/VRC27	Mesdra|Mezhdra|Mizara|mei zi de la|mezudora|myzdra|mzdra
+Levski	43.37	25.13	50/PVN16	Kara Agach|Lewski|Turski Karaagach
+Kozloduy	43.78	23.73	64/VRC20	Koslodui|Kosloduj|Kozlodouy|Kozlodui|Kozloduj|Kozlodujus|Kozloudoui|Kozludui|Kozłoduj|ke zi luo du yi|kojalodu'i|kojeullodu-i
+Kavarna	43.44	28.34	40/DOB17	Cavarna|Kawarna|kabharna|kafarna|kavarana|kavarina|kavuaruna|kawrna
+Pavlikeni	43.24	25.32	62/VTR22	Pavlikem|Pavlikene|Pavlikeniai|Pawlikeni|pa fu li kai ni|pavurikeni|pawlykny
+Etropole	42.83	24.00	58/SFO18	Etropolje|Jetropole|ai te luo bo lai|atrwpwlh
+Teteven	42.92	24.27	46/LOV33	Tetevene|Tetewene
+Elhovo	42.17	26.57	65/JAM07	Elchovo|Elchowo|Elkhovo|Kasul-Agac|Kazul-Agach|Kizilagac|Kuzul Indzhe|Kuzul-Agach
+Byala Slatina	43.47	23.93	64/VRC08	Bela Slatina|Biela Slatina|Bjala Slatina|Bjela Slatina|Byela-Slatina
+Lukovit	43.20	24.17	46/LOV19	Gorni Lukovit|Loukovit|Lukowit
+Zlatni Pyasatsi	43.28	28.04	61/VAR06	Golden Sands|Goldstrand|Zlatni pjasuci|Zlote Piaski|Zolotye Peski|Złote Piaski
+Isperih	43.72	26.83	52/RAZ14	Isperich|Isperikh|Kemallar|Kemanlar
+Sredets	42.35	27.18	39/BGS06	Grudovo|Kara-Bunar|Sradets|Sredec|Sredetz|Sredez|Sryedets
+Veliki Preslav	43.17	26.82	54/SHU23	Eski Stambid|Eski Stambolluk|Eski-Stambul|Preslav|Preslaw|Prieslav|Prjeslav|Weliki Preslaw|Weliki Presław
+Bansko	41.84	23.49	38/BLG01	Banjska|Banjsko|Bans'ko|Banskas|Banysko|ban si ke|banseuko|banskw|bansuko|bnsqw
+Tutrakan	44.05	26.61	55/SLS34	Turtucaia|Turtukai|Tutrakanas|Tutrakhan|toutorakan|ttrakan|tu te la kan|tutirakani|tutrakana|twtrakan
+Omurtag	43.10	26.42	60/TGV22	Omortag|Osman-Pazar|Osmanbazar
+Kubrat	43.80	26.50	52/RAZ16	Balbunar|kubarata|kubirati|kubrata|kuburato|kwbrat
+Svoge	42.97	23.35	58/SFO43	Svogbe|Svoghe|Svogja|Svogje|Swoge
+Krichim	42.05	24.47	51/PDV39	Kricim|Kricima|Krinchim|Kritchim|Kritschim|Krizim|Kroma
+Lyaskovets	43.11	25.73	62/VTR20	Leskovec|Leskovets|Leskovetz|Leskowez|Ljaskovec|Ljeskovec|Lyaskovetz|Lyeskovets
+Gŭlŭbovo	42.13	25.85	59/SZR07	Duvadzhizliy|Galab|Galabovo|Galob|Gelub|Gilib|Gulab|Gulub|Kum Duvandzhii
+Rakitovo	41.99	24.09	48/PAZ24	Rakitowo|rakitobho|rakitovuo|rakytwfw|rakytww
+Dryanovo	42.98	25.48	41/GAB12	Drenova|Drenovo|Drenowo|Drjanovo|Drjenovo
+Devnya	43.22	27.57	61/VAR14	Devne|Devnja|Dewnja
+Pirdop	42.70	24.18	58/SFO55	pi er duo pu|pyrdwp
+Septemvri	42.22	24.12	48/PAZ29	Sarambei|Sarambey|Saran'ovo|Saran-Bey|Saranevo|Saraniowo|Saranjevo|Saranyovo|Saran’ovo|Septemvrijci|sbtmbry|sepatemabari
+Lyubimets	41.84	26.08	43/HKV17	Khebibchevo|Lioubimetz|Ljubimec|Ljubimetz|Ljubimez|Lyubimetz
+Beloslav	43.19	27.70	61/VAR04	Belevo|Belewo|Beloslaw|Belovo|Bielevo|Bjelevo|Byelevo|Gebedze|Gebedzhe|belosalava|belosilavi|beloslabha
+Hisarya	42.50	24.70	51/PDV37	Banja|Banya|Chissar|Hisar|Hisar Kjuselere|Hissar|Husar|Khisar|Khisar-Kyuselere|Khisar-Momina Banya|Khisarja|Khisarya
+General Toshevo	43.70	28.04	40/DOB12	Casim|General Tochevo|General Tosevo|General-Toshevo|Ion Gheorghe Duca|Kasamkioi|Kassalkioi|Kasum|Kasumk'oy|Kasŭmk’oy|Malovets|Mamucichioi
+Slivnitsa	42.85	23.04	58/SFO45	Slivica|Slivnica|Slivnitza|Sliwniza|salivanitasa|silivinitisa|slibhanitsa|slivanitsa|slyfnytsa|slywntsa|surivunitsua
+Varshets	43.19	23.29	47/MON12	Varshec|Varshetz|Vershets|Vresec|Vrsec|Vrshets|Vursec|Vurshec|Vurshets|Warschez|bharsetasa|farshts
+Belene	43.65	25.13	50/PVN03	Beleke|Belina|Bjelene|Byelene
+Devin	41.74	24.40	57/SML09	D'ovlen|Devine|Dewin|Djovlen|Dyevin|dai wen|dwwyn|dwyn  blgharstan
+Simeonovgrad	42.03	25.83	43/HKV29	Maritsa|Seimen|Sejmen|Semenli|Seymen
+Elin Pelin	42.67	23.60	58/SFO17	Novoselci|Novoseltsi|Novosseltzi|Nowosselzi|Vlavo Trichkov
+Zlatograd	41.38	25.10	57/SML11	Dara-Dere|Daridere|Darıdere|Slatograd|Zlatograde|Zlatonkrant|Zlatoqrad|Złatograd|jlatograda|zalatograda|zi la tuo ge lei|zlatograda
+Dolni Chiflik	42.99	27.72	61/VAR13	Dolen Chiflik|Dolen Tchiflik|Dolni Chifl|Dolni Chiftlik|Dolni Ciflik|Dolni Tchiftlik|Dolni-Chnflik|Dolni-Tschiflik|Georgi Traykov
+Aksakovo	43.26	27.82	61/VAR02	Adzemler|Adzhemler|Aksakov|Aksakovo Municipality|Aksakowo|Comuna Aksakovo|Gmina Aksakowo|Obshhina Aksakovo|a ke sa ke wo shi|aksakaww
+Knezha	43.50	24.08	50/PVN39	Kneja|Knesha|Kneza|Knizha|Knjeza|Knyazha
+Tervel	43.75	27.41	40/DOB27	Comuna Tervel|Curt Bunar|Curtburnar|Dshami Machala|Gmina Terwel|Gmina Terweł|Kurt Bunar|Municipio de Tervel|Obshhina Tervel|Tervel Municipality|tai er wei er shi|terabhela
+Dulovo	43.82	27.15	55/SLS10	Acadanlar|Accadanlar|Ak-Kadunlar|Akkadanlar|Dulowo|Inatra-Mahle
+Simitli	41.88	23.12	38/BLG44	Izvoritye|Izworit|Simeti|Simetli|Simetlu|Simitle|Simitlii|Simitly Gare
+Tvarditsa	42.70	25.90	56/SLV24	Tvardica|Tvarditza|Tverditsa|Tvrdica|Tvrditsa|Tvurdica|Tvurditsa|Twardiza
+Topolovgrad	42.08	26.33	43/HKV32	Kavakli|Kavaklii|Kavakly|Topolovgrade|Topolowgrad|Topołowgrad|tuo bo luo fu ge lei|twpwlwfgrad
+Saedinenie	42.27	24.55	51/PDV33	Golemo Konare|Goljamo Konare|Goljemo Konare|Goljemo Konari|Golyamo Konare|Golyemo-Konare|Suedinenie
+Kotel	42.88	26.45	56/SLV11	Kazan
+Lozen	42.60	23.48	42/SOF46
+Bobov Dol	42.36	23.00	45/KNL04	Bobor-Dol|Bobov-Dol Mina|Bobovdol|Bobow Dol|bwbwf dwl
+Tsarevo	42.17	27.85	39/BGS13	Carevo|Michurin|Tzarevo|Vasiliko|Zarewo
+Elena	42.93	25.88	62/VTR13	Jelena|ai lun na|alna  blgharstan|erena
+Yakoruda	42.03	23.68	38/BLG53	Jakoruda|Johurut|Jokoruda|Yokoruda
+Straldzha	42.60	26.68	65/JAM22	Straldsha|Straldza
+Zlatitsa	42.72	24.13	58/SFO47	Slatiza|Zlatica|Zlatitza|Zlatiza
+Strazhitsa	43.23	25.97	62/VTR31	Kada K'oy|Kada K’oy|Kadikioy|Strajitsa|Strajitza|Strashiza|Strazhica|Strazica
+Belogradchik	43.63	22.68	63/VID01	Belogradcik|Belogradtchik|Belogradtgchik|Bjelogradcik|Byelogradchik|bylwghradtshyk
+Polski Trambesh	43.37	25.64	62/VTR26	Polsk Trumbesh|Polski Trambech|Polski Trembes|Polski Trumbesh|Polski-Trambesch|Polski-Trembesh|Trembesh
+Madan	41.50	24.94	57/SML16	madana|madani
+Chepelare	41.73	24.68	57/SML38	Cepelare|Chepelari|Czepelare|Czepełare|Tchepelare|Tjepelare|Tschepelare|Tsepelare|Tsjepelare|cheperare|chplarh|qie pei la lei
+Perushtitsa	42.05	24.55	51/PDV40	Perishchitsa|Peruschtiza|Perushchitsa|Perushhica|Perustica
+Dalgopol	43.05	27.35	61/VAR16	Delgopol|Dulgopol|Novo-Selo
+Krumovgrad	41.47	25.65	44/KRZ15	Koshu-Kavak|Kosikavak|Kossukavak|Kossukovak|Kosu-Kavak|Kroumovgrade|Krumowgrad|krumobhagrada|krumovagrada|krwmwfjrad|krwmwwgrad|kurumovugurado
+Dolni Dabnik	43.40	24.43	50/PVN11	Diubnik|Dolni Dibnik|Dolni Dobnik|Dolni Dubnik|Dolni-Debnik|Dolni-Dubnjak
+Valchedram	43.69	23.45	47/MON11	Valchedarma|Valtchedram|Valtchidarma|Vlcdrma|Vlcedrama|Vlcedrma|Vlchedrma|Vlcidrama|Vulcedurma|Vulchedrum|Vulchedurma|Waltschedrama
+Vetovo	43.70	26.27	53/RSE05	Vetova|Vjetevo|Vyetovo|Wetowo
+Godech	43.02	23.05	58/SFO09	Glotnitsa|Godec|Godetch|Godetsch|Molak|Negolova|Staro Selo|Stoykina|Trap|Yovkina|ghwdsh|godeca
+Nedelino	41.46	25.08	57/SML18	Nedelio|Nedyelino|Uzendere|Uzun-Dere|nederino|nydlynw|nydylynw
+Oryahovo	43.74	23.96	64/VRC31	Orechovo|Orechowo|Orehovo|Orejekhovo|Orekhovo|Orjahovo|Orjakhovo|Orjechovo|Orjekhovo|Rachowo|Rakovo|Ruhovo
+Dolna Banya	42.31	23.76	58/SFO59
+Kameno	42.57	27.30	39/BGS08
+Slavyanovo	43.47	24.87	50/PVN24
+Sapareva Banya	42.29	23.26	45/KNL41
+Bratsigovo	42.02	24.38	48/PAZ06
+Suvorovo	43.33	27.60	61/VAR26
+Strelcha	42.50	24.32	48/PAZ32
+Dve Mogili	43.59	25.87	53/RSE08
+Sozopol	42.42	27.70	39/BGS21
+Debelets	43.03	25.62	62/VTR04
+Pravets	42.89	23.92	58/SFO34
+Bozhurishte	42.76	23.20	58/SFO06
+Iskar	43.46	24.26	50/PVN23
+Smyadovo	43.07	27.02	54/SHU25
+Belovo	42.21	24.02	48/PAZ04
+Kresna	41.73	23.15	38/BLG28
+Breznik	42.74	22.91	49/PER08
+Tsar Kaloyan	43.62	26.25	52/RAZ36
+Ivaylovgrad	41.53	26.12	43/HKV11
+Batak	41.94	24.22	48/PAZ03
+Shabla	43.54	28.53	40/DOB29
+Sveti Vlas	42.71	27.76	39/BGS15
+Apriltsi	42.84	24.92	46/LOV02
+Sungurlare	42.77	26.78	39/BGS23
+Dragoman	42.92	22.93	58/SFO16
+Varbitsa	42.99	26.67	54/SHU10
+Rudozem	41.49	24.85	57/SML27
+Kula	43.89	22.52	63/VID22
+Mizia	43.69	23.85	64/VRC28
+Valchidol	43.40	27.55	61/VAR09
+Krivodol	43.37	23.48	64/VRC21
+Maglizh	42.60	25.55	59/SZR22
+Kaspichan	43.32	27.17	54/SHU19
+Nikopol	43.71	24.90	50/PVN21
+Gulyantsi	43.64	24.69	50/PVN08
+Zavet	43.76	26.68	52/RAZ11
+Stara Kresna	41.80	23.18	38/BLG28
+Roman	43.15	23.92	64/VRC32
+Ardino	41.58	25.13	44/KRZ02
+Primorsko	42.27	27.76	39/BGS27
+Letnitsa	43.31	25.07	46/LOV17
+Sarnitsa	41.74	24.02	48/PAZ08
+Dolna Mitropolia	43.47	24.53	50/PVN10
+Dunavtsi	43.92	22.82	63/VID09
+Malko Tarnovo	41.98	27.52	39/BGS12
+Dzhebel	41.50	25.30	44/KRZ08
+Sarafovo	42.56	27.52	39/BGS04
+Buhovo	42.77	23.57	42/SOF46
+Laki	41.85	24.82	51/PDV15
+Slivo Pole	43.94	26.20	53/RSE33
+Kalofer	42.62	24.98	51/PDV13
+Yablanitsa	43.03	24.10	46/LOV38
+Pavel Banya	42.60	25.20	59/SZR24
+Kremikovtsi	42.78	23.50	42/SOF46
+Hadzhidimovo	41.52	23.87	38/BLG52
+Belitsa	41.95	23.56	38/BLG02
+Nikolaevo	42.63	25.80	59/SZR38
+Tran	42.84	22.65	49/PER51
+Chelopechene	42.73	23.47	42/SOF46
+Borino	41.69	24.29	57/SML05
+Byala Cherkva	43.20	25.30	62/VTR22
+Opaka	43.45	26.17	60/TGV23
+Rila	42.13	23.13	45/KNL38
+Loznitsa	43.37	26.60	52/RAZ17
+Ugarchin	43.10	24.42	46/LOV36
+Borovan	43.43	23.75	64/VRC05
+Koynare	43.35	24.13	50/PVN37
+Bregovo	44.15	22.64	63/VID06
+Gurkovo	42.67	25.80	59/SZR37
+Koprivshtitsa	42.63	24.35	58/SFO24
+Kocherinovo	42.08	23.06	45/KNL27
+Parvomaytsi	43.15	25.65	62/VTR06
+Kran	42.67	25.38	59/SZR12
+Dospat	41.64	24.16	57/SML10
+Kaloyanovo	42.35	24.73	51/PDV12
+Medkovets	43.62	23.17	47/MON26
+Yakimovo	43.63	23.35	47/MON38
+Sadovo	42.13	24.94	51/PDV28
+Topolovo	41.90	25.00	51/PDV01
+Ravda	42.64	27.68	39/BGS15
+Chepintsi	42.76	23.43	42/SOF46
+Batanovtsi	42.60	22.96	49/PER32
+Kilifarevo	42.98	25.63	62/VTR04
+Zlataritsa	43.05	25.90	62/VTR14
+Satovcha	41.62	23.98	38/BLG42
+Suhindol	43.19	25.18	62/VTR32
+Ruen	42.80	27.28	39/BGS18
+Byala	42.87	27.89	61/VAR05
+Enina	42.67	25.40	59/SZR12
+Samuil	43.52	26.75	52/RAZ29
+Koprinka	42.63	25.33	59/SZR12
+Borovo	43.50	25.81	53/RSE03
+Pordim	43.38	24.85	50/PVN27
+Tsenovo	43.54	25.66	53/RSE37
+Hayredin	43.60	23.66	64/VRC35
+Kermen	42.50	26.25	56/SLV20
+Glavinitsa	43.92	26.83	55/SLS07
+Chernomorets	42.44	27.64	39/BGS21
+Boychinovtsi	43.47	23.33	47/MON04
+Svetovrachane	42.78	23.39	42/SOF46
+Aheloy	42.65	27.65	39/BGS17
+Zemen	42.48	22.75	49/PER19
+Obzor	42.82	27.88	39/BGS15
+Brezovo	42.35	25.08	51/PDV07
+Chiprovtsi	43.38	22.88	47/MON36
+Alfatar	43.95	27.29	55/SLS01
+Mirkovo	42.70	23.98	58/SFO56
+Gramada	43.84	22.65	63/VID15
+Garmen	41.60	23.82	38/BLG13
+Boboshevo	42.15	23.00	45/KNL05
+Chelopech	42.70	24.08	58/SFO58
+Negovan	42.77	23.40	42/SOF46
+Brusartsi	43.66	23.07	47/MON07
+Krushari	43.82	27.76	40/DOB20
+Anton	42.74	24.26	58/SFO54
+Kolarovo	41.36	23.11	38/BLG33
+Shipka	42.71	25.34	59/SZR12
+Novo Selo	44.16	22.78	63/VID30
+Antonovo	43.15	26.16	60/TGV02
+Kaolinovo	43.62	27.12	54/SHU18
+Gorna Malina	42.69	23.71	58/SFO10
+Klisura	42.69	24.45	51/PDV13
+Hadzhidimitrovo	42.67	25.35	59/SZR12
+Seliminovo	42.65	26.15	56/SLV20
+Dimovo	43.74	22.73	63/VID16
+Sheynovo	42.68	25.32	59/SZR12
+Senovo	43.65	26.37	53/RSE05
+Venets	43.55	26.93	54/SHU07
+Chavdar	42.65	24.05	58/SFO57
+Balgarevo	43.40	28.41	61
+Bolyarovo	42.15	26.81	65/JAM03
+Vetrino	43.32	27.43	61/VAR08
+Mineralni Bani	41.92	25.35	43/HKV19
+Madzharovo	41.63	25.86	43/HKV18
+Gara Hitrino	43.43	26.92	54/SHU11
+Polenitsa	41.57	23.30	38/BLG40
+Banite	41.62	25.02	57/SML02
+Ruzhintsi	43.62	22.83	63/VID33
+Pliska	43.37	27.12	54/SHU19
+Bata	42.74	27.50	39/BGS17
+Lesichovo	42.36	24.11	48/PAZ14
+Komuniga	41.80	25.23	44/KRZ35
+Sitovo	44.03	27.02	55/SLS32
+Kiten	42.23	27.77	39/BGS27
+Kiten	43.08	27.32	61/VAR24
+Ahtopol	42.10	27.94	39/BGS13
+Kaynardzha	43.99	27.51	55/SLS15
+Seslavtsi	42.78	23.52	42/SOF46
+Strumyani	41.63	23.20	38/BLG49
+Gyovren	41.66	24.38	57/SML09
+Rupite	41.44	23.24	38/BLG33
+Ivanovo	43.69	25.96	53/RSE13
+Bratya Daskalovi	42.30	25.21	59/SZR04
+Nikola-Kozlevo	43.57	27.23	54/SHU21
+Podgumer	42.80	23.40	42/SOF46
+Bliznatsi	43.06	27.87	61/VAR01
+Kranevo	43.34	28.06	40/DOB03
+Klimentovo	43.37	25.60	62/VTR26
+Madara	43.28	27.10	54/SHU30
+Boynitsa	43.96	22.53	63/VID03
+Avren	43.12	27.67	61/VAR01
+Kanchevo	42.54	25.45	59/SZR12
+Chuprene	43.52	22.67	63/VID37
+Borovets	42.11	23.02	45/KNL27
+Voynegovtsi	42.80	23.42	42/SOF46
+Nevestino	42.25	22.85	45/KNL31
+Krushovene	43.64	24.40	50/PVN10
+Lokorsko	42.79	23.45	42/SOF46
+Georgi Damyanovo	43.39	23.03	47/MON14
+Vinograd	43.33	25.83	62/VTR31
+Kirkovo	41.33	25.36	44/KRZ14
+Kubratovo	42.77	23.36	42/SOF46
+Makresh	43.77	22.66	63/VID25
+Tuhovishta	41.50	24.04	38/BLG42
+Buhovtsi	43.30	26.72	60/TGV35
+Lozenets	42.21	27.81	39/BGS13
+Yasenovo	42.68	25.25	59/SZR12
+Skobelevo	42.68	25.20	59/SZR24
+Stambolovo	41.77	25.65	43/HKV30
+Polkovnik Zhelyazovo	41.46	25.68	44/KRZ15
+Dzhigurovo	41.55	23.32	38/BLG40
+Moravitsa	43.15	23.65	64/VRC27
+Dunavtsi	42.65	25.30	59/SZR12
+Opan	42.22	25.70	59/SZR23
+Porominovo	42.08	23.09	45/KNL27
+Dolna Kremena	43.17	23.73	64/VRC27
+Bov	43.03	23.38	58/SFO43
+Elkhovo	42.58	25.75	59/SZR38
+Gabrovo	41.80	25.27	44/KRZ35
+Gorichevo	43.85	26.45	52/RAZ16
+Iskar	43.67	24.45	50/PVN08
+Lakatnik	43.05	23.40	58/SFO43
+Medovene	43.77	26.52	52/RAZ16
+Spasovo	43.70	28.30	40/DOB12
+Tochilari	43.85	26.47	52/RAZ16
+Zelenikovo	42.40	25.08	51/PDV07

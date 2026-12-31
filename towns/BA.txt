@@ -1,0 +1,334 @@
+=01	Federation of B&H
+=01/3343704	Unsko-Sanski Kanton
+=01/3343706	Posavski Kanton
+=01/3343716	Tuzlanski Kanton
+=01/3343722	Zeničko-Dobojski Kanton
+=01/3343726	Bosansko-Podrinjski Kanton Goražde
+=01/3343731	Srednjobosanski Kanton
+=01/3343736	Zapadnohercegovački Kanton
+=01/3343737	Canton of Sarajevo
+=01/3343740	Kanton 10
+=02	Srpska
+=BRC	Brčko
+Sarajevo	43.85	18.36	01/3343737	Bosna-Sarai|Saarayego|Saireavo|Saraeva|Saraevo|Saraevo osh|Saragebo|Saragiebo|Saragievo|Sarajeva|Sarajevas|Sarajevs|Sarajevu|Sarajewo|Saraxevo|Saraybosna|Sarayevo|Sarayevu|Seraium|Serayevo|Szarajevo|Vrh Bosna|carayevo|sa la re wo|sai la ye fu|salayebo|saraevuo|sarajyww|sarayavea|sarayebho|sarayevho|sarayewo|sarayh ww|sarayww|sarayyfw|srayyfw|srayyww|sryybw
+Banja Luka	44.78	17.21	02	Bagnaluka|Bana Luka|Bania Louka|Bania Luka|Banialuca|Banja Luka - Bana Luka|Banja-Luka|Banja-Lukae|BanjaLucka|Banjaluka|Banjaluko|Banya Luka|ba ni ya lu ka|ban ya luk a|ban'ya luka|banaja luka|baniya luka|banja lwka|banya lwka|banyaluka
+Zenica	44.20	17.90	01	Zenicja|jenicha|jenika|se nit sa|ze ni cha|zenika|zenitsa|zenitsua|znyka|znytsa|znyzh|zynyka|zynytsa
+Tuzla	44.54	18.67	01	Donja Tuzla|Soli|Tuzl|touzura|tu ci la|tujala|tujeulla|tuzala|twzla|tzla
+Mostar	43.34	17.81	01/3343740	Mandetrium|Mostara|Mostaras|Mostari|mo si ta er|mosatara|moseutaleu|mositari|mosutaru|mwstar|mwstr
+Bihać	44.82	15.87	01/3343704	Bichacas|Bihacium|Bihacs|Bihoch|Bikhach|Bikhak|bi ha qi|bi hach|bihaca|bihachi|bihaci|bihaka
+Ilidža	43.83	18.31	01/3343737	Ilide|Ilidja|Ilidze|Ilidzha|Iliđe|irija|yi li zha
+Lukavac	44.54	18.53	01/3343716	Lukavac Muslimanski|Lukavacas|Muslimanski Lukavac|lu ka wa ci
+Bugojno	44.06	17.45	01/3343731	Bugoinas|Bugojne|Bugoyno|bugoino
+Brčko	44.87	18.82	BRC	Bercka|Brchko|Brckas|Brczko|Breucus|Bruchko|beuleuchiko|biricikwe|bracako|brchkw|brkw|brtshkw
+Bijeljina	44.76	19.21	02	Beline|Bielina|Bieline|Bijel'ina|Bijelina|bi ye li na|biierina|bijelajina|biyellina|bjljyna|blnh|byh lyna
+Prijedor	44.98	16.71	02	Grad Prijedor|Priboj|Priedor|Priedora|Prijedoras|bryjydwr|peuliyedoleu|prijedara|prijedora|prizedora|pryjdwr|pu li ye duo er
+Trebinje	42.71	18.34	02	Trebigne|Trebin'e|Trebine|Trebinye|te lei bi nie|teulebine|tirebinije|torebinye|trebije|trebinaje|trybynyh
+Travnik	44.23	17.67	01	Traunik|Travnikas|te la fu ni ke|teulabeunikeu|tiraviniki|toravuniku|trabhanika|trafnyk|travanika|trawnyk
+Doboj	44.73	18.09	02	Dobojus|doboi|doboja|doboji|duo bo yi|dwbwj|dwbwy
+Cazin	44.97	15.94	01	Cazinas|cha jin|tsuajin
+Velika Kladuša	45.18	15.81	01	Velika Kladusha|Velika-Kladusha|da ke la du sha|wlyka kldwsha|wlyqh qldwsh|wylyka kladwsha
+Visoko	43.99	18.18	01	Visokas|bisoko|vuisoko|wei suo ke
+Goražde	43.67	18.98	01	Gorajde|Gorazhda|Gorazhde|ge la ri dai|golajude|gorajude|gorazade|grazhdh|jwrajdy
+Konjic	43.65	17.96	01
+Gračanica	44.70	18.31	01	Grachanica|ge la cha ni cha|grachanytsa  bwsny w hrzgwyn
+Gradačac	44.88	18.43	01	Gradacacas|Gradachac|ge la da cha ci|guradachatsu
+Bosanska Krupa	44.88	16.15	01	Krupa|Krupa na Uni|bo si ni ya ke lu pa
+Mrkonjić Grad	44.42	17.08	02	Mrkonic Grad|Mrkonich Grad|Mrkonich-Grad|Murkonich grad|Varcar Vakuf|marakonajica garada|markonajica grada|markonjica grada|mrkwnjych grad|mrkwnytsh ghrad
+Foča	43.51	18.78	02	Focha|Foka|Srbinje|fu cha|fwja|fwka|phoka|pocha
+Zavidovići	44.45	18.15	01	Zavidovichi|zha wei duo wei qi
+Živinice	44.45	18.65	01	Zhivinice|Zhivinice Grad|ri wei ni cai
+Sanski Most	44.77	16.67	01	Sana
+Gradiška	45.14	17.25	02	Bosanska Gradiska|Gradishka|Gradiska na Savi|gradisaka|gradska|guradisuka|jradyska
+Bileća	42.88	18.43	02	Bilece|Bilecha|Bilegja|Bilica|bileka|biretsua|bylka|bylyka|bylytsa|bylzh
+Kakanj	44.13	18.12	01/3343722	Kakan|Kakan'|Kakanis|ka ka ni
+Livno	43.83	17.01	01	Cleuna|Livnas|li fu nuo|libeuno|libhano|livano|livino|lyfnw|lywnw|rivuno
+Odžak	45.02	18.32	01/3343706	Odzakas|Odzhak|Opcina Odzak|Vukosavlje|awzhak|ojaku
+Stijena	44.94	16.02	01
+Šipovo	44.28	17.09	02	Shipovo|shipovuo|sipobho|sybwfw|sypww|sypwww
+Prozor	43.82	17.61	01
+Novi Travnik	44.17	17.66	01	Novi Travnikas|Pucarevo|xin te la fu ni ke
+Ljubuški	43.20	17.55	01	Liubuskai|Ljubushki|liu bu shen ji
+Kozarska Dubica	45.18	16.81	02	Bosanska Dubica|Dubica|Dubicza|Kozarska-Dubica|bo si ni ya du bi cha|kojarasaka dubika|kojarsaka dubika|kwezarisika dubika|kwzarska dwbyka|kwzarska dwbytsa
+Derventa	44.98	17.91	02	Derbend|Dervent|dai er wen ta|daraventa|darbhenta|darventa|derivenita|deruvuenta|drbnd|drwnta|dyrfynta
+Jajce	44.34	17.27	01	Iaicia|Jaice|Jajca|Jajceh|ya yi cai|yaiche|yaitsue
+Todorovo	45.09	15.93	01	twdwrwfw
+Široki Brijeg	43.38	17.59	01	Collis Amplus|Listica|Shiroki Brieg|Shiroki Brijeg|Siroki Brieg|Siroki Brijegas|shyrwky bryg|shyrwky bryyg|silokibeuliyegeu|siroki brijega|syrwky bryj|syrwky bryjg
+Brod	45.14	17.99	02	Bosanski Brod|Brodas|Srpski Brod|birodi|brada|broda|brwd|bu luo de|burodo
+Modriča	44.96	18.30	02	Modricha
+Novi Grad	45.05	16.38	02	Bosanski Novi|Novi|nobhi grada|novi grada|nwfy jrad|nwy grad
+Sokolac	43.94	18.80	02	Sokola|Sokolacas|sokollacheu|sokoratsu
+Mionica	44.87	18.47	01	Donja Mionica|Mionica Donja
+Žepče	44.43	18.04	01	Zhepche|re pu qie
+Kiseljak	43.94	18.08	01	Kiselak|Kiseliakas|ji sai er ya ke|kiseryaku
+Potoci	43.41	17.88	01
+Fojnica	43.96	17.90	01	fwynchh
+Milići	44.17	19.09	02	Miljachi|mirichi|mlychy|mylychy|mylytsy
+Vogošća	43.90	18.34	01	Gornja Vogosca|Opcina Vogosca|Vogosa|Vogoshca|vuogoshucha|wwgwsa|wwgwshcha
+Vitez	44.15	17.79	01	Vitezas|wei te zi
+Zvornik	44.39	19.10	02	Zvonik|Zvornikas|jbornika|jeuboleunikeu|jvornika|zavoranika|zfwrnk|zfwrnyk|zi wo er ni ke|zuvuoruniku
+Donji Vakuf	44.14	17.40	01	Don'i-Vakuf|Doni Vakuf|Srbobran
+Čapljina	43.12	17.68	01	Chaplina
+Tomislavgrad	43.72	17.23	01	Duvno|Tomisavgrad|Zupanjac|tomisalavagrada|tomislabhagrada|tomislavagrada|tomisuravugurado|twmyslafjrad|twmyslawgrad
+Stolac	43.08	17.96	01	Stolacas
+Trn	44.86	17.24	02
+Tešanj	44.61	17.99	01	Tesanis|Teshan|Teshan'|tai sha ni
+Pale	43.82	18.57	02	Pale i Bosnia-Hercegovina|pa lai|palle|pare
+Maglaj	44.55	18.10	01	Maglajus
+Srbac	45.10	17.52	02	Srbacas|Srpac|Srpak|Subac|Svinjar|sarabaka|sarbaka|siribaki|srbach|srbatsh|srbk|surubattsu
+Nevesinje	43.26	18.11	02	Nevesin'e|nebeshinje|nebhesinaje|nevesije|nevesinije|nwysynyh|nyfysynyh
+Divičani	44.37	17.33	01	Divichani
+Ključ	44.53	16.78	01	Kluch|ke liu qi|kuryuchi
+Bužim	45.05	16.03	01	Buzhim
+Banovići	44.41	18.53	01/3343716	Banovic|Banovichi|Banoviciai|Banoviki|Litva|Stara Litva|ba nuo wei qi|banovuichi
+Vareš	44.16	18.33	01	Vares Grad|Varesh
+Hadžići	43.82	18.21	01	Hadziciai|Khadzici|hajichi
+Prnjavor	44.87	17.66	02	Prnavor|brnyafwr|pranajabhora|pranajavora|pranjavora|prnjawr|purunyavuoru
+Gornji Vakuf	43.94	17.59	01	Uskoplje|Vakuf Gornji
+Kneževo	44.49	17.38	02	Knezhevo|Skender Vakuf|kanejebho|knejevo|knyzyfw|knyzyww|knzhww|kunezevuo
+Vrnograč	45.16	15.95	01	Vrnograch|frnwghratsh|frnwjratsh
+Kladanj	44.23	18.69	01	Kladan'|Opshtina Kladan|kuradani
+Srebrenik	44.71	18.49	01	Srebrenikas|Srebrnica|Srebrnik
+Čelinac	44.72	17.32	02
+Podzvizd	45.17	15.87	01
+Tržačka Raštela	44.98	15.78	01	te er gu qi ka la xi te lei|trzhazhka rashtla
+Otoka	44.96	16.18	01
+Tojšići	44.48	18.79	01/3343716
+Varoška Rijeka	45.09	16.02	01
+Pećigrad	45.05	15.90	01	Pechigrad|Petsinkrant
+Omarska	44.89	16.90	02	ao ma er si ka|awmarska|omarusuka
+Laktaši	44.91	17.30	02	Banja Laktasi|Laktasai|Laktashi|Laktasi Ilidza|la ke ta xi|lakatasi|lakitasi|laktasy|rakutashi
+Gromiljak	43.97	18.06	01
+Kovači	44.45	18.21	01	Kovachi
+Teslić	44.61	17.86	02	Teslich|Teslicius|Teslik|tai si li qi|tesalika|tesiliki|teslika|tesurichi|tslych|tslytsh
+Šekovići	44.30	18.86	02	Sejkovic|Sejkovici|Sekovichi|Shekovichi|Shekovici|sekobhici|sekwevici|shekovuichi|skwwchy|sykwfytsy|sykwwchy
+Posušje	43.47	17.33	01
+Jablanica	43.66	17.76	01	ya bu la ni cha
+Višegrad	43.78	19.29	02	Visegradas|Visenkrant|Viseqrad|Vishegrad|Vixegrad|Wiszegrad|bhisegrada|bisyegeuladeu|fysyghrad|visegarada|visegrada|vuishegurado
+Mala Kladuša	45.13	15.85	01
+Ilijaš	43.95	18.27	01	Ilias|Ilijash|iriyashu
+Gostovići	44.41	18.17	01	Gostovic|Gostovichi
+Podhum	43.72	17.00	01	Podkhum
+Crnići	43.13	17.86	01
+Željezno Polje	44.40	17.94	01
+Čitluk	43.23	17.70	01	Aequum|Chitluk|Citlukas|Opshtina Chitluk|qi te lu ke
+Blatnica	44.49	17.82	02
+Sanica	44.61	16.64	01	Pravoslavna Sanica
+Tešanjka	44.67	18.01	01
+Bosansko Grahovo	44.18	16.36	01	Bosansko Grakhovo|Bosansko Graxovo|Bosansko-Grakhovo|Grahovo|Hrvatsko Grahovo
+Orahovica Donja	44.65	18.37	01	Donja Orahovica|Orakhovica Dona
+Donja Mahala	45.04	18.67	01	Dona Makhala
+Janja	44.67	19.25	02	Jana|Jania|Yayna|jnja|yanya|yanyt
+Ostrožac	44.91	15.94	01	Ostrazac|Ostrozats|Ostrozhac
+Mejdan - Obilićevo	44.76	17.19	02
+Jelah	44.65	17.96	01	Jelakh
+Ćoralići	45.01	15.87	01
+Rodoč	43.31	17.80	01	Rodoch
+Kotor Varoš	44.62	17.37	02	Kotor Varosh|kotora bharosa|kotora varosa|kwetori varosi|kwtwr farws|kwtwr warws|kwtwr wrws
+Mahala	44.01	18.26	01	Makhala
+Kačuni	44.06	17.94	01	Kachuni
+Šturlić	45.06	15.78	01	Gradina Sturlic
+Hiseti	44.76	17.18	02	Khiseti|Kocicev Vijenac
+Šumatac	45.10	15.86	01
+Velagići	44.56	16.73	01
+Rogatica	43.80	19.00	02
+Zborište	45.15	16.02	01
+Maslovare	44.57	17.53	02
+Dubrave Gornje	44.47	18.73	01
+Knežica	45.11	16.68	02
+Pazarić	43.79	18.16	01
+Solina	44.56	18.69	01
+Busovača	44.10	17.88	01
+Turbe	44.24	17.57	01
+Kostajnica	45.22	16.54	02
+Bratunac	44.18	19.33	02
+Blagaj	43.26	17.89	01
+Gornje Živinice	44.43	18.62	01
+Grude	43.37	17.41	01
+Gornja Koprivna	45.01	15.95	01
+Lamovita	44.92	16.90	02
+Vlasenica	44.18	18.94	02
+Ustikolina	43.58	18.79	01/3343726
+Stupari	44.31	18.68	00
+Novi Šeher	44.51	18.03	01
+Bila	43.78	16.93	01
+Svodna	45.04	16.54	02
+Vitina	43.24	17.48	01
+Orguz	43.77	16.86	01
+Jezerski	44.98	16.09	01
+Priboj	44.60	18.93	02
+Stjepan-Polje	44.72	18.26	01
+Sladna	44.73	18.43	01
+Zabrišće	43.79	16.94	01
+Ljubinje	42.95	18.09	02
+Maglajani	44.95	17.35	02
+Han Pijesak	44.08	18.95	02
+Neum	42.92	17.62	01/3343740
+Izačić	44.87	15.78	01
+Lukavica	44.76	18.17	01
+Radišići	43.22	17.54	01
+Podbrdo	44.44	17.01	02
+Pajić Polje	43.98	17.53	01
+Glamoč	44.05	16.85	01
+Hotonj	43.89	18.38	01
+Gornje Moštre	44.02	18.15	01
+Dobrinje	44.05	18.12	01
+Gnojnica	44.62	18.45	01
+Cim	43.35	17.78	01
+Careva Ćuprija	44.27	18.43	00
+Bronzani Majdan	44.79	16.94	02
+Lokvine	44.20	17.86	01
+Oštra Luka	45.00	18.58	02
+Ugljevik	44.69	18.99	02
+Mramor	44.59	18.56	01
+Čajniče	43.56	19.07	02
+Drežnica	43.53	17.28	01
+Vidoši	43.77	17.03	01
+Gračanica	43.73	18.28	01
+Dubravica	44.44	18.12	01
+Orašac	44.63	16.07	01
+Rumboci	43.83	17.50	01
+Čečava	44.68	17.76	02
+Dubrave Donje	44.48	18.70	01
+Polje	43.88	18.07	01
+Piskavica	44.87	16.97	02
+Drinovci	43.35	17.33	01
+Donja Međiđa	44.80	18.40	01	Donja Medida
+Malešići	44.74	18.27	01
+Voljevac	43.88	17.66	01
+Gornja Breza	44.04	18.25	01
+Drvar	44.37	16.38	01
+Živinice	44.55	17.37	02
+Marićka	44.87	16.86	02
+Karadaglije	44.57	18.02	01
+Barice	44.54	18.48	01
+Ilići	43.35	17.77	01
+Kobilja Glava	43.88	18.39	01
+Šerići	44.47	18.56	01
+Peći	44.63	16.78	01
+Lopare	44.63	18.84	02
+Orašje	45.03	18.69	01/3343706
+Šamac	45.06	18.47	02
+Stanari	44.74	17.83	02
+Dobrljin	45.15	16.48	02
+Liješnica	44.49	18.08	01
+Pribinić	44.61	17.69	02
+Skokovi	45.03	15.91	01
+Velika Obarska	44.80	19.16	02
+Pjanići	44.99	15.82	01
+Vukovije Donje	44.46	18.75	01
+Kočerin	43.39	17.49	01
+Svojat	44.40	18.74	00
+Donja Dubica	45.08	18.41	01
+Bijela	43.61	17.95	01
+Puračić	44.55	18.48	01
+Kiseljak	44.49	18.57	01
+Gacko	43.17	18.54	02
+Koran	43.81	18.57	02
+Olovo	44.13	18.58	01
+Vozuća	44.36	18.35	00
+Gornja Tuzla	44.56	18.76	01
+Srebrenica	44.11	19.30	02
+Brka	44.83	18.72	BRC
+Karakaj	44.41	19.12	02
+Patkovača	44.73	19.23	02
+Starcevica	44.76	17.21	02
+Simin Han	44.53	18.74	01/3343716
+Međugorje	43.20	17.68	01/3343740	Megugorje
+Petkovci	44.47	19.07	02
+Obudovac	44.95	18.60	02
+Devetak	44.55	18.46	01
+Kalesija	44.44	18.91	01
+Lise	43.74	17.53	01
+Tasovčići	43.11	17.72	01
+Dobrnja	44.58	18.58	01
+Rudo	43.62	19.37	02
+Dvorovi	44.81	19.26	02
+Zabrđe	44.71	18.99	02	Zabrge
+Suho Polje	44.69	19.11	02
+Velika Sočanica	44.88	17.92	02
+Ćaklovici Gornji	44.52	18.76	01
+Gornji Smrtići	44.99	17.74	02
+Balatun	44.86	19.34	02
+Mihatovići	44.54	18.57	01
+Mramor Novi	44.58	18.56	01
+Šički Brod	44.52	18.59	01
+Pečeneg Ilova	44.97	17.70	02
+Živinice	44.96	17.94	02
+Lipnica Gornja	44.60	18.62	01
+Osinja	44.85	17.87	02
+Krupa na Vrbasu	44.62	17.14	02
+Podnovlje	44.95	18.12	02
+Gorica	43.42	17.29	01/3343736
+Koraće	45.07	17.93	02
+Tetima	44.95	17.92	02
+Donji Žabar	44.94	18.65	02
+Donja Trnova	44.66	19.10	02
+Popovi	44.77	19.29	02
+Jezero	44.86	17.39	02
+Lug	44.99	17.87	02
+Polje	44.99	17.96	02
+Kalinovik	43.50	18.45	02
+Pasci Donji	44.50	18.65	01
+Polje-Bijela	43.63	17.97	01
+Grabovica Donja	44.55	18.71	01
+Cerani	44.88	17.86	02
+Tutnjevac	44.72	18.94	02
+Lipnica	44.57	18.61	01
+Obodnica Donja	44.61	18.64	01
+Roško Polje	43.58	17.17	01
+Dokanj	44.60	18.69	01
+Brodac-Gornji	44.86	19.26	02
+Ugljevička Obrijež	44.69	19.04	02
+Trstenci	45.05	17.80	02
+Lončari	44.94	18.68	02
+Bosanski Kobaš	45.10	17.73	02
+Kojčinovac	44.69	19.24	02
+Kongora	43.37	17.35	01
+Počitelj	43.13	17.73	01
+Lužani Bosanski	45.02	17.99	02
+Miškovci	45.00	17.80	02
+Pojezna	44.84	17.84	02
+Crnča	44.83	17.91	02
+Stari Ugljevik	44.67	19.01	02
+Donja Lupljanica	44.91	17.86	02
+Ostojićevo	44.86	19.23	02
+Donji Smrtići	44.97	17.76	02
+Bogutovo Selo	44.66	18.98	02
+Šušnjari	44.97	17.98	02
+Breške	44.61	18.65	01/3343716
+Ravno Polje	44.69	19.07	02
+Gornji Detlak	44.91	17.82	02
+Jezero	44.35	17.17	02
+Smričani	43.77	17.00	01
+Srednja Trnova	44.64	19.07	02
+Korenita	44.76	18.95	02
+Korovi	45.07	17.77	02
+Bosanski Petrovac	44.56	16.37	01
+Domaljevac	45.06	18.59	01
+Omanjska	44.70	17.96	01
+Pelagićevo	44.90	18.59	02
+Čelić	44.73	18.81	01
+Berkovići	43.09	18.17	02
+Breza	44.02	18.26	01
+Dobratići	44.38	17.41	01
+Donji Dubovik	44.89	16.33	02
+Drinić	44.51	16.47	02
+Gornji Ribnik	44.42	16.82	02
+Hreša	43.88	18.50	02
+Klokotnica	44.73	18.19	01
+Kopači	43.68	19.03	02
+Kreševo	43.87	18.04	01
+Kupres	43.99	17.28	01
+Lukavica	43.83	18.38	02
+Matuzići	44.69	18.05	01
+Novo Selo	44.08	17.16	02
+Osmaci	44.40	18.92	02
+Oštra Luka	44.86	16.66	02
+Petrovo	44.63	18.35	02
+Potoci	44.39	16.62	02
+Prača	43.76	18.77	01
+Ravno	42.89	17.97	01
+Sapna	44.50	19.00	01
+Teočak	44.60	18.98	01
+Trnovo	43.67	18.45	02
+Čelinac	44.74	17.32	02

@@ -1,0 +1,2270 @@
+=BRU	Brussels Capital
+=BRU/BRU	Bruxelles-Capitale
+=VLG	Flanders
+=VLG/VAN	Provincie Antwerpen
+=VLG/VBR	Provincie Vlaams-Brabant
+=VLG/VLI	Provincie Limburg
+=VLG/VOV	Provincie Oost-Vlaanderen
+=VLG/VWV	Provincie West-Vlaanderen
+=WAL	Wallonia
+=WAL/WBR	Province du Brabant Wallon
+=WAL/WHT	Province du Hainaut
+=WAL/WLG	Province de Liège
+=WAL/WLX	Province du Luxembourg
+=WAL/WNA	Province de Namur
+Brussels	50.85	4.35	BRU/BRU	An Bhruiseil|Brasels|Breissel|Brisel|Brisele|Briuselis|Brjuksel|Brjusel'|Brjussel'|Brueksel|Bruessel|Bruesszel|Bruiseal|Bruksel|Bruksela|Brukseli|Brukselo|Brusehl'|Brusel|Brusela|Bruselas|Bruseles|Bruselj|Bruselo|Brusel·les|Brussel|Brussele|Brussel·les|Bruxel|Bruxelas|Bruxellae|Bruxelles|Brwsel|Bryssel|Bryusel|Bryxelles|Brüsszel|Citta di Bruxelles|City of Brussels|Kota Brusel|beulwisel|bi lu xi|braselasa|braselsa|brassels|briuseli|brwksl|brysl|bu lu sai er|buryusseru
+Antwerp	51.22	4.40	VLG/VAN	Amberes|Amberis|Amversa|Anberes|Antuairp|Antuerpen|Antuerpia|Antverpen|Antverpenas|Antverpene|Antverpeno|Antverpens|Antverpia|Antverpy|Antwarp|Antwerpa|Antwerpe|Antwerpen|Antwerpia|Antwerpium|Antwerpn|Antwyrpijo|Anvers|Anversa|Anverse|Kota Antwerpen|On-thit-vi-phu|amtavarpa|an te wei pu|anteubeleupen|antouerupen|antowapu|antverp|antwrb|antwrp|antwyrb
+Gent	51.05	3.72	VLG/VOV	Gaent|Gand|Gandavum|Gandawa|Gande|Gant|Gante|Ganti|Gend|Gentas|Gente|Gento|Ghent|Gint|Gænt|gen te|genta|ghnt|gnt|henteu|hento|jenta|jnt|ken t|khenta|khnt
+Charleroi	50.41	4.44	WAL/WHT	Carleroe|Caroloregium|Sarlero|Sarleroua|Sarlerua|Sarlrua|Sharleroa|Sharlerua|Sharlroa|Tchalerwe|char lex raw|charlyrwyy|sha lei luo wa|sharlrwa|sharlwrwa|sharururowa|syaleullua
+Liège	50.63	5.57	WAL/WLG	L'ezh|Leck|Leodic|Leodicum|Leodium|Lidje|Liegi|Liego|Lieja|Liex|Liez|Liezh|Lige|Lijezh|Ljez|Ljeza|Ljezas|Luettich|Luik|Luttich|Lutych|Luuk|Suguru|lie ri|lieju|liezhi|lija|lyj|lyyj|lyyz|lyzh|rieju
+Anderlecht	50.84	4.31	BRU/BRU	Anderlacum|Anderlech|Anderleht|Anderlek|Anderlekht|Anderlihto|Brussel (Anderlecht)|Bruxelles (Anderlecht)|an de lai he te|andeoleheuteu|anderurehito|andrlkht|andrlsht|xandexr lekht
+Schaerbeek	50.87	4.38	BRU/BRU	Sarbeko|Scarbeca|Schaarbeek|Schaerbeek - Schaarbeek|Schaerbeek-Schaarbeek|Schaerbeek/Schaarbeek|Skharbek|seuhaleubeikeu|sharbyk|shyrbyk|si ha er bei ke|ska rbek|sukarubeku
+Brugge	51.21	3.22	VLG/VWV	Brige|Briuge|Briz|Brizh|Brjuge|Brjugge|Broegge|Brudje|Bruegge|Brugae|Brugeh|Bruges|Bruggy|Brugia|Brugo|Bruhhe|Brujas|Bruxas|Bruza|Brycg|Brygge|Bryugge|Bryz|Brögge|beulwiheo|bruch|bruja|brwj|brwkhh|brwyz|brwz|bu lu he|bu lu ri li shi zhong xin|buruhhe
+Namur	50.47	4.87	WAL/WNA	Name|Namen|Nameur|Namir|Namira|Namiuras|Namjur|Namouer|Namuer|Namurcum|Namuro|Namyr|Namyur|na mu er|namu r|namura|namwileu|namwr|namyuru|nmwr  blzhyk
+Leuven	50.88	4.70	VLG/VBR	L'oven|Leouben|Leuve|Ljoven|Loewen|Louvain|Lovaina|Lovan|Lovanio|Lovanium|Loveno|Luven|Löwen|lu wen|revuen|ruvuen
+Molenbeek-Saint-Jean	50.85	4.31	BRU/BRU	Brussel (Sint-Jans-Molenbeek)|Bruxelles (Molenbeek-Saint-Jean)|Molenbeek-Saint-Jean - Sint-Jans-Molenbeek|Molenbeek-Saint-Jean/Sint-Jans-Molenbeek|Sint-Jans-Molenbeek
+Mons	50.45	3.95	WAL/WHT	Berge|Bergen|Bergn|Mon|Monsa|Monsas|Mont|Montes|mamsa|meng si|mngs|mongseu
+Ixelles	50.83	4.37	BRU/BRU	Elsene|Iksel|Iksel'|Ixelles - Elsene|Ixelles-Elsene|Ixelles/Elsene|ayksl|igsel|ikuseru|yi ke sai er
+Uccle	50.80	4.34	BRU/BRU	Brussel (Ukkel)|Bruxelles (Uccle)|Jukel|Uccla|Uccle-Ukkel|Uccle/Ukkel|Ukel|Ukkel|awkl|ikuru|wikeul|xu kl
+Deurne	51.22	4.47	VLG/VAN
+Hasselt	50.93	5.34	VLG/VLI	Asselt|Gasselt|Haselt|Haseltas|Haselto|Khaselt|Khasselt|aslt|ha se er te|has sel th|haselteu|hasseruto
+Aalst	50.94	4.04	VLG/VOV	Aals|Alost|Alosti|Alostum|Alst|Alsta|Alstas|Aosite|Halosta|Oalst
+Mechelen	51.03	4.48	VLG/VAN	Malinas|Malines|Mechele|Mechelenas|Mecheln|Mechlinia|Mehleno|Mekhelen|me khexlein|mehellen|meheren|mei he lun
+La Louvière	50.49	4.19	WAL/WHT	El Lovire|La Luvjer|La Luvjeras|La-Luv'er|Louvierre|Luparia|Luvier|la lu wei ye er|la lwwyr|lalubieleu
+Kortrijk	50.83	3.26	VLG/VWV	Contrai|Cortoriacum|Cortrique|Courtrai|Kortrajk|Kortrehjk|Kortreika|Kortreikas|Kortrejk|Kortrejko|Kortrik|Kortryk
+Tournai	50.61	3.39	WAL/WHT	Doornik|Doornyk|Tornai|Tournay|Turnacum|Turne|tourune|tu er nai|tuleune|twrnay|twrnh
+Ostend	51.22	2.93	VLG/VWV	Oostende|Oostenn|Ostenda|Ostende|Ostendo|ao si teng de|astent|awstndh|oseutendeo|osutende
+Sint-Niklaas	51.17	4.14	VLG/VOV	Saint-Nicolas|Sint-Niklas
+Genk	50.97	5.50	VLG/VLI	Genck
+Seraing	50.58	5.50	WAL/WLG	Sere|Seren|Serenas|Serranius|se lan|selaeng|seran|sex ræng|srn
+Woluwe-Saint-Lambert	50.84	4.43	BRU/BRU	Sint Lambrekhts - Voljuve|Sint-Lambrechts-Woluwe|Volive Sen Lamber|Voljuve-Sen-Lamber|Woluwe-Saint-Lambert - Sint-Lambrechts-Woluwe|Woluwe-Saint-Lambert/Sint-Lambrechts-Woluwe|vuoryuue=san=ranberu|wo lu wei-sheng lan bo|wollwibeusaenglangbeleu|wwlww-sn-lambr
+Forest	50.82	4.33	BRU/BRU	Brussel (Vorst)|Bruxelles (Forest)|Fore|Forest-Vorst|Forest/Vorst|Vorst|foresuto|fu lei|fwrh|pole
+Roeselare	50.95	3.12	VLG/VWV	Roeselare vald|Roeselave|Roeseloare|Roselare|Roulers|Rouselare|Ruselare|Russelaers|lu se la lei|lusellale|rsl|ruserare
+Verviers	50.59	5.86	WAL/WLG	Verv'e|Verve|Vervi|Vervia|Vervie|Vervje|beleubie|vueruvuie|wei er wei ye|wrwyh
+Jette	50.87	4.33	BRU/BRU	Brussel (Jette)|Bruxelles (Jette)|Jete|Zhet|jeteu|jetto|jyty|re te|zht
+Mouscron	50.74	3.21	WAL/WHT	Moeschroen|Moeskroen|Moucron|Mukronas|Musera|Muskron|Muskrono|museukeulong|musukuron|mwzkrwn
+Saint-Gilles	50.83	4.34	BRU/BRU	Saint-Gilles - Sint-Gillis|Saint-Gilles/Sint-Gillis|Sen Zhil|Sen-Zhil'|Sint Gilis|Sint-Djile-dile-Brussele|Sint-Gillis|Sint-Gillis-Obbrussel|saengjil|san=jiru|sheng ji er|sn-zhyl
+Etterbeek	50.83	4.39	BRU/BRU	Ehtterbek|Eterbek|Etermpeek|Etterbek|Ietrebecca|ai te er bei ke|aytrbyk|aytrbyyk|eteleubeikeu|eterubeku
+Borgerhout	51.21	4.44	VLG/VAN	Antwerpen (Borgerhout)|Borgerhouts|Borgerkhaut|Borgerkhout|bo he er hao te|brgrhwt
+Dendermonde	51.03	4.10	VLG/VOV	Teneramonda|Termonde|dandrmwnd|dendeleumondeo|denderumonde|deng de er meng de|dndrmwndh
+Beveren	51.21	4.26	VLG/VOV	Beveren Waas|Beveren-Waes|Beverenas|bebeleon|bei fu lun|bwwran
+Merksem	51.25	4.45	VLG/VAN	Antwerpen (Merksem)|Merxem|mei ke sang|mei ke se mu|merukusemu|mrksym|mrqsm
+Turnhout	51.32	4.94	VLG/VAN	T'ornkhaut|Tjurnkhaut|Turnaut|Turnholtum|Turnkhout|di lun hao te|tourunhauto|twileunhauteu|twrnhawt|twrnw
+Berchem	51.19	4.43	VLG/VAN	Antwerpen (Berchem)
+Evere	50.87	4.40	BRU/BRU	Brussel (Evere)|Bruxelles (Evere)|Ehvere|Ever|ai wei lei|awr|ebeleo|evuere
+Lokeren	51.10	3.99	VLG/VOV	Lokerenas|luo ke lun|lwkrn
+Wilrijk	51.17	4.40	VLG/VAN	Antwerpen (Wilrijk)|Vilrejk|Wilryck|wwylryyq
+Beringen	51.05	5.23	VLG/VLI	Beeringen|Beringenas|Beringene|Berringe|be xri ng khen|bei ling en|brnzhan
+Dilbeek	50.85	4.26	VLG/VBR	Dilbek|Zibbeek|di er bei ke|dylbyk
+Heist-op-den-Berg	51.08	4.73	VLG/VAN	Heyst-op-den-Berg|Khajst op den Berg|Khejst Op Den Berg|aystwp-dan-brg|hai si te ao pu deng bei er he
+Sint-Truiden	50.82	5.19	VLG/VLI	Oppidum Sancti Trudonis|Saint-Trond|Sankt-Trond|Sent-Trueden|Sent-Trüden|Sint Treidenas|Sint Treidens|Sint Trojden|Sint Truijen|Sint-Trejden|Sint-Trjojden|Sint-Trjujden
+Braine-l'Alleud	50.68	4.37	WAL/WBR	Braine-l’Alleud|Bren l'Al'o|Bren l'Ale|Bren-l'Alljo|Brinne-l'-Alou|Eigenbrakel|bu lai en la lei
+Brasschaat	51.29	4.49	VLG/VAN	Braschatas|Braskhat|Brasschaep|Brasschaet|bu la si ha te
+Grimbergen	50.93	4.37	VLG/VBR	Grimberghen|Xrimberxen|grymbrzhan|he lin bei heng
+Vilvoorde	50.93	4.43	VLG/VBR	Vilvorde|fei er fu er de|wylwwrd
+Herstal	50.66	5.62	WAL/WLG	Ehrstal'|Erstal|Heristalium|Herstalis|Hesta|Kherstal|arstal|eleuseutal|erusutaru|he er si ta er
+Maasmechelen	50.97	5.69	VLG/VLI	Maasmekhelen|Maasmekhelene|Masmekhelen|Massmechelen|Mechele|ma si mei he lun|mas me khexlein|masmykhylyn|masumeheren|myamshlan
+Waregem	50.89	3.43	VLG/VWV	Varegem|Varegemas|Waereghem|Waregemi vald|Woaregem|baleheom|wa lei hai mu|warehemu|warkhm
+Châtelet	50.40	4.53	WAL/WHT	Castellarium|Shatle|Tcheslet|shtlh
+Ieper	50.85	2.89	VLG/VWV	Iper|Ipr|Ipra|Ipro|Yper|Ypern|Ypr|Ypra|Ypras|Ypres|Ypry|aypr
+Ninove	50.83	4.03	VLG/VOV	Outer|ni nuo fu|nynw
+Geel	51.17	4.99	VLG/VAN	Gel|Gelis|Gheel|he er|heil|heru|zhl
+Halle	50.73	4.23	VLG/VBR	Galle|Hal|Halle i Belgia|Khale|Khalle|ha lai|halh
+Hoboken	51.18	4.35	VLG/VAN	Antwerp (Hoboken)|Hoboken-lez-Anvers
+Wavre	50.72	4.60	WAL/WBR	Uavur|Vavr|Vavra|Vavras|Wave|Waver|Wavria|uabeuleu|wa fu er|wavuru|wwr
+Auderghem	50.82	4.43	BRU/BRU	Anderghen|Audergem|Auderghem - Oudergem|Auderghem-Oudergem|Auderghem/Oudergem|Brussel (Oudergem)|Bruxelles (Auderghem)|Odergem|Oudergem|ao de er he mu|awdrgm|odeleugem
+Knokke-Heist	51.35	3.27	VLG/VWV	Knoke-Khajst|Knokke-Khejst|Knokkne|Noke-Khajst|ke nuo ke-hai si te|keunokeoheiseuteu|knwkyst|kunokku=heisuto
+Schoten	51.25	4.50	VLG/VAN	Schooten|Skhoten|shwtan|si huo teng
+Lier	51.13	4.57	VLG/VAN	L'er|Lierre|Lijr|Lir|Lyras|li er|lileu|lyr|riru
+Mol	51.19	5.12	VLG/VAN	Moli vald|Moll|mo er|mwl|mwl  bljyka
+Sint-Amandsberg	51.06	3.75	VLG/VOV	Mont-Saint Amand|Mont-Saint-Amand|sheng a man ci bei he|sn amandsbrg
+Binche	50.41	4.16	WAL/WHT	Bensh|Bince|Binchium|baengsyu|banshu|bnsh
+Lommel	51.23	5.31	VLG/VLI	Lomel|Lomelis|lml|lom meil|luo mo er|lwml
+Menen	50.80	3.12	VLG/VWV	Meenen|Meenn|Menin|Mjeenn|mei nen|mnn
+Oudenaarde	50.85	3.61	VLG/VOV	Aldenarda|Audenaarde|Audenarde|Ontenarnt|Oudenaerde|Oudenoarde|ao de na er de|audenaleudeo|audenarude|awdnrd
+Tienen	50.81	4.94	VLG/VBR	Thenae|Thienen|Tijnen|Tinen|Tirlemont|di nen|tyynan
+Evergem	51.11	3.71	VLG/VOV	Ehvergem|Everghem Rabot|ai fu hai mu|aywrzhm
+Heusden	51.04	5.28	VLG/VLI	Heusden-Zolder (Heusden)
+Wevelgem	50.80	3.17	VLG/VWV	Vevel'geme|Vevelgem|Wevelghem|Wevelhem|wei fu er hai mu|wyflghm
+Geraardsbergen	50.77	3.88	VLG/VOV	Geeraardsbergen|Gerardsbergen|Grammont|he la er ci bei heng|zhrardzbrzhan
+Sint-Pieters-Leeuw	50.78	4.24	VLG/VBR	Ieus|Leeuw-Saint-Pierre|Sin Piters Leuv|Sint Pijters Leu|Sint-Piters-Leuv|sheng bi de si-lai wu|sn-pywth-lyw
+Blauwput	50.89	4.72	VLG/VBR
+Kessel-Lo	50.89	4.74	VLG/VBR	Kessel-Loo|Leuven (Kessel-Lo)
+Helchteren	51.06	5.38	VLG/VLI	Houthalen-Helchteren (Helchteren)
+Houthalen	51.03	5.37	VLG/VLI	Houthaelen|Houthaelenberg|Houthalen-Helchteren (Houthalen)
+Tongeren	50.78	5.46	VLG/VLI	Atuatuca Tungrorum|Tongere|Tongerehn|Tongerenas|Tongres|Toungern|Tungro|tnzhran|tong e lun|tong-eleon|tongngexrein|tonheren
+Deinze	50.98	3.53	VLG/VOV	Dajnze|Dejnze|Deynze|dai yin ze|dnz
+Waterloo	50.71	4.40	WAL/WBR	Vaterlo|Vaterloo|Waterlo|Waterloum|hua tie lu|oyataralu|wateruro|watrlw|wo da lao|woteollu|wwtrlw
+Bilzen	50.87	5.52	VLG/VLI	Bilsen|Bilze|bi er ceng|bil sein|bylzan
+Louvain-la-Neuve	50.67	4.61	WAL/WBR	Li Nou Loven|Luven-la-Nev|Nova Lovan|Novum Lovanium|Ottignies-Louvain-la-Neuve (Louvain-la-Neuve)|lwfan la nwf|lwwn hhdsh|lwwn lnww|ruvuan=ra=nuvu|xin lu wen
+Courcelles	50.46	4.37	WAL/WHT	Courcele|Curticellae|Kursel|Kursel'|kwrsl|kwrsyl
+Asse	50.91	4.20	VLG/VBR	Ase|Assche|Asso|a se|aseo
+Zaventem	50.88	4.47	VLG/VBR	Saventhem|zha fen te mu|zwantm
+Aarschot	50.99	4.84	VLG/VBR	Aarschoti vald|Aarshot|Aerschot|Arschotas|Arskhot|a er si huo te|aleuseuhos|arssht|arusukoto
+Saint-Josse-ten-Noode	50.85	4.37	BRU/BRU	Brussel (Sint-Joost-ten-Node)|Bruxelles (Saint-Josse-ten-Noode)|Nauda Sancti Iudoci|Saint-Josse-ten-Noode - Sint-Joost-ten-Node|Saint-Josse-ten-Noode/Sint-Joost-ten-Node|Sen-Zhoss-ten-Node|Sint Jost ten Node|Sint-Joost-ten-Node|saengjoseutangnodeu|san=josu=tan=nodo|sheng ruo si-teng-nuo de|sn-zhws-tan-nwd
+Ans	50.66	5.52	WAL/WLG	Anse|ang si|ansu
+Ath	50.63	3.78	WAL/WHT	Aat|Ate|Athum
+Kapellen	51.31	4.44	VLG/VAN	Cappellen|Kapelen|Kapellene|ka pei lun|kpwlan
+Izegem	50.91	3.21	VLG/VWV	Iseghem|Izzegem|Yseghem|Yzegem|ayzzhm|yi ze hai mu
+Arlon	49.68	5.82	WAL/WLX	Aarle|Aarlen|Arel|Arlona|Arlonas|Arloni vald|Orolaunum|a er long|aleullong|arln|arlwn|aruron
+Temse	51.13	4.21	VLG/VOV	Tamise|Tamsch|Tamse|Temsche|tams|te mu sai
+Harelbeke	50.85	3.31	VLG/VWV	Hailebeke|Harelbeke vald|Harlebeke|Kharelbeke|Oarelbeke|ha lei er bei ke
+Herentals	51.18	4.83	VLG/VAN	Herenthals|Kherentals|arantl|he lun ta er si
+Maaseik	51.10	5.78	VLG/VLI	Maasejk|Maeseyck|Mezeik|ma sai ke|ma sik|masaiku|masayk|maseikeu|mazk
+Berchem-Sainte-Agathe	50.87	4.30	BRU/BRU	Berchem-Sainte-Agathe - Sint-Agatha-Berchem|Berchem-Sainte-Agathe/Sint-Agatha-Berchem|Berkem-Sent-Agat|Brussel (Sint-Agatha-Berchem)|Bruxelles (Berchem-Sainte-Agathe)|Sint Agata - Berkhem|Sint-Agatha-Berchem|bei er ke mu-sheng a jia te|shinto=agata=berushemu|synt-agata-brkhm
+Watermael-Boitsfort	50.80	4.41	BRU/BRU	Brussel (Watermaal-Bosvoorde)|Bruxelles (Watermael-Boitsfort)|Vatermal - Bosvorde|Vatermal'-Buafor|Watermaal-Boschvoorde|Watermaal-Bosvoorde|Watermael-Boitsfort - Watermaal-Bosvoorde|Watermael-Boitsfort/Watermaal-Bosvoorde|awytrmyl-bwatsfwr|wa te er ma er-bu wa fu er|wateleumalbuapoleu|waterumaru=bowaforu
+Flémalle-Haute	50.60	5.44	WAL/WLG	Flemalle (Flemalle-Haute)
+Soignies	50.58	4.07	WAL/WHT	Soani|Sougniye|Suan'e|Suan'i|Zinnik|swynyh
+Ganshoren	50.87	4.32	BRU/BRU	Brussel (Ganshoren)|Bruxelles (Ganshoren)|Gansgoren|Ganskhoren|gangsolang|ganshoan|ganshwran|han si huo lun
+Lanaken	50.89	5.65	VLG/VLI	Lanaeken
+Mortsel	51.17	4.45	VLG/VAN	Mortensella|mo ce er|mrtzl
+Jumet	50.44	4.44	WAL/WHT	Charleroi (Jumet)|Djumet
+Zottegem	50.87	3.81	VLG/VOV	Sottegem|Zotegem|ztzhm|zuo te hai mu
+Ronse	50.75	3.60	VLG/VOV	Renaix|Rinais|Rotnacum|long sai|rnz
+Nivelles	50.60	4.33	WAL/WBR	Nijvel|Nivel|Nivel'|Nivele|ni wei er|nywl
+Andenne	50.49	5.10	WAL/WNA	Anden|Andene|Andenn|andn|ang dai ne
+Marcinelle	50.39	4.44	WAL/WHT	Charleroi (Marcinelle)|Marcinele
+Oupeye	50.71	5.65	WAL/WLG	Upe|Upej|awpyy|wu pei
+Wondelgem	51.09	3.71	VLG/VOV	Wendelghem
+Overijse	50.77	4.53	VLG/VBR	Overejse|Overijase|Overijsche|Overyssche|ao gang lai ze|awryzhz
+Zwevegem	50.81	3.34	VLG/VWV	Sweveghem|Zvevegem|Zwevehem|ci wei fu hai mu|zwywwzhm
+Ekeren	51.28	4.42	VLG/VAN	Antwerpen (Ekeren)|Eeckeren
+Heverlee	50.86	4.70	VLG/VBR	Heverle|Leuven (Heverlee)|hai fu lei
+Beersel	50.77	4.30	VLG/VBR	Bersel|bei er sai er|byrsl
+Wetteren	51.01	3.88	VLG/VOV	Veteren|Vetteren|Wetteran|awytwran|wei te lun
+Hamme	51.10	4.14	VLG/VOV	Ama|Hame|Khame|Khamme|ha mo
+Willebroek	51.06	4.36	VLG/VAN	Vilebruk|Villebruk|Willebroeck|wei lei bu lu ke|wywbrwyk
+Saint-Nicolas	50.63	5.53	WAL/WLG	Sankt-Nikola|Sint-Niklaas
+Westerlo	51.09	4.92	VLG/VAN	Vesterlas|Vesterlo|Westel|Westerloo|awystrlw|wei si te luo
+Diest	50.99	5.05	VLG/VBR	Dijst|Distas|di si te|dist|dyh
+Saint-Ghislain	50.45	3.82	WAL/WHT	Sankt-Gilene|Sen Gislen|Sen-Gilen|sheng ji si lan|sn-gyzln
+Manage	50.50	4.24	WAL/WHT	Manadje|Manazh|mnzh
+Maldegem	51.21	3.45	VLG/VOV	Mal'degem|Moaldegem|ma er de hai mu|mldwzhm
+Fleurus	50.48	4.55	WAL/WHT	Fl'orjus|Flerus|Fleuru|Fljorjus|flwrw|fururyusu|peulloelwiseu
+Koekelberg	50.86	4.33	BRU/BRU	Brussel (Koekelberg)|Bruxelles (Koekelberg)|Kukel'berg|Kukelberg|kokuruberu|ku ke er bei er he|kukelbeleuheu|kwykwlbrg
+Zedelgem	51.14	3.14	VLG/VWV	Zedel'gem|Zedelghem|Zillegem|Zillehem|ze de er hai mu|zwdlzhm
+Koksijde	51.12	2.64	VLG/VWV	Coxyde|Koksejde|Koksijdo|Koksyde|ke ke sai de|kwksyzhd
+Edegem	51.16	4.45	VLG/VAN	Edeghem
+Gembloux	50.56	4.70	WAL/WNA	Djiblou|Gembloers|Gemblua|Geminiacum|Jembloux|Zamblu|Zhamblu|janburu|jangbeullu|rang bu lu|zhamblw
+Rixensart	50.71	4.53	WAL/WBR	Ricsinsat|Riksansar|Riksensart|li ke sang sa er|ryksansr
+Oostkamp	51.15	3.23	VLG/VWV	Oostcamp|Ostkamp|ao si te kan pu|awztkam
+Zemst	50.98	4.46	VLG/VBR	Sempst|zamst|ze mu si te
+Grivegnée	50.62	5.61	WAL/WLG	Liege (Grivegnee)
+Chaudfontaine	50.58	5.63	WAL/WLG	Shofonten|Tchofontinne|shao de fang dan|shwfwntn
+Nijlen	51.16	4.67	VLG/VAN	Nylen
+Tervuren	50.82	4.51	VLG/VBR	Terv'oren|Tervjuren|Tervueren|te er fei lun|trwwran
+Frameries	50.41	3.90	WAL/WHT	Frameri|Frameris|Framrie|Framriye|frmwrh
+Schilde	51.24	4.58	VLG/VAN	Shil'de
+Kontich	51.13	4.45	VLG/VAN	Condacum|Contich|Kontikh|kong di he|kwntyk
+Zele	51.07	4.04	VLG/VOV	ze lai
+Braine-le-Comte	50.61	4.15	WAL/WHT	's-Gravenbrakel|Brem-le-Kont|Bren l'o Kont|Bren-le-Kont|Brinne-e-Hinnot|s-Gravenbrakel
+Boussu	50.43	3.79	WAL/WHT	Boussu-dle-Mont|Boussu-lez-Mons|Busju|Bussju|bwsw
+Gilly	50.42	4.48	WAL/WHT	Charleroi (Gilly)|Djili
+Bornem	51.10	4.24	VLG/VAN	Bornhem|bo er ne mu|bwrnm
+Balen	51.17	5.17	VLG/VAN	Baelen|Balen-sur-Nethe|ba lun|blan
+Huy	50.52	5.23	WAL/WLG	Hoei|Jui|awyy|hwy|yu yi|yui
+Colfontaine	50.41	3.86	WAL/WHT	Colfontinne|Kol'fonten|Kolfonten|kwlfwntn
+Zonhoven	50.99	5.37	VLG/VLI	Zoneve|Zonhovena|Zonkhoven|son ho fein|zong huo fen|zwnwwan
+Assebroek	51.19	3.26	VLG/VWV	Assebroeke|Assebrouck
+Lochristi	51.10	3.83	VLG/VOV	Lokhristi|Loochristi|Loochristy|luo ke li si di|lwkrysty
+Jambes	50.46	4.87	WAL/WNA	Djambe|Namur (Jambes)|jmbs|rang bu|zhambh
+Poperinge	50.85	2.73	VLG/VWV	Poperienge|Poperinghe|bo po ling e|pprnzh
+Sint-Katelijne-Waver	51.07	4.53	VLG/VAN	Sint Katelejne - Vaver|Sint Katelijne Waver|Sint-Kathelijne-Waver|Wavre-Sainte-Catherine|sheng ka te lai na-wa fu er|sn-ktwlyzhnwywh
+Sint-Andries	51.20	3.18	VLG/VWV	Saint-Andre
+Tielt	51.00	3.33	VLG/VWV	Thielt|Tijlt|Tilt|di er te|tylt|tyylt
+Herent	50.91	4.67	VLG/VBR	Kherent|aran|hai lun te
+Eeklo	51.19	3.56	VLG/VOV	Eecloo|Eekloo|Ehklo|Eklo|ai ke luo|aklw
+Torhout	51.07	3.10	VLG/VWV	Thouront|Thourout|Toeroet|Torkhaut|Torkhout|Turholt|trw|tuo er hao te
+Aalter	51.09	3.45	VLG/VOV	Aeltre|Alter|a er te|alth
+Montignies-sur-Sambre	50.40	4.48	WAL/WHT	Charleroi (Montignies-sur-Sambre)
+Hoogstraten	51.40	4.76	VLG/VAN	Hoogstraeten|Khogstraten|awgstrtan|huo he si te la teng|hwkhstratn
+Meise	50.94	4.33	VLG/VBR	Mejse|Meysse|mai ze
+Quaregnon	50.44	3.87	WAL/WHT	Cargnon|Couargnon|Karen'on|krwnywn
+Zwijndrecht	51.22	4.33	VLG/VOV	Zuindracum|Zvejndrekht|Zwyndrecht|ci wei en de lei he te|zwyyzhndrkt
+Morlanwelz-Mariemont	50.46	4.25	WAL/WHT	Morlanwelz
+Koersel	51.06	5.27	VLG/VLI	Beringen (Koersel)|Coursel
+Eupen	50.63	6.04	WAL/WLG	Ehjpen|Ejpen|Epen|Epenas|Eupe|Eypen|Neyaw|Ojpen|ao yi peng|awpan|oipen
+Blankenberge	51.31	3.13	VLG/VWV	Blank'nberge|Blankenberghe|Blanknberge|blanknbrzh|bu lan ken bei er he|burankenberuhe
+Tubize	50.69	4.20	WAL/WBR	Tiubizas|Tjubiz|Tubeke|di bi ci|twbyz|twibijeu
+Sint-Genesius-Rode	50.75	4.36	VLG/VBR	Rhode-Saint-Genese
+Middelkerke	51.19	2.82	VLG/VWV	Middelkerke Bains|Middelkerke-Baden|Midelkerke|mi de er ke er ke|mydlkrk
+Kortenberg	50.89	4.54	VLG/VBR	Cortenberg|ke teng bei he|kwrtanbrg
+Kasterlee	51.24	4.97	VLG/VAN	Casterle
+Diepenbeek	50.91	5.42	VLG/VLI
+Lessines	50.71	3.84	WAL/WHT	Lesin|Lessen|Lessin|lai xi en|lsyn
+Sint-Gillis-Waas	51.22	4.12	VLG/VOV	Saint-Gilles-Waes|Saint-Gillis-Waas
+Walcourt	50.25	4.44	WAL/WNA	Val'kur|Valkur|Walcou|wa er ku er|wlkwr
+Kalmthout	51.38	4.48	VLG/VAN	Calmpthout
+Ranst	51.19	4.57	VLG/VAN
+Lebbeke	51.00	4.13	VLG/VOV
+Wervik	50.78	3.04	VLG/VWV	Vervik|Viroviacum|Wervicq|wei er fei ke|wrwyk
+Stabroek	51.33	4.37	VLG/VAN	Stabroeck
+Zolder	51.02	5.31	VLG/VLI	Heusden-Zolder (Zolder)
+Châtelineau	50.41	4.52	WAL/WHT
+Haaltert	50.91	4.00	VLG/VOV	Haeltert
+Mariakerke	51.07	3.68	VLG/VOV
+Visé	50.74	5.70	WAL/WLG	Wezet
+Stekene	51.21	4.04	VLG/VOV
+Denderleeuw	50.89	4.08	VLG/VOV
+Dour	50.40	3.78	WAL/WHT	Dou|Dur|du er|dwr
+Marche-en-Famenne	50.23	5.34	WAL/WLX	Marca in Falmana|Marche|Marsh an Famen|Marsh-an-Famen|Matche-el-Famene|fa mei en de qu ma er shen|maleusyuangpamen|marushu=an=famen'nu
+Destelbergen	51.06	3.80	VLG/VOV	dai si te er bei heng|dtlbrzhan
+Lede	50.97	3.99	VLG/VOV
+Merelbeke	50.99	3.75	VLG/VOV	Meirelbeke|mei lei er bei ke|mwrlbwk
+Péruwelz	50.51	3.59	WAL/WHT	Perjuvel'z|Perjuvelz|Perwe-e-Hinnot|Pierwe|prwwlz
+Tessenderlo	51.07	5.09	VLG/VLI	Loei|Tesenderlo|Tessenderloo|tai sen de luo|teseondeleullo|theis seinde xrlo|tsandrlw
+Herve	50.64	5.79	WAL/WLG	Ehrv|Erv|Herf|arw|he er fu
+Herzele	50.89	3.89	VLG/VOV
+Beerse	51.32	4.85	VLG/VAN	Beersse
+Neerpelt	51.23	5.44	VLG/VLI
+Duffel	51.10	4.51	VLG/VAN
+Sint-Kruis	51.21	3.25	VLG/VWV	Sainte-Croix
+Fléron	50.62	5.68	WAL/WLG	flrwn|fu lai long
+Puurs	51.07	4.29	VLG/VAN	Pjurs|Puers|pi er si|pwr
+Pont-à-Celles	50.51	4.37	WAL/WHT	Pont a Sel|Pont-a-Sel'|pwn-a-sl
+Gentbrugge	51.04	3.77	VLG/VOV
+Boom	51.09	4.37	VLG/VAN
+Riemst	50.81	5.60	VLG/VLI	Riempst
+Peer	51.13	5.46	VLG/VLI
+Diksmuide	51.03	2.86	VLG/VWV	Diksmude|Diksmuiden|Dixmude|Dixmuide|Dixmuiden|Smude
+Lille	51.24	4.82	VLG/VAN	Lille  Antwerpen  Belgie
+Heusy	50.57	5.87	WAL/WLG	Verviers (Heusy)
+Mechelen-aan-de-Maas	50.97	5.69	VLG/VLI	Maasmechelen (Mechelen-aan-de-Maas)|Mechelen|Mechelen-aan-Maas
+Bevere	50.85	3.59	VLG/VOV
+Putte	51.05	4.63	VLG/VAN
+Soumagne	50.61	5.75	WAL/WLG	Suman|Suman'|su ma nie|swmny
+Marchienne-au-Pont	50.41	4.40	WAL/WHT	Charleroi (Marchienne-au-Pont)|Marciene
+Rotselaar	50.95	4.72	VLG/VBR	Rotselaer|Rotselar|luo ce la er|rwtswlr
+Wuustwezel	51.39	4.60	VLG/VAN	Wuestwezel
+Hollogne-aux-Pierres	50.64	5.47	WAL/WLG	Grace-Hollogne (Hollogne-aux-Pierres)|ao luo nie ou pi ai er
+Aubange	49.57	5.80	WAL/WLX	Abindje|Eibeng|Obanzh|ao bang ri|awbanzh
+Bredene	51.23	2.98	VLG/VWV	Breedene|Breenienge|Brenienge
+Ciney	50.29	5.10	WAL/WNA	Cine|Sine|shinei|synh|xi nei
+Kruibeke	51.17	4.31	VLG/VOV	Cruybeke
+Thuin	50.34	4.29	WAL/WHT	Tjuehn|Tjuen|Twin|twyn
+Zulte	50.92	3.45	VLG/VOV
+Merchtem	50.95	4.23	VLG/VBR
+Ternat	50.87	4.17	VLG/VBR	Ternath
+Rumst	51.08	4.42	VLG/VAN	Rumpst
+Beernem	51.14	3.34	VLG/VWV
+Landen	50.75	5.08	VLG/VBR
+Knokke	51.35	3.29	VLG/VWV	Knocke|Knocke-sur-Mer|Knokke-aan-Zee
+Wemmel	50.91	4.31	VLG/VBR	Vemel|Vemmel|wei mei er|wml
+Bastogne	50.00	5.72	WAL/WLX	Baaschtnech|Bastenake|Bastenaken|Baston|Baston'|Bastona|ba si tuo nie|baseutonyu|bastwn|basutonyu|paston
+Bree	51.14	5.60	VLG/VLI
+Chapelle-lez-Herlaimont	50.47	4.28	WAL/WHT	Shapel lez Erlemon|Shapel'-lez-Ehrlemon|shpl-lh-arlmwn
+Éghezée	50.59	4.91	WAL/WNA	Egeze|Ehgeze|Inguezeye|agwzh|ai ge ze
+Houdeng-Goegnies	50.49	4.18	WAL/WHT
+Genappe	50.61	4.45	WAL/WBR	Djinape|Genepien|Zhenap|re na pu|zhnp
+Rumbeke	50.93	3.17	VLG/VWV	Rjumbeke
+Aartselaar	51.13	4.39	VLG/VAN	Aertselaer
+Leopoldsburg	51.12	5.25	VLG/VLI	Bourg-Leopold
+Hannut	50.67	5.08	WAL/WLG	Anju|Annju|Haneu|Hannuit|anwt|han ni
+Brecht	51.35	4.64	VLG/VAN	Brekht|brkt|bu lei he te
+Anzegem	50.84	3.48	VLG/VWV	Anseghem|Anzehem
+Basse Lasne	50.70	4.49	WAL/WBR
+Berlare	51.03	4.00	VLG/VOV	Berlaere|bei er la lei|brlr
+Flémalle-Grande	50.61	5.48	WAL/WLG	Flemalle (Flemalle-Grande)
+Waremme	50.70	5.26	WAL/WLG	Borgworm|Uarem|Varem|Wareme|Werm|wa lei mu|wrm
+Strombeek-Bever	50.91	4.36	VLG/VBR	Grimbergen (Strombeek-Bever)|Strombeek|Strombek-Bever|astrwmbyk bwr|sutoronbiku=buvueru
+Tremelo	50.99	4.71	VLG/VBR	Tremeloo
+Lummen	50.99	5.19	VLG/VLI
+Dison	50.61	5.85	WAL/WLG
+Ichtegem	51.10	3.02	VLG/VWV	Ichteghem
+Lubbeek	50.88	4.84	VLG/VBR
+Ravels	51.37	4.99	VLG/VAN	Raevels
+Couvin	50.05	4.49	WAL/WNA	Couven|Kuven|ku wan|kubaeng|kuvuan|kwwn
+Buggenhout	51.02	4.20	VLG/VOV
+Esneux	50.54	5.57	WAL/WLG	Ehnjo|En'o|Esneu|Esneux vald|ai si ne|asnw
+Assenede	51.23	3.75	VLG/VOV	Asenede|Assenee|a sai nei de|asnwd
+Herselt	51.05	4.88	VLG/VAN	Hersselt
+Jabbeke	51.18	3.09	VLG/VWV
+Beloeil	50.55	3.73	WAL/WHT	Beljoj|Belœil
+Overpelt	51.21	5.42	VLG/VLI	Overpeltas|Pelt|ao fu pei er te|awrplt|xo wexr phel t
+Amay	50.55	5.31	WAL/WLG	Ama|Ame|a mai|amh
+Wezembeek-Oppem	50.84	4.49	VLG/VBR	Vezembek-Opem|Vezembek-Oppem|Wesembeek|wei ze mei bei ke-ao pei mu|wwzanbyk-awpm
+Oosterzele	50.95	3.80	VLG/VOV	Oosterzeele|Osterzele|ao si te er ze lai|awztrzl
+Drongen	51.05	3.66	VLG/VOV	Tronchiennes
+Sint-Gillis-bij-Dendermonde	51.02	4.11	VLG/VOV	Saint-Gilles-lez-Termonde|Sint Gillis|Sint-Gillis-behj-Dendermonde|Swiviacum
+Heist	51.34	3.24	VLG/VWV	Eist|Heist-aan-Zee|Heist-sur-Mer|Heyst|hai si te
+Sprimont	50.51	5.66	WAL/WLG	Sprimon|si pu li meng|spyrmwn
+Wanze	50.54	5.21	WAL/WLG	Uanz|Vanz|awyanz|wang ci
+Wingene	51.06	3.27	VLG/VWV	Wynghene
+Dinant	50.26	4.91	WAL/WNA	Dinan|Dionantum|di nan|dinang|dynan|dynant
+Kraainem	50.86	4.47	VLG/VBR	Crainhem|Krajnem|ke lai nei mu|krnm
+Mont-sur-Marchienne	50.39	4.41	WAL/WHT	Charleroi (Mont-sur-Marchienne)
+Blégny	50.67	5.73	WAL/WLG
+Malmédy	50.43	6.03	WAL/WLG	Malmuend|Malmünd|Mamdey
+Kuurne	50.85	3.28	VLG/VWV	Cuerne
+Bressoux	50.64	5.61	WAL/WLG	Liege (Bressoux)
+Grez-Doiceau	50.74	4.70	WAL/WBR	Graven|Gre|Gre-Duaso|Grez Doaso|Helecine|ge lei-du wa suo|grh-dwasw
+Oud-Turnhout	51.32	4.98	VLG/VAN	Vieux-Turnhout
+Bocholt	51.17	5.58	VLG/VLI	Boggetj
+Zandhoven	51.21	4.66	VLG/VAN	Santhoven
+Sint-Michiels	51.19	3.21	VLG/VWV	Saint-Michel|Saint-Michel-lez-Bruges
+Machelen	50.91	4.44	VLG/VBR	Makhelen|ma he lun|mshwlan
+Arendonk	51.32	5.08	VLG/VAN	Arendonck
+Erembodegem	50.92	4.05	VLG/VOV
+Boechout	51.16	4.49	VLG/VAN	Bouchout
+Opwijk	50.97	4.18	VLG/VBR	Opwyck
+Mettet	50.32	4.66	WAL/WNA	Mete|Metet|mei tai|mth
+Veurne	51.07	2.67	VLG/VWV	Furna|Furnes|V'orne|Veurn|fu er nei|wrn
+Liedekerke	50.87	4.09	VLG/VBR	Lidekerke|Lijdekerke|li de kai er ke|lywdwkrk
+Rochefort	50.16	5.22	WAL/WNA	Notre-Dame-de-Foy-de-Rochefort|Roshfor
+Ougrée	50.60	5.54	WAL/WLG	Ougreye|Seraing (Ougree)
+Kinrooi	51.15	5.74	VLG/VLI	Kinjer|Kinroy
+Kortemark	51.03	3.04	VLG/VWV	Cortemarck|Cortemark
+Paal	51.04	5.17	VLG/VLI	Beringen (Paal)|Pael
+Jodoigne	50.72	4.87	WAL/WBR	Djodogne|Geldenaken|Zhodoan|Zhoduan'|ruo du wa nie|zhwdwany
+Wommelgem	51.20	4.52	VLG/VAN	Wommelghem
+Zelzate	51.19	3.81	VLG/VOV	Selzaet|Selzaete
+Gavere	50.93	3.66	VLG/VOV	gwr|ha fu er
+Heule	50.84	3.24	VLG/VWV
+De Haan	51.27	3.03	VLG/VWV	D'n Aone|D'n Oane|Den Haan|Le Coq
+Wasmes	50.41	3.85	WAL/WHT
+Beyne-Heusay	50.62	5.67	WAL/WLG
+Laarne	51.03	3.85	VLG/VOV	Laerne
+Anderlues	50.41	4.27	WAL/WHT	Anderlju|andrlw
+Bernissart	50.47	3.65	WAL/WHT	Bernisar|Bernissar|bai ni sha he|brnysr
+Theux	50.53	5.81	WAL/WLG	T'o|Teu|Thieux|Tjo|te zhen
+Zonnebeke	50.87	2.99	VLG/VWV	Sonnebeca|Zonebeke|Zonempeke|Zunnebeke|zuo nei bei ke|zwnwbwk
+Boortmeerbeek	50.98	4.57	VLG/VBR
+Herk-de-Stad	50.94	5.17	VLG/VLI	Herck-la-Ville|Herk
+Farciennes	50.43	4.54	WAL/WHT	Farcene|Fars'en|Farsien|frsyyn
+Montegnée	50.65	5.51	WAL/WLG	Saint-Nicolas (Montegnee)
+Kuringen	50.94	5.30	VLG/VLI	Curange|Hasselt (Kuringen)
+Profondeville	50.38	4.87	WAL/WNA	Parfondveye|Profondvil|Profondvil'|prwfwndw wyl|pu luo feng de wei ye
+Enghien	50.69	4.04	WAL/WHT	Angen|Angian|Edingen|Ingui|angyyn
+Couillet	50.39	4.46	WAL/WHT	Charleroi (Couillet)
+Jemeppe-sur-Meuse	50.62	5.50	WAL/WLG	Djimepe-so-Mouze|Jemeppe|Seraing (Jemeppe-sur-Meuse)
+Deerlijk	50.85	3.35	VLG/VWV	Deerlyck
+Virton	49.57	5.53	WAL/WLX	Vierton|Wirten|bileutong|vuiruton|wei er tong|wyrtn
+Nevele	51.04	3.55	VLG/VOV
+Gistel	51.16	2.96	VLG/VWV	Ghistelles|Histel
+Seneffe	50.53	4.26	WAL/WHT	Senef|swnf
+Gosselies	50.47	4.43	WAL/WHT	Charleroi (Gosselies)|Gochliye
+Wichelen	51.01	3.98	VLG/VOV
+Meulebeke	50.95	3.29	VLG/VWV
+Chaumont-Gistoux	50.68	4.72	WAL/WBR	Chaumont|Shomon-Zhistu|Tchamont-Djistou|shao meng-ji si tu|shwmwn-zhystw
+Melsele	51.22	4.28	VLG/VOV	ma er sai er
+Frasnes-lez-Buissenal	50.67	3.62	WAL/WHT	Frasnes|Fraxinetum ad Buxeriam|Frene|Frîn·ne-d'léz-Bujnal
+Alken	50.88	5.31	VLG/VLI	Alleke
+Damme	51.25	3.28	VLG/VWV	Dammum|Damovilla|da mo|dame|dameo|danme
+Aiseau	50.41	4.59	WAL/WHT	Aiseau-Presles (Aiseau)|Ajho|Aujau|ai suo
+Nazareth	50.96	3.59	VLG/VOV
+Zellik	50.88	4.27	VLG/VBR	Asse (Zellik)|Zellick
+Nieuwpoort	51.13	2.75	VLG/VWV	Nieuport
+Jemappes	50.45	3.89	WAL/WHT	Djumape|Djumappes|Gamapium|jamappu|jumapeu|re ma pu|zhwmph
+Staden	50.97	3.01	VLG/VWV	Stoan|si ta deng|stdan
+Grâce-Berleur	50.64	5.50	WAL/WLG	Grace-Hollogne (Grace-Berleur)
+Spa	50.48	5.87	WAL/WLG	Spa La Sauvehiece
+Ertvelde	51.18	3.75	VLG/VOV
+Grobbendonk	51.19	4.74	VLG/VAN	Grobbendonck
+Florennes	50.25	4.61	WAL/WNA	Floren|Florene|flwrn|fu luo lei ne
+Moorslede	50.89	3.06	VLG/VWV
+Tielt-Winge	50.92	4.88	VLG/VBR
+Melle	51.00	3.81	VLG/VOV
+Angleur	50.61	5.60	WAL/WLG	Liege (Angleur)|ang ge lei er|anguro
+Aywaille	50.47	5.68	WAL/WLG	Aiweye|Ehvaj|Evaj|ai wa ye|ayway|ewayu
+Rijkevorsel	51.35	4.76	VLG/VAN	Ryckevorsel
+Jupille-sur-Meuse	50.65	5.63	WAL/WLG	Djoupeye|Iupilia ad Mosam|Jupille|Liege (Jupille-sur-Meuse)|jupiyu=shuru=muzu|mo ci he pan rui pi ye|z'ypyy-syr-mz
+Ingelmunster	50.92	3.26	VLG/VWV
+Steenokkerzeel	50.92	4.51	VLG/VBR	Steen-Ockerzeel|Stenokerzel|si teng ao ke er ze er
+Oud-Heverlee	50.84	4.66	VLG/VBR	Vieux-Heverle
+Belsele	51.15	4.09	VLG/VOV	Belcele
+Waasmunster	51.11	4.09	VLG/VOV	Waesmunster
+Berlaar	51.12	4.66	VLG/VAN	Berlaer
+Borsbeek	51.20	4.49	VLG/VAN
+Petegem-aan-de-Leie	50.97	3.53	VLG/VOV
+Vosselaar	51.31	4.89	VLG/VAN	Vosselaer
+Hoeilaart	50.77	4.47	VLG/VBR	Hoeylaert
+Durbuy	50.35	5.46	WAL/WLX	Derbu|Djurbjui|Durbui|deyurubyui|di er bi yi|dwileubi|dwrby
+La Calamine	50.72	6.01	WAL/WLG	Calmene|Kelmis
+Eisden	50.98	5.71	VLG/VLI	Eysden
+Rebecq-Rognon	50.65	4.11	WAL/WBR	Rebecq (Rebecq-Rognon)
+De Pinte	50.99	3.65	VLG/VOV	La Pinte|de ping te|dw pnt
+Essen	51.47	4.47	VLG/VAN	Esschen
+Zoersel	51.27	4.71	VLG/VAN
+Cuesmes	50.44	3.92	WAL/WHT	Cweme|kuuemu
+Borgloon	50.81	5.34	VLG/VLI	Loeen|Loon|Looz
+Raeren	50.67	6.12	WAL/WLG
+Hooglede	50.98	3.08	VLG/VWV	Ooglee
+Wilsele	50.89	4.70	VLG/VBR	Leuven (Wilsele)|Vilsele
+Monceau-sur-Sambre	50.42	4.38	WAL/WHT	Charleroi (Monceau-sur-Sambre)
+Écaussinnes-d'Enghien	50.57	4.17	WAL/WHT	Ecaussines-d'Enghien
+De Panne	51.10	2.59	VLG/VWV	La Panne|Panne
+Alleur	50.67	5.51	WAL/WLG	Ans (Alleur)
+Neeroeteren	51.09	5.70	VLG/VLI	Maaseik (Neeroeteren)
+Chimay	50.05	4.32	WAL/WHT	Chimai|Shime|shimei|shymh|sime|xi mai
+Braine-le-Château	50.68	4.27	WAL/WBR	Kasteelbrakel
+Plombières	50.74	5.96	WAL/WLG	Bleyberg|Blieberg|Blieberig|Plomb'er|Plombier|blwmbyyr|plwmbyr|pu long bi ai
+Villers-la-Ville	50.58	4.53	WAL/WBR
+Ottignies	50.67	4.57	WAL/WBR	Ottignies-Louvain-la-Neuve (Ottignies)|Ottin'i
+Pepinster	50.57	5.80	WAL/WLG	Pepenster|po pan si te er|pwpnsth
+Saint-Servais	50.48	4.84	WAL/WNA	Namur (Saint-Servais)
+Hemiksem	51.14	4.34	VLG/VAN	Hemixem|Hemixeu
+Jurbise	50.53	3.91	WAL/WHT	Djurbize|Jurbeke|Zhjurbiz|Zhurbiz|zhwrbyz
+Opglabbeek	51.04	5.58	VLG/VLI
+Limal	50.69	4.58	WAL/WBR
+Erquelinnes	50.31	4.11	WAL/WHT	Ehrkelin|Erkelin|arkwlyn
+Court-Saint-Étienne	50.63	4.57	WAL/WBR	Cou-Sint-Stiene|Kur Sent Etien|ku er-sheng ai di an|kwr-sn-atyn
+Meerhout	51.13	5.08	VLG/VAN
+Estaimpuis	50.70	3.27	WAL/WHT	Ehstempjui|Estempjui|Steenput|Timpu|astmpwyy
+Lovendegem	51.10	3.61	VLG/VOV
+Hoeselt	50.85	5.49	VLG/VLI	Hoeiselt|Hoesselt
+Pamel	50.85	4.07	VLG/VBR	Roosdaal (Pamel)
+Bertem	50.86	4.63	VLG/VBR	Berthem
+Begijnendijk	51.02	4.78	VLG/VBR	Beggynendyck
+Chênée	50.61	5.61	WAL/WLG	Liege (Chenee)
+Ardooie	50.98	3.20	VLG/VWV	Ardoye
+Sint-Lievens-Houtem	50.92	3.86	VLG/VOV	Hautem-Saint-Lievin|Sint Lijvens Khautem|Sint-Livens-Khautem|sheng li fen si-hao te mu|sn-lywwanzwtm
+Huldenberg	50.79	4.58	VLG/VBR
+Saint-Vith	50.28	6.13	WAL/WLG	Sankt Vaeit|Sankt Vith|Sankt Väit|Sankt-Vith
+Avelgem	50.78	3.45	VLG/VWV	Aovelhem|Avelghem
+Holsbeek	50.92	4.76	VLG/VBR
+Fosses-la-Ville	50.40	4.70	WAL/WNA	Fos la Vil|Fos-la-Vil'|Fosse-la-Ville|Fosse-li-Veye|fs lwyl|fu si cheng
+Herseaux	50.72	3.22	WAL/WHT
+Sint-Stevens-Woluwe	50.87	4.45	VLG/VBR	Sint-Stevens-Voljuve|Woluwe-Saint-Etienne|Zaventem (Sint-Stevens-Woluwe)
+Welkenraedt	50.66	5.97	WAL/WLG	Velkenradt|Velkenrat|Welkenrote|Wellekete|awylkwnryt|wei er ken la te
+Hamont	51.25	5.55	VLG/VLI	Hamont-Achel (Hamont)
+Bierbeek	50.83	4.76	VLG/VBR
+Roux	50.44	4.39	WAL/WHT	Charleroi (Roux)|El Rou-dle-Tchalerwe
+Gooik	50.79	4.11	VLG/VBR	Gojk|Goyck|gwyk|huo yi ke|jwyk
+Houthulst	50.98	2.95	VLG/VWV	Houthuls|Oetulst
+Montigny-le-Tilleul	50.38	4.38	WAL/WHT	Montin'i-le-Tijjol'|Montini l'o Tijol|Montniye-Tiyou|mwntyny-lw-tywl
+Wijnegem	51.23	4.52	VLG/VAN	Wyneghem
+Gullegem	50.84	3.20	VLG/VWV	Gulleghem
+Bracquegnies	50.47	4.12	WAL/WHT
+Strépy-Bracquegnies	50.47	4.12	WAL/WHT	Strepy
+Kapelle-op-den-Bos	51.01	4.36	VLG/VBR	Chapelle-au-Bois|Kapele op den Bos|ka pei er-ao pu-deng-bo si|kpl-awp-dan-bw
+Wielsbeke	50.90	3.37	VLG/VWV
+Sint-Martens-Lennik	50.81	4.17	VLG/VBR	Lennick-Saint-Martin|Lennik (Sint-Martens-Lennik)
+Ransart	50.46	4.48	WAL/WHT	Charleroi (Ransart)
+Hornu	50.43	3.83	WAL/WHT
+Oudenburg	51.18	3.00	VLG/VWV	Oednburh
+Fontaine-l'Évêque	50.41	4.32	WAL/WHT
+Stembert	50.59	5.89	WAL/WLG	Stemberg
+Beverlo	51.09	5.22	VLG/VLI	Beverloo
+Niel	51.11	4.33	VLG/VAN
+Awans	50.67	5.46	WAL/WLG	Auans|Avan|Awan|a wang
+Heusden	51.03	3.80	VLG/VOV
+Halen	50.95	5.11	VLG/VLI	Haelen|Hole|Khalen|alan|ha lein|ha lun
+Oostduinkerke	51.12	2.68	VLG/VWV	Oost-Dunkerke|Oost-Dunkerke-Bains|Oostduunkerke|Ostdenkerk|Ostdjojnkerke|Ostduenkirchen|Ostduinkerke|Ostdunkerca|Ostdunkerque|Ostdünkirchen|dong dui ke er ke
+Sint-Job-in-'t-Goor	51.30	4.57	VLG/VAN	Brecht  (Sint-Job-in-'t-Goor)|Saint-Job-in 't-Goor
+Lodelinsart	50.43	4.45	WAL/WHT	Charleroi (Lodelinsart)|Lodlinsat|lwdylynsart
+Ghlin	50.47	3.90	WAL/WHT
+Hoevenen	51.31	4.40	VLG/VAN
+Auvelais	50.45	4.63	WAL/WNA	Sambreville (Auvelais)
+Ledeberg	51.04	3.74	VLG/VOV
+Lauwe	50.79	3.19	VLG/VWV
+Sterrebeek	50.86	4.49	VLG/VBR	Zaventem (Sterrebeek)
+Juprelle	50.71	5.53	WAL/WLG
+Koekelare	51.09	2.98	VLG/VWV	Couckelaere
+Sint-Martens-Latem	51.01	3.64	VLG/VOV	Laethem-Saint-Martin
+Dottignies	50.73	3.30	WAL/WHT	Dottenijs
+Genval	50.72	4.49	WAL/WBR	Rixensart (Genval)
+Beauraing	50.11	4.96	WAL/WNA	Biarin|Boren|bo lan|brn
+La Bruyère	50.39	4.61	WAL/WNA
+Kruishoutem	50.90	3.53	VLG/VOV	Cruyshautem|Kruisem
+Westmalle	51.30	4.69	VLG/VAN	Malle (Westmalle)
+Lichtervelde	51.03	3.15	VLG/VWV	Lichterveld
+Yvoir	50.33	4.88	WAL/WNA	Ivoar|Ivuar|Uwar|aywwar|yi wa er|ywwr
+Zomergem	51.12	3.56	VLG/VOV	Somergein|Somergem
+Bassenge	50.76	5.61	WAL/WLG	Basanzh|Bassange|Bassanzh|Bitsingen|ba sang ri|bsanzh
+Groot-Bijgaarden	50.87	4.25	VLG/VBR	Dilbeek (Groot-Bijgaarden)|Grand-Bigard
+Pâturages	50.41	3.85	WAL/WHT
+Carnières	50.44	4.26	WAL/WHT
+Bertrix	49.86	5.26	WAL/WLX	Bertri|Bertriks|Bietris|bei er te li|brtryks
+Philippeville	50.20	4.54	WAL/WNA	Filippvil'|Filipvil|Flipveye|Phillippeville|fei li pu wei er|firippuvuiru|pillipeubil
+Wolvertem	50.95	4.31	VLG/VBR	Meise (Wolvertem)|Wolverthem
+Kortessem	50.86	5.39	VLG/VLI	Cortessem|Cortessum|Kortessum
+Athus	49.56	5.84	WAL/WLX	Attem
+Retie	51.27	5.08	VLG/VAN	Rethy
+Hove	51.15	4.47	VLG/VAN
+Le Roeulx	50.50	4.11	WAL/WHT
+Merksplas	51.36	4.87	VLG/VAN	Merxplas
+Galmaarden	50.75	3.97	VLG/VBR	Gammerages
+Gingelom	50.75	5.13	VLG/VLI
+Comines	50.78	3.00	WAL/WHT	Komen
+Zoutleeuw	50.83	5.10	VLG/VBR	Leau|Zoutleew
+Knesselare	51.14	3.41	VLG/VOV	Knesselaere
+Silly	50.65	3.92	WAL/WHT	Opzullik
+Oostakker	51.10	3.77	VLG/VOV	Oostacker
+Uitkerke	51.31	3.14	VLG/VWV	Uytkerke
+Waarschoot	51.15	3.60	VLG/VOV	Waerschoot
+Habay-la-Vieille	49.72	5.62	WAL/WLX	Habay
+Boutersem	50.84	4.83	VLG/VBR	Bautersem
+Lissewege	51.29	3.19	VLG/VWV	Lisseweghe|lysywyjy
+Lembeek	50.72	4.22	VLG/VBR	Halle (Lembeek)|Lembecq
+Quévy-le-Petit	50.37	3.94	WAL/WHT
+Jalhay	50.56	5.97	WAL/WLG	Djalhe|Zhale|ya lai|zhlh
+Schelle	51.13	4.34	VLG/VAN
+Haine-Saint-Pierre	50.46	4.21	WAL/WHT
+Sint-Amands	51.06	4.21	VLG/VAN	Saint-Amand|Sint Amands|sheng a man ci|sn-aman
+Sleidinge	51.13	3.67	VLG/VOV	Sleydinge
+Brunehault	50.51	4.43	WAL/WHT	Brunehaut
+Kessel	51.14	4.63	VLG/VAN	Nijlen (Kessel)
+Marke	50.81	3.23	VLG/VWV	Marcke
+Estinnes-au-Val	50.41	4.10	WAL/WHT
+Trooz	50.57	5.70	WAL/WLG	Li Tro|Troo|Troz|te luo|trwz
+Houdeng-Aimeries	50.48	4.15	WAL/WHT
+Tamines	50.43	4.61	WAL/WNA	Sambreville (Tamines)|Tamin
+Antoing	50.57	3.45	WAL/WHT	Antoan|Antuan|antyan
+Burcht	51.20	4.34	VLG/VOV	Burght|Zwijndrecht (Burcht)
+Langdorp	51.00	4.87	VLG/VBR	Aarschot (Langdorp)
+Oostrozebeke	50.92	3.34	VLG/VWV	Oostroosebeke|Oostroozebeke
+Floreffe	50.43	4.76	WAL/WNA	Floref|Florefe|flwrf|fu luo lei fu
+Vottem	50.67	5.58	WAL/WLG	Herstal (Vottem)|Votem
+Sombreffe	50.53	4.60	WAL/WNA	Sombref|Sombrefe|song bu lei fu|swmbrf
+La Hulpe	50.73	4.49	WAL/WBR	L Elpe|La Julp|La-Jul'p|Terhulpen|la yu er pu|lywlp
+Kain	50.64	3.40	WAL/WHT
+Tongerlo	51.11	4.92	VLG/VAN	Westerlo (Tongerlo)
+Zwijnaarde	51.00	3.71	VLG/VOV	Zwynaerde
+Kortenaken	50.91	5.06	VLG/VBR	Cortenaeken
+Vedrin	50.50	4.88	WAL/WNA	Namur (Vedrin)
+Vielsalm	50.28	5.92	WAL/WLX	Li Viye Sam|V'el'sal'm|wei er sa mu|wylslm
+Haine-Saint-Paul	50.46	4.19	WAL/WHT
+As	51.01	5.58	VLG/VLI	Asch
+Wanfercée-Baulet	50.47	4.59	WAL/WHT	Fleurus (Wanfercee-Baulet)
+Halle	51.24	4.64	VLG/VAN	Zoersel (Halle)
+La Bouverie	50.41	3.87	WAL/WHT
+Scherpenheuvel	50.98	4.98	VLG/VBR	Montaigu|Scherpenheuvel-Zichem (Scherpenheuvel)
+Messancy	49.59	5.82	WAL/WLX	Mesansi|Messanceye|Miezeg|mei sang xi|msansy
+Anhée	50.31	4.88	WAL/WNA	Ane|Anhee sur Meuse|Anheye|ang nei|anh
+Leuze	50.60	3.60	WAL/WHT
+Grembergen	51.05	4.10	VLG/VOV
+Andrimont	50.61	5.88	WAL/WLG
+Ruisbroek	50.79	4.30	VLG/VBR	Sint-Pieters-Leeuw (Ruisbroek)
+Eernegem	51.13	3.03	VLG/VWV	Eerneghem|Ernegem|Erneghem
+Oostmalle	51.30	4.73	VLG/VAN	Ostmale|osutomare
+Rocourt	50.68	5.55	WAL/WLG	Liege (Rocourt)
+Booischot	51.05	4.78	VLG/VAN	Boisschot|Heist-op-den-Berg (Booischot)
+Zutendaal	50.93	5.58	VLG/VLI	Sutendael
+Negenmanneke	50.80	4.29	VLG/VBR
+Wachtebeke	51.17	3.87	VLG/VOV
+Reet	51.10	4.41	VLG/VAN	Reeth
+Vorst	51.08	5.02	VLG/VAN	Laakdal (Vorst)
+Wellen	50.84	5.34	VLG/VLI	Wille
+Saint-Georges-sur-Meuse	50.60	5.36	WAL/WLG	Saint-Georges|Sen Zhorzh na Mezi|Sen Zhorzh sjur M'oz|Sen-Zhorzh-sjur-Mjoz|Sint-Djor-so-Mouze|mo ci he pan sheng qiao zhi|sn-zhwrzh-swr-mwz
+Trazegnies	50.46	4.33	WAL/WHT	Courcelles (Trazegnies)|Trasiniacum|Trejhniye|torazuni
+Geluwe	50.81	3.08	VLG/VWV	Gheluwe
+Lemberge	50.98	3.77	VLG/VOV
+Dampremy	50.42	4.43	WAL/WHT	Charleroi (Dampremy)
+Heers	50.75	5.30	VLG/VLI	Hier
+Sint-Lenaarts	51.35	4.68	VLG/VAN	Brecht  (Sint-Lenaarts)|Saint-Leonard
+Hamois	50.34	5.16	WAL/WNA	Amoa|Amua|Hamwe|a mu wa|amwa
+Waimes	50.41	6.11	WAL/WLG	Weismes
+Sint-Laureins	51.24	3.52	VLG/VOV	Saint-Laurent|Sint Laurajns|Sint-Laurejns|sheng lao lun si|sn-lwrn
+Stavelot	50.40	5.93	WAL/WLG	Stablo|Stavelo|Stavleu|Stavlo|si ta wo luo|stafylw|stwwlw
+Beaumont	50.24	4.24	WAL/WHT
+Lettelingen	50.68	4.08	WAL/WHT	P'tit Ingi|Parva Angia|Petit-Enghien|Pitit-Ingui
+Sint-Katherina-Lombeek	50.87	4.15	VLG/VBR	Lombeek-Sainte-Catherine|Ternat (Sint-Katherina-Lombeek)
+Hechtel	51.13	5.37	VLG/VLI	Hechtel-Eksel (Hechtel)
+Pittem	50.99	3.26	VLG/VWV	Pitthem
+Zingem	50.90	3.65	VLG/VOV	Syngem
+Wépion	50.42	4.86	WAL/WNA	Namur (Wepion)
+Quiévrain	50.41	3.68	WAL/WHT	K'evren|Kievren|kywrn
+Mont-Saint-Guibert	50.63	4.61	WAL/WBR	Mon Sen Giber|Mon-Sen-Giber|Mont-Sint-Wubert|meng-sheng ji bei er|mwn-sn-zhybh
+Brakel	50.80	3.76	VLG/VOV	Nederbrakel
+Vaux-sous-Chèvremont	50.60	5.63	WAL/WLG	Chaudfontaine (Vaux-sous-Chevremont)
+Zichem	51.00	4.98	VLG/VBR	Scherpenheuvel-Zichem (Zichem)|Sichem|Sichemium|ji he mu
+Adegem	51.21	3.50	VLG/VOV
+Leval-Trahegnies	50.42	4.23	WAL/WHT
+Nieuwerkerken	50.86	5.19	VLG/VLI
+Herne	50.72	4.03	VLG/VBR	Herinnes
+Sint-Maria-Lierde	50.82	3.84	VLG/VOV	Lierde-Sainte-Marie
+Klemskerke	51.24	3.02	VLG/VWV	Clemskerke
+Hever	51.00	4.55	VLG/VBR	Boortmeerbeek (Hever)
+Sint-Denijs-Westrem	51.02	3.67	VLG/VOV	Saint Denis-Westrem|Saint-Denis-Westrem|Sint-Denys-Westrem|sheng de nai si-wei si te lei mu|sn dnyz wstrm
+Neufchâteau	49.84	5.44	WAL/WLX
+Dalhem	50.71	5.73	WAL/WLG	Dalem|da lei mu|dlm
+Hensies	50.43	3.68	WAL/WHT	Ansi|ansy
+'s-Gravenwezel	51.26	4.56	VLG/VAN	Schilde ('s-Gravenwezel)
+Buizingen	50.74	4.25	VLG/VBR	Buysinghen|Halle (Buizingen)
+Oedelem	51.17	3.34	VLG/VWV	Oelem
+Baasrode	51.04	4.15	VLG/VOV	Baesrode
+Saint-Vaast	50.45	4.16	WAL/WHT
+Beauvechain	50.78	4.77	WAL/WBR	Bevekom|Boveshen|Bovetchen|Bovshen|bo fu shang|bwwshn
+Sinaai	51.16	4.04	VLG/VOV	Sinaai-Waas|Sinay
+Stene	51.20	2.91	VLG/VWV	Steene
+Assesse	50.37	5.02	WAL/WNA
+Chastre-Villeroux-Blanmont	50.61	4.64	WAL/WBR	Chastre (Chastre-Villeroux-Blanmont)
+Havré	50.46	4.05	WAL/WHT
+Erps-Kwerps	50.90	4.56	VLG/VBR	Erps-Querbs|Kortenberg (Erps-Kwerps)
+Lichtaart	51.22	4.92	VLG/VAN	Kasterlee (Lichtaart)|Lichtaert
+Nieuwerkerken	50.92	4.00	VLG/VOV
+Gesves	50.40	5.07	WAL/WNA	Djeve|Zhev|re fu|zhsw
+Baudour	50.48	3.83	WAL/WHT
+Jemeppe-sur-Sambre	50.47	4.67	WAL/WNA	Djimepe-so-Sambe|Jemeppe|Zhemep sjur Sambur|Zhemep-sjur-Sambr|sang bu er he pan re mei pu|zhwmp-swr-smbr
+Embourg	50.59	5.61	WAL/WLG	Chaudfontaine (Embourg)
+Kaprijke	51.22	3.62	VLG/VOV	Caprycke
+Moorsele	50.84	3.16	VLG/VWV	Moorseele
+Dilsen	51.04	5.72	VLG/VLI
+Nieuwkerken-Waas	51.19	4.18	VLG/VOV	Nieuwkerken-Waes
+Beerzel	51.06	4.67	VLG/VAN	Beersel
+Wandre	50.67	5.66	WAL/WLG	Liege (Wandre)
+Villers-le-Bouillet	50.58	5.26	WAL/WLG	Vijers l'o Buje|Viller-le-Buje|wei lai er si lei bu ye|wyh-lw-bwyh
+Chièvres	50.59	3.81	WAL/WHT	Chieve|Sh'evr|Shievur|shywr
+Fayt-lez-Manage	50.49	4.23	WAL/WHT	Fayt|Fayt-lez-Seneffe
+Ittre	50.64	4.26	WAL/WBR	Ite|Itr|Itter|Itur|aytr|yi te er
+Eksaarde	51.15	3.97	VLG/VOV	Exaerde
+Schepdaal	50.84	4.20	VLG/VBR	Dilbeek (Schepdaal)|Schepdael|Schepdal|Skhepdal|sukepudaru
+Denderhoutem	50.87	4.02	VLG/VOV	Denderhautem
+Walhain-Saint-Paul	50.63	4.70	WAL/WBR	Walhain (Walhain-Saint-Paul)
+Ohain	50.70	4.47	WAL/WBR	Lasne (Ohain)
+Alsemberg	50.74	4.34	VLG/VBR	Beersel (Alsemberg)
+Baal	51.00	4.75	VLG/VBR	Bael
+Hofstade	50.96	4.03	VLG/VOV
+Itegem	51.10	4.73	VLG/VAN	Iteghem
+Zwevezele	51.04	3.21	VLG/VWV	Swevezeele
+Meerbeke	50.82	4.04	VLG/VOV
+Sint-Kwintens-Lennik	50.80	4.15	VLG/VBR	Lennick-Saint-Quentin|Lennik (Sint-Kwintens-Lennik)
+Moerbeke	51.17	3.93	VLG/VOV
+Ruddervoorde	51.10	3.21	VLG/VWV
+Seilles	50.50	5.09	WAL/WNA	Andenne (Seilles)
+Geetbets	50.89	5.11	VLG/VBR	Geet Betz
+Eksel	51.15	5.39	VLG/VLI	Exel|Hechtel-Eksel (Eksel)
+Nalinnes	50.32	4.45	WAL/WHT
+Kalken	51.04	3.92	VLG/VOV	Calcken
+Rijmenam	51.00	4.58	VLG/VAN	Bonheiden (Rijmenam)|Rejmenam|Rymenam
+Ramillies	50.63	4.90	WAL/WBR
+Veerle	51.07	4.99	VLG/VAN	Laakdal (Veerle)
+Engis	50.58	5.40	WAL/WLG	Anzhi|Anzhis|Indji|ang ri|anzhy
+Bekkevoort	50.94	4.97	VLG/VBR	Becquevoort
+Flénu	50.44	3.89	WAL/WHT
+Battice	50.65	5.82	WAL/WLG	Herve (Battice)
+Bazel	51.15	4.30	VLG/VOV	Basel
+Braives	50.63	5.15	WAL/WLG	Braivesi vald|Brev|brw|bu lai wo
+Ivoz-Ramet	50.59	5.47	WAL/WLG	Flemalle (Ivoz-Ramet)
+Meeuwen	51.10	5.52	VLG/VLI	Meeuwen-Gruitrode (Meeuwen)|Meuwen
+Forchies-la-Marche	50.44	4.32	WAL/WHT	Fontaine-l'Eveque (Forchies-la-Marche)
+Onze-Lieve-Vrouw-Waver	51.06	4.58	VLG/VAN	Sint-Katelijne-Waver  (Onze-Lieve-Vrouw-Waver)|Wavre-Notre-Dame
+Limbourg	50.61	5.94	WAL/WLG	Laeboer|Limburg
+Boncelles	50.57	5.54	WAL/WLG	Seraing (Boncelles)
+Kwaadmechelen	51.10	5.14	VLG/VLI	Ham (Kwaadmechelen)|Quaedmechelen|Zwaadmechelen
+Ellezelles	50.74	3.68	WAL/WHT	Ehl'zel'|Elezel|Elzele|Elzile|alzl
+Saint-Hubert	50.03	5.37	WAL/WLX
+Westende	51.16	2.77	VLG/VWV	Vestenda|Westende-Baden|Westende-Bains|uesutende|wei si tian de|wstand
+Rillaar	50.97	4.89	VLG/VBR	Rillaer
+Butgenbach	50.43	6.21	WAL/WLG	Buetgenbach
+Beaufays	50.56	5.64	WAL/WLG
+Beverst	50.89	5.48	VLG/VLI	Bilzen (Beverst)
+Dworp	50.73	4.30	VLG/VBR	Beersel (Dworp)|Tourneppe
+Heinsch	49.70	5.75	WAL/WLX
+Lobbes	50.35	4.27	WAL/WHT	Lob|Lobe|lwb
+Malonne	50.44	4.80	WAL/WNA	Namur (Malonne)
+Florenville	49.70	5.31	WAL/WLX	Floranvil|Floranvil'|Floravile|flwran wyl|fu luo lang wei er
+Tilff	50.56	5.58	WAL/WLG	Esneux (Tilff)
+Limelette	50.68	4.57	WAL/WBR	Ottignies-Louvain-la-Neuve (Limelette)
+Céroux-Mousty	50.66	4.52	WAL/WBR	Ottignies-Louvain-la-Neuve (Ceroux-Mousty)
+Lendelede	50.89	3.24	VLG/VWV	Lendlee
+Muizen	51.01	4.51	VLG/VAN	Muysen
+Achel	51.25	5.48	VLG/VLI	Hamont-Achel (Achel)
+Sijsele	51.21	3.32	VLG/VWV	Sysseele
+Bouillon	49.79	5.07	WAL/WLX	Bulen
+Bullange	50.41	6.26	WAL/WLG	Boellenge|Buellingen|Bullingen|Böllénge
+Mere	50.92	3.97	VLG/VOV	Meire
+Beveren-Leie	50.88	3.34	VLG/VWV	Beveren
+Oostham	51.10	5.18	VLG/VLI	Ham (Oostham)
+Bissegem	50.82	3.23	VLG/VWV	Bisegem|Bisseghem|bysgm
+Comblain-au-Pont	50.47	5.58	WAL/WLG	Comblain|Comblin-a-Pont|Komblen o Pon|Komblen-o-Pon|Komblenx|kong bu lan ou peng|kwmbln-aw-pwn
+Hekelgem	50.91	4.11	VLG/VBR	Affligem (Hekelgem)
+Forêt	50.58	5.70	WAL/WLG
+Prayon	50.58	5.68	WAL/WLG
+Desselgem	50.89	3.36	VLG/VWV	Desselghem
+Étalle	49.67	5.60	WAL/WLX
+Amblève	50.35	6.17	WAL/WLG	Amel
+Veldegem	51.10	3.16	VLG/VWV	Veldeghem
+Momignies	50.03	4.17	WAL/WHT
+Elewijt	50.96	4.50	VLG/VBR	Elewyt|Zemst (Elewijt)
+Eke	50.96	3.64	VLG/VOV	Eecke|Eeke
+Noorderwijk	51.14	4.84	VLG/VAN	Norderwyck
+Hastière-Lavaux	50.22	4.82	WAL/WNA	Hastiere (Hastiere-Lavaux)
+Ruiselede	51.04	3.39	VLG/VWV	Ruysselede
+Moorsel	50.95	4.10	VLG/VOV	Morsel|mwrsl
+Maurage	50.46	4.10	WAL/WHT
+Nassogne	50.13	5.34	WAL/WLX	Nason|Nason'|na suo nie|nswny
+Varsenare	51.19	3.14	VLG/VWV	Varssenaere|Vassenoare|fa er se na lei
+Langemark	50.91	2.92	VLG/VWV	Langemarck
+Glabbeek	50.87	4.96	VLG/VBR
+Marchin	50.47	5.24	WAL/WLG	Marcin|Marshen|ma er shang|mrshn
+Schriek	51.03	4.69	VLG/VAN	Heist-op-den-Berg (Schriek)|Schrieck
+Erpe	50.94	3.97	VLG/VOV
+Tielt	50.94	4.91	VLG/VBR	Thielt|Tielt-Winge (Tielt)|Tielt-brabant|tylt
+Remicourt	50.68	5.33	WAL/WLG
+Hingene	51.10	4.27	VLG/VAN
+Linden	50.89	4.77	VLG/VBR
+Paliseul	49.90	5.14	WAL/WLX	Palijhou|Paliseuli vald|Paliz'ol|Palizjol'|ba li se er|plyzw
+Champion	50.50	4.90	WAL/WNA	Namur (Champion)
+Sauvenière	50.58	4.72	WAL/WNA
+Diegem	50.90	4.43	VLG/VBR	Dieghem|Machelen (Diegem)|di hai mu|dyzhm
+Sint-Antonius	51.27	4.64	VLG/VAN	Saint-Antoine
+Hotton	50.27	5.45	WAL/WLX
+Schaffen	51.00	5.09	VLG/VBR
+Bierges	50.71	4.59	WAL/WBR
+Rekkem	50.78	3.16	VLG/VWV
+Mons-lez-Liège	50.62	5.46	WAL/WLG
+Astene	50.99	3.57	VLG/VOV
+Bouffioulx	50.39	4.52	WAL/WHT
+Waha	50.21	5.34	WAL/WLX
+Rumes	50.55	3.31	WAL/WHT
+Loppem	51.16	3.20	VLG/VWV
+Alveringem	51.01	2.71	VLG/VWV
+Oelegem	51.21	4.60	VLG/VAN
+Chiny	49.74	5.34	WAL/WLX
+La Hestre	50.48	4.25	WAL/WHT
+Westkapelle	51.32	3.30	VLG/VWV
+Betekom	50.99	4.78	VLG/VBR
+Hofstade	50.99	4.49	VLG/VBR
+Lontzen	50.68	6.01	WAL/WLG
+Ruisbroek	51.09	4.33	VLG/VAN
+Péronnes	50.44	4.15	WAL/WHT
+Weelde	51.41	4.99	VLG/VAN
+Drogenbos	50.79	4.31	VLG/VBR
+Ham-sur-Heure	50.32	4.39	WAL/WHT
+Heppen	51.11	5.23	VLG/VLI
+Aartrijke	51.12	3.09	VLG/VWV
+Linkebeek	50.77	4.34	VLG/VBR
+Itterbeek	50.84	4.25	VLG/VBR
+Tertre	50.47	3.81	WAL/WHT
+Havelange	50.39	5.24	WAL/WNA
+Clabecq	50.69	4.22	WAL/WBR
+Saive	50.65	5.69	WAL/WLG
+Luingne	50.74	3.24	WAL/WHT
+Belgrade	50.47	4.83	WAL/WNA
+Bonnert	49.71	5.82	WAL/WLX
+Nimy	50.48	3.96	WAL/WHT
+Welle	50.90	4.06	VLG/VOV
+Vichte	50.84	3.40	VLG/VWV
+Winksele	50.90	4.65	VLG/VBR
+Zuun	50.79	4.28	VLG/VBR
+Gouvy	50.19	5.94	WAL/WLX
+Lot	50.77	4.28	VLG/VBR
+Veltem-Beisem	50.91	4.62	VLG/VBR
+Ensival	50.58	5.85	WAL/WLG
+Cheratte	50.68	5.67	WAL/WLG
+Sint-Lambrechts-Herk	50.90	5.31	VLG/VLI
+Moerzeke	51.07	4.16	VLG/VOV
+Overmere	51.05	3.95	VLG/VOV
+Houffalize	50.13	5.79	WAL/WLX
+Libin	49.98	5.26	WAL/WLX
+Sint-Pauwels	51.19	4.10	VLG/VOV
+Eppegem	50.96	4.46	VLG/VBR
+Vaux-sur-Sûre	49.91	5.58	WAL/WLX
+Kaulille	51.19	5.52	VLG/VLI
+Retinne	50.63	5.70	WAL/WLG
+Bévercé	50.44	6.04	WAL/WLG
+Kermt	50.95	5.25	VLG/VLI
+Flawinne	50.46	4.81	WAL/WNA
+Somme-Leuze	50.34	5.37	WAL/WNA
+Teralfene	50.89	4.10	VLG/VBR
+Asper	50.91	3.65	VLG/VOV
+Houyet	50.19	5.01	WAL/WNA
+Cerfontaine	50.17	4.41	WAL/WNA
+Munsterbilzen	50.89	5.53	VLG/VLI
+Rekem	50.92	5.69	VLG/VLI
+Attert	49.75	5.79	WAL/WLX
+Gierle	51.27	4.87	VLG/VAN
+Bouge	50.47	4.89	WAL/WNA
+Bois-d'Haine	50.50	4.22	WAL/WHT
+Humbeek	50.97	4.38	VLG/VBR
+Leefdaal	50.85	4.59	VLG/VBR
+Lanklaar	51.02	5.73	VLG/VLI
+Antheit	50.55	5.24	WAL/WLG
+Sougné-Remouchamps	50.48	5.71	WAL/WLG
+Wezemaal	50.95	4.76	VLG/VBR
+Ferrières	50.40	5.61	WAL/WLG
+Obourg	50.47	4.01	WAL/WHT
+Ramsel	51.03	4.83	VLG/VAN
+Gedinne	49.98	4.94	WAL/WNA
+Incourt	50.69	4.80	WAL/WBR
+Vivegnis	50.69	5.65	WAL/WLG
+Blaasveld	51.06	4.38	VLG/VAN
+Ploegsteert	50.73	2.88	WAL/WHT
+Lillois-Witterzée	50.65	4.37	WAL/WBR
+Strijpen	50.87	3.79	VLG/VOV
+Haasdonk	51.18	4.24	VLG/VOV
+Opoeteren	51.07	5.66	VLG/VLI
+Ohey	50.44	5.12	WAL/WNA
+Héron	50.55	5.10	WAL/WLG
+Loenhout	51.40	4.64	VLG/VAN
+Lasne-Chapelle-Saint-Lambert	50.69	4.50	WAL/WBR
+Koningshooikt	51.10	4.61	VLG/VAN
+Neuville-en-Condroz	50.55	5.45	WAL/WLG
+Romsée	50.61	5.66	WAL/WLG
+Louveigné	50.53	5.72	WAL/WLG
+Minderhout	51.42	4.76	VLG/VAN
+Blaton	50.50	3.66	WAL/WHT
+Ophain-Bois-Seigneur-Isaac	50.67	4.35	WAL/WBR
+Spy	50.48	4.71	WAL/WNA
+Sint-Pieters-Voeren	50.74	5.82	VLG/VLI
+Musson	49.56	5.71	WAL/WLX
+La Roche-en-Ardenne	50.18	5.58	WAL/WLX
+Tilleur	50.62	5.53	WAL/WLG
+Hombeek	51.02	4.44	VLG/VAN
+Souvret	50.45	4.35	WAL/WHT
+Machelen-aan-de-Leie	50.96	3.49	VLG/VOV
+Overboelare	50.76	3.86	VLG/VOV
+Gits	51.00	3.10	VLG/VWV
+Aubel	50.70	5.86	WAL/WLG
+Anthisnes	50.48	5.52	WAL/WLG
+Kettenis	50.65	6.05	WAL/WLG
+Gozée	50.33	4.35	WAL/WHT
+Vrasene	51.22	4.19	VLG/VOV
+Clavier	50.41	5.36	WAL/WLG
+Broechem	51.18	4.60	VLG/VAN
+Ressaix	50.42	4.19	WAL/WHT
+Hyon	50.44	3.96	WAL/WHT
+Everberg	50.88	4.57	VLG/VBR
+Oudegem	51.01	4.06	VLG/VOV
+Sint-Eloois-Winkel	50.88	3.18	VLG/VWV
+Poppel	51.45	5.04	VLG/VAN
+Wenduine	51.30	3.08	VLG/VWV
+Merbes-le-Château	50.32	4.16	WAL/WHT
+Maisières	50.49	3.97	WAL/WHT
+Kieldrecht	51.29	4.18	VLG/VOV
+Tildonk	50.94	4.64	VLG/VBR
+Trivières	50.45	4.15	WAL/WHT
+Sint-Eloois-Vijve	50.91	3.42	VLG/VWV
+Zaffelare	51.13	3.86	VLG/VOV
+Herenthout	51.14	4.76	VLG/VAN
+Tielen	51.24	4.90	VLG/VAN
+Olsene	50.93	3.46	VLG/VOV
+Hermée	50.71	5.62	WAL/WLG
+Baelen	50.63	5.97	WAL/WLG
+Libramont	49.92	5.37	WAL/WLX
+Lens	50.56	3.90	WAL/WHT
+Wechelderzande	51.26	4.79	VLG/VAN
+Deux-Acren	50.73	3.85	WAL/WHT
+Halanzy	49.56	5.74	WAL/WLX
+Malderen	51.02	4.25	VLG/VBR
+Léglise	49.80	5.54	WAL/WLX
+Zeebrugge	51.33	3.18	VLG/VWV
+Denderwindeke	50.80	4.03	VLG/VOV
+Veldwezelt	50.87	5.63	VLG/VLI
+Haccourt	50.73	5.67	WAL/WLG
+Olne	50.59	5.75	WAL/WLG
+Modave	50.45	5.30	WAL/WLG
+Eynatten	50.69	6.08	WAL/WLG
+Tielrode	51.11	4.18	VLG/VOV
+Bellegem	50.78	3.28	VLG/VWV
+De Klinge	51.26	4.09	VLG/VOV
+Emblem	51.16	4.60	VLG/VAN
+Dadizele	50.85	3.09	VLG/VWV
+Schellebelle	51.01	3.93	VLG/VOV
+Vossem	50.84	4.56	VLG/VBR
+Olmen	51.14	5.15	VLG/VAN
+Sirault	50.51	3.79	WAL/WHT
+Bavikhove	50.88	3.31	VLG/VWV
+Stokkem	51.02	5.74	VLG/VLI
+Stevoort	50.92	5.25	VLG/VLI
+Rotem	51.05	5.74	VLG/VLI
+Élouges	50.40	3.75	WAL/WHT
+Gruitrode	51.09	5.59	VLG/VLI
+Scheldewindeke	50.93	3.79	VLG/VOV
+Ben-Ahin	50.50	5.19	WAL/WLG
+Lembeke	51.19	3.63	VLG/VOV
+Bousval	50.62	4.51	WAL/WBR
+Wauthier-Braine	50.68	4.30	WAL/WBR
+Falisolle	50.42	4.62	WAL/WNA
+Meerle	51.47	4.80	VLG/VAN
+Templeuve	50.64	3.28	WAL/WHT
+Balegem	50.93	3.79	VLG/VOV
+Vorselaar	51.20	4.77	VLG/VAN
+Kemzeke	51.21	4.07	VLG/VOV
+Vlamertinge	50.85	2.82	VLG/VWV
+Wespelaar	50.96	4.64	VLG/VBR
+Walsbets	50.74	5.08	VLG/VBR
+Korbeek-Lo	50.86	4.76	VLG/VBR
+Gaurain-Ramecroix	50.59	3.49	WAL/WHT
+Verlaine	50.61	5.32	WAL/WLG
+Oevel	51.14	4.90	VLG/VAN
+Wiekevorst	51.11	4.79	VLG/VAN
+Froidchapelle	50.15	4.33	WAL/WHT
+Zepperen	50.82	5.25	VLG/VLI
+Ampsin	50.54	5.28	WAL/WLG
+Moerkerke	51.25	3.34	VLG/VWV
+Oostnieuwkerke	50.94	3.06	VLG/VWV
+Werchter	50.97	4.70	VLG/VBR
+Opgrimbie	50.94	5.68	VLG/VLI
+Molenbeersel	51.17	5.74	VLG/VLI
+Basècles	50.53	3.65	WAL/WHT
+Tintigny	49.68	5.51	WAL/WLX
+Petit-Rechain	50.61	5.83	WAL/WLG
+Serskamp	50.99	3.93	VLG/VOV
+Neufvilles	50.57	4.00	WAL/WHT
+Meer	51.45	4.74	VLG/VAN
+Velaine	50.48	4.61	WAL/WNA
+Hallaar	51.08	4.73	VLG/VAN
+Hamoir	50.43	5.53	WAL/WLG
+Montzen	50.71	5.96	WAL/WLG
+Steendorp	51.13	4.27	VLG/VOV
+Luttre	50.51	4.40	WAL/WHT
+Zandvoorde	51.20	2.97	VLG/VWV
+Duisburg	50.82	4.56	VLG/VBR
+Trembleur	50.70	5.73	WAL/WLG
+Berg	50.93	4.54	VLG/VBR
+Opdorp	51.03	4.22	VLG/VOV
+Hulshout	51.07	4.79	VLG/VAN
+Essene	50.90	4.14	VLG/VBR
+Ham-sur-Sambre	50.44	4.67	WAL/WNA
+Ooigem	50.89	3.34	VLG/VWV
+Tisselt	51.03	4.36	VLG/VAN
+Landegem	51.06	3.58	VLG/VOV
+Leernes	50.40	4.33	WAL/WHT
+Vucht	50.98	5.71	VLG/VLI
+Saint-Symphorien	50.44	4.01	WAL/WHT
+Averbode	51.03	4.98	VLG/VBR
+Wegnez	50.58	5.82	WAL/WLG
+Gijzegem	50.99	4.05	VLG/VOV
+Hennuyères	50.64	4.17	WAL/WHT
+Gouy-lez-Piéton	50.49	4.33	WAL/WHT
+Vlezenbeek	50.81	4.23	VLG/VBR
+Molenstede	51.00	5.01	VLG/VBR
+Oreye	50.73	5.36	WAL/WLG
+Velzeke-Ruddershove	50.88	3.78	VLG/VOV
+Brugelette	50.60	3.85	WAL/WHT
+Frasnes-lez-Gosselies	50.54	4.45	WAL/WHT
+Sint-Huibrechts-Lille	51.22	5.49	VLG/VLI
+Faimes	50.66	5.26	WAL/WLG
+Habay-la-Neuve	49.73	5.65	WAL/WLX
+Hulste	50.88	3.29	VLG/VWV
+Lierneux	50.28	5.79	WAL/WLG
+Quevaucamps	50.52	3.68	WAL/WHT
+Mark	50.69	4.02	WAL/WHT
+Bois-de-Villers	50.39	4.82	WAL/WNA
+Eindhout	51.10	5.00	VLG/VAN
+Bassevelde	51.23	3.68	VLG/VOV
+Dion-le-Mont	50.70	4.67	WAL/WBR
+Kachtem	50.93	3.19	VLG/VWV
+Wasmuel	50.44	3.85	WAL/WHT
+Thimister	50.66	5.86	WAL/WLG
+Hillegem	50.90	3.85	VLG/VOV
+Zichen-Zussen-Bolder	50.79	5.62	VLG/VLI
+Koolkerke	51.24	3.25	VLG/VWV
+Hoegaarden	50.78	4.89	VLG/VBR
+Quenast	50.67	4.16	WAL/WBR
+Outer	50.84	4.00	VLG/VOV
+Olen	51.14	4.86	VLG/VAN
+Bièvre	49.94	5.02	WAL/WNA
+Lambermont	50.59	5.83	WAL/WLG
+Baisy-Thy	50.60	4.48	WAL/WBR
+Melen	50.65	5.74	WAL/WLG
+Huizingen	50.75	4.27	VLG/VBR
+Nossegem	50.88	4.51	VLG/VBR
+Wakken	50.93	3.40	VLG/VWV
+Eugies	50.39	3.89	WAL/WHT
+Esen	51.03	2.90	VLG/VWV
+Tollembeek	50.74	4.01	VLG/VBR
+Rupelmonde	51.13	4.29	VLG/VOV
+Handzame	51.03	3.00	VLG/VWV
+Adinkerke	51.07	2.60	VLG/VWV
+Flobecq	50.74	3.74	WAL/WHT
+Tihange	50.53	5.26	WAL/WLG
+Testelt	51.01	4.95	VLG/VBR
+Arquennes	50.57	4.27	WAL/WHT
+Marbais	50.55	4.53	WAL/WBR
+Manhay	50.29	5.68	WAL/WLX
+Loncin	50.67	5.51	WAL/WLG
+Onkerzele	50.78	3.91	VLG/VOV
+Ophoven	51.13	5.80	VLG/VLI
+Erwetegem	50.86	3.81	VLG/VOV
+Passendale	50.90	3.02	VLG/VWV
+Saint-Léger	49.61	5.66	WAL/WLX
+Goeferdinge	50.77	3.84	VLG/VOV
+Fexhe-le-Haut-Clocher	50.67	5.40	WAL/WLG
+Vlimmeren	51.30	4.78	VLG/VAN
+Gemmenich	50.75	6.00	WAL/WLG
+Lambusart	50.45	4.55	WAL/WHT
+Bouwel	51.17	4.74	VLG/VAN
+Wijchmaal	51.14	5.41	VLG/VLI
+Warneton	50.75	2.95	WAL/WHT
+Bray	50.43	4.11	WAL/WHT
+Sart-Dames-Avelines	50.57	4.49	WAL/WBR
+Onhaye	50.24	4.84	WAL/WNA
+Perre	50.89	3.86	VLG/VOV
+Oordegem	50.96	3.90	VLG/VOV
+Casteau	50.51	4.01	WAL/WHT
+Burst	50.91	3.92	VLG/VOV
+Appelterre-Eichem	50.82	3.98	VLG/VOV
+Meldert	50.93	4.14	VLG/VOV
+Haasrode	50.83	4.73	VLG/VBR
+Stoumont	50.41	5.81	WAL/WLG
+Aarsele	51.00	3.42	VLG/VWV
+Hautrage	50.48	3.77	WAL/WHT
+Goutroux	50.41	4.36	WAL/WHT
+Wellin	50.08	5.11	WAL/WLX
+Barvaux	50.35	5.49	WAL/WLX
+Schulen	50.96	5.19	VLG/VLI
+Érezée	50.29	5.56	WAL/WLX
+Aalbeke	50.78	3.23	VLG/VWV
+Steenhuffel	51.00	4.27	VLG/VBR
+Zelem	50.98	5.11	VLG/VLI
+Breendonk	51.04	4.32	VLG/VAN
+Sint-Joris-Winge	50.90	4.87	VLG/VBR
+Glain	50.65	5.54	WAL/WLG
+Rotheux-Rimière	50.53	5.48	WAL/WLG
+Pont-de-Loup	50.42	4.55	WAL/WHT
+Saint-Mard	49.55	5.53	WAL/WLX
+Wiers	50.51	3.53	WAL/WHT
+Lincent	50.71	5.04	WAL/WLG
+La Reid	50.49	5.79	WAL/WLG
+Heestert	50.78	3.41	VLG/VWV
+Appels	51.03	4.06	VLG/VOV
+Weerde	50.97	4.47	VLG/VBR
+Beveren	50.97	3.14	VLG/VWV
+Bertogne	50.08	5.67	WAL/WLX
+Poederlee	51.23	4.84	VLG/VAN
+Moerbeke	50.75	3.92	VLG/VOV
+Naast	50.55	4.10	WAL/WHT
+Couthuin	50.53	5.12	WAL/WLG
+Pulderbos	51.22	4.69	VLG/VAN
+Rumillies	50.62	3.44	WAL/WHT
+Grote-Brogel	51.15	5.51	VLG/VLI
+Kumtich	50.82	4.89	VLG/VBR
+Aye	50.22	5.30	WAL/WLX
+Pulle	51.20	4.71	VLG/VAN
+Neu-Moresnet	50.72	6.02	WAL/WLG
+Saintes	50.70	4.16	WAL/WBR
+Lotenhulle	51.05	3.46	VLG/VOV
+Perk	50.94	4.50	VLG/VBR
+Burdinne	50.58	5.08	WAL/WLG
+Nieuwrode	50.95	4.83	VLG/VBR
+Ruien	50.77	3.49	VLG/VOV
+Iddergem	50.88	4.04	VLG/VOV
+Ursel	51.13	3.49	VLG/VOV
+Beervelde	51.08	3.89	VLG/VOV
+Berloz	50.70	5.21	WAL/WLG
+Rollegem	50.77	3.26	VLG/VWV
+Virginal-Samme	50.64	4.21	WAL/WBR
+Erpent	50.45	4.91	WAL/WNA
+Leest	51.03	4.42	VLG/VAN
+Waudrez	50.41	4.15	WAL/WHT
+Hergenrath	50.71	6.03	WAL/WLG
+Kerksken	50.89	3.99	VLG/VOV
+Doische	50.13	4.74	WAL/WNA
+Terhagen	51.08	4.40	VLG/VAN
+Zuienkerke	51.27	3.16	VLG/VWV
+Moen	50.77	3.39	VLG/VWV
+Massemen	50.98	3.87	VLG/VOV
+Moustier-sur-Sambre	50.47	4.70	WAL/WNA
+Oosteeklo	51.19	3.69	VLG/VOV
+Sint-Martens-Bodegem	50.86	4.21	VLG/VBR
+Donceel	50.65	5.32	WAL/WLG
+Brustem	50.80	5.22	VLG/VLI
+Brussegem	50.93	4.27	VLG/VBR
+Geer	50.67	5.17	WAL/WLG
+Peutie	50.93	4.45	VLG/VBR
+Wambeek	50.85	4.16	VLG/VBR
+Masnuy-Saint-Jean	50.53	3.94	WAL/WHT
+Wieze	50.98	4.08	VLG/VOV
+Saint-Gérard	50.35	4.74	WAL/WNA
+Hamme-Mille	50.78	4.72	WAL/WBR
+Solre-sur-Sambre	50.31	4.15	WAL/WHT
+Vlijtingen	50.83	5.58	VLG/VLI
+Henri-Chapelle	50.68	5.93	WAL/WLG
+Ligny	50.51	4.58	WAL/WNA
+Glons	50.75	5.55	WAL/WLG
+Meix-devant-Virton	49.61	5.48	WAL/WLX
+Melsbroek	50.92	4.48	VLG/VBR
+Gellik	50.88	5.61	VLG/VLI
+Taintignies	50.55	3.34	WAL/WHT
+Robertville	50.45	6.12	WAL/WLG
+Perwez	50.62	4.81	WAL/WBR
+Mellet	50.51	4.48	WAL/WHT
+Beselare	50.85	3.02	VLG/VWV
+Elen	51.07	5.75	VLG/VLI
+Hermalle-sous-Argenteau	50.71	5.68	WAL/WLG
+Dentergem	50.96	3.42	VLG/VWV
+Vremde	51.18	4.52	VLG/VAN
+Crisnée	50.72	5.40	WAL/WLG
+Velm	50.78	5.13	VLG/VLI
+Thulin	50.43	3.74	WAL/WHT
+Budingen	50.87	5.10	VLG/VBR
+Otegem	50.81	3.42	VLG/VWV
+Biesme	50.34	4.61	WAL/WNA
+Meldert	51.00	5.14	VLG/VLI
+Dessel	51.24	5.11	VLG/VAN
+Hévillers	50.62	4.62	WAL/WBR
+Herdersem	50.97	4.07	VLG/VOV
+Landenne	50.52	5.07	WAL/WNA
+Opitter	51.12	5.65	VLG/VLI
+Wardin	49.99	5.79	WAL/WLX
+Niel-bij-As	51.02	5.61	VLG/VLI
+Polleur	50.54	5.88	WAL/WLG
+Feluy	50.56	4.25	WAL/WHT
+Trois-Ponts	50.37	5.87	WAL/WLG
+Autelbas	49.65	5.87	WAL/WLX
+Pommeroeul	50.46	3.71	WAL/WHT
+Sint-Maria-Oudenhove	50.83	3.80	VLG/VOV
+Lens-sur-Geer	50.72	5.35	WAL/WLG
+Tenneville	50.10	5.53	WAL/WLX
+Plainevaux	50.55	5.52	WAL/WLG
+Milmort	50.69	5.59	WAL/WLG
+Stambruges	50.51	3.72	WAL/WHT
+Blanden	50.83	4.71	VLG/VBR
+Orp-le-Grand	50.70	4.99	WAL/WBR
+Sint-Denijs	50.75	3.37	VLG/VWV
+Webbekom	50.97	5.04	VLG/VBR
+Crombach	50.26	6.07	WAL/WLG
+Herchies	50.53	3.86	WAL/WHT
+Ouffet	50.44	5.47	WAL/WLG
+Wasseiges	50.62	5.01	WAL/WLG
+Marche-lez-Écaussinnes	50.55	4.18	WAL/WHT
+Leffinge	51.18	2.88	VLG/VWV
+Meerbeek	50.88	4.59	VLG/VBR
+Queue-du-Bois	50.64	5.68	WAL/WLG
+Deurle	51.00	3.61	VLG/VOV
+Leuze	50.55	4.91	WAL/WNA
+Keerbergen	51.00	4.63	VLG/VBR
+Clermont	50.66	5.88	WAL/WLG
+Dudzele	51.27	3.23	VLG/VWV
+Roselies	50.43	4.57	WAL/WHT
+Berchem	50.79	3.51	VLG/VOV
+Schoonaarde	51.00	4.02	VLG/VOV
+Westmeerbeek	51.06	4.84	VLG/VAN
+Ayeneux	50.61	5.72	WAL/WLG
+Thy-le-Château	50.28	4.43	WAL/WNA
+Horrues	50.61	4.04	WAL/WHT
+Bossut-Gottechain	50.76	4.70	WAL/WBR
+Piéton	50.44	4.30	WAL/WHT
+Sint-Joris	50.87	5.27	VLG/VLI
+Lesve	50.38	4.78	WAL/WNA
+Kallo	51.25	4.28	VLG/VOV
+Godarville	50.49	4.29	WAL/WHT
+Borchtlombeek	50.85	4.14	VLG/VBR
+Ingooigem	50.82	3.43	VLG/VWV
+Orcq	50.60	3.35	WAL/WHT
+Borsbeke	50.91	3.89	VLG/VOV
+Elversele	51.12	4.15	VLG/VOV
+Sint-Baafs-Vijve	50.91	3.39	VLG/VWV
+Fexhe-Slins	50.72	5.57	WAL/WLG
+Tellin	50.08	5.22	WAL/WLX
+Godinne	50.35	4.87	WAL/WNA
+Terkoest	50.90	5.28	VLG/VLI
+Arsimont	50.43	4.64	WAL/WNA
+Thommen	50.22	6.07	WAL/WLG
+Vezin	50.50	5.01	WAL/WNA
+Kaggevinne	50.98	5.02	VLG/VBR
+Rendeux	50.23	5.50	WAL/WLX
+Oplinter	50.83	4.99	VLG/VBR
+Ottenburg	50.75	4.62	VLG/VBR
+Sainte-Ode	50.02	5.52	WAL/WLX
+Grand-Leez	50.58	4.78	WAL/WNA
+Viesville	50.49	4.41	WAL/WHT
+Baarle-Hertog	51.41	4.89	VLG/VAN
+Dikkelvenne	50.92	3.70	VLG/VOV
+Nil-Saint-Vincent-Saint-Martin	50.64	4.68	WAL/WBR
+Zoerle-Parwijs	51.09	4.87	VLG/VAN
+Beek	51.16	5.60	VLG/VLI
+Pellenberg	50.87	4.79	VLG/VBR
+Zeveneken	51.11	3.89	VLG/VOV
+Bellecourt	50.48	4.25	WAL/WHT
+Bellem	51.09	3.49	VLG/VOV
+Lint	51.13	4.50	VLG/VAN
+Bioul	50.33	4.80	WAL/WNA
+Hoepertingen	50.81	5.28	VLG/VLI
+Westrozebeke	50.93	3.01	VLG/VWV
+Eigenbilzen	50.87	5.58	VLG/VLI
+Boorsem	50.94	5.72	VLG/VLI
+Anseremme	50.24	4.90	WAL/WNA
+Koolskamp	51.00	3.21	VLG/VWV
+Merkem	50.95	2.85	VLG/VWV
+Mollem	50.93	4.23	VLG/VBR
+Tinlot	50.47	5.38	WAL/WLG
+Néchin	50.67	3.27	WAL/WHT
+Tarcienne	50.31	4.50	WAL/WNA
+Bevel	51.14	4.68	VLG/VAN
+Meux	50.55	4.80	WAL/WNA
+Leignon	50.27	5.11	WAL/WNA
+Presles	50.38	4.58	WAL/WHT
+Bassilly	50.68	3.93	WAL/WHT
+Mariekerke	51.07	4.19	VLG/VAN
+Poelkapelle	50.92	2.96	VLG/VWV
+Rosières	50.73	4.54	WAL/WBR
+Deurne	51.04	5.10	VLG/VBR
+Rummen	50.89	5.17	VLG/VBR
+Mater	50.84	3.66	VLG/VOV
+Neerheylissem	50.76	4.99	WAL/WBR
+Heffen	51.05	4.42	VLG/VAN
+Oetingen	50.77	4.06	VLG/VBR
+Bever	50.72	3.94	VLG/VBR
+Gottignies	50.50	4.06	WAL/WHT
+Meerdonk	51.27	4.15	VLG/VOV
+Vlierzele	50.93	3.90	VLG/VOV
+Lovenjoel	50.86	4.78	VLG/VBR
+Zarren	51.02	2.96	VLG/VWV
+Thiméon	50.49	4.43	WAL/WHT
+Vreren	50.75	5.50	VLG/VLI
+Denderbelle	51.00	4.09	VLG/VOV
+Wihéries	50.39	3.75	WAL/WHT
+Boekhoute	51.26	3.72	VLG/VOV
+Rulles	49.72	5.56	WAL/WLX
+Spalbeek	50.95	5.22	VLG/VLI
+Everbeek	50.76	3.81	VLG/VOV
+Heure-le-Romain	50.73	5.63	WAL/WLG
+Okegem	50.86	4.06	VLG/VOV
+Tourinnes-Saint-Lambert	50.64	4.72	WAL/WBR
+Hansbeke	51.07	3.54	VLG/VOV
+Vlissegem	51.26	3.06	VLG/VWV
+Waardamme	51.11	3.22	VLG/VWV
+Houtvenne	51.04	4.81	VLG/VAN
+Noville	50.06	5.76	WAL/WLX
+Aaigem	50.89	3.94	VLG/VOV
+Morkhoven	51.12	4.82	VLG/VAN
+Munkzwalm	50.88	3.74	VLG/VOV
+Lustin	50.38	4.90	WAL/WNA
+Temploux	50.49	4.75	WAL/WNA
+Froyennes	50.62	3.35	WAL/WHT
+Wortegem	50.85	3.51	VLG/VOV
+Acoz	50.36	4.53	WAL/WHT
+Boezinge	50.90	2.85	VLG/VWV
+Petegem	50.83	3.55	VLG/VOV
+Petegem-aan-de-Schelde	50.83	3.56	VLG/VOV
+Vertrijk	50.83	4.83	VLG/VBR
+Zillebeke	50.83	2.92	VLG/VWV
+Merendree	51.08	3.58	VLG/VOV
+Oppuurs	51.07	4.24	VLG/VAN
+Jemelle	50.16	5.27	WAL/WNA
+Vieux-Genappe	50.61	4.44	WAL/WBR
+Stokrooie	50.97	5.28	VLG/VLI
+Fraipont	50.57	5.72	WAL/WLG
+Estinnes-au-Mont	50.40	4.10	WAL/WHT
+Sint-Lievens-Esse	50.86	3.89	VLG/VOV
+Harzé	50.44	5.67	WAL/WLG
+Thieu	50.47	4.09	WAL/WHT
+Francorchamps	50.45	5.95	WAL/WLG
+Beigem	50.95	4.37	VLG/VBR
+Linkhout	50.97	5.14	VLG/VLI
+Uitbergen	51.02	3.96	VLG/VOV
+Mariembourg	50.09	4.52	WAL/WNA
+Verrebroek	51.26	4.19	VLG/VOV
+Bachte-Maria-Leerne	51.01	3.58	VLG/VOV
+Erbisoeul	50.52	3.90	WAL/WHT
+Maria Aalter	51.09	3.37	VLG/VOV
+Pironchamps	50.43	4.52	WAL/WHT
+Laneffe	50.28	4.49	WAL/WNA
+Thuillies	50.30	4.33	WAL/WHT
+Walem	51.07	4.46	VLG/VAN
+Nethen	50.78	4.68	WAL/WBR
+Halle-Booienhoven	50.81	5.11	VLG/VBR
+Wijtschate	50.79	2.88	VLG/VWV
+Westkerke	51.16	3.01	VLG/VWV
+Hertsberge	51.11	3.27	VLG/VWV
+Houtain-Saint-Siméon	50.74	5.61	WAL/WLG
+Rhisnes	50.51	4.81	WAL/WNA
+Elsenborn	50.46	6.22	WAL/WLG
+Tilly	50.56	4.55	WAL/WBR
+Hauset	50.71	6.07	WAL/WLG
+Klerken	51.00	2.91	VLG/VWV
+Vliermaal	50.84	5.43	VLG/VLI
+Vollezele	50.76	4.02	VLG/VBR
+Buvrinnes	50.39	4.21	WAL/WHT
+Gelrode	50.97	4.80	VLG/VBR
+Fauvillers	49.85	5.66	WAL/WLX
+Bierghes	50.70	4.12	WAL/WBR
+Rouvroy	49.54	5.49	WAL/WLX
+Messelbroek	51.00	4.94	VLG/VBR
+Moresnet	50.72	5.99	WAL/WLG
+Evrehailles	50.32	4.91	WAL/WNA
+Moignelée	50.45	4.58	WAL/WNA
+Bever	50.92	4.32	VLG/VBR
+Oeselgem	50.94	3.43	VLG/VWV
+Horion-Hozémont	50.63	5.39	WAL/WLG
+Baardegem	50.95	4.14	VLG/VOV
+Waanrode	50.92	5.00	VLG/VBR
+Harchies	50.48	3.69	WAL/WHT
+Kessenich	51.15	5.82	VLG/VLI
+Nukerke	50.80	3.59	VLG/VOV
+Corroy-le-Grand	50.66	4.67	WAL/WBR
+Roosbeek	50.84	4.86	VLG/VBR
+Sint-Joris-Weert	50.80	4.65	VLG/VBR
+Nederokkerzeel	50.92	4.56	VLG/VBR
+Franière	50.44	4.73	WAL/WNA
+Sint-Joris	51.13	3.37	VLG/VWV
+Oisquercq	50.67	4.22	WAL/WBR
+Cortil-Noirmont	50.58	4.64	WAL/WBR
+Sint-Martens-Lierde	50.80	3.83	VLG/VOV
+Viane	50.74	3.92	VLG/VOV
+Ville-sur-Haine	50.48	4.06	WAL/WHT
+Ophasselt	50.82	3.89	VLG/VOV
+Loverval	50.38	4.47	WAL/WHT
+Heldergem	50.88	3.96	VLG/VOV
+Schendelbeke	50.80	3.90	VLG/VOV
+Sint-Ulriks-Kapelle	50.88	4.22	VLG/VBR
+Etikhove	50.81	3.62	VLG/VOV
+Bottelare	50.96	3.75	VLG/VOV
+Villers-l'Évêque	50.70	5.44	WAL/WLG
+Éthe	49.58	5.58	WAL/WLX
+Limerlé	50.16	5.92	WAL/WLX
+Bellevaux-Ligneuville	50.39	6.01	WAL/WLG
+Steenhuize-Wijnhuize	50.84	3.89	VLG/VOV
+Saint-Sauveur	50.71	3.60	WAL/WHT
+Londerzeel	51.00	4.30	VLG/VBR
+Bonheiden	51.02	4.55	VLG/VAN
+Liers	50.69	5.56	WAL/WLG
+Elene	50.89	3.81	VLG/VOV
+Wortel	51.40	4.79	VLG/VAN
+Hoeleden	50.87	4.99	VLG/VBR
+Poulseur	50.51	5.58	WAL/WLG
+Jauche	50.68	4.96	WAL/WBR
+Izel	49.69	5.37	WAL/WLX
+Kleine-Brogel	51.17	5.45	VLG/VLI
+Nieuwenrode	50.98	4.35	VLG/VBR
+Recogne	49.91	5.35	WAL/WLX
+Waarloos	51.11	4.45	VLG/VAN
+Nismes	50.08	4.55	WAL/WNA
+Kester	50.76	4.12	VLG/VBR
+Liezele	51.06	4.28	VLG/VAN
+Bambrugge	50.92	3.93	VLG/VOV
+Tongrinne	50.52	4.62	WAL/WNA
+Donk	50.94	5.14	VLG/VLI
+Wommersom	50.81	5.02	VLG/VBR
+Zerkegem	51.17	3.07	VLG/VWV
+Wierde	50.43	4.95	WAL/WNA
+Neerijse	50.82	4.62	VLG/VBR
+Natoye	50.34	5.06	WAL/WNA
+Attenhoven	50.77	5.09	VLG/VBR
+Faulx-Les Tombes	50.43	5.02	WAL/WNA
+Idegem	50.80	3.93	VLG/VOV
+Rouvreux	50.49	5.65	WAL/WLG
+Val-Meer	50.79	5.60	VLG/VLI
+Deftinge	50.79	3.84	VLG/VOV
+Grotenberge	50.87	3.82	VLG/VOV
+Saint-Pierre	49.90	5.39	WAL/WLX
+Huise	50.90	3.59	VLG/VOV
+Leeuwergem	50.89	3.83	VLG/VOV
+On	50.17	5.29	WAL/WLX
+Zevergem	50.98	3.69	VLG/VOV
+Bunsbeek	50.84	4.95	VLG/VBR
+Haacht	50.98	4.64	VLG/VBR
+Walhorn	50.67	6.05	WAL/WLG
+Hérinnes	50.70	3.36	WAL/WHT
+Warsage	50.74	5.77	WAL/WLG
+Elverdinge	50.88	2.82	VLG/VWV
+Zandbergen	50.80	3.97	VLG/VOV
+Erondegem	50.94	3.96	VLG/VOV
+Comblain-Fairon	50.45	5.54	WAL/WLG
+Rèves	50.54	4.41	WAL/WHT
+Maffle	50.62	3.80	WAL/WHT
+Buzet	50.54	4.37	WAL/WHT
+Xhendelesse	50.60	5.78	WAL/WLG
+Michelbeke	50.84	3.76	VLG/VOV
+Thorembais-Saint-Trond	50.63	4.78	WAL/WBR
+Kortrijk-Dutsel	50.93	4.81	VLG/VBR
+Neerharen	50.91	5.68	VLG/VLI
+Watou	50.86	2.62	VLG/VWV
+Watervliet	51.27	3.63	VLG/VOV
+Hombourg	50.72	5.92	WAL/WLG
+Rance	50.14	4.28	WAL/WHT
+Épinois	50.41	4.21	WAL/WHT
+Loupoigne	50.60	4.44	WAL/WBR
+Mussy-la-Ville	49.57	5.66	WAL/WLX
+Oekene	50.92	3.16	VLG/VWV
+Yves-Gomezée	50.24	4.49	WAL/WNA
+Bas-Oha	50.53	5.19	WAL/WLG
+Barry	50.59	3.54	WAL/WHT
+Bellaire	50.64	5.67	WAL/WLG
+Sclayn	50.49	5.03	WAL/WNA
+Willemeau	50.57	3.35	WAL/WHT
+Obaix	50.53	4.36	WAL/WHT
+Xhendremael	50.70	5.48	WAL/WLG
+Snellegem	51.17	3.12	VLG/VWV
+Moha	50.55	5.19	WAL/WLG
+Eben-Emael	50.79	5.67	WAL/WLG
+Somzée	50.30	4.48	WAL/WNA
+Wijshagen	51.10	5.56	VLG/VLI
+Opbrakel	50.79	3.75	VLG/VOV
+Geluveld	50.84	2.99	VLG/VWV
+Grand-Hallet	50.70	5.04	WAL/WLG
+Émines	50.51	4.84	WAL/WNA
+Sint-Agatha-Rode	50.79	4.63	VLG/VBR
+Berbroek	50.95	5.21	VLG/VLI
+Bois-de-Lessines	50.70	3.90	WAL/WHT
+Xhoris	50.45	5.60	WAL/WLG
+Impe	50.96	3.95	VLG/VOV
+Naninne	50.42	4.93	WAL/WNA
+Kozen	50.88	5.24	VLG/VLI
+Othée	50.72	5.47	WAL/WLG
+Lixhe	50.75	5.68	WAL/WLG
+Vitrival	50.39	4.66	WAL/WNA
+Aspelare	50.84	3.96	VLG/VOV
+Dolembreux	50.54	5.63	WAL/WLG
+Herderen	50.81	5.57	VLG/VLI
+Piétrain	50.73	4.92	WAL/WBR
+Herbeumont	49.78	5.24	WAL/WLX
+Ouwegem	50.91	3.60	VLG/VOV
+Sivry	50.17	4.18	WAL/WHT
+Millen	50.79	5.56	VLG/VLI
+Plancenoit	50.66	4.43	WAL/WBR
+Schorisse	50.80	3.68	VLG/VOV
+Saint-Denis	50.49	4.02	WAL/WHT
+Charneux	50.67	5.80	WAL/WLG
+Bon-Secours	50.50	3.61	WAL/WHT
+Houwaart	50.93	4.86	VLG/VBR
+Leut	50.99	5.74	VLG/VLI
+Opprebais	50.68	4.80	WAL/WBR
+Morialmé	50.28	4.57	WAL/WNA
+Roksem	51.17	3.03	VLG/VWV
+Grandhan	50.33	5.41	WAL/WLX
+Reuland	50.20	6.14	WAL/WLG
+Meslin-l'Évêque	50.65	3.85	WAL/WHT
+Sainte-Marie-sur-Semois	49.67	5.56	WAL/WLX
+Vroenhoven	50.83	5.64	VLG/VLI
+Ledegem	50.86	3.12	VLG/VWV
+Pipaix	50.58	3.58	WAL/WHT
+Bost	50.79	4.94	VLG/VBR
+Egem	51.02	3.26	VLG/VWV
+Neerlinter	50.84	5.02	VLG/VBR
+Archennes	50.75	4.67	WAL/WBR
+Relegem	50.90	4.28	VLG/VBR
+Serinchamps	50.23	5.23	WAL/WNA
+Longlier	49.85	5.45	WAL/WLX
+Bihain	50.24	5.81	WAL/WLX
+Semmerzake	50.94	3.66	VLG/VOV
+Drieslinter	50.85	5.05	VLG/VBR
+Tiegem	50.81	3.47	VLG/VWV
+Richelle	50.71	5.70	WAL/WLG
+Strée	50.28	4.29	WAL/WHT
+Binkom	50.87	4.88	VLG/VBR
+Geest-Gérompont-Petit-Rosière	50.64	4.86	WAL/WBR
+Jeuk	50.73	5.21	VLG/VLI
+Beez	50.47	4.91	WAL/WNA
+Ollignies	50.69	3.86	WAL/WHT
+Kampenhout	50.94	4.55	VLG/VBR
+Mechelen-Bovelingen	50.74	5.26	VLG/VLI
+Hoves	50.67	4.04	WAL/WHT
+Schelderode	50.97	3.71	VLG/VOV
+Haillot	50.44	5.15	WAL/WNA
+Jamioulx	50.35	4.41	WAL/WHT
+Leers-Nord	50.69	3.27	WAL/WHT
+Noville	50.66	5.38	WAL/WLG
+Le Roux	50.39	4.62	WAL/WNA
+Estaimbourg	50.68	3.31	WAL/WHT
+Mont-Sainte-Aldegonde	50.43	4.23	WAL/WHT
+Assent	50.95	5.01	VLG/VBR
+Dave	50.41	4.89	WAL/WNA
+Micheroux	50.62	5.72	WAL/WLG
+Ledeberg	50.84	4.09	VLG/VBR
+Ramsdonk	51.02	4.34	VLG/VBR
+Pecq	50.69	3.34	WAL/WHT
+Courrière	50.38	4.99	WAL/WNA
+Givry	50.38	4.03	WAL/WHT
+Hermalle-sous-Huy	50.56	5.36	WAL/WLG
+Sint-Maria-Horebeke	50.84	3.69	VLG/VOV
+Fraire	50.26	4.51	WAL/WNA
+Dikkebus	50.82	2.83	VLG/VWV
+Gelinden	50.77	5.26	VLG/VLI
+Jamoigne	49.69	5.41	WAL/WLX
+Grand-Reng	50.33	4.08	WAL/WHT
+Beerst	51.06	2.89	VLG/VWV
+Nieuwkerke	50.75	2.83	VLG/VWV
+Montenaken	50.72	5.13	VLG/VLI
+Assenois	49.80	5.46	WAL/WLX
+Suarlée	50.48	4.78	WAL/WNA
+Wonck	50.77	5.64	WAL/WLG
+Eine	50.87	3.62	VLG/VOV
+Bierset	50.65	5.45	WAL/WLG
+Chaineux	50.63	5.83	WAL/WLG
+Goetsenhoven	50.77	4.95	VLG/VBR
+Bas-Warneton	50.76	2.96	WAL/WHT
+Thisnes	50.67	5.04	WAL/WLG
+Tohogne	50.38	5.48	WAL/WLX
+Warchin	50.61	3.42	WAL/WHT
+Bilstain	50.62	5.92	WAL/WLG
+'s-Gravenvoeren	50.76	5.76	VLG/VLI
+Reningelst	50.82	2.77	VLG/VWV
+Sibret	49.97	5.63	WAL/WLX
+Martelange	49.83	5.74	WAL/WLX
+Mignault	50.53	4.16	WAL/WHT
+Momalle	50.69	5.38	WAL/WLG
+Bomal	50.38	5.52	WAL/WLX
+Vierset-Barse	50.48	5.30	WAL/WLG
+Vinkt	51.01	3.48	VLG/VOV
+Grand-Rechain	50.61	5.81	WAL/WLG
+Longvilly	50.03	5.84	WAL/WLX
+Villers-le-Temple	50.51	5.37	WAL/WLG
+Housse	50.68	5.69	WAL/WLG
+Noville-les-Bois	50.56	4.98	WAL/WNA
+Vosselare	51.03	3.56	VLG/VOV
+Saint-Marc	50.49	4.85	WAL/WNA
+Sint-Pieters-Kapelle	50.71	3.99	VLG/VBR
+Strée-lez-Huy	50.49	5.32	WAL/WLG
+Melsen	50.96	3.70	VLG/VOV
+Vinalmont	50.56	5.23	WAL/WLG
+Sint-Martens	50.84	4.92	VLG/VBR
+Vissenaken	50.84	4.90	VLG/VBR
+Wilderen	50.82	5.14	VLG/VLI
+Soy	50.29	5.51	WAL/WLX
+Houtain-l'Évêque	50.72	5.08	WAL/WHT
+Jehay	50.57	5.32	WAL/WLG
+Magnée	50.60	5.69	WAL/WLG
+Blaugies	50.37	3.81	WAL/WHT
+Oleye	50.71	5.28	WAL/WLG
+Grote-Spouwen	50.83	5.55	VLG/VLI
+Tourinnes-la-Grosse	50.78	4.74	WAL/WBR
+Longchamps	50.05	5.69	WAL/WLX
+Mainvault	50.65	3.72	WAL/WHT
+Couture-Saint-Germain	50.67	4.47	WAL/WBR
+Laplaigne	50.52	3.45	WAL/WHT
+Mazenzele	50.94	4.17	VLG/VBR
+Dhuy	50.56	4.86	WAL/WNA
+Hakendover	50.80	4.98	VLG/VBR
+Wodecq	50.72	3.75	WAL/WHT
+Bavegem	50.94	3.86	VLG/VOV
+Forville	50.57	5.00	WAL/WNA
+Corbais	50.65	4.66	WAL/WBR
+Loyers	50.46	4.95	WAL/WNA
+Neuville	50.17	4.52	WAL/WNA
+Ronquières	50.61	4.22	WAL/WHT
+Pollare	50.82	4.01	VLG/VOV
+Mélin	50.74	4.83	WAL/WBR
+Vezon	50.57	3.50	WAL/WHT
+Béclers	50.62	3.50	WAL/WHT
+Fosse	50.34	5.84	WAL/WLG
+Saint-Denis	50.54	4.78	WAL/WNA
+Rijkhoven	50.83	5.51	VLG/VLI
+Lombardsijde	51.15	2.76	VLG/VWV
+Villers-Perwin	50.53	4.48	WAL/WHT
+Forrières	50.13	5.28	WAL/WLX
+Mourcourt	50.65	3.44	WAL/WHT
+Vaulx-lez-Tournai	50.59	3.43	WAL/WHT
+Voorde	50.82	3.95	VLG/VOV
+Bonneville	50.47	5.04	WAL/WNA
+Beuzet	50.53	4.75	WAL/WNA
+Rocherath	50.44	6.30	WAL/WLG
+Koninksem	50.77	5.44	VLG/VLI
+Rollegem-Kapelle	50.87	3.15	VLG/VWV
+Mortier	50.68	5.74	WAL/WLG
+Grand-Halleux	50.33	5.91	WAL/WLX
+Vliermaalroot	50.87	5.43	VLG/VLI
+Keiem	51.08	2.88	VLG/VWV
+Péronnes	50.55	3.45	WAL/WHT
+Corroy-le-Château	50.54	4.66	WAL/WNA
+Snaaskerke	51.18	2.94	VLG/VWV
+Nederhasselt	50.85	3.97	VLG/VOV
+Awirs	50.60	5.41	WAL/WLG
+Recht	50.34	6.05	WAL/WLG
+Sart-Bernard	50.40	4.96	WAL/WNA
+Woesten	50.90	2.79	VLG/VWV
+Slins	50.73	5.56	WAL/WLG
+Daverdisse	50.02	5.12	WAL/WLX
+Hognoul	50.68	5.45	WAL/WLG
+Kersbeek-Miskom	50.89	5.00	VLG/VBR
+Orgeo	49.83	5.31	WAL/WLX
+Papignies	50.69	3.82	WAL/WHT
+Pottes	50.73	3.41	WAL/WHT
+Huissignies	50.57	3.76	WAL/WHT
+Viersel	51.19	4.65	VLG/VAN
+Woumen	51.00	2.87	VLG/VWV
+Villers-Poterie	50.35	4.55	WAL/WHT
+Hamipré	49.84	5.46	WAL/WLX
+Ressegem	50.89	3.91	VLG/VOV
+Hollain	50.54	3.43	WAL/WHT
+Maubray	50.55	3.50	WAL/WHT
+Namêche	50.47	5.00	WAL/WNA
+Westouter	50.80	2.75	VLG/VWV
+Haulchin	50.38	4.08	WAL/WHT
+Welden	50.88	3.65	VLG/VOV
+Houthem	50.79	2.96	WAL/WHT
+Wijer	50.90	5.22	VLG/VLI
+Roisin	50.33	3.70	WAL/WHT
+Havinnes	50.62	3.46	WAL/WHT
+Argenteau	50.70	5.68	WAL/WLG
+Baileux	50.03	4.38	WAL/WHT
+Tongerlo	51.13	5.66	VLG/VLI
+Celles	50.65	5.25	WAL/WLG
+Frasnes	50.08	4.51	WAL/WNA
+Waltwilder	50.87	5.54	VLG/VLI
+Mopertingen	50.86	5.58	VLG/VLI
+Winenne	50.10	4.89	WAL/WNA
+Bléharies	50.51	3.41	WAL/WHT
+Rongy	50.51	3.39	WAL/WHT
+Oostvleteren	50.93	2.74	VLG/VWV
+Floriffoux	50.45	4.77	WAL/WNA
+Marquain	50.61	3.32	WAL/WHT
+Smetlede	50.97	3.93	VLG/VOV
+Kerkom	50.86	4.87	VLG/VBR
+Ellignies-Sainte-Anne	50.56	3.67	WAL/WHT
+Moere	51.12	2.96	VLG/VWV
+Lommersweiler	50.24	6.17	WAL/WLG
+Leerbeek	50.78	4.12	VLG/VBR
+La Gleize	50.41	5.85	WAL/WLG
+Proven	50.89	2.66	VLG/VWV
+Bovigny	50.22	5.92	WAL/WLX
+Heppignies	50.48	4.50	WAL/WHT
+Piétrebais	50.73	4.76	WAL/WBR
+Wihogne	50.73	5.50	WAL/WLG
+Godveerdegem	50.86	3.82	VLG/VOV
+Bellefontaine	49.66	5.50	WAL/WLX
+Letterhoutem	50.93	3.88	VLG/VOV
+Isières	50.66	3.82	WAL/WHT
+Vladslo	51.05	2.92	VLG/VWV
+Lens-Saint-Remy	50.65	5.13	WAL/WLG
+Roclenge-sur-Geer	50.76	5.59	WAL/WLG
+Bras	49.97	5.39	WAL/WLX
+Flamierge	50.03	5.60	WAL/WLX
+Ways	50.61	4.46	WAL/WBR
+Latour	49.56	5.57	WAL/WLX
+Noiseux	50.30	5.38	WAL/WNA
+Uikhoven	50.92	5.72	VLG/VLI
+Waret-la-Chaussée	50.54	4.92	WAL/WNA
+Aische-en-Refail	50.60	4.84	WAL/WNA
+Cerexhe-Heuseux	50.65	5.73	WAL/WLG
+Heppenbach	50.36	6.22	WAL/WLG
+Ernage	50.59	4.68	WAL/WNA
+Jandrain	50.67	4.98	WAL/WBR
+Jandrain-Jandrenouille	50.67	4.98	WAL/WBR
+Anvaing	50.68	3.56	WAL/WHT
+Kanne	50.81	5.67	VLG/VLI
+Meensel-Kiezegem	50.90	4.92	VLG/VBR
+Ochamps	49.92	5.28	WAL/WLX
+Ellikom	51.13	5.52	VLG/VLI
+Vinderhoute	51.09	3.64	VLG/VOV
+Ettelgem	51.18	3.03	VLG/VWV
+Nobressart	49.74	5.72	WAL/WLX
+Kanegem	51.01	3.40	VLG/VWV
+Lo	50.98	2.75	VLG/VWV
+Barchon	50.67	5.70	WAL/WLG
+Vance	49.67	5.67	WAL/WLX
+Landelies	50.38	4.35	WAL/WHT
+Leke	51.10	2.89	VLG/VWV
+Tavier	50.50	5.47	WAL/WLG
+Massenhoven	51.20	4.64	VLG/VAN
+Wangenies	50.48	4.52	WAL/WHT
+Orbais	50.64	4.76	WAL/WBR
+Neerwinden	50.77	5.04	VLG/VBR
+Outrijve	50.76	3.43	VLG/VWV
+Autre-Église	50.67	4.90	WAL/WBR
+Meyerode	50.33	6.19	WAL/WLG
+Molenbeek-Wersbeek	50.92	4.95	VLG/VBR
+Moortsele	50.96	3.78	VLG/VOV
+Oorbeek	50.80	4.89	VLG/VBR
+Elst	50.83	3.74	VLG/VOV
+Kemmel	50.78	2.83	VLG/VWV
+Mal	50.77	5.52	VLG/VLI
+Racour	50.74	5.03	WAL/WLG
+Biez	50.73	4.70	WAL/WBR
+Manderfeld	50.33	6.34	WAL/WLG
+Soye	50.45	4.73	WAL/WNA
+Westvleteren	50.93	2.72	VLG/VWV
+Champlon	50.11	5.50	WAL/WLX
+Elsegem	50.82	3.54	VLG/VOV
+Velaines	50.67	3.49	WAL/WHT
+Mazy	50.51	4.67	WAL/WNA
+Ciplet	50.62	5.09	WAL/WLG
+Boussoit	50.46	4.08	WAL/WHT
+Forges	50.03	4.33	WAL/WHT
+Labuissière	50.32	4.18	WAL/WHT
+Escanaffles	50.76	3.45	WAL/WHT
+Irchonwelz	50.62	3.75	WAL/WHT
+Lippelo	51.04	4.26	VLG/VAN
+Sint-Pieters-Rode	50.93	4.82	VLG/VBR
+Amougies	50.74	3.51	WAL/WHT
+Liberchies	50.51	4.42	WAL/WHT
+Mornimont	50.46	4.70	WAL/WNA
+Schaltin	50.36	5.13	WAL/WNA
+Membach	50.62	6.00	WAL/WLG
+Schuiferskapelle	51.03	3.34	VLG/VWV
+Warcoing	50.70	3.35	WAL/WHT
+Evregnies	50.71	3.29	WAL/WHT
+Biercée	50.32	4.26	WAL/WHT
+Herfelingen	50.75	4.10	VLG/VBR
+Opvelp	50.81	4.79	VLG/VBR
+Wanzele	50.97	3.96	VLG/VOV
+Ormeignies	50.60	3.75	WAL/WHT
+Zétrud-Lumay	50.76	4.89	WAL/WBR
+Écaussinnes-Lalaing	50.57	4.18	WAL/WHT
+Saint-Remy	50.70	5.70	WAL/WLG
+Sint-Jan-in-Eremo	51.27	3.58	VLG/VOV
+Loonbeek	50.81	4.61	VLG/VBR
+Meldert	50.79	4.84	VLG/VBR
+Achêne	50.27	5.05	WAL/WNA
+Spiere	50.72	3.36	VLG/VWV
+Bonlez	50.70	4.69	WAL/WBR
+Durnal	50.34	4.99	WAL/WNA
+Cul-des-Sarts	49.96	4.45	WAL/WNA
+Huppaye	50.69	4.89	WAL/WBR
+Haltinne	50.45	5.08	WAL/WNA
+Thiaumont	49.72	5.73	WAL/WLX
+Reppel	51.15	5.56	VLG/VLI
+Anseroeul	50.73	3.52	WAL/WHT
+Vellereille-les-Brayeux	50.38	4.15	WAL/WHT
+Sint-Martens-Leerne	51.02	3.58	VLG/VOV
+Corswarem	50.71	5.21	WAL/WLG
+Marenne	50.24	5.41	WAL/WLX
+Buissonville	50.22	5.20	WAL/WNA
+Voroux-lez-Liers	50.69	5.55	WAL/WLG
+Attenrode	50.88	4.92	VLG/VBR
+Clermont-sous-Huy	50.57	5.39	WAL/WLG
+Maillen	50.38	4.97	WAL/WNA
+Fontaine-Valmont	50.32	4.21	WAL/WHT
+Seloignes	50.02	4.26	WAL/WHT
+Reninge	50.95	2.79	VLG/VWV
+Hodeige	50.70	5.34	WAL/WLG
+Han-sur-Lesse	50.13	5.19	WAL/WNA
+Bekegem	51.16	3.05	VLG/VWV
+Wolkrange	49.63	5.80	WAL/WLX
+Aulnois	50.34	3.90	WAL/WHT
+Ghoy	50.73	3.81	WAL/WHT
+Saint-Amand	50.51	4.55	WAL/WHT
+Pondrôme	50.10	5.01	WAL/WNA
+Waret-l'Évêque	50.56	5.07	WAL/WLG
+Hanret	50.58	4.95	WAL/WNA
+Hellebecq	50.66	3.89	WAL/WHT
+Kapellen	50.89	4.95	VLG/VBR
+Hanzinelle	50.30	4.56	WAL/WNA
+Guigoven	50.84	5.40	VLG/VLI
+Mielen-boven-Aalst	50.76	5.21	VLG/VLI
+Desteldonk	51.12	3.79	VLG/VOV
+Sart-Saint-Laurent	50.40	4.74	WAL/WNA
+Genly	50.39	3.91	WAL/WHT
+Agimont	50.17	4.80	WAL/WNA
+Odeur	50.71	5.42	WAL/WLG
+Haneffe	50.64	5.32	WAL/WLG
+Kleine-Spouwen	50.84	5.55	VLG/VLI
+Petigny	50.06	4.53	WAL/WNA
+Dergneau	50.71	3.58	WAL/WHT
+Gelbressée	50.51	4.96	WAL/WNA
+Lauw	50.74	5.41	VLG/VLI
+Vurste	50.94	3.68	VLG/VOV
+Bossière	50.52	4.70	WAL/WNA
+Noduwez	50.73	4.97	WAL/WBR
+Vaux-et-Borset	50.61	5.23	WAL/WLG
+Wavreille	50.12	5.25	WAL/WNA
+Gougnies	50.36	4.58	WAL/WHT
+Thieusies	50.52	4.05	WAL/WHT
+Bovekerke	51.05	2.96	VLG/VWV
+Gleixhe	50.61	5.39	WAL/WLG
+Arville	50.03	5.32	WAL/WLX
+Nederboelare	50.78	3.87	VLG/VOV
+Sint-Jan	50.87	2.90	VLG/VWV
+Cambron-Saint-Vincent	50.58	3.92	WAL/WHT
+Zarlardinge	50.76	3.83	VLG/VOV
+Kerkhove	50.80	3.50	VLG/VWV
+Marche-les-Dames	50.49	4.96	WAL/WNA
+Toernich	49.65	5.78	WAL/WLX
+Grammene	50.98	3.47	VLG/VOV
+Roesbrugge-Haringe	50.92	2.63	VLG/VWV
+Aalterbrug	51.11	3.43	VLG/VOV
+Woubrechtegem	50.87	3.92	VLG/VOV
+Hondelange	49.63	5.83	WAL/WLX
+Loksbergen	50.93	5.07	VLG/VLI
+Morhet	49.96	5.58	WAL/WLX
+Harre	50.35	5.66	WAL/WLX
+Werken	51.03	2.96	VLG/VWV
+Familleureux	50.52	4.21	WAL/WHT
+Riksingen	50.80	5.46	VLG/VLI
+Emptinne	50.33	5.12	WAL/WNA
+Grimminge	50.79	3.95	VLG/VOV
+Huccorgne	50.57	5.16	WAL/WLG
+Heyd	50.35	5.56	WAL/WLX
+Malèves-Sainte-Marie-Wastines	50.66	4.78	WAL/WBR
+Saint-Jean-Geest	50.74	4.90	WAL/WBR
+Wez-Velvain	50.55	3.39	WAL/WHT
+Rebaix	50.66	3.78	WAL/WHT
+Hanzinne	50.31	4.54	WAL/WNA
+Slijpe	51.16	2.85	VLG/VWV
+Les Waleffes	50.64	5.22	WAL/WLG
+Messines	50.77	2.90	VLG/VWV
+Gontrode	50.98	3.80	VLG/VOV
+Noville-sur-Méhaigne	50.61	4.89	WAL/WNA
+Warquignies	50.40	3.82	WAL/WHT
+Wontergem	50.98	3.44	VLG/VOV
+Chercq	50.59	3.42	WAL/WHT
+Mesvin	50.43	3.96	WAL/WHT
+Tontelange	49.73	5.81	WAL/WLX
+Maransart	50.66	4.47	WAL/WBR
+Blaregnies	50.36	3.89	WAL/WHT
+Goé	50.61	5.96	WAL/WLG
+Mellier	49.77	5.52	WAL/WLX
+Maarke-Kerkem	50.82	3.67	VLG/VOV
+Coutisse	50.46	5.12	WAL/WNA
+Gourdinne	50.29	4.45	WAL/WNA
+Bolland	50.66	5.76	WAL/WLG
+Hompré	49.94	5.69	WAL/WLX
+Houtain-le-Val	50.58	4.41	WAL/WBR
+Mont	50.15	5.77	WAL/WLX
+Glimes	50.68	4.84	WAL/WBR
+Zegelsem	50.82	3.72	VLG/VOV
+Spiennes	50.43	3.99	WAL/WHT
+Marilles	50.71	4.95	WAL/WBR
+Meeswijk	51.00	5.75	VLG/VLI
+Melden	50.81	3.57	VLG/VOV
+Warnant	50.32	4.84	WAL/WNA
+Liernu	50.58	4.83	WAL/WNA
+Silenrieux	50.23	4.42	WAL/WNA
+Sint-Goriks-Oudenhove	50.85	3.79	VLG/VOV
+Gentinnes	50.58	4.61	WAL/WBR
+Helkijn	50.73	3.38	VLG/VWV
+Tavigny	50.11	5.84	WAL/WLX
+Nederzwalm-Hermelgem	50.88	3.68	VLG/VOV
+Ortho	50.12	5.61	WAL/WLX
+Orroir	50.75	3.48	WAL/WHT
+Ramegnies-Chin	50.65	3.34	WAL/WHT
+Ordingen	50.81	5.23	VLG/VLI
+Grand-Manil	50.56	4.68	WAL/WNA
+Carlsbourg	49.89	5.08	WAL/WLX
+Waasmont	50.73	5.06	VLG/VBR
+Cortil-Wodon	50.57	4.96	WAL/WNA
+Faymonville	50.40	6.14	WAL/WLG
+Pesche	50.04	4.46	WAL/WNA
+Amberloup	50.03	5.53	WAL/WLX
+Martenslinde	50.86	5.53	VLG/VLI
+Bleid	49.57	5.63	WAL/WLX
+Pousset	50.70	5.30	WAL/WLG
+Orsmaal-Gussenhoven	50.81	5.06	VLG/VBR
+Wagnelée	50.52	4.53	WAL/WHT
+Gijzenzele	50.97	3.82	VLG/VOV
+Tourpes	50.57	3.65	WAL/WHT
+Piringen	50.79	5.42	VLG/VLI
+Voroux-Goreux	50.65	5.43	WAL/WLG
+Daknam	51.13	3.98	VLG/VOV
+Gomzé-Andoumont	50.54	5.69	WAL/WLG
+Juseret	49.88	5.55	WAL/WLX
+Rosmeer	50.85	5.58	VLG/VLI
+Nerem	50.76	5.51	VLG/VLI
+Sint-Huibrechts-Hern	50.83	5.45	VLG/VLI
+Nessonvaux	50.57	5.74	WAL/WLG
+Tillet	50.01	5.53	WAL/WLX
+Esplechin	50.57	3.30	WAL/WHT
+Châtillon	49.62	5.70	WAL/WLX
+Bovesse	50.52	4.78	WAL/WNA
+Ligne	50.62	3.71	WAL/WHT
+Hollange	49.91	5.69	WAL/WLX
+Zeveren	51.00	3.50	VLG/VOV
+Marneffe	50.58	5.14	WAL/WLG
+Neufchâteau	50.72	5.78	WAL/WLG
+Viemme	50.65	5.27	WAL/WLG
+Alle	49.84	4.97	WAL/WNA
+Moxhe	50.63	5.08	WAL/WLG
+Warnant-Dreye	50.60	5.23	WAL/WLG
+Thorembais-les-Béguines	50.66	4.82	WAL/WBR
+Tournay	49.85	5.40	WAL/WLX
+Chapelle-à-Wattines	50.61	3.65	WAL/WHT
+Boirs	50.75	5.58	WAL/WLG
+Isnes	50.51	4.73	WAL/WNA
+Westrem	50.97	3.86	VLG/VOV
+Mesnil-Saint-Blaise	50.17	4.88	WAL/WNA
+Hainin	50.43	3.77	WAL/WHT
+Voormezele	50.82	2.88	VLG/VWV
+Neerglabbeek	51.09	5.62	VLG/VLI
+Olloy-sur-Viroin	50.07	4.61	WAL/WNA
+Berneau	50.74	5.73	WAL/WLG
+Bois-et-Borsu	50.40	5.34	WAL/WLG
+Berzée	50.29	4.40	WAL/WNA
+Barbençon	50.22	4.28	WAL/WHT
+Ulbeek	50.84	5.31	VLG/VLI
+Bommershoven	50.79	5.38	VLG/VLI
+Roucourt	50.53	3.59	WAL/WHT
+Bersillies-l'Abbaye	50.26	4.15	WAL/WHT
+Haut-Ittre	50.65	4.30	WAL/WBR
+Lonzée	50.55	4.73	WAL/WNA
+Onze-Lieve-Vrouw-Lombeek	50.82	4.11	VLG/VBR
+Opheylissem	50.75	4.98	WAL/WBR
+Sorinnes	50.26	4.98	WAL/WNA
+Chaussée-Notre-Dame-Louvignies	50.59	4.00	WAL/WHT
+Keumiée	50.46	4.59	WAL/WNA
+Ruette	49.54	5.60	WAL/WLX
+Soiron	50.59	5.79	WAL/WLG
+Henis	50.80	5.47	VLG/VLI
+Spontin	50.32	5.01	WAL/WNA
+Audregnies	50.38	3.72	WAL/WHT
+Ombret	50.54	5.33	WAL/WLG
+Évegnée-Tignée	50.65	5.71	WAL/WLG
+Brielen	50.87	2.85	VLG/VWV
+Kobbegem	50.91	4.25	VLG/VBR
+Sint-Denijs-Boekel	50.87	3.71	VLG/VOV
+Meeffe	50.61	5.02	WAL/WLG
+Werbomont	50.38	5.68	WAL/WLG
+Rutten	50.75	5.44	VLG/VLI
+Moelingen	50.76	5.71	VLG/VLI
+Heurne	50.88	3.63	VLG/VOV
+Membruggen	50.82	5.53	VLG/VLI
+Heer	50.16	4.83	WAL/WNA
+Mendonk	51.15	3.82	VLG/VOV
+Thon	50.46	5.01	WAL/WNA
+Hingeon	50.53	5.01	WAL/WNA
+Beho	50.22	6.00	WAL/WLX
+Weris	50.33	5.53	WAL/WLX
+Niel-bij-Sint-Truiden	50.74	5.14	VLG/VLI
+Sars-la-Buissière	50.34	4.21	WAL/WHT
+Achet	50.33	5.18	WAL/WNA
+Hamme	50.91	4.28	VLG/VBR
+Markegem	50.95	3.40	VLG/VWV
+Saint-Aubin	50.25	4.58	WAL/WNA
+Sars-la-Bruyère	50.37	3.87	WAL/WHT
+Molenbaix	50.69	3.43	WAL/WHT
+Gerpinnes	50.34	4.53	WAL/WHT
+Harmignies	50.41	4.02	WAL/WHT
+Bombaye	50.73	5.75	WAL/WLG
+Crehen	50.66	5.06	WAL/WLG
+Ramillies-Offus	50.64	4.92	WAL/WBR
+La Glanerie	50.53	3.30	WAL/WHT
+Limont	50.66	5.31	WAL/WLG
+Meigem	51.02	3.54	VLG/VOV
+Yernée-Fraineux	50.53	5.38	WAL/WLG
+Korbeek-Dijle	50.84	4.64	VLG/VBR
+Senzeille	50.18	4.46	WAL/WNA
+Bolinne	50.60	4.93	WAL/WNA
+Oeudeghien	50.68	3.71	WAL/WHT
+Kooigem	50.74	3.33	VLG/VWV
+Sint-Martens-Voeren	50.75	5.81	VLG/VLI
+Outgaarden	50.77	4.92	VLG/VBR
+Pervijze	51.07	2.79	VLG/VWV
+Romershoven	50.86	5.46	VLG/VLI
+Leisele	50.98	2.62	VLG/VWV
+Fize-Fontaine	50.59	5.28	WAL/WLG
+Hollogne-sur-Geer	50.68	5.20	WAL/WLG
+Montignies-lez-Lens	50.56	3.94	WAL/WHT
+Ramskapelle	51.32	3.25	VLG/VWV
+Haut-Fays	50.00	5.02	WAL/WLX
+Saint-Géry	50.58	4.61	WAL/WBR
+Ghislenghien	50.66	3.88	WAL/WHT
+Havay	50.36	3.98	WAL/WHT
+Villers-aux-Tours	50.50	5.52	WAL/WLG
+Jeneffe	50.65	5.35	WAL/WLG
+Longueville	50.70	4.74	WAL/WBR
+Mont-Saint-André	50.66	4.87	WAL/WBR
+Oignies-en-Thiérache	50.02	4.64	WAL/WNA
+Wilskerke	51.18	2.84	VLG/VWV
+Baisieux	50.39	3.70	WAL/WHT
+Merbes-Sainte-Marie	50.35	4.18	WAL/WHT
+Stave	50.28	4.66	WAL/WNA
+Vaux-lez-Rosières	49.91	5.57	WAL/WLX
+Habergy	49.61	5.76	WAL/WLX
+Hees	50.85	5.61	VLG/VLI
+Jodoigne-Souveraine	50.71	4.84	WAL/WBR
+Marchovelette	50.52	4.94	WAL/WNA
+Bande	50.17	5.41	WAL/WLX
+Graide	49.95	5.07	WAL/WNA
+Nothomb	49.77	5.79	WAL/WLX
+Villers-le-Peuplier	50.66	5.09	WAL/WLG
+Roborst	50.87	3.75	VLG/VOV
+Sart-Eustache	50.38	4.60	WAL/WNA
+Lisogne	50.28	4.97	WAL/WNA
+Avin	50.62	5.07	WAL/WLG
+Boussu-lez-Walcourt	50.23	4.38	WAL/WHT
+Rossignol	49.72	5.49	WAL/WLX
+Oostwinkel	51.15	3.53	VLG/VOV
+Hastière-par-delà	50.21	4.83	WAL/WNA
+Graty	50.63	4.00	WAL/WHT
+Folx-les-Caves	50.66	4.94	WAL/WBR
+Latinne	50.63	5.16	WAL/WLG
+Clermont	50.26	4.32	WAL/WNA
+Oteppe	50.58	5.13	WAL/WLG
+Nokere	50.89	3.51	VLG/VOV
+Sélange	49.61	5.85	WAL/WLX
+Roly	50.14	4.54	WAL/WNA
+Hargimont	50.19	5.31	WAL/WLX
+Sint-Blasius-Boekel	50.85	3.72	VLG/VOV
+Lathuy	50.72	4.83	WAL/WBR
+Taviers	50.62	4.93	WAL/WNA
+Kaster	50.81	3.50	VLG/VWV
+Saint-Séverin-en Condroz	50.53	5.41	WAL/WLG
+Arbre	50.61	3.82	WAL/WHT
+Chevron	50.38	5.73	WAL/WLG
+Heikruis	50.74	4.11	VLG/VBR
+Chastrès	50.27	4.45	WAL/WNA
+Dormaal	50.81	5.10	VLG/VBR
+Schoenberg	50.29	6.26	WAL/WLG
+Dampicourt	49.55	5.50	WAL/WLX
+Ebly	49.85	5.54	WAL/WLX
+Rijkel	50.81	5.26	VLG/VLI
+Thieulain	50.62	3.61	WAL/WHT
+Bruyelle	50.56	3.43	WAL/WHT
+Hogne	50.25	5.28	WAL/WNA
+Virelles	50.06	4.34	WAL/WHT
+Evelette	50.41	5.17	WAL/WNA
+Marbaix	50.33	4.37	WAL/WHT
+Brasmenil	50.54	3.55	WAL/WHT
+Guignies	50.55	3.37	WAL/WHT
+Blicquy	50.59	3.69	WAL/WHT
+Grandmenil	50.29	5.66	WAL/WLX
+Hachy	49.70	5.68	WAL/WLX
+Attre	50.61	3.84	WAL/WHT
+Ciply	50.42	3.94	WAL/WHT
+Aalst	50.78	5.21	VLG/VLI
+Glabais	50.63	4.45	WAL/WBR
+Jesseren	50.81	5.39	VLG/VLI
+Quévy-le-Grand	50.36	3.95	WAL/WHT
+Cherain	50.18	5.87	WAL/WLX
+Avernas-le-Bauduin	50.69	5.08	WAL/WLG
+Fraiture	50.48	5.42	WAL/WLG
+Montroeul-sur-Haine	50.44	3.71	WAL/WHT
+Angre	50.37	3.70	WAL/WHT
+Grand-Rosière-Hottomont	50.63	4.87	WAL/WBR
+Warisoulx	50.54	4.87	WAL/WNA
+Ville-en-Hesbaye	50.62	5.12	WAL/WLG
+Landskouter	50.97	3.79	VLG/VOV
+Wanne	50.35	5.92	WAL/WLG
+Bouvignies	50.65	3.77	WAL/WHT
+Neufmaison	50.53	3.79	WAL/WHT
+Lantin	50.69	5.52	WAL/WLG
+Beveren	50.94	2.64	VLG/VWV
+Chapon-Seraing	50.61	5.27	WAL/WLG
+Bourlers	50.03	4.34	WAL/WHT
+Sint-Margriete-Houtem	50.83	4.96	VLG/VBR
+Solre-Saint-Géry	50.22	4.25	WAL/WHT
+Longchamps	50.58	4.90	WAL/WNA
+Joncret	50.35	4.51	WAL/WHT
+Sovet	50.30	5.04	WAL/WNA
+Villerot	50.49	3.79	WAL/WHT
+Heindonk	51.07	4.41	VLG/VAN
+Pessoux	50.28	5.17	WAL/WNA
+Wannegem-Lede	50.89	3.55	VLG/VOV
+Jehonville	49.91	5.20	WAL/WLX
+Merdorp	50.65	5.00	WAL/WLG
+Ogy	50.72	3.78	WAL/WHT
+Miécret	50.37	5.25	WAL/WNA
+Freux	49.97	5.45	WAL/WLX
+Celles	50.23	5.01	WAL/WNA
+Cour-sur-Heure	50.30	4.39	WAL/WHT
+Kwaremont	50.78	3.52	VLG/VOV
+Ambresin	50.63	5.03	WAL/WLG
+Denée	50.32	4.75	WAL/WNA
+Lavacherie	50.05	5.51	WAL/WLX
+Bellingen	50.74	4.15	VLG/VBR
+Overrepen	50.81	5.43	VLG/VLI
+Fontenoy	50.57	3.47	WAL/WHT
+Grandmetz	50.63	3.63	WAL/WHT
+Rosoux-Crenwick	50.71	5.19	WAL/WLG
+Saint-Léger	50.71	3.31	WAL/WHT
+Kerniel	50.82	5.37	VLG/VLI
+Smeerebbe-Vloerzegem	50.82	3.93	VLG/VOV
+Waarmaarde	50.79	3.49	VLG/VWV
+Lamine	50.69	5.33	WAL/WLG
+Rienne	49.99	4.88	WAL/WNA
+Samrée	50.21	5.63	WAL/WLX
+Driesch	50.68	6.11	WAL/WLG
+Hertain	50.61	3.29	WAL/WHT
+Meix-le-Tige	49.62	5.72	WAL/WLX
+Werm	50.83	5.48	VLG/VLI
+Ocquier	50.40	5.39	WAL/WLG
+Mullem	50.90	3.61	VLG/VOV
+Fronville	50.29	5.42	WAL/WLX
+Roy	50.18	5.41	WAL/WLX
+Mellery	50.58	4.57	WAL/WBR
+Harsin	50.17	5.35	WAL/WLX
+Petit-Roeulx-lez-Braine	50.63	4.09	WAL/WHT
+Villance	49.97	5.22	WAL/WLX
+Maulde	50.62	3.55	WAL/WHT
+Heure	50.29	5.30	WAL/WNA
+Moorsel	50.85	4.54	VLG/VBR
+Flavion	50.25	4.72	WAL/WNA
+Avennes	50.63	5.12	WAL/WLG
+Lacuisine	49.72	5.32	WAL/WLX
+Macon	50.05	4.21	WAL/WHT
+Moustier	50.66	3.62	WAL/WHT
+Roux-Miroir	50.71	4.78	WAL/WBR
+Bury	50.54	3.59	WAL/WHT
+Parike	50.78	3.80	VLG/VOV
+Celles	50.71	3.46	WAL/WHT
+Cognelée	50.51	4.91	WAL/WNA
+Zevekote	51.14	2.92	VLG/VWV
+Borlo	50.74	5.18	VLG/VLI
+Morville	50.23	4.74	WAL/WNA
+Calonne	50.58	3.44	WAL/WHT
+Thirimont	50.26	4.24	WAL/WHT
+Blandain	50.62	3.31	WAL/WHT
+Krombeke	50.91	2.69	VLG/VWV
+Grapfontaine	49.82	5.41	WAL/WLX
+Rachecourt	49.59	5.73	WAL/WLX
+Nodebais	50.77	4.74	WAL/WBR
+Mabompré	50.10	5.74	WAL/WLX
+Stalhille	51.21	3.07	VLG/VWV
+Villers-le-Gambon	50.19	4.61	WAL/WNA
+Villers-Saint-Ghislain	50.43	4.04	WAL/WHT
+Mont-Gauthier	50.21	5.12	WAL/WNA
+Kluizen	51.16	3.73	VLG/VOV
+Hollebeke	50.81	2.94	VLG/VWV
+Rosée	50.23	4.69	WAL/WNA
+Sint-Margriete	51.28	3.55	VLG/VOV
+Dranouter	50.77	2.78	VLG/VWV
+Pollinkhove	50.97	2.73	VLG/VWV
+Énines	50.69	4.93	WAL/WBR
+Braibant	50.31	5.06	WAL/WNA
+Bekkerzeel	50.89	4.24	VLG/VBR
+Bouvignes-sur-Meuse	50.27	4.90	WAL/WNA
+Fooz	50.68	5.44	WAL/WLG
+Middelburg	51.26	3.42	VLG/VOV
+Sluizen	50.77	5.53	VLG/VLI
+Bulskamp	51.04	2.65	VLG/VWV
+Ermeton-sur-Biert	50.30	4.72	WAL/WNA
+Sint-Maria-Latem	50.89	3.71	VLG/VOV
+Ostiches	50.68	3.76	WAL/WHT
+Fallais	50.61	5.17	WAL/WLG
+Mozet	50.44	4.99	WAL/WNA
+Muno	49.72	5.17	WAL/WLX
+Aisemont	50.40	4.65	WAL/WNA
+Mont-Sainte-Geneviève	50.37	4.24	WAL/WHT
+Sinsin	50.28	5.25	WAL/WNA
+Houtem	51.01	2.61	VLG/VWV
+Saint-Vincent	49.68	5.48	WAL/WLX
+Binderveld	50.86	5.16	VLG/VLI
+Bleret	50.69	5.29	WAL/WLG
+Gérouville	49.62	5.43	WAL/WLX
+Kerkom-bij-Sint-Truiden	50.77	5.18	VLG/VLI
+Arc-Ainières	50.70	3.55	WAL/WHT
+Bure	50.09	5.26	WAL/WLX
+Annevoie-Rouillon	50.35	4.85	WAL/WNA
+Les Avins	50.42	5.30	WAL/WLG
+Montleban	50.19	5.84	WAL/WLX
+Sint-Antelinks	50.85	3.93	VLG/VOV
+Oostkerke	51.28	3.30	VLG/VWV
+Ransberg	50.87	5.04	VLG/VBR
+Petit-Roeulx-lez-Nivelles	50.55	4.31	WAL/WHT
+Warzée	50.45	5.43	WAL/WLG
+Beausaint	50.17	5.55	WAL/WLX
+Balâtre	50.50	4.64	WAL/WNA
+Peissant	50.35	4.12	WAL/WHT
+Biesmerée	50.30	4.68	WAL/WNA
+Callenelle	50.53	3.52	WAL/WHT
+Petit-Thier	50.31	5.97	WAL/WLX
+Hantes-Wihéries	50.31	4.18	WAL/WHT
+Stavele	50.94	2.67	VLG/VWV
+Vaux-Chavanne	50.30	5.69	WAL/WLX
+Grandrieu	50.20	4.17	WAL/WHT
+Tongre-Notre-Dame	50.58	3.78	WAL/WHT
+Kemexhe	50.70	5.41	WAL/WLG
+Saint-Germain	50.57	4.84	WAL/WNA
+Soheit-Tinlot	50.48	5.39	WAL/WLG
+Houtaing	50.64	3.68	WAL/WHT
+Resteigne	50.08	5.18	WAL/WLX
+Groot-Gelmen	50.78	5.26	VLG/VLI
+Hatrival	50.01	5.35	WAL/WLX
+Villers-Saint-Amand	50.62	3.73	WAL/WHT
+Moulbaix	50.60	3.72	WAL/WHT
+Munte	50.94	3.74	VLG/VOV
+Vechmaal	50.76	5.37	VLG/VLI
+Gottem	50.96	3.46	VLG/VOV
+Hundelgem	50.89	3.75	VLG/VOV
+Mehaigne	50.59	4.88	WAL/WNA
+Fayt-le-Franc	50.36	3.78	WAL/WHT
+Boninne	50.49	4.93	WAL/WNA
+Ename	50.86	3.64	VLG/VOV
+Presgaux	50.03	4.42	WAL/WNA
+Cras-Avernas	50.70	5.12	WAL/WLG
+Russeignies	50.74	3.53	WAL/WHT
+Abée	50.47	5.36	WAL/WLG
+Pepingen	50.76	4.16	VLG/VBR
+Obigies	50.66	3.36	WAL/WHT
+Overhespen	50.80	5.04	VLG/VBR
+Romedenne	50.17	4.70	WAL/WNA
+Wintershoven	50.85	5.42	VLG/VLI
+Fumal	50.59	5.18	WAL/WLG
+Treignes	50.09	4.67	WAL/WNA
+Cornesse	50.57	5.80	WAL/WLG
+Septon	50.36	5.42	WAL/WLX
+Dongelberg	50.70	4.82	WAL/WBR
+Grazen	50.87	5.13	VLG/VBR
+Neigem	50.80	4.06	VLG/VOV
+Thines	50.60	4.37	WAL/WBR
+Chevetogne	50.22	5.12	WAL/WNA
+Pontillas	50.55	5.02	WAL/WNA
+Jollain-Merlin	50.54	3.40	WAL/WHT
+Lanaye	50.78	5.70	WAL/WLG
+Houdemont	49.72	5.58	WAL/WLX
+Mévergnies	50.60	3.85	WAL/WHT
+Baugnies	50.56	3.55	WAL/WHT
+Bra	50.32	5.73	WAL/WLG
+Gonrieux	50.04	4.43	WAL/WNA
+Boignée	50.50	4.61	WAL/WNA
+Saint-Médard	49.82	5.33	WAL/WLX
+Nadrin	50.16	5.68	WAL/WLX
+Baaigem	50.93	3.72	VLG/VOV
+Omal	50.66	5.20	WAL/WLG
+Saint-Martin	50.50	4.65	WAL/WNA
+Ligney	50.66	5.18	WAL/WLG
+Lantremange	50.71	5.30	WAL/WLG
+Zonnegem	50.93	3.91	VLG/VOV
+Purnode	50.31	4.94	WAL/WNA
+Lamorteau	49.53	5.48	WAL/WLX
+Baillonville	50.29	5.34	WAL/WNA
+Wanlin	50.16	5.06	WAL/WNA
+Saint-Remy-Geest	50.75	4.86	WAL/WBR
+'s Herenelderen	50.81	5.50	VLG/VLI
+Offagne	49.89	5.17	WAL/WLX
+Melles	50.65	3.48	WAL/WHT
+Wansin	50.68	5.02	WAL/WLG
+Daussois	50.22	4.46	WAL/WNA
+Corbion	49.80	5.01	WAL/WLX
+Dion-le-Val	50.72	4.66	WAL/WBR
+Ramskapelle	51.11	2.76	VLG/VWV
+Poeke	51.04	3.45	VLG/VOV
+Saint-André	50.70	5.75	WAL/WLG
+Sugny	49.81	4.90	WAL/WNA
+Loker	50.78	2.77	VLG/VWV
+Rivière	50.36	4.87	WAL/WNA
+Sorée	50.40	5.12	WAL/WNA
+Villers-Saint-Siméon	50.71	5.54	WAL/WLG
+Oizy	49.89	5.01	WAL/WNA
+Biesme-sous-Thuin	50.32	4.31	WAL/WHT
+Arbre	50.37	4.82	WAL/WNA
+Bailleul	50.67	3.32	WAL/WHT
+Mazée	50.10	4.70	WAL/WNA
+Mortroux	50.71	5.75	WAL/WLG
+Nandrin	50.51	5.42	WAL/WLG
+Chanly	50.08	5.15	WAL/WLX
+Dochamps	50.23	5.62	WAL/WLX
+Bertrée	50.70	5.09	WAL/WLG
+Bikschote	50.93	2.86	VLG/VWV
+Maissin	49.96	5.18	WAL/WLX
+Mespelare	51.00	4.07	VLG/VOV
+Overwinden	50.76	5.05	VLG/VBR
+Ronsele	51.13	3.55	VLG/VOV
+Zulzeke	50.79	3.57	VLG/VOV
+Berg	50.79	5.49	VLG/VLI
+Hermeton-sur-Meuse	50.20	4.82	WAL/WNA
+Villers-devant-Orval	49.62	5.33	WAL/WLX
+Witry	49.86	5.61	WAL/WLX
+Sautin	50.16	4.23	WAL/WHT
+Fays-les-Veneurs	49.87	5.16	WAL/WLX
+Feneur	50.70	5.71	WAL/WLG
+Falaën	50.28	4.79	WAL/WNA
+Sint-Kornelis-Horebeke	50.83	3.70	VLG/VOV
+Horpmaal	50.76	5.34	VLG/VLI
+Klein-Gelmen	50.77	5.28	VLG/VLI
+Hoelbeek	50.87	5.56	VLG/VLI
+Branchon	50.63	4.97	WAL/WNA
+Bovenistier	50.67	5.28	WAL/WLG
+Genoelselderen	50.80	5.54	VLG/VLI
+Hour	50.16	5.04	WAL/WNA
+Les Bulles	49.70	5.42	WAL/WLX
+Monceau-en-Ardenne	49.91	4.99	WAL/WNA
+Paifve	50.73	5.52	WAL/WLG
+Nives	49.91	5.60	WAL/WLX
+Willaupuis	50.57	3.60	WAL/WHT
+Buken	50.94	4.62	VLG/VBR
+Buissenal	50.66	3.66	WAL/WHT
+Dorinne	50.32	4.98	WAL/WNA
+Pry	50.27	4.44	WAL/WNA
+Quartes	50.65	3.51	WAL/WHT
+Crupet	50.35	4.96	WAL/WNA
+Strijtem	50.84	4.12	VLG/VBR
+Villers-la-Tour	50.04	4.26	WAL/WHT
+Ottergem	50.93	3.95	VLG/VOV
+Sommière	50.28	4.85	WAL/WNA
+Renlies	50.19	4.27	WAL/WHT
+Vergnies	50.20	4.30	WAL/WHT
+Hampteau	50.26	5.47	WAL/WLX
+Bossuit	50.75	3.41	VLG/VWV
+Pellaines	50.73	5.01	WAL/WLG
+Falmignoul	50.21	4.89	WAL/WNA
+Vyle-et-Tharoul	50.45	5.26	WAL/WLG
+Gimnée	50.13	4.71	WAL/WNA
+Helen-Bos	50.82	5.08	VLG/VBR
+Vesqueville	50.01	5.40	WAL/WLX
+Thoricourt	50.61	3.95	WAL/WHT
+Vierves-sur-Viroin	50.08	4.63	WAL/WNA
+Izier	50.38	5.58	WAL/WLX
+Hemptinne	50.60	4.99	WAL/WNA
+Hodister	50.20	5.49	WAL/WLX
+Linsmeau	50.74	5.00	WAL/WBR
+Bonsin	50.37	5.38	WAL/WNA
+Sensenruth	49.82	5.07	WAL/WLX
+Chastre	50.60	4.63	WAL/WBR
+Frasnes-lez-Anvaing	50.69	3.64	WAL/WHT
+Laakdal	51.08	5.01	VLG/VAN
+Lennik	50.81	4.16	VLG/VBR
+Scherpenheuvel-Zichem	51.01	4.97	VLG/VBR

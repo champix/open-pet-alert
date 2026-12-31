@@ -1,0 +1,45 @@
+=9782164	Andreas
+=9782165	Arbory
+=9782166	Ballaugh
+=9782167	Braddan
+=9782168	Bride
+=9782169	Castletown
+=9782170	Douglas
+=9782171	German
+=9782172	Jurby
+=9782173	Laxey
+=9782176	Lezayre
+=9782180	Lonan
+=9782182	Malew
+=9782183	Marown
+=9782184	Maughold
+=9782185	Michael
+=9782186	Onchan
+=9782187	Patrick
+=9782188	Peel
+=9782189	Port Erin
+=9782190	Port St Mary
+=9782191	Ramsey
+=9782192	Rushen
+=9782193	Santon
+Douglas	54.15	-4.48	9782170	Daglas|Daglasa|Daglasas|Daglaso|Doolish|Douglas pa Isle of Man|Douglas  Isle of Man|Dubh Lios|Duglas|Duqlas|Ntanklas|Port Douglas
+Ramsey	54.32	-4.39	9782191	Ramsi|Ramsis|Rhumsaa
+Peel	54.22	-4.69	9782188	Pil|Purt na hInse|Purt ny h-Inshey|Purt ny hInshey|Pylas|pi er
+Port Erin	54.08	-4.75	9782189
+Castletown	54.07	-4.65	9782169
+Laxey	54.23	-4.40	9782173
+Andreas	54.37	-4.43	9782164
+Ballabeg	54.10	-4.68	9782165
+Ballasalla	54.10	-4.63	9782182
+Ballaugh	54.31	-4.54	9782166
+Bride	54.38	-4.39	9782168
+Crosby	54.18	-4.57	9782183
+Jurby	54.36	-4.52	9782172
+Kirk Braddan	54.17	-4.52	9782167
+Kirkmichael	54.29	-4.59	9782185
+Lezayre	54.32	-4.42	9782176
+Maughold	54.30	-4.32	9782184
+Onchan	54.17	-4.45	9782186
+Patrick	54.20	-4.69	9782187
+Port Saint Mary	54.07	-4.74	9782190
+Santon	54.12	-4.58	9782193

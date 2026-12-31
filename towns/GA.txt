@@ -1,0 +1,64 @@
+=01	Estuaire
+=01/8260631	Komo-Mondah Department
+=02	Haut-Ogooué
+=02/11996063	Djouori-Agnili
+=02/11996069	Djoue
+=02/11996070	Bayi-Brikolo
+=03	Moyen-Ogooué
+=04	Ngouni
+=05	Nyanga
+=05/7870326	Mougoutsi Department
+=06	Ogooué-Ivindo
+=07	Ogooué-Lolo
+=08	Ogooué-Maritime
+=09	Woleu-Ntem
+Libreville	0.39	9.45	01	Libarwil|Liberopolis|Librefille|Librehvil'|Librevil|Librevil'|Librevila|Librevilis|Librevilo|Librvil|Libvil|Limprebil|Limprvil|Liuravila|lbrwl|lbrywyl|li be rx wil|li bo wei er|libaravila|libarevile|libeuleubil|librevhila|librevili|lipravil|lybrfyl|lybrwwyl|lybrwyl|riburuvuiru
+Port-Gentil	-0.72	8.78	08	Mandji|Port Gentil|Port Zantilis|Port Zhantil|Port-Jantil|Port-Zhantil'|bwrt jntyl|poleujangti|porujanti|pwrt-gntyl|rang di er gang
+Franceville	-1.63	13.58	02	Fransvil|Fransvil'|Fransvilis|Masuku|fransfyl|franswyl|fu lang si wei er|furansuvuiru|peulangseubil
+Owendo	0.29	9.50	01	Ovendo|Owenda
+Oyem	1.60	11.58	09	oiemu
+Moanda	-1.57	13.20	02	Moanga|Mouanda|Mouenda|Muanda|Mvanda|mo an da|mwanda|mwn da|mwndh
+Ntoum	0.39	9.76	01	Nkan
+Lambaréné	-0.70	10.24	03	lambaryny|lambrny|lan ba lei nei|langbalene|ranbarene
+Mouila	-1.87	11.06	04
+Akanda	0.61	9.33	01/8260631
+Tchibanga	-2.93	10.98	05/7870326
+Bitam	2.08	11.50	09
+Koulamoutou	-1.14	12.46	07	Koula Moubou|Koula Mouta|Koula Moutou|Koulamotou|Kulamutu
+Oyam	-0.20	10.68	03
+Makokou	0.57	12.86	06	Makokou Fortifie|Makoku
+Lastoursville	-0.82	12.71	07	Bonda|Lastourville
+Tsogni	-2.80	10.16	05	Isogni
+Okondja	-0.65	13.68	02	Okandja|Okondi
+Gamba	-2.65	10.00	08
+Mitzic	0.78	11.55	09	Midzik|Mitsig|Mitzick|Mitzig|Mitzik
+Lébamba	-2.21	11.47	04
+Lékoni	-1.58	14.26	02	Fortifie du Lekoni|Fortifie du Liconi|Leconi|Lecori|Liconi
+Mounana	-1.41	13.16	02
+Fougamou	-1.22	10.58	04
+Ndjolé	-0.18	10.76	03	Njole
+Akiéni	-1.17	13.88	02
+Mékambo	1.01	13.96	06	Mekampo
+Booué	-0.09	11.94	06	Boque|Boue
+Ndendé	-2.40	11.36	04
+Mbigou	-1.90	11.91	04	M'bigou|M’bigou
+Mayumba	-3.43	10.66	05	Mavumba|Mayoumba
+Kango	0.17	10.11	01	Congona
+Bakoumba	-1.83	13.02	02
+Minvoul	2.15	12.13	09
+Moabi	-2.42	11.00	05
+Ovan	0.31	12.18	06
+Mimongo	-1.62	11.61	04
+Makanda	-1.95	10.98	04
+Bongoville	-1.65	13.86	02/11996063
+Cocobeach	1.00	9.58	01
+Médouneu	1.02	10.80	09
+Ngwoni	-1.50	13.79	02
+Omboué	-1.57	9.26	08
+Iboundji	0.87	9.59	01
+Pana	-1.67	12.63	07
+Malinga	-2.42	12.22	04
+Ndindi	-1.76	12.02	04
+Boumango	-2.23	13.61	02
+Onga	-0.76	14.31	02/11996069
+Aboumi	-0.66	14.14	02/11996070

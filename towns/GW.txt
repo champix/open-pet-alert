@@ -1,0 +1,74 @@
+=01	Bafatá
+=01/11995994	Bambadinca
+=01/8335054	Xitole Sector
+=02	Quinara
+=02/7909708	Fulacunda
+=04	Oio
+=04/8335051	Nhacra Sector
+=05	Bolama
+=06	Cacheu
+=06/8335055	Caio Sector
+=07	Tombali
+=07/7911001	Cacine
+=10	Gabú
+=10/11995997	Pirada
+=10/11995998	Pitche
+=10/11995999	Boe
+=10/8335053	Sonaco Sector
+=11	Bissau
+=11/11996003	Sector Autonomo de Bissau
+=12	Biombo
+=12/11995996	Safim
+=12/8335038	Prabis Sector
+Bissau	11.86	-15.60	11	Bisao|Bisau|Bisau - Bissau|Bisauo|Bisava|Biso|Bissa|Bissao|Mpissaou|Sao Jose de Bissau|Wisaw|bi shao|bis sea|bis'sa'u|bisa'u|bsaw|bysaw|bysayw|picavu
+Bairro Militar	11.87	-15.62	11/11996003
+Gabú	12.28	-14.22	10	Gaba|Gabu-Sara|Nova Lamego|Villa Gabu Sara
+Contumo	11.85	-15.62	11	Contume|Cuntum
+Reino de Bandim	11.85	-15.60	11	Bandim|Reino
+Missira	11.86	-15.61	11/11996003
+Bafatá	12.17	-14.66	01
+Reino de Antula	11.90	-15.58	11	Antula|Reino
+Quelele	11.87	-15.63	11
+Plaque	11.88	-15.62	11
+Luanda	11.88	-15.60	11/11996003
+Sintra-Nema	11.86	-15.60	11/11996003
+Xitole	11.73	-14.82	01/8335054	Chitole|Chitoli
+Belem	11.85	-15.60	11/11996003
+Santa-Luzia	11.89	-15.59	11/11996003
+CIM	11.86	-15.58	11	Centro de Instrucao Militar
+Pefiné	11.87	-15.59	00
+Canchungo	12.43	-16.08	06
+Bissorã	12.22	-15.45	04	Bissoram
+Jabicunda	12.32	-14.55	00	Abikunda|Diabi Cunda|Diabi Gunda
+Bissorã	12.04	-15.43	04
+Madina do Boé	11.75	-14.21	10/11995999	Boe|Madina|Madina Boe|Medina de Boa
+Bolama	11.58	-15.48	05	Bulama|Port Beaver
+Cacheu	12.27	-16.17	06
+Ajuda	11.86	-15.61	11/11996003
+Bula	12.10	-15.71	06
+Farim	12.48	-15.22	04
+Catió	11.28	-15.25	07
+Mansôa	12.07	-15.32	04	Porto Mansoa|man suo a|man sur|manacova|manaso'a|manasoya|mansa|manso'a|manswa
+Bubaque	11.28	-15.83	05	Bubak|Bubake|Bubaquer|bu ba ke
+Ingoré	12.41	-15.80	06	Ingorei|Ingori|M' Gore|M’ Goré
+Buba	11.59	-15.00	02
+Bambadinca	12.02	-14.86	01/11995994
+Quebo	11.33	-14.93	07
+Canchungo	12.07	-16.03	06	Kansungas|Pinto|Teixeira Pinto|kan shun gu|kanshungo|kanshwngw|kansyung-gu|knachngw|knachnqw
+Quinhámel	11.89	-15.86	12	Quinhameli
+São Domingos	12.40	-16.20	06	Jeje|Saint Domingos|San Domingo|San Domingos
+Mansabá	12.29	-15.18	04
+Pitche	12.32	-13.95	10/11995998	Piche
+Contuboel	12.39	-14.57	01
+Prábis	11.80	-15.74	12/8335038
+Safim	11.95	-15.65	12/11995996
+Pirada	12.66	-14.15	10/11995997
+Sonaco	12.40	-14.48	10/8335053
+Empada	11.55	-15.23	00
+Nhacra	11.97	-15.55	04/8335051
+Fulacunda	11.78	-15.17	02/7909708
+Caió	11.93	-16.20	06/8335055
+Cacine	11.12	-15.02	07/7911001
+Tite	11.78	-15.40	00
+Bedanda	11.35	-15.12	00
+Cumeré	11.90	-15.53	00

@@ -1,0 +1,175 @@
+=01	Dakar
+=01/7732977	Dakar Department
+=01/7733009	Rufisque Department
+=01/9180011	Guédiawaye Department
+=03	Diourbel Region
+=05	Tambacounda
+=07	Thies
+=09	Fatick
+=10	Kaolack
+=11	Kolda
+=12	Ziguinchor
+=13	Louga
+=14	Saint-Louis
+=15	Matam
+=16	Kaffrine
+=17	Kedougou
+=18	Sédhiou
+=18/10779434	Bounkiling
+Dakar	14.69	-17.44	01	Dacar|Dakaa|Dakara|Dakaras|Dakaro|Ndakaaru|Ntakar|da ka er|dakaleu|dakaru|dqr|takkar
+Pikine	14.76	-17.39	01	Pikin|pi jin
+Touba	14.86	-15.88	03	Tub|Tuba|Tuubaa|tu ba
+Guédiawaye	14.77	-17.40	01/9180011	Gediavaj
+Thiès	14.79	-16.93	07	Ties
+Kaolack	14.15	-16.07	10	Kaolac|Kaolak|ka'olaika|ka'olaka|kaorakku|kawlak|kayalaika
+Rufisque	14.72	-17.27	01	Rifisk|Riufiska|Riufiskas|Rjufisk|Roufisk|Rufisko|Tengeej|lu fei si ke|lwipiseukeu|rophiska|ru fis khiw|ruphisakyu|ruphisk|ruphiska|rupiskyu|rwfsk|rwfysqwy|rwpysqh|ryufisuku
+Mbour	14.42	-16.96	07	M'bour|Mbur
+Saint-Louis	16.02	-16.49	14	Ndar|Saint Louis|SanLuis|Sen Lui|Sen Luji|Sen-Lui|Senegalyn Sen-Lui|St-Louis|saenglu-i|san=rui|sant lwys|seniti luwisi|senta lu'isa dvipa|senta-lo'isa|senta-lu'i|senta-lu'isa|sheng lu yi
+Thiès Nones	14.78	-16.97	07	Ties Nones
+Rufisque est	14.72	-17.27	01	Rufiske Est
+Ziguinchor	12.57	-16.27	12	Zighinkor|Zigincor|Ziginshor|Ziginsor|Ziginsoras|Zigiunchor|Zinguinhor|ji jin shao er|jiganshoru|jiginacara|jiginsyoleu|ziginacora|zigincora|ziginicori|zyghnshwr|zygnchwr|zygnshwr|zygynchwr
+Diourbel	14.65	-16.24	03	Diourbei|Diurbel|Diurbel'|Diurbelis|Jurbel|di'orabela|di'urabela|diuleubel|diuruberu|diyurabela|dywrbl|dywrbyl|jiu er bei lei
+Tambacounda	13.77	-13.67	05	Tambakunda|Tanbakunda|tambakuda|tambakwnda|tambhkwnda|tan ba kun da|tmbakwnda
+Louga	15.62	-16.22	13	Luga|lauga|loga|lwga|lwgha|ruga
+Kolda	12.89	-14.94	11	kolada|koruda|kwlda
+Tivaouane	14.95	-16.82	07	Tivauane|Tiwawan
+Mbaké	14.79	-15.91	03	Mbacke|ambakh|mu ba kai|nbake
+Tiébo	14.63	-16.23	03
+Yoff	14.75	-17.49	01/7732977	Yof
+Keur Médoune	14.76	-15.90	03	KeurMedoune|Meri M'Backe|Meri Mbake|Meril|Méri M’Backé
+Richard-Toll	16.46	-15.70	14
+Dougnane	14.96	-16.87	07	Douniane
+Bargny	14.70	-17.23	01	Bargny Gouddou|Bargny-Gouddau|ba er ni|baguni
+Kaffrine	14.11	-15.55	16	Kaffrin|kafryn|kafurin|kapharina|kaphrina|kfryn
+Bargny Guèdj	14.69	-17.23	01	Guedj
+Bargny Ngoude	14.69	-17.24	01
+Nguékhokh	14.51	-17.00	07	Nguekoh|Nguekohe|Nguekokh|Nguekorh|ngwkhwkh
+Diamniadio	14.72	-17.18	01	Diam Niadia|Diamnadio|di an ni jiu|diamuniadio|dyamynyadyw
+Joal	14.17	-16.85	07	Fadiout|Fadiouth|Joal-Fadiout
+Dara	15.35	-15.48	13	Dahra|Dakhra|Dar|da la
+Vélingara	13.15	-14.12	11
+Sébikhotane	14.75	-17.14	01	Sebikhoutane|Sebikotane|Sebikotane Arrondissement|sbykhwtan
+Sali	14.44	-17.02	07	Sali Poulang|Saly
+Jaxaay Parcelle Niakoul Rap	14.77	-17.28	01/7733009
+Niakoul Rab	14.78	-17.27	01	Niacoulrab|Niakoul Rap|Niakoulrab
+Mboro	15.14	-16.89	07	Bono
+Fatick	14.33	-16.41	09	Fatik|fatika|fatikku|fatk|fatyk|phatika
+Bambey	14.70	-16.46	03
+Médina Gounas	13.14	-13.76	11	Gonasse|Medina Gonasse
+N’diareme limamoulaye	14.78	-17.38	01	N'diareme limamoulaye
+Le Plateau	14.66	-17.44	01
+Ndibène Dahra	15.33	-15.48	13
+Sédhiou	12.71	-15.56	18	Sedhiu|Sedzhiu|sdyw|sedhi'u|sedhiyu|sediyo|seju|sydyw
+Koungheul	13.98	-14.80	16	Koungueul
+Kédougou	12.56	-12.18	17	Kedugu|kdwgw|kedougu|kydwghw
+Bignona	12.81	-16.23	12	Pagnona
+Matam	15.66	-13.26	15	matama|matamu
+Mékhé	15.11	-16.62	07	Mecke|Meckhe|Meke|Mekke
+Ouro Sogui	15.61	-13.32	15	Ouri Sogui|Ouro Soghy|Ourossogui|Uro-Sogi|awrw swgwyy|awrwsghy|awrwsjy
+Kahone	14.16	-16.04	10
+Diaoubé	12.92	-14.17	11
+Poukham Un	14.36	-16.41	09	PoukhamUn|Poukham|Poukham 1|Poukham1|Pourham
+Pout	14.77	-17.06	07	Put
+Kayar	14.92	-17.12	07	Cayar
+Dagana	16.48	-15.60	14	Tagana|daghana
+Koungneul Sossé	13.97	-14.82	16
+Nioro du Rip	13.75	-15.80	10	Nioro|Nioro-du Pup
+Guinguinéo	14.27	-15.95	10	Gvingvineho|Gvingvineo|gingineo|jing ji nei ao
+Khombole	14.76	-16.69	07	Kbombole|Kombole|Rhombol|khmbwl
+Ndioum	16.51	-14.65	14	N'diom|Ndioum-Oualo|Ndium|N’diom|ndywm
+Thiadiaye	14.42	-16.70	07	Tatadem|Tiadaye|Tiadiaje|Tiadiay|Tiadiaye|tyadyayy
+Kébémer	15.37	-16.43	13	kai bei mei er|qbmr
+Linguère	15.40	-15.12	13	Lingnere|Lynguere
+Gandiaye	14.24	-16.27	10	Gandiaje|ghandyay
+Goudomp	12.58	-15.87	18	Goudonp|gu dong pu|gudonpu|gwdamp
+Koumpentoum	13.98	-14.57	05	Koumpenntoum|Koumpenntoun|Koupentoun|Kumpentum|kun peng tu mu|kunpentoumu
+Gossas Village	14.48	-16.11	09	Gossas
+Kbombole	14.77	-16.70	07
+Kanel	15.49	-13.18	15	Karel
+Thilogne	15.92	-13.66	15	Tilogne
+Mermoz Boabab	14.71	-17.48	01
+Sokone	13.88	-16.37	09	Sokon|swkwnh
+Karang Poste	13.61	-16.42	09	Karang
+Nganda	13.83	-15.42	16
+Sintiou Bamambé	15.37	-13.13	15	Sinntiou Bamambe|Sinthiou Bamambe
+Kidira	14.46	-12.22	05
+Bakel	14.90	-12.46	05	Bakel'|ba ke er|bakeru|bakyl
+Ndofane	13.92	-15.93	10	N'Dofan|N'Doffane|N’Dofan|N’Doffane
+Passy	13.99	-16.26	09	Passi
+Madina Wandifa	13.06	-15.64	18/10779434
+Sangalkam	14.78	-17.23	01	Sangaleam
+Podor	16.65	-14.96	14
+Ross-Bétio	16.27	-16.14	14	Ross|Ross-Bethio
+Diofior	14.19	-16.66	09
+Kounkané	12.93	-14.08	11	Koukany|Koumkande
+Keur Madiabel	13.85	-16.06	10	Ker Mandiebel|Keur Mandiebel|Madiabel|Mandiabel
+Nguidjlone	15.94	-13.35	15	Guiguilon-Somone|Guiguilon-Somono|Guiguilone Somono|Nguiguilone
+Tilogne Tokossel	15.97	-13.60	15	Tilagne Tokossel
+Amady Ounaré	15.35	-13.02	15	Amadi Ounare
+Rosso	16.42	-15.80	14
+Marsassoum	12.83	-15.98	11	Mangri|Marassou|Marassu|Marssassoum|Marssoum
+Ngaparou	14.46	-17.06	07	Gambu rude|N'gaparu|N’gaparu
+Haïré Lao	16.40	-14.32	14	Aere Lao|Haere Lao
+Poponguine	14.56	-17.11	07	Pobenguem|Pobinguem|Popenguin|Popenguine
+Tionk Essil	12.79	-16.52	12
+Sibassor	14.19	-16.16	10	Linndiane|Lyndiane|Sibassar
+Pal	15.91	-16.26	14	Mpal
+Guéoul	15.48	-16.35	13	Goumbo|Goumbo-Gueoul|Gueul|gywl
+Malèm Hodar	14.09	-15.29	16	MalemHodar|Maleme-Hodar|MalemeHodar|Malème Hodar|Marlem-Hodar|Marleme Hodar
+Waoundé	15.26	-12.87	15	Ouaounde
+Diawara	15.02	-12.54	15	Diaouara|Diawora
+Ndiagne	15.41	-16.07	13
+Ndiamakouta	13.32	-15.63	18	Diamakouta|Djamakouta
+Gaé	16.57	-15.45	14
+Birkelane	14.13	-15.74	16	Gangui Birkelane
+Sémé	15.19	-12.94	15	Semme|Somme
+Goudiry	14.18	-12.72	05	Goudiri|Gudiri|gu di li
+Foundiougne	14.12	-16.47	09	Foundjougne|Fundiun|Poundiougne
+Bounkiling	13.05	-15.70	18	ben ji ling|bunkiringu
+Goléré	16.26	-14.10	14	Gollene|Gollere
+Dabo	12.88	-14.48	11
+Odobéré	15.56	-13.10	15	Odebere
+Diouloulou	13.05	-16.60	12
+Guédé	16.54	-14.80	14
+Somone	14.49	-17.08	07
+Dembankané	15.09	-12.70	15	Dembancane
+Galoya Toucouleur	16.07	-13.86	14	Galaya|Galoya
+Soum	14.08	-16.48	09	Soumi|Souri
+Mbouba	16.19	-14.02	14
+Soubalo Mbouba	16.20	-14.01	14
+Samine Escale	12.49	-15.63	18
+Ndiandane	16.59	-14.99	14
+Tanaf	12.65	-15.43	18
+Oussouye	12.48	-16.55	12
+Salémata	12.63	-12.82	17
+Diakhao	14.46	-16.29	09
+Diattakounda	12.57	-15.68	18
+Mbos	14.36	-15.75	10
+Mbos Ndiamb	14.47	-16.07	09	MbosNdiamb
+Kotiari	13.90	-13.45	05
+Pété	16.11	-13.95	14
+Fas	14.35	-16.03	10
+Sélikénié	12.70	-14.73	11
+Saré Yoba Diéga	12.77	-15.11	11
+Warang	14.37	-16.94	07
+Oualaldé	16.51	-14.20	14
+Séndou	14.67	-17.20	01
+Pata	13.43	-14.95	11
+Diana Malari	12.85	-15.25	18
+Demette	16.57	-14.28	14
+Démèt	16.56	-14.28	14
+Ranérou	15.30	-13.97	15
+Médina-Yorofoula	13.30	-14.72	11
+Polel Diaoubé	15.27	-13.00	14
+Saraya	12.83	-11.75	17
+Bodé	16.44	-14.35	14
+Diatar	16.63	-14.92	14
+Mboyo	16.64	-14.80	14
+Adéane	12.63	-16.02	12
+Malèm Niani	13.93	-14.30	05
+Cap Skirring	12.35	-16.72	12
+Mbeuleukhé	15.65	-15.35	13
+Baboucar Toumbou	14.11	-16.72	09
+Keur Babakar Toumbou	14.11	-16.72	09
+Noumofoukha	12.47	-11.48	17
+Diambo	16.57	-14.85	14

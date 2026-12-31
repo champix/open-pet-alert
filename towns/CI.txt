@@ -1,0 +1,5181 @@
+=76	Bas-Sassandra District
+=76/11153075	Gbôklé
+=76/11153076	Nawa
+=76/11153077	San-Pédro
+=77	Denguélé District
+=77/11153080	Folon
+=77/11153082	Kabadougou
+=78	Montagnes
+=78/11153163	Cavally
+=78/11153164	Guémon
+=78/11153165	Tonkpi
+=81	Lacs District
+=81/11153154	Bélier
+=81/11153155	Iffou
+=81/11153156	Moronou
+=81/11153158	N'Zi
+=82	Lagunes District
+=82/11153160	Agnéby-Tiassa
+=82/11153161	Grands-Ponts
+=82/11362033	Région de La Mé
+=87	Savanes District
+=87/11153168	Bagoué
+=87/11153169	Poro
+=87/11153177	Tchologo
+=90	Vallée du Bandama District
+=90/11153170	Gbêkê
+=90/11153171	Hambol
+=92	Zanzan District
+=92/11153175	Bounkani
+=92/11153176	Gontougo
+=93	Abidjan Autonomous District
+=93/11996449	Abidjan
+=94	Comoé District
+=94/11153078	Indénié-Djuablin
+=94/11153079	Sud-Comoé
+=95	Goh-Djiboua
+=95/11153083	Gôh
+=95/11153153	Lôh-Djiboua
+=96	Sassandra-Marahoue
+=96/11153166	Haut-Sassandra
+=96/11153167	Marahoué
+=97	Woroba
+=97/11153172	Béré
+=97/11153174	Worodougou
+=97/2597334	Bafing
+=98	Yamoussoukro
+=98/11153154	Yamoussoukro
+Abidjan	5.35	-4.00	93	Abican|Abidzan|Abidzana|Abidzanas|Abidzans|Abidzhan|Abidzhan shaary|Abigano|Abijan|Abiyan|Abizhan khot|Ampitzan|a bi rang|a bi ren|abdjan|abidajana|abijana|abijang|abijani|abydjan|abyjan|xabi can
+Abobo	5.42	-4.02	93	Abobo-Gare
+Bouaké	7.69	-5.03	90	Buake|Bvake|Bwake|baw ke|bu wa kai|bu'ake|buwake|buyake|bwakh|bwaky
+Korhogo	9.46	-5.63	87/11153169	Korhogas|Korkhogo|Korogo|ke huo ge|kologo|korahogo|kwerihogo|kwrwghw|kwrwgw
+Daloa	6.88	-6.45	96	da luo ya|dalloa|dalo'a|dalowe|daloya|dalwa|daroa
+Koumassi	5.30	-3.97	93	Kumassi
+San-Pédro	4.75	-6.64	76	San Pedras|San Pedro|saina-pedro|san bydrw|san pdrw|san pydrw|san=pedoro|sana-pedro|sangpedeulo|sheng pei de luo
+Gagnoa	6.13	-5.95	95	Gan'oa|Ganjoa|Gragnoa|gagano'a|gaganoya|gagnwa|gaigano'a|ganyoa|ganyowa|ganywa|ghanywa|jia ni ao a
+Yamoussoukro	6.82	-5.28	81	Giamoussoukro|Jamusukra|Jamusukras|Jamusukro|Jamusukro khot|Yamosukro|Yamousoukro|Yamoussokro|Yamoussoukrou|Yamussukro|Yamusukro|ya mu su ke lei|ya mu su ke luo|ya mussu kor|yamucukro|yamusasutro|yamusukaro|yamusukeulo|yamusukuro|yamwsswkrw|yamwswkrw|ywmwswkrw
+Sinfra	6.62	-5.91	92
+Man	7.41	-7.55	78	mana|mani|myana
+Marcory	5.31	-3.99	93	Markori
+Bondoukou	8.04	-2.80	92	Bondoukau|Bonduku|Boudoukou|Gontoukou|bandauku|bang du ku|bondauku|bondo'uku|bondouku|boniduku|bwndwkw|bwndwqw|bwnwdwkw
+Dabou	5.33	-4.38	82	Dab|Dabu
+Divo	5.84	-5.36	95	Boudougou|Divas|di wo
+Anyama	5.49	-4.05	93	An'jame|Aniama|Anyama Sossokoua
+Soubré	5.78	-6.59	76	Subre
+Abengourou	6.73	-3.50	94/11153078	Abenguru|a ben gu lu|abang-gulu|abenaguru|abengoru|abenguro|abngwrw|abnqwrw
+Bonon	6.93	-6.05	96/11153167
+Duekoué	6.74	-7.35	78	Duehkueh
+Bouaflé	6.99	-5.74	96/11153167	Buafle
+Séguéla	7.96	-6.67	97	Segela|Segele|Segu|segera|segu'ela|seguyela|sgwyla|sygyla|syjwyla
+Daoukro	7.06	-3.96	81/11153155	Daoukrou|Daukro
+Grand-Bassam	5.21	-3.74	94/11153079	Gran Basamas|Gran-Basam|Gran-Bassam|Grand Bassam|da ba sa mu|gran-basami|grayanda-bas'sama
+Vavoua	7.38	-6.48	96/11153166	Vavua
+Bingerville	5.36	-3.89	93
+Agboville	5.93	-4.21	82/11153160	Agbovil'|Agbovile|Agbovilis|a bo wei er|agbawyl|agbwwyl
+Danané	7.26	-8.15	78	Fort Hittos
+Adzopé	6.11	-3.86	82
+Méagui	5.41	-6.56	76
+Ferkessédougou	9.59	-5.19	87	Ferekesedugu|Ferkesedugu|Firkessedougou|Firkessedugu|Pofire|Serkessedougou
+Dimbokro	6.65	-4.71	81	dimabokaro|dinbokuro|dymbwkrw
+Issia	6.49	-6.59	96/11153166	yi xi ya
+Guiglo	6.54	-7.49	78	Guglo
+Zagné	6.21	-7.48	78	Zanie
+Agnibilékrou	7.13	-3.20	94/11153078	Anibelekru
+Katiola	8.14	-5.10	90/11153171	Lafouka
+Aboisso	5.47	-3.21	94	Abisso|Aboisas|Aboiso|Aboissa|Abuasso|a bo yi suo|abwaysw
+Oumé	6.38	-5.42	95/11153083	Ume
+Toumodi	6.56	-5.02	81	Tumodi
+Odienné	9.51	-7.56	77	Odjene|adyan|ao die nei|awdyan|odi'ena|odi'enne|odien'nu|odiyenna
+Tengréla	10.48	-6.41	87	Tingrela
+Boundiali	9.52	-6.49	87/11153168	Boundiouli|Bundiali|Bunjali|ben gu li
+Bonoua	5.27	-3.60	94/11153079	Bonua|Bunua|Grand Akapless
+Ouangolodougou	9.97	-5.15	87	Wangolodougou|Wangolodugu
+Doropo	9.81	-3.35	92/11153175
+Affery	6.32	-3.95	82	Aferi|Grand Aferi
+Zuénoula	7.43	-6.05	96/11153167	Zenoula|Zouenoula
+Diégonéfla	6.29	-5.57	95	Diegonefra
+Bloléquin	6.57	-8.00	78	Blolekin
+Hiré	6.19	-5.29	95
+Djapadji	5.29	-6.82	76/11153077
+Arrah	6.67	-3.97	94	Arra
+Fengolo	6.79	-7.39	78	Feuglo
+Grand-Lahou	5.14	-5.02	82/11153161	Grand Lahu
+Bongouanou	6.65	-4.20	94	Bonguanu|Bougouanou
+Akoupé	6.38	-3.89	82	Akupe
+Tanda	7.80	-3.17	92	Tan N'Da|Tan N’Da|Tanga
+Goya	6.56	-7.43	78	Goya Blao|Goya I
+Ndouci	5.86	-4.76	82	N'Doussi|Ntuzi|N’Doussi|Touzi
+Tiassalé	5.90	-4.82	82
+Saïoua	6.49	-6.28	96	Saouia|Seieoua
+Sassandra	4.95	-6.09	76	Sasandra|sa sang de la
+Ahouanou	5.51	-4.86	82
+Dianra	8.94	-6.25	97	Dyana
+Béoumi	7.67	-5.58	90	Beumi
+Kahin	6.91	-7.63	78	Kahen
+Buyo	6.28	-7.00	76	Bouyo|Lagoguhe
+Gligbeuadji	5.20	-6.70	76/11153077
+Lakota	5.85	-5.68	95/11153153	Iakota
+Grand-Zattry	6.12	-6.54	76
+Ancien-Prozi	7.67	-6.97	96/11153166
+Bonoufla	7.13	-6.47	96
+Konéfla	6.65	-5.61	96	Konefra
+Zouan-Hounien	6.92	-8.21	78	Zoum Hounien|Zoun-Hounien
+Tabou	4.42	-7.35	76	Tabu
+Touba	8.28	-7.68	97/2597334	Tuba
+M’Bengué	10.00	-5.90	87	M'Bengue|M'Begue|M'Begue Sokoro|Mbengue|Mbenguie|Mbingue|Mbngue|M’Bégué|M’Bégué Sôkoro
+Gbapleu	6.48	-7.17	78	Bapleu
+Boboniessoko	6.97	-6.66	96	Bobo|Bobo Niassoko|Bobo-Niasoko
+Zaliohouan	6.80	-6.24	96	Zalihouan|Zaliouan
+Diawala	10.11	-5.47	87	Diaouala|Diaoulia|Diaoulla|Diaulia|Niandegogo
+Kaouara	10.09	-5.19	87	Kaoura|Kaura|Kawara|Kawara Camp|Kouara
+Guépaouo	6.47	-5.71	95	Gouepaouo|Guepahouo|Guepao
+Yabayo	5.94	-6.60	76
+Luénoufla	7.07	-6.24	96
+Zou	6.98	-7.80	78
+Gonaté	6.90	-6.24	96
+Niellé	10.20	-5.62	87	Niele
+Adiaké	5.29	-3.30	94
+Tiébissou	7.16	-5.22	81	Tiebissu
+Bouna	9.27	-3.00	92	Buna
+Oupoyo	5.56	-6.59	76
+M’Batto	6.47	-4.36	94	M'Batto|Mbato|Mboto
+Belleville	6.18	-6.91	76
+Belleville	6.87	-6.85	96/11153166
+Bangolo Tahouake	7.04	-7.17	78	Bangolo
+Guibéroua	6.24	-6.17	95	Guibehorouo|Guiberou|Guibieouroua
+Biankouma	7.74	-7.61	78
+Mabéhiri	5.67	-6.42	76	Mabouhiri
+Para	5.52	-7.33	76
+Gabiadji	5.02	-6.56	76/11153077
+Bédiala	7.16	-6.31	96	Bediata
+Tafiré	9.07	-5.16	90	Taffire-Soba|Tafire-Soba
+Dagbao I	5.56	-6.02	76	Dabouyo|Dagbo|Dagbohio|Dagbouyo
+Gnatroa	5.92	-6.15	95/11153083
+Bangolo	7.01	-7.49	78/11153164	Zagna
+Gohouo	7.05	-7.44	78
+Niakaramandougou	8.66	-5.29	90	Niankarama Kaha|Niankaramadougou|Niankaramadugu|Niankaramandougou
+Fronan	8.21	-5.13	90/11153171
+Biéby	6.08	-3.64	82	Biebi
+Dagadji	5.13	-6.81	76/11153077
+Galébré	6.01	-6.29	95/11153083
+Moussadougou	6.15	-5.69	95
+Sahoua	5.06	-6.26	76	Sakoua|Saoua
+Watté	4.94	-6.78	76/11153077
+Tortiya	8.77	-5.69	90
+Touih	5.26	-6.53	76/11153077
+Aboisso Comoé	5.74	-3.40	94	Malamalasso
+Niablé	6.66	-3.27	94	Niabley
+Bécédi-Brignan	5.91	-4.01	82	Becedi-Mbrignan|Bessedi-Brignan
+Guézon	6.57	-7.70	78	Bodi-goazon
+Guézon	6.74	-7.12	78
+Bléniméouin	7.13	-7.18	78/11153164
+Mankono	8.06	-6.19	97/11153172
+Gnago	5.24	-5.80	76/11153075
+Ahigbé Koffikro	5.41	-3.38	94	Koffikro|Kofikro
+Mahapleu	7.22	-7.93	78
+M’Bahiakro	7.46	-4.34	81	M'Bahiakro|M'Bahiacro|M'Bahiakrou|M'Bakiakro|Mbayakro|M’Bahiacro|M’Bahiakrou|M’Bakiakro
+Doukouya	6.43	-5.56	95
+Ogoudou	5.90	-5.16	95/11153153
+Lobakuya	5.09	-6.34	76	Labakuya|Lebakuya
+Ebilassokro	6.38	-3.35	94	Ebilassekrou|Ebillasokro
+Erémankono	5.93	-5.02	95/11153153	Heremankono Dies|Heremankono-Garo|Hermankono|Hermankono-Garo
+Niapidou	5.35	-6.06	76	Niapadou
+Dabakala	8.36	-4.43	90	Dabakla
+Pélézi	7.28	-6.81	96
+Mignouré	7.49	-6.79	96	Minioure|Minyoure
+Rubino	6.07	-4.31	82
+Dikodougou	9.07	-5.77	87	Dikodugu
+Azaguié	5.63	-4.08	82
+Guéssabo	6.74	-6.95	96	Guesabo
+Vrouo	7.70	-6.55	96/11153166
+Baoutifla	7.23	-6.47	96	Baboulifla|Bahoulifla|Baoulifla
+Gbabam	5.47	-5.59	76	Grand Babam|Lagbam
+Bianouan	6.01	-3.19	94	Bianuan|Byanouan
+Zaïbo	6.99	-6.67	96	Zahibo
+Bahé-Blaon	6.67	-7.34	78	Bahe
+Sakassou	7.45	-5.29	90	Sakasso|Sakassu
+Maféré	5.42	-3.03	94
+Okromodou	5.35	-5.68	76	Okroinodou
+Touagui	5.43	-6.56	76/11153076
+Nambingué	10.05	-5.34	87	Nampingue|Nanbingue|Nianpereque
+Diourouzon	6.89	-7.52	78	Dieouzon
+Gadouan	6.66	-6.17	96	Godouan
+Kranzadougou	6.48	-7.20	78
+Petitgoa I	6.12	-6.71	76	Pelegoua|Petigoa|Petogoa|Pitigoa 1|Pitigoa Un
+Andé	6.78	-4.09	94
+Nzianouan	6.01	-4.82	82	Nzianoa
+Gbolouville	5.79	-4.66	82/11153160
+Bayota	6.46	-5.95	95
+Logoualé	7.11	-7.55	78	Logwale
+Petit Grabo	5.27	-7.31	76
+Baibli	7.18	-7.30	78
+Loboville	6.14	-6.84	76
+Gagny	5.05	-6.74	76/11153077
+Zéaglo	6.56	-7.82	78
+Okrouyo	5.76	-6.41	76
+Gnépasso	4.98	-7.06	76/11153077
+Flakièdougou	8.48	-3.13	92/11153176
+Gaoulou	5.03	-6.15	76	Gaoulo|Gooulou
+Kolia	9.77	-6.46	87
+Aboka	6.54	-6.82	96
+Dignago	6.29	-6.28	95	Dinyago
+Zoukougbeu	6.76	-6.86	96	Zoukougbe
+Kouibly	7.26	-7.24	78	Kouibli|Kouilly
+Borotou-Koro	8.49	-7.18	97
+Nizahon II	6.37	-7.40	78
+Bognonzra	6.94	-5.97	96/11153167
+Kong	9.15	-4.61	87
+Diéhiba	6.90	-7.41	78
+Guéyo	5.69	-6.07	76	Guehio|Guelhio|Gueyo I
+Songon	5.32	-4.25	93
+Yakassé-Attobrou	6.18	-3.65	82	Yakasse
+Guitry	5.52	-5.24	95	Gitri|Guitri
+Aboudé	5.90	-4.56	82	Aboude Kouassikro|Abude
+Marahui	8.62	-2.75	92/11153176
+Dakpadou	5.26	-6.07	76	Dagpadou
+Luéhouan	6.30	-6.77	96	Luehoa|Lueoan|Lueohan
+Bazré	6.72	-5.48	96	Bazai
+Dokpodon	5.19	-5.45	82/11153161
+Bogbam	6.38	-6.19	96/11153166
+Ouragahio	6.31	-5.93	95	Ouergahio|Ouergayo|Ouergayou
+Jacqueville	5.21	-4.41	82	Half Jack|Jackville|Jaqueville
+Kouto	9.89	-6.41	87
+Anonkoua	5.43	-4.05	93/11996449
+Toulépleu Gueré	6.57	-8.43	78
+Dianra-Village	8.76	-6.24	97	Dianana|Dianfa|Dianha|Dianra
+Dapéoua	6.14	-6.88	76	Dapehoua
+Walébo	5.58	-6.83	76/11153076
+Bocanda	7.06	-4.50	81	Bokanda
+Zegban	5.16	-5.59	76	Zegbe
+Sémien	7.61	-7.13	78	Semian
+Scierie	6.33	-5.52	95/11153083
+Bouandougou	8.22	-5.67	97	Bouendougou|Buandougou|Buandugu|Bwandougou
+Adjaméné	4.77	-6.84	76/11153077
+Lobogba	5.98	-6.74	76/11153076
+Yaoudé	6.56	-7.45	78
+Abongoua	6.65	-4.10	94
+Gbliglo	6.14	-7.03	76/11153076
+Bagohouo	6.89	-7.19	78
+Botro	7.85	-5.31	90
+Konédougou	6.04	-6.67	76
+Butubré I	5.51	-6.45	76	Boutoubre|Boutubre|Broutoubre
+Séchi	6.25	-4.42	82	Cechi
+Manzanoua	6.84	-3.29	94	Manzannouan|Manzanouan|Manzanuan
+Bamo	5.81	-5.97	95/11153083
+Diangobo	6.15	-3.64	82
+Sinématiali	9.58	-5.38	87
+Dafrahinou Darinsala	6.43	-7.09	76	Dafrahinou
+Goménébéri	5.38	-5.52	76
+Kanakono	10.35	-6.24	87	Kanakoro
+Monoko Zohi Deux	7.07	-6.84	96	Monoko-Zoi|Monokon Zohi
+Bacon	6.36	-3.91	82	Bakon
+Ananguié	6.22	-3.77	82
+Songan	6.11	-3.21	94	Sangan
+Ouattaradougou	6.59	-7.20	78/11153164
+Zouan	6.55	-7.60	78
+Gnato	4.43	-7.54	76
+Gomon	5.72	-4.44	82	Gouma
+Yakassémé	5.81	-3.95	82	Yacasse|Yakasse|Yakasse-Me|Yakosse-Me
+Zagoréta	6.68	-6.15	96
+Zaguiéta	6.79	-6.06	96/11153167
+Assuéfri	7.70	-2.98	92
+Sankadiokro	6.86	-3.49	94	Sankadiokrou|Sankoidiakrou|Sankoidiokro|Sankouadiokro|Sarkoidiakro
+Gnouboyo	5.88	-6.40	76	Noboyo
+Bèfla	7.21	-6.14	96
+Damé	7.07	-3.15	94
+Gohitafla	7.49	-5.88	96	Gouatafla|Gouitafla|Gouytafla|Guitafla
+Bédigoazon	6.56	-7.78	78	Bedi-Goazon|Bedy Goazon
+Gbon	9.83	-6.45	87	Bong|Gbogui
+Zérégbo	7.07	-7.91	78	Zerebo|Zerebole
+Vaou	7.44	-6.99	96
+Goudi	6.12	-5.10	95
+Noé	5.29	-2.78	94
+Goh	5.23	-6.64	76/11153077
+Manfla	7.41	-5.91	96/11153167
+Appouessou	6.55	-3.43	94	Apoisso|Apouesso
+Pinhou	6.92	-7.76	78
+Zaranou	6.43	-3.36	94	Zarandu|Zaranu
+Grand Berebi	4.65	-6.92	76/11153077	Basa|Bassa|Bossa|Grand Bereby|Kadabou|Kadabu|Village Grand Bereby|Yeh
+Aniassué	6.65	-3.68	94	Agniassue|Aniasue
+Téiri	6.40	-5.98	95	Tehiri
+Douagué	7.48	-7.13	78	Douagouae
+Lessiri	5.91	-6.49	76/11153076
+Ayaou-Sokpa	7.42	-5.61	90/11153170
+Bacanda	5.63	-4.88	82	Bakanda
+Gbétogo	8.13	-6.94	97	Gbeto|Gouetogo|Gouetougou
+Adahidoukou	5.31	-5.22	95/11153153
+Alépé	5.50	-3.66	82	Little Alepe
+Tchétaly	6.18	-7.07	76/11153076
+Grabo	4.92	-7.50	76
+Kani	8.48	-6.61	97
+Sirasso	9.27	-6.10	87	Sirhasso|Soloka
+Danguira	5.67	-3.77	82	Danguira I|Denguera|Denguira
+Guézon-Tahouaké	7.08	-7.19	78/11153164
+Sarakagui	5.82	-6.80	76/11153076
+Niakoblonyoa	5.72	-5.97	95
+Bobosso-Tiénigbé	8.45	-5.79	97/11153172
+Johin	5.80	-6.78	76/11153076
+Tiégba	6.23	-5.65	95
+Kouaméfra	6.59	-5.42	95
+Amélékia	6.83	-3.58	94	Ameleya
+Toumoukro	10.39	-5.75	87	Ntoumoukoro|Toungboro
+Ayamé	5.61	-3.16	94
+Gblétia	5.63	-6.63	76/11153076
+Bonaouin	6.56	-3.76	82	Benaouin|Bonnaoue
+Kagbé	6.17	-5.35	95
+Atrobou	6.09	-4.06	82	Atobrou|Attobrou|Attobru
+Diabo	7.79	-5.17	90	Dihabo
+Béttié	6.08	-3.41	94	Betie
+Brou akpaousso	6.91	-4.06	94	Bourou Akpouassou|Brou Akpaoussou
+Dahiri	5.26	-5.53	76	Dairi
+Zata	6.88	-5.40	98	Zatta
+Kouétinfla	6.61	-6.06	96
+Assié koumassi	6.77	-4.29	94
+Tiémélékro	6.49	-4.62	94
+Abongoua	6.25	-3.54	82	Abengoua
+Grébouo	5.67	-6.33	76
+Diarabana	8.19	-6.61	97	Diabala|Diarabala|Diarabara|Diaralaba|Dyarabara
+Madogé	7.03	-6.47	96	Madogue
+Offumpo	5.95	-4.46	82	Afumpo|Offoumpo|Ofoumpo|Ofumbo|Ofumpo
+Korokaha	9.90	-5.63	87	Korohara|Korokara
+Kamala	8.43	-2.72	92	Kammala
+Kétésso	5.88	-3.17	94
+Ouamélhoro	10.33	-5.62	87	Wamelhoro|Wemelhoro
+Ottawa	5.72	-6.27	76/11153076
+Tobly Bangolo	6.74	-7.19	78/11153164
+Diédrou	6.99	-7.78	78
+Kokoumbo	6.54	-5.26	81	Kokumbo|Kokumbo-Baoule|Kolumbo
+Kacoukro	5.30	-3.38	94
+Saph	5.13	-6.73	76/11153077
+Nguinou	6.75	-4.16	94	N'Guinou
+Zoroyo	5.90	-6.65	76	Obrouayo
+Gbabo	7.12	-6.76	96/11153166
+Momiraso	9.71	-5.17	87	Momirasso
+Trahé	4.72	-7.18	76
+Séitifla	7.44	-6.72	96/11153166
+Broudoukou-Kpenda	5.52	-5.51	95/11153153
+Siétinfla	6.83	-5.73	96
+Zéga	6.50	-6.42	96
+Agbaou	6.34	-3.85	82	Agbau
+Brobo	7.64	-4.83	90	Gorobo|Kouadio Priko|Kouadio Prikro
+Complexe	7.60	-6.14	96/11153167
+Hannié	5.19	-7.35	76/11153077
+Sangouiné	7.27	-7.78	78	Sangone
+Zambakro	6.73	-5.41	98
+Kétro	7.18	-6.64	96	Ketro-Bassam
+Dibobli	6.74	-7.02	78
+Kouta	5.49	-5.23	95	Kouba|Kuta
+Didiévi	7.13	-4.90	81
+Kasséré	9.83	-6.22	87	Kassire|Kofire
+Tomono	8.33	-6.10	97	Toumono
+Bécouéfin	6.48	-3.85	82	Becouefi|Bekouefin|Bekuefin
+Tacourably	7.26	-7.18	78/11153164
+Nékédé	6.46	-6.00	95	Nakede
+Gnititoigui	5.34	-6.48	76/11153076
+Kouassi-Kouassikro	7.34	-4.68	81	Koissi-Koissikro
+Datta	5.94	-5.32	95/11153153
+Ipouagui	5.52	-6.84	76/11153076
+Pogo	10.44	-5.63	87	Poho|Pouro|Puro
+Tieupleu	7.04	-8.15	78	Teapleu|Tiapole|Tiepleu
+Gourané	7.61	-7.30	78/11153165
+Blahou	4.93	-6.56	76/11153077
+Yaou	5.80	-3.14	94	Yau
+Floleu	6.84	-8.13	78
+Taobly	7.41	-7.19	78	Taobli
+Kami	6.88	-5.28	98
+Yakassé-Feyassé	6.96	-3.41	94	Feyasse|Yakasse
+Diafla	7.42	-6.87	96	Dyafla
+Sodesucre Village	9.51	-5.28	87/11153177
+Bin-Houyé	6.78	-8.31	78	Binhouye
+Prikro	7.65	-4.00	81	Pirikrou|Priko|Prikrou
+Lokbonoun	8.07	-5.27	90
+Sago	5.27	-5.92	76	Sagbe
+Wagana	5.58	-5.37	95/11153153
+Dahira	6.54	-6.32	96
+Tiéningboué	8.18	-5.72	97	Tienigbe|Tieningbue
+Tiébiéssou	5.35	-4.89	82	Teviessou
+Zoukouboué	7.11	-6.78	96
+Attinguié	6.06	-4.55	82	Atidje|Atigueky|Atiguie
+Lopou	5.42	-4.47	82	Lopu
+Kanébly	7.48	-7.03	78	Kanebli
+Bécédi	5.64	-4.58	82	Bekedi|Bessedi
+Zangué	6.43	-5.36	95	Zanguie
+Brouafla-nattis	7.60	-6.52	96	Brouafla
+Blaguiéhi	6.96	-7.67	78
+Nanandy	6.74	-7.17	78	Namandi|Namandy|Nanandi
+Blodi	6.79	-7.30	78	Blody
+Diassa	6.42	-6.70	96
+Sikensi	5.67	-4.57	82	Sikinssi|Sitensi
+Tonla	6.35	-5.64	95
+Attinguié	5.47	-4.19	93	Afindje|Alinguie|Atingue|Attingue
+Djigbagui	5.61	-6.87	76/11153076
+Bakayo	5.53	-6.04	76
+Boli	7.23	-4.81	81
+Baonfla	6.83	-5.50	98
+Guitrozon	6.75	-7.37	78	Guitrouzon
+Takoréagui	5.76	-6.79	76/11153076
+Bakanou A	5.59	-4.63	82
+Gnagboya	6.08	-6.93	76/11153076
+Bably	7.03	-7.87	78	Babli
+Amoriakro	7.10	-3.53	94	Ameliakro|Ameliakrou
+Katiali	9.82	-5.93	87	Katiafi|Katyali
+Assaie-kouassikro	6.97	-3.90	94	Kouassikouro
+Sagboya	5.97	-6.91	76/11153076
+Didoko	6.02	-5.31	95	Didokro
+Yacoéoua	5.98	-6.49	76	Yakoeoua
+Zaadi	6.33	-5.74	95
+Kohourou	5.48	-3.33	94
+Kpotè	4.87	-6.53	76/11153077
+Poumbly	7.36	-7.21	78	Poumbli
+Tongouolan	7.16	-3.31	94	Tenguelan
+Brizéboua	7.01	-6.47	96
+Nakara	8.26	-5.64	97	Nakaraga
+Tombokro	6.93	-5.50	98	Tombo|Toumbo|Toumbokro
+Troya	6.25	-7.50	78
+Fiassé	6.16	-3.64	82
+Brihi	6.45	-5.92	95/11153083
+Petit Badien	5.26	-4.64	82
+Dialakoro	8.19	-5.84	97	Dialakono|Dyarako
+Sérihio	5.90	-6.12	95	Senihio|Seriyo|Seryo
+Ouyabli	7.33	-7.21	78
+Amian	6.47	-3.64	94/11153078
+Broukro	6.65	-4.22	94
+Loviguié I	5.81	-4.34	82	Lovidje|Loviguie|Loviguie Un|Lovouiguie|Lowigue
+Ouaninou	8.24	-7.87	97	Waninou
+Garango	6.96	-5.81	96/11153167
+Bounta	7.65	-7.96	78	Bounda
+Kaadé	6.57	-7.71	78
+Koziayo II	5.92	-6.34	76
+Minignan	10.00	-7.84	77	Maniniam|Maninian
+Nagadoukou	6.43	-5.78	95/11153083
+Toulépleu	6.58	-8.41	78	Toulobli
+Kotobi	6.70	-4.13	94	Kotobi Akpaoussou
+Ziplignan	6.45	-5.84	95/11153083
+Kanoroba	9.11	-6.12	87	Kannorhoba|Kanoho
+Madinani	9.61	-6.94	77
+Loua	6.44	-5.61	95	Louha
+Kako	4.78	-7.02	76
+Vaafla	7.42	-6.65	96
+Koulaéoué	7.04	-7.89	78
+Doumbiadougou	6.60	-7.32	78/11153164
+Aféré	6.90	-4.08	94	Affere
+Moapé	6.19	-3.80	82	N'Gadie|N’Gadié
+Affalikro	6.65	-3.38	94/11153078
+Bandiay	7.20	-6.18	96	Bendiai|Biandai
+Kpada	5.78	-6.49	76/11153076
+Sononzo	8.63	-6.13	97	Sononosso|Sonozo
+Zohoa	6.32	-6.16	95/11153083
+Yapleu	7.09	-7.71	78	Iapleu
+Diby	5.66	-2.98	94	Dibi
+Affiénou	5.41	-2.92	94	Afienou
+Moussayo	5.99	-6.44	76/11153076
+Kodaya	6.00	-6.97	76/11153076
+Ouellé	7.30	-4.01	81	Welle
+Trawaininkro	6.06	-6.88	76/11153076
+Pauli-Brousse	4.96	-6.19	76
+Soko	7.99	-2.74	92
+Gloplou	7.11	-7.35	78
+Grégbeu	6.81	-6.72	96	Gregbe
+Wonséaly	6.17	-7.04	76/11153076
+Duférébo	7.09	-3.45	94	Duffrebo
+Gonié-Tahouaké	7.13	-7.30	78/11153164
+Samo	5.28	-3.52	94
+Kadéko	6.10	-5.58	95/11153153
+Akridou	5.63	-5.61	95	Akridu
+Tiékou-Carrefour	6.36	-4.29	81/11153156
+Tabo	6.24	-5.14	82	Taabo
+Dougodou	5.30	-5.35	95/11153153
+Assangbadji	6.41	-3.88	82/11362033
+Godélilié	6.05	-5.84	95
+Tié-Iné	6.90	-7.60	78/11153164
+Sapli	8.14	-2.99	92
+Kregbé	6.97	-3.98	94	Keregbe
+Tiéme	9.54	-7.32	77	Tyeme
+Kong	6.11	-3.65	82
+Liliyo	5.99	-6.36	76/11153076
+Djélisso	10.19	-5.39	87/11153177
+N’deou	9.97	-6.62	87	N'deou|Dyeo|Ndieou
+Namane	6.42	-6.68	96
+Bouoissué	6.96	-3.23	94	Akabovvosue|Akoboissue
+Diapé	6.01	-3.93	82
+N'Douffoukankro	6.86	-5.82	96/11153167
+Kouassi-Datékro	7.82	-3.53	92
+Gbeya	10.31	-6.94	77	Goueya
+Kodioussou	5.77	-3.76	82	Kodiossou
+Négbatchi	4.90	-7.47	76/11153077
+Boron	8.69	-5.97	87
+Zékrézinssou	7.07	-4.28	81	Kriessou|Zekezinssou
+Bohinou	7.17	-6.83	96	Bobinou|Boinou
+Memni	5.51	-3.74	82	M'emm|M’emm
+Déma	7.31	-6.48	96
+Dania	7.15	-6.84	96	Damafla|Daniafla
+Adaou	5.43	-3.26	94
+Dédifla	7.29	-6.59	96	Dediafla|Dedyafla
+Bagouri	7.13	-6.81	96
+Tézié	6.39	-6.30	96
+Sran-Bélakro	7.35	-5.59	90/11153170
+Raviart	7.40	-4.89	81	Raviar
+Agou	5.98	-3.94	82
+Manoufla	6.62	-5.63	96
+Goudouko	5.74	-5.62	95/11153153
+Zabré	5.31	-6.28	76	Zaebre|Zahebre
+Magnéry	4.94	-6.92	76/11153077
+Koulouan	6.95	-7.70	78
+Krinjabo	5.40	-3.21	94	Krindjabo
+Grand Morié	5.98	-4.14	82	Grand - Morie|Morie
+Alosso-II	5.56	-3.50	94
+Darakokaha	8.29	-5.16	90	Darakolonaougou|Darakolondougeu|Darakolondougou|Darakolondugu
+Guinkin	6.57	-7.72	78
+Néro	4.51	-7.52	76/11153077
+Faraba	8.65	-6.25	97
+Taï	5.87	-7.46	78/11153163
+Sanhoukro	5.78	-3.13	94
+Boudépé	5.98	-3.99	82
+Kéibly	6.00	-7.47	78/11153163
+Cfi-Baroko	5.72	-5.17	95/11153153
+Napié	9.29	-5.58	87	Gbanlele|Gbombele-Kaha|Napieoledougou
+Assaoufoué	6.58	-4.22	94
+Anoumaba	6.34	-4.52	94	Anumaba
+Appouasso	5.96	-3.18	94	Apouassa
+Ellibou	5.69	-4.51	82/11153160
+Anno	5.86	-4.38	82	Ano
+Nambézaria	5.65	-5.75	95	Niambezaria
+Siakakro	6.91	-3.24	94/11153078
+Labodougou	5.71	-5.41	95
+Oress-Krobou	5.73	-4.39	82	Ores-Krobou|Oress Krobous
+Mayakoffikro	6.28	-7.00	76/11153076
+Assouba	5.46	-3.26	94
+Agbossou	6.86	-4.08	94
+Gnipi	5.67	-6.64	76/11153076
+Ledjean	6.93	-7.11	78
+Pakouabo	7.16	-5.79	96
+Brozan	6.40	-5.50	95
+Kazéribéri	5.64	-5.61	95/11153153
+Karié	5.44	-7.34	76
+Talléré	9.20	-6.15	87	Tanele
+Latokaha	8.62	-5.39	90	Lalo
+Sipilou	7.86	-8.10	78	Siguita|Siquita
+Mborou	5.59	-4.36	82	Mbrou
+Lataha	9.57	-5.59	87	Lahata
+Booda	6.36	-5.69	95	Bonda
+Kanzra	7.32	-6.22	96	Kranzra
+Assinie-Mafia	5.13	-3.29	94	Assine|Assini|Assinie|Mafia
+Zouhounou	6.61	-3.29	94	Zougounou|Zoungounou|Zugunu
+Bobi	8.16	-6.55	97	Boby
+Ayénoua	5.37	-3.32	94/11153079	Ayenouan
+Gbéhigbly	7.26	-7.06	96/11153166
+Tayo	5.67	-6.35	76
+Zanfouénou	6.71	-4.11	94
+Iboguhé	6.55	-6.84	96	Ibogue|yi bo gu ai
+Nidrou	6.90	-7.18	78
+Bangoua	7.34	-3.47	94	Bongoua
+Sucaf Ci Village	9.30	-5.29	90/11153171
+Wora	10.08	-6.33	87	Ouora
+Akradio	5.44	-4.36	82	Aonediou
+Gbalébouo	5.74	-6.35	76/11153076
+Bolona	10.30	-6.44	87
+Biasso	6.11	-3.79	82	Diasso
+Blésségue	10.20	-6.41	87	Blessegui|Blessigue|Blessique
+Koyékro	6.15	-4.75	82	Kayekro
+Mahra	8.68	-5.98	87
+Abradine	6.20	-3.61	82
+Koun-Fao	7.49	-3.25	92	Akun|Koun
+Kounahiri	7.79	-5.83	97	Koumahiri|Kounairi|Kunairi
+Montézo	5.49	-3.74	82	Motezo
+Apprompron	6.29	-3.32	94	Apromprom|Aprompron|Aprompronou
+Diamarakro	6.24	-3.32	94	Dambarakro|Diambala|Diambarakrou|Diambarakru
+Doké	6.59	-8.11	78	Dokin
+Ziéagui	5.56	-6.91	76/11153076
+Diangbanasso	9.08	-4.64	87
+Laouda	6.21	-5.70	95	Lahouda|Lauda
+Ouandérama-Dioulasso	8.65	-4.40	90	Ouandarama|Wandarama|Wanderama
+Wanéwa	5.82	-6.11	95/11153083
+Blapleu	7.64	-7.74	78	Bafleso|Bapleu|Blafleso
+Tyonlé	7.06	-7.67	78	Tiole|Tionle|Toucle
+Kagnénako	5.81	-6.35	76/11153076
+Dairo	5.66	-5.47	95	Daro
+Nzodji	5.59	-3.85	82	Dzeudji|N'Zodghi|N’Zodghi
+Tankéssi	7.35	-3.20	92	Tan-Kiessi|Tankasse|Tankassi|Tankesi|Tankesse
+Toumanguié	5.33	-3.32	94
+Tagadi	8.63	-2.63	92
+Nougoua	5.34	-2.78	94	Nugua
+Dianoufla	6.80	-6.01	96	Dianou
+Nouvel-Ousrou	5.41	-4.51	82/11153161
+Ebikro-Ndakro	5.72	-3.11	94	Ebikro|Ebikrou
+Chiépo	5.70	-5.06	95	Tiepo
+Zépréguhé	6.91	-6.37	96
+Tinhou	6.44	-8.16	78
+Amani	5.70	-4.72	82/11153160
+Niorouhio	5.77	-6.12	76/11153076
+Benhuafla	6.60	-5.88	96/11153167
+Koudougou	6.94	-5.67	96
+Lobozoa	6.22	-6.96	76
+Diacohou-Sud	6.79	-5.87	96/11153167
+San	10.39	-6.44	87
+Maminigui	7.40	-5.84	96	Mamnigui
+Lalogo	8.83	-6.36	97	Lalougou
+Bricolo	5.79	-6.45	76/11153076
+Kosso	5.05	-5.78	76
+Santa	7.66	-7.85	78
+Kodiébouman	6.22	-4.54	82	Kondiebouma|Kondiebouman
+Léléblé	6.23	-5.22	82	Lelebore|Lelebovy|Letebore
+Zaodrou	7.16	-7.18	78/11153164
+Toazéo	6.80	-7.33	78
+Benzra	7.33	-6.01	96	Binzra
+Abronambué	6.76	-3.34	94	Abrounamoue|Abrunamue|Ebrianamoe|Ebrinamoe|Ebrinamoue
+Gangbapleu	7.75	-7.89	78
+Mougnini	10.01	-6.67	87/11153168
+Sahuyé	5.73	-4.53	82
+Zikisso	6.06	-5.70	95	Zikiso
+Huafla	6.56	-5.80	96
+Gouméré	7.90	-2.98	92	Gombele
+Bléanianda	6.31	-5.70	95
+Gribouo	6.20	-6.91	76
+Guiembé	9.23	-5.71	87	Giembe|Guienbe|Tyebe
+Tanbi	8.23	-2.57	92	Tambi
+Grand Alépé	5.48	-3.76	82
+Kossonoukro	6.01	-3.39	94/11153078
+Gaouroubré	5.28	-6.25	76	Gaouloubre
+Boguédia	6.63	-6.52	96
+Kpouébo	6.33	-4.86	81
+Séliéguhé	6.62	-6.87	96
+Nafoungolo	10.31	-5.45	87
+Ndjemin	5.27	-4.24	93	Ndyeni
+Ono Salci	5.38	-3.57	94
+Adébem	5.47	-5.84	76	Adebem-Kagberi|Adobou I
+Gan	7.07	-7.89	78	Ganleu
+Béablo	6.38	-7.33	78
+Nonouan	5.02	-6.37	76/11153077
+Domobly	6.53	-7.57	78
+Baglo	6.37	-7.14	76/11153076
+Djidoubaye	6.09	-7.49	78	Djidobaye
+Diangobo	6.57	-3.34	94
+Glanié	7.76	-8.08	78	Glanle|Glante
+Blédi Diéya	6.59	-8.07	78
+Dahili	5.50	-6.78	76/11153076
+Kodjina	6.74	-3.60	94	Kodiene|Koguina
+Satikran	6.83	-3.74	94	Sadikran
+Bébou	6.36	-3.41	94
+Yokoboué	5.27	-5.11	95	Yocoboue
+Assié Akpessé	6.47	-4.34	94	Assie
+Gloleu	7.13	-7.77	78
+Guéhiébli	6.89	-7.43	78
+Zougouzoa	6.21	-6.59	76/11153076
+Zonlé I	7.36	-7.77	78	Zoonle
+Ahizabré	6.05	-6.10	95/11153083
+Zéribéri	5.38	-5.44	76	Zeriboue
+Zéalé	6.99	-8.16	78
+Diéouzon	7.16	-7.32	78	Dyeouzon
+Bégbessou	7.07	-5.60	96	Bengbessou|Bingbessou
+Bagoliéoua	6.17	-6.53	76	Bagolieouroua
+Baléko	5.43	-6.03	76
+Koréguhé	6.19	-6.66	76	Koreyo
+Amoriki	7.09	-4.16	81
+Kangagui	5.72	-6.81	76/11153076
+Tabagné	7.99	-3.07	92	Tabagui|Tabanye
+Piébly Un	7.25	-7.08	96	Piebly|Pyebli
+Kouan Houlé	7.39	-8.26	78
+Badikaha	9.19	-5.16	90	Bad-Kaha|Gbadi|Gbadi-Kaha
+Ouellé	10.36	-6.81	77	Wele
+Wongé	8.33	-6.57	97	Ouengoue|Ouongue|Wongue
+Pona-Vahi	6.95	-7.16	78/11153164
+Bassadzin	5.94	-3.74	82	Bassaguie
+Gouriniani	7.20	-6.18	96/11153166
+Yala	7.38	-6.83	96
+Zahirogbeu	6.76	-6.88	96	Zairogbe
+Abié	5.87	-3.93	82	Abbie
+Waranyéné	9.42	-5.67	87	Waraniene
+Samatiguila	9.82	-7.56	77	Samatigila
+Drayo	6.26	-6.04	95
+Banguié I	5.90	-4.20	82
+Gunglo Zia	6.82	-7.24	78	Guinglo Bohouo
+Gotongouiné	7.17	-7.75	78
+Assoumoukro	6.46	-4.37	94
+Koro	8.56	-7.46	97
+Nassian	8.45	-3.47	92	Nasiam|Nasian
+Saykro	5.27	-2.78	94/11153079
+Angagui	5.95	-6.81	76/11153076
+Guéssiguié Un	5.74	-4.24	82	Guesseguie|Guessigue|Guessiguie I
+Bidiouan	6.62	-6.24	96	Bidihouan
+Akpessékro	6.72	-5.31	98	Akpouessekro
+Tawara	9.66	-5.65	87	Tahouara|Taouara|Tavouarha
+Gohouo-Zarabaon	7.00	-7.75	78/11153164
+Goulikao	6.51	-5.52	95
+Biantouo	6.96	-8.25	78	Beatro
+Kokolopozo	5.14	-6.08	76
+Wataradougou	8.67	-5.82	87	Ouataradougou|Ouattaradougou|Wattaradougou
+Lomara	10.35	-6.34	87	Loumana
+Gnanké	5.30	-6.53	76/11153077
+Nguessankro	6.63	-4.30	94
+Kongaso	7.82	-6.08	97	Kongasso
+Cosrou	5.32	-4.66	82	Cosru|Kosrou
+Sépénédyokaha	9.84	-5.16	87	Sepenediokaha
+Allangbakro	6.75	-4.41	81/11153156
+Dianambroufla	6.66	-5.62	96
+Sanégourifla	6.66	-5.80	96
+Morokro	6.08	-4.70	82
+Bondo-Dioula	8.22	-3.20	92	Bondou|Bonedo|Boundo-Dioula
+Pissékou	6.29	-5.82	95/11153083
+Irobo	5.29	-4.80	82/11153161
+Kanangonon	8.30	-5.06	90	Kanangona|Kanangono
+Moronou	6.32	-4.97	81
+Diasson	5.97	-3.73	82	Diasso
+Kadioha	8.97	-5.88	87	Kadyoha
+Yorodougou	7.78	-7.88	78	Diolodougou|Diorabougou|Dioradougou|Diorodougou
+Diboké	6.44	-8.11	78	Dibohe
+Dyougoublé	9.53	-5.93	87	Diougoubele
+Bessedi Anon	5.93	-3.99	82	Anon
+Gobroko	5.41	-5.90	76/11153075
+Balayo	6.44	-6.01	95
+Mbaoussiéssou	6.58	-4.27	94
+Akoudzin	6.03	-3.98	82
+Zaguinasso	10.05	-6.36	87	Zinguinasso
+Baoubli	6.81	-7.40	78
+Tiapoum	5.14	-3.02	94
+Monga	5.48	-3.66	94
+Noumousséria I	6.71	-6.66	96	Noumouseria I
+Ponan	5.90	-7.48	78
+Zakuéoua	6.25	-6.51	76	Zakoeoua
+Sérigbangan	5.53	-6.71	76/11153076
+Facobly	7.39	-7.38	78	Fakobli|Fakobly|Fakoli
+Adikokoi	6.63	-3.71	94	Adikokwa
+Béoua	6.54	-7.65	78	Beoue
+Yorobodi	8.12	-3.68	92	Yerebodi|Yoroboudi
+Mahino	5.11	-7.41	76
+Banneu	7.07	-8.25	78	Banneuo
+Fadiadougou	8.70	-6.62	97	Fadyadougou|Ferekedougou
+Yrozon	6.84	-7.22	78	Irouzon I
+Sakaouo	6.46	-5.69	95	Sakahouo|Sakaou
+Duonfla	6.84	-5.50	98
+Lasologo	9.59	-5.10	87	Lassologo
+Gloubli	6.90	-7.78	78
+Koumoudji	6.64	-5.64	96	Koumogui
+Katoro	10.15	-6.13	87	Katono|Katorho
+Ouréyo	6.02	-6.60	76
+Bouafla	7.25	-5.85	96	Bouafla I
+Ehuasso	6.33	-3.44	94/11153078
+Bagasséhoa	6.19	-6.36	95	Bagaseoa|Bakasseoua
+Soukourougban	7.85	-5.94	97	Soukourougben|Sukurugban
+Tahably Glodé	6.74	-7.24	78	Gaozon
+Grand Yapo	5.83	-4.15	82
+Kayo	5.81	-6.48	76
+Didizo	5.65	-5.46	95
+Mahalé	10.13	-6.58	87	Mahole
+Blotilé	7.05	-7.69	78
+Mabouo	5.93	-6.02	95/11153083
+Nandibo Un	5.28	-4.92	82	Nandibo
+Balahio	6.31	-6.43	96	Balayo|Bolohio
+Boka	5.94	-4.40	82
+Bielou-carrefour	8.54	-6.20	97
+Boboua	7.02	-6.47	96
+Gouriela	7.53	-6.51	96
+Sarhala	8.42	-6.17	97	Sakala
+Djidjikro	5.31	-4.88	82/11153161
+Zadioa	6.43	-6.40	96	Zadiohoa|Zadioua
+Ahéoua	6.36	-3.86	82/11362033
+Angovia	7.03	-5.54	96
+Kreuzokoué	6.07	-5.44	95
+Annépé	5.91	-3.77	82	Anape|Anepe
+Gogobro	6.16	-5.32	95
+Kotouagnoa	5.22	-2.89	94/11153079
+Lokossou	6.60	-7.38	78
+Akati	6.40	-3.21	94/11153078
+Zraluo	7.57	-5.89	96
+Gouabafla	7.32	-6.56	96
+Odia	9.37	-6.17	87	Odyaha|Oundia
+Kanouan	7.42	-5.45	90	Assandre Kanoua
+Komborodougou	9.33	-5.43	87	Kogaha|Komboro|Komboro-Dougou|Konborodougou
+Offa	5.92	-4.35	82	Ofa
+Amangbo	6.02	-4.37	82
+Minfla	7.52	-6.04	96/11153167
+Bodo	5.91	-4.68	82
+Taoudi	8.14	-3.43	92	Tahoudi|Tan-Oudi|Tan-Udi
+Séman	6.89	-5.30	98/11153154
+Godoua	6.52	-6.30	96
+Koréagui	5.54	-6.60	76	Korreagui
+Ira	5.35	-4.66	82/11153161
+Olodio	4.72	-7.47	76
+Mantongouiné	7.29	-8.04	78	Mlatongouine
+Ondéfidouo	9.04	-3.08	92/11153175
+Béréblo	5.28	-7.46	00
+Apron-Pronou	7.00	-3.36	94	Amprompromou|Appronpronou|Aprompromou|Aprompronou
+Guintéguéla	8.29	-7.31	97	Gentegela|Gouenteguela|Guentegela|Guenteguela
+Brouagui	5.65	-6.82	76/11153076
+Zakarékro	5.11	-5.60	76	Zakako|Zakareko|Zakarko
+Yaobou	5.71	-4.41	82	Yaobam|Yaobane
+Léomidouo	9.04	-2.90	92/11153175
+Gaboua	7.06	-6.47	96	Gapoa|Gapoua
+Douékpé	7.14	-7.33	78/11153164
+Bokéda	6.36	-5.71	95
+Inahiri	5.14	-6.21	76	Inairi
+Guéoulé	7.60	-7.90	78	Gelemou|Geole|Geoule
+Séguié	6.06	-4.09	82
+Broubrou	5.72	-4.82	82	Broubou|Brubu|Buruburu
+Ourouta	7.14	-6.31	96
+Gbimanan	8.23	-6.80	97/11153174
+Kpangban	5.58	-6.75	76/11153076
+Adiékro	7.07	-3.69	81
+Hallanikro	6.85	-5.64	96/11153167
+Brouta	7.25	-6.18	96	Brohouta
+Suéfla	6.85	-5.71	96
+Gbeugréhoa	6.21	-6.34	95/11153083
+Kossandji	5.82	-3.62	82	Kossadji|Kossaji|Kossandi
+Kélégbala	10.03	-6.76	87/11153168
+Krokroum	5.21	-5.41	82
+Fiékon	7.10	-6.85	96	Fiekom-Borombo|Fiekon Borombo
+Djibrosso	8.77	-7.00	97	Giboroso|Guiborosso
+Ahouakro	6.12	-4.87	82	Aouakro
+Mibrigué	10.29	-5.79	87	Binberegue
+Tourvré	9.90	-6.50	87	Touvele|Touvre|Tovre
+Zahia	6.92	-6.58	96	Zaya
+Kétasso	5.76	-5.03	95	Ketaso
+Agba-Mbayassou	7.12	-4.27	81	Agba-Bayassou
+Bodokro	7.86	-5.48	90	Badokro
+Lolobo	6.96	-5.27	98
+Bounafla	6.72	-5.52	96
+Bréguiagui	5.25	-6.38	76
+Transua	7.55	-3.01	92
+Toupah	5.32	-4.57	82	Toupa|Tupa
+Gaoussoukro	5.25	-2.97	94
+Kéiténably	7.26	-7.34	78/11153164
+Dainé II	7.43	-7.61	78
+Valoua	5.93	-6.10	95
+Eboué	5.34	-3.13	94
+Bébouo-sibouo	6.82	-6.24	96	Bebouo
+Daouo	7.40	-6.62	96	Daoua
+Donsohouo	6.45	-5.70	95	Dossouo
+Karamokola	8.10	-6.18	97	Karamola
+Mborla-Dioulasso	8.47	-4.48	90	Mborola-Dioulasso
+Bawakaha	9.50	-5.41	87
+Banoufla	7.12	-6.32	96
+Blablata	7.29	-6.25	96/11153167
+Boua	5.02	-7.05	76
+Yopohua	6.40	-5.83	95	Yopahua
+Bounantinfla	6.75	-5.92	96
+Koukoguhé	6.91	-6.57	96
+Pétyonara	8.43	-5.11	90	Petenarha|Petionara
+Zogbodoua	5.73	-6.31	76/11153076
+Kouénoufla Don	7.35	-6.75	96	Kouenoufla
+Billahio	6.21	-6.15	95	Bolouehoa|Boloueoa
+Ouolo	9.55	-5.42	87/11153169
+Findimanou	6.83	-4.08	94
+Pagnébly	7.25	-7.13	78/11153164
+Gbily	6.23	-6.97	76	Bokoguhe
+Amaragui	5.81	-6.72	76/11153076
+Samapleu	7.76	-7.94	78
+Palmindustrie Tamabo	5.44	-4.80	82/11153161
+Bonzi	6.92	-5.53	96	Bosi|Bozi
+Elenzué	6.81	-4.10	94	Elanzue
+Djékanou	6.48	-5.12	81	Diekahou
+Goazra	6.94	-5.97	96	Gaouzra|Gouazra
+Sané-Gazé	6.46	-5.80	95/11153083
+Boahia	7.57	-3.51	92/11153176
+Béréni-Dialla	8.00	-6.86	97/11153174
+Ebimpe	5.50	-4.08	93	Etimpe
+Gouéda	6.21	-5.69	95
+Néguépié	10.35	-6.52	87
+Abéanou	6.97	-4.23	81
+Kananwolo	8.78	-5.31	90	Kanahoulo|Kanahouolo|Kananhouolo
+Bakro	5.51	-3.25	94
+Dioulabougou-Boléko	5.35	-5.17	95/11153153
+Gazahio	6.24	-6.35	95	Gazayo
+Gbonkaha	9.12	-6.90	77	Gbongaa|Gbongaha
+Tonho	9.90	-5.73	87	Tongo
+Groguida	5.13	-5.09	82	Grogida|Half Lahou|Half Lahu|Moyen Lahou|Moyen Lahu
+Kiramissé	8.22	-3.45	92	Keramisse|Kerimasse
+Zokoguhé-Didéguhé	7.07	-6.46	96/11153166
+Aouabo	6.24	-3.79	82
+Nané	7.69	-7.19	78/11153165
+Djidji	6.15	-5.69	95/11153153
+Bandoli	8.59	-2.71	92
+Dananon	7.61	-6.36	96	Danana|Danano|Donanon
+Kiémou	9.06	-5.55	87	Tiemou|Tiemu|Tyemou
+Béinleu	7.23	-7.88	78	Banghiele|Banguiele|Banle|Beinle|Benle
+Assikoun	6.42	-3.88	82	Assikun
+Babien	7.95	-6.87	97
+Gréikro	6.82	-7.06	78/11153164
+Nanbonkaha	9.74	-5.16	87	Nambonkaha
+Dahoua	6.68	-7.35	78
+Temin	5.53	-3.27	94
+Kossou	7.00	-5.48	98/11153154
+Djiroutou	5.37	-7.28	76
+Morondo	8.95	-6.79	97
+Gamina	6.97	-6.65	96
+Béhébou	6.32	-7.42	78
+Arobo	6.89	-3.86	94
+Obié	5.92	-5.22	95
+Bouapé	6.26	-3.81	82
+Ouanadiékaha	8.36	-5.17	90/11153171
+Nguiémé	5.15	-3.05	94
+Boyo	9.95	-6.38	87
+N'Da-Gnamien	6.17	-4.93	82/11153160
+Tioroniaradougou	9.35	-5.64	87
+Daobli	5.88	-7.48	78
+Zébra	6.92	-6.53	96
+Bidihé	6.19	-5.63	95
+Petit-Bondoukou	5.60	-6.65	76/11153076
+Gnama	5.74	-5.48	95/11153153
+Hana	5.69	-6.82	76/11153076
+Blédouagui	5.66	-6.77	76/11153076
+Daligépalenyoa	5.83	-5.94	95
+Bouaka	7.67	-6.10	97
+Sémiambli	7.54	-7.19	78
+Blé	6.82	-5.85	96/11153167
+Zakogbeu	6.78	-6.82	96
+Ngatakro	7.06	-3.76	81
+Nguessankro	7.12	-3.34	94
+Diorholé	7.80	-6.37	97
+Gnagbodougnoa	5.97	-5.84	95/11153083
+Duokro	6.66	-5.23	98
+Bakadou I	5.40	-6.02	76
+Katadji	5.67	-4.54	82
+Gréguibré	5.25	-6.25	76
+Satiari	7.05	-5.28	98
+Allahou-Bazi	7.03	-5.53	96/11153167
+Niamanzra	5.89	-4.62	82
+Botindé	5.78	-4.76	82
+Soribadougou	6.55	-3.78	82/11362033
+Dogozo	5.69	-5.05	95
+Niambli	6.74	-7.29	78
+Landiougou	9.78	-6.29	87
+Sakré	5.68	-7.39	78
+Koulalé	7.96	-8.07	78
+Bouko	8.88	-7.79	97
+Ziki	5.76	-5.44	95/11153153
+Djébonoua	7.52	-5.07	90
+Pahoubli	6.40	-8.38	78
+Tahara	10.15	-7.12	77
+Zuékokoré	6.57	-4.29	94
+Mbrimbo	6.03	-4.87	82
+Youndouo	8.83	-2.96	92/11153175
+Bobuo II	5.59	-6.03	76
+Lauzoua	5.20	-5.31	82
+Attossè	6.88	-5.87	96/11153167
+Kpadagnoa	5.58	-5.91	95/11153153
+Guessihio	6.11	-6.01	95
+Mafia	5.53	-3.85	82
+Zémongokaha	9.65	-5.62	87
+Dagba	9.25	-5.96	87
+Satama-Sokoura	7.90	-4.36	90
+Néko	5.79	-5.74	95/11153153
+Tinasso	9.92	-6.65	87
+Déraouan	6.89	-6.42	96
+Kadrokpa	4.97	-6.01	76
+Bénéné	6.95	-4.05	94
+Glaou	6.63	-7.37	78
+Sibabli	6.94	-7.16	78
+Akalékro	5.61	-4.83	82/11153160
+Ahiroa	6.17	-4.63	82
+Braffédon	5.14	-4.99	82
+Bougou	10.22	-5.87	87
+Assanou	6.99	-5.16	98
+Koutoukro	5.62	-3.58	82
+Katonon	10.04	-5.61	87
+Touanié	5.52	-6.51	76/11153076
+Séguélon	9.36	-7.12	77
+Zamaka	6.91	-3.42	94
+Djiro-Gnépahio	4.85	-6.63	76/11153077
+Gozon	6.89	-7.47	78
+Yadio	6.07	-4.07	82
+Abadjin-Kouté	5.33	-4.15	93
+Nganon	9.68	-5.99	87
+Gabia	6.41	-6.38	96
+Guéya	6.55	-7.96	78
+Aman Salékro	7.25	-5.58	81/11153154
+Gorodi	6.71	-6.91	96
+Bandakanyi-Sokoura	8.11	-3.63	92
+Litobli	6.88	-7.01	96/11153166
+Liadjénoufla	6.81	-5.78	96/11153167
+Digbam	6.41	-6.24	96
+Zakroguhé	6.34	-6.47	96
+Koudouyou	5.76	-6.51	76
+Péhê-Zarabaon	6.93	-7.76	78/11153164
+Tahiraguhé	6.79	-6.40	96
+Da	6.97	-7.55	78
+Attiégouakro	6.77	-5.11	98
+Longo	8.98	-5.40	90
+Diébly	7.10	-7.22	78/11153164
+Louogba	5.55	-6.72	76/11153076
+Blékoum	6.39	-3.54	94
+Dougbafra	6.35	-5.40	95
+Médon	5.21	-6.22	76/11153075
+Yasségouiné	7.53	-8.01	78
+Kotoka	5.54	-2.87	94
+Assikoa	5.99	-3.81	82
+Korokopla	7.88	-5.97	97/11153172
+Diamankani	10.56	-6.53	87
+Edjambo	5.20	-2.96	94
+Nangrékro	6.93	-5.86	96/11153167
+Brou-Attakro	6.68	-3.80	94
+Massadougou	8.30	-3.92	92
+Doukouyo	5.84	-5.97	95
+Pont-Brimé	4.84	-6.56	76/11153077
+Sindala	9.10	-4.75	87
+Badasso	5.68	-4.52	82
+Boduaso	7.71	-6.40	96
+Niouldé	6.55	-7.69	78
+Youorédoula	7.32	-6.71	96
+Robert-Porte	5.62	-6.62	76/11153076
+Sorobango	8.17	-2.71	92
+Yéleu	6.97	-8.05	78
+Ahoutouagui	5.34	-6.47	76/11153076
+Digbeuguhé	6.32	-6.73	96
+Padiégnan	6.98	-3.42	94
+Akabréboua	5.89	-5.65	95/11153153
+Domangbeu	6.98	-7.02	96/11153166
+Kanguélé	8.11	-2.72	92
+Pouébo	7.29	-4.72	81
+Sikolo	9.44	-4.72	87
+Kaganiézé	5.93	-4.79	82
+Agoua	6.88	-4.06	94
+Guétuzon II	6.75	-6.92	96
+M’bérié	6.03	-4.13	82	M'berie
+Baya	9.91	-6.25	87
+Gbangbossou	7.54	-4.82	81
+Mèbifon	5.95	-3.58	82/11362033
+Ery-Makouguié II	5.90	-4.17	82
+Akounougbé	5.18	-3.18	94
+Koulikoro	7.81	-7.16	78
+Kékrénou	7.53	-5.60	90
+Goliahio	6.32	-6.37	96
+Lobo-Akoudzin	5.85	-3.82	82
+Nkoupé	6.07	-3.94	82
+Diatokro	5.40	-3.34	94
+Zokolilié	5.76	-5.64	95/11153153
+Guiméyo	5.83	-6.31	76
+Pana	8.23	-3.34	92
+Zinzénou	6.88	-3.46	94
+Niabably Pk	5.07	-6.08	76/11153075
+Wehou	5.52	-3.45	94
+Malamalakro	5.24	-2.97	94
+Aby	5.31	-3.17	94
+Tamabo	5.41	-4.82	82
+Siempurgo	9.52	-6.19	87
+Yérébaye	8.35	-2.81	92
+Koupéro	5.88	-6.85	76/11153076
+Gbonné	7.53	-7.41	78
+Boyakro	7.65	-5.71	97
+Adjouan	5.31	-3.15	94
+Brouafla	7.24	-6.68	96
+Satama-Sokoro	7.90	-4.53	90
+Gboguhé	6.76	-6.58	96
+Arraguié	6.01	-4.15	82
+Doufla	7.46	-6.74	96
+Zoola Danangoro	7.18	-5.92	96
+Gouékangouiné	7.24	-7.65	78
+Nahio	6.38	-6.23	96
+Farakoro	8.78	-5.92	87/11153169
+Fizankoro	8.46	-6.20	97
+Gbablasso	7.76	-7.69	78
+Bouboury	5.34	-4.46	82
+Audoin Santé	5.29	-4.14	93
+N'Driagui	5.66	-6.61	76/11153076
+Ouatigbeu	6.67	-6.90	96/11153166
+Siyalédouo	9.04	-3.00	92/11153175
+Dadéguhé	6.52	-6.75	96
+Gouétilé	7.01	-7.71	78
+Sissédougou	9.15	-6.44	87
+Fahé	4.99	-6.64	76/11153077
+Tiaplé	10.10	-5.39	87/11153177
+Dakouépleu	7.19	-7.57	78
+Ngohinou	6.54	-4.51	94
+Fransobli	7.53	-7.25	78
+Louoboua	6.58	-6.37	96
+Dieviessou	7.57	-5.62	90/11153170
+Débélé	10.61	-6.60	87
+Mpossa	5.48	-2.85	94
+Vouéboufla	7.62	-5.95	96
+Zro	6.30	-7.51	78
+Zyogouiné	7.19	-7.64	78
+Blenfla	6.86	-5.76	96
+Foumbolo	8.64	-4.65	90
+Grand-Zia	6.19	-6.25	95/11153083
+Massala	7.90	-6.44	97
+Orbaff	5.40	-4.41	82
+Adamagui	5.86	-6.82	76/11153076
+Gréléon	4.78	-6.91	76/11153077
+Ouréguékaha	8.45	-5.19	90/11153171
+Banabo	6.70	-4.29	94
+Etroukro	7.26	-3.76	81
+Douasso	10.09	-6.66	87
+Kafiné	8.51	-5.31	90
+Kosséhoa	6.07	-6.30	95
+Bonguéra	7.67	-4.24	81
+Gbombélo I	7.59	-7.65	78
+Sifié	7.98	-6.93	97
+Gbazoa	6.23	-6.63	76/11153076
+Sabréguhé	6.30	-6.74	96
+Bengbré	7.40	-5.15	90
+Goulia	10.02	-7.20	77
+Kayéta	6.64	-5.65	96/11153167
+Gazibouo	6.37	-6.49	96/11153166
+Olléo	9.61	-5.79	87/11153169
+Djédana	9.21	-4.88	87/11153177
+Tanosso	6.67	-4.27	94
+Tiagba	5.26	-4.72	82
+Dotou	4.83	-6.93	76
+Grobia Souané	5.85	-5.49	95
+Zégréboué	5.37	-5.92	76
+Tala	7.89	-7.01	97
+Débo I	6.67	-6.78	96
+Nangoniékaha	8.78	-5.23	90
+Kassiongo-Koura	10.02	-5.57	87
+Kouakro	5.44	-2.91	94
+Adamakro	6.30	-3.26	94/11153078
+Dandougou	8.38	-5.90	97
+Kpapekou	6.25	-5.95	95
+Taboitien	5.94	-4.84	82/11153160
+Soumahorodougou	5.21	-6.55	76/11153077
+Marandala	8.45	-5.92	97
+Blépleu	7.39	-7.83	78
+Boroumba	8.05	-2.62	92
+Dabégo	5.00	-5.97	76
+Kilimoukro	6.68	-4.32	94
+Zorofla	7.24	-6.26	96
+Baffia	5.54	-2.99	94
+Daako	6.08	-5.18	95/11153153
+Gbrakro	7.74	-4.04	81
+Tienko	10.22	-7.48	77
+Bolorouko	5.15	-5.66	76/11153075
+Kouego	8.04	-6.74	97
+Farakoro	8.50	-5.89	97
+Kouadioukro	7.26	-3.77	81
+Zélé	7.37	-7.58	78
+Kokolilié	5.58	-5.79	95/11153153
+Blanoufla	6.80	-6.04	96
+Logobia	6.19	-5.79	95
+Srazra	7.30	-6.24	96
+Biakou	6.34	-5.84	95/11153083
+Mahandiana-Soukourani	10.25	-6.68	77
+Angoda	6.68	-5.02	81/11153154
+Iriéfla	7.69	-5.85	96
+Niamienlessa	5.46	-2.84	94/11153079
+Ourégbabré	5.96	-6.55	76/11153076
+Sakiaré	5.38	-6.64	76/11153076
+Kimoukro	6.51	-5.30	81/11153154
+Kroukroubo	6.62	-5.29	81
+Adiapoté Té	5.31	-4.18	93
+Boniérédougou	8.38	-4.72	90
+Liagui	5.75	-6.86	76/11153076
+Bokakokoré	6.46	-3.39	94
+Zanzansso	7.37	-3.88	81
+Katièplénou	7.09	-4.28	81
+Kogbéra	8.01	-4.59	90
+Kogotyèri	9.62	-5.62	87
+Mayéoua	6.20	-6.45	76
+Allakro	5.29	-2.89	94
+Youhoulil	5.42	-4.49	82
+Niéméné	8.46	-4.69	90
+Sandégué	7.95	-3.58	92
+Ahoué	5.50	-3.95	93
+Bandakagni-Tomora	8.01	-3.30	92
+Alékro	7.97	-5.53	90
+Gbinzo	10.22	-5.48	87/11153177
+Elinso	6.99	-3.72	94
+Toutoubré	6.08	-6.08	95
+Dodianyoa	6.03	-5.97	95
+Bouroukponko	8.22	-2.63	92
+Gbominaso	8.93	-6.38	97
+Gouélégui Béoué	6.10	-7.49	78
+Aka Nguessankro	7.17	-5.78	96
+Assindi	7.47	-3.34	92/11153176
+Guéménédou	6.21	-6.02	95/11153083
+Ahiérémou	6.22	-4.93	82
+Ngata Dorikro	7.29	-5.15	81
+Zérédoukou	5.93	-5.05	95/11153153
+Bénoufla	7.61	-6.29	96
+Ananda	7.28	-4.27	81
+Kpéso	8.41	-5.89	97
+Makahébli	7.37	-7.24	78
+Awalézo	5.55	-5.21	95/11153153
+Kotimpo	6.18	-4.24	82
+Bazi	6.81	-5.74	96
+Pokouagui	5.74	-6.73	76/11153076
+Anougbakro	6.96	-3.74	94
+Zanoufla	6.80	-6.00	96
+Bilimono	8.92	-4.15	87
+Djiminikoffikro	5.29	-3.45	94
+Trochu	6.03	-4.74	82/11153160
+Blésséoua	6.24	-6.46	76
+Kobadukrom	7.29	-2.97	13
+Yogonon	7.67	-6.43	96
+Bahiry	7.31	-6.74	96/11153166
+N'Dénoukro	6.90	-5.85	96/11153167
+Lafokpokaha	9.60	-5.07	87
+Yaffo-Abongoua	6.59	-4.03	81/11153156
+Lafi	9.68	-6.15	87
+Toliesso	5.50	-2.90	94
+Pahoufla	7.53	-5.97	96
+Kata	7.61	-8.10	78
+Subiakro	6.70	-5.27	98
+Dimandougou	8.01	-3.77	92/11153176
+Beniakré	5.45	-3.43	94
+Brahima	8.15	-6.16	97/11153172
+Diai	6.52	-8.34	78
+Diempleu	7.68	-8.07	78
+Tapéguhé	6.53	-6.79	96
+Téjépé	8.46	-5.94	97
+Méantouo	6.89	-8.14	78
+Tién Oula	6.74	-7.04	78
+Grand-Jacques	5.20	-4.47	82
+Palmci	5.28	-4.99	82/11153161
+Adaou	6.28	-4.88	81
+Béliéguhé	6.52	-6.78	96
+Lofélé	10.03	-5.48	87/11153177
+Yokoréa II	6.70	-6.65	96
+Brokohio	5.87	-6.11	95
+Pourou	10.40	-6.30	87
+Ebounou	5.12	-5.35	82
+Kouléyo	7.17	-6.67	96
+Brazzaville	5.07	-6.56	76/11153077
+Kabakouma	7.72	-7.69	78
+Sélébissou	6.35	-4.66	94
+Parhadi	8.46	-3.54	92
+Ganaoni	9.28	-6.32	87
+Kiélé	7.51	-7.67	78
+Kagbolokaha	9.40	-5.40	87
+Zahourayo	5.47	-6.04	76
+Zougounéfla	7.71	-5.93	96
+N'Zuassé	7.45	-3.10	92/11153176
+Zébénou	6.82	-3.57	94
+Gadago	6.15	-6.44	76/11153076
+Bogouayo	6.08	-6.31	95
+Tougbo	9.76	-4.14	92/11153175
+Grand	7.01	-7.41	78/11153164
+Moussakro	6.26	-3.39	94/11153078
+Batéra	5.84	-4.73	82/11153160
+Singrobo	6.09	-4.92	82
+Ania-Assikasso	7.11	-4.07	81
+Bada	8.13	-5.52	97
+Garobo	6.77	-6.86	96
+Monongo	9.83	-6.60	87
+Kébi	9.31	-6.62	87
+Ahondo	6.31	-5.15	82/11153160
+Blolé	7.32	-7.51	78
+Cnra	5.77	-5.23	95/11153153
+Daridougou	8.17	-3.63	92
+Douaville	6.12	-5.30	95/11153153
+Soko	8.34	-6.98	97
+Digbapia I	6.84	-6.60	96
+ADK (Complexe	6.19	-7.10	76/11153076
+Gnanmangui	5.81	-6.72	76/11153076
+Ahounan	6.50	-4.35	94
+Boignikro	5.06	-6.46	76/11153077
+Zanzra	7.48	-6.21	96
+Tindara	10.01	-6.48	87
+Djagnadou	5.50	-6.03	76
+Ottopé	5.70	-4.32	82/11153160
+Diléya	6.74	-6.95	96
+Naplékaha	8.18	-5.34	90/11153171
+Pont-Néro	4.75	-6.93	76/11153077
+Brévet	5.74	-5.13	95/11153153
+Guériafla	7.42	-5.83	96
+Akréby	6.14	-3.39	94
+Béoué	6.55	-7.87	78
+Tiasso	9.71	-6.26	87
+Abolikro	7.68	-5.33	90
+Bafretou	8.79	-6.60	97
+Mbala	9.36	-6.07	87
+Diénédian	8.08	-6.12	97
+Asseolié	6.19	-3.64	82
+Mpody	5.58	-4.23	93
+Bapé	4.98	-7.51	76
+Loulo	10.37	-5.81	87
+Assakra	6.40	-4.89	81
+Bélé	10.28	-6.58	87
+Kofiplé	10.00	-5.58	87
+Siéblo Oula	5.67	-7.38	78
+Kapékaha	9.94	-5.55	87/11153177
+Petit-Pédro	4.77	-6.55	76
+Nyan	6.01	-3.73	82
+Molonou	7.16	-5.37	81/11153154
+Adiapoto-I	5.31	-4.19	93
+Fouanga	7.76	-6.09	97
+Mané	4.68	-7.39	76/11153077
+Zouzoua	6.56	-6.35	96
+Elokaté	5.29	-3.75	93
+Biakalé	7.46	-7.69	78
+Bogopenfla	7.29	-6.00	96
+Djimprédouo	8.57	-3.03	92/11153176
+Sanhala	10.04	-6.85	87
+Zogouiné	7.10	-7.98	78
+Santa	8.27	-8.06	97
+Yézimala	8.21	-2.95	92
+Petit	5.67	-5.34	95/11153153
+Soungasa	8.02	-6.16	97
+Copa	6.24	-4.12	82/11153160
+Kokoun	9.49	-7.04	77
+Ouassadougou	7.70	-4.23	81
+Téhini	9.61	-3.66	92
+N'Zérékou	5.65	-3.42	82/11362033
+Poko	7.50	-2.96	92/11153176
+Bonikro	6.39	-5.23	81
+Zégo	6.14	-5.19	95
+Bolia	6.77	-6.40	96
+Oghlwapo	5.40	-3.74	82/11362033
+Tioumoukro	6.90	-4.43	81
+Toubalo	7.72	-6.10	97
+Alohoré	5.27	-3.44	94/11153079
+Talahini-Tomora	8.09	-3.57	92
+Brahéri	5.47	-5.27	95
+Campt Kridi	6.32	-7.52	78
+Méo	6.52	-8.30	78
+Vonkoro	9.17	-2.74	92
+Nzéré	6.94	-5.17	98
+Dinaodi	8.13	-3.23	92
+Niamoué	5.88	-4.82	82
+Krohon	5.39	-6.46	76
+Massafonwavogo-Fapaha	9.49	-5.85	87/11153169
+Nianda	5.54	-4.89	82
+Zérégouiné	7.56	-7.97	78
+Dondi	6.31	-5.67	95
+Sépikaha	8.91	-5.04	90
+Kéréguhé	6.43	-6.67	96
+Abé	5.66	-3.99	82
+Miatzin	6.04	-3.91	82
+Kolon	9.04	-4.21	87
+Dompleu	7.35	-7.54	78
+Niamayo	6.65	-6.19	96
+Kossihouen	5.52	-4.28	93
+Mouassué	5.56	-2.79	94/11153079
+Bériéoa	6.31	-6.14	95
+Brofodoumé	5.51	-3.93	93
+Akroufra	6.34	-5.49	95
+Kologo	8.98	-6.89	97
+Mananbri	8.67	-6.61	97
+Talahini	8.39	-3.57	92
+N'Grakon	6.62	-3.64	94/11153078
+Ahoutoué	5.47	-3.80	82
+Léasso	7.73	-5.92	97
+Assué Un	5.13	-3.00	94
+Kiryao	7.39	-7.34	78
+Koni	9.59	-5.69	87
+Tamafrou	8.75	-6.19	97
+Brindoukro	6.86	-3.28	94
+Aounienfoutou	6.78	-4.38	94
+Zéhiri	6.02	-5.23	95
+Kiéré	9.10	-6.06	87
+Famienkro	7.86	-3.99	81/11153155
+Djékouamékro	5.92	-5.08	95/11153153
+Asseudji	6.33	-3.94	82/11362033
+Nontou	9.03	-6.87	97
+Seileu	7.10	-8.17	78
+Zriglo	5.63	-7.37	76
+Larabia	5.34	-3.46	94
+Kokaha	9.64	-5.74	87
+Konbolokoura	9.33	-5.89	87
+Lékikro	7.16	-4.11	81
+Ouédallah	8.18	-5.79	97/11153172
+Missidougou	8.56	-6.07	97
+Kokpa	5.67	-5.04	95
+Fronobo	6.71	-4.38	94
+Gohifla	7.31	-6.00	96
+Bohoubli	6.47	-8.37	78
+Grobako	5.58	-5.11	95
+Bambalouma	7.85	-6.00	97
+Keibla	6.85	-6.58	96
+Iratéké	4.71	-7.26	76
+Pressou	7.17	-3.14	92
+Kparognoua	5.67	-5.98	95/11153153
+Logouata	6.47	-5.96	95
+Dézra	7.54	-6.36	96
+N'Gouanda	6.52	-3.34	94/11153078
+Kato	8.49	-6.83	97
+Tiégbayo	6.47	-5.98	95
+Kaprémé	9.15	-5.73	87
+Atchegouakro	7.35	-4.74	81
+N'Ziagui	5.55	-6.92	76/11153076
+Payopa	6.19	-5.76	95
+Samazan	7.50	-3.57	81
+Kaniasso	9.81	-7.51	77
+Atokouadiokro	7.38	-3.10	92
+Bingassou	6.79	-4.49	81
+Pivonhon	9.45	-6.03	87/11153169
+Péhé	6.56	-8.30	78
+Grobiakoko	5.86	-5.52	95
+Frambo	5.13	-2.96	94
+Nero-Brousse	4.81	-6.93	76
+Lèsoumaso	8.72	-6.27	97
+Tiéouléoula	5.74	-7.40	78
+Didia	6.44	-5.85	95
+Gbaléville	6.14	-6.45	76/11153076
+Gbatina	5.89	-6.87	76/11153076
+Maranama	9.74	-6.39	87
+Sanankoro	8.48	-5.95	97
+Lohou	8.17	-6.91	97
+Bokassi	6.62	-4.20	94
+Angoakro	7.36	-4.32	81
+Abradinou	6.20	-3.46	94
+Sirihio	8.40	-6.05	97
+Drékuha	6.46	-6.74	96/11153166
+Godesso	5.60	-4.91	82/11153161
+Guinglo	6.89	-7.49	78
+Kribléguhé	6.79	-6.24	96
+Yépleu	7.72	-7.82	78
+Koffi Amoukro	7.47	-3.96	81
+Ndénou	6.17	-5.03	82
+Pinda	7.90	-2.83	92
+Farako	8.60	-3.15	92
+Attiékoi	5.54	-3.97	93
+Village Sodesucre	9.61	-5.28	87/11153177
+N'Grah	7.07	-3.41	94/11153078
+Gazéhio	6.56	-6.35	96
+Mbonouan	5.55	-4.23	93
+Oussougoula	8.03	-6.18	97
+Sokala-Sobara	8.44	-4.51	90
+Banhui	8.33	-3.07	92
+Lonzo	10.04	-5.40	87/11153177
+Gooua	6.70	-5.49	96
+Boboloua	6.43	-6.01	95/11153083
+Bogouiné	7.26	-7.60	78
+Fengolo	9.93	-6.91	77
+Assouakro	6.97	-4.01	94
+Assé-Assasso	6.75	-4.26	94
+Nyoroningé	9.98	-5.22	87
+Pleuro	8.97	-5.77	87
+Sissaggué	10.45	-6.22	87
+Séraoudi	8.08	-2.95	92
+Néouléfla	7.40	-6.61	96
+Tapéguia	6.39	-6.51	96
+Ouaté	7.63	-3.37	92
+Maguiayo	6.09	-6.13	95
+Sran-Bondossou	7.38	-5.60	90/11153170
+Toroguhé	6.95	-6.47	96
+Wahin	5.80	-4.29	82/11153160
+Béhiri	5.63	-5.44	95
+Danipleu	7.50	-8.41	78
+Somokoro	8.48	-6.00	97
+Tié-N'Diékro	7.43	-4.77	81/11153154
+Zadiayo	6.16	-6.25	95
+Toro-Sanguéi	8.30	-3.12	92
+Nigui Saff	5.25	-4.62	82
+Zéo	7.12	-7.47	78
+Koidioblekro	6.93	-4.32	81
+Guin Houyé	7.25	-8.24	78
+Péhiri	5.78	-6.62	76
+Tiéma	8.02	-6.11	97
+Biénoufla	7.37	-6.63	96
+Douandrou	6.53	-7.92	78
+Daleu	7.51	-8.11	78
+Kpangouen	7.43	-7.52	78
+Toumodi Sakassou	7.40	-5.56	90
+Kahankro	6.58	-5.08	81
+Gama	7.62	-7.70	78
+Paniko	8.52	-5.98	97
+Pelouo	10.04	-5.28	87
+Lonneu	7.04	-8.09	78
+Soba	8.57	-6.62	97
+Gagoré	6.05	-5.63	95/11153153
+Bokaréguhé	6.60	-6.86	96
+Donakakaha	9.63	-5.47	87
+Tafolo	8.27	-4.99	90
+Trokpadrou	7.32	-7.47	78/11153164
+Gnahouahué	5.68	-5.87	95/11153153
+Akroidokikro	7.32	-3.14	92/11153176
+Mona	6.53	-7.54	78
+Gouénoufla	7.24	-6.20	96
+Loubria	6.51	-6.72	96
+Oligbé	5.56	-5.25	95
+Trokolimpleu	7.37	-8.13	78
+Gama	9.06	-6.22	87
+Manorota	9.21	-4.54	87
+Andé	6.04	-3.95	82
+Diahouin	6.84	-7.41	78
+Zélésso	10.50	-6.50	87
+Bissaguhé	6.65	-6.56	96
+Popogo	4.78	-6.51	76
+Kobadala	8.25	-5.91	97
+Bassaraguhé	6.67	-6.85	96
+Tiédio	7.88	-3.28	92
+Niongonon	8.21	-6.67	97/11153174
+Briéoa	6.11	-6.23	95
+Guiamapleu	6.65	-8.33	78
+Adjélilié	6.07	-5.49	95
+Bouénneu	6.93	-8.23	78
+Paris Léona	6.35	-7.53	78
+Kirifi	6.81	-3.51	94/11153078
+Anyanfoutou	7.20	-3.25	94
+Zouata	7.47	-7.35	78
+Gouiné	7.72	-7.41	78
+Tiahouo	7.49	-6.51	96
+Bogoboua	6.03	-5.69	95/11153153
+Dalia	6.29	-6.52	96
+Basséhoa	6.13	-6.24	95
+Takouahio	6.37	-6.20	96
+Tokpapleu	7.63	-7.84	78
+Tougouloukaye	9.78	-3.83	92
+Oufouédiékro	6.94	-5.12	98
+Sobédoufla	7.74	-6.40	96
+Womon	10.13	-6.37	87
+Débrimou	5.37	-4.39	82
+Gobéry	5.68	-5.79	95/11153153
+Kouatchienkro	6.89	-3.61	94
+Bouedianfla	7.51	-5.84	96
+Zandanakaha	10.05	-5.26	87/11153177
+Bourounon	7.75	-6.09	97/11153172
+Bongofla	7.54	-5.79	96
+Béréman	8.40	-6.76	97
+Guiguidou	5.77	-5.05	95
+Dédégbeu	6.71	-6.77	96
+Ngoloblasso	9.68	-7.22	77
+Pamafrique	5.32	-3.80	93/11996449
+Tora	9.99	-5.18	87
+Gbanleu	7.61	-8.06	78
+Massasso-Bas-Yani	8.64	-6.61	97/11153174
+Yobouessou	6.93	-4.05	81/11153156
+Koréa	6.83	-6.65	96
+Anoumabo	7.09	-3.95	81
+Singo	10.20	-6.31	87
+Kolia	7.50	-3.22	92
+Laoguié	5.98	-4.17	82
+Gbéléban	9.58	-8.13	77
+Gbédjénou	5.57	-4.90	82/11153161
+Vodélobly	6.16	-7.49	78
+Lossan	5.03	-6.31	76/11153075
+Mangouin	7.64	-7.61	78
+Boé Sowada	6.35	-5.67	95
+Bieutouo	6.90	-8.21	78/11153165
+Bisidougou	8.66	-5.87	87
+Moamé	5.17	-3.55	94
+Golikro	7.67	-5.44	90
+Tchébloguhé	6.69	-6.49	96/11153166
+Ndorikro	6.65	-4.34	94
+Grand Motcho	5.96	-4.19	82
+Otéoa I	6.26	-6.36	95
+Kordrou	7.31	-7.34	78/11153164
+Banandjé	8.82	-6.75	97
+Gbondougou	8.63	-5.85	87
+Anékouadiokro	6.64	-3.71	94/11153078
+Naniékaha	9.78	-5.14	87/11153177
+Kaloufla	7.68	-5.83	96
+Zozo Oliziriboué	5.73	-5.68	95
+Marabadjassa	8.09	-5.44	90
+Boukébo	7.75	-5.32	90
+N'Djorekro	7.17	-3.60	94/11153078
+Sahabo	6.83	-5.39	98
+Gobia	6.60	-5.42	95
+Nafoun	9.33	-6.21	87
+Kafiné	8.95	-5.61	87
+Lendékro	7.77	-4.02	81/11153155
+Magbéhigouépa	6.31	-5.83	95
+Pépleu II	6.85	-8.20	78
+Kalakala	9.47	-4.93	87
+Ténéfero	7.76	-6.59	96
+Eloka To	5.30	-3.74	82
+Adiadon	5.13	-5.18	82
+Sokoro	10.20	-7.83	77
+Bédé-N'Goran-M'Po	6.16	-4.46	82/11153160
+Papara	10.62	-6.25	87
+Kotiéssou	6.18	-5.06	82
+Gramessabo	6.46	-4.39	94
+Zoandié	7.66	-7.32	78
+Katyonon	8.17	-5.10	90
+Douleu	7.18	-7.80	78
+Diaraoula	5.77	-7.39	78
+Kouasililié	5.72	-5.56	95
+Délobly	6.88	-7.42	78
+Adouakouakro	6.61	-4.43	94
+Biegon	6.80	-6.02	96
+Sokozoa	6.24	-6.62	76/11153076
+Vaniébotifla	7.35	-6.02	96
+Koboro	9.73	-3.80	92
+Kohodio	8.52	-2.61	92/11153176
+Popo	10.31	-6.32	87
+Phing	6.97	-7.83	78
+Timbé	8.17	-4.95	90
+Donvagne	8.20	-3.24	92
+Dawara	8.28	-6.07	97
+Izambré	6.27	-6.02	95
+Yoya	6.58	-8.04	78
+Namassi	7.95	-3.44	92
+Tafissou	6.43	-5.11	81
+Gouétifla	7.61	-6.29	96
+Gripazo	5.83	-6.59	76/11153076
+Lamékaha	9.37	-5.07	87
+Akoungou	5.67	-4.79	82
+Tchinkoula	6.12	-7.49	78
+Détroya	6.68	-6.83	96
+Gouabo	6.00	-4.32	82
+Warga	10.40	-5.58	87
+Grand-Déboua	5.95	-5.71	95/11153153
+Békipréa	6.83	-6.48	96
+Ahua	6.67	-4.67	81
+Farakoro	9.44	-7.12	77
+Dongbo	5.41	-4.83	82/11153161
+Nafana	9.19	-4.79	87
+Tiorotiérie	10.09	-6.21	87
+Daguikoi	6.28	-3.98	82/11362033
+Apiadji	5.95	-3.84	82
+Dérayo	6.45	-6.39	96
+Lébré	6.33	-6.31	96
+Okoudougou	8.33	-5.72	97
+Guizreu	7.66	-8.14	78
+Mama	6.32	-5.99	95
+Soukou-Obou	5.73	-4.62	82/11153160
+Borotou	8.73	-7.49	97
+Kaundrobo	7.48	-4.62	81
+Lobo-Hopé	5.90	-3.86	82
+Labènèkaha	9.03	-5.57	87
+Agbaillé	5.30	-4.52	82
+Angoubékoua	5.67	-3.91	82
+Kouakouamékrou	7.26	-3.05	92
+Podiagouiné	7.15	-7.75	78
+Alluminankro	6.39	-5.07	81
+Niahirio	5.90	-5.95	95/11153083
+Siriki-Bango	8.35	-3.72	92/11153175
+Konsou	7.65	-5.61	90
+Gbonou	7.15	-4.40	81/11153158
+Fonondara	9.47	-6.27	87
+Assié-Kokore	6.78	-4.32	94
+M’basso agni	6.30	-3.47	94	M'basso agni
+Amoukoukro	7.12	-3.63	81
+Dienfé	7.94	-6.97	97/11153174
+Kofi Adoukro	7.11	-4.33	81
+Nyampleu	7.14	-8.14	78
+Zantongouin	7.58	-7.79	78
+Pona-Ouinlo	6.74	-7.06	78/11153164
+Blita	7.53	-7.95	78/11153165
+Irho La	5.46	-3.85	93/11996449
+Ayébo	5.44	-3.26	94
+Gondia	7.92	-3.38	92
+Géaso	7.72	-6.06	97
+Poho	8.30	-8.09	97
+Gokra	6.69	-6.58	96/11153166
+Soloni	10.11	-5.57	87
+Aka-Chantier	5.68	-3.33	82/11362033
+Glopaoudi	6.54	-7.63	78
+Singouiné	7.16	-7.88	78
+Yomidji	5.54	-4.53	82/11153161
+Poulo	9.66	-5.07	87
+Mougnan	6.51	-5.12	81
+Féni	10.54	-6.58	87
+Bodiba	6.45	-5.71	95
+Abigui	6.69	-4.83	81
+Lokolo	8.92	-6.48	97
+Vétouo	6.96	-8.12	78
+Laouridou	5.62	-6.04	76
+Ziasso	10.00	-6.50	87
+Nigré	5.62	-7.36	76
+Digbohouo	6.48	-5.70	95
+Kaloa	10.00	-6.05	87
+Douongopleu	7.64	-8.03	78
+Krikoréa I	6.72	-6.63	96
+Assarékro	6.56	-4.42	94
+Niouboua	6.70	-6.44	96
+Nouamou	5.18	-2.90	94
+Siébly	7.30	-7.22	78/11153164
+Zergbeu	5.90	-6.59	76/11153076
+Diamalabo	6.92	-5.34	98
+Gbougbo	5.30	-4.38	82
+Maboguhé	6.36	-6.56	96
+Ngandana	10.24	-5.94	87
+Lahou-Kpanda	5.14	-5.02	82/11153161
+Krozalié	6.85	-8.15	78
+Sélékaha	9.11	-5.25	90
+Tyénigoué	7.85	-6.10	97
+Abévé	5.91	-4.74	82
+Longongara	8.51	-3.43	92
+Bémadi	6.49	-6.64	96/11153166
+Nionlé Gouépleu	7.16	-7.79	78
+Niédiékaha	8.93	-5.18	90
+Blonleu	7.13	-8.06	78
+Poukoubé	8.40	-2.69	92
+Bounta	7.25	-8.36	78
+Pézoan	6.46	-6.57	96
+Tipadipa	6.09	-5.86	95
+Godou	6.11	-5.62	95/11153153
+Akowébo	6.94	-5.87	96/11153167
+Dyéliso	8.79	-6.50	97
+Klapleu	7.57	-7.76	78
+Makey	5.21	-5.15	82
+Wébaso	8.25	-7.16	97
+Kongonoussou	7.67	-5.60	90
+Totrou	7.29	-7.39	78
+Ditroudra Béoué	6.36	-7.53	78
+Lobouayo	5.86	-6.59	76
+Seyélihouo	9.66	-6.07	87
+Adaromé	5.58	-4.19	93
+Déinneu	6.98	-8.28	78
+Yakassé	7.78	-3.51	92
+Diogo	9.43	-6.68	87
+Anoumabou	5.62	-5.11	95
+Blagbanié	5.35	-6.59	76/11153076
+Konayo	6.12	-6.20	95
+Ponondougou	9.52	-6.32	87
+Kouafla	7.61	-5.88	96
+Niambrun	7.62	-5.57	90/11153170
+Alakro	7.06	-3.70	81
+Affounvassou	6.19	-4.60	82/11153160
+Galékro	5.69	-3.43	82/11362033
+Gbisso	6.24	-6.54	76/11153076
+Béyo	5.63	-5.99	95
+Eboko	5.15	-3.09	94
+Kokonou	7.13	-3.62	94
+Djimon	5.82	-5.60	95/11153153
+Obodroupa	6.04	-5.80	95
+Zaïpobli	5.95	-7.47	78
+Madia	6.31	-6.53	96
+Bendé Kouassikro	7.67	-5.15	90
+Glépleu	6.68	-8.31	78
+Gbatosso	8.97	-6.28	97
+Mamougou	9.59	-5.88	87
+Brégbo	5.30	-3.82	93
+Sinyéale	7.37	-3.07	92
+Dabori	5.84	-5.44	95
+Moussouminien	7.73	-3.50	92
+Boké	4.40	-7.38	76
+Katara	10.18	-6.18	87
+Niokosso	8.69	-7.67	97
+Diomandougou	8.84	-6.86	97
+Ndébo	6.99	-5.28	98
+Baranzié	7.97	-4.51	90
+Mahounou-Akoué	6.96	-5.38	98/11153154
+Basawa	8.05	-4.10	90
+Linguékoro	9.43	-4.63	87
+Tyengala	8.34	-5.13	90
+Krofensou	7.94	-5.24	90
+Dingouin	7.66	-7.61	78
+Donhio	5.89	-5.92	95/11153083
+Finneu	7.00	-8.15	78
+Sinkaha	8.73	-5.42	90
+Koroumba	9.82	-7.11	77
+Atitiasso	7.55	-2.99	92
+Ebimlossou	6.61	-4.64	81
+Assengou	7.67	-5.53	90
+Zérifla	7.68	-5.99	96
+Pouniakélé	10.13	-6.52	87
+Pona	6.41	-7.55	78
+Zanaplidougou	10.10	-5.18	87
+Ziriwa	6.32	-6.18	95/11153083
+Broudoumé	6.36	-5.87	95/11153083
+Andou Mbatto	5.40	-3.66	94
+Sédibia	6.29	-6.75	96
+Kongo	7.32	-5.54	90/11153170
+Akouéboué	7.45	-4.14	81
+Fiampleu	7.18	-8.00	78
+Mouyassué	5.37	-3.09	94/11153079
+Gbangbégouiné	7.33	-7.67	78
+Nuanangonfla	7.12	-6.31	96
+Djahio	4.87	-6.76	76/11153077
+Ganoufla	6.76	-6.10	96
+Kpogrobouo	6.25	-6.13	95
+Mopodji	5.73	-3.61	82
+Bassélé	9.27	-4.80	87
+Béoué	6.96	-7.48	78
+Séably	7.23	-7.21	78/11153164
+Dèmba	7.20	-3.11	92
+Kouakouagui	5.93	-6.80	76/11153076
+Torkaha	9.39	-5.69	87
+Souleman	7.49	-3.12	92
+Aourossua	7.41	-3.06	92
+Appimandoum	7.90	-2.87	92/11153176
+Kopéragui	5.79	-6.66	76
+Modeste	5.22	-3.83	94
+Sokourani	9.30	-6.67	87
+Diembisédougou	7.93	-4.27	90
+Toufoundé	8.96	-5.81	87
+Afotobo	7.67	-5.46	90
+Folonfokaha	8.58	-5.21	90
+Awahikro	8.30	-3.95	92
+Sakouéllé	9.23	-6.02	87
+Gnandi-Boménéda	6.24	-5.59	95/11153083
+Addah	5.17	-4.65	82
+Mbasso-Atié	6.29	-3.48	82
+Goulaleu	6.70	-8.36	78
+Séhoun-Guiglo	6.90	-7.54	78/11153164
+Zonneu	7.17	-8.07	78
+M’Brago I	5.53	-4.22	93	M'Brago I
+Foungouésso	7.95	-7.68	97
+Gopoupleu	7.43	-8.29	78
+Trafla-Gottron	7.50	-6.38	96/11153166
+Doulayéko	4.81	-6.43	76
+Ligrohouin	5.86	-5.82	95/11153153
+Ouazomon	9.41	-6.50	87
+Bondié Kouamanakro	7.20	-3.97	81
+Dropleu	7.24	-8.00	78
+Kassiguié	5.68	-4.25	82
+N'Gbribo	6.27	-4.45	81/11153156
+Batéguédia	6.81	-6.69	96
+Débango	8.31	-2.60	92
+Bouko	9.48	-3.17	92
+Ngom	7.37	-5.06	81
+Mbohouin	5.57	-3.64	82
+Gounga	7.74	-6.00	96
+Kalamon	9.82	-3.17	92
+Batyébli	7.27	-7.27	78
+Dihinébo	7.35	-3.36	92
+Dohiriguékaha	9.46	-5.40	87/11153169
+Porabénéfla	6.56	-5.79	96
+Gansé	8.62	-3.91	92
+Blékoua	6.32	-5.64	95
+Mlonoublé	7.41	-4.98	81
+Ouayéré	10.12	-6.92	77
+Sabodougou	8.37	-8.12	97
+Prikro-Ouellé	7.30	-4.10	81/11153155
+Bissassé	7.51	-3.05	92
+Gbaléyo	5.76	-6.55	76/11153076
+Akanzakro	7.61	-5.11	90
+Bonzi	6.82	-5.33	98
+Katimasso	7.34	-3.57	81
+Kodi	7.28	-4.00	81/11153155
+Ondjahio	6.18	-6.23	95/11153083
+Kongonekro	7.62	-5.04	90
+Sokoro	9.53	-5.22	87
+Tahakro	6.99	-3.74	94/11153078
+Kokoumba	7.97	-4.42	90
+Ouarébota	6.93	-6.01	96/11153167
+Abiéhou	5.55	-4.53	82/11153160
+Agnia	6.50	-4.49	81/11153156
+Amangouakro	6.87	-3.77	81
+Bélam	6.29	-6.14	95/11153083
+Yaouda	6.49	-5.55	95
+Denan	6.54	-8.28	78
+Gogoguhé	6.66	-6.42	96/11153166
+Lagoukro	7.06	-3.79	81
+Zoupleu	7.66	-8.07	78
+Dadressio	5.50	-2.83	94
+Bouobly	7.13	-7.27	78/11153164
+Soukoussoukou	6.48	-3.34	94
+Lapo	5.93	-4.10	82
+Sandougou Soba	7.60	-7.48	78
+Dualla	8.12	-6.54	97
+Ahorosso	6.68	-4.20	94
+Mavou	6.00	-6.61	76
+Zrabisséifla	7.47	-5.91	96
+Nézobly	6.60	-8.47	78/11153163
+Sokrogbo	6.04	-4.96	82
+Nodioni	8.71	-6.25	97
+Gblépleu	7.13	-7.96	78
+Loboguéguia	6.84	-6.60	96
+Lugbakro	6.73	-5.20	98
+Baïfla	7.18	-6.30	96/11153166
+Trogleu	7.07	-8.28	78
+Tabakoroni	10.10	-6.42	87
+Yaokimkroum	7.60	-3.00	92
+Tiébly	7.49	-7.21	78/11153164
+Ahoussoukro	6.82	-4.53	81
+Sahhouman	5.40	-3.14	94
+Tyongofolokaha	9.63	-5.43	87
+Kpoussoussou	6.75	-5.24	98
+Aguibri	7.06	-5.19	81
+Magina	8.47	-6.19	97
+Tibéita	7.18	-5.82	96
+Mimia	6.65	-6.51	96
+Soba	7.81	-7.32	78
+Abiati	5.29	-3.17	94
+Niazaroko	5.79	-5.56	95
+Arikokro	7.15	-4.07	81
+Koua	7.51	-7.27	78/11153164
+Offoriguié	5.88	-4.26	82
+Dédjan	6.38	-8.21	78/11153163
+Goulaonfla	7.68	-6.54	96
+Kombara Mangorasso	8.00	-4.56	90
+Tagbayo	5.69	-6.08	76
+Ouahieré	8.97	-6.46	97
+Liboli	5.22	-5.18	82/11153161
+Mahounou-Nanafoué	6.81	-5.14	98/11153154
+Brabodougou Douzarékro	5.80	-5.30	95
+Katchré Essekro	7.02	-4.61	81
+Dahiépa-Kéhi	6.21	-5.85	95/11153083
+Gouabouo II	6.22	-6.52	76
+Nimpleu I	7.47	-8.09	78
+Korébouo	6.48	-6.31	96
+Séria	6.78	-6.39	96
+Paatogo	9.09	-6.59	87
+Tulé	7.93	-6.13	97
+Glanleu	6.85	-8.25	78
+Danguineu	7.29	-8.20	78
+Guimbo	6.89	-4.35	81/11153158
+Kotokosso	7.07	-3.13	94
+Madian	8.08	-6.17	97/11153172
+Bouan Houyé	7.55	-8.33	78
+Drangouiné	7.45	-7.80	78
+Kouata	7.89	-5.83	97
+Irogogoua	6.41	-6.58	96
+Néka	5.15	-7.38	76
+Guéhou	5.97	-5.32	95/11153153
+Tindikan-Dioulasso	8.34	-4.38	90
+Ahouati	6.11	-4.97	82
+Gongouiné I	7.26	-7.62	78
+Gbanhan Yaokro	7.52	-4.61	81
+Nigui Assoko	5.27	-4.59	82
+Toro-Kinkéné	8.86	-4.42	87
+Adjamé	6.28	-3.52	82
+Broma	6.49	-6.38	96
+Adomokro	6.07	-4.39	82/11153160
+Nondara	9.53	-6.53	87
+Trafessou	7.75	-5.88	97
+Boadikro	6.70	-4.34	94
+Zougoussou	6.92	-5.58	96
+Golipla	7.82	-5.84	97
+Bagao	8.17	-5.71	97
+Kotabliéoua	6.21	-6.52	76
+Oulenzoué	6.14	-4.27	82
+Zitta	6.75	-6.92	96/11153166
+Bronda	6.23	-5.67	95
+Aoussakomoékrou	7.15	-3.66	81
+Dougounoukouadiokro	6.83	-5.35	98/11153154
+Akakro-N'Gban	6.32	-4.93	81/11153154
+Lézoudoukou	5.49	-5.27	95/11153153
+Etuéboué	5.21	-3.21	94
+Gbéssé	5.84	-4.29	82
+Songassou	6.63	-4.62	81
+Touandrou	7.24	-7.32	78
+Douapleu	7.49	-8.06	78
+Kouakou	7.00	-5.51	96/11153167
+Pangbabo	7.78	-5.08	90
+Zobia	6.69	-6.64	96
+Poungbè	9.90	-5.78	87/11153169
+Ngolodougou	9.13	-5.16	90
+Douatouo	7.16	-8.26	78
+Kongolo	9.12	-4.49	87
+Bonzo	8.16	-7.26	97
+Kolokaha	8.97	-5.19	90
+Komiékro	7.43	-4.06	81
+Akouaba	6.54	-3.42	94
+Ouyatouo	6.89	-8.13	78
+Guézem	6.26	-6.19	95
+Yaogotouo	6.85	-8.28	78
+Kinkinkaha	9.49	-5.06	87
+Nankouroubélékaha	9.61	-5.46	87
+Nanan	6.76	-5.24	98
+Amanikro	6.18	-4.64	82/11153160
+Zeguetiela	9.81	-7.21	77
+Sapia	8.03	-2.98	92
+Nangokro	7.13	-4.72	81
+Négréadji	5.45	-6.51	76
+Pouzigui	7.16	-7.90	78
+Petit-Guiglo	6.35	-8.22	78/11153163
+Anglanou	6.30	-4.48	94
+Nafadougou	9.94	-7.56	77
+Siégouékou	6.34	-5.90	95/11153083
+Souampleu	7.01	-8.04	78/11153165
+Myan-Gokro	8.01	-5.42	90/11153170
+Allakro	6.33	-4.55	94
+Kourou	8.83	-4.33	87
+Bloho	4.88	-7.02	76/11153077
+Sucaf Cité	9.30	-5.32	90/11153171
+Bako	9.14	-7.61	77
+Sammanifla	6.83	-5.74	96
+Kouroundiala	9.10	-4.76	87
+Bouitafla	7.38	-6.46	96
+Didablé	6.43	-4.82	81
+Worofla	8.27	-6.91	97
+Pétimpé	5.72	-5.21	95/11153153
+Bountou	8.49	-7.18	97
+Kekirini	7.77	-2.96	92
+Koffi Ngonankro	7.00	-5.01	81/11153154
+Lalasso	7.30	-3.73	81
+Sédiogo	9.51	-5.48	87/11153169
+Youwasso	4.70	-6.97	76/11153077
+Benou	6.92	-5.83	96/11153167
+Diélé	10.19	-5.70	87
+Gohondo	8.32	-3.10	92
+Babasso	8.54	-6.69	97/11153174
+Tiény-Séably	7.38	-7.45	78/11153164
+Bangorédoukou	5.28	-5.13	95
+Koundoudougou	8.39	-4.66	90
+Motianbo	8.08	-2.73	92
+Dorifla	7.53	-5.89	96
+Pauléoula	5.82	-7.40	78
+Agnianou	7.69	-3.76	81
+Akimouyaokro	6.92	-5.11	98
+Siékro	5.68	-4.88	82/11153161
+Yonango	7.44	-3.06	92
+Dougoutiguidougou	7.98	-3.40	92
+Gogné	6.02	-5.76	95/11153153
+Toutouko	5.68	-5.93	95/11153153
+Toutouman	7.79	-6.61	96/11153166
+Yanantifla	6.59	-6.04	96
+Niatiahio	6.38	-6.28	96
+Nionlé Kpampleu	7.15	-7.78	78
+Tyégana	9.20	-5.71	87
+Guéidepleu	6.73	-8.24	78
+Vougoué	7.41	-7.48	78
+Guiguia	5.98	-5.93	95
+Blagouin	7.70	-7.70	78
+Gnakoragui	5.72	-6.63	76/11153076
+Nguéssambakro	6.51	-5.20	81
+Eholié	5.45	-3.12	94
+Azaguié Blida	5.53	-4.09	93
+Massala-Assolo	8.15	-6.66	97/11153174
+Kpanzaopleu	7.41	-7.85	78
+Madinatchè	5.13	-5.97	76/11153075
+Yoho	6.92	-5.58	96/11153167
+Djénzoukro	7.13	-4.57	81
+Oueproye	7.50	-5.85	96
+Douanzra	7.40	-6.22	96
+Wèoulo	4.67	-7.08	76
+Dyapléan	7.14	-7.39	78
+Kouassianiaguéné	7.39	-3.04	92
+Yélé	9.96	-6.22	87
+Tienguédougou	8.39	-4.75	90
+Bakandésso	7.89	-7.67	97
+Boussoukro	5.88	-4.70	82
+Bénanou	7.07	-4.00	81
+Drongouiné	7.20	-8.09	78
+Féapleu	7.14	-7.95	78
+Niniféroua	5.78	-6.44	76
+Tchintchébé	5.31	-3.56	94
+Aneykro	6.22	-3.31	94/11153078
+Dida	6.90	-4.47	81
+Sranmessou	7.65	-4.88	90
+Kodoum	8.41	-6.13	97
+Yapo-Gare	5.80	-4.14	82/11153160
+Doumbaro	5.76	-5.42	95
+Yaokro	7.30	-3.22	92/11153176
+Bibita	7.70	-7.09	78
+Aboutou	5.22	-3.34	94
+Nimbiasso	9.97	-6.43	87
+Pokaha	9.41	-5.46	87
+Kondorobo	7.83	-5.75	90
+Youampleu	6.80	-8.28	78
+Zougourouta	6.65	-5.82	96
+Gninglé	7.60	-7.28	78/11153165
+Koffissiokaha	8.14	-4.90	90
+Kravassou	6.26	-4.71	81
+Iribafla	6.73	-6.12	96
+Koumbala	9.52	-5.17	87
+Sammbokaha	9.28	-5.95	87
+Pacobo	6.17	-4.94	82
+Assémanou	6.79	-3.76	81
+Koadguézon	6.48	-8.20	78
+Silakoro	8.36	-6.58	97/11153174
+Diénédoufla	6.65	-5.81	96
+Douédy	7.36	-7.31	78/11153164
+Zala	7.33	-6.69	96
+Adèndia	7.76	-3.01	92
+Dio	7.78	-7.58	78
+Tangamourou	7.83	-3.22	92
+Kangbapleu	7.19	-7.98	78
+Pinvoro	9.85	-6.25	87
+Kadarvogo	10.29	-5.16	87
+Korobo	7.71	-3.10	92
+Kpafonon	9.69	-6.50	87/11153168
+Fényampleu	7.45	-7.40	78
+Goueupouta	7.49	-8.20	78/11153165
+Pahoubigrofla	7.54	-5.97	96
+Mpriti	7.57	-3.12	92
+Déba	8.35	-3.16	92
+Avagou	5.21	-4.33	82
+Fizanlouma	8.03	-6.09	97
+Zougounou	6.87	-5.47	98
+Odogui	5.63	-4.20	82
+Bokala	8.41	-4.61	90
+Kpanpleu-Sin-Houyé	7.33	-8.31	78/11153165
+Gbogbo	5.39	-6.47	76/11153076
+Konankofikro	6.97	-5.24	98
+Bouafla	7.45	-6.73	96
+Fassélémon	9.28	-4.53	87
+Frototou	8.60	-6.61	97
+Yadibikro	7.10	-5.36	81
+Bringakro	6.41	-5.09	81
+Sowo	9.60	-5.66	87
+Adakié	5.55	-4.17	93
+Kouakoussekro	7.29	-4.15	81
+Mangbara	8.11	-6.71	97
+Zamou	8.56	-3.77	92
+Diezué	7.98	-3.88	92/11153176
+Kokialo	8.01	-7.41	78/11153165
+Ouroutara	7.84	-3.52	92
+Tarato	9.54	-6.00	87
+M'Gbasso	5.45	-2.89	94/11153079
+Konandikro	7.75	-4.02	81
+Gnalégribouo	5.94	-5.94	95/11153083
+Hérébo	7.95	-3.06	92
+Kongola	7.77	-5.46	90
+Zahibohio	6.45	-5.95	00
+Adaou	6.80	-5.05	98
+Déragon	7.54	-6.51	96
+Daoungbeu	6.77	-6.85	96
+Akouré	5.38	-3.75	82
+Brafouéby	5.65	-4.56	82
+Koto-Ganda	7.59	-3.23	92
+Koupéla	7.06	-5.76	96
+Akakomoékrou	7.45	-3.52	81
+Kassiongokro	10.11	-5.73	87
+Kouassi-Nawa	8.12	-2.91	92
+Dougba	10.27	-6.41	87
+Nioupinbéniékro	6.13	-3.34	94/11153078
+Gouéma	7.73	-6.05	97
+Pala	8.14	-3.56	92
+Toféso	7.77	-6.06	97
+Ménou	6.46	-4.66	94
+Salé-Balékro	7.12	-4.43	81
+Koda-Centre	5.87	-6.51	76/11153076
+Adjékonankro	5.70	-4.87	82/11153161
+Akouai-Santai	5.37	-3.90	93/11996449
+Kéraoréguhé	6.52	-6.74	96
+Dyéifla	7.72	-6.00	96
+Kaviessou	6.94	-5.64	96
+Nigui Nanon	5.28	-4.61	82
+Ninguié	5.49	-3.14	94/11153079
+Aboulié	5.45	-2.92	94/11153079
+Dakougoume	7.10	-7.98	78
+Didakouadiokro	6.40	-4.82	81
+Zoupangbeu	6.80	-6.77	96
+Diékadiokro	6.50	-4.41	94
+Séba	7.07	-7.47	78
+Daso	7.98	-6.89	97
+Nigbaoa	6.07	-6.33	95
+Kassiné	8.12	-4.93	90
+Anna	5.32	-3.88	93
+Tienkouakrou	7.22	-3.06	92
+Babakro	7.77	-3.98	81
+Katya	9.37	-5.66	87
+Atokro	7.83	-4.35	81
+Kokou	5.12	-5.26	82
+Abata	5.32	-3.91	93
+Aparagra	6.14	-5.15	95
+Oussou	6.97	-5.80	96/11153167
+Bombokro	6.99	-4.51	81
+Kongoti	7.42	-4.07	81
+Mbékro	6.90	-5.15	98
+Yoleu	7.20	-8.18	78
+Gbodonon	9.58	-5.66	87
+Glo Djekro	7.20	-4.83	81
+Gnamagnoa	5.94	-5.85	95/11153083
+N'Drikro	7.11	-3.47	94/11153078
+Mahio	5.80	-6.61	76/11153076
+Siahé	4.88	-7.48	76
+Kouakoudougou	7.77	-4.24	81
+Béon-Gohouo	6.99	-7.57	78/11153164
+Bantifla	6.75	-6.11	96
+Gahabli	5.94	-7.48	78
+Adiékro	7.80	-5.20	90
+Doué	7.81	-7.65	78
+Niakio	6.53	-6.32	96
+Zérolé	7.74	-7.32	78
+Gbambalanyougokaha	9.61	-5.45	87
+Nioboguhé	6.58	-6.61	96
+Zoba	7.29	-7.75	78
+Nanlourougokaha	9.53	-5.61	87
+Touala	9.30	-4.76	87
+Ménéni	8.36	-6.18	97
+Sanguéhi	8.11	-3.65	92
+Kouaméagui	5.48	-6.47	76/11153076
+Bavayo	8.63	-3.73	92
+Botifla	7.71	-6.47	96
+Nafana	7.61	-3.73	81
+Panigokro	7.44	-4.01	81/11153155
+Kabéhoa	6.20	-6.23	95
+Eboissué	6.83	-3.51	94
+Brabori	5.91	-5.38	95
+Kouakoukrakro	7.47	-3.25	92/11153176
+Benkro	6.48	-5.56	95
+Natengboro	8.85	-5.62	87
+Ngatakro	6.88	-5.33	98
+Krémouyé	4.88	-6.72	76
+Bokoré	7.80	-3.15	92
+Nyatibo	8.21	-5.74	97
+Tchédjélet	6.13	-6.04	95/11153083
+Douélé	7.21	-7.58	78
+Gban Houyé	7.33	-8.36	78
+Kpata	7.72	-7.55	78
+Dahopa	6.16	-5.85	95
+Téguéla	7.85	-6.63	97
+Guézon-Gbéan	7.29	-7.31	78/11153164
+Kapolokoro	8.68	-4.60	90
+Kafégué	8.67	-6.16	97
+Souébli	7.38	-7.41	78
+Badayo I	5.86	-6.64	76
+Bohizra	7.49	-6.02	96/11153167
+Gatouo I	6.75	-8.30	78
+Niaprahio	6.22	-6.15	95
+Assikasso	7.09	-3.22	94
+Krobopa	6.33	-5.96	95
+Tokala	10.24	-6.64	77
+Djéka	5.24	-7.33	76/11153077
+Niapoyo	5.88	-6.30	76
+Koffiagui	5.44	-6.47	76/11153076
+Doboua	6.86	-6.53	96
+Abouakro	6.41	-5.15	81/11153154
+Kavagouma	7.85	-6.11	97
+Podio	4.88	-6.50	76
+Irindékoro	9.46	-4.63	87
+Kpeungarikaha	9.38	-5.50	87
+Krizabayo	6.41	-6.37	96
+Sorodi	10.07	-5.43	87
+Ganlé	7.67	-7.51	78
+Kpogouin	7.60	-7.94	78
+Kouakou-Kankrou	7.97	-3.63	92
+Gnoahé	7.27	-7.31	78/11153164
+Moofoué	6.12	-4.74	82
+Krabalilié	5.91	-5.87	95
+Saguipleu	7.21	-7.77	78
+Adokoi	6.01	-3.78	82
+Déki-Kouadiokro	7.17	-4.13	81
+Gbélibli	6.89	-7.03	96/11153166
+Zanasso	10.60	-6.39	87
+Kouassiblékro	7.67	-4.95	90
+Vieil-Aklodj	5.42	-4.35	82/11153161
+Botindin	5.64	-4.91	82/11153161
+Kandopleu	7.59	-7.62	78
+Sandrégué	10.05	-5.82	87
+Gbanvyélou	8.01	-6.16	97
+Ménolé	4.68	-6.83	76/11153077
+Dodokoi	6.21	-4.01	82/11362033
+Bonikro	6.24	-4.48	82/11153160
+Kanta	7.14	-8.16	78
+Bodi	8.58	-3.17	92
+Diaradougou	8.05	-4.51	90
+Groanfla	7.57	-5.96	96
+Niandian	6.60	-4.30	94
+Sanlo	8.23	-3.76	92
+Assuako	7.41	-3.00	92
+Dingbé	7.07	-3.96	81
+Gbédéguéla	8.46	-6.65	97/11153174
+Binguébougou	9.52	-5.81	87
+Tiogo	10.17	-6.30	87
+Trodrou	7.26	-7.28	78
+Yabrasso	7.44	-3.47	92
+Youkou	5.27	-7.31	76
+Allokoa	5.40	-4.15	93
+Konéfla	6.82	-5.78	96
+Tyésérila	9.94	-7.64	77
+Bitapia	6.49	-6.48	96
+Médibli	6.52	-8.05	78
+Seydougou	9.51	-7.98	77
+Guenndé	7.86	-3.09	92
+Klangbolabli	7.53	-7.24	78
+Zéménéfla	6.64	-5.83	96
+Allangouassou	7.51	-4.58	81
+Gbalekro	5.95	-4.28	82
+Ouéguié	5.82	-4.22	82
+Kotokou-Ayéra	7.30	-3.17	92
+Taki	4.70	-6.71	76
+Tuambli	6.43	-8.17	78
+Lampleu	7.51	-8.32	78
+Ndrikro	6.58	-5.85	96
+Dapo-Iboké	4.73	-7.39	76/11153077
+Gouédié	7.53	-7.75	78
+Sahoua	6.32	-5.17	82
+Soapleu	7.19	-7.55	78
+Toukouzou	5.15	-4.79	82
+Golikro	7.14	-6.19	96/11153166
+Séma	7.85	-8.07	78
+Tahibli	6.59	-8.27	78
+Dienguesso	8.52	-4.67	90
+Koro	9.89	-6.60	87
+Bago	5.49	-4.27	93
+Ténémasa	8.34	-7.91	97
+Tangoumassou	6.74	-4.67	81
+Tromabo	6.72	-4.71	81
+Niempurgué	9.22	-6.55	87
+Sorotona	8.09	-7.13	97
+Zomplou	6.62	-8.15	78
+Diétiguisso	8.38	-5.77	97/11153172
+Petit Yapo	5.79	-4.14	82
+Akossikro	7.17	-4.40	81
+Klémékro	7.76	-5.30	90/11153170
+Kominapla	7.81	-5.94	97
+Ménéké	4.52	-7.27	76
+Diakohou	7.64	-5.54	90
+Guinglo-Gbéan	7.27	-7.32	78/11153164
+Mafa Mafou	5.85	-4.07	82
+Déahouépleu	7.22	-8.22	78
+Koffi Akakro	7.42	-3.82	81
+Diloboua	6.53	-6.32	96/11153166
+Kripayo	6.11	-6.11	95
+Adohosou	8.02	-5.39	90
+Niégrouboué	5.41	-5.90	76
+Assoum	9.19	-3.09	92/11153175
+Didiassa	7.08	-4.36	81
+Amanvi	7.97	-3.14	92
+Nonkparakaha	9.58	-6.26	87/11153168
+Gnankan-Gnankanso	6.01	-4.97	82/11153160
+Dousséba	6.11	-5.68	95/11153153
+Zaroko	6.14	-5.30	95
+Baoulékofikro	7.38	-2.97	92
+Alongo	6.38	-4.47	94
+Gatifla	7.37	-6.51	96
+Nguessan-Brindoukrou	7.11	-3.08	92
+Grié II	6.44	-8.37	78
+Laoudi	8.29	-2.96	92
+Yafi-Kouamékro	7.05	-4.30	81
+Kouakro	6.65	-4.44	94
+Bangofla	7.69	-5.93	96
+Konan n’drikro	7.23	-4.47	81	Konan n'drikro
+Nyangourala	8.14	-5.73	97
+Goziogouiné I	7.15	-7.56	78
+Essegnon	5.99	-4.46	82
+Nalého	10.30	-5.72	87
+Pongala	10.36	-5.59	87/11153177
+Kibouo	6.83	-6.52	96/11153166
+Pambasso	7.61	-3.14	92
+Pohizra	7.64	-5.92	96
+Kékégoza	6.76	-6.55	96
+Daragboué	9.08	-6.31	97
+Koriakro	7.03	-5.22	98/11153154
+Kérébadougou	9.95	-7.62	77
+Koulaéré	7.38	-7.21	78
+Zangboplé	9.32	-5.86	87
+Souapleu	6.74	-8.36	78
+Dalangbo	9.07	-5.61	87
+Ligaleu	7.02	-8.26	78
+Pétonkaha	8.81	-5.39	90
+Baunza Manlékro	7.39	-4.63	81
+Détikaha	9.93	-5.17	87/11153177
+Goli-Kpangbassou	7.96	-5.51	90/11153170
+Mbattra	5.97	-4.13	82
+Panzarai	9.42	-3.10	92
+Kondorobango	8.10	-3.88	92
+Sépidouo	8.98	-3.13	92/11153175
+Yomian Kouadiokro	7.83	-5.17	90
+Takikroum	7.24	-2.96	92
+Daouakro	7.04	-4.41	81
+Kiendi-Ba	8.15	-2.92	92
+Poguié	6.06	-4.09	82
+Torro	8.55	-4.45	90
+Kouassidiotékro	7.13	-3.96	81
+Nébo	5.94	-5.41	95/11153153
+Biélé	7.58	-7.62	78/11153165
+Kotobo	7.73	-3.83	81
+Nagounanvogo	9.68	-5.52	87
+Pélégodi	8.30	-2.73	92
+Bloteu	7.26	-7.80	78
+Madam	7.97	-3.54	92
+Songori	8.11	-2.88	92
+Gbalo	9.84	-6.30	87
+Goézra	7.26	-6.25	96
+Kpoleu	7.52	-8.33	78
+Yanguileu	7.68	-8.11	78
+Bolè	9.67	-4.25	92
+Abadjin-Doumé	5.31	-4.15	93
+Kahanso	9.25	-7.61	77
+Kongodian	7.86	-5.55	90
+Koussorokaha	9.64	-5.12	87/11153177
+Ziwayo	5.70	-6.15	76/11153076
+Balia	6.75	-6.65	96
+Gblaleu	7.05	-8.18	78
+Kimbirila	9.71	-7.61	77
+Za	6.72	-6.43	96
+Guianlé	7.34	-7.60	78
+Samorossoba	9.87	-6.38	87
+Sémé	10.16	-6.95	77
+Auénou	7.16	-3.22	94
+Dionkro	7.79	-3.99	81
+Fitabro	7.79	-5.49	90/11153170
+Goli-Maya	8.10	-5.46	90/11153170
+Gbigbikou	6.39	-5.96	95/11153083
+Dadiassé	7.81	-2.95	92
+Akoye Ndénou	7.24	-5.07	81
+Assuikro	7.09	-5.39	81
+Dangoukro	7.54	-4.29	81
+Bomizambo	7.10	-5.23	81
+Dioulatiédougou	8.97	-7.23	77
+Guibouo	6.51	-6.69	96
+Amoragui	5.40	-6.65	76/11153076
+Sassako-Bégniny	5.22	-4.28	82
+Manyérékoro	8.07	-6.09	97
+Nguessankankro	7.96	-5.31	90
+Yékolo	8.18	-4.91	90
+Zoboua	6.70	-6.56	96
+Assounvouè	6.48	-4.98	81/11153154
+Masséguéré	9.94	-6.15	87
+Pinyon	9.45	-5.78	87
+Kafolo	9.58	-4.30	87
+Konossou	7.72	-4.51	81
+Tagoura	6.93	-6.46	96
+Saleu	7.23	-8.33	78
+Sokokro	7.07	-4.60	81
+Diangobo	6.52	-4.54	94
+Fingolo	8.89	-6.75	97
+Degbézéré	6.99	-5.66	96
+Naboville	5.10	-6.61	76/11153077
+Tikakro	7.84	-5.17	90
+Kapélé	9.43	-5.70	87
+Mondoukou	5.19	-3.68	94
+Yaokro	7.75	-3.99	81
+Kondé Yaokro	7.09	-5.23	81
+Yaplassou	7.48	-5.27	90
+Bianhitouo	7.05	-8.26	78
+Flandapleu	7.11	-8.04	78
+Kouroukono-Dioulasso	8.05	-4.45	90
+Patizia	6.97	-5.54	96
+Gonazofla	6.64	-6.12	96/11153167
+Pli Akakro	7.84	-5.56	90
+Saména	7.82	-6.52	97
+Déwaké	4.80	-7.46	76/11153077
+Tindala	9.55	-4.74	87
+Natta-Nord	6.94	-8.10	78/11153165
+Nikolo	8.20	-5.07	90
+Sioba	7.40	-8.15	78
+Gaba	8.00	-8.00	78/11153165
+Saoundi	7.78	-5.27	90
+Kpatasso	5.70	-5.06	95/11153153
+Ziziessou	7.10	-5.08	81
+Anialesso	6.52	-4.32	94
+Kongotty	6.41	-4.44	81/11153156
+Bélakro	7.67	-5.50	90
+Gbouagleu	7.01	-8.26	78
+Manadoun	9.80	-7.32	77
+Mandanou	7.54	-5.54	90
+Agbakro	7.73	-5.18	90
+Bléoulékro	5.18	-2.94	94/11153079
+Kahankro-Prepressou	7.74	-4.96	90/11153170
+Baunda	7.62	-4.74	90
+Bondoyo	8.44	-3.40	92
+Inagbéhio	5.79	-6.11	95
+Pinsolodougou	8.44	-4.58	90
+Gbémazo	8.51	-6.94	97
+Koutiourou	7.43	-7.35	78
+Kaya-Ziduho	7.41	-6.05	96/11153167
+Ngisidougou	8.72	-6.15	97
+Pétéyé	8.39	-3.09	92
+Bougousso	9.26	-7.82	77
+Loukouayo	6.46	-6.26	96
+Binoufla	6.67	-5.88	96/11153167
+Nénady-Kirou	7.21	-7.42	78/11153164
+Assuéti	7.18	-3.93	81
+Badyokaha	8.82	-5.20	90
+Kodimasso	5.89	-4.69	82/11153160
+Didayaokro	6.41	-4.82	81
+Nyakouoboué	5.91	-5.78	95
+Yuala	7.57	-6.52	96
+Yaffo-Attié	6.54	-3.93	82/11362033
+Koulotyokaha	9.61	-5.42	87
+Safodougou	8.17	-5.64	97
+Gankoro	8.21	-3.02	92
+Tindéné	8.47	-4.24	90
+Mahinadopa	6.16	-5.83	95
+Baradougou	8.10	-5.65	97
+Dassoungboho	9.39	-5.79	87
+Mahigbeu II	6.76	-6.91	96
+Dyotrou	7.28	-7.49	78
+Adoukro	7.44	-3.42	92
+Diapleu	7.21	-7.62	78
+Olibribouo	6.02	-5.87	95/11153083
+Adomkro	6.05	-4.67	82/11153160
+Boubélé	4.49	-7.24	76/11153077
+Mlongouiné	7.29	-7.63	78
+Moyako	8.90	-7.13	97
+Adi-Yaprikro	7.56	-4.31	81
+Ehuikro	6.53	-4.42	94
+Zézra	7.69	-6.51	96/11153166
+Kenneu	7.20	-8.10	78
+Bougouloboua	6.55	-6.33	96
+Kloplou	7.37	-7.27	78
+Kouadiotékro	6.56	-4.74	94
+Ranouinké	4.60	-7.55	76/11153077
+Kenbé	8.04	-7.01	97
+Boutouo II	6.95	-8.09	78
+Guinguerini	9.53	-6.60	87
+Ouassangalasso	10.17	-6.63	77
+Yobouéagui	5.30	-6.65	76/11153076
+Badiépa	6.27	-5.82	95
+Madji	8.73	-6.86	97
+Touro	7.99	-5.08	90
+Akakro	5.48	-4.52	82
+Assuétya	7.60	-3.00	92
+Blédiéméné	9.77	-6.58	87
+Bonyoa	6.07	-5.82	95
+Djamandioké	4.43	-7.47	76/11153077
+Gouané	7.82	-7.42	78
+Nangakaha	9.57	-5.52	87
+Sayéta	6.78	-6.07	96
+Gbadjié	6.05	-5.91	95/11153083
+Drissasso	8.00	-6.80	97/11153174
+Déoulé	7.50	-7.51	78
+Yaffo-Agni	6.55	-3.94	81/11153156
+Guédiboua	6.73	-6.53	96/11153166
+Kotoula	10.12	-7.39	77
+Zohouéleu	7.06	-8.17	78
+Koubi	7.13	-5.18	81
+Djétéoa	6.19	-6.27	95
+Soungbonon-Bambarasso	8.53	-4.55	90
+Toumboho	8.10	-4.92	90/11153171
+Nalogo	10.15	-5.69	87
+Siata	5.75	-5.04	95
+Kombara Bambarassou	8.00	-4.56	90
+Tyolohokaha	9.22	-5.50	87
+Sopleu	7.16	-8.24	78
+Abédéni	7.68	-4.06	81
+Massandji	6.03	-3.82	82
+Djélébélé	9.57	-4.98	87/11153177
+Grogouya	5.99	-5.74	95
+Sur Les	5.71	-5.28	95/11153153
+Tabléguikou Gopli	5.75	-5.30	95
+Tollakro	6.37	-5.17	81
+Assé Ngatakro	7.06	-5.09	81
+Babli Yaya	6.61	-8.15	78
+Mébo	7.61	-4.90	90
+Zouzousso II	7.82	-7.65	78
+Duquesnes-Crémone	6.18	-3.91	82
+Darala	8.44	-4.36	90
+Sarandara	9.44	-4.46	87
+Véguien	7.14	-8.01	78
+Katyaha	9.73	-6.00	87
+Séipleu	6.64	-8.38	78
+Abouakakro	6.47	-5.10	81
+Gnanzombly	5.93	-4.98	82/11153160
+Ziondrou Zibo	7.17	-7.40	78
+Mahadougou	9.04	-7.83	97
+Béna	7.98	-6.68	97
+Koffi-Kouassikro	7.18	-5.21	81/11153154
+Tiévopleu I	7.08	-8.14	78
+Ganné	7.63	-7.32	78
+Keifa	6.38	-5.44	95
+Takoa	6.27	-6.15	95
+Yango	7.71	-2.99	92
+Ahougnanfoutou	5.57	-4.88	82/11153161
+Guimbo Ndolikro	7.22	-4.56	81
+Kofesso	7.92	-4.00	81
+Zanakaha	9.64	-5.64	87/11153169
+Bourgodon	8.40	-3.11	92
+Gozi	7.46	-6.34	96
+Mahibouo	6.05	-5.92	95
+Zéménéfla	6.54	-5.79	96
+Podoué	4.82	-7.55	76
+Lomo	7.88	-3.01	92
+Armébé	5.35	-4.34	82
+Kabangbe	10.14	-7.55	77
+Tomidanou	6.52	-4.70	94
+Village-Sodefel	9.62	-5.32	87/11153177
+Akrou	5.21	-4.36	82
+Glangoualé	7.92	-7.99	78
+Kouroulingué	10.17	-7.29	77/11153080
+Konankro-Mizron	7.83	-5.08	90/11153170
+Namahounondougou	8.13	-4.13	90
+Diotouo	7.19	-8.13	78
+Magoudouboua	6.51	-6.29	96
+Assika-Kpolessou	6.89	-4.37	81/11153158
+Dalawaré	8.16	-3.83	92
+Aya Prikro	7.28	-5.23	81
+Amonkro	7.08	-5.03	81
+Gwékoro	8.25	-8.02	97
+Niamoué	9.61	-3.44	92
+Tchigouéla	9.14	-7.69	77
+Assakra	7.69	-5.46	90/11153170
+Ayéwahi	5.36	-4.19	93/11996449
+Bilaodi	8.15	-3.14	92
+Gbambélédougou	8.08	-4.46	90
+Nabagala	10.17	-7.66	77
+Bassi	6.27	-6.21	95
+Brékoua	6.17	-5.81	95
+N'Guessankro	8.01	-5.44	90/11153170
+Bendéfla	6.72	-5.50	96
+Kouayaguiépleu	6.95	-8.30	78
+Bogrényoa	6.09	-6.01	95
+Borokodala	8.41	-5.87	97
+Dagbaboua	6.74	-6.47	96
+Guedjigbeu I	6.79	-6.77	96
+Lenguézan	7.70	-3.93	81
+Sinikosson	6.89	-3.21	94/11153078
+Allangba-Konankro	6.95	-5.76	96/11153167
+Fodonition	9.50	-5.64	87/11153169
+Kridakozahio	6.35	-6.22	96/11153166
+Toundiani	7.78	-3.20	92
+Bamanasso	8.38	-6.13	97/11153172
+Fodio	9.52	-6.22	87
+Kamelenso	7.90	-4.04	81
+Kangréta	6.80	-6.04	96
+Sapia	6.90	-6.40	96
+Assinzé	6.53	-5.14	81
+N’gapyé	9.59	-6.83	77	N'gapye
+Djegbé	9.21	-6.39	87
+Kadiasso	9.71	-6.96	77
+Katouo	6.76	-8.33	78
+Pandah	5.28	-4.53	82
+Lingoho	9.46	-7.25	77/11153082
+Sokourala	7.85	-7.76	78
+Aké-Béfiat	5.67	-4.18	82
+Dékokaha	9.65	-5.18	87/11153177
+Kongobanadougou	8.42	-4.48	90
+Wayèri	9.41	-5.96	87
+Gwana	8.22	-7.25	97
+Soula	8.36	-8.00	97
+Kakrédou	6.16	-6.02	95/11153083
+Ya	7.17	-4.37	81/11153158
+Digila	7.83	-6.50	97
+Fahandougou	9.61	-6.41	87
+Bouniakro	7.86	-4.01	81
+Télébopri	7.77	-5.16	90
+Karankono-Sobara	8.22	-4.09	90
+Kouaïsséizra	7.56	-5.91	96
+Takpalakaha	9.16	-5.13	90/11153171
+Kpantouopleu	6.89	-8.31	78
+Bloma	7.81	-8.06	78
+Datouzon	7.28	-7.36	78/11153164
+Dô	8.19	-7.27	97
+Férémandougou	8.96	-7.57	77
+Vieux Badien	5.37	-4.62	82
+Borotapia	6.50	-6.55	96
+Maghan	8.61	-6.23	97
+Ndjuakro	7.31	-4.99	81
+Priti-Ahingro	7.55	-3.07	92/11153176
+Komoé-Noua	7.19	-3.61	81
+Ouarhama	7.83	-6.70	97
+Sirana	9.42	-7.84	77
+Béziaka	7.46	-6.14	96
+Bangalidougou	5.63	-6.04	76/11153076
+Broukro	5.99	-4.91	82/11153160
+Kouarabo	7.80	-5.70	90
+Amorofikroum	7.60	-3.15	92
+Losingé	9.44	-7.03	77
+Séambli	7.37	-7.34	78
+Zagoué	7.48	-7.50	78
+Abrobakro	5.28	-3.51	94
+Adihao	5.29	-3.62	94
+Békié II	6.52	-6.72	96
+Kandyédougou	8.45	-6.10	97
+Koulopankaha	8.82	-5.74	87
+Niangourala-Tiéné	8.27	-5.82	97/11153172
+Tiédrou	7.41	-7.40	78/11153164
+Assahara	6.67	-4.50	94
+Badiéfla	7.59	-5.96	96
+Katanra	9.65	-6.49	87
+Bofia	7.22	-5.24	81
+Kouassissérénou	7.65	-2.91	92
+Ninakiri	8.18	-5.80	97
+Ouroné	7.58	-7.43	78
+Agninikro	7.26	-3.42	94/11153078
+Gan-Houyé	6.75	-8.34	78/11153165
+Komorossou	7.22	-5.37	81
+Karakoro	9.42	-5.49	87
+Kassam	7.53	-3.10	92
+N'Gatta	7.88	-5.15	90/11153170
+Akékoua	5.50	-3.88	82
+Kavaka	7.60	-6.09	96
+Aounzé	7.75	-5.40	90
+Saaguikro	7.42	-4.64	81
+Wamésyokaha	8.83	-5.76	87
+Arikokaha	8.79	-5.19	90
+Boua Kako	6.15	-5.30	95
+Bémavogo	9.02	-5.47	87/11153169
+Kouitongouiné II	7.36	-7.64	78
+Ity	6.88	-8.12	78/11153165
+Niamkey	6.54	-5.23	81/11153154
+Déhouépleu	7.10	-8.11	78
+Ogari	9.54	-5.92	87/11153169
+Kahen-Zagna	6.97	-7.55	78/11153164
+Agbao	7.75	-5.78	97
+Niangourougbono	8.67	-4.66	90
+Faranikan	9.62	-5.59	87/11153169
+Guiré	5.52	-6.59	76
+Karpélé	8.32	-4.76	90
+Nabodongo	7.89	-3.59	92
+Ziguédia	6.76	-6.52	96
+Gouétimba	7.50	-7.46	78
+Kouadiokro	6.62	-3.82	81/11153156
+Mokouedou	5.97	-5.49	95
+Koulokaha	8.90	-5.03	90
+Tiépa	6.24	-5.92	95
+Korosodougou	8.35	-5.90	97
+Tranou	6.23	-4.42	82
+Zangokro	7.85	-5.57	90
+Brodoufla	7.52	-5.82	96
+Féréfougoula	9.29	-7.73	77
+Sérékorola	9.28	-4.79	87
+Gofabo	6.82	-5.09	98
+Ménékié	6.18	-6.07	95
+Ndoukakro	6.67	-5.15	81
+Bangokro	6.75	-4.55	81
+Cécéluibo	7.20	-3.55	94/11153078
+Koboko	7.97	-2.94	92
+Tagnakro	6.95	-4.51	81/11153158
+Konzo	7.46	-5.06	90
+Navokaha	9.27	-5.54	87
+Koromabla	8.17	-5.80	97
+Angolokaha	8.52	-5.18	90
+Behiboue	6.37	-6.52	96
+Kouamé-Lékro	7.32	-4.07	81
+Prakro	6.51	-3.41	94/11153078
+Sanguita	8.49	-3.08	92
+Bobéadougou	5.62	-5.24	95
+Ourouta	7.22	-6.18	96
+Séizra	7.52	-6.18	96/11153167
+Attobro	7.04	-3.38	94
+Karasso	9.69	-7.28	77
+Kplessou	6.55	-5.20	81
+Krikouma	7.41	-7.50	78
+Lenguédougou	8.99	-6.24	97
+Makobéri	6.10	-5.69	95
+Mapri	4.87	-6.53	76
+Kouassidougou	8.03	-3.46	92
+Ganwé	8.19	-7.85	97
+Kongossou	7.65	-5.56	90
+Mamouroula	9.82	-7.64	77
+N'Gatta-Yébouékro	7.17	-4.58	81/11153158
+Nénady-Tébao	7.31	-7.38	78/11153164
+Sananwélé	10.23	-6.34	87
+Bétié	7.70	-3.97	81
+Dyaondi	7.18	-7.36	78
+Kohimon	8.34	-6.89	97
+Potossou	7.29	-4.42	81
+Digbeugnoa	6.14	-6.06	95/11153083
+Doboko	5.70	-6.23	76/11153076
+Kafa	9.60	-5.78	87
+Kougbèré	8.41	-5.81	97/11153172
+Ponon	8.46	-4.76	90
+Sokouraba	10.11	-7.06	77
+Zigopa	6.19	-5.77	95
+Bériaboukro	6.38	-5.30	81
+Zédékan	7.63	-5.57	90
+Erémankono	9.08	-6.74	97
+Gnéhiri	5.96	-5.41	95/11153153
+Ndayakro	6.73	-4.55	81
+Téhui	7.77	-3.24	92
+Kéliéguhé	6.56	-6.85	96
+Barikokro	7.25	-4.03	81
+Bohibli	6.59	-8.24	78
+Krigambo	7.13	-5.81	96
+Mesoukro	8.03	-5.40	90
+Tienvolokaha	8.76	-6.39	97/11153172
+Dagbaplé	9.57	-5.82	87/11153169
+Ehian	5.39	-3.18	94/11153079
+Gbaléguhé	6.24	-6.51	76
+Kouban	10.24	-7.42	77
+Yapokpa	5.81	-4.14	82
+Assakro	7.89	-5.56	90
+Kossoyo	5.67	-6.06	76/11153076
+Torgokaha	9.39	-5.63	87
+Ziombli	6.55	-8.38	78
+Guémou	9.43	-6.56	87
+Koumokro	7.01	-4.47	81
+Tabakoro-Dierré	8.22	-5.63	97/11153172
+Taki-Salékro	7.22	-5.27	81/11153154
+Zépo	8.12	-3.21	92
+Zongopleu	7.12	-8.28	78
+Elovi	5.65	-4.19	82
+Souwaha	9.98	-5.88	87
+Adikouassikro	6.12	-4.77	82/11153160
+Diendana-Sokoura	8.15	-4.38	90
+Gaolé-Graba	7.58	-7.36	78/11153165
+Zoukoubré	6.32	-6.21	95/11153083
+Moromoro	9.74	-4.24	92
+Akouai-Agban	5.31	-3.86	93/11996449
+Baou	7.27	-7.37	78
+Bongobo	7.02	-5.04	81
+Goply	5.74	-5.31	95/11153153
+Mélagouin	7.36	-7.80	78
+Angoikoi	5.53	-3.88	82/11362033
+Sokorodougou	9.03	-7.58	77
+Bouleu	7.18	-8.14	78
+Kroufian	5.52	-4.53	82/11153161
+Sokorogo	8.31	-4.60	90
+Toulaké	4.53	-7.22	76
+Mbrati	5.16	-3.15	94
+Bagabasso	8.46	-6.75	97/11153174
+Bikassi	8.49	-6.06	97
+Bobia	6.07	-5.84	95
+Niamana	9.59	-7.89	77
+Petit	7.03	-7.43	78/11153164
+Golé	7.25	-7.63	78
+Kabrankro	6.71	-3.76	94/11153078
+Késabli	7.31	-7.30	78
+Nda Bloukro	7.05	-4.43	81
+Sanaba	9.61	-6.97	77/11153082
+Bognankro	7.01	-4.90	81
+Dolla	7.95	-7.57	97/2597334
+Foula	9.34	-7.79	77
+N'Dakro	6.43	-5.24	81/11153154
+Ouélékéi	8.08	-2.75	92/11153176
+Zagoué-Guiané	7.87	-7.43	78/11153165
+Fari Oko	7.76	-4.96	90
+Kaniéné	8.69	-4.71	90
+Kouamékro	6.19	-4.44	82/11153160
+Béniasso	10.48	-6.59	87
+Goboué	5.77	-5.77	95
+Gontepleu	6.76	-8.26	78
+Aounyassou	7.17	-5.06	81
+Azuretti	5.20	-3.78	94
+Akadiafoué	7.61	-5.53	90
+Bouébly	7.21	-7.21	78/11153164
+Ouéleu	7.06	-8.08	78
+Amani-N'Guessankro	6.17	-4.42	82/11153160
+Kièndi	8.17	-2.78	92
+Koffina	8.85	-7.88	97/2597334
+Mopoyem	5.32	-4.46	82
+Essan Kouakoukro	7.37	-4.70	81
+Gazaville	5.76	-5.32	95/11153153
+Nassian	9.40	-4.48	87
+Gouakatouo	6.98	-8.08	78
+Kongonoua	6.83	-4.42	81
+Bogolo	7.79	-6.45	97
+Tyésan	7.36	-7.38	78
+Ando-Zumé	7.27	-5.35	90/11153170
+Assika-Kayabo	6.87	-4.40	81
+Ngassokro	6.84	-4.48	81
+Guibobli	6.61	-8.21	78
+Kouafo-Akidom	8.20	-2.85	92/11153176
+Koundé	10.02	-6.16	87
+Séflédio	9.03	-6.76	97
+Laliiékro	6.49	-5.12	81
+Séfigé	8.89	-6.26	97
+Guékpé	7.20	-7.39	78/11153164
+Aboukro	6.76	-5.33	98/11153154
+Kassiapleu	7.36	-7.62	78/11153165
+Kpana-Ouélasso	8.20	-4.34	90/11153171
+Nomonkataha	9.18	-5.83	87
+Tioro	9.89	-6.30	87
+Yérétiélé	9.12	-6.36	97
+Akossiom	7.57	-2.98	92
+Bobréguhé	6.54	-6.57	96
+Safa-Manois	5.13	-6.03	76/11153075
+Siénandi	7.87	-3.57	92
+Nyangbo	8.81	-5.16	90
+Koumouékro	7.85	-3.69	92
+Wendéné	8.57	-4.09	90
+Ahouaya	5.48	-4.51	82
+Bakoubli	6.46	-8.40	78
+Biongouiné	7.16	-7.80	78
+Dyakobou	8.22	-5.81	97
+Kémédi	8.06	-3.28	92
+Polo	5.40	-6.51	76/11153076
+Péténou	7.84	-5.41	90
+Ahouanou	6.51	-4.63	94
+Bakoro-Sobara	8.39	-4.73	90
+Waniasso	10.45	-6.46	87
+Takikro	6.27	-4.44	81/11153156
+Wasségbono	8.50	-4.50	90
+Dohouba	6.80	-8.32	78
+Fapleu	6.73	-8.29	78
+Koréyo	5.92	-6.59	76
+Bofésso Douma	7.56	-7.53	78
+Totodougou	7.77	-4.25	81
+Assabonou	7.26	-5.11	81
+Dyégon	9.06	-5.70	87
+Ganhiba	7.31	-8.20	78
+Dindéresso	10.03	-6.60	87
+Koma	10.09	-7.25	77
+Mandougou	8.16	-7.80	97
+Ntopadrikro	6.83	-4.43	81
+Liga	6.60	-6.54	96
+Kokwo	9.12	-5.58	87
+Botongouiné	7.31	-7.57	78
+Gouégolé	7.24	-7.69	78
+Assenzé	7.69	-5.55	90
+Goda	6.45	-6.60	96
+Kati	6.51	-7.53	78
+Zougban	7.70	-4.75	90
+Abokouma	7.71	-3.13	92
+Akobakabo	6.70	-4.40	81/11153156
+Andobo	7.40	-5.30	90
+Kokoflé	7.80	-5.72	90
+Kouandi-Ndakro	7.58	-4.00	81
+Koudébo Dan	7.74	-5.53	90
+Tiébi	10.34	-6.40	87
+Yakpabo-Sakassou	6.93	-4.89	81/11153154
+Bounadougou	8.39	-4.70	90
+Alanikro	7.34	-4.87	81
+Tchimou-Assékro	7.84	-5.06	90/11153170
+Ngata Kokokro	7.14	-4.50	81
+Badoua	5.17	-3.07	94
+Bieupleu	7.43	-8.17	78
+Laléraba	10.13	-5.08	87
+Varbo	9.44	-2.83	92
+Andoufoué	7.38	-5.24	90
+Djinbala	9.50	-4.97	87
+Saminikro	7.70	-4.77	90
+Zébizékou	6.35	-5.94	95
+Bengoro	7.83	-7.03	97
+Lingouébo	7.50	-5.66	90
+Dyénéné	8.59	-6.22	97
+Motobé	5.33	-3.65	82
+Katiénou	7.41	-5.12	90
+Korotou	8.07	-6.15	97
+Proukro	6.97	-4.31	81
+Fafala	10.24	-6.88	77
+Minabo	7.97	-5.45	90
+Yéalé	7.53	-8.42	78
+Adosso	5.35	-3.52	94
+Kafingué	9.69	-6.92	77
+Alounamouénou	7.52	-3.80	81
+Nda Akissikro	7.12	-4.81	81
+Nzabénou	5.12	-2.98	94
+N'Guessangui	5.47	-6.49	76/11153076
+Nassoulo	8.72	-4.74	90
+Fourouna	8.13	-6.62	97
+Siréba	9.20	-6.95	77
+Karaba	8.50	-6.94	97
+Mérékrou	7.74	-3.05	92
+Emanzoukro	6.88	-3.27	94/11153078
+Trafla	7.63	-6.52	96
+Gbatongouen	7.52	-7.62	78
+Nawalakaha	9.33	-5.64	87
+Gbaleu	7.19	-8.27	78
+Attoutou	5.22	-4.57	82
+Dakoulitrohoin	5.97	-5.60	95
+N'Sankoi	5.65	-3.93	82/11362033
+Satroko	5.94	-5.53	95/11153153
+Karako	7.94	-3.01	92
+Kouroukouna	9.29	-5.20	90
+Doubo	6.03	-5.34	95
+Zan Hounien	7.12	-8.12	78
+Assuamé	7.17	-3.21	94
+Bouafoukro	6.67	-4.47	94
+Zolé	7.20	-8.17	78
+Ahouékro	6.50	-5.22	81
+N'Guessan	7.76	-5.21	90/11153170
+Pyanhirou	7.28	-7.46	78
+Bendressou	6.55	-4.95	81
+Doumorossi	7.59	-3.50	92/11153176
+Dingbi	8.10	-3.04	92
+Guéyéguhé	6.61	-6.85	96
+Latoumakaha	9.21	-5.76	87
+Mongana	9.96	-6.26	87
+Kouohara	8.46	-4.67	90
+Yomya	7.82	-2.93	92
+Zegbao	9.43	-7.27	77
+Dantogo	7.81	-6.22	97
+Proziblanfla	6.69	-5.88	96
+Guézanénoufla	6.82	-5.78	96
+Ouréitafla	7.51	-5.83	96
+Bigouin	7.38	-7.51	78
+Déamangbeupleu	7.28	-8.15	78
+Foro Foro	7.98	-5.06	90
+Roa	5.30	-3.33	94
+Agbanou	7.81	-5.41	90
+Dianfla	7.13	-5.86	96
+Koutoukounou	7.15	-4.02	81
+Languibonou	7.70	-5.26	90
+Agnikro	5.72	-4.88	82/11153161
+Déhouninké	4.75	-7.39	76
+Mbabrasso	7.68	-4.01	81
+Gbokora	6.91	-6.45	96
+Koubéba	6.26	-4.55	94
+Bétéma	8.10	-7.18	97
+Koba	9.87	-7.29	77
+Anonkro	5.58	-3.55	94
+Badon	9.45	-6.07	87
+Sanhirou	7.37	-7.44	78
+Tépo	4.64	-7.45	76/11153077
+Bouyabo	7.44	-4.21	81
+Kouadjannikro	7.63	-4.75	90
+Mouhoua Aby	5.15	-3.13	94
+Farakro	7.80	-4.02	81
+Déblablé	4.85	-7.48	76
+Kouassikro	7.60	-4.35	81
+Lafigué	8.29	-4.62	90
+Liguéguhé	6.69	-6.60	96
+Kouassi Kouamékro	7.92	-5.71	90
+Lipoyo	5.00	-6.02	76
+Sonzoriso	9.02	-5.89	87
+Bepleu	7.00	-8.05	78
+Ouaouakro	6.52	-5.07	81
+Zarala	8.28	-2.53	92
+Aboindoukpinkro	7.20	-4.07	81
+Gbèlo	7.92	-6.98	97/11153174
+Kouépleu	7.20	-7.94	78
+Sessékro	7.54	-5.06	90/11153170
+Yodolo	8.90	-4.24	87
+Djanhankro	7.41	-4.75	81
+Kotouba	8.69	-3.19	92
+Odogué	5.65	-4.26	82
+Wodoro	9.63	-5.76	87
+Assomlan	5.20	-3.30	94
+Noufou	6.83	-4.71	81
+Kondrokro	6.98	-4.84	81
+Sokourala	8.33	-7.51	97
+Digba	6.76	-6.41	96
+Kpolessou	7.31	-4.95	81
+Toyébli	6.62	-8.48	78
+Mélapleu	7.55	-7.65	78
+Dokanou	7.58	-3.31	92
+Férédougou	9.84	-7.74	77
+Koulousson	10.69	-6.37	87
+Abrotchi	5.54	-3.63	82
+Dimoulé	4.76	-6.72	76
+Nougoussi	5.30	-3.70	82/11362033
+Ténikro	6.95	-5.38	98
+Allai-Yaokro	6.98	-5.50	98/11153154
+Koméayo	6.02	-6.40	76
+Ouandégué	9.14	-6.77	77
+Sanhara	10.02	-5.91	87/11153169
+Yapokoi	5.81	-3.68	82
+Nagafou	7.89	-3.08	92
+Goénié	7.11	-7.47	78/11153164
+Guingleu	7.04	-8.26	78
+Gouéleu	7.47	-8.30	78
+Grabazouo	5.70	-6.23	76
+Ngolato	7.55	-3.23	92
+Yébouéblessou	7.46	-4.78	81
+Bana	8.37	-2.92	92
+Dihintédouo	8.76	-3.04	92/11153175
+Kartoudouo	8.79	-3.00	92/11153175
+Tiolasso	9.79	-6.83	77
+Bouroukrou	7.67	-3.21	92
+Niamabo	5.28	-4.59	82
+Tanhasso	9.60	-7.30	77
+Zoumènè	9.45	-5.87	87
+Dibri-Assirikro	7.59	-5.17	90/11153170
+Magné	4.83	-6.72	76/11153077
+Tyélivogo	9.52	-5.73	87
+Gbihana	7.82	-6.47	97/11153174
+Sandékou	8.08	-4.42	90
+Bossignamienkro	7.29	-3.04	92/11153176
+Dramanekro	6.71	-3.62	94/11153078
+Tétessi	7.58	-3.71	81
+Dyingélé	9.54	-7.14	77
+Dengbé	5.71	-4.29	82
+Sébazon	7.21	-7.26	78
+Tyéfindougou	8.15	-5.73	97
+Adahama	7.27	-3.54	94/11153078
+Brohouan	6.77	-6.51	96
+Senzékro	7.78	-5.21	90
+Dyémédougou	8.55	-6.13	97
+Gangoro	7.19	-5.30	81
+Sirédéni	9.15	-6.92	77
+Méssarandougou	8.02	-4.40	90
+Noa	7.79	-3.03	92
+Souakpé	7.36	-7.31	78
+Touoba	7.86	-7.47	78
+Niplou	4.80	-7.39	76/11153077
+Parawalakaha	9.59	-5.16	87
+Toto Kouassikro	6.58	-5.06	81
+Ettienkro	6.87	-4.42	81
+Sangabilé	8.36	-2.73	92
+Angbavia	6.39	-5.02	81
+Angobila	8.47	-3.56	92
+Diarratiédougou	10.01	-5.25	87/11153177
+Touopleu	7.09	-8.00	78
+Anakikro	7.57	-3.33	92
+Bokabo	7.03	-5.44	98
+Kongo	6.99	-5.70	96/11153167
+Solokaha	8.98	-5.64	87
+Zé	7.39	-7.47	78
+Gbapolkaha	9.24	-5.67	87
+Modougou	8.20	-5.71	97
+Gosséa	6.86	-6.55	96
+Koffié-Kpri	7.58	-3.86	81/11153155
+Ahougnassou-Allahou	7.16	-5.06	81/11153154
+Assembo	7.17	-5.00	81
+Dodougnoa	6.02	-5.80	95/11153083
+Nokoudougou	8.36	-5.95	97
+Aouniafoutou	7.69	-5.32	90
+Eplemlan	5.30	-3.27	94
+Kpéfélé	8.14	-5.04	90
+Bouzoupalégnoa	5.90	-5.91	95
+Tomozomo	9.87	-6.79	77
+Bétigogoua	6.43	-6.59	96
+Bégouafla	6.55	-5.81	96
+Filasso	8.38	-6.13	97
+Gbérékoro-Noumousso	8.27	-4.30	90
+Oulaï-Taibli	6.36	-8.12	78/11153163
+Télébokan	7.78	-5.15	90
+Barala	8.95	-7.62	77
+Dobadougou	8.07	-6.16	97
+Karakpo	9.23	-5.68	87
+Kodiodougou	8.76	-6.32	97
+Siraodi	8.88	-3.06	92
+Douéné	7.54	-7.32	78/11153165
+Lamoli	7.96	-3.25	92
+Balam	6.51	-6.29	96/11153166
+Abouakouassikro	6.82	-5.33	98
+Amodi	8.13	-3.07	92
+Oundjibipa	6.33	-5.97	95
+Varalé	9.66	-3.28	92
+Baunda	7.26	-4.65	81
+Kouwovogo	9.63	-5.55	87
+Niendélé-Ségbéré	8.60	-4.58	90
+Bofia	6.72	-5.01	81
+Guienzoukro	7.92	-5.50	90/11153170
+Irianikro	6.85	-4.81	81
+Mayoubli	6.58	-8.28	78
+Mériméri	9.30	-6.38	87
+Kanitélégué	9.64	-6.23	87
+Sagoura-Dougoula	7.83	-7.02	97/11153174
+Gadoutolo	8.23	-7.95	97
+Dyoronakaha	9.36	-5.14	87
+Yoboué-N'Zué	7.59	-5.48	90/11153170
+Bauhiéleu	7.01	-8.10	78/11153165
+Ngatty	5.29	-4.34	82
+Zédéguhé	6.52	-6.78	96
+Dohoupleu	6.65	-8.35	78
+Gouagonoplé	7.30	-7.72	78
+Sokala-Djélisso	8.35	-4.55	90/11153171
+Diamba	7.81	-3.31	92
+Giléiri	5.75	-5.31	95
+Komabo	7.84	-3.42	92
+Sibirikaha	9.36	-5.43	87/11153169
+Mbia	9.52	-6.05	87
+Solognougou	10.14	-6.07	87
+Zou-Yahi	6.33	-8.24	78/11153163
+Angboudjou	5.15	-3.21	94
+Kouadio-Sakassou	7.48	-5.58	90/11153170
+Sanguinari	8.83	-3.18	92
+Zangohoba	9.30	-7.20	77/11153082
+Kouadiokrou	7.09	-3.04	92
+Lédi	8.25	-3.12	92
+Yabligué	7.03	-7.41	78/11153164
+Allaha	7.20	-5.11	81/11153154
+Dalou	6.75	-3.79	94
+Konyiba	7.35	-8.23	78
+Konékouamékro	7.22	-3.65	81
+Nambira	10.13	-5.90	87
+Sindéré-Sokoro	8.73	-4.76	90
+Gbonniellé	9.12	-6.52	97
+Kamoro	8.30	-5.73	97
+Langama	7.87	-5.13	90/11153170
+Zabanandougou	8.27	-8.17	97
+Zégata	6.98	-5.59	96
+Ehouassabo	5.38	-3.21	94
+Gbézio	7.40	-7.33	78/11153164
+Moya	8.92	-7.42	77
+Marahui-Ahinifié	8.05	-3.22	92/11153176
+Nialépa	6.28	-5.94	95
+Guéyédé	6.55	-8.54	78
+Kolongonoua	7.67	-5.16	90
+Pengakro	7.33	-3.26	92
+Akakro	7.01	-5.56	96
+Ngata Sakassou	7.82	-5.07	90
+Krinjabo	7.25	-3.97	81
+Dorodioro	7.90	-3.72	92
+Foro	9.41	-5.71	87
+Gro	6.04	-5.31	95
+Alikoassué	7.19	-2.99	92
+Kadiéoulé-Sourdian	8.41	-4.54	90
+Mahébli	7.38	-7.40	78
+Annékrou	6.75	-4.11	94
+Dikodougou	8.50	-5.87	97
+Lissolo	8.07	-4.02	90
+Ngam	7.68	-2.90	92
+Ouaouassi	7.71	-5.55	90
+Zézayo	6.37	-6.24	96
+Dyantégéla	9.93	-7.82	77
+Konima	8.33	-7.29	97
+Gboly	8.18	-4.76	90/11153171
+Gogo	9.77	-3.53	92
+Abokro-Damé	7.52	-3.36	92/11153176
+Gbadrou	7.36	-7.47	78/11153164
+N'Da	6.76	-5.22	98/11153154
+Nékotiégba	5.78	-5.79	95/11153153
+Oko	7.55	-4.96	90
+Port-Gentil	5.76	-7.40	78/11153163
+Badié	6.19	-5.65	95
+Mantoukoua	7.72	-2.90	92/11153176
+Diané	7.56	-7.44	78
+Sandonokaha	8.94	-5.70	87
+Ahougnassou-N'Gbanou	7.16	-5.08	81/11153154
+Gbamga	9.55	-4.94	87/11153177
+Zakoua	6.80	-6.45	96
+Ahokoi	6.16	-3.74	82
+Aouan	7.52	-3.67	81
+Dopleu	6.82	-8.31	78
+Kouadjokro	6.00	-4.52	82/11153160
+Soménassé	8.37	-3.76	92
+Sédia	7.74	-3.07	92
+Trohempleu	7.23	-8.19	78
+Assouakro	7.43	-5.10	90
+Nerkéné	9.10	-5.72	87
+Sussu Yakro	7.14	-4.52	81
+Ehanian-Tanoé	5.24	-2.77	94/11153079
+Konan Kuikro	7.12	-5.33	81
+Kongossou	7.89	-5.51	90
+Landounou	7.39	-4.82	81
+Ghegbessou	7.10	-4.93	81
+Guéhouyé	6.81	-8.28	78
+Safolo	8.30	-4.38	90
+Tahapleu	7.18	-8.05	78
+Emangbo	5.47	-4.58	82
+Kofré	10.03	-6.25	87
+Naolo-Sobara	8.50	-4.62	90
+Komou	8.87	-4.12	87
+Djagoboua	5.97	-5.73	95/11153153
+Konbalasso	8.06	-4.21	90
+Sogo	9.65	-6.29	87
+Adjoumani-Kouassikro	6.65	-3.33	94/11153078
+Barhana	8.17	-6.81	97
+Kouablazra	7.28	-6.25	96/11153167
+Lieupleu	7.10	-8.11	78
+Sounoukana	8.31	-5.92	97
+Tapleu	6.68	-8.32	78
+Ziévaso	9.42	-7.59	77
+Grébié	6.19	-6.05	95
+Iyaba	7.17	-7.88	78
+Kongossou-Koidiokro	8.02	-5.49	90
+Midakro	6.88	-3.78	81/11153156
+Niougoni	10.54	-6.42	87
+Badiéboué	5.32	-5.92	76
+Sandougou	7.69	-4.22	81
+Tiongoli	10.57	-6.29	87
+Galgologo	10.34	-5.68	87/11153177
+Niamotou	8.83	-7.53	97
+Ziédougou	9.25	-6.49	87
+Pourgo	6.00	-5.57	95/11153153
+Tiaha	5.29	-4.48	82
+Sehibli	6.58	-8.34	78
+Tessodouo	9.03	-3.12	92/11153175
+Zébénin	9.32	-7.32	77
+Koffidjèkro	6.71	-5.06	81/11153154
+Kouakro-Mizron	7.83	-5.08	90/11153170
+Missirikoro	8.51	-6.14	97
+Tobly	7.26	-7.19	78/11153164
+Bogouiné II	7.36	-7.64	78
+Séféso	8.30	-8.16	97
+Sarala	8.61	-4.64	90
+Agbangnassou	7.62	-5.01	90/11153170
+Bocabo	6.69	-4.59	81
+Tondolo	8.33	-6.01	97
+Angamankro	7.50	-5.17	90
+Assikro	6.65	-3.89	81/11153156
+Konguidougou	7.70	-4.26	81
+Laboua	6.51	-6.69	96
+Tapéré	9.08	-5.86	87
+Kofikokourokouro	7.23	-3.17	92
+Essuikro	6.63	-4.30	94
+Kodjan	6.43	-3.87	82/11362033
+Sélého	9.19	-6.71	87
+Anga	5.21	-3.29	94
+Diéta	7.28	-8.33	78
+Kouadiokoto	7.96	-3.47	92
+Béoua-Zarabaon	7.00	-7.82	78/11153164
+Gouimpleu I	7.46	-7.63	78
+Kouénoufla	7.46	-6.34	96
+Loleu	7.15	-8.13	78
+Tiobly	6.53	-8.50	78
+Zaragoua	6.79	-6.40	96
+Kokouna	8.21	-5.77	97
+Ahuikoi	6.17	-3.72	82/11362033
+Daoulébo	7.20	-4.01	81
+Sessénoua	7.69	-5.15	90
+Bialata	7.13	-6.31	96
+Bougouma	8.39	-6.14	97
+Daoro	5.19	-6.82	76
+Gbétontigouiné	7.21	-7.58	78
+Gèzra	7.43	-6.02	96
+Petit-Nado	4.76	-6.81	76/11153077
+Dérigoué	5.92	-5.90	95
+Tiébila	9.74	-5.83	87
+Yépleu	7.24	-8.27	78
+Djégnéné	9.18	-4.48	87/11153177
+Gbangbégouiné	7.67	-7.47	78
+Farandougou	9.22	-6.67	87
+Foto-Kouamékro	7.57	-5.13	90/11153170
+Mango	8.79	-3.18	92
+Blinleu	7.05	-8.11	78
+Kanéguéra	8.69	-4.68	90
+Kwalé	8.29	-5.73	97
+Diékabo	6.51	-4.52	94
+N'Doumou	7.65	-4.77	90/11153170
+Sokolo	8.94	-4.25	87
+Prollo	4.43	-7.53	76
+Sitiolo	8.47	-4.75	90
+Zangagleu	7.45	-8.30	78
+Kaniéné	9.37	-6.63	87
+Saboukba	8.58	-3.25	92
+Gohouo-Zibiao	7.23	-7.36	78/11153164
+Mbéboussou	6.85	-4.50	81
+Nanbékaha	9.29	-5.69	87
+Tiépli	7.54	-5.01	90
+Dyarala	8.47	-6.10	97
+Kaniéméné	8.28	-4.56	90
+Worosantyakaha	9.71	-5.09	87
+Zougoussi	6.25	-5.03	81/11153154
+Anamakro	7.36	-4.00	81
+Assabli-Komenankro	7.29	-4.21	81/11153155
+Badadon	5.14	-5.25	82/11153161
+Nafanasienso	9.26	-7.44	77/11153082
+Oulaï	7.21	-7.79	78/11153165
+Adonkoua	5.41	-4.21	93
+Niamandougou	8.87	-7.74	97
+Oupohio	5.84	-5.98	95/11153083
+Yomakrou	7.52	-3.52	92
+Aloussou	7.61	-3.80	81
+Assiasso	7.91	-3.24	92
+Diérissonkaha	9.47	-5.54	87/11153169
+Dyéou	7.12	-7.43	78
+Moussobadougou	7.74	-4.26	81
+Nongon	10.16	-5.84	87
+Pokoutou	8.17	-5.81	97
+Tolma	9.67	-6.02	87
+Wandaguhé	6.82	-6.43	96/11153166
+Zahidougba	5.79	-5.76	95/11153153
+Zokoma	7.79	-7.86	78
+Ndara	9.46	-6.40	87
+Ouayéri-Djélisso	9.41	-5.98	87/11153169
+Sanhouti	7.58	-5.41	90
+Ahitou-Kongonou	7.32	-5.13	81/11153154
+Bla	6.73	-6.48	96
+Boho	7.09	-7.35	78/11153164
+Kouamé-Akaffoukro	7.12	-4.86	81
+Kouroudoufla	6.60	-6.04	96
+Tiolo	9.95	-6.08	87
+Toranou	8.83	-7.80	97
+Bakopla	7.77	-5.88	97
+Gniguédougou	5.73	-5.43	95/11153153
+Korékipréa	6.56	-6.55	96
+Gloleu	7.22	-7.52	78
+Sofibouafla	7.46	-5.98	96
+Timan	8.18	-6.74	97
+Brou Totokro	7.16	-4.86	81
+Kolikro Aouniénou	7.81	-5.45	90
+Kangrassou Aluibo	6.71	-4.77	81
+Nénézra	7.31	-6.23	96
+Wah	5.22	-4.23	93
+Agouahin	5.98	-4.13	82
+Assuamakro	7.19	-3.03	92
+Gbango	8.05	-3.54	92
+Kpangouiné	7.19	-7.88	78
+Mobiokoua	5.66	-3.93	82
+Sarakakro	7.70	-4.73	90
+Kadja-Gnanzoukro	5.17	-2.75	94/11153079
+Madouville	5.69	-5.28	95/11153153
+Yégolé	7.75	-7.71	78
+Niplé	9.49	-5.86	87/11153169
+N’Doumikro	5.47	-4.50	82	N'Doumikro
+Téson	7.40	-7.42	78
+Zaakro	6.60	-5.07	81
+Adibrébo	6.51	-4.61	94
+Oulayably	7.28	-7.46	78/11153164
+Gbarou	5.34	-7.29	76/11153077
+Guinglo-Ville	7.19	-7.41	78/11153164
+Kpobli	6.55	-8.28	78
+Mapina	9.43	-4.39	87
+Sourkoudougou	8.41	-4.70	90
+Tamania	10.53	-6.37	87
+Assinzé	5.78	-4.80	82/11153160
+Féliapla	7.97	-5.77	97/11153172
+Kouinfla	7.54	-5.97	96
+Yeboué	7.51	-4.95	90/11153170
+Badouboua	6.69	-6.43	96
+Kaokosabli	7.35	-7.40	78
+Konan	8.35	-7.99	97
+Tébikoua	5.87	-3.74	82
+Ahinikro	6.53	-3.61	94/11153078
+Bévogo	9.67	-5.48	87/11153169
+Nimé	6.76	-6.89	96
+Morokinkro	6.82	-4.99	98
+Poro	4.78	-6.63	76
+Zanakaha	8.70	-5.54	90/11153171
+Gbon Houyé	7.42	-8.34	78
+Gbéta	7.42	-8.38	78
+Iguila	7.72	-3.23	92
+Inbié	9.21	-2.86	92
+Kendè-Dan	7.88	-5.67	90/11153170
+Kogolo	8.05	-6.17	97
+Takikro	7.00	-4.62	81
+Même	7.45	-3.21	92/11153176
+Tchamatché	5.28	-6.06	76
+Tyémorokaha	8.50	-5.20	90
+Aokokro	7.81	-5.45	90
+Kobrényoa	6.04	-5.95	95
+Kénéfoué	7.47	-5.59	90/11153170
+Yakassé-Akidom	7.80	-2.88	92/11153176
+Zakoa	6.20	-6.24	95/11153083
+Koulokakaha	9.47	-5.57	87
+Kouyatouo	7.05	-8.09	78
+Gouéguéni	10.34	-6.79	77
+Oua	7.45	-8.17	78
+Diale	7.05	-5.62	96
+Fébiasso	10.31	-6.54	87
+Oulaikpabli	6.58	-8.11	78
+Zaguédia	6.68	-6.43	96
+Abatoulilié	6.00	-5.61	95
+Koulinlé	7.15	-7.52	78
+Natoro	10.18	-5.52	87
+Séfonnyénékaha	9.44	-5.08	87
+Galébo	7.03	-4.92	81
+Logoualé	7.24	-7.78	78
+Matémandia	7.56	-3.01	92
+Mélékoukro	5.20	-3.32	94
+Ngorla	8.40	-4.51	90
+Akotiakro	7.36	-4.59	81
+Dey-Oboguié	6.00	-4.25	82/11153160
+Tabakoro	8.50	-6.12	97
+Zokrodépié	6.63	-6.45	96
+Banlé	7.17	-7.55	78
+Langba Okohou	7.60	-4.68	90
+Natéré	8.10	-4.28	90
+Akasso	7.26	-3.21	92
+Bézibouo	6.67	-6.50	96
+Gbétitapéa	6.79	-6.45	96
+Takobéri	5.62	-5.77	95
+Allomanou Ahagnino	7.97	-4.84	90
+Goétifla	7.38	-6.03	96
+Haali Kolie Nzikro	7.03	-4.39	81
+Yrougouin	7.64	-7.61	78/11153165
+Pont-Bascule	4.87	-6.61	76/11153077
+Niangomani	8.28	-3.07	92
+Katogbo	8.47	-6.67	97
+Koliakro	7.00	-4.39	81
+Dobrépa	6.21	-5.88	95
+Déagbangompleu	7.00	-8.13	78/11153165
+Kofikro	7.46	-5.10	90
+Gorongui	8.30	-3.24	92
+Krissérahio	6.23	-6.15	95
+Dubaso	7.60	-6.30	96
+Kokouezo	6.24	-5.95	95/11153083
+Kouisra	7.14	-7.45	78
+N'Gattakro	6.95	-5.72	96/11153167
+Gogoko	6.00	-5.69	95/11153153
+Wogninkro	5.36	-3.45	94
+Gaoya	7.09	-7.41	78/11153164
+Klaon	6.59	-8.53	78
+Mopé	5.90	-3.98	82
+Guiapleu	7.29	-7.67	78
+Gblonlé	7.12	-7.58	78
+Kpakpanou	7.78	-4.46	81
+Sakota	5.90	-5.19	95
+Tagbanasso	5.66	-4.94	82/11153161
+Nagabaré	8.09	-3.20	92
+Zegata-Gouro	6.79	-6.06	96/11153167
+Diangokro	6.76	-4.58	81
+Guenzou	10.11	-7.84	77
+Tirikoro	8.26	-7.87	97
+Bankolo	8.53	-4.21	90
+Barakodi	8.46	-3.22	92
+Bopleu	7.10	-8.14	78
+Drikouaïfla	7.43	-6.01	96/11153167
+Gbata	6.94	-8.24	78
+Kinéyèkaha	9.44	-5.14	87
+Elognékro	7.45	-3.79	81/11153155
+Mouatro	7.06	-8.27	78
+Landédougou	8.71	-4.56	90/11153171
+Soliyaga	9.95	-6.00	87
+Vatouo	7.08	-8.11	78
+Kolokaha	9.05	-6.09	87/11153169
+Ninioro	10.06	-6.53	87
+Abongnikro	7.19	-4.44	81
+Assoumou-Kouassikro	7.59	-3.79	81
+Bodossipa	6.34	-5.95	95
+Karo-Gblobo	7.80	-4.96	90/11153170
+Sanogobra-Mafélé	9.86	-7.69	77/11153082
+Wélélokaha	8.84	-5.79	87
+Angaye	9.59	-3.29	92
+Blawara	9.50	-5.73	87
+Grazra	7.52	-5.93	96
+Gouléako Dioula	5.84	-7.41	78
+Lengbé Kouassiblékro	7.32	-4.64	81
+Loniéné	8.31	-4.75	90
+Adessé	5.17	-4.70	82
+Assengoukpri	7.76	-4.89	90
+Bampleu	7.40	-8.31	78
+Kanguérasso	8.55	-4.35	90
+Kongodjan	5.30	-3.44	94
+Gninlnafolokaha	8.62	-5.64	90/11153171
+Pounié	4.54	-7.38	76
+Bongana	9.60	-6.27	87
+Kakpin	8.66	-3.78	92
+Landé	8.44	-3.48	92
+Kinkoua	7.87	-2.88	92
+Kodiakro	7.29	-4.06	81
+Maubert	5.49	-3.25	94
+Yoman Kouahipla	7.92	-5.78	97
+Amonkro	6.97	-5.43	98/11153154
+Andokro	7.76	-5.04	90
+Djihimbo	4.65	-7.22	76/11153077
+Djougbosso	6.06	-3.82	82
+Doulourovogo	9.65	-5.48	87/11153169
+Kpékekro	7.74	-4.78	90
+Louga I	5.05	-6.21	76
+Ndébo	7.70	-5.58	90
+Vapleu	6.83	-8.27	78/11153165
+Giri	7.23	-7.35	78
+Gnansohmun	5.44	-3.92	93/11996449
+Kafoudougou	8.47	-4.40	90
+Pofoun	10.39	-5.71	87/11153177
+Zétrozon	7.05	-7.17	78/11153164
+Lotialga	8.86	-5.57	90
+Mamela Pli	7.58	-5.15	90/11153170
+Proura	9.89	-3.39	92/11153175
+Férantéra	8.24	-7.80	97
+Gona	8.28	-6.10	97
+Yoténéré	9.55	-3.33	92
+Andianou	7.02	-4.47	81
+Kan-sokoura	8.82	-6.27	97
+Kébouébo	6.63	-8.20	78
+Angouassi	7.00	-5.40	98
+Kolonza	10.65	-6.41	87
+Komatou	8.54	-6.61	97
+Lolobo	7.72	-5.40	90
+Ouénéfla	7.47	-6.25	96
+Zotro Darra	6.93	-8.28	78
+Dyamonso	8.30	-6.93	97
+Manmin	7.73	-4.80	90
+Zanikro	7.82	-5.30	90
+Goafla	7.60	-5.88	96
+Ouangui	7.38	-3.29	92
+Tolabonou	7.24	-5.03	81
+Assékouamékro	6.39	-5.17	81/11153154
+Banyeleu	6.87	-8.24	78
+Brouzra	7.66	-5.94	96/11153167
+Bwangé	9.28	-7.05	77
+Issoneu	7.24	-7.85	78
+Kawolo-Sobara	8.30	-4.52	90
+Koliko	10.18	-7.44	77
+Kalogo	10.15	-6.24	87
+Ndénou	6.97	-5.26	98
+Pranoi	6.87	-4.96	81
+Dantongouiné	7.66	-8.10	78
+Gouzanfla	7.56	-5.76	96
+Kongolila	10.33	-7.40	77
+Kuindjanda	7.73	-5.39	90/11153170
+Linguesso	9.21	-7.62	77
+Bonikouassikro	6.86	-4.55	81
+Dangrézo	8.05	-7.09	97/11153174
+Glareu	6.67	-8.27	78
+Gnénaholoké	4.61	-7.38	76/11153077
+Kouassi-Ngatakro	7.38	-3.99	81
+Nasalilié	5.94	-5.69	95
+Tchassanankaha	9.60	-5.25	87/11153177
+Abokouamikro	6.83	-5.06	98
+Bofoué-Ngatakro	7.40	-3.99	81
+Goréké	4.80	-6.70	76/11153077
+Sangrobo	7.66	-5.30	90
+Bossematié	6.61	-3.44	94
+Souatiesso	7.95	-7.53	97/2597334
+Tomikro	8.77	-6.26	97
+Wakala	8.11	-3.14	92
+Broukro Ahoué	7.37	-5.22	90
+Diangokokokro	6.95	-4.70	81
+Fisa	8.01	-3.14	92
+Nguessankoa	5.94	-3.94	82
+Takouabli	7.38	-7.36	78
+Bohi	7.92	-2.86	92/11153176
+Dimata	7.53	-6.36	96/11153166
+Kiéti	8.05	-3.48	92
+Mitéguékaha	9.63	-5.46	87/11153169
+Moanbaso	9.01	-7.76	97
+Soyakrou	7.25	-3.05	92
+Sékonkaha	9.90	-5.82	87
+Grogro	7.21	-5.43	81
+Mahandougou	10.14	-5.18	87
+Niofoin	9.62	-6.08	87
+Agbakro	7.76	-3.97	81
+Bloleu	6.87	-8.27	78
+Pohan	6.59	-8.09	78
+Akabia	6.04	-5.45	95/11153153
+Diolala	10.20	-7.34	77
+Gbalagoua	6.77	-6.45	96
+Krakro	7.53	-3.15	92/11153176
+Brakaguhé	6.80	-6.55	96
+Douéleu	6.96	-8.31	78
+Kopiémévogo	9.68	-5.54	87/11153169
+Adoumangan	5.21	-4.39	82
+Timorossié	8.03	-2.70	92
+Bibikoréfla	7.41	-5.98	96
+Ifou	7.24	-3.02	92
+Tokanga	8.22	-3.92	92
+Zroninfla	7.75	-7.00	96/11153166
+Zéguéré	9.85	-6.01	87/11153169
+Sananférédougou	10.05	-7.53	77
+Zéréguhé	6.43	-6.54	96
+Plibo	7.98	-5.41	90
+Siampaho	4.98	-6.12	76/11153075
+Tchimokro	7.33	-3.61	81
+Kaabo	7.61	-5.44	90
+Ngokro	7.27	-5.03	81
+Amankro	7.42	-4.00	81
+Gbanhan Ngatakro	7.41	-4.70	81
+Kabolokoro	9.45	-5.98	87
+Danzourou	10.43	-6.35	87
+Kouloukorosso	9.47	-4.97	87
+Menou	7.02	-5.22	98
+Oussou	6.26	-4.93	82
+Kouadio-Etienkro	6.79	-4.75	81
+Métro	8.93	-7.16	97
+Nzi-Nzi-Blékro	7.38	-4.00	81
+Anouanze Bokaha	7.01	-4.84	81
+Donguikro	7.53	-4.00	81
+Mbouédio	7.22	-5.15	81
+Ndo Kouassikro	7.03	-4.73	81
+Tiokonou	7.43	-3.92	81
+Pakogui	7.00	-5.63	96/11153167
+Sangana	8.21	-6.51	97
+Seupleu	7.40	-7.48	78
+Yabli-Guinglo	7.03	-7.45	78/11153164
+Babokoon-Appolo	5.54	-5.33	95
+Léma	7.70	-7.61	78
+N'Gangoro-Ahitou	7.03	-5.08	81/11153154
+Adikankourou	7.52	-3.91	81
+Issikro	7.92	-3.32	92
+Kamonokaha	9.46	-4.82	87
+Nadiéta	6.57	-5.82	96/11153167
+Touého	7.34	-7.27	78
+Atakrou	7.22	-3.08	92
+Nanbanakaha	8.91	-5.16	90
+Yaégo	8.36	-2.96	92
+Gandié	7.62	-7.44	78/11153165
+Plahankro	8.01	-5.29	90/11153170
+Sorifuro	9.04	-6.28	97
+Tindikoro	9.21	-7.18	77
+Afoumvassou	7.86	-4.96	90
+Aloukro Diékro	7.35	-5.26	90
+Timboroni	9.94	-6.37	87
+Bobosso	8.51	-4.12	90
+Kouassi-Badoukro	7.41	-3.21	92/11153176
+Mabianena	5.15	-3.40	94
+Téapleu-Cavally	7.26	-8.07	78/11153165
+Broubrou-Sokoura	8.52	-4.31	90
+Gliouieu	6.63	-8.31	78
+Konan-Kékrékro	6.97	-4.89	81
+Bambadougou	8.77	-7.61	97
+Massala-Gouran	7.92	-7.02	97/11153174
+Niani	4.98	-6.07	76
+Alangouanou	5.15	-2.94	00
+Gouessesso	7.76	-7.65	78
+Ouédjiré	4.56	-7.32	76/11153077
+Soukourala	8.07	-6.16	97
+Souafé Kan	7.67	-5.56	90
+Zigrigbi	5.61	-5.42	95/11153153
+Bourébo	7.72	-5.72	97
+Geso Bondoso	8.28	-5.66	97
+Pantrokin	6.56	-8.34	78
+Angan-Konankro	6.78	-4.89	81/11153158
+Bamoro	7.84	-5.04	90
+Fandasso	9.46	-6.88	77
+Sorobono	10.52	-6.33	87
+Aouakamissi	7.44	-3.55	81
+Bagatogo	8.76	-6.70	97
+Bouagleu I	7.20	-8.12	78
+Kouréfla	7.52	-5.98	96
+Tiinba	9.49	-7.20	77
+Dikouéhipalényoa	6.05	-5.87	95
+Gouégouiné	7.19	-7.69	78
+Krou Okoukro	7.36	-5.03	81
+Sienré	9.81	-6.06	87
+Séibli	6.49	-8.44	78
+Trogui	7.18	-8.01	78
+Zuenda	7.70	-5.59	90
+Epiénou	5.39	-3.17	94
+Fila Faraba	8.92	-6.32	97
+Tiérouma	7.89	-5.97	97
+Fandérékaha	9.56	-5.18	87/11153177
+Grand Djourou	4.73	-6.98	76
+Kossou	6.96	-4.97	81
+Madié	4.82	-6.42	76
+Séribouo	6.14	-6.45	76
+Bépleu	6.86	-8.23	78
+Dabouzra	6.94	-5.99	96
+Lahora	8.48	-4.75	90
+Lambira	8.59	-3.37	92
+Nanéko	5.55	-5.24	95/11153153
+Appiakro	6.33	-4.54	81/11153156
+Half Berebi	4.56	-7.03	76
+Bilikéhi	8.27	-3.22	92
+Kofidougou	7.74	-4.32	81
+Blédi	7.50	-5.09	90
+Dourougbé	8.44	-6.97	97
+Dousoulékana	8.91	-5.14	90
+Kahitohourililié	5.85	-5.77	95
+Trinlé	7.21	-7.62	78/11153165
+Wombolo	9.37	-5.97	87
+Digoualé	7.72	-7.52	78
+Lebam	6.31	-6.21	95
+Natéré-Dioulasso	8.30	-4.32	90
+Pouézra	7.43	-6.22	96/11153167
+Nandékro	7.31	-4.59	81
+Tiefinzo	10.40	-7.48	77
+Pietipssi	7.64	-5.15	90
+Kahi	7.15	-7.43	78
+Agnéby	5.32	-4.35	82
+Bohn	5.32	-4.49	82
+Dézidougou	7.73	-4.27	81
+Goutro	7.24	-8.29	78
+Layo	5.33	-4.32	82/11153161
+Tanou	7.69	-4.93	90
+Dékréta	7.53	-5.57	90
+Kotolo	8.33	-4.41	90
+Kouléa	7.41	-7.40	78
+Nianoufla	7.35	-6.18	96
+Akoyaté	5.39	-3.85	93
+Tièkpoloupleu	7.24	-8.16	78
+Dyenfé	7.79	-6.48	97
+Tonhoulé	8.04	-6.41	97
+Banankoro	8.43	-6.23	97
+Dida-N'Glossou	6.44	-4.75	81/11153154
+Gboménéda	6.32	-5.66	95
+Kasséligué	9.94	-6.02	87
+Nédrou	6.54	-7.60	78
+Assafou	6.73	-5.05	81
+Bohouléma	8.07	-6.14	97
+Konanmoukro	7.50	-5.41	90
+Zédé-N'Drébo	7.51	-5.51	90/11153170
+Kprako	6.79	-4.65	81
+Kakohoro	9.85	-6.91	77
+Kalomé	8.06	-3.01	92
+Sakua	6.01	-5.92	95/11153083
+Bobokro	7.73	-4.77	90
+Dépa	6.45	-6.55	96
+Houmakpin	8.37	-3.17	92/11153176
+Magboébli	7.40	-7.36	78
+Dioulé	7.11	-7.55	78
+Kissié Malékro	7.44	-4.64	81
+Koffi-Kouadiokro	7.24	-4.50	81/11153158
+Kondoubo	7.75	-5.15	90
+Oguédoumé	5.38	-3.78	82
+Nazia	6.24	-6.02	95
+Siaga	7.94	-2.95	92
+Biéguhé II	6.72	-6.58	96
+Dépingo	8.55	-3.57	92
+Marhana	7.87	-6.34	97
+Yédandiékaha	9.33	-4.94	90
+Gbouiso	9.08	-7.59	77
+Lagrépa	6.24	-5.84	95
+Bèlé	7.26	-7.65	78
+Ebra	5.28	-3.74	82
+Kawolo-Dioulasso	8.27	-4.48	90
+Namasélékaha	8.88	-5.75	87
+Ngouan Té	7.03	-4.71	81
+Sibirinakaha	9.00	-6.09	87/11153169
+Poundiou	9.47	-6.32	87
+Ahouakoi	5.70	-3.87	82/11362033
+Guiaguien	7.17	-8.04	78
+Loukouyakro	6.58	-4.87	81
+Barala	8.95	-7.82	97
+Bouroumasso	9.68	-7.15	77
+Duagbo	6.46	-5.72	95
+Sika Kouménakro	7.32	-4.00	81
+Gbalo	8.02	-6.42	97
+Gbobléko	5.24	-5.36	95/11153153
+Naniasso	10.42	-6.48	87
+Sypaldouo	9.16	-2.95	92/11153175
+Taboth	5.26	-4.33	82/11153161
+Gouézépleu	7.17	-7.94	78
+Asséyokro	7.67	-5.74	97
+Badiké	4.60	-6.98	
+Gonoula	7.48	-6.02	96
+Guiellé	6.59	-8.37	78
+Ndiorékro	7.50	-4.29	81
+Ndri-Kwakoukro	8.00	-5.57	90
+Babroukro	7.92	-5.46	90
+Bonti	6.60	-5.22	81
+Koklo Kouassikro	7.38	-4.93	81
+Kountiguisso	8.52	-7.37	97
+Niagalilié	5.80	-5.53	95
+Tagboagui	5.50	-6.50	76/11153076
+Zéitouo	6.63	-8.36	78
+Akpuibo	7.50	-5.04	90
+Ehouman	6.00	-4.74	82/11153160
+Kamabrou	6.08	-4.35	82/11153160
+Ony-Tabré	6.18	-5.96	95
+Drembo	7.72	-5.39	90
+Kouadioagui	5.35	-6.63	76/11153076
+Tiéssou	7.52	-5.66	90
+Adounikro	6.72	-3.56	94
+Irassuénou	7.72	-5.31	90
+Ségbéré	8.44	-4.64	90
+Bonéfla	7.26	-6.26	96
+Gnambouasso	5.60	-5.25	95/11153153
+Kouadio-Kissikro	7.44	-3.02	92
+Tapéyo	5.91	-6.59	76
+Kouassi-Périta	6.94	-5.64	96/11153167
+Nadigbeu	6.76	-6.91	96/11153166
+Yéouli	4.52	-7.56	76
+Akayaokro	6.77	-5.00	98
+Baziafla	7.08	-5.82	96
+Dondoni	7.66	-4.21	81/11153155
+Kouatoutou	7.71	-3.07	92
+Zodri	7.00	-7.76	78
+Gbéné	7.52	-7.72	78
+Grahipla Bragbrusso	7.82	-5.90	97
+Agnéré Koffikro	6.81	-4.92	81
+Gaougnagbolilié	5.88	-5.85	95/11153153
+Kouakro	7.80	-4.83	90
+Dadiékro	7.68	-4.35	81
+Gohizra	7.38	-6.62	96
+Kpan Houyé	7.45	-8.35	78
+Madiéta	6.93	-6.01	96
+Mafé	7.34	-5.05	81
+Tolédougou	8.26	-4.58	90
+Attien Kouassikro	7.10	-4.87	81
+Kakoubroukro	6.85	-5.14	98
+Dioman	8.13	-7.55	97
+Djédjédigbeupa	6.21	-5.87	95/11153083
+Sola-Boni-Broukro	7.58	-5.22	90/11153170
+Suamékro	7.02	-4.66	81
+Klimankro Ndénou	7.51	-4.57	81
+Mohi-Moussadougou	9.04	-7.63	77
+Sasaoukro	7.17	-4.62	81
+Téko	8.10	-3.76	92
+Pambariba	7.40	-3.29	92
+Sionfan	9.79	-6.21	87
+Douagéré	7.69	-7.32	78
+Tyémasoba	7.82	-6.45	97
+Sobolo	8.39	-4.30	90
+Ténindéri	8.77	-5.59	90
+Ayzan-Kouamikro	7.48	-3.92	81
+Bindolo	8.13	-4.26	90/11153171
+Boroyaradougou	7.95	-4.50	90
+Diangoménou	6.75	-5.03	81
+Karagboko	9.44	-4.66	87/11153177
+Goli-Nzikro	7.34	-4.36	81
+Krébio-Adoumkrom	7.80	-2.86	92/11153176
+Lipara	8.85	-6.68	97
+Ndrikro	7.46	-4.94	81
+Adroukro	7.52	-3.94	81
+Gbampleu	6.71	-8.39	78
+Dyobala	7.81	-6.41	97
+Koïtan	9.60	-3.77	92
+Minyininba	8.81	-6.81	97
+N'Détiesso-Sokoura	7.47	-2.94	92/11153176
+Péhé Kanhouébli	6.48	-8.47	78
+Tano Sakassou	7.47	-5.09	90
+Atokoum	7.50	-2.94	92
+Bendékro	6.85	-4.59	81
+Blagounon	9.76	-6.17	87/11153168
+Dar Es	7.98	-6.90	97/11153174
+Djoutou	4.42	-7.51	76
+Flabougou	10.50	-6.47	87
+Kprogouélé	7.53	-7.34	78/11153165
+Petronou	7.79	-3.69	92
+Touré-Makari	7.75	-4.35	81
+Abli Aloukro	6.59	-4.99	81
+Baazra	7.46	-6.09	96
+Kédigbo	5.29	-5.93	76
+Sibraguhé	6.82	-6.66	96
+Namayondougou	8.10	-4.12	90
+Sérémé	6.57	-5.21	81
+Tiéviessou	8.02	-5.26	90/11153170
+Bavé	9.58	-4.15	92
+Bayékou-Bassi	6.21	-5.91	95
+Koukouritié	7.82	-5.32	90
+Kroumokroum	7.65	-3.10	92
+Kafyohokaha	9.55	-5.49	87
+Gbonou-Carrefour	7.16	-4.40	81/11153158
+Kouadiodongokro	7.40	-3.03	92
+Nanakri	9.56	-5.83	87
+Salopleu	7.17	-8.21	78
+Toutey	8.84	-6.27	97
+Attanou	6.97	-4.30	81
+Lagbo	9.71	-3.12	92/11153175
+Mouina	7.84	-6.71	97
+Pouezra	7.45	-6.06	96
+Eliman	5.24	-3.20	94
+Gniénésso	9.36	-7.61	77
+Marassué	7.51	-3.07	92
+Bénifesso	10.00	-5.17	87/11153177
+Koumbara	8.73	-7.03	97
+Yaotroukro	7.66	-3.70	92
+Yotta	7.15	-8.18	78
+Kanonon	10.02	-6.03	87/11153169
+Touéleu	7.22	-8.02	78
+Karala	9.98	-7.57	77
+Boningbé	8.96	-7.85	97
+Gbéibly	7.31	-7.22	78
+Ndoniégé	9.56	-7.27	77
+Abé	7.21	-5.33	81
+Amanikro	7.58	-5.02	90
+Kami	7.02	-5.60	96
+Niaourayo	6.49	-6.38	96
+Setomo	8.90	-6.67	97
+Goualé	7.47	-7.92	78
+N'Dénou	7.22	-5.45	81/11153154
+Séguebé	9.18	-6.05	87
+Bendé Tanoukro	7.40	-4.81	81
+Guétouo	6.95	-8.03	78
+Adiaou	7.22	-4.04	81
+Gbatéagbeupleu	6.96	-8.19	78
+Ayengrébo	7.43	-5.01	81
+Fouénan	8.12	-7.66	97
+Ganhimi	8.09	-2.99	92/11153176
+Méhapleu	6.71	-8.30	78
+Nguessankro	7.70	-4.02	81
+Wadébo	4.50	-7.38	76
+Booré Akpokro	6.81	-4.56	81
+Naouna	10.33	-7.60	77
+Nzi-Alakro	7.26	-4.03	81
+Sandoukouma	7.68	-4.31	81
+Didiébou	7.12	-4.88	81
+Kondéhinou	7.67	-5.25	90
+Niarana	9.28	-4.78	87
+Zéhouo	6.60	-5.82	96/11153167
+Diédou	7.62	-3.14	92
+Gouréné	7.67	-7.39	78
+Adamaho	6.03	-4.50	82/11153160
+Kopidougou	5.55	-5.52	95
+Lassoro	8.26	-4.19	90
+Nounoubayé	6.46	-7.56	78
+Pékaha	8.58	-5.30	90
+Sogalé	7.28	-8.12	78
+Dih	9.50	-5.74	87
+Dyaniao	7.90	-3.12	92
+Frondobo	6.54	-4.65	94
+Souafouè-Djahan	7.59	-5.37	90/11153170
+Gbahiro	4.82	-7.56	76
+Grand Dréwin	4.91	-6.15	76
+Mékro	7.14	-4.67	81
+Ony-Babré	6.17	-5.96	95
+Kounouman	9.42	-6.36	87
+Lekissou Kaabo	7.42	-4.96	81
+Dabakaratou	8.10	-5.72	97
+Gogouin	7.72	-7.62	78
+Kangara	8.39	-6.99	97
+Siengui-Sogo	7.92	-3.20	92/11153176
+Adjin	5.40	-3.85	93
+Binhouléra	7.64	-5.94	96/11153167
+Sokolo	8.39	-4.10	90
+Sakassou	6.55	-4.82	81
+Sirikokaha	8.44	-5.15	90
+Tiahoué	8.15	-7.89	97/2597334
+Tyémoudougou	8.38	-5.79	97
+Fari-M'Babo	7.60	-5.52	90/11153170
+Gohounfla	7.61	-5.83	96
+Ouanguié	5.86	-4.23	82
+Sipa	8.07	-2.93	92
+Bouata	7.50	-6.20	96
+Gbagompleu	7.74	-7.95	78
+Kanoukro	7.10	-4.69	81
+Korondougou	9.32	-7.63	77
+Saobli	6.43	-8.39	78
+Flangbepleu	7.20	-8.00	78
+Grovéhio	6.52	-6.30	96
+Lélé	10.37	-7.64	77
+Nata Dosseupleu	6.91	-8.29	78
+Nennguéré-Nagaré	8.18	-3.19	92
+Déséné	8.59	-7.64	97
+Egoukro	7.31	-4.13	81/11153155
+Gbamakro	7.88	-4.58	90
+Ouandia	6.53	-6.57	96
+Tissongnénin	6.84	-7.41	78/11153164
+Noufré	9.17	-5.78	87
+Zienkolo	9.49	-5.83	87/11153169
+Bangboundiakro	7.52	-3.94	81
+Gragbalilié	5.92	-5.62	95
+Kohui	8.41	-3.15	92
+Sandala	8.11	-6.47	97
+Mangré-Dan	7.47	-5.59	90/11153170
+Diépleu	6.78	-8.27	78
+Nanan	5.98	-4.80	82/11153160
+Nane	4.66	-7.04	76
+Niambré	5.88	-5.62	95
+Salékro	7.40	-4.80	81
+Sindéressou	5.98	-4.88	82
+Nanakaha	9.37	-5.47	87
+Sisseplé	9.23	-6.45	87
+Zakaria	6.99	-6.47	96
+Afouékro	7.76	-4.92	90
+Bahitipla	7.93	-5.80	97/11153172
+Gopleu	7.49	-8.12	78
+Kogbala	9.10	-5.51	87
+Nanbatyouroukaha	9.31	-5.52	87
+Akpla	7.85	-5.03	90/11153170
+Duonéfla	7.52	-6.20	96
+Gori Blénou	7.50	-5.32	90
+Oualéguara	8.31	-4.68	90
+Agbanan-Yakro	6.84	-4.41	81/11153158
+Katiali	9.90	-6.13	87
+Tissié	8.03	-2.68	92
+Dagourahio	6.50	-6.44	96/11153166
+Guinglo-Zagna	6.99	-7.48	78/11153164
+Koronani	10.39	-5.63	87
+Bessaboua	6.12	-5.64	95
+Bidiala-Sobara	8.40	-4.14	90
+Kofila	8.38	-4.59	90
+Vieux Ousrou	5.42	-4.54	82
+Siakaso	7.99	-6.75	97
+Bokopla	7.77	-5.84	00
+Gouékan	8.03	-7.84	97
+Kouadjo Ndrikro	7.42	-4.67	81
+Yamatoulo	7.97	-7.64	97
+Bribouo	6.87	-6.51	96
+Fourougbankoro	8.33	-5.75	97
+Goleu	7.26	-8.29	78
+Kouadio-Kouassikro	5.70	-3.42	82/11362033
+Soh Nguessankro	7.05	-4.52	81
+Gouantouo	6.71	-8.32	78
+Kongoti	7.99	-5.41	90
+Tiengarakaha	9.40	-5.23	90/11153171
+Gnénégnerkaha	8.96	-6.06	87/11153169
+Guian Houyé	7.44	-8.37	78
+Gédio-Gédio	4.95	-6.37	76
+Iradougou	9.70	-7.80	77
+Kouassikro	7.55	-3.96	81
+Litiara	8.62	-4.70	90
+Nouhounié	4.55	-7.22	76
+Faafoué Etienkro	6.78	-4.83	81
+Glodé	7.06	-7.41	78
+Katyali	8.87	-6.27	97
+Langhassou	7.80	-4.87	90
+Tétia	6.42	-6.54	96
+Gnamiendissou	5.27	-3.31	94/11153079
+Pongafré	9.85	-6.16	87
+Mahidio	6.19	-5.96	95
+Yaoglogleu	6.84	-8.30	78
+Zangaha	9.29	-6.24	87
+Pataparidougou	8.14	-4.29	90
+Zesso	10.16	-6.71	77
+Nianrangba	10.61	-6.59	87
+Lokassou	7.55	-5.05	90
+Zaguiguia	6.92	-6.46	96
+Adiokro	7.97	-5.42	90
+Baluzon	6.90	-6.42	96
+Dyorofa	8.71	-6.94	97
+Karamotiédougou	8.72	-7.66	97
+Kouyabli	6.54	-8.41	78
+Mako	6.14	-5.89	95
+Assékro	7.67	-5.40	90
+Ziduho-Bouénou	7.38	-6.17	96/11153167
+Zobia	6.48	-6.60	96
+Daigbai-Bayanou	7.33	-4.28	81/11153155
+Fodonzologo	9.35	-5.68	87/11153169
+Vénisiguévogo	9.59	-6.02	87/11153169
+Boungué	7.37	-4.93	81
+Kambli	6.51	-8.41	78
+Ndiékan	10.07	-6.11	87
+Adangba-Eby	5.45	-4.59	82/11153161
+Idioké	4.62	-7.43	76
+Aka Akaffoukro	7.36	-4.98	81
+Ayalo	5.91	-3.93	82
+Gouevoufla	7.39	-6.04	96
+Kaniéguéma	8.43	-4.06	90
+Adahou	6.81	-4.84	81
+Ebini-Koidiokro	7.29	-4.17	81
+Ngodiou	7.60	-3.94	81
+Banti	8.40	-3.31	92/11153176
+Patanou	7.43	-5.30	90
+Touapleubli	6.62	-8.45	78
+Gbéapieu	7.01	-8.11	78
+Gouédéfla	7.71	-6.00	96
+Kalifadougou	8.15	-5.77	97
+Kébli	7.43	-7.42	78
+Toumbo	7.83	-3.89	81
+Yobouékro	6.52	-5.11	81
+Dibykro	5.91	-4.90	82/11153160
+Gbéléto	5.29	-7.37	76/11153077
+Pata	4.62	-7.24	76
+Kangrassou	6.94	-4.83	81
+Aérokro	6.99	-4.55	81
+Béléouélé	7.83	-3.11	92
+Sokola	8.23	-2.83	92
+Zéngouanou	7.78	-5.39	90
+Kanidiovogo	9.70	-5.51	87/11153169
+Lomo-Nord	6.65	-4.98	81
+Ouanzanou	7.00	-5.65	96
+Gwarini	9.67	-7.81	77
+Kouakro-Bovouanso	7.84	-3.45	92/11153176
+Kpokpokouédouo	9.00	-2.77	92/11153175
+Siaou	7.57	-4.03	81
+Yaossédougou	8.25	-4.25	90
+Goretta	7.58	-6.09	96
+Léngué Kouadjokro	7.29	-4.62	81
+Massala-Barala	8.82	-7.93	97/2597334
+Kouakou Lékikro	6.83	-4.60	81
+Sokobo	7.59	-5.31	90
+Séguélé	9.52	-5.69	87/11153169
+Zéré	8.01	-3.02	92
+Assadué	7.98	-4.03	81
+Bafingdala	7.85	-7.67	97
+Gbambiasso	9.77	-6.37	87
+Gbonleu	7.11	-8.03	78
+Lékpépleu	7.23	-7.57	78
+Monleu	7.27	-8.05	78
+Aka-Ahoussikro	6.89	-4.24	81/11153158
+Mbala	8.66	-4.69	90
+Korkana	9.59	-5.01	87
+Amanikro	7.37	-4.06	81
+Kokossou	7.33	-3.66	81
+Kotou	10.41	-6.35	87
+Lagbora	8.49	-4.73	90
+Ngolondié	9.99	-7.39	77
+Orosaniso	8.82	-7.73	97
+Doyagouiné	7.23	-7.52	78/11153165
+Kangré	7.50	-5.36	90
+Madina	9.59	-5.79	87
+Tyédyarékaha	8.03	-5.10	90
+Kokorénou	7.55	-5.17	90
+Timbani	9.35	-7.06	77
+Kipiendouo	8.75	-3.07	92/11153175
+Ouompleupleu	7.28	-8.28	78
+Badio Kouamikro	7.68	-4.85	90
+Krodio	4.73	-7.49	76
+Mborono	8.25	-4.03	90
+Tiémpa	10.43	-6.54	87
+Abokro	7.46	-4.29	81
+Béréguhé	6.49	-6.65	96
+Gouinhouyé	6.92	-8.25	78
+Anhounzankro	7.28	-4.65	81
+Erakro	7.43	-4.34	81
+Korotou	9.03	-6.57	97
+Kéré	9.78	-7.71	77
+Zetodigba	6.91	-6.57	96
+Kénegbé	8.13	-6.68	97
+Séoulétié	7.77	-5.51	90
+Blagouin	7.69	-7.46	78
+Dyakouam	7.95	-2.79	92
+Gbétondié	7.81	-7.29	78/11153165
+Guédékipréa	6.73	-6.54	96/11153166
+Kolia	10.10	-6.13	87
+Promokro	7.79	-4.00	81/11153155
+Saguiahui	8.06	-3.33	92
+Tialaka	10.49	-6.34	87
+Angorankoua	5.41	-3.91	93
+Méblala	9.95	-7.14	77
+Nabédjakaha	8.77	-5.53	90/11153171
+Yaloba	7.77	-7.56	78
+Broufla	6.54	-5.80	96
+Logotan	8.01	-3.79	92
+Poabénéfla	6.57	-5.82	96
+Soublaké	4.37	-7.45	76/11153077
+Traonfla	7.46	-6.18	96
+Yebouékro	7.85	-5.06	90
+Zigbohouri	6.43	-5.92	95
+Abikro	7.81	-5.44	90
+Kéatouo	6.70	-8.25	78
+Farakoro	8.26	-4.43	90
+Godiabré	6.10	-5.89	95/11153083
+Konan Lékikro	6.90	-4.63	81
+Kora-Akissikro	7.49	-4.50	81
+Samango	9.66	-7.73	77
+Ahoutoukro	6.98	-4.33	81
+Diahibly	6.61	-8.23	78
+Konéla	10.30	-7.61	77
+Sisyan	9.38	-5.71	87
+Yakokoroko	8.07	-3.08	92
+Kanoukro	7.52	-4.99	90
+Kongodian	8.30	-4.50	90
+Sologo	9.35	-5.67	87
+Soundougoutou	8.08	-5.71	97
+Adjiéibango	7.95	-3.17	92/11153176
+Gô	8.03	-7.69	97
+Kamalo	7.85	-7.02	97
+Tiembly-Gloplou	6.96	-7.48	78/11153164
+Kangui	7.23	-7.95	78
+Nglobo	7.04	-4.84	81
+Saimimbo	7.05	-5.61	96/11153167
+Duibo	7.11	-5.29	81/11153154
+Ganhia	6.61	-8.14	78
+Napodiagouiné	7.25	-7.68	78
+Zèdè-Bossi	7.52	-5.46	90/11153170
+Kpakièpleu	7.31	-8.13	78/11153165
+Abakro	6.69	-5.25	98
+Akuvikro	6.55	-4.85	81
+Abo Kouassikro	7.17	-4.70	81
+Losogo	9.86	-7.98	77
+Assouman Diékro	7.84	-5.04	90
+Brayé	7.63	-3.36	92
+Konanblékro	7.87	-5.16	90/11153170
+Nongotyénékaha	9.52	-5.40	87
+Sahirou	7.28	-7.47	78
+Assokro	7.25	-4.35	81
+Kandéna	8.01	-3.08	92
+Morifingso	8.52	-7.28	97
+Akakobénankro	7.19	-3.04	92/11153176
+Gohoutouo	6.94	-8.02	78
+Kpabli	6.60	-8.49	78
+Yérékayekoko	8.14	-3.25	92
+Kaungoli Kouamekro	7.39	-4.75	81
+Aloukro	7.78	-4.80	90
+Tilgongon	9.92	-3.58	92
+Samorokaha	9.19	-5.57	87
+Takala	8.28	-5.05	90
+Tano Akakro	6.79	-4.59	81
+Fonvouanou	7.48	-5.29	90
+Lilé	9.38	-7.23	77
+Massasso	7.93	-7.78	97
+Niamina	10.07	-7.68	77
+Yéré Yéré	6.24	-3.42	94/11153078
+Dougouéleu	7.31	-8.16	78
+Gbantopleu	7.47	-8.40	78
+Morossankrou	7.54	-3.52	92
+Tianda	7.86	-5.83	97/11153172
+Yao	7.85	-4.64	90/11153170
+Fimana	7.79	-6.42	97/11153174
+Kappa	6.43	-5.59	95
+Mahouréboua	5.98	-5.64	95
+Mpana	10.27	-7.50	77
+Yaobilikouro	7.59	-3.51	92
+Assadeinkro	6.85	-4.36	81
+Gouabo	6.98	-3.92	81
+Klomikro	7.20	-4.46	81
+Balet	6.12	-4.46	82/11153160
+Tiédougou	10.10	-5.98	87
+Koko	5.26	-4.39	82
+Nata	7.29	-8.30	78
+Séizaibli	6.57	-8.42	78
+Konédougou	6.80	-7.09	78/11153164
+Samatigila	8.81	-5.89	87
+Tombougou	9.58	-6.51	87
+Gnonleu-Peusseutouo	6.93	-8.29	78/11153165
+Sammbakaha	9.41	-5.11	87
+Apobinou	7.84	-5.48	90
+Assuétifi	7.40	-3.03	92
+Kogona	9.62	-7.92	77/11153082
+Makua	6.65	-6.43	96/11153166
+Pokoundougou	8.28	-5.87	97
+Borohila	8.39	-3.73	92
+Abli Bonikro	6.60	-4.99	81
+Bingoro	8.00	-6.68	97
+Gendéma	8.10	-7.84	97
+Ouati	7.62	-3.93	81
+Katyonron	8.75	-5.60	90
+Madyalo	8.23	-7.36	97
+Amanakro	6.98	-4.66	81
+Gblan Koffikro	7.22	-4.45	81
+Gésaso	9.48	-7.87	77
+Kognonkaha	8.97	-6.12	87/11153169
+Ziglo	6.56	-7.80	78
+Bania	9.02	-3.17	92
+Bodou	9.04	-6.04	87
+Dioungonou	7.78	-4.91	90
+Kapé	8.53	-3.82	92
+Aouma	7.81	-4.42	81/11153155
+Assiéblénou	7.68	-5.20	90
+Gazolilié	5.91	-5.68	95
+Sando	7.41	-5.25	90
+Somana	8.10	-6.50	97
+Aloko Koffikro	7.27	-4.44	81
+Nyamantougoula	9.28	-7.74	77
+Sindé	8.44	-4.61	90
+Glégouiné	7.25	-7.53	78
+Affouékro	7.20	-4.99	81
+Dopleu I	7.10	-8.21	78
+Loukoukro	6.41	-5.37	95/11153083
+Barabarasso	8.99	-7.84	97/2597334
+Zuzua	6.62	-6.48	96
+Akoudjé	5.81	-4.82	82/11153160
+Poum	8.42	-3.50	92/11153175
+Gueukpopleu	7.42	-8.29	78
+Makankouamékro	6.59	-5.28	81/11153154
+Sandiébounga	6.50	-4.63	94
+Groumania	7.92	-4.00	81
+Langossou	6.46	-5.21	81/11153154
+Gueupleu	7.50	-7.61	78
+Kouadro Gbangakro	7.44	-4.98	81
+Likpilassié	5.14	-5.08	82/11153161
+Zambléfla	7.40	-5.96	96
+Soubrélilié	6.00	-5.43	95/11153153
+Tindérimé	10.55	-6.46	87
+Zanoukro	7.55	-4.32	81
+Solokou	6.44	-5.96	95
+Souafoué-Djéhou	7.60	-5.38	90/11153170
+Manidougou	7.68	-4.21	81
+Sékouaye	8.27	-2.81	92
+Angan Koffikro	7.51	-4.89	81
+Dabokréla	7.61	-3.66	92
+Kamarala	8.29	-5.82	97
+Kouabo	7.51	-4.94	90
+Kroupikro	7.44	-3.03	92/11153176
+Litio	9.37	-5.85	87/11153169
+Zangbopka	9.14	-5.78	87
+Konogo	8.53	-6.94	97
+Kotokoun	8.17	-4.42	90/11153171
+Madjan	5.14	-3.34	94
+Méampleu	7.04	-8.11	78
+Souleymanekaha	8.25	-4.83	90/11153171
+Golikro	6.92	-4.48	81
+Gouopleu	6.68	-8.33	78
+Adjiebo	7.30	-4.81	81
+Agbanou-Djoukoukro	7.92	-5.53	90/11153170
+Amoikro	6.41	-4.66	81/11153156
+Gbaga	9.72	-7.55	77/11153082
+Gouapoloulé	7.45	-7.50	78
+Morofidougou	7.88	-4.31	90
+Yao	7.67	-3.30	92/11153176
+Kahirou	7.35	-7.47	78
+Kalana-Bawé	9.72	-4.09	92/11153175
+Kouassikouma	8.05	-3.10	92
+Panayo	8.25	-3.26	92
+Pauly-Chantier	5.00	-6.28	76/11153075
+Bapo	5.26	-4.36	82/11153161
+Mborola-Banbarasso	8.47	-4.49	90
+Sinfla	6.84	-5.72	96
+Sorobo	8.08	-2.98	92
+Doubasso	10.69	-6.25	87
+Kouadi Prikro	7.44	-5.12	90
+Mbéri	6.96	-4.62	81
+N'Zokossou-Alloukro	7.45	-5.30	90/11153170
+Niayo Dégoué	6.16	-5.96	95
+Tiéménin	9.29	-4.48	87
+Danbaïra	9.39	-4.74	87
+Guéiyaopleu	6.85	-8.27	78/11153165
+Soro	7.71	-5.55	90
+Diangokro	7.23	-5.01	81
+Lénaré	8.10	-3.36	92
+Péré	7.73	-3.93	81
+Aké-Douanier	6.10	-4.43	82/11153160
+Kamara	9.44	-6.13	87
+Bédara	7.79	-4.32	81
+Konankro	7.39	-5.34	90
+Téhékaha	10.18	-5.97	87/11153169
+Doforonvogo	9.41	-5.80	87/11153169
+Gbohirou	7.37	-7.38	78
+Grépleu	6.63	-8.44	78
+Aklou Gbangbokro	7.67	-4.84	90
+Aourikro	8.01	-5.45	90
+Diakpo	6.95	-4.42	81
+Djonan Yakro	7.21	-4.60	81
+Sèh	4.75	-7.50	76/11153077
+Abo Blakro	7.09	-4.98	81
+Bevogo	9.58	-5.87	87/11153169
+Békora	6.64	-6.44	96
+Etilékro	6.61	-3.81	81/11153156
+Kongofon	5.48	-3.85	82
+Akouédo	5.35	-3.95	93
+Djamalakro	7.61	-4.82	90
+Niamienkro	7.22	-5.34	81
+Kolo	8.68	-4.77	90
+Pambassou	7.52	-5.48	90
+Touta	9.65	-3.95	92/11153175
+Achokoa	5.37	-3.84	82
+Fondi	6.71	-5.19	98
+Kouakou Kouadjokro	7.56	-4.69	90
+Saleye	8.24	-2.98	92
+Yébouakro	7.46	-3.39	92/11153176
+Zigofla	7.55	-5.97	96
+Kodogodji	5.42	-4.60	82/11153161
+Kétiébou	7.86	-4.45	90
+Mbazo	6.02	-5.36	95/11153153
+N'Zorékro	7.11	-3.21	94/11153078
+Petit-Abidjan	7.43	-3.19	92/11153176
+Lawampleu	6.92	-8.17	78
+Lindoukro	8.00	-4.07	81/11153155
+Zangbatouo	7.17	-8.27	78
+Gogouaguhé	6.57	-6.60	96
+Balladougou	8.83	-6.24	97/11153172
+Bangournan	8.01	-3.83	92
+Kouadiokro	7.68	-3.49	92
+Péhai-Zagna	7.05	-7.47	78/11153164
+Yébouébo	6.90	-5.01	81
+Djom	7.96	-3.06	92/11153176
+Guédéguhé	6.76	-6.43	96
+Mbam	7.41	-5.06	81
+Takassou	7.72	-4.78	90
+Akakro	7.83	-5.02	90
+Balala	9.44	-7.98	77
+Hyrré	4.65	-7.40	76/11153077
+Kodo	9.69	-3.29	92
+Swanso	8.35	-5.90	97
+Séguétiélé	9.50	-6.11	87
+Dahamien	6.92	-4.34	81
+Krayabo	7.19	-4.93	81/11153154
+Logbakro	7.56	-5.08	90
+Mouatouo	7.18	-8.25	78
+Trodelepleu	7.29	-8.18	78
+Atimabo	7.74	-3.84	81
+Esséyakro	6.80	-4.48	81
+Fonanvogo	9.36	-5.78	87/11153169
+Kalasi	8.68	-7.60	97
+Pohan	6.55	-7.94	78
+Tabouttou	5.19	-4.74	82
+Kéklobly	7.32	-7.30	78/11153164
+Biga	6.62	-6.49	96
+Abokosso	7.60	-3.60	92
+Bendéoua	7.75	-3.85	81
+Nafambéni	8.25	-2.71	92/11153176
+Bané	9.34	-4.93	90
+Bomassapla	7.78	-5.81	97/11153172
+Duanoufla	7.56	-6.08	96
+Kanango	7.46	-5.22	90
+Odiahé	7.47	-5.38	90/11153170
+Ahouniassou	6.65	-4.75	81
+Kouroukoro	7.95	-6.42	97
+Ndoumassi	7.85	-2.82	92
+Essankro	5.18	-3.34	94/11153079
+Féki	9.70	-3.56	92
+Gbélo	8.15	-7.76	97
+Kplonou	7.57	-4.71	90
+Seridyakaha	9.56	-5.58	87
+Atoukoukouakoukro	6.81	-4.44	81
+Diembékaha	8.92	-5.57	87/11153169
+Dobia	6.50	-6.67	96
+Gouan	5.78	-5.33	95/11153153
+Kouadiokro	7.75	-5.40	90
+Mahapleu II	6.86	-8.28	78
+Yakouakoukro	7.34	-5.40	90
+Koffi Yaokro	7.47	-4.46	81
+Kouanzra	7.22	-6.18	96
+Lokpasso	8.34	-5.79	97/11153172
+Saibo	7.44	-4.54	81
+Somba	7.81	-7.47	78
+Tidiala-Banbarasso	8.52	-4.29	90
+Zadéhe	8.27	-3.10	92
+Attekro	7.17	-4.80	81
+Koulomia	8.04	-4.19	90
+Sipridouo	9.42	-2.90	92/11153175
+Zikibouo	6.48	-6.33	96/11153166
+Bona	7.89	-6.60	97
+Darililié	5.94	-5.81	95
+Koguinan	6.68	-4.57	81
+Kénégbè-Sud	7.85	-6.59	97/11153174
+Lofiné	9.54	-5.68	87
+Mendéké	7.32	-5.24	90
+Toafla	7.65	-5.85	96
+Diollé	6.60	-8.38	78
+Ebouado-Un	5.17	-3.26	94
+Lénagnora	9.64	-4.15	92/11153175
+Bédiakro	6.44	-4.66	94
+Bantéadepleu	7.11	-8.15	78
+Bantégouen	7.46	-7.58	78
+Béoua-Zibiao	7.15	-7.45	78/11153164
+Fasoronzo	9.24	-7.73	77
+Bouakro	7.60	-4.73	90
+Diafouéfla	7.51	-5.84	96
+Foundo	9.96	-5.92	87
+Katokossou	7.72	-5.32	90
+N'Gbodo-N'Guessankro	6.94	-5.12	98/11153154
+Niémélilié	5.88	-5.60	95
+Talyan	9.58	-5.83	87
+Tron Hounien	7.11	-8.16	78
+Yéyaradougou	8.04	-4.21	90
+Assoko Yao	7.08	-4.99	81/11153154
+Kodiéna	7.08	-3.05	92
+Sangbwani	9.26	-7.13	77
+Takanazo	8.35	-5.80	97
+Tiékorodougou	9.03	-7.27	77
+Wafyakaha	9.27	-5.61	87
+Takoro	4.68	-6.84	76/11153077
+Tiapleu	7.50	-8.07	78
+Dieya	6.63	-8.17	78
+Famankaha	9.57	-5.70	87
+Nandala	8.10	-6.42	97
+Dabé	8.76	-6.92	97
+Ali Alikro	7.38	-5.04	81
+Bérédi	5.91	-5.50	95
+Gouanfla	7.42	-5.97	96
+Guédoloupleu	7.14	-8.29	78
+Kossandougou	7.71	-4.17	81
+Nyangbagala	8.27	-5.82	97
+Djembé	9.08	-6.38	97
+Kassérégué	10.29	-5.64	87
+Danoa	9.69	-3.08	92
+Labo	7.27	-4.87	81
+Roussé	7.83	-5.70	90
+Tinguédougou	8.47	-4.70	90/11153171
+Bieupleu	7.39	-8.37	78
+Lagbayo	8.46	-3.75	92
+Soungassi	6.63	-4.57	81
+Ségbévi	6.01	-4.29	82/11153160
+Bodo	8.44	-3.85	92
+Doualéba	7.82	-7.56	78
+Douéleu	6.68	-8.39	78
+Késédougou	9.30	-7.87	77
+Lawa-Carrefour	9.45	-4.78	87/11153177
+Lopolessédougou	8.25	-4.56	90
+Adikro	7.76	-4.85	90
+Adjuassou	7.48	-5.10	90
+Adjué	5.19	-4.55	82
+Kpanleu	6.71	-8.35	78
+Sinbilimi	8.12	-2.96	92
+Wandérama	8.17	-4.04	90
+Gozanvogo	9.49	-5.70	87/11153169
+Kamaséla	8.26	-7.73	97
+Kamepleu	6.94	-8.27	78
+N'Gonwo	8.22	-6.88	97/11153174
+Nonkouagnon	5.46	-4.27	93
+Sokpokaha	9.17	-5.68	87
+Bondoukou Pri	7.59	-5.27	90
+Fassapla	7.80	-5.89	97
+Godégouin	7.43	-7.52	78/11153165
+Soh Kouamikro	7.67	-4.76	90
+Adi Koffikro	7.22	-4.64	81
+Bakoutié-Yao-Fiéni	7.81	-3.11	92/11153176
+Dagbaso	8.21	-5.85	97
+Gonbodougou	8.51	-4.15	90
+Lakpolo	9.48	-5.57	87
+Ligbiso	8.13	-5.65	97
+Agoua-Kongokro	7.58	-4.90	90/11153170
+Brofouédou	7.23	-3.04	92
+Gogo-Saga	9.68	-3.65	92/11153175
+Koumabo	7.61	-5.41	90
+Séizra	7.45	-6.02	96
+Abéma	8.10	-2.77	92/11153176
+Elokobabo	5.18	-2.92	94/11153079
+Fononkaha	8.78	-5.19	90
+Klobli	6.50	-8.50	78
+Korédidia	6.52	-6.60	96/11153166
+Kouamébonikro	7.71	-3.37	92/11153176
+Sangué	8.10	-2.82	92/11153176
+Toumounou	6.96	-4.43	81
+Vafindougou	8.77	-7.69	97
+Danta	7.03	-8.17	78
+Ouossézué	7.65	-5.22	90
+Paraka	9.32	-4.62	87
+Adiamara	7.72	-2.90	92/11153176
+Anouan Kouamikro	7.23	-4.99	81
+Fitalssou	7.48	-4.89	81
+Kaffiné-Banbarasso	8.54	-4.33	90
+Kanassi	7.94	-2.83	92
+Mamidougou	7.88	-4.40	90
+Bahérémi	7.59	-3.97	81/11153155
+Bazra	7.58	-6.38	96
+Fanala	9.94	-8.02	77
+Zanfouefla	7.13	-5.82	96
+Gueutiagbeupleu	7.31	-8.25	78
+Basso	10.48	-6.27	87
+Tiètan	7.92	-3.07	92
+Dinégouiné	7.15	-7.53	78
+Krokokro	6.64	-4.77	81
+Tianhana	10.23	-6.29	87
+Tollakro	5.91	-4.94	82/11153160
+Béhéké	7.73	-5.26	90
+Béséréguhé	6.49	-6.50	96
+Mlan Kouassikro	7.52	-4.97	90
+Niamien	7.51	-3.02	92/11153176
+Singouin	7.48	-7.47	78/11153165
+Tiékouboura	7.79	-3.44	92
+Didibobli	6.88	-6.98	96/11153166
+Doho	6.62	-8.40	78
+Langba	6.97	-4.68	81
+Louwaha	9.57	-5.80	87
+Sarakakro	7.50	-5.06	90
+Tasourouboua	6.56	-6.60	96
+Abraco	5.27	-4.46	82
+Bounda	8.08	-7.95	97
+Mazéla	10.19	-7.55	77
+Assé Blédoukro	7.39	-4.98	81
+Gaotè	7.72	-7.47	78
+Guétta	7.29	-8.26	78
+Kouaminakro	7.78	-4.39	81
+Lapleu	7.26	-8.13	78
+Priké Somolo	7.94	-5.21	90
+Zodji	6.02	-3.91	00
+Bézro	6.82	-5.19	98/11153154
+Kavala	7.78	-6.46	97
+Takana-Dioulasso	8.43	-4.68	90
+Zogbeu	6.79	-8.29	78
+Béta	7.79	-7.44	78
+Krébio-Kessié	7.82	-2.85	92/11153176
+Nianélékaha	9.42	-5.61	87
+Sayébo	7.63	-5.30	90
+Kayoulo	8.38	-4.75	90
+Missimahana	10.30	-7.42	77
+Souloumana	8.02	-6.39	97
+Bofrébo	6.61	-4.82	81
+Diangala	9.17	-4.82	87
+Gueidépleu	6.67	-8.42	78/11153165
+Kankassua	7.59	-3.13	92
+Kehi	10.24	-7.56	77
+Kouassi Golikro	7.76	-5.19	90
+Nouffoukro	7.42	-3.65	81/11153155
+Oualou-Gouékan	8.01	-7.79	97/2597334
+Tomba	9.81	-6.14	87
+Sangwani	9.89	-7.36	77
+Wangaré	8.22	-3.05	92
+Yenguébo	7.60	-4.72	90
+Dienzoukro	7.39	-4.06	81/11153155
+Amapo	7.71	-3.72	92/11153176
+Gbangaoukan	7.71	-5.32	90
+Kodianikro	6.99	-4.41	81
+Souhouo	10.11	-6.10	87/11153169
+Sérébou	7.94	-3.94	81
+Gouakpalé	7.37	-7.61	78
+Nandé Klokro	7.45	-4.58	81
+Tiesso	7.52	-5.52	90
+Assenzé	7.68	-5.26	90
+Dahioké	4.77	-7.53	76
+Diokagouiné	7.20	-7.79	78/11153165
+Garaoua	7.70	-3.37	92
+Ouinéfla	7.59	-5.88	96/11153167
+Silakoro-Sokourala	8.90	-7.61	97/2597334
+Assempanayé	7.34	-3.29	92
+Kanapleu	7.24	-8.25	78
+Kangakro	7.41	-3.48	92
+Lôlou	8.18	-5.62	97
+Niamassou	6.74	-4.65	81
+Diamalabo	6.58	-4.68	94
+Kpoti-Takikro	7.75	-5.10	90/11153170
+Sangbélédougou	8.16	-4.18	90
+Aounyassou	7.44	-5.37	90
+Nazewekaha	8.96	-6.03	87/11153169
+Yomipleu	6.69	-8.40	78/11153165
+Bassa-Yébouessou	6.77	-4.76	81
+Blédi	7.15	-7.37	78/11153164
+Lagbokaha	9.35	-5.43	87/11153169
+Nimbo-Sama	7.72	-7.53	78/11153165
+Baranzan	8.50	-7.63	97
+Guézon-Kirou	7.19	-7.43	78/11153164
+Pétessou	7.56	-5.07	90
+Angbannikro	7.37	-4.63	81
+Kouassi Kokro	7.38	-5.38	90
+Nétoulou	10.12	-6.16	87/11153169
+Kopingué	8.95	-3.18	92
+Niagbaméko	6.09	-5.69	95
+Samakona	9.97	-7.22	77
+Tuéifla	7.62	-5.91	96
+Dankouampleu	7.45	-8.39	78
+Faala	10.21	-5.66	87
+Gouramba	8.03	-6.98	97
+Kakoloko	9.24	-5.59	87
+Lélouroukaha	9.61	-5.48	87/11153169
+Nékro	6.91	-4.94	81
+Akproabo	7.64	-5.31	90
+Sienso-Koroni	9.31	-7.10	77
+Tontonou	6.55	-4.92	81
+Zandougou	9.08	-7.10	77
+Nioumassi	7.54	-2.97	92
+Takra Adiekro	7.88	-5.38	90
+Bita	7.60	-6.33	96
+Djé Nzoukre	7.22	-4.99	81
+Farala	9.77	-7.95	77
+Nda Kofi Yabouékro	7.01	-5.57	96
+Sékré-Bango	7.93	-3.28	92
+Yanvo	7.76	-3.11	92
+Daboukro	7.55	-3.51	92
+Gnonssiéra	9.61	-3.07	92/11153175
+Guéfra	6.65	-6.55	96
+Korlokaha	9.11	-5.25	90/11153171
+Baroco-Manois	5.72	-5.24	95/11153153
+Bolo	7.98	-6.71	97
+Kassiogouiné	7.17	-7.62	78
+Lékparédouo	9.24	-2.88	92/11153175
+Tabakoroni	8.42	-6.57	97
+Tiendiebo	7.60	-5.55	90
+Blizreu	7.25	-8.21	78/11153165
+Méti	7.88	-2.80	92
+Assengou	7.21	-5.03	81
+Kabogo	10.33	-5.77	87
+Touroudio	10.23	-7.16	77/11153080
+Zanzan	7.96	-2.83	92
+Mafou	5.99	-4.05	82
+Sidougou	8.20	-7.78	97
+Tagouanon	8.42	-4.42	90
+Téra	7.47	-6.22	96
+Abbo-Kénégny	7.16	-4.16	81/11153155
+Broukro-Banouan	7.35	-3.32	92/11153176
+Dagodio	6.16	-6.09	95
+Kinkélédougou	8.35	-4.48	90
+Kosagi	8.21	-8.10	97
+Wangali	8.05	-5.48	90
+Déagbalopleu	7.22	-8.14	78
+Yao Kouadiokro	6.48	-5.06	81
+Amianou	7.60	-5.04	90
+Fwala	8.16	-7.51	97
+Ongourakro	8.03	-5.32	90
+Lagazé	5.91	-5.46	95
+Zilébli	6.33	-8.14	78
+Assekro	7.37	-4.60	81
+Boudi	7.95	-2.90	92
+Neungou	9.28	-7.22	77
+Tiabolébly I	6.58	-8.49	78
+Akakro	6.64	-5.11	81
+Krébio-Domiambra	7.78	-2.87	92/11153176
+Vahibasso	7.95	-7.76	97
+Yaokro	7.40	-5.03	81
+Douadori	8.18	-4.10	90
+Fétékro	7.81	-4.69	90
+Mamouya	8.88	-7.54	97
+Proponou	7.13	-5.28	81
+Angokoun	7.64	-5.23	90/11153170
+Biguilaye	9.59	-3.83	92/11153175
+Dyoulasouba	7.99	-6.92	97
+Katyorkpo	9.23	-5.74	87
+Akayao	7.70	-3.38	92
+Bafimé	9.46	-5.56	87
+Ngolodougou	8.40	-7.63	97
+Sokoro	7.84	-4.95	90
+Souafoué-Djacohou	7.59	-5.36	90/11153170
+Vononloho	10.12	-6.00	87/11153169
+Finésséguédougou	8.31	-4.57	90
+Fété	4.90	-7.57	76
+Iroutou	4.68	-7.52	76
+Lama Amanikro	7.94	-4.92	90
+Minyindyéni	8.87	-6.78	97
+Takra Mangouakro	7.87	-5.38	90
+Zagbalédé	5.12	-5.28	82
+Boblénou	7.76	-5.00	90
+Dakro	7.65	-3.51	92
+Dibinou	7.85	-5.44	90
+Divripo	5.71	-5.02	95/11153153
+Kamahi	7.77	-7.11	78/11153165
+Kinkémougosso	8.31	-4.41	90
+Kéklé Kouakoukro	7.66	-4.91	90
+Sougbono	8.57	-4.68	90
+Sélakro	7.80	-5.18	90
+Dyègbè	9.50	-5.64	87
+Kouassi Nguessankro	7.06	-4.85	81
+Zolongo	8.38	-3.32	92/11153176
+Agonassou	7.50	-5.60	90
+Gagoué	5.67	-5.76	95/11153153
+Iki	7.63	-5.14	90
+Koningbélo	8.99	-7.88	97
+Ouéréniagbéré	7.92	-4.43	90
+Pané	7.29	-7.46	78
+Sanzanou	10.34	-7.68	77/11153080
+Vaidougou	8.22	-7.92	97
+Agba-Kouassikro	7.94	-5.48	90/11153170
+Bahibli	6.86	-7.00	96/11153166
+Gomo	7.42	-5.07	90
+Lomo-Soukpèbo	7.52	-5.22	90/11153170
+N Gotran	7.67	-5.53	90
+Souafouè-Kouékro	7.59	-5.39	90/11153170
+Tangoa	8.27	-5.78	97
+Ahoundjo	7.47	-5.37	90/11153170
+Bamela	7.83	-5.32	90
+Bopri	7.63	-4.77	90
+Farafing	8.08	-6.67	97
+Kohara	8.15	-5.02	90
+Mimballa	8.30	-7.57	97/2597334
+Ndakro	7.86	-5.56	90
+Siaboukro	7.60	-4.93	90
+Suibonou	7.64	-4.98	90
+Bassampounou	7.83	-3.33	92
+Gagouin	7.46	-7.59	78/11153165
+Gro	7.79	-5.23	90
+Kouakou Krémékro	7.99	-5.29	90
+Lagboro	8.09	-4.44	90
+Monogaga	4.81	-6.45	76
+Nakala	8.46	-4.27	90
+Prikro	8.10	-5.49	90
+Atonihio	6.09	-6.01	95/11153083
+Bohfla	7.64	-5.94	96/11153167
+Daoulé	7.74	-7.43	78
+Diégokro Akété	7.50	-5.23	90
+Elosso	5.77	-4.81	82/11153160
+Sénoufla	7.52	-6.37	96
+Ando-Dougba	7.27	-5.34	90/11153170
+Boupleu	6.95	-8.27	78
+Bérédougou	9.50	-7.42	77
+Kaforo	9.29	-5.67	87
+Kofi Kofikro	7.65	-4.85	90
+Kouéro	9.79	-3.46	92
+N'Gbédjo-Kongodja	7.54	-5.35	90/11153170
+Okabonou	7.36	-4.99	81
+Totokro	7.23	-5.12	81
+Adioumanikro	6.86	-4.66	81
+Akanangbo	7.55	-3.89	81
+Atrokro	7.59	-4.82	90
+Déhé	7.32	-8.35	78
+Gbontépleu	6.97	-8.23	78
+Gounpar	9.45	-2.92	92
+Ngala	8.36	-4.36	90
+Yazermi	6.46	-6.01	95
+Anhounzankro	7.74	-4.77	90
+Kanoua	7.53	-5.13	90
+Kouadio-Tanoukro	7.53	-5.08	90
+Pato	7.33	-5.34	90
+Djidjiri	5.82	-5.62	95/11153153
+Kouadiokro	7.94	-5.44	90
+Kouadjo Miankro	7.76	-5.01	90
+Kouassiblédiékro	7.45	-5.10	90
+Gbéléla	9.66	-7.71	77
+Iribasso	10.61	-6.34	87
+Katiola	9.66	-7.62	77
+Kouakou Oussoukro	7.52	-5.09	90
+Nagabaré	8.14	-2.94	92
+Pétébonou	7.47	-5.35	90
+Abou-Sékakoi	6.16	-3.83	82
+Karafiné	8.99	-5.71	87
+Lédou	5.91	-5.45	95
+Nianoufra	6.37	-5.41	95
+Paraladougou	8.41	-4.71	90
+Adioblessou	7.49	-5.34	90
+Batrouan	6.54	-6.63	96
+Bongrabo	7.70	-4.85	90
+Doualeu	7.34	-8.37	78
+Gondodougou	8.19	-8.13	97/2597334
+Kabia	6.07	-5.83	95
+Kobenagalé	8.04	-3.87	92/11153176
+Kondoukro	7.46	-5.07	90
+Niakpalilié	5.93	-5.68	95
+Néguidougou	9.13	-6.72	87
+Tétindougou	8.53	-4.31	90
+Adiogouansou	7.55	-5.28	90
+Ataram	7.94	-3.01	92
+Bogomougou	9.91	-6.10	87
+Poyably	6.50	-8.39	78
+Zanikaha	10.30	-6.25	87
+Alokokro	8.08	-5.44	90
+Ancien	7.76	-5.70	90/11153170
+Ando Blékro	7.27	-5.33	90
+Assankro	7.33	-5.02	81
+Ayabo	7.70	-4.83	90
+Diongonoua	7.55	-5.25	90
+Klotou	4.55	-7.19	76
+Ndouakro	7.80	-5.28	90
+Ouffouékro	7.49	-4.80	81/11153154
+Pougouvagné	8.09	-2.96	92
+Soklodogba	4.87	-7.58	76
+Yapo Kouakoukro	7.73	-4.90	90
+Godayo	5.75	-6.10	76
+Anikro	6.63	-5.11	81
+Booro-Kessienko	8.94	-7.88	97/2597334
+Donkoi	5.62	-3.95	82/11153160
+Suala	7.88	-6.63	97
+Toukro	7.77	-6.44	97
+Kouamé Yaokro	7.69	-5.22	90
+Ouagalilié	6.03	-5.78	95
+Plioua	6.84	-4.48	81
+Douéleu	6.88	-8.20	78
+Zala	8.21	-7.62	97
+Ziouébli	6.65	-8.44	78
+Zodofouma	8.43	-8.06	97
+Gouiméré	7.87	-3.33	92
+Grand Tabu	4.45	-7.31	76/11153077
+Korogola	9.21	-4.82	87
+Sinigoro	7.99	-7.00	97/11153174
+Sinkoro	8.28	-7.89	97/2597334
+Kona	8.86	-7.42	77
+Apangokro	6.93	-5.02	81
+Douakankro	7.61	-4.95	90
+Kourbini	9.26	-2.86	92/11153175
+Mamouroudougou	8.72	-7.34	77
+Akokoro	6.78	-3.51	94
+Kongoué Kouadjokro	7.03	-4.84	81
+Némélok	9.39	-5.44	87
+Téko	7.86	-3.13	92
+Godéléhéri	5.81	-5.31	95
+Kolo	9.30	-5.55	87/11153169
+Kouamé-Dari	7.67	-2.93	92
+Ladanakaha	9.60	-5.48	87
+Siarédougou	7.72	-4.30	81
+Trozandepleu	7.22	-8.18	78
+Vayaso	8.06	-7.91	97
+Benvé	8.25	-7.90	97
+Dyakala	7.89	-6.53	97
+Ebotiam	5.15	-3.43	94
+Gboton	9.43	-4.59	87/11153177
+Kogwéna	9.50	-7.97	77
+Ndana	8.18	-5.04	90
+Toulo	8.15	-7.40	97
+Batcha	4.80	-7.03	76/11153077
+Dagnamadouo	9.27	-2.84	92/11153175
+Déblékro	6.87	-4.48	81
+Kayabo	6.74	-4.74	81
+Tété	8.58	-6.88	97
+Vagouiné	7.14	-7.74	78
+Amonkro	6.60	-4.23	81/11153156
+Kikiouéré	7.88	-2.86	92
+Kouami-Kofikro	7.52	-4.02	81
+Navonongokaha	9.33	-5.56	87
+Dyédougou	8.32	-5.96	97
+Kadiéoulé-Sobara	8.43	-4.55	90
+Nzué Foufoué	7.72	-3.85	81
+Ouonsorikaha	9.44	-5.43	87/11153169
+Somalassou	7.74	-4.84	90
+Dempleu	7.23	-8.19	78
+Faala	8.34	-7.76	97
+Koi Kouassikro	6.98	-5.04	81
+N'Drossou	6.36	-4.54	81/11153156
+Ouahi	7.82	-6.65	97
+Sanguiébo	8.13	-2.65	92
+Karago	5.03	-6.35	76/11153075
+Kpanzégbeupleu	7.12	-8.17	78
+Kpobikro	7.40	-4.54	81
+Sebia Yao	5.32	-3.84	93
+Fangoli-Sokoro	8.26	-4.37	90
+Gbandé	8.05	-3.14	92
+Pongokofikro	7.78	-4.43	81
+Sadiadougou	5.10	-6.04	76/11153075
+Banonon	9.44	-4.74	87
+Bouempleu	7.18	-8.17	78
+Fononvogo	9.67	-5.54	87
+Ganzra	7.42	-6.05	96
+Grand-Djoro	4.63	-7.06	76/11153077
+Panakalo	8.20	-4.34	90
+Yoboua-Allanikro	6.96	-4.84	81/11153154
+Bontro	7.40	-8.32	78
+Diakoro	7.91	-4.50	90
+Kisankaha	9.44	-5.28	87
+Atissa	8.31	-4.44	90
+Koumabo	7.52	-5.06	90
+M'Brakro	6.63	-3.83	81/11153156
+Touroni	9.40	-7.78	77
+Toutié	8.21	-7.87	97
+Angoua	7.69	-5.20	90/11153170
+Assamoikro	6.94	-4.99	81
+Békoso	8.10	-7.88	97
+Farako-Moambasso	8.89	-7.73	97/2597334
+Nagbélékaha	9.23	-6.10	87
+Lengékro	7.85	-6.65	97
+Masédougou	8.47	-8.01	97
+N'Golokaha	10.09	-6.06	87/11153169
+Ipouata	7.03	-8.26	78
+Dioziamba	7.12	-7.58	78
+Ganzon	7.02	-7.42	78/11153164
+Gaponoroguhé	6.51	-6.60	96
+Kokoyakro	7.69	-3.49	92/11153176
+Lassinkro	7.70	-5.30	90
+Dienguéré	8.84	-7.75	97/2597334
+Kongokro	7.95	-5.40	90
+Saye	9.45	-3.34	92
+Tindrima	9.05	-7.56	77/11153082
+Boka Kouamikro	7.71	-4.72	90
+Zinampleu	6.89	-8.22	78
+Bekouenkro	7.26	-5.04	81
+Béséré	4.58	-7.31	76
+Yoboué Ndolikro	7.23	-4.67	81
+Kpéapleu	7.10	-8.23	78
+Sébédian	8.86	-7.06	97
+Datékroum	7.71	-3.01	92
+Kroué Golikro	7.16	-4.67	81
+Sanganamé	9.69	-3.57	92/11153175
+Yapoidiovogo	9.70	-5.48	87/11153169
+Sakoumadougou	9.70	-6.03	87
+Ndola	9.73	-7.65	77
+Kabévogo	9.40	-5.89	87/11153169
+Zanapkokaha	9.38	-5.63	87
+Angwakro	8.01	-5.43	90
+Douhozon	6.53	-8.33	78
+Adjoumanibango	7.77	-3.32	92/11153176
+Banzandepleu	7.16	-8.22	78
+Dadiassé-Abrikokro	7.44	-2.96	92/11153176
+Diékékro	6.54	-5.02	81
+Féna	8.17	-7.25	97
+Kodia-Essékro	7.35	-4.32	81/11153155
+Sogovagné	8.04	-3.17	92/11153176
+Sotité	9.33	-3.17	92
+Ahuakré	5.61	-4.86	82
+Sabi	8.18	-2.88	92
+Tangafla	9.56	-5.94	87/11153169
+Bakpani	6.60	-8.40	78
+Nyanzongo	9.26	-7.08	77
+Sagui-Konankro	7.42	-4.73	81/11153158
+Bayola	8.13	-7.93	97
+Diédou Ahounzé	7.87	-5.33	90
+Kèsianko	8.89	-7.82	97
+Allahin	5.63	-4.20	82
+Babiahan	5.96	-4.22	82/11153160
+Bromankoté	9.32	-3.03	92/11153175
+Digo	6.01	-5.47	95
+Diéigalafla	7.55	-5.89	96
+Gbadougou	8.32	-4.34	90
+Borobadougou	8.69	-6.96	97
+Gbénimanso	8.20	-7.61	97
+Kokotikro	7.96	-5.41	90
+Niro	4.64	-7.45	76
+Apiakro	7.62	-5.24	90
+Doyagouen	7.43	-7.43	78
+Koffi Sébrégbékro	7.49	-3.70	81
+Lémèhèkaha	9.27	-5.64	87
+Sangadjokaha	8.67	-5.67	90/11153171
+Bokassou	7.01	-5.58	00
+Issoufkro	6.21	-3.27	94/11153078
+Kaako	8.21	-7.26	97
+Yorogoué	7.48	-7.39	78/11153165
+Badessankro	7.67	-4.01	81/11153155
+Koubikro	6.93	-4.64	81
+Ndolé-Yébouékro	7.16	-4.58	81
+Gbangaoupri	7.74	-5.29	90
+Yao Bango	7.81	-3.38	92
+Bazaga	6.48	-6.61	96
+Essientoa	7.71	-3.49	92
+Govitan	9.87	-3.73	92
+Lèwolokaha	9.49	-5.52	87
+Tyéso	8.44	-6.59	97
+Banié	9.69	-3.40	92/11153175
+Niandagui	9.26	-2.90	92
+Mongokro	6.70	-5.05	81
+Atchin	7.05	-5.02	81/11153154
+Dyéndana	9.52	-5.60	87
+Fangoli-Sokoura	8.20	-4.39	90
+Labazoubia	6.63	-6.50	96
+Massa	6.65	-6.54	96
+N'Gamonsso	7.90	-7.65	97/2597334
+Zoueupleu	7.24	-8.13	78/11153165
+Mangorosso	8.20	-4.35	90
+Néma	7.85	-3.37	92
+Gbagrélilié	5.88	-5.79	95
+Kouyafla	7.49	-6.21	96
+Kpanguidouopleu	7.31	-8.23	78/11153165
+Méhidan	9.76	-3.78	92
+Kanlo	9.01	-7.50	77
+Koumingékaha	9.44	-5.51	87
+Ndodougou	7.66	-4.21	81
+Sohouba	7.76	-7.39	78
+Dadié Kouassikro	6.71	-4.61	81
+N'Chompo	5.99	-4.26	82/11153160
+Aféri	7.75	-3.52	92
+Katanvogo	9.43	-5.77	87
+Akrifoukro	7.49	-4.35	81
+Dariniani	10.44	-6.38	87
+Goli	7.06	-4.45	81
+Kongwékoro	8.31	-7.87	97
+Languira	7.68	-4.68	90
+Pessondougou	8.48	-4.62	90
+Saota-Sokoro	9.68	-4.14	92/11153175
+Djandoubango	7.88	-3.21	92/11153176
+Gbogbobo	6.38	-5.26	81/11153154
+Kouamé-Boussikro	7.48	-4.01	81
+Kouassikrokouri	7.56	-3.92	81
+Assuankokro	5.22	-3.28	94
+Bakroukro	6.69	-5.06	81
+Bopri	7.34	-5.10	81
+Gbonkaha	9.54	-5.64	87/11153169
+Kpato-Djamalabo	7.11	-5.29	81/11153154
+Yakbedougou	8.97	-7.58	77
+Ehoussou	5.24	-3.26	94
+Fassou	7.01	-5.30	98/11153154
+Kondo-Koffikro	6.99	-4.45	81
+Kazyomon	8.94	-6.12	87
+Lingékoro	8.15	-6.47	97
+Gasso	7.95	-7.70	97
+Glayogouin	7.43	-7.44	78/11153165
+Katégé	9.56	-5.87	87
+Goli	8.07	-2.84	92
+Kouassibilédougou	7.74	-3.73	92
+Baadala	8.10	-7.27	97
+Kouakoublékro	7.69	-5.31	90/11153170
+Nitiadougou	9.54	-6.24	87
+Tjokoronidougou	8.67	-7.38	97
+Aboua-Comoékro	7.55	-3.99	81/11153155
+Allékran	6.92	-5.61	96/11153167
+Bogoba	8.23	-6.91	97
+Diaradougou	9.03	-6.35	97
+Kpampleu	7.44	-7.80	78
+Lomono	9.28	-4.61	87
+Brodjé	4.96	-6.07	76/11153075
+Kagui	7.32	-7.69	78/11153165
+Kissabo	7.59	-4.86	90
+Koriani	10.06	-7.74	77
+Niona	9.85	-3.38	92
+Aley	6.97	-5.50	98
+Borozonba	8.39	-5.84	97
+Chienhodi	8.24	-2.69	92
+Noumouzou	5.15	-4.91	82
+Tagrouparéhouin	5.95	-5.77	95
+Zo	8.17	-7.60	97
+Ahoungnanou	7.20	-4.93	81
+Blawara	8.95	-5.65	87
+Dougbé	8.89	-7.79	97
+Drodougou	8.28	-8.13	97
+Tchiolélévogo	9.49	-5.83	87/11153169
+Békaha	10.27	-5.66	87/11153177
+Djéléboué	5.87	-5.73	95
+Logota	9.44	-4.39	87/11153177
+Nanbirgèkaha	9.53	-5.19	87
+Sarakorodougou	9.14	-7.52	77
+Somina	7.91	-6.71	97
+Anponou	8.21	-3.03	92
+Assouakro	6.51	-5.14	81
+Dabokria	7.83	-4.36	81
+Kolokpo	9.75	-5.99	87
+Tyasédougou	8.33	-5.85	97
+Koflandé	9.09	-3.16	92
+Médina	5.30	-3.49	94
+Baradougou	8.34	-5.74	97
+Kouffouo	8.02	-2.95	92/11153176
+Mampleu	6.63	-8.38	78/11153165
+Nyondjyé	8.85	-6.48	97
+Tyenko	8.23	-7.57	97
+Yassuikro	6.99	-4.69	81
+Akafou-Ndrikro	7.64	-4.39	81
+Fembiasso	9.64	-6.93	77
+Fiéla	9.95	-7.45	77
+Touloukoro	7.82	-6.20	97
+Biénou	9.82	-3.19	92
+Dantomba	7.77	-7.54	78
+Kouébo-Kan	7.48	-5.58	90/11153170
+Lozonlé	7.16	-7.61	78
+Yapokro	5.37	-3.40	94
+Akayakro	7.72	-5.51	90
+Koblékro	7.70	-4.92	90
+Niamiébo	7.44	-5.25	90
+Okouguié	6.04	-4.11	82/11153160
+Yakpabo-Kpangbassou	6.99	-4.91	81/11153154
+Baralokaha	9.51	-5.35	87
+Dozéré	7.52	-7.45	78/11153165
+Ouokoukro	7.51	-4.38	81
+Iraté	4.76	-7.56	76
+Kilakro	7.77	-4.57	90
+Soungoukaha	9.63	-5.46	87/11153169
+Allekro	5.36	-3.21	94
+Bakro Sakassou	7.05	-5.10	81
+Djéyénin	9.57	-4.99	87/11153177
+Douna	8.09	-6.54	97
+Koffi Ahoussoukro	6.73	-4.63	81
+Panangana	8.51	-4.40	90
+Péyétonkaya	8.93	-5.66	87
+Dila-Kouakoukro	7.88	-5.37	90
+Korokobango	7.67	-3.13	92/11153176
+Ngata Kongouakro	7.96	-5.29	90
+Baboué	5.89	-5.83	95/11153153
+Bakoundougou	8.37	-5.91	97
+Bohioué	7.75	-7.49	78
+Kolon	8.27	-7.22	97
+Troupoungo	9.31	-5.74	87
+Téréniédougou	7.99	-4.25	90
+Achi-Brou	6.02	-4.45	82/11153160
+Danbé	8.07	-3.01	92
+Glogleu	6.97	-8.08	78
+Konan-Tchimoukro	7.02	-4.74	81/11153158
+Kouloumitan	9.62	-4.21	92/11153175
+Sokoura	8.10	-6.59	97
+Totimbo	7.77	-4.98	90
+Ahi Bango	7.83	-3.25	92
+Boni Andokro	6.73	-4.91	81
+Diatényoa	6.05	-5.93	95
+Fia	8.88	-4.14	87
+Godoufouma	8.19	-7.68	97
+Soussoubo	7.74	-5.21	90
+Faramoukro	7.50	-3.85	81
+Kamélézo	10.00	-7.11	77
+Malaga-Lolohui	8.01	-2.94	92/11153176
+Ménéménétou	8.13	-5.63	97
+Bloukro	7.68	-4.83	90
+Diamélanzué	7.55	-5.53	90
+Gahapleu	7.24	-8.34	78
+Kyohan	8.53	-5.12	90
+Sénzénou	7.72	-4.88	90
+Tiékélédougou	8.36	-4.72	90
+Kétongouiné	7.15	-7.56	78
+Prozi	7.48	-6.78	96
+Séna	7.84	-6.56	97
+Maandouni	9.80	-7.88	77
+Patarakaha	9.40	-5.63	87
+Soungra	6.91	-4.56	81
+Babango	7.74	-3.25	92
+Famitiéguélé	10.11	-6.05	87/11153169
+Néendougou	9.04	-7.80	97
+Djongo	9.42	-5.05	87/11153177
+Ouassou	7.56	-5.15	90
+Aboyo	5.97	-5.81	95
+Ahua	5.20	-4.43	82
+Doudoukro	5.34	-3.33	94
+Epononkro	7.22	-3.36	94/11153078
+Monébo	7.58	-5.43	90
+Négéla	9.40	-7.74	77
+Mangofi	7.47	-5.22	90
+Mitichi	6.17	-4.34	82/11153160
+Kassanblé	8.62	-4.59	90
+Attienkonankro	7.59	-5.16	90
+Kouamé-Bonou	6.68	-5.12	81
+Niando	9.73	-3.42	92
+Abayansi	7.59	-5.57	90
+Aman-Pokoukro	6.94	-4.77	81
+Apokro	7.60	-5.19	90
+Tissélé-Noumousso	8.32	-4.54	90
+Akessémossou	6.62	-4.70	81
+Bana	9.03	-5.86	87
+Djavahana	9.21	-7.88	77/11153082
+Findéné	8.66	-4.77	90
+Kouakoutankrou	7.49	-3.00	92
+Somlakro	7.40	-5.00	81
+Adjacouti	5.19	-4.56	82
+Dohouan	6.55	-6.59	96
+Goba	7.25	-7.83	78/11153165
+Koubi	7.03	-5.64	96
+Tibéguélé	8.05	-4.64	90
+Arrikoho	6.07	-4.51	82/11153160
+Konzié	9.47	-3.40	92
+Kouadio-Amanikro	7.69	-4.35	81/11153155
+Louholo	10.29	-5.70	87
+Zyékaha	9.59	-5.44	87
+Komién Kouassikro	6.73	-4.85	81
+Ngata Nguessamblékro	7.05	-5.02	81
+Sanbadougou	9.98	-7.96	77
+Bébakoua	5.46	-3.92	93
+Ligboro	8.11	-4.00	90/11153171
+Yama	9.60	-6.31	87
+Dépano	7.92	-7.71	97
+Kouakou Ebinikro	7.00	-4.75	81
+Sandyougouna	9.62	-7.85	77
+Tiétiékro	6.99	-5.61	96
+Abokro	7.65	-2.98	92/11153176
+Adanekro	7.18	-3.36	94/11153078
+Boutisso	7.95	-7.74	97
+Gbini	10.21	-6.27	87/11153168
+Héréouèdouo	9.74	-3.18	92/11153175
+Légbrélakaha	9.55	-5.35	87/11153169
+Satiguita	9.41	-4.52	87
+Souayeri	8.49	-4.60	90/11153171
+Yéré-Yéré	6.23	-3.44	94/11153078
+Béréni-Marhana	8.00	-6.88	97/11153174
+N'Djanhon	9.41	-5.90	87/11153169
+Wérébo	8.40	-5.95	97
+Yéipleu	6.67	-8.27	78
+Babadougou	8.27	-4.33	90
+Blouzom	6.45	-5.96	95
+Fieupleu	7.13	-8.25	78
+Golikro-Molonou	7.44	-4.98	81/11153154
+Kabala	9.55	-7.92	77
+Kapélé	10.65	-6.34	87
+Kouami Konlankro	7.47	-4.79	81
+Djobri	8.19	-3.09	92/11153176
+Ganon	9.36	-5.81	87
+Langui Kouadiokro	7.14	-4.88	81
+Lankio	9.88	-3.42	92
+Wanangakaha	9.13	-5.54	87
+Ando-Simbo	7.27	-5.35	90/11153170
+Blabokaha	9.38	-5.57	87
+Bléla	7.87	-6.45	97
+Béoukro	7.54	-5.07	90
+Dori Sakassou	7.70	-5.56	90
+Dyèwarakaha	9.48	-5.02	87
+Ebokoffi	5.55	-3.21	94
+Gbadjoudouo	9.20	-2.82	92/11153175
+Gbaloho	9.49	-5.70	87
+Fresco	5.08	-5.57	76
+Taabo	6.20	-5.11	82

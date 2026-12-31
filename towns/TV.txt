@@ -1,0 +1,20 @@
+=FUN	Funafuti
+=NIT	Niutao
+=NKF	Nukufetau
+=NKL	Nukulaelae
+=NMA	Nanumea
+=NMG	Nanumanga
+=NUI	Nui
+=VAI	Vaitupu
+Funafuti	-8.52	179.19	FUN	Fongafale|Fongafale (atolon de Funafuti)|Phounaphouti|punaputi
+Senala Village	-8.52	179.20	FUN
+Alapi Village	-8.52	179.20	FUN
+Fakaifou Village	-8.52	179.20	FUN
+Savave Village	-8.03	178.31	NKF
+Teone Village	-8.50	179.20	FUN
+Vaiaku Village	-8.53	179.19	FUN
+Motufoua School	-7.49	178.69	VAI
+Tanrake Village	-7.25	177.15	NUI
+Toga Village	-6.29	176.31	NMG
+Asau Village	-7.49	178.68	VAI
+Kulia Village	-6.11	177.33	NIT

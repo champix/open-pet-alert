@@ -1,0 +1,77 @@
+=11	Eastern Province
+=11/51	Rwamagana District
+=11/52	Nyagatare District
+=11/54	Kayonza District
+=11/56	Ngoma District
+=11/57	Bugesera District
+=12	Kigali
+=12/11	Nyarugenge District
+=12/12	Gasabo District
+=13	Northern Province
+=13/41	Rulindo District
+=13/43	Musanze District
+=13/45	Gicumbi District
+=14	Western Province
+=14/31	Karongi District
+=14/34	Nyabihu District
+=14/35	Ngororero District
+=14/36	Rusizi District
+=14/37	Nyamasheke District
+=15	Southern Province
+=15/21	Nyanza District
+=15/24	Huye District
+=15/25	Nyamagabe District
+=15/26	Ruhango District
+=15/27	Muhanga District
+=15/28	Kamonyi District
+Kigali	-1.95	30.06	12/11	Kigale|Kigalis|Kigalo|Kigaly|Kinkali|Kiqali|ji jia li|khikali|kigalli|kigari|kikali|kygaly|kyghaly
+Gisenyi	-1.70	29.26	14	Gisehn'i|Gisen'i|Gisenjis|Gosenyi|Nkiseni|giseni|ji sai ni|jysayny
+Musanze	-1.50	29.63	13/43	Ruhengeri|Ruhengeris|Rukhengeri
+Nyagatare	-1.30	30.32	11/52	N'jagatare|Nyakatale|Nyakatare
+Gitarama	-2.07	29.76	15/27	Gitarame|Nkitarama|gitalama|ji ta la ma
+Muhanga	-2.02	29.71	15/27	Muhange
+Butare	-2.60	29.74	15/24
+Kibuye	-2.06	29.35	14/31	Kibue|Kibuje|kibu'e|kibuie|kybwyh|kybwyy
+Rwamagana	-1.95	30.43	11/51	Rouamankana|Rvamagana|Rwanagana|lu wa ma jia na|ravamagana|rawamagana|royamagana|ruwamagana|rwamaghana
+Kibungo	-2.16	30.54	11/56	Kibungu
+Cyangugu	-2.48	28.91	14/36	Ciangugu|Rusisi|Rusizi|Shangugu|Siangugu
+Shyorongi	-1.85	29.96	13/41
+Byumba	-1.58	30.07	13/45	B'jumba|Biumba|Bjumba|bi'umaba|bi'umba|biyunba|bywmba
+Ndera	-1.95	30.17	12/12	Colline Ndera|Ndera Hill|Ntera
+Kirambo	-2.32	29.14	14/37
+Kagano	-2.34	29.09	14/37
+Ngororero	-1.86	29.63	14/35	N'nkororero|Ngoholero|en ge luo lei luo
+Nzega	-2.48	29.56	15/25	Mont Nzega|Mount Nzega|Nseka
+Macuba	-2.29	29.19	14/37
+Karengera	-2.52	29.03	14/37	Colline Karengera|Karengera Hill
+Nyanza	-2.35	29.75	15/21	N'Yanza|Njanza|Nyabisindu|Nyanga|n'yanja|ni'anza|niyanaja|niyaniza
+Bugarama	-2.69	29.01	14/36	Bugarama-Cite|Bukarama
+Gihombo	-2.22	29.23	14/37
+Karambi	-2.32	29.24	14/37
+Bushekeri	-2.42	29.09	14/37	Bushekeli
+Nyabitekeli	-2.35	29.03	14/37
+Busogo	-1.56	29.54	13/43
+Shangi	-2.40	29.01	14/37	Ishangi
+Kayonza	-1.95	30.52	11/54
+Cyato	-2.39	29.19	14/37
+Kirimbi	-2.26	29.20	14/37
+Gitesi	-2.11	29.40	14/31
+Bushenge	-2.44	28.98	14/37
+Nyamata	-2.20	30.14	11/57	Niamata
+Ruhango	-2.22	29.79	15/26
+Gikongoro	-2.46	29.57	15/25
+Mahembe	-2.24	29.29	14/37
+Mukamira	-1.61	29.50	14/34	Mukamura
+Mugina	-2.11	29.94	15/28
+Umutara	-1.30	30.32	11/52
+Rangiro	-2.40	29.16	14/37
+Kamuhanda / Ruyenzi	-1.97	29.98	15/28
+Bugaragara	-1.29	30.41	11/52
+Mukingo	-1.54	29.56	13/43
+Kora	-1.61	29.45	14/34
+Kinigi	-1.44	29.59	13/43	Colline Kinigi|Kinigi Hill
+Mabanza	-2.05	29.41	14/31
+Gahini	-1.84	30.48	11/54	Gahine|Gakhini
+Ruhuha	-2.30	30.05	11/57
+Tare	-1.72	29.90	13/41
+Eglise Catholique, Centrale GIKO	-1.94	29.81	15/28

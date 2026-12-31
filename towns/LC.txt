@@ -1,0 +1,76 @@
+=01	Anse-la-Raye
+=01/40020000	Au Tabor
+=03	Castries
+=03/20120000	Bissee
+=03/20230000	Ciceron
+=03/20231400	Monkey Town Ciceron
+=03/20630000	Morne Dudon
+=03/30030000	Babonneau Proper
+=03/30050000	Balata
+=03/30110000	Bexon
+=03/30110502	Floissac/Marc
+=03/30110600	Miami/Bexon
+=03/30870000	Trois Piton
+=04	Choiseul
+=04/70180000	La Fargue
+=05	Dennery
+=05/110360000	Pascal
+=06	Gros-Islet
+=06/120130200	Cap Estate/Saddlec Back
+=06/120170000	Corinth
+=06/120330000	Monchy
+=06/120460000	Rodney Heights
+=07	Laborie
+=07/80160000	H'Erelle
+=08	Micoud
+=08/100030000	Anse Ger
+=08/100300000	La Pointe
+=08/100370000	Mon Repos
+=08/100470000	Praslin
+=08/100570000	Village
+=09	Soufrière
+=09/60490000	Town
+=10	Vieux-Fort
+=10/90010000	Augier
+=10/90230000	Industrial Estate
+=10/90260000	La Resource
+=10/90350000	Moule A Chique
+=12	Canaries
+Gros Islet	14.07	-60.95	06/120460000	Gro-Izle|Gros Ilet|Gros Islet Village|Nisida Nkros|grasa isaleta|grosa isaleta|grosa isleta|grws ayslt|gurosuisuretto|jrws ayslyt
+Castries	14.00	-61.01	03/20230000	Kastri|Kastrijs|Kastris|Kastrizo|Kastry|Kastrys|Port Castries|ka si te li|kaeseuteuliseu|kasatarisa|kasutorizu|kestrijha
+Bisee	14.02	-60.97	03/20120000
+Dennery	13.91	-60.89	05/110360000	Deneri|denari|dnry|dynry
+Laborie	13.75	-60.98	07/80160000	Labori|labari|labwry|rabori
+Choiseul	13.77	-61.05	04/70180000	Choiseuil|Shuazel'|chwazwl|co'isela|co'isi'ula|shoizuru|shwazwl
+Vieux Fort	13.72	-60.95	10/90350000
+Micoud	13.82	-60.90	08/100570000
+Soufrière	13.86	-61.06	09/60490000
+Ciceron	13.99	-61.01	03/20231400
+Praslin	13.88	-60.90	08/100470000
+Canaries	13.90	-61.06	01
+Augier	13.76	-60.98	10/90010000
+Balata	14.01	-60.96	03/30050000
+Beauséjour	14.08	-60.94	06
+Corinthe	14.05	-60.96	06/120170000
+La Resource	13.74	-60.96	10/90260000
+Anse Ger	13.80	-60.92	08/100030000
+Pierrot	13.77	-60.94	10
+Bocage	13.99	-60.97	03/30870000
+Au Leon	13.95	-60.91	05
+Ti Rocher	13.82	-60.93	08
+L’Abbayée	13.93	-60.97	03/30110600	L'Abbayee
+La Pointe	13.85	-60.90	08/100300000
+Anse La Raye	13.95	-61.04	01/40020000
+La Clery	14.02	-60.98	03
+Mon Repos	13.86	-60.90	08/100370000
+Morne Doudon	14.01	-60.97	03/20630000
+Cabiche	14.00	-60.95	03/30030000
+Grande Rivière	14.03	-60.95	06
+Cantonement	13.75	-60.98	10/90230000
+Bagatelle	14.00	-60.98	03
+Bexon	13.95	-60.98	03/30110000
+Entrepôt	14.00	-60.98	03
+Pavée	14.00	-60.99	03
+Monchy	14.05	-60.93	06/120330000
+Forestière	13.96	-60.96	03/30110502
+Cap Estate	14.10	-60.94	06/120130200

@@ -1,0 +1,132 @@
+=29	Khartoum
+=36	Red Sea
+=38	Al Jazirah
+=39	Al Qaḑārif
+=41	White Nile
+=41/8051148	Kosti
+=42	Blue Nile
+=43	Northern State
+=47	Western Darfur
+=49	Southern Darfur
+=50	Southern Kordofan
+=52	Kassala
+=53	River Nile
+=55	Northern Darfur
+=56	North Kordofan
+=56/11239073	Bara
+=58	Sennar
+=60	Eastern Darfur
+=61	Central Darfur
+=62	West Kordofan
+Khartoum	15.55	32.53	29	Al Khartum|Al Khurtum|Cartum|Chartoum|Chartum|Chartumas|Hartum|Hartumo|Jartum|Kartum|Khartoem|Khartoun|Khartum|Khartun|Xartum|aaalkhrtwm|haleutum|harutsumu|hrtwm|karttaum|ke tu mu|khartwm|khrtwm
+Omdurman	15.64	32.48	29	Omdoerman|Omdourman|Omdurmana|Omdurmanas|Umm Durman|am drman|ama daramana|en tu man|omduleuman|omdurmani|omudouruman|xxm de xr man
+Khartoum North	15.65	32.53	29	Bahri|Barkhi|Jartum Norte|Khartoum Nord|Khartum Nord|Pivnichnij Khartum|Severni Kartum|Severnyj Khartum|Sjeverni Kartum|alkhrtwm bhry|bhry
+Nyala	12.05	24.88	49	N'jala|Niala|Nijala|Niyala|Njala|Njalo|n'yala|ni ya la|ni'ala|nialla|nyalh|nyara
+Port Sudan	19.62	37.22	36	Bar'uut|Bur Sudan|Burt Sudan|New Sawakin|Port Sodan|Port Sudanas|Port Szudan|Port-Soudan|Port-Sudan|Porto Sudan|Porto Sudao|Puerto Sudan|Shaikh Barghuth|Shaykh Burghuth|Sheikh Barghuth|Sudanhavenurbo|bwr swdan|bwrtswdan|phxrt sudan|porata sudana|porta sudana|poteusudan|potosudan|pwrt swdan|su dan gang
+Kassala	15.45	36.40	52	Cassala|Kasala|Kassale|Kaszala|Statul Kassala|ka sa la|kas'sala|kasalla|kassara|kesela|ksl|ksla
+El Obeid	13.18	30.22	56	Al Obayyid|Al Ubayd|Al Ubayyid|Al-Ubayyid|Al-`Obed|Ehl'-Obejd|El Ubeiyad|`Ubed|ala obeda|alaby|alabyd|ela obe'ida|ela obeda|eruobeido
+Al Qadarif	14.03	35.38	39	Al Kadarif|Al-Kadarif|Al-Qadarif|Ehl'-Kadarif|El Gedaref|El Kadarif|El-Gadarif|Gadaref|Gadarif|Gedaref|ala kadaripha|alqdarf|arukadarifu|jia da li fu
+Kosti	13.16	32.66	41	Costi|Kusti|rbk
+Wad Medani	14.40	33.52	38	Medani|Vad Madani|Vad Medani|Vad Medeni|Vad-Medani|Wad Madani|oyada madani|vada madani|wad mdny|wadmdny|wadomedani|wd mdny|wedi medani
+El Daein	11.46	26.13	60	Ad Du'ayn|Ad Duajn|Ad-Du'ain|Ad-Duajn|Ad-Du’ain|Ed Daein|Ehl'-Dejn|ala daina|ela daina|ela de'ina|erudain
+El Fasher	13.63	25.35	55	Al Fashir|Al-Faschir|Al-Fashir|Al-Fasir|Ehl'-Fasher|Ehl'-Fashir|El'-Fashir|Tendelti|ala phasara|alfashr|ela phasara|ela phasera|erufasha
+Singa	13.15	33.93	58	Senga|Sindscha|Sindza|Sinja|Sinjah|shinga|siga|siniga|sngh|snjt|synga
+Ad-Damazin	11.79	34.36	42	Ad Damazin|Damazin|Ed Damazin|Ed-Damazin|Ehd-Damazin|ada-damajina|addamajin|aldmazyn
+Al-Junaynah	13.45	22.45	47	Aj Jinena|Al Geneina|Al Jeneina|Al Jinena|Al Junaynah|Al'-Dzhunajna|Al-Dschunaina|Al-Dzunajna|El DZunajna|El Geneina|El-Geneina|Geneina|ala-juna'inaha|ala-junaina|aljnynh|aljnynt|arujunaina
+Rabak	13.18	32.74	41	Rabaq|rabaka|rabaki|rabaku|rbak|rbk
+El Geneina Fort	13.47	22.46	47	Al Junaynah Fort|El Geneina|Geneina Fort
+Sennar	13.57	33.57	58	Sannar|Senar|Sinnar|snar
+Al Manāqil	14.25	32.99	38	Ehl'-Menakil|El Managil|El Manaqil|Manaqil
+Gereida	11.28	25.14	49	Gerejda|qrydh|qrydt
+Atbara	17.70	33.99	53	Atbarah|Atbare|Madent Atbara|`Atbarah|a te ba la|atobara
+An Nuhūd	12.70	28.43	62	Al Nihood|An Nahud|An-Nahud|An-Nuhud|Ehn-Nukhud|Elnihood|En Nachount|En Nahud|En Nahudas|En-Nakhud|Ennahuda|Nahad|alnhwd|en na hu de|en nahudeu|en nahut|ena na'uda|ena nahuda|nafudo|xen nahad
+Ad-Damir	17.60	33.97	53	Ad Damir|Al-Damir|Ed Damer|Ed Damir|Ed-Damer|Ehd-Damer|ada-damira|addamiru|aldamr
+Kadugli	11.01	29.72	50	Kadougli|Kaduqli|kadouguri|kadqly|kadugali|kadwgly|kadwqly
+Ad Douiem	14.00	32.31	41	Ad Diwem|Ad Duwaym|Ad Duwem|Al Dewaym|Dewaim|Dueim|Ed Dueim|Ehd-Duehjm|El Dweim|aldwym|aldwym (mdynt)
+Burām	10.86	25.16	49
+Shendi	16.69	33.43	53	Chendi|Schandi|Sendi|Sendis|Senti|Shandi|Shehndzi|Shindi|Szandi|Xendi|centi|chen di
+New Halfa	15.33	35.60	52	Halfa Aj Jadida|Halfa Aljadida|Halfa al Gadidah|Halfa al-Gedida|Halfa el Gadida|Halfa el Jadida|Halfa' al Jadidah|Khal'fa-ehl'-Dzhadida|hlfa aljdydh|hlfa aljdydt|Ḩalfā’ al Jadīdah
+Dilling	12.05	29.65	50	Ad Dalanj
+Er Roseires	11.87	34.39	42	Ar Roseris|Ar Rusayris|Ar Ruseris|Ar-Rusajris|Ehr-Rosejres|Ruseres|alrwsyrs|luo sai lei si
+Umm Ruwaba	12.91	31.22	56	Um Ruaba|Um Ruwwaba|Umm Ruwabah|Umm-Ruvaba|am rwabh|am rwabt
+Dongola	19.18	30.48	43	Ciutat de Dongola|Dangola|Donkola|Donqola|Dunkula|Dunqula|Dunqulah|Nton'nkola|dnqla|dnqlh|dong gu la|dong-golla
+'Ārdamatā	13.48	22.49	47
+Kas	12.51	24.29	49
+Mellit	14.13	25.55	55	Millit
+Sh'īarīah	12.44	25.58	60
+Al Hasaheisa	14.75	33.30	38	Al Hasahisa|El Hasaheisa|El Hasiheisa|Hasiheisa
+Abu Jibeha	11.46	31.23	50	Abu Gibeyah|Abu Gubeiha|Abu Jubayhah|Abu-Gebeiha
+Khashm al Qirbah	14.97	35.92	39	Abu Deleig|Chaszm al-Kirba|Hasm el Kirba|Kashm el Girba|Khash al Qirbah|Khasha al Qirbah|Khashim al Qirba|Khashm El Girba|Khashm-ehl'-Kirba|Khasm el Gerba|Khasm el Qirba|hai shen mu ji er bai
+Suakin	19.11	37.33	36	Savakine|Sawakin|Sevakin|Souakin|Suakina|Suakinas|Suaquem|cuvakin|sa wa jin|sakina|saukin|sawkhin
+Kabkābīyah	13.65	24.08	55	Kabkabiyya|Kebkabiya
+Tullus	11.09	24.53	49	Tulus
+Al Mijlad	11.03	27.73	62	Al Mujlad|El Muglad|Muglad
+Tokār	18.43	37.73	36	Taukar|Tawkar|twkr
+Ar Rahad	12.72	30.65	56	Ar-Rahad|Ehr-Rakhad|Er Rahad|Rahad|alrhd|alrhd  swdan
+Sinkat	18.84	36.84	36
+Zalinjay	12.91	23.47	61	Zalindzhaj|Zalindzi|Zalingee|Zalingei|Zalingi|Zalinguei|Zalinje|Zalinji|jalinajaya|zalinaje|zalinijayi|zalinjaya
+Kutum	14.20	24.67	55
+As Sūkī	13.32	33.88	58	Es Suki
+Babanūsah	11.33	27.80	62	Babanusa
+Tandaltī	13.02	31.87	41	Tendelti
+Jubayt	18.95	36.83	36	Dzubajt|Gabet|Gebeit|Gebejt|jbyt
+Al-Fāw	14.11	34.09	39
+Al Ḩawātah	13.42	34.63	39	Al Hawwata|El Hawata
+Maiurno	13.42	33.67	58
+Rufā‘a	14.76	33.37	38	Rufa'a|Rufa`a|Rufa`ah
+Al-Quṭaynah	14.73	32.27	41
+Kināna	14.04	33.17	58	Kenana|Kinanah
+Berber	18.02	33.98	53	Barbar
+Al Fūlah	11.73	28.36	50	Al-Fula|El Fula|Rigl el Fula|Rijl Al Fula
+Ad-Dindar	13.33	34.09	58
+Rahad al Bardi	11.30	23.88	49	Rahad el Berdi|Rihed Al Birdi
+Abū Zabad	12.35	29.25	62
+Ghubaysh	12.15	27.35	62	Ghabeish|Ghubeish|Ghubesh
+Al Jazeera Aba	13.32	32.61	41
+Al-Fashaqah	14.40	35.87	39
+Umm Shawkah	13.32	33.77	58	Umm Shoka
+Abyei	9.60	28.43	62	Ab'ej|Ab'ey|Abiye|Abjej|Abyey|Ab’ey|Chief Kwai Arab|a bo ye yi|abiei|abyy|abyyy
+Doka	13.52	35.77	39
+Kuraymah	18.55	31.85	43	Kareima|Karemah|Karima
+El Bauga	18.26	33.91	53	Al Bauga
+Al Qiţena	14.86	32.37	41	Al Qutaynah|El Geteina|El Qeteina
+Al Hilāliyya	14.94	33.23	38	Al Hilaliyah|El Hilaliya|Hilaliya
+Bārah	13.70	30.37	56/11239073	Bara
+Wadi Halfa	21.80	31.37	43	Ouadi-Halfa|Uadi Halfa|Vadi Halfa|Vadi Khalfa|Vadi-Halfa|Vadi-Khal'fa|Vanti Chalfa|Wadi Halfa'|Wādī Ḩalfā’|badi halapha|vadi halpha|vadi halphpha
+Ad Dindar	13.20	34.17	58
+ALdinigila wad dhahi	13.88	32.38	41/8051148
+Ash Shallāl	11.80	34.40	42	Esh Shallal
+Talodi	10.63	30.38	50	Talawdi|Talodis|Talonti|ta luo di|tal-odi|taloti|talwdy|tarodi|tha lodi|tlwdy
+Aroma	15.82	36.13	52
+Marabba	12.35	32.18	41
+Wagar	16.15	36.20	52	Wagga
+Ad Dabbah	18.05	30.95	43	Ad Dabba|Ad-Dabba|Al Dabachas|Al Dabbah|Al Daddah|Al Ntampa|Aldabaha|Dabbah|Debba|Debbat el Muaskar|Debbeh|Ed Debba
+El Matama	16.71	33.36	53	Al Matamma|Al Matammah|El Metemma|Matammah|Metemma
+Gebeit	21.07	36.32	36	Jabet
+Al Lagowa	11.40	29.13	62	Al Lagawa|El Lagowa
+Umm Kaddadah	13.60	26.69	55	Um Kaddada|Umm Keddada|Umm-Keddada|am kdadh
+Kurmuk	10.56	34.29	42	Kurmul
+Wad Rāwah	15.16	33.14	38	Hillet Sa`id|Wad Rawa
+Merowe	18.47	31.81	43	Marawi|Merawi
+Al Kawa	13.75	32.50	41	Al Kawah|El Kawa|Kawa
+Al Kiremit al ‘Arakiyyīn	14.35	32.94	38	Al Kiremit al `Arakiyyin|Al Kereimet|El Kereimet|Kereimet
+Jalqani	12.45	34.22	58	Galgani
+Al Masallamiyya	14.57	33.34	38	Al Musallamiyah|El Mesellemiya|Mesellemiya|Messelemiya
+Wad az Zāki	14.46	32.21	41	Wad ez Zaki
+Um Jar Al Gharbiyya	13.80	32.41	41	Umm Garr|Umm Jarr
+Argo	19.52	30.42	43	Arqo
+Umm Dafog	10.46	23.32	49	Um Dafuq
+Karmah an Nuzul	19.63	30.42	43
+Najaru	14.47	33.25	38
+Nagaro	14.47	33.25	38
+Al Giref Gharb	15.57	32.58	29
+Al Manshiya	15.59	32.58	29
+Al-Fulah	11.71	28.35	62
+Burri Al Drayssah	15.60	32.57	29
+Burri Al Lamab	15.60	32.58	29
+Burri Al Mahas	15.61	32.56	29
+Burri Al Shreef	15.60	32.58	29
+Garden City	15.61	32.57	29
+Nasir Extension	15.59	32.56	29
+Riyadh	15.58	32.57	29
+ِAl Taif	15.57	32.57	29

@@ -1,0 +1,25 @@
+=GF	Guyane
+=GF/973	Guyane
+Cayenne	4.94	-52.33	GF/973	Caiena|Caienna|Cajen-a|Cajena|Cayena|Cayene|Kaena|Kaenna|Kagien|Kajen|Kajena|Kajenna
+Matoury	4.85	-52.32	GF/973	Matoary
+Saint-Laurent-du-Maroni	5.50	-54.03	GF/973	Laurent|Maroni|Saint Laurent|Sainte Laurent|Sen Loran di Maroni|Sen Loren du Maroni|Sen-Loran-dju-Maroni|ma luo ni he pan sheng luo lang|san lwran dw marwny|san=roran=deyu=maroni|sn lwran dw mrwny
+Kourou	5.16	-52.64	GF/973	Bourg de Kourou|Kouro|Kur|Kuru|ku lu|kwrwa
+Rémire-Montjoly	4.92	-52.27	GF/973	Montjoli
+Apatou	5.16	-54.34	GF/973	Apatu|a pa tu|abatw
+Grand-Santi	4.27	-54.38	GF/973
+Macouria	4.91	-52.37	GF/973
+Maripasoula	3.64	-54.03	GF/973	Maripasula|marybaswla|marypasywla
+Mana	5.67	-53.78	GF/973
+Sinnamary	5.38	-52.96	GF/973
+Saint-Georges	3.89	-51.80	GF/973
+Résidence Cogneau-Larivot	4.89	-52.34	00
+Roura	4.73	-52.32	GF/973
+Résidence Arc-en-Ciel	4.89	-52.29	00
+Régina	4.31	-52.13	GF/973
+Charvein	5.58	-53.90	GF/973
+Awala-Yalimapo	5.74	-53.91	GF/973
+Iracoubo	5.48	-53.21	GF/973
+Javouhey	5.61	-53.82	GF/973
+Bellevue	5.48	-53.26	GF/973
+Rémire	4.89	-52.28	GF/973
+Tonate	5.01	-52.47	GF/973

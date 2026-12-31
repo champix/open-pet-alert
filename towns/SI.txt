@@ -1,0 +1,815 @@
+=01	Municipality of Ajdovščina
+=02	Municipality of Beltinci
+=03	Municipality of Bled
+=04	Municipality of Bohinj
+=05	Municipality of Borovnica
+=06	Municipality of Bovec
+=07	Municipality of Brda
+=08	Municipality of Brežice
+=09	Municipality of Brezovica
+=09/3196350	Rudnik District
+=11	Urban Municipality of Celje
+=12	Municipality of Cerklje na Gorenjskem
+=13	Municipality of Cerknica
+=14	Municipality of Cerkno
+=15	Municipality of Črenšovci
+=16	Municipality of Črna na Koroškem
+=17	Municipality of Črnomelj
+=19	Municipality of Divača
+=20	Municipality of Dobrepolje
+=22	Dol pri Ljubljani
+=24	Municipality of Dornava
+=25	Municipality of Dravograd
+=26	Municipality of Duplek
+=27	Municipality of Gorenja Vas–Poljane
+=28	Municipality of Gorišnica
+=29	Municipality of Gornja Radgona
+=30	Municipality of Gornji Grad
+=31	Municipality of Gornji Petrovci
+=32	Municipality of Grosuplje
+=34	Municipality of Hrastnik
+=35	Municipality of Hrpelje–Kozina
+=36	Municipality of Idrija
+=37	Municipality of Ig
+=38	Municipality of Ilirska Bistrica
+=39	Municipality of Ivančna Gorica
+=40	Municipality of Izola
+=42	Municipality of Juršinci
+=44	Municipality of Kanal ob Soči
+=45	Municipality of Kidričevo
+=46	Municipality of Kobarid
+=47	Municipality of Kobilje
+=49	Municipality of Komen
+=50	Urban Municipality of Koper
+=51	Municipality of Kozje
+=52	Urban Municipality of Kranj
+=53	Municipality of Kranjska Gora
+=54	Urban Municipality of Krško
+=55	Municipality of Kungota
+=57	Municipality of Laško
+=61	Ljubljana
+=62	Municipality of Ljubno
+=64	Logatec
+=66	Municipality of Loški Potok
+=68	Lukovica
+=71	Municipality of Medvode
+=72	Municipality of Mengeš
+=73	Municipality of Metlika
+=74	Municipality of Mežica
+=76	Municipality of Mislinja
+=77	Municipality of Moravče
+=78	Municipality of Moravske Toplice
+=79	Municipality of Mozirje
+=80	Urban Municipality of Murska Sobota
+=81	Municipality of Muta
+=82	Municipality of Naklo
+=83	Municipality of Nazarje
+=84	Urban Municipality of Nova Gorica
+=86	Municipality of Odranci
+=87	Municipality of Ormož
+=88	Municipality of Osilnica
+=89	Pesnica
+=91	Pivka
+=92	Municipality of Podčetrtek
+=94	Municipality of Postojna
+=97	Municipality of Puconci
+=98	Municipality of Rače–Fram
+=99	Municipality of Radeče
+=A1	Municipality of Radenci
+=A2	Municipality of Radlje ob Dravi
+=A3	Radovljica
+=A6	Municipality of Rogašovci
+=A7	Municipality of Rogaška Slatina
+=A8	Municipality of Rogatec
+=B1	Municipality of Semič
+=B2	Municipality of Šenčur
+=B3	Municipality of Šentilj
+=B4	Municipality of Šentjernej
+=B6	Municipality of Sevnica
+=B7	Municipality of Sežana
+=B8	Municipality of Škocjan
+=B9	Škofja Loka
+=C1	Municipality of Škofljica
+=C2	Urban Municipality of Slovenj Gradec
+=C4	Municipality of Slovenske Konjice
+=C5	Municipality of Šmarje pri Jelšah
+=C6	Municipality of Šmartno ob Paki
+=C7	Municipality of Šoštanj
+=C8	Municipality of Starše
+=C9	Municipality of Štore
+=D1	Municipality of Sveti Jurij ob Ščavnici
+=D2	Municipality of Tolmin
+=D3	Municipality of Trbovlje
+=D4	Trebnje
+=D5	Municipality of Tržič
+=D6	Municipality of Turnišče
+=D7	Urban Municipality of Velenje
+=D8	Municipality of Velike Lašče
+=E1	Municipality of Vipava
+=E2	Municipality of Vitanje
+=E3	Municipality of Vodice
+=E5	Municipality of Vrhnika
+=E6	Municipality of Vuzenica
+=E7	Municipality of Zagorje ob Savi
+=E9	Municipality of Zavrč
+=F1	Municipality of Železniki
+=F2	Municipality of Žiri
+=F3	Municipality of Zreče
+=F4	Municipality of Benedikt
+=F5	Municipality of Bistrica ob Sotli
+=F6	Municipality of Bloke
+=F7	Municipality of Braslovče
+=F8	Municipality of Cankova
+=F9	Municipality of Cerkvenjak
+=G1	Destrnik
+=G2	Municipality of Dobje
+=G3	Dobrna
+=G4	Municipality of Dobrova–Polhov Gradec
+=G5	Municipality of Dobrovnik
+=G6	Dolenjske Toplice
+=G7	Municipality of Domžale
+=G8	Grad
+=G9	Hajdina
+=H1	Municipality of Hoče–Slivnica
+=H2	Municipality of Hodoš
+=H3	Municipality of Horjul
+=H4	Municipality of Jesenice
+=H5	Municipality of Jezersko
+=H6	Municipality of Kamnik
+=H7	Municipality of Kočevje
+=H8	Komenda
+=H9	Municipality of Kostel
+=I1	Municipality of Križevci
+=I2	Municipality of Kuzma
+=I3	Municipality of Lenart
+=I4	Municipality of Lendava
+=I5	Municipality of Litija
+=I6	Ljutomer
+=I7	Municipality of Loška Dolina
+=I8	Municipality of Lovrenc na Pohorju
+=I9	Municipality of Luče
+=J1	Municipality of Majšperk
+=J2	Urban Municipality of Maribor
+=J3	Municipality of Markovci
+=J4	Municipality of Miklavž na Dravskem Polju
+=J5	Municipality of Miren–Kostanjevica
+=J6	Municipality of Mirna Peč
+=J7	Urban Municipality of Novo Mesto
+=J8	Municipality of Oplotnica
+=J9	Municipality of Piran
+=K1	Municipality of Podlehnik
+=K2	Municipality of Podvelka
+=K3	Municipality of Polzela
+=K4	Prebold
+=K5	Municipality of Preddvor
+=K6	Municipality of Prevalje
+=K7	Urban Municipality of Ptuj
+=K8	Municipality of Ravne na Koroškem
+=K9	Municipality of Razkrižje
+=L1	Municipality of Ribnica
+=L2	Municipality of Ribnica na Pohorju
+=L3	Municipality of Ruše
+=L4	Municipality of Šalovci
+=L5	Municipality of Selnica ob Dravi
+=L6	Municipality of Šempeter–Vrtojba
+=L7	Sentjur
+=L8	Municipality of Slovenska Bistrica
+=L9	Municipality of Šmartno pri Litiji
+=M1	Municipality of Sodražica
+=M2	Municipality of Solčava
+=M3	Municipality of Sveta Ana
+=M4	Municipality of Sveti Andraž v Slovenskih Goricah
+=M5	Municipality of Tabor
+=M6	Municipality of Tišina
+=M7	Municipality of Trnovska Vas
+=M8	Municipality of Trzin
+=M9	Municipality of Velika Polana
+=N1	Municipality of Veržej
+=N2	Municipality of Videm
+=N3	Municipality of Vojnik
+=N4	Municipality of Vransko
+=N5	Municipality of Žalec
+=N6	Municipality of Žetale
+=N7	Municipality of Žirovnica
+=N8	Municipality of Žužemberk
+=N9	Municipality of Apače
+=O1	Municipality of Cirkulane
+=O2	Gorje
+=O3	Municipality of Kostanjevica na Krki
+=O4	Log–Dragomer
+=O5	Municipality of Makole
+=O6	Municipality of Mirna
+=O7	Municipality of Mokronog–Trebelno
+=O8	Municipality of Poljčane
+=O9	Municipality of Rečica ob Savinji
+=P1	Municipality of Renče–Vogrsko
+=P2	Municipality of Šentrupert
+=P3	Municipality of Šmarješke Toplice
+=P4	Municipality of Središče ob Dravi
+=P5	Municipality of Straža
+=P6	Municipality of Sveta Trojica v Slovenskih Goricah
+=P7	Municipality of Sveti Jurij v Slovenskih Goricah
+=P8	Municipality of Sveti Tomaž
+=P9	Municipality of Ankaran
+Ljubljana	46.05	14.51	61	Aemona|Jubaljana|Laibach|Laiboch|Lioumpliana|Liubliana|Liublianne|Liublijana|Liuibleana|Ljubljan|Ljubljana osh|Ljubljanae|Ljubljano|Lubian-a|Lubiana|Lubiane|Lubiann-a|Lubjana|Lublan|Lublana|Lubliano|Lubljana|Luebiana|Lueblaen|Lueblana|Lyoubyana|Lyublyana|li'ubali'ana|li'ubliyana|liyubliyana|liyupliyana|lu bu er ya na|lub li ya na|lyubeullyana|lywblyana|ryuburyana|Łubiana
+Maribor	46.56	15.65	J2	Marburg|Marburg an der Drau|Marburgo|Maribora|Mariboras|Mariboro|Mestna obcina Maribor|ma li bo er|maribori|mariboru|marybwr
+Celje	46.23	15.26	11	Cehle|Cel'e|Cele|Celeia|Celle|Sele|Tsel'e|Tselie|cai lie|chelle|se leiy|selaje
+Kranj	46.24	14.36	52	Cragni|Krainburg|Kran'|kiraniji|kranja|kurani|kuranj
+Koper	45.55	13.73	50	Capodistria|Capris|Grad Kopar|Kopar|Koperis|ke pei er|ke po|kopara|koperu|kwbr|kwpr
+Novo Mesto	45.80	15.17	J7	Nova Mesta|Nova Urbs|Nova-Mesta|Novo Mestas|Novo-Mesto|Rudolfswert|Rudolfswerth|nobho mesto|nobomeseuto|novo mesato|novo mesito|nwbw mstw
+Velenje	46.36	15.11	D7	Belenie|Mestna obcina Velenje|Titovo Velenje|Velen'e|Wollan|bellenye|bhelenaje|fylynyyh|velenije|vuerenie|wlnjh|wylnjy
+Ptuj	46.42	15.87	K7	Mestna obcina Ptuj|Pettau|btwj|patuja|ptuja|ptwj|putoui
+Trbovlje	46.15	15.05	D3	Obcina Trbovlje|Trbov'e|torubovurye|trabobhalaje|trabovalaje|trabovlje|trbwfly|trbwwljh
+Kamnik	46.23	14.61	H6	Kamnikas|Lithopolis|Stein|ka mu ni ke|kamanika|kamnikeu|kamnk|kamnyk|kamuniku|kha mnik
+Jesenice	46.43	14.06	H4	Assling|Esenice|Jesenices|Jesenitsa|Jezenice|Obcina Jesenice|esenitse|iesenitsue|jesenise|jsnychh|jysyntsy
+Domžale	46.14	14.59	G7	Domzales|Domzhale|Obcina Domzale|dmzhalh|domjalle|domujare|duo mu zha lai
+Nova Gorica	45.96	13.65	84	Gnove Gurize|Gorica|Goritia Nova|Nova Goricja|Nova Nkoritsa|Nova-Gorica|Nova-Goryca|Nuova Gorizia|nobagolicha|nobha garika|nova gorika|nova-goritsa
+Škofja Loka	46.17	14.31	B9	Bischoflack|Gmina Skofja Loka|Shkof'ja-Loka|Shkofja Loka|Skof'ja Loka|Skofia Loka|Skosja Loka|shen ke fei ya luo ka|shkfya lka|shkwfja lwka|skofaja loka|skophaja loka
+Izola	45.54	13.66	40	Isola|Isola d'Istria|Isola d’Istria|Izla|Obcina Izola|ayzwla|azwla|ijola|izora
+Murska Sobota	46.66	16.17	80	Mestna obcina Murska Sobota|Muraszombat|Murska Subota|Murskaja Sobota|Oisnitz|Olsnitz|Sobota|Szombat|murasaka sobota|murisika sobota|mwrkska swbwta|mwrska swbwta
+Postojna	45.77	14.22	94	Adelsberg|Postumia|bwstwynah|posatojana|postoyana|posutoina|pwstwyana
+Logatec	45.92	14.23	64	Obcina Logatec|logateka|logateki|lwgatk|lwgatyk|lwghatyk|rogatetsu
+Šentilj v Slov. Goricah	46.68	15.65	B3	Obcina Sentilj|Sentil' v Sl. Goricakh|Sentilj|Sveti Ilj|sentilaja bhi slobha goricaha|sentilaja pra salova goricaha|sentilja vi slova goricaha|shentiri|sntylj wn gwrytsah|syntyj fy ghwrytsy
+Vrhnika	45.96	14.29	E5	Nauporto|Ober-Laibach|Vrkhnika|bhrhanika|birihinika|brhnyka|frhnyka|vrahanika|vrhanika|vurufunika|whnyka
+Kočevje	45.64	14.86	H7	Gmina Kocevje|Gottschee|Kocev'e|Koceve|Kochev'e|Kocheve|Kotsebie|Obcina Kocevje|Opcina Kocevje|ke qie wei|khx chewye|kocevaje
+Slovenska Bistrica	46.39	15.57	L8	Windisch-Feistritz|slobhenaska bistritasa|slovenaska bistritasa|slovenska bistritsa|slwfynska bstrytsa|slwwnska bstrtsa|slwwnska bystrtsa
+Slovenj Gradec	46.51	15.08	C2	Mestna obcina Slovenj Gradec|Sloven' Gradec|Sloven'-Gradec|Slovenji Gradec|Slovenski Gradec|Windischgraz|slobhenaja gradetsa|sloven gradec|slovenaja gradeka|slovenja gradeka|slwfnyj ghradtsa|slwwnj gradts
+Grosuplje	45.96	14.66	32	Grosuple|Opshtina Grosuple|ge luo su pu lie|geulosupeulle|grswplyh|gurosupurye
+Ravne na Koroškem	46.54	14.97	K8	Gustanj|Gutenstein|Gutenstein in Kaernten|Gutenstein in Kärnten|Ravne|Ravne na Koroshkem|Ravne na Koroshkom|rabhane na koroskema|rafnh na kwrwskym|ravane na korosakema|ravane na koroskema|rawnh na kwrwskm
+Krško	45.96	15.49	54	Gmina Krsko|Gurkfeld|Krshko|Krskas|Krushko|Obcina Krsko|ke er shen ke|keuleusyuko|kirisikwe|krasako|krasko|krshkw
+Ajdovščina	45.89	13.91	01	Agintobstsina|Aidussina|Ajdovshchina|Ajdovshhina|Aydovshchina|Gmina Ajdovscina|Haidenschaft|Hajdensaft|Obcina Ajdovscina|a yi duo fu shen qi na|aidofushuchina|ajadobhascina
+Brežice	45.91	15.59	08	Brezhice|Brezitse|Gmina Brezice|Obcina Brezice|Rann|barajise|beulejiche|brejise|brezisa|brjytsy|brzhytsh|bu lei ri cai
+Litija	46.06	14.82	I5	Gmina Litija|Liti|Littai|Obcina Litija|Opcina Litija|li di ya|litiriya|lytya|lytyja|ritiya
+Zagorje ob Savi	46.13	15.00	E7	Gmina Zagorje ob Savi|Obcina Zagorje ob Savi|Zagor'e-ob-Savi|Zagore prie Savos|Zagore-ob-Savi|Zagorje|jagarje aba sabhi|jagole-obeusabi|sa wa he pan zha ge lie|zaghry ab safy|zagoraje oba savi|zagorje oba savi
+Mengeš	46.17	14.57	72	Mengesh|Mengus|mengesa|mengeshu|menigesi|menjesa|mnjs|mnjys|mynjys
+Lucija	45.51	13.60	J9	Lucia|Santa Lucia
+Sežana	45.71	13.87	B7	Gmina Sezana|Sesana|Sexana|Sezhana|sai zha na|sejana|syjana|syzana|szhana
+Idrija	46.00	14.03	36	Idria|adryja|idarija|idorya
+Radovljica	46.34	14.18	A3	Gmina Radovljica|Obcina Radovljica|Radmannsdorf|Radovl'ica|Radovlica|Radovlicja|radobhlica|radovalika|radovilika|radovlika|radovuritsua|radwflytsa
+Hrastnik	46.15	15.08	34	Hrastnigg|Khrastnik
+Črnomelj	45.57	15.19	17	Chrnomel'|Obcina Crnomelj|Tschernembl|cherunomeri
+Medvode	46.14	14.41	71	mdwdh|medbode|medivode|medovuode|mydfwdy
+Bled	46.37	14.12	03	Bledas|Obcina Bled|Veldes|baleda|beulledeu|biledi|bld|bld  aslwwny|bleda|blyd|blyt|bu lai de
+Rogaška Slatina	46.24	15.64	A7	Hohitsch Sauerbrunn|Obcina Rogaska Slatina|Rogashka Slatina|rogasaka salatina|rogasika silatina|rwgaska slatyna|rwghaska slatyna
+Žalec	46.25	15.16	N5
+Šentjur	46.22	15.40	L7
+Slovenske Konjice	46.34	15.42	C4
+Sevnica	46.01	15.32	B6
+Prevalje	46.55	14.92	K6
+Ilirska Bistrica	45.57	14.25	38
+Ruše	46.54	15.52	L3
+Piran	45.53	13.57	J9
+Cerknica	45.80	14.36	13
+Trzin	46.14	14.56	M8
+Miklavž na Dravskem Polju	46.51	15.70	J4
+Šempeter pri Gorici	45.93	13.64	L6
+Tržič	46.36	14.31	D5
+Preddvor	46.30	14.42	K5
+Ribnica	45.74	14.73	L1
+Žiri	46.04	14.11	F2
+Tolmin	46.18	13.73	D2
+Trebnje	45.90	15.02	D4
+Ljutomer	46.52	16.20	I6
+Laško	46.15	15.24	57
+Vir	46.15	14.61	G7
+Dravograd	46.59	15.02	25
+Lenart v Slovenskih Goricah	46.58	15.83	I3
+Ankaran	45.58	13.74	P9
+Mežica	46.52	14.85	74
+Solkan	45.97	13.65	84
+Brezovica pri Ljubljani	46.02	14.41	09/3196350
+Metlika	45.65	15.31	73
+Gornja Radgona	46.67	15.99	29
+Šenčur	46.25	14.42	B2
+Lendava	46.56	16.45	I4
+Železniki	46.22	14.17	F1
+Bistrica pri Tržiču	46.35	14.29	D5
+Portorož	45.51	13.59	J9
+Zreče	46.38	15.38	F3
+Šoštanj	46.38	15.05	C7
+Lesce	46.36	14.16	A3
+Radlje ob Dravi	46.62	15.22	A2
+Rače	46.45	15.68	98
+Vrtojba	45.91	13.63	L6
+Spodnje Hoče	46.50	15.65	H1
+Lavrica	46.00	14.56	C1
+Črna na Koroškem	46.47	14.85	16
+Beltinci	46.61	16.24	02
+Polzela	46.28	15.07	K3
+Senovo	46.02	15.48	54
+Muta	46.61	15.17	81
+Vojnik	46.29	15.30	N3
+Ig	45.96	14.53	37
+Štore	46.22	15.31	C9
+Jagodje	45.53	13.65	40
+Škofljica	45.98	14.57	C1
+Ivančna Gorica	45.94	14.81	39
+Radenci	46.64	16.04	A1
+Vnanje Gorice	46.01	14.42	09
+Ormož	46.41	16.15	87
+Radeče	46.07	15.18	99
+Borovnica	45.92	14.36	05
+Koroška Bela	46.45	14.11	H4
+Rakek	45.81	14.31	13
+Pivka	45.68	14.20	91
+Kromberk	45.96	13.67	84
+Mozirje	46.34	14.96	79
+Limbuš	46.55	15.58	J2
+Šempeter v Savinjski Dolini	46.26	15.12	N5
+Slovenski Javornik	46.43	14.09	H4
+Semič	45.65	15.18	B1
+Straža	45.78	15.08	P5
+Lovrenc na Pohorju	46.54	15.39	I8
+Notranje Gorice	45.99	14.40	09
+Renče	45.89	13.67	P1
+Britof	46.26	14.39	52
+Verd	45.96	14.31	E5
+Mislinja	46.44	15.20	76
+Kisovec	46.14	14.96	E7
+Zgornji Duplek	46.51	15.72	26
+Vipava	45.85	13.96	E1
+Bohinjska Bistrica	46.27	13.95	04
+Šmarje pri Jelšah	46.23	15.52	C5
+Sveti Anton	45.53	13.83	50
+Hrušica	46.45	14.02	H4
+Naklo	46.27	14.32	82
+Cerklje na Gorenjskem	46.25	14.49	12
+Prebold	46.24	15.09	K4
+Radizel	46.47	15.66	H1
+Spodnji Duplek	46.50	15.75	26
+Radomlje	46.17	14.61	G7
+Kokrica	46.27	14.36	52
+Odranci	46.59	16.28	86
+Kamnica	46.57	15.61	J2
+Log pri Brezovici	46.02	14.37	O4
+Bovec	46.34	13.55	06
+Cerkno	46.13	13.98	14
+Vodice	46.19	14.49	E3
+Dekani	45.55	13.81	50
+Mekinje	46.23	14.62	H6
+Vuzenica	46.60	15.16	E6
+Mlaka pri Kranju	46.28	14.35	52
+Dob	46.15	14.63	G7
+Rakičan	46.65	16.20	80
+Rogatec	46.23	15.70	A8
+Preserje pri Radomljah	46.17	14.60	72
+Pekre	46.55	15.60	J2
+Turnišče	46.63	16.31	D6
+Spodnja Idrija	46.03	14.03	36
+Šmarje–Sap	45.98	14.61	32	Smarje-Sap
+Bakovci	46.62	16.15	80
+Dol pri Hrastniku	46.14	15.11	34
+Zgornje Bitnje	46.22	14.34	52
+Miren	45.90	13.61	J5
+Dragomer	46.02	14.38	O4
+Šmartno pri Litiji	46.04	14.84	L9
+Šmarca	46.19	14.60	H6
+Kranjska Gora	46.46	13.78	53
+Šentjernej	45.84	15.33	B4
+Spodnje Škofije	45.57	13.79	50
+Mirna	45.95	15.06	O6
+Rogoza	46.50	15.68	H1
+Bresternica	46.57	15.57	J2
+Bistrica ob Dravi	46.55	15.55	L3
+Divača	45.68	13.97	19
+Razvanje	46.51	15.64	J2
+Oplotnica	46.39	15.45	J8
+Selnica ob Dravi	46.55	15.49	L5
+Hotinja Vas	46.47	15.67	H1
+Pameče	46.53	15.08	C2
+Horjul	46.02	14.30	H3
+Topolšica	46.40	15.02	C7
+Deskle	46.05	13.61	44
+Černelavci	46.67	16.13	80
+Kanal	46.09	13.63	44
+Prvačina	45.89	13.72	84
+Dornava	46.44	15.95	24
+Zgornje Pirniče	46.14	14.43	71
+Kidričevo	46.40	15.80	45
+Šmartno pri Slovenj Gradcu	46.49	15.11	C2
+Moste	46.20	14.55	H8
+Trnovlje pri Celju	46.26	15.30	11
+Hrvatini	45.58	13.76	50
+Pobegi	45.54	13.80	50
+Gotovlje	46.27	15.15	N5
+Seča	45.50	13.61	J9
+Zgornja Polskava	46.43	15.61	L8
+Gorenja Vas	46.11	14.15	27
+Bilje	45.89	13.63	J5
+Izlake	46.15	14.95	E7
+Črenšovci	46.56	16.30	15
+Mojstrana	46.42	13.88	53
+Poljčane	46.31	15.58	O8
+Pragersko	46.40	15.66	L8
+Šempas	45.93	13.74	84
+Krog	46.64	16.14	80
+Prade	45.54	13.78	50
+Kobarid	46.25	13.58	46
+Lokavec	45.90	13.88	01
+Buč	46.22	14.72	H6
+Rožna Dolina	45.94	13.67	L6
+Ljubno ob Savinji	46.34	14.83	62
+Lipovci	46.63	16.23	02
+Ravne	46.41	15.06	C7
+Selnica ob Muri	46.68	15.70	B3
+Ljubečna	46.26	15.32	11
+Sveti Duh	46.18	14.33	B9
+Golnik	46.33	14.33	52
+Žužemberk	45.83	14.93	N8
+Hrastje	46.22	14.40	B2
+Gornji Grad	46.30	14.81	30
+Morje	46.44	15.62	98
+Gančani	46.63	16.25	02
+Kotlje	46.52	14.99	K8
+Legen	46.51	15.14	C2
+Fram	46.46	15.63	98
+Leskovec pri Krškem	45.94	15.47	54
+Zasip	46.39	14.11	03
+Zabukovica	46.21	15.16	N5
+Šentvid pri Stični	45.95	14.84	39
+Višnja Gora	45.95	14.75	39
+Spodnje Gorje	46.41	14.04	O2
+Brestanica	46.00	15.48	54
+Podgorje	46.22	14.58	H6
+Mirna Peč	45.86	15.08	J6
+Predoslje	46.27	14.39	52
+Begunje na Gorenjskem	46.38	14.22	A3
+Parecag	45.48	13.61	J9
+Središče ob Dravi	46.39	16.27	P4
+Bukovci	46.39	15.96	J3
+Petrovče	46.24	15.19	N5
+Dobrovnik	46.65	16.35	G5
+Skoke	46.49	15.69	H1
+Bertoki	45.55	13.77	50
+Blejska Dobrava	46.40	14.10	03
+Branik	45.86	13.78	84
+Breg pri Polzeli	46.27	15.09	K3
+Moravče	46.14	14.74	77
+Benedikt	46.61	15.89	F4
+Latkova Vas	46.25	15.09	K4
+Podgorje	46.47	15.08	C2
+Krčevina pri Vurbergu	46.48	15.81	K7
+Spodnja Polskava	46.41	15.64	L8
+Bevke	45.98	14.36	E5
+Gradiška	46.62	15.65	55
+Dobrova	46.05	14.39	G4
+Kamnik pod Krimom	45.95	14.41	09
+Zgornje Škofije	45.57	13.80	50
+Rovte	45.99	14.18	64
+Drenov Grič	46.00	14.33	E5
+Pesnica	46.61	15.68	89
+Pristava	46.35	14.30	D5
+Pobrežje	46.38	15.88	N2
+Lokovica	46.36	15.05	C7
+Spodnja Besnica	46.26	14.31	82
+Veržej	46.58	16.16	N1
+Dokležovje	46.60	16.18	02
+Križe	46.34	14.30	D5
+Pongrac	46.22	15.13	N5
+Spuhlja	46.41	15.91	K7
+Vogrsko	45.91	13.70	P1
+Zgornje Poljčane	46.30	15.58	O8
+Škale	46.38	15.10	D7
+Dolenjske Toplice	45.76	15.06	G6
+Komenda	46.20	14.54	H8
+Visoko	46.27	14.42	B2
+Nazarje	46.32	14.95	83
+Velika Polana	46.57	16.35	M9
+Otiški Vrh	46.57	15.03	25
+Stojnci	46.38	15.98	J3
+Dragomelj	46.11	14.59	G7
+Stari Trg pri Ložu	45.71	14.47	I7
+Brezje pri Grosupljem	45.95	14.64	32
+Zadobrova	46.27	15.30	11
+Vitanje	46.38	15.30	E2
+Zgornja Hajdina	46.41	15.84	G9
+Rodica	46.15	14.59	G7
+Podvinci	46.43	15.92	K7
+Ozeljan	45.94	13.73	84
+Loka pri Mengšu	46.15	14.57	72
+Kasaze	46.23	15.20	N5
+Čentiba	46.56	16.50	I4
+Zbilje	46.17	14.42	52
+Florjan	46.39	15.01	C7
+Sodražica	45.76	14.64	M1
+Stara Loka	46.17	14.30	B9
+Dolga Vas	45.62	14.88	H7
+Andraž nad Polzelo	46.33	15.09	K3
+Ižakovci	46.59	16.22	02
+Ločica ob Savinji	46.26	15.10	K3
+Zgornja Velka	46.68	15.77	B3
+Kicar	46.45	15.91	K7
+Budanje	45.87	13.95	01
+Črešnjevci	46.65	16.00	29
+Črna Vas	46.00	14.47	61
+Planina	45.83	14.25	94
+Petišovci	46.53	16.46	I4
+Melinci	46.57	16.24	02
+Vransko	46.24	14.95	N4
+Kropa	46.30	14.20	A3
+Podljubelj	46.41	14.28	D5
+Homec	46.18	14.60	G7
+Starše	46.47	15.77	C8
+Apače	46.38	15.80	45
+Dobrovce	46.48	15.70	J4
+Stična	45.96	14.81	39
+Dornberk	45.89	13.74	84
+Spodnje Pirniče	46.13	14.44	71
+Sladki Vrh	46.69	15.74	N9
+Hrpelje	45.61	13.94	35
+Zgornja Besnica	46.27	14.28	52
+Gorišnica	46.41	16.01	28
+Kovor	46.35	14.28	D5
+Podbrezje	46.30	14.28	82
+Letuš	46.32	15.03	F7
+Ihan	46.12	14.62	G7
+Šmarje	45.50	13.72	50
+Vuhred	46.59	15.24	A2
+Lokev	45.66	13.93	B7
+Rimske Toplice	46.12	15.19	57
+Otočec	45.84	15.23	P3
+Hotiza	46.55	16.36	I4
+Sečovlje	45.48	13.62	J9
+Grgar	46.00	13.67	84
+Suhadole	46.18	14.55	H8
+Zlatoličje	46.46	15.79	C8
+Pijava Gorica	45.95	14.57	C1
+Strahinj	46.28	14.32	82
+Podkraj pri Velenju	46.35	15.09	D7
+Dogoše	46.52	15.71	J2
+Korte	45.49	13.67	40
+Senožeti	46.09	14.73	22
+Šalka Vas	45.65	14.88	H7
+Sv. Trojica v Slov. Goricah	46.58	15.88	P6
+Gradišče	45.92	14.59	C1
+Zaboršt	46.14	14.61	G7
+Jezero	45.97	14.43	09
+Kresnice	46.10	14.79	77
+Dobova	45.90	15.66	08
+Volčja Draga	45.91	13.68	P1
+Trčova	46.54	15.72	J2
+Videm	46.08	14.64	22
+Krtina	46.15	14.65	68
+Parižlje	46.28	15.06	F7
+Vrhpolje pri Kamniku	46.23	14.63	H6
+Moravske Toplice	46.68	16.22	78
+Smrjene	45.94	14.59	C1
+Dolenja Vas	45.71	14.75	L1
+Stara Vrhnika	45.97	14.28	E5
+Velike Lašče	45.83	14.64	D8
+Gornja Bistrica	46.57	16.27	15
+Prevoje pri Šentvidu	46.17	14.67	68
+Polica	45.98	14.70	32
+Mislinjska Dobrava	46.47	15.12	C2
+Stanežiče	46.12	14.43	61
+Dutovlje	45.76	13.83	B7
+Dvorjane	46.49	15.76	26
+Ceršak	46.70	15.67	B3
+Krmelj	45.98	15.19	B6
+Prestranek	45.73	14.19	94
+Godovič	45.96	14.09	36
+Zgornji Brnik	46.24	14.48	12
+Dobja Vas	46.54	14.94	K8
+Kampel	45.51	13.75	50
+Bratonci	46.62	16.22	02
+Kostanjevica na Krki	45.85	15.42	O3
+Podbrdo	46.21	13.96	D2
+Bizeljsko	46.01	15.69	08
+Godič	46.26	14.61	H6
+Moškanjci	46.42	15.99	28
+Grad	46.80	16.10	G8
+Gaberke	46.40	15.08	C7
+Loče	46.30	15.50	C4
+Njiverce	46.40	15.81	G9
+Mestni Vrh	46.44	15.87	K7
+Spodnja Voličina	46.54	15.81	I3
+Srednje Gameljne	46.13	14.50	61
+Zgornje Hoče	46.49	15.62	H1
+Srednje Jarše	46.16	14.60	G7
+Gomilica	46.60	16.31	D6
+Virmaše	46.18	14.33	B9
+Pivola	46.50	15.62	H1
+Rakitna	45.89	14.44	09
+Breg	46.40	14.13	N7
+Plintovec	46.64	15.62	55
+Voglje	46.22	14.44	B2
+Dolenji Boštanj	46.01	15.29	B6
+Petanjci	46.65	16.07	M6
+Selca	46.22	14.21	F1
+Črneče	46.59	15.00	25
+Lovrenc na Dravskem Polju	46.37	15.78	45
+Trboje	46.20	14.42	B2
+Begunje pri Cerknici	45.82	14.38	13
+Prelog	46.13	14.61	G7
+Brdinje	46.53	15.00	K8
+Griže	46.23	15.15	N5
+Migojnice	46.23	15.17	N5
+Gaj	46.41	15.67	45
+Komen	45.82	13.75	49
+Dravski Dvor	46.47	15.72	J4
+Lendavske Gorice	46.56	16.47	I4
+Črni Vrh	45.92	14.04	36
+Rateče	46.47	13.71	53
+Lož	45.72	14.47	I7
+Šmartno ob Paki	46.33	15.03	C6
+Spodnji Slemen	46.57	15.53	L5
+Dovje	46.47	13.97	53
+Kostel	45.51	14.91	H9
+Mokronog	45.94	15.14	O7
+Spodnja Rečica	46.16	15.22	57
+Kozje	46.07	15.56	51
+Dolga Vas	46.59	16.44	I4
+Nova Štifta	46.27	14.75	30
+Puconci	46.70	16.16	97
+Gozd–Martuljek	46.48	13.86	53	Gozd-Martuljek
+Slivnica pri Mariboru	46.48	15.66	H1
+Lukavci	46.54	16.15	I1
+Puštal	46.15	14.31	B9
+Reteče	46.16	14.37	B9
+Stari Trg	46.50	15.07	C2
+Zrkovci	46.55	15.71	J2
+Hajdoše	46.43	15.83	G9
+Gabrje	45.78	15.28	J7
+Uršna Sela	45.72	15.13	J7
+Vrbje	46.25	15.15	N5
+Galicija	46.30	15.20	N5
+Renkovci	46.64	16.30	D6
+Bočna	46.29	14.86	30
+Spodnje Jarše	46.15	14.60	G7
+Lopata	46.26	15.23	11
+Moste	46.42	14.13	N7
+Polhov Gradec	46.07	14.32	G4
+Cven	46.55	16.22	I6
+Godešič	46.17	14.35	B9
+Podgrad	45.52	14.15	38
+Spodnje Poljčane	46.31	15.59	O8
+Zgornja Voličina	46.53	15.78	26
+Dolnja Bistrica	46.54	16.29	15
+Ribno	46.33	14.11	03
+Senožeče	45.72	14.04	19
+Majšperk	46.35	15.73	J1
+Zimica	46.53	15.75	26
+Kozjak nad Pesnico	46.61	15.63	55
+Gortina	46.61	15.13	81
+Žirovnica	46.40	14.14	N7
+Studence	46.31	15.16	N5
+Hotedršica	45.93	14.14	64
+Dolsko	46.09	14.68	22
+Stara Fužina	46.29	13.89	04
+Križ	45.74	13.87	B7
+Videm	45.85	14.69	20
+Volče	46.18	13.71	D2
+Šared	45.51	13.65	40
+Žižki	46.57	16.31	15
+Leše	46.53	14.89	K6
+Kanižarica	45.55	15.17	17
+Šmarješke Toplice	45.86	15.22	P3
+Lipa	46.61	16.29	02
+Spodnje Gameljne	46.12	14.50	61
+Košnica pri Celju	46.22	15.23	11
+Srednje Bitnje	46.22	14.33	52
+Podčetrtek	46.16	15.60	92
+Nedelica	46.62	16.33	D6
+Strunjan	45.52	13.61	J9
+Sela pri Dobovi	45.92	15.63	08
+Dolenja Vas	46.24	15.09	K4
+Nožice	46.18	14.60	G7
+Vanganel	45.52	13.78	50
+Ponova Vas	45.94	14.63	32
+Zgornje Partinje	46.60	15.76	P7
+Zgornje Jezersko	46.39	14.51	H5
+Žiče	46.31	15.48	C4
+Zgornja Bistrica	46.40	15.54	L8
+Gažon	45.52	13.70	50
+Gerečja Vas	46.43	15.82	G9
+Gabernik	46.43	15.59	L8
+Trnje	46.59	16.31	15
+Kamna Gorica	46.32	14.20	A3
+Mihovci pri Vel. Nedelji	46.41	16.11	87
+Hrastje	46.53	15.57	J2
+Leskovec	46.38	15.63	L8
+Gorica pri Šmartnem	46.27	15.23	11
+Gorica pri Slivnici	46.19	15.43	L7
+Kovača Vas	46.41	15.56	L8
+Krška Vas	45.90	15.57	08
+Lancova Vas	46.37	15.86	N2
+Željne	45.66	14.89	H7
+Malečnik	46.55	15.70	J2
+Gaberje	46.55	16.40	I4
+Šalara	45.52	13.72	50
+Slovenska Vas	45.96	15.09	P2
+Vrhpolje	45.86	13.96	E1
+Dobrna	46.34	15.23	G3
+Bohinjska Bela	46.35	14.06	03
+Slovenja Vas	46.45	15.80	G9
+Škocjan	45.53	13.76	50
+Bošamarin	45.52	13.74	50
+Kozina	45.61	13.94	35
+Spodnja Slivnica	45.92	14.66	32
+Apače	46.70	15.91	N9
+Šentjanž pri Dravogradu	46.56	15.04	25
+Kobilje	46.69	16.39	47
+Sinja Gorica	45.98	14.32	E5
+Pušča	46.66	16.14	80
+Valburga	46.17	14.43	71
+Leskova Dolina	45.62	14.46	I7
+Martjanci	46.69	16.20	78
+Visole	46.40	15.53	L8
+Cesta	45.89	13.87	01
+Prepolje	46.44	15.76	C8
+Veliko Mlačevo	45.94	14.68	32
+Bogojina	46.68	16.28	78
+Bezina	46.36	15.43	C4
+Žlebe	46.12	14.40	71
+Vaše	46.13	14.40	71
+Zgornja Kungota	46.64	15.61	55
+Zgornja Ščavnica	46.66	15.84	M3
+Serdica	46.82	16.03	A6
+Podgorci	46.43	16.06	87
+Draženci	46.38	15.85	N2
+Kalce	45.90	14.19	64
+Podpeč	45.97	14.42	09
+Ročevnica	46.35	14.29	D5
+Obrež	46.40	16.23	P4
+Čežarji	45.54	13.81	50
+Smokuč	46.39	14.16	N7
+Vitovlje	45.94	13.77	84
+Kolomban	45.59	13.75	50
+Unec	45.82	14.29	13
+Zamušani	46.42	16.03	28
+Podreča	46.17	14.41	52
+Tepanje	46.35	15.48	C4
+Tropovci	46.65	16.10	M6
+Gačnik	46.62	15.70	89
+Draža Vas	46.33	15.48	C4
+Hrastovec v Slovenskih Goricah	46.56	15.79	I3
+Arja Vas	46.26	15.19	N5
+Verje	46.15	14.42	71
+Zgornje Duplje	46.31	14.29	82
+Bonini	45.53	13.78	50
+Goričane	46.14	14.39	71
+Liboje	46.21	15.20	N5
+Rečica ob Savinji	46.32	14.92	O9
+Bezena	46.55	15.53	L3
+Lokve	45.60	15.17	17
+Brezje	46.33	14.23	A3
+Hotemaže	46.28	14.42	B2
+Spodnje Duplje	46.30	14.30	82
+Črešnjevec	46.38	15.62	L8
+Dolnji Zemon	45.55	14.27	38
+Depala Vas	46.13	14.58	G7
+Pernovo	46.29	15.19	N5
+Voklo	46.22	14.42	B2
+Zabreznica	46.40	14.15	N7
+Grajenščak	46.48	15.82	K7
+Gradišče nad Prvačino	45.89	13.70	84
+Srednja Vas v Bohinju	46.30	13.92	A3
+Vrzdenec	46.02	14.27	H3
+Gornji Dolič	46.42	15.18	76
+Velike Brusnice	45.80	15.26	J7
+Lukovica pri Brezovici	46.02	14.39	O4
+Zgornje Gorje	46.38	14.07	O2
+Markovci	46.40	15.93	J3
+Križevci pri Ljutomeru	46.57	16.14	I1
+Bukovica	45.90	13.67	P1
+Videm pri Ptuju	46.37	15.91	N2
+Breznica	46.39	14.15	N7
+Cankova	46.72	16.02	F8
+Cirkulane	46.34	15.99	O1
+Šalovci	46.82	16.30	L4
+Gornji Petrovci	46.80	16.22	31
+Lukovica pri Domžalah	46.17	14.69	68
+Luče	46.35	14.75	I9
+Tišina	46.65	16.09	M6
+Tabor	46.23	15.02	M5
+Ribnica na Pohorju	46.53	15.27	L2
+Žetale	46.27	15.83	N6
+Jurovski Dol	46.61	15.78	P7
+Braslovče	46.29	15.04	F7
+Juršinci	46.49	15.97	42
+Podlehnik	46.34	15.88	K1
+Kuzma	46.84	16.08	I2
+Hrib-Loški Potok	45.71	14.62	66
+Trnovska Vas	46.52	15.89	M7
+Podvelka	46.59	15.33	K2
+Dobrovo	46.00	13.53	07
+Vitomarci	46.53	15.94	M4
+Šentrupert na Dolenjskem	45.98	15.09	P2
+Šmarjeta	45.88	15.25	P3
+Nova Vas	45.77	14.51	F6
+Sveti Tomaž	46.48	16.08	P8
+Rogašovci	46.80	16.04	A6
+Razkrižje	46.52	16.28	K9
+Škocjan	45.91	15.29	B8
+Dol pri Ljubljani	46.09	14.60	22
+Bistrica ob Sotli	46.06	15.66	F5
+Hodoš	46.82	16.33	H2
+Makole	46.32	15.67	O5
+Solčava	46.42	14.69	M2
+Sveti Jurij	46.57	16.02	D1
+Destrnik	46.49	15.88	G1
+Sv. Ana v Slov. Goricah	46.65	15.84	M3
+Cerkvenjak	46.57	15.94	F9
+Dobje pri Planini	46.14	15.39	G2
+Osilnica	45.53	14.70	88
+Zavrč	46.39	16.05	E9

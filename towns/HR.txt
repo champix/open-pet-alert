@@ -1,0 +1,1798 @@
+=01	Bjelovar-Bilogora
+=01/11049398	Berek
+=01/11049399	Dežanovac
+=01/11049403	Hercegovac
+=01/11049406	Ivanska
+=01/11049413	Kapela
+=01/11049414	Končanica
+=01/11049415	Nova Rača
+=01/11049416	Rovišće
+=01/11049417	Severin
+=01/11049418	Sirač
+=01/11049419	Šandrovac
+=01/11049420	Štefanje
+=01/11049421	Velika Pisanica
+=01/11049422	Velika Trnovitica
+=01/11049424	Veliki Grđevac
+=01/11049426	Veliko Trojstvo
+=01/11049428	Zrinski Topolovac
+=01/11055019	Đulovac
+=01/3199514	Grad Grubišno Polje
+=01/3200709	Grad Garešnica
+=01/3202183	Grad Daruvar
+=01/3202819	Grad Čazma
+=01/3203981	Grad Bjelovar
+=02	Brod-Posavina
+=02/11049480	Bebrina
+=02/11049481	Brodski Stupnik
+=02/11049482	Bukovlje
+=02/11049489	Cernik
+=02/11049490	Davor
+=02/11049491	Donji Andrijevci
+=02/11049492	Dragalić
+=02/11049493	Garčin
+=02/11049494	Gornja Vrba
+=02/11049495	Gornji Bogićevci
+=02/11049496	Gundinci
+=02/11049497	Klakar
+=02/11049498	Nova Kapela
+=02/11049499	Okučani
+=02/11049500	Oprisavci
+=02/11049501	Općina Oriovac
+=02/11049502	Podcrkavlje
+=02/11049503	Rešetari
+=02/11049504	Sibinj
+=02/11049505	Sikirevci
+=02/11049506	Slavonski Šamac
+=02/11049507	Općina Stara Gradiška
+=02/11049508	Staro Petrovo Selo
+=02/11049509	Velika Kopanica
+=02/11049510	Vrbje
+=02/11049511	Općina Vrpolje
+=02/3190585	Grad Slavonski Brod
+=02/3194448	Grad Nova Gradiška
+=03	Dubrovnik-Neretva
+=03/11054489	Blato
+=03/11054957	Župa dubrovačka
+=03/11054958	Zažablje
+=03/11054959	Vela Luka
+=03/11054960	Trpanj
+=03/11054961	Općina Ston
+=03/11054962	Smokvica
+=03/11054963	Slivno
+=03/11054964	Pojezerje
+=03/11054966	Općina Orebić
+=03/11054967	Opuzen
+=03/11054968	Općina Mljet
+=03/11054969	Metković
+=03/11054970	Lumbarda
+=03/11054971	Kula Norinska
+=03/11054972	Općina Konavle
+=03/11054973	Općina Janjina
+=03/11055009	Dubrovačko primorje
+=03/3193146	Grad Ploče
+=03/3196753	Općina Lastovo
+=03/3197709	Grad Korčula
+=03/7577034	Grad Dubrovnik
+=04	Istria
+=04/11054745	Bale-Valle
+=04/11054746	Barban
+=04/11054747	Brtonigla-Verteneglio
+=04/11054749	Cerovlje
+=04/11054750	Fažana-Fasana
+=04/11054751	Funtana-Fontane
+=04/11054790	Gračišće
+=04/11054800	Grožnjan-Grisignana
+=04/11054801	Općina Kanfanar
+=04/11054804	Karojba
+=04/11054805	Kršan
+=04/11054806	Ližnjan-Lisignano
+=04/11054807	Općina Lupoglav
+=04/11054808	Marčana
+=04/11054809	Medulin
+=04/11054810	Motovun-Montona
+=04/11054811	Novigrad-Cittanova
+=04/11054812	Oprtalj-Portole
+=04/11054813	Pićan
+=04/11054816	Raša
+=04/11054818	Sveti Lovreč
+=04/11054819	Sveti Petar u Šumi
+=04/11054820	Svetvinčenat
+=04/11054821	Tinjan
+=04/11054822	Umag-Umago
+=04/11054824	Višnjan-Visignano
+=04/11054825	Vižinada-Visinada
+=04/11054827	Vodnjan-Dignano
+=04/11054828	Vrsar-Orsera
+=04/11054829	Žminj
+=04/11054952	Kaštelir-Labinci
+=04/11072234	Sveta Nedelja
+=04/11072413	Tar-Vabriga-Torre Abrega
+=04/11129787	Općina Lanišće
+=04/3191516	Grad Rovinj
+=04/3192222	Grad Pula
+=04/3192696	Grad Poreč
+=04/3193560	Grad Pazin
+=04/3196833	Grad Labin
+=04/3202941	Grad Buzet
+=04/3203088	Grad Buje
+=05	Karlovac
+=05/11049266	Barilović
+=05/11049267	Općina Bosiljevo
+=05/11049268	Cetingrad
+=05/11049269	Draganić
+=05/11049270	Općina Generalski Stol
+=05/11049271	Općina Josipdol
+=05/11049272	Kamanje
+=05/11049273	Krnjak
+=05/11049275	Lasinja
+=05/11049276	Netretić
+=05/11049277	Općina Plaški
+=05/11049278	Rakovica
+=05/11049279	Ribnik
+=05/11049280	Saborsko
+=05/11049281	Općina Tounj
+=05/11049283	Žakanje
+=05/3187450	Općina Vojnić
+=05/3190522	Slunj
+=05/3193753	Grad Ozalj
+=05/3194182	Grad Ogulin
+=05/3198257	Grad Karlovac
+=05/3201029	Grad Duga Resa
+=06	Koprivnica-Križevci
+=06/11049322	Drnje
+=06/11049323	Ferdinandovac
+=06/11049324	Gola
+=06/11049326	Gornja Rijeka
+=06/11049369	Hlebine
+=06/11049370	Kalinovac
+=06/11049372	Općina Kalnik
+=06/11049373	Kloštar Podravski
+=06/11049374	Koprivnički Bregi
+=06/11049375	Koprivnički Ivanec
+=06/11049376	Općina Legrad
+=06/11049377	Molve
+=06/11049378	Novigrad Podravski
+=06/11049380	Novo Virje
+=06/11049381	Peteranec
+=06/11049383	Podravske Sesvete
+=06/11049389	Općina Rasinja
+=06/11049391	Općina Sokolovac
+=06/11049393	Sveti Ivan Žabno
+=06/11049395	Općina Sveti Petar Orehovec
+=06/11049397	Virje
+=06/11055014	Đelekovec
+=06/3197228	Grad Križevci
+=06/3197726	Grad Koprivnica
+=06/3200960	Grad Đurđevac
+=07	Krapina-Zagorje
+=07/11049007	Bedekovčina
+=07/11049008	Budinščina
+=07/11049009	Desinić
+=07/11049010	Gornja Stubica
+=07/11049011	Hrašćina
+=07/11049012	Hum na Sutli
+=07/11049013	Jesenje
+=07/11049014	Konjščina
+=07/11049188	Kraljevec na Sutli
+=07/11049189	Krapinske Toplice
+=07/11049190	Kumrovec
+=07/11049191	Lobor
+=07/11049192	Mače
+=07/11049193	Mihovljan
+=07/11049194	Novi Golubovec
+=07/11049195	Petrovsko
+=07/11049212	Radoboj
+=07/11049213	Sveti Križ Začretje
+=07/11049214	Stubičke Toplice
+=07/11049218	Tuhelj
+=07/11049219	Veliko Trgovišće
+=07/11049220	Zagorska Sela
+=07/11049222	Zlatar Bistrica
+=07/11054890	Marija Bistrica
+=07/11054895	Oroslavje
+=07/11054900	Pregrada
+=07/11055011	Đurmanec
+=07/3186405	Grad Zlatar
+=07/3186983	Grad Zabok
+=07/3197366	Grad Krapina
+=07/3198102	Grad Klanjec
+=07/3201620	Grad Donja Stubica
+=08	Lika-Senj
+=08/11049284	Brinje
+=08/11049285	Donji Lapac
+=08/11049286	Gospić
+=08/11049287	Karlobag
+=08/11049288	Lovinac
+=08/11049289	Novalja
+=08/11049290	Otočac
+=08/11049291	Perušić
+=08/11049292	Plitvička Jezera
+=08/11049293	Senj
+=08/11049294	Udbina
+=08/11049295	Općina Vrhovine
+=09	Međimurje
+=09/11054830	Općina Belica
+=09/11054832	Općina Dekanovec
+=09/11054834	Općina Domašinec
+=09/11054835	Donja Dubrava
+=09/11054836	Općina Donji Kraljevec
+=09/11054837	Općina Donji Vidovec
+=09/11054838	Općina Goričan
+=09/11054839	Općina Gornji Mihaljevec
+=09/11054840	Općina Kotoriba
+=09/11054845	Općina Mala Subotica
+=09/11054846	Grad Mursko Središće
+=09/11054847	Općina Nedelišće
+=09/11054848	Općina Orehovica
+=09/11054849	Općina Podturen
+=09/11054850	Grad Prelog
+=09/11054852	Općina Pribislavec
+=09/11054853	Općina Selnica
+=09/11054879	Općina Strahoninec
+=09/11054880	Općina Sveta Marija
+=09/11054883	Sveti Juraj na Bregu
+=09/11054884	Općina Sveti Martin na Muri
+=09/11054885	Općina Šenkovec
+=09/11054886	Općina Štrigova
+=09/11054887	Općina Vratišinec
+=09/3202887	Grad Čakovec
+=10	County of Osijek-Baranja
+=10/11054390	Antunovac
+=10/11054391	Belišće
+=10/11054392	Bilje
+=10/11054393	Bizovac
+=10/11054394	Općina Čeminac
+=10/11054395	Općina Čepin
+=10/11054454	Općina Darda
+=10/11054455	Donja Motičina
+=10/11054456	Draž
+=10/11054458	Drenje
+=10/11054461	Erdut
+=10/11054464	Ernestinovo
+=10/11054465	Feričanci
+=10/11054467	Gorjani
+=10/11054468	Jagodnjak
+=10/11054469	Kneževi Vinogradi
+=10/11054470	Koška
+=10/11054471	Levanjska Varoš
+=10/11054472	Magadenovac
+=10/11054473	Marijanci
+=10/11054474	Petlovac
+=10/11054475	Petrijevci
+=10/11054476	Podgorač
+=10/11054477	Podravska Moslavina
+=10/11054478	Popovac
+=10/11054479	Punitovci
+=10/11054480	Semeljci
+=10/11054481	Općina Strizivojna
+=10/11054482	Šodolovci
+=10/11054483	Trnava
+=10/11054484	Viljevo
+=10/11054485	Viškovci
+=10/11054486	Vladislavci
+=10/11054488	Vuka
+=10/11055020	Đurđenovac
+=10/11055021	Satnica Đakovačka
+=10/3188394	Grad Valpovo
+=10/3193934	Grad Osijek
+=10/3194580	Grad Našice
+=10/3201431	Grad Donji Miholjac
+=10/3202219	Grad Đakovo
+=10/3204319	Grad Beli Manastir
+=11	Požega-Slavonia
+=11/11049472	Brestovac
+=11/11049473	Čaglin
+=11/11049474	Jakšić
+=11/11049475	Kaptol
+=11/11049476	Kutjevo
+=11/11049477	Lipik
+=11/11049478	Pleternica
+=11/11049479	Velika
+=11/3190588	Grad Požega
+=11/3193705	Grad Pakrac
+=12	Primorje-Gorski Kotar
+=12/11049429	Bakar
+=12/11049430	Baška
+=12/11049431	Brod Moravice
+=12/11049432	Čavle
+=12/11049433	Dobrinj
+=12/11049434	Fužine
+=12/11049435	Jelenje
+=12/11049436	Kastav
+=12/11049437	Klana
+=12/11049438	Kostrena
+=12/11049439	Lokve
+=12/11049440	Lopar
+=12/11049441	Lovran
+=12/11049442	Mali Lošinj
+=12/11049443	Matulji
+=12/11049445	Mošćenička Draga
+=12/11049446	Mrkopalj
+=12/11049447	Novi Vinodolski
+=12/11049448	Omišalj
+=12/11049449	Punat
+=12/11049450	Rab
+=12/11049451	Ravna Gora
+=12/11049452	Skrad
+=12/11049453	Viškovo
+=12/11049454	Vrbnik
+=12/11054902	Cres
+=12/11054903	Kraljevica
+=12/11072235	Vinodolska općina
+=12/11072236	Malinska-Dubašnica
+=12/3187256	Grad Vrbovsko
+=12/3191647	Grad Rijeka
+=12/3194097	Grad Opatija
+=12/3197207	Grad Krk
+=12/3202102	Grad Delnice
+=12/3202506	Grad Crikvenica
+=12/3202931	Grad Čabar
+=13	Šibenik-Knin
+=13/11054512	Biskupija
+=13/11054513	Civljane
+=13/11054514	Kijevo
+=13/11054515	Kistanje
+=13/11054516	Knin
+=13/11054517	Pirovac
+=13/11054518	Murter-Kornati
+=13/11054519	Primošten
+=13/11054520	Ružić
+=13/11054521	Skradin
+=13/11054522	Tisno
+=13/11054523	Tribunj
+=13/11054524	Unešić
+=13/11054525	Vodice
+=13/11054956	Bilice
+=13/11055022	Ervenik
+=13/11055025	Promina
+=13/3190938	Grad Šibenik
+=13/3201161	Grad Drniš
+=13/9076750	Rogoznica Općina
+=14	Sisak-Moslavina
+=14/11049225	Općina Donji Kukuruzari
+=14/11049226	Hrvatska Dubica
+=14/11049227	Općina Jasenovac
+=14/11049228	Općina Lekenik
+=14/11049229	Lipovljani
+=14/11049230	Općina Majur
+=14/11049231	Općina Martinska Ves
+=14/11049232	Popovača
+=14/11049233	Općina Sunja
+=14/11049234	Općina Topusko
+=14/11049235	Općina Velika Ludina
+=14/3187231	Općina Gvozd
+=14/3190812	Grad Sisak
+=14/3193419	Grad Petrinja
+=14/3194318	Grad Novska
+=14/3196862	Grad Kutina
+=14/3197593	Grad Hrvatska Kostajnica
+=14/3200597	Grad Glina
+=14/3200915	Općina Dvor
+=15	Split-Dalmatia
+=15/11054557	Baška Voda
+=15/11054558	Bol
+=15/11054559	Brela
+=15/11054560	Cista Provo
+=15/11054601	Dicmo
+=15/11054602	Dugopolje
+=15/11054603	Gradac
+=15/11054604	Hrvace
+=15/11054605	Jelsa
+=15/11054606	Kaštela
+=15/11054607	Klis
+=15/11054608	Town of Komiža
+=15/11054609	Lećevica
+=15/11054610	Lokvičići
+=15/11054611	Lovreć
+=15/11054612	Marina
+=15/11054613	Milna
+=15/11054614	Muć
+=15/11054615	Nerežišća
+=15/11054616	Okrug
+=15/11054617	Podbablje
+=15/11054618	Municipality of Podgora
+=15/11054619	Podstrana
+=15/11054620	Postira
+=15/11054621	Prgomet
+=15/11054622	Primorski Dolac
+=15/11054623	Proložac
+=15/11054624	Pučišća
+=15/11054625	Runovići
+=15/11054627	Seget
+=15/11054631	Selca
+=15/11054720	Solin
+=15/11054721	Stari Grad
+=15/11054722	Sućuraj
+=15/11054727	Sutivan
+=15/11054733	Šestanovac
+=15/11054737	Šolta
+=15/11054739	Trilj
+=15/11054740	Tučepi
+=15/11054741	Vrlika
+=15/11054742	Zadvarje
+=15/11054743	Zagvozd
+=15/11054744	Zmijavci
+=15/11054954	Otok
+=15/3187229	Grad Vrgorac
+=15/3187684	Town of Vis
+=15/3188762	Grad Trogir
+=15/3190259	Grad Split
+=15/3190864	Grad Sinj
+=15/3194113	Grad Omiš
+=15/3195888	Town of Makarska
+=15/3199110	Grad Imotski
+=15/3199178	Grad Hvar
+=15/3203595	Grad Supetar
+=15/9076752	Dugi Rat Općina
+=16	Varaždin
+=16/11049296	Bednja
+=16/11049297	Beretinec
+=16/11049298	Breznica
+=16/11049299	Breznički Hum
+=16/11049300	Cestica
+=16/11049301	Donja Voća
+=16/11049302	Gornji Kneginec
+=16/11049303	Općina Jalžabet
+=16/11049306	Klenovnik
+=16/11049307	Općina Ljubešćica
+=16/11049308	Lepoglava
+=16/11049309	Mali Bukovec
+=16/11049310	Općina Martijanec
+=16/11049311	Maruševec
+=16/11049312	Petrijanec
+=16/11049313	Sračinec
+=16/11049314	Sveti Ilija
+=16/11049315	Općina Trnovec Bartolovečki
+=16/11049316	Grad Varaždinske Toplice
+=16/11049317	Veliki Bukovec
+=16/11049318	Vidovec
+=16/11049320	Vinica
+=16/11049321	Visoko
+=16/11055013	Sveti Đurđ
+=16/3188382	Grad Varaždin
+=16/3194366	Grad Novi Marof
+=16/3196119	Grad Ludbreg
+=16/3199075	Grad Ivanec
+=17	Virovitica-Podravina
+=17/11049455	Crnac
+=17/11049456	Čačinci
+=17/11049457	Čađavica
+=17/11049459	Gradina
+=17/11049462	Lukač
+=17/11049464	Mikleuš
+=17/11049465	Nova Bukovica
+=17/11049466	Pitomača
+=17/11049467	Sopje
+=17/11049468	Suhopolje
+=17/11049469	Špišić Bukovica
+=17/11049470	Voćin
+=17/11049471	Zdenci
+=17/3187693	Grad Virovitica
+=17/3192931	Grad Slatina
+=17/3194063	Grad Orahovica
+=18	Vukovar-Srijem
+=18/11054526	Andrijaševci
+=18/11054527	Babina Greda
+=18/11054529	Bogdanovci
+=18/11054530	Općina Borovo
+=18/11054531	Bošnjaci
+=18/11054533	Cerna
+=18/11054534	Drenovci
+=18/11054535	Gradište
+=18/11054536	Gunja
+=18/11054537	Ilok
+=18/11054538	Ivankovo
+=18/11054539	Jarmina
+=18/11054540	Lovas
+=18/11054541	Markušica
+=18/11054542	Negoslavci
+=18/11054543	Nijemci
+=18/11054545	Nuštar
+=18/11054546	Stari Jankovci
+=18/11054547	Stari Mikanovci
+=18/11054549	Štitar
+=18/11054550	Tompojevci
+=18/11054551	Tordinci
+=18/11054552	Tovarnik
+=18/11054553	Trpinja
+=18/11054554	Vođinci
+=18/11054556	Vrbanja
+=18/11054955	Otok
+=18/11072232	Privlaka
+=18/3186293	Grad Županja
+=18/3187046	Grad Vukovar
+=18/3187718	Grad Vinkovci
+=19	Zadar
+=19/11049512	Benkovac
+=19/11049513	Bibinje
+=19/11049514	Galovac
+=19/11054319	Općina Gračac
+=19/11054321	Jasenice
+=19/11054322	Kali
+=19/11054323	Kolan
+=19/11054325	Kukljica
+=19/11054326	Lišane Ostrovičke
+=19/11054327	Nin
+=19/11054328	Obrovac
+=19/11054329	Pag
+=19/11054332	Pakoštane
+=19/11054333	Pašman
+=19/11054335	Polača
+=19/11054336	Poličnik
+=19/11054372	Posedarje
+=19/11054373	Povljana
+=19/11054374	Preko
+=19/11054375	Privlaka
+=19/11054376	Ražanac
+=19/11054377	Sali
+=19/11054378	Stankovci
+=19/11054379	Starigrad
+=19/11054380	Sukošan
+=19/11054381	Sveti Filip i Jakov
+=19/11054383	Škabrnja
+=19/11054384	Tkon
+=19/11054386	Vir
+=19/11054387	Vrsi
+=19/11054389	Zemunik Donji
+=19/11055010	Zadar
+=19/3204122	Grad Biograd na Moru
+=19/9077071	Novigrad Općina
+=20	Zagreb County
+=20/11048980	Bedenica
+=20/11048981	Općina Brckovljani
+=20/11048982	Općina Brdovec
+=20/11048983	Farkaševac
+=20/11048984	Dubravica
+=20/11048985	Gradec
+=20/11048986	Jakovlje
+=20/11048987	Klinča Sela
+=20/11048989	Općina Kloštar Ivanić
+=20/11048992	Krašić
+=20/11048993	Općina Kravarsko
+=20/11048994	Križ
+=20/11048995	Općina Luka
+=20/11048997	Marija Gorica
+=20/11048998	Općina Orle
+=20/11048999	Pisarovina
+=20/11049000	Općina Pokupsko
+=20/11049001	Preseka
+=20/11049002	Pušća
+=20/11049003	Rakovec
+=20/11049004	Općina Rugvica
+=20/11049005	Općina Stupnik
+=20/11049006	Žumberak
+=20/11054888	Bistra
+=20/11054889	Sveta Nedelja
+=20/3186602	Grad Sveti Ivan Zelina
+=20/3186780	Grad Zaprešić
+=20/3187264	Grad Vrbovec
+=20/3188243	Grad Velika Gorica
+=20/3191315	Grad Samobor
+=20/3198798	Grad Jastrebarsko
+=20/3199068	Grad Ivanić-Grad
+=20/3201007	Grad Dugo Selo
+=20/8260123	Općina Dubrava
+=21	Zagreb
+=21/3190965	Sesvete
+=21/8531823	Peščenica – Žitnjak
+=21/8531824	Novi Zagreb – istok
+=21/8531825	Novi Zagreb - zapad
+=21/8531827	Trešnjevka – jug
+=21/8531831	Stenjevec
+=21/8531834	Brezovica
+Zagreb	45.81	15.98	21	Agram|Andautonia|Lungsod ng Zagreb|Sagrab|Sagreb|Sagwzlwgbouh|Sakreb|Zabrag|Zabreg|Zagabbria|Zagabria|Zagavria|Zagrab|Zagrabia|Zagreba|Zagrebas|Zagrebi|Zagrebo|Zagrebs|Zagrep|Zagrev|Zagrzeb|Zahreb|Zankremp|Zaqreb|cakirep|jagareba|jageulebeu|jagriba|jhagreba|sa ge lei bu|sa kerb|zagaraba|zaghrb|zagrb|zagurebu|zajryb|zghrb
+Split	43.51	16.44	15/3190259	Spalato|Spalatro|Spalatum|Splita|Splitas|Spljet|aspalathos|asplyt|sblyt|seupeulliteu|si pu li te|splyt|supurito
+Rijeka	45.33	14.44	12/3191647	Fiume|Flumen|Reka|Rieka|Rijeko|Sankt Veit am Flaum|Sankt Veit am Pflaum|Vitipolis
+Osijek	45.55	18.69	10/3193934	Colonia Aelia Mursa|Esseg|Essegg|Essek|Eszek|Mursa|Mursia|Osek|Osiek|Osigiek|Osijeka|Osijekas
+Zadar	44.12	15.23	19/11055010	Chadra|Iader|Iadera|Jadera|Zadara|Zadaras|Zantar|Zara|jadaleu|zadari|zadaru|zdar
+Sesvete	45.83	16.12	21/3190965
+Pula	44.87	13.85	04/3192222	Pietas Iulia|Pluj|Pola|Poula|Poła|Pul|Pulj|Puola|bwla|pu la|pulla|pura
+Slavonski Brod	45.16	18.02	02/3190585	Brod|Marsonia|Slavons'kij Brod|Slavonski Brodas|Slavonski-Brod|Slawonisch Brod|Szlavonbrod|aslawnsky brd|seullabonseukibeulodeu|si la wo ni ya bu luo de|sla wxn ski br xd|slafwnsky brwd
+Karlovac	45.49	15.55	05/3198257	Carlovizza|Carolostadium|Karlovacas|Karlovec|Karlstadt|Karolyvaros|ka er luo wa ci|kaleullobacheu|karlwats|karlwfatsh|karlwwats|karurovuatsu
+Centar	45.81	15.98	21	Donji grad
+Varaždin	46.30	16.34	16/3188382	Aqua Viva|Varasd|Varasdin|Varasdino|Varasdinum|Varazdinas|Varazhdin|Varazhdzin|Varazntin|Waraschdin|Warasdin|balajudin
+Šibenik	43.73	15.89	13/3190938	Sebenico|Sebenicum|Shibenik|Shibeniku|Sibenikas|Sibenning|Szebeniko|Szybenik|shybynyk|sibenikeu|sybnyk|sybnyq
+Velika Gorica	45.71	16.08	20/3188243	Nagygorica|Nagygoricza|Velika Goricja|Velika-Gorica|da ge li cha|wlyka grytsa
+Vinkovci	45.29	18.80	18/3187718	Cibalae|Vinkovcai|Vinkovce|Vinkovcy|Vinkovcze|Winkowitz|Winkowzi|binkobeuchi|vuinkovutsui|wen ke fu qi|wynkwtsy
+Sisak	45.47	16.38	14/3190812	Segesta|Sisakas|Siscia|Sisek|Sisseg|Sissek|Sziszek|shisaku|sisakeu|sysak|xi sa ke
+Dubrovnik	42.64	18.11	03/7577034	Communitas Ragusina|Dubrounik|Dubrovnikas|Dubrovniko|Dubrovnique|Dubrownik|Laus|Pearl of the Adriatic|Ragusa|Respublica Ragusina|douburovuniku|du bu luo fu ni ke
+Bjelovar	45.90	16.85	01/3203981	B'elovar|Belavar|Bellovar|Bellovarium|Belovar|Belowar|Bjelovaras|bellobaleu|belovari|bie luo wa er|byerovuaru|bylwar
+Koprivnica	46.16	16.83	06/3197726	Caprontza|Copriunisa|Kapronca|Kaproncza|Kopreinitz|Koprivnic|Koprivnicja|Koprivnicza|Kopriwnitza|ke pu li fu ni cha|kopeulibeunicha|kopurivunitsua
+Vukovar	45.35	19.00	18/3187046	Cornacum|Vukavar|Vukovaras|Vukovari|Wukowar|bukobaleu|fwkwfar|vukovuaru|wu ke wa er|wwkwar|wwqwbr
+Solin	43.54	16.49	15/11054720	Salona|Solinas|slyn  krwasy|sollin|sorin|suo lin|swlyn
+Zaprešić	45.86	15.81	20/3186780	Zapreshic|Zapreshich|Zapresicius|japeulesichi|zabrshytsh|zaprshych|zapryshych|zapureshichi|zha pu lei xi qi
+Samobor	45.80	15.72	20/3191315	Szamobor
+Đakovo	45.31	18.41	10/3202219	GJakovo|Dakovo|Deakovar|Diaco|Diakovar|Djakovar|Djakovo|Djakowar|Dzakovas|Dzhakovo|Dzhjakovo|gqwbw
+Požega	45.34	17.69	11/3190588	Incerum|Poschega|Poschegg|Posega|Pozhega|Pozsega|Pozsegavar|Slavonska Pozega|bo re jia|bwzygha|pojega|pwzhhghh
+Čakovec	46.38	16.43	09/3202887	Aquama|Cakovecas|Cakovets|Chakavec|Chakovec|Csakathurn|Csaktornya|Tschakathurn|cha ke wei ci|chakobecheu|chakovuetsu|chakwts
+Metković	43.05	17.65	03/11054969	Metkovich|Metkovicius|Portus Narentae|mei te ke wei qi|metokovuichi|mtkwych
+Virovitica	45.83	17.39	17/3187693	Sesta|Veroce|Verocze|Virovitisa|Weretz|Werowititz
+Petrinja	45.44	16.29	14/3193419	Petrinia|Petrinya
+Makarska	43.30	17.02	15/3195888	Macarsca|Makars'ka|Makarska og Podgora|Muccurum|ma ka er si ka|makarusuka
+Kutina	45.48	16.78	14/3196862	Kutenya|Kuttina
+Rovinj	45.08	13.63	04/3191516	Arupinum|Rovigno|Rovigno d'Istria|Rovigno d’Istria|Rovin|Rovin'|Rovini|Rovinji|lobin|luo wei ni|rovuini|rwbyny
+Dugo Selo	45.81	16.24	20/3201007	Dugo-Selo|du ge cun|dwgw slw
+Sinj	43.70	16.64	15/3190864	Setovium|Signo|Sin|Sin'|shini|syny|syny  krwasy|xi ni
+Križevci	46.02	16.54	06/3197228	Crisium|Koroes|Koros|Kreutz|Kreuz|Krisevczi|Krizeva|Krizhevci|Krizhevcy|ke li re fu qi|keulijebeuchi
+Kastav	45.38	14.35	12/11049436	Castua|ka si ta fu|kastaw|kasutavu
+Trogir	43.51	16.25	15/3188762	Tragurium|Trau|Trogiras|Tronkir|te luo ji er|teulogileu|torogiru|trwgyr
+Nova Gradiška	45.26	17.38	02/3194448	Neu-Gradischka|Neu-Gradiska|Nova Gradisska|Nova Ujgradiska|Ujgradiska
+Županja	45.08	18.70	18/3186293	Zhupanja|Zsupanja|Zsupanya|Zupana|jupanya
+Podstrana	43.49	16.55	15/11054619	Postrana|bo zi ta na
+Poreč	45.23	13.60	04/3192696	Parentium|Parenzo|Porec - Parenzo|Porecas|Porech|Porets|bo lei qi|polechi|poretchi|prch|pwrz
+Slatina	45.70	17.70	17/3192931	Podravska Slatina|Szalatnok|Szlatina|si la di na|slatyna|slatyna  krwasy
+Ivanić-Grad	45.71	16.40	20/3199068	Ivanic|Ivanic Grad|Ivanic Tvrdjava|Ivanic Var|Ivanich|Ivanich-Festung|Ivanich-Grad|Ivanics|aywanych-grad|yi wan ni qi ge lei|yyvanych-grad
+Knin	44.04	16.20	13/11054516	Knini|Kninia|Ninia|Tenin|Ticinium|Tinia|Tinien|Tinin|Tininium|Tininon|Tininum|Tinum
+Čepin	45.52	18.58	10/11054395	Chepin|Csapa|Csepen|Csepin|Tschepin
+Drenova	45.35	14.43	12/3191647	Drenovo
+Daruvar	45.59	17.23	01/3202183	Aquae Balisae|da lu wa er|darwvar|darwwar
+Ogulin	45.27	15.23	05/3194182	agwlyn|ao gu lin|awghwlyn
+Našice	45.49	18.09	10/3194580	Naschitz|Nashice|Nasic|Nasicz|Nassicze|Nekcsa|Nekcse
+Kaštel Stari	43.55	16.35	15/11054606	Castel Vecchio|Selo Kastel Stari|Stari
+Umag	45.43	13.52	04/11054822	Humacum|Oumank|Umag - Umago|Umag Komunela|Umago|awmag|umagu|wu ma ge|ywmag
+Vodice	43.76	15.78	13/11054525	Arausa|Vodizze|vuoditsue|wdytsh  krwasy|wo di cai
+Kaštel Sućurac	43.55	16.43	15/11054606	Castello Sucurac|Selo Kastel Sucurac|Sucurac
+Kaštel Novi	43.55	16.34	15/11054606	Novi|Selo Kastel Novi
+Gospić	44.55	15.37	08/11049286	Gosnidj|Gospich|Gospicius|Gospitsum|ge si pi qi|ghwsbytsh|goseupichi|gosupitchi|gspych|gwspych
+Valpovo	45.66	18.42	10/3188394	Jovalium|Valpach|Valpo|Walpowo
+Beli Manastir	45.77	18.60	10/3204319	Beli-Manastir|Manoster|Monostor|Pel-Monostor|Pelmonostor|bei li ma na si di er|bly manastyr
+Tenja	45.50	18.75	10/3193934	Sveta Ana|Tenje|Tenye
+Crikvenica	45.18	14.69	12/3202506	Cirkvenica|Cirquenizza|Crikvenicja|Crkvenica|Czirkvenicza|ci li ke wei ni cha|tsrykwnytsa
+Omiš	43.44	16.69	15/3194113	Almissa|omish
+Novska	45.34	16.98	14/3194318	Novszka|Novzka
+Višnjevac	45.57	18.61	10/3193934	Adolfovac|Adolfovac Pusta
+Đurđevac	46.04	17.07	06/3200960	GJurgevac|Djurdjevac|Djurdjevec|Durdevac|Gjurgjevac|Gyurgyevecz|Sanct-Georgen|Sankt-Georgen|Szentgyorgy|Ðurđevac
+Labin	45.09	14.12	04/3196833	Albona|Albona d'Istria|Albona d’Istria|la bin|labyn
+Opatija	45.34	14.31	12/3194097	Abacija|Abbazia|Opatijo|opatiya
+Nova Mokošica	42.67	18.12	03/7577034
+Biograd na Moru	43.94	15.45	19/3204122	Biograd|Biograd-na-Moru|Blandona|Zaravecchia|bi ao ge lei na mo lu|bywgrad na mrw|bywgrad na mwrw
+Mali Lošinj	44.53	14.47	12/11049442	Lusinpicolo|Lusinpikolo|Lussinpiccolo|Lussinum Minus|Mali Loshin'|Mali Losin|Mali-Loshin'|maly lshyny|xiao luo xi ni|Łusinpicoło
+Duga Resa	45.45	15.50	05/3201029	Duga Rosa|Duga-Resa|du jia lei sa|dwga rsa
+Belišće	45.68	18.41	10/11054391	Belishche|Belishhe|Belistye|bei li shen qie|blyshchh
+Donji Miholjac	45.76	18.17	10/3201431	Alsomiholjac|Alsomiholjacz|Donja Miholjac|Miholjacz|Unter-Miholtz
+Jastrebarsko	45.67	15.65	20/3198798	Jaska|Jastrebarcko|Jasztrebarszka|Jazka|Jazterbarzka|Jaztravicz|jstrbrskw|ya si te lei ba si ke|yastrbarskw
+Kaštel Lukšić	43.56	16.37	15/11054606	Luksic|Selo Kastel Luksic
+Ivankovo	45.29	18.68	18/11054538	Ivanka|Ivanka-Szent-Gyorgy|Ivankova|Iwankowo
+Kaštel Kambelovac	43.55	16.38	15/11054606	Kambelovac|Kastel Kamblelovac|Selo Kastel Kambelovac
+Jankomir	45.79	15.90	21/8531831
+Novi Zagreb	45.78	15.98	21
+Ivanec	46.22	16.12	16/3199075
+Pitomača	45.95	17.23	17/11049466
+Ploče	43.06	17.43	03/3193146
+Kaštel Gomilica	43.55	16.40	15/11054606
+Vrbovec	45.88	16.42	20/3187264
+Kostrena	45.30	14.51	12/11049438
+Strmec	45.82	15.79	20/11054889
+Krapina	46.16	15.87	07/3197366
+Senj	44.99	14.91	08/11049293
+Darda	45.63	18.70	10/11054454
+Pakrac	45.44	17.19	11/3193705
+Prelog	46.34	16.62	09/11054850
+Glina	45.34	16.09	14/3200597
+Imotski	43.45	17.22	15/3199110
+Pazin	45.24	13.94	04/3193560
+Bibinje	44.07	15.28	19/11049513
+Krk	45.03	14.58	12/3197207
+Marinići	45.37	14.39	12/11049453
+Delnice	45.40	14.80	12/3202102
+Otočac	44.87	15.24	08/11049290
+Ilok	45.22	19.38	18/11054537
+Nedelišće	46.38	16.39	09/11054847
+Sračinec	46.33	16.28	16/11049313
+Vela Luka	42.96	16.72	03/11054959
+Trnovec Bartolovečki	46.29	16.40	16/11049315
+Popovača	45.57	16.62	14/11049232
+Josipovac	45.58	18.58	10/3193934
+Viškovo	45.38	14.38	12/11049453
+Glavice	43.71	16.66	15/3190864
+Otok	45.15	18.88	18/11054955
+Matulji	45.36	14.32	12/11049443
+Borovo	45.41	18.98	18/11054530
+Hvar	43.17	16.44	15/3199178
+Klis	43.56	16.52	15/11054607
+Ludbreg	46.25	16.61	16/3196119
+Supetar	43.38	16.55	15/3203595
+Zabok	46.03	15.90	07/3186983
+Lepoglava	46.21	16.04	16/11049308
+Velika Mlaka	45.74	16.03	20/3188243
+Orahovica	45.53	17.88	17/3194063
+Dugi Rat	43.45	16.64	15/9076752
+Novi Vinodolski	45.13	14.79	12/11049447
+Mursko Središće	46.51	16.44	09/11054846
+Garešnica	45.57	16.94	01/3200709
+Blato	42.94	16.79	03/11054489
+Žrnovnica	43.52	16.56	15/3190259
+Kloštar Ivanić	45.74	16.42	20/11048989
+Oroslavje	46.00	15.92	07/11054895
+Dugopolje	43.58	16.60	15/11054602
+Bilje	45.61	18.74	10/11054392
+Vodnjan	44.96	13.85	04/11054827
+Nuštar	45.33	18.84	18/11054545
+Brnaze	43.68	16.65	15/3190864
+Bedekovčina	46.04	16.00	07/11049007
+Podvinje	45.19	18.03	02/3190585
+Vir	44.30	15.09	19/11054386
+Cerna	45.18	18.69	18/11054533
+Lučko	45.76	15.88	21/8531825
+Sukošan	44.05	15.32	19/11054380
+Pribislavec	46.39	16.48	09/11054852
+Kotoriba	46.35	16.82	09/11054840
+Pleternica	45.29	17.81	11/11049478
+Stobreč	43.50	16.52	15/3190259
+Dalj	45.48	18.99	10/11054461
+Bošnjaci	45.05	18.76	18/11054531
+Lovran	45.29	14.27	12/11049441
+Brdovec	45.87	15.77	20/11048982
+Medulin	44.82	13.94	04/11054809
+Zlatar	46.09	16.07	07/3186405
+Kaštel Štafilić	43.55	16.33	15/11054606
+Virje	46.07	16.99	06/11049397
+Otok	43.69	16.73	15/11054954
+Babina Greda	45.12	18.54	18/11054527
+Okrug Gornji	43.49	16.27	15/11054616
+Drniš	43.86	16.16	13/3201161
+Mirkovci	45.27	18.85	18/3187718
+Hrvatski Leskovac	45.74	15.89	21/8531825
+Korčula	42.96	17.14	03/3197709
+Odra	45.73	15.99	21/8531825
+Brodarica	43.68	15.92	13/3190938
+Gunja	44.89	18.83	18/11054536
+Strahoninec	46.37	16.41	09/11054879
+Grubišno Polje	45.70	17.17	01/3199514
+Sveti Ivan Zelina	45.96	16.24	20/3186602
+Jakovlje	45.94	15.86	20/11048986
+Bilice	43.79	15.87	13/11054956
+Draganići	45.60	15.60	05/11049269
+Marčelji	45.40	14.39	12/11049453
+Donji Seget	43.52	16.23	15/11054627
+Benkovac	44.03	15.61	19/11049512
+Čazma	45.75	16.61	01/3202819
+Kraljevica	45.27	14.57	12/11054903
+Novalja	44.56	14.89	08/11049289
+Opuzen	43.02	17.57	03/11054967
+Goričan	46.38	16.68	09/11054838
+Buzet	45.41	13.97	04/3202941
+Šenkovec	46.41	16.42	09/11054885
+Pag	44.45	15.06	19/11054329
+Ðurđenovac	45.54	18.05	10/11055020	Durgenovac
+Novigrad	45.31	13.56	04/11054811
+Starigrad	46.14	16.81	06/3197726
+Rakitje	45.79	15.82	20/11054889
+Suhopolje	45.80	17.50	17/11049468
+Bestovje	45.81	15.82	20/11054889
+Gradište	45.15	18.71	18/11054535
+Bregana	45.84	15.69	20/3191315
+Mokošica	42.68	18.09	03/7577034
+Privlaka	45.19	18.84	18/11072232
+Cavtat	42.58	18.22	03/11054972
+Cres	44.96	14.41	12/11054902
+Pakoštane	43.91	15.51	19/11054332
+Hreljin	45.28	14.60	12/11049429
+Vrgorac	43.21	17.37	15/3187229
+Podstrana - Sita	43.50	16.54	15/11054619
+Privlaka	44.26	15.12	19/11054375
+Veliko Polje	45.74	16.02	21/8531824
+Donja Stubica	45.98	15.97	07/3201620
+Donji Andrijevci	45.19	18.30	02/11049491
+Mošćenica	45.44	16.36	14/3193419
+Sibinj	45.19	17.91	02/11049504
+Buje	45.41	13.66	04/3203088
+Gornji Stupnik	45.75	15.84	20/11049005
+Rešetari	45.26	17.42	02/11049503
+Dražice	45.39	14.47	12/11049435
+Gračac	44.30	15.85	19/11054319
+Čibača	42.63	18.17	03/11054957
+Belica	46.40	16.52	09/11054830
+Antunovac	45.49	18.68	10/11054390
+Strizivojna	45.23	18.42	10/11054481
+Davor	45.12	17.52	02/11049490
+Jarmina	45.32	18.73	18/11054539
+Kraljevec Kupinečki	45.68	15.85	21/8531834
+Novaki	45.80	15.80	20/11054889
+Sroki	45.39	14.38	12/11049453
+Jesenice	43.46	16.60	15/9076752
+Lipik	45.41	17.15	11/11049477
+Petrijevci	45.61	18.54	10/11054475
+Kutjevo	45.43	17.88	11/11049476
+Ivanovec	46.37	16.48	09/3202887
+Stari Grad	43.18	16.60	15/11054721
+Murter	43.82	15.59	13/11054518
+Stari Grad	44.43	15.06	19
+Trilj	43.62	16.72	15/11054739
+Lipovljani	45.40	16.89	14/11049229
+Stari Mikanovci	45.29	18.56	18/11054547
+Omišalj	45.21	14.55	12/11049448
+Gradići	45.71	16.04	20/3188243
+Pregrada	46.16	15.75	07/11054900
+Ježdovec	45.77	15.85	21/8531825
+Brodski Varoš	45.18	17.98	02/3190585
+Kamen	43.51	16.51	15/3190259
+Tučepi	43.27	17.05	15/11054740
+Novi Marof	46.16	16.33	16/3194366
+Klinča Sela	45.69	15.74	20/11048987
+Orehovica	46.33	16.51	09/11054848
+Orebić	42.98	17.19	03/11054966
+Fažana	44.93	13.80	04/11054750
+Punat	45.01	14.63	12/11049449
+Stubičke Toplice	45.98	15.93	07/11049214
+Baška Voda	43.36	16.95	15/11054557
+Mala Subotica	46.38	16.53	09/11054845
+Ivanja Reka	45.80	16.12	21/8531823
+Jelsa	43.16	16.69	15/11054605
+Andrijaševci	45.22	18.74	18/11054526
+Donji Vinjani	43.45	17.24	15/3199110
+Bukovlje	45.19	18.07	02/11049482
+Rubeši	45.37	14.35	12/11049436
+Kuršanec	46.33	16.40	09/3202887
+Čačinci	45.60	17.87	17/11049456
+Mravince	43.53	16.52	15/11054720
+Bizovac	45.59	18.46	10/11054393
+Banjol	44.75	14.77	12/11049450
+Runović	43.39	17.24	15/11054625
+Lekenik	45.59	16.21	14/11049228
+Rokovci	45.23	18.74	18/11054526
+Strožanac - Donji	43.50	16.54	15/11054619
+Valbandon	44.92	13.81	04/11054750
+Gornja Bistra	45.92	15.90	20/11054888
+Košute	43.63	16.70	15/11054739
+Saršoni	45.39	14.41	12/11049453
+Varaždin Breg	46.23	16.38	16/11049302
+Donja Dubrava	46.31	16.81	09/11054835
+Sarvaš	45.53	18.84	10/3193934
+Bol	43.26	16.66	15/11054558
+Gornja Vrba	45.16	18.07	02/11049494
+Zmijavci	43.41	17.21	15/11054744
+Velika	45.45	17.66	11/11049479
+Buzdohanj	45.35	14.49	12/11049432
+Kistanje	43.98	15.96	13/11054515
+Vođinci	45.28	18.61	18/11054554	Voginci
+Glavina Donja	43.45	17.20	15/3199110
+Galižana	44.93	13.87	04/11054827
+Vrsi	44.26	15.23	19/11054387
+Gundinci	45.16	18.49	02/11049496
+Varaždinske Toplice	46.21	16.42	16/11049316
+Križ	45.66	16.52	20/11048994
+Donja Lomnica	45.71	16.02	20/3188243
+Sveti Filip i Jakov	43.96	15.43	19/11054381
+Tribunj	43.76	15.74	13/11054523
+Kali	44.06	15.21	19/11054322
+Vrbanja	44.98	18.93	18/11054556
+Vis	43.06	16.18	15/3187684
+Palit	44.77	14.76	12/11049450
+Korenica	45.22	18.17	02/11049493
+Novigrad Podravski	46.08	16.95	06/11049378
+Slunj	45.11	15.58	05/3190522
+Voloder	45.55	16.68	14/11049232
+Jakšić	45.36	17.76	11/11049474
+Korenica	44.74	15.71	08/11049292
+Duće	43.44	16.67	15/9076752
+Zemunik Donji	44.11	15.38	19/11054389
+Primošten	43.59	15.92	13/11054519
+Repušnica	45.49	16.73	14/3196862
+Štitar	45.10	18.64	18/11054549
+Vrsar	45.15	13.61	04/11054828
+Grljevac	43.49	16.55	15/11054619
+Bijelo Brdo	45.52	18.87	10/11054461
+Milanovac	45.80	17.39	17/3187693
+Odranski Obrež	45.72	15.93	21/8531834
+Oriovac	45.17	17.76	02/11049501
+Sikirevci	45.11	18.46	02/11049505
+Kerestinec	45.77	15.81	20/11054889
+Hrvace	43.76	16.61	15/11054604
+Bribir	45.16	14.76	12/11072235
+Grabovci	43.49	17.20	15
+Horvati	45.70	15.82	21/8531827
+Ravna Gora	45.37	14.94	12/11049451
+Brela	43.37	16.93	15/11054559
+Brezje	45.79	15.79	20/11054889
+Domašinec	46.43	16.60	09/11054834
+Donja Bistra	45.91	15.85	20/11054888
+Mladenići	45.38	14.40	12/11049453
+Donji Stupnik	45.74	15.86	20/11049005
+Podravske Sesvete	46.01	17.21	06/11049383
+Ližnjan	44.83	13.96	04/11054806
+Hrvatska Kostajnica	45.23	16.54	14/3197593
+Lički Osik	44.60	15.42	08/11049286
+Pirovac	43.82	15.67	13/11054517
+Piškorevci	45.26	18.40	10/3202219
+Postira	43.38	16.63	15/11054620
+Gornji Kneginec	46.25	16.38	16/11049302
+Cernik	45.29	17.38	02/11049489
+Selci Ðakovački	45.31	18.35	10/3202219	Selci Dakovacki
+Velika Kopanica	45.16	18.39	02/11049509
+Donji Kraljevec	46.37	16.65	09/11054836
+Kašina	45.91	16.12	21/3190965
+Horvati	45.72	15.82	21/8531834
+Žrnovo	42.95	17.11	03/3197709
+Drenovci	44.92	18.91	18/11054534
+Markovac Našički	45.50	18.12	10/3194580
+Vrpolje	45.21	18.41	02/11049511
+Zlatar bistrica	46.05	16.09	07/11049222
+Mihovljan	46.41	16.45	09/3202887
+Parag	46.38	16.31	09/11054847
+Tovarnik	45.16	19.15	18/11054552
+Ivanovac	45.49	18.64	10/11054390
+Sveta Marija	46.33	16.74	09/11054880
+Budaševo	45.47	16.44	14/3190812
+Kuče	45.68	16.14	20/3188243
+Brckovljani	45.83	16.30	20/11048981
+Dramalj	45.19	14.67	12/3202506
+Sveta Nedjelja	45.80	15.78	20/11054889
+Podhum	45.39	14.48	12/11049435
+Ferdinandovac	46.06	17.19	06/11049323
+Remetinec	46.19	16.33	16/3194366
+Petrijanec	46.35	16.23	16/11049312
+Pridraga	44.15	15.58	19/9077071
+Špišić-Bukovica	45.86	17.30	17/11049469
+Pučišća	43.35	16.73	15/11054624
+Prigorje Brdovečko	45.88	15.74	20/11048982
+Rovinjsko Selo	45.11	13.72	04/3191516
+Feričanci	45.53	17.98	10/11054465
+Kneževi Vinogradi	45.75	18.73	10/11054469
+Kozinščak	45.81	16.26	20/3201007
+Nijemci	45.14	19.04	18/11054543
+Komletinci	45.15	18.95	18/11054955
+Krasica	45.31	14.56	12/11049429
+Podturen	46.46	16.54	09/11054849
+Nedeljanec	46.29	16.28	16/11049318
+Novo Selo Rok	46.43	16.46	09/3202887
+Škabrnje	44.09	15.45	19/11054383
+Reka	46.13	16.77	06/3197726
+Slobodnica	45.16	17.93	02/11049504
+Ždralovi	45.88	16.88	01/3203981
+Bistrinci	45.69	18.40	10/11054391
+Jablanovec	45.88	15.85	20/3186780
+Oštarije	45.22	15.27	05/11049271
+Selce	45.16	14.72	12/3202506
+Gornje Vratno	46.36	16.15	16/11049300
+Cerić	45.31	18.86	18/11054545
+Ladimirevci	45.63	18.45	10/3188394
+Donji Proložac	43.47	17.16	15/11054623
+Posedarje	44.21	15.48	19/11054372
+Brodski Stupnik	45.17	17.80	02/11049481
+Dubrava	45.83	16.06	20/8260123
+Kloštar Podravski	45.98	17.16	06/11049373
+Kućan Marof	46.29	16.37	16/3188382
+Staro Petrovo Selo	45.23	17.52	02/11049508
+Cernik	45.35	14.49	12/11049432
+Hrašćica	46.32	16.29	16/3188382
+Čavle	45.35	14.48	12/11049432
+Vidovci	45.33	17.71	11/3190588
+Komiža	43.04	16.09	15/11054608
+Lukavec	45.70	15.99	20/3188243
+Zadvorsko	45.72	15.91	21/8531834
+Jalkovec	46.28	16.32	16/3188382
+Galovac	44.07	15.39	19/11049514
+Krapinske Toplice	46.09	15.84	07/11049189
+Rabac	45.08	14.16	04/3196833
+Vrbovsko	45.37	15.08	12/3187256
+Poljanica Bistranska	45.90	15.88	20/11054888
+Mičevec	45.75	16.06	20/3188243
+Brinje	45.00	15.13	08/11049284
+Preko	44.08	15.19	19/11054374
+Peteranec	46.19	16.89	06/11049381
+Koška	45.55	18.29	10/11054470
+Dubrava	45.84	16.54	20/8260123
+Hrašće Turopoljsko	45.73	16.01	21/8531824
+Markovac Trojstveni	45.92	16.88	01/3203981
+Satnica Ðakovačka	45.36	18.38	10/11055021	Satnica Dakovacka
+Mačkovec	46.42	16.43	09/3202887
+Ljubešćica	46.17	16.39	16/11049307
+Novoselec	45.65	16.54	20/11048994
+Lumbarda	42.92	17.17	03/11054970
+Bobota	45.42	18.85	18/11054553
+Srinjine	43.49	16.60	15/3190259
+Donji Vidovec	46.33	16.79	09/11054837
+Molve	46.11	17.03	06/11049377
+Kalinovac	46.03	17.12	06/11049370
+Veliko Trgovišće	46.00	15.85	07/11049219
+Tisno	43.80	15.64	13/11054522
+Bakar	45.31	14.53	12/11049429
+Raša	45.08	14.08	04/11054816
+Podgora	43.24	17.08	15/11054618
+Vinež	45.10	14.11	04/3196833
+Sunja	45.37	16.57	14/11049233
+Zdenci Brdovečki	45.87	15.75	20/11048982
+Dobrodol	45.86	16.10	21/3190965
+Savska Ves	46.37	16.43	09/3202887
+Škrljevo	45.32	14.53	12/11049429
+Gornji Vinjani	43.48	17.24	15/3199110
+Vratišinec	46.48	16.46	09/11054887
+Pojatno	45.91	15.80	20/3186780
+Briješće	45.52	18.63	10/3193934
+Sirač	45.52	17.25	01/11049418
+Klana	45.45	14.38	12/11049437
+Rezovac	45.81	17.41	17/3187693
+Predavac	45.94	16.78	01/11049416
+Tar	45.30	13.63	04/11072413
+Okučani	45.26	17.20	02/11049499
+Novo Čiče	45.70	16.12	20/3188243
+Barbat	44.74	14.80	12/11049450
+Velika Ostrna	45.79	16.28	20/3201007
+Radoboj	46.17	15.92	07/11049212
+Trpinja	45.42	18.90	18/11054553
+Stari Jankovci	45.26	18.91	18/11054546
+Turanj	43.97	15.41	19/11054381
+Koprivnički Bregi	46.14	16.91	06/11049374
+Dubrava	43.73	15.95	13/3190938
+Njivice	45.16	14.54	12/11049448
+Budrovci	45.27	18.45	10/3202219
+Lopar	44.83	14.73	12/11049440
+Nin	44.24	15.18	19/11054327
+Marčana	44.96	13.95	04/11054808
+Vojnić	45.32	15.70	05/3187450
+Orešje	45.82	15.80	20/11054889
+Pobri	45.35	14.31	12/3194097
+Podstrana - Miljevac	43.49	16.54	15/11054619
+Pušćine	46.35	16.37	09/11054847
+Rakov Potok	45.74	15.80	20/3191315
+Rude	45.77	15.67	20/3191315
+Kučine	43.53	16.53	15/11054720
+Postranje	43.47	17.14	15/11054623
+Jadranovo	45.23	14.62	12/3202506
+Veliko Trojstvo	45.94	16.93	01/11049426
+Buzin	45.75	16.00	21/8531824
+Peklenica	46.50	16.47	09/11054846
+Vranjic	43.53	16.47	15/11054720
+Hodošan	46.40	16.64	09/11054836
+Kopčevec	45.80	16.21	20/3201007
+Hlebine	46.16	16.96	06/11049369
+Veliki Grđevac	45.75	17.05	01/11049424	Veliki Grgevac
+Ozalj	45.61	15.48	05/3193753
+Starigrad	44.30	15.44	19/11054379
+Sveti Petar u Šumi	45.18	13.87	04/11054819
+Sveti Ivan Žabno	45.95	16.61	06/11049393
+Marija Bistrica	46.01	16.11	07/11054890
+Kaptol	45.43	17.73	11/11049475
+Mavrinci	45.35	14.50	12/11049432
+Slavonski Kobaš	45.11	17.75	02/11049501
+Rovišće	45.94	16.73	01/11049416
+Plaški	45.08	15.37	05/11049277
+Donje Ladanje	46.30	16.17	16/11049311
+Kampor	44.77	14.72	12/11049450
+Mraclin	45.67	16.10	20/3188243
+Novo Virje	46.09	17.15	06/11049380
+Semeljci	45.36	18.54	10/11054480
+Jelisavac	45.53	18.16	10/3194580
+Ugljan	44.13	15.10	19/11054374
+Zaton	42.69	18.04	03/7577034
+Poličnik	44.18	15.38	19/11054336
+Seget Vranjica	43.51	16.19	15/11054627
+Podstrana - Žminjača	43.51	16.54	15/11054619
+Buševec	45.63	16.12	20/3188243
+Sigetec	46.19	16.94	06/11049381
+Greda	43.62	16.69	15
+Josipdol	45.19	15.29	05/11049271
+Marina	43.51	16.11	15/11054612
+Turjaci	43.65	16.67	15/3190864
+Kućan Gornji	46.28	16.39	16/3188382
+Retkovci	45.23	18.65	18/11054538
+Veprinac	45.34	14.28	12/3194097
+Lukarišće	45.81	16.28	20/3201007
+Šišan	44.85	13.94	04/11054806
+Ruščica	45.15	18.08	02/11049497
+Brijest	45.52	18.67	10/3193934
+Jalžabet	46.26	16.48	16/11049303
+Koprivnički Ivanec	46.20	16.82	06/11049375
+Ernestinovo	45.45	18.66	10/11054464
+Brezovac	45.87	16.84	01/3203981
+Kosi	45.40	14.37	12/11049453
+Polača	44.02	15.52	19/11054335
+Podstrana – Sveti Martin	43.48	16.57	15/11054619	Podstrana - Sveti Martin
+Donja Motičina	45.49	18.02	10/11054455
+Jagodnjak	45.70	18.58	10/11054468
+Ðelekovec	46.25	16.87	06/11055014	Delekovec
+Gradac	43.11	17.34	15/11054603
+Beretinec	46.25	16.30	16/11049297
+Viljevo	45.75	18.06	10/11054484
+Negoslavci	45.28	19.00	18/11054542
+Loborika	44.92	13.91	04/11054808
+Bužinija	45.34	13.59	04/11054811
+Bale	45.04	13.78	04/11054745
+Murine	45.45	13.54	04/11054822
+Soblinec	45.86	16.15	21/3190965
+Čilipi	42.55	18.28	03/11054972
+Prekopakra	45.44	17.18	11/3193705
+Vinica	46.34	16.15	16/11049320
+Šmrika	45.25	14.60	12/11054903
+Rogoznica	43.53	15.97	13/9076750
+Stari Slatnik	45.18	17.85	02/11049481
+Banjole	44.83	13.87	04/11054809
+Donja Voća	46.30	16.11	16/11049301
+Hum na Sutli	46.21	15.69	07/11049012
+Mihovljan	46.13	15.97	07/11049193
+Voćin	45.62	17.55	17/11049470
+Kruševo	44.18	15.65	19/11054328
+Popovec	45.85	16.14	21/3190965
+Petrača	42.63	18.19	03/11054957
+Vrvari	45.22	13.63	04/3192696
+Kupari	42.62	18.19	03/11054957
+Selnica	46.49	16.39	09/11054853
+Lupoglav	45.80	16.35	20/11048981
+Velimirovac	45.52	18.11	10/3194580
+Martin	45.49	18.07	10/3194580
+Komin	43.04	17.54	03/3193146
+Gornji Prozor	44.84	15.27	08/11049290
+Vrh	45.05	14.53	12/3197207
+Klokočevac	45.91	16.77	01/3203981
+Lug Samoborski	45.83	15.70	20/3191315
+Supetarska Draga	44.80	14.72	12/11049450
+Sutivan	43.39	16.48	15/11054727
+Donja Zdenčina	45.67	15.77	20/11048987
+Drage	43.89	15.54	19/11054332
+Mlini	42.62	18.21	03/11054957
+Bršadin	45.36	18.91	18/11054553
+Zaton	43.79	15.83	13/3190938
+Stari Perkovci	45.22	18.35	02/11049511
+Soljani	44.95	18.97	18/11054556
+Klenovnik	46.27	16.07	16/11049306
+Slatine	43.50	16.33	15/3190259
+Sveti Križ Začretje	46.08	15.91	07/11049213
+Čeline	43.64	16.57	15
+Viškovci	45.34	18.46	10/11054485
+Vugrovec	45.88	16.10	21/3190965
+Vladislavci	45.46	18.57	10/11054486
+Gračec	45.83	16.32	20/11048981
+Gornja Gračenica	45.51	16.70	14/11049232
+Funtana	45.17	13.61	04/11054751
+Konjšćina	46.05	16.17	07/11049014
+Tužno	46.26	16.23	16/11049318
+Lopatinec	46.43	16.38	09/11054883
+Domaslovec	45.81	15.75	20/3191315
+Mrežnički Varoš	45.44	15.51	05/3201029
+Adamovec	45.90	16.16	21/3190965
+Gorica	45.14	14.02	04/11054746
+Peroj	44.95	13.80	04/11054827
+Baška	44.97	14.75	12/11049430
+Laslovo	45.41	18.70	10/11054464
+Kuševac	45.35	18.43	10/3202219
+Debeljak	44.05	15.36	19/11054380
+Grebaštica	43.64	15.97	13/3190938
+Biškupec Zelinski	45.96	16.23	20/3186602
+Kladje	45.78	15.73	20/3191315
+Ivanec Bistranski	45.85	15.83	20/3186780
+Poznanovec	46.05	16.03	07/11049007
+Vrbnik	45.08	14.67	12/11049454
+Sela	45.51	16.30	14/3190812
+Vukovina	45.68	16.12	20/3188243
+Gornje Ladanje	46.32	16.16	16/11049320
+Podgajci Posavski	44.95	18.83	18/11054534
+Ražanac	44.28	15.35	19/11054376
+Oborovo	45.91	15.88	20/11054888
+Donja Kupčina	45.54	15.80	20/11048999
+Madžarevo	46.17	16.31	16/3194366
+Topusko	45.29	15.97	14/11049234
+Gudovac	45.88	16.78	01/3203981
+Tugare	43.47	16.65	15/3194113
+Prekvršje	45.90	16.11	21/3190965
+Celine	45.89	16.40	20/3187264
+Palovec	46.39	16.55	09/11054845
+Svibovec Podravski	46.36	16.28	16/11049313
+Zasadbreg	46.45	16.41	09/11054883
+Kukuljanovo	45.33	14.52	12/11049429
+Smokvica	42.93	16.90	03/11054962
+Beletinec	46.22	16.31	16/11049314
+Čeminac	45.69	18.67	10/11054394
+Srima	43.75	15.81	13/11054525
+Legrad	46.30	16.86	06/11049376
+Mihotići	45.36	14.31	12/11049443
+Batrina	45.19	17.67	02/11049498
+Dunjkovec	46.39	16.37	09/11054847
+Gruda	42.52	18.37	03/11054972
+Vrginmost	45.35	15.87	14/3187231
+Hercegovac	45.66	17.01	01/11049403
+Veli Lošinj	44.52	14.50	12/11049442
+Murvica	44.15	15.32	19/11054336
+Hrastina Samoborska	45.81	15.74	20/3191315
+Lužani	45.17	17.71	02/11049501
+Podgorje	45.99	16.13	07/11054890
+Donja Pušća	45.92	15.78	20/11049002
+Dumovec	45.80	16.16	21/3190965
+Andraševec	45.99	15.94	07/11054895
+Mastrinka	43.51	16.28	15/3188762
+Ičići	45.31	14.28	12/3194097
+Velika Buna	45.63	16.06	20/3188243
+Rukavac	45.36	14.29	12/11049443
+Prozor	44.85	15.27	08/11049290
+Velika Pisanica	45.80	17.07	01/11049421
+Jušići	45.38	14.32	12/11049443
+Nova Ves	46.32	16.23	16/11049312
+Žminj	45.14	13.91	04/11054829
+Šemovec	46.30	16.47	16/11049315
+Gornji Karin	44.14	15.63	19/11054328
+Staševica	43.14	17.43	03/3193146
+Lonjica	45.85	16.33	20/3187264
+Donja Gračenica	45.51	16.67	14/11049232
+Husain	45.47	16.81	14/3196862
+Neorić	43.68	16.52	15/11054614
+Premantura	44.80	13.91	04/11054809
+Grižane	45.20	14.72	12/11072235
+Malinska	45.12	14.53	12/11072236
+Vedrine	43.62	16.74	15/11054739
+Donji Laduč	45.88	15.73	20/11048982
+Novaki Bistranski	45.88	15.86	20/11054888
+Ruda	43.67	16.78	15/11054954
+Pustodol	45.97	15.96	07/3201620
+Brestača	45.36	16.96	14/3194318
+Dvor	45.07	16.38	14/3200915
+Kruševica	45.08	18.48	02/11049506
+Podstrana - Grbavac	43.48	16.56	15/11054619
+Gala	43.72	16.71	15/11054954
+Drnje	46.21	16.92	06/11049322
+Grubine	43.43	17.16	15/11054617
+Turčin	46.26	16.36	16/11049302
+Ðulovac	45.67	17.43	01/11055019	Dulovac
+Kožino	44.17	15.20	19/11055010
+Maslenica	44.22	15.54	19/11054321
+Strmec Stubički	45.97	15.92	07/11049214
+Široko Polje	45.41	18.47	10/3202219
+Jezera	43.79	15.64	13/11054522
+Donja Šemnica	46.12	15.93	07/3197366
+Gornji Kuršanec	46.33	16.36	09/11054847
+Kupinec	45.66	15.79	20/11048987
+Peščenica	45.60	16.17	14/11049228
+Gorjani	45.40	18.37	10/11054467
+Obrovac Sinjski	43.74	16.69	15/3190864
+Brašina	42.63	18.20	03/11054957
+Obrovac	44.20	15.68	19/11054328
+Presečno	46.20	16.35	16/3194366
+Ribnica	45.71	16.15	20/3188243
+Gradac	45.31	17.81	11/11049478
+Gornji Laduč	45.88	15.71	20/11048982
+Bročice	45.31	16.95	14/3194318
+Cerovac Vukmanicki	45.43	15.61	05/3198257
+Donja Zelina	45.91	16.23	20/3186602
+Ðurmanec	46.20	15.84	07/11055011	Durmanec
+Slivnica	44.24	15.45	19/11054372
+Gardinovec	46.43	16.56	09/11054830
+Stražica	43.35	17.11	15
+Podgorač	45.46	18.22	10/11054476
+Piškorovec	46.42	16.58	09/11054845
+Hrženica	46.30	16.57	16/11055013
+Gola	46.20	17.06	06/11049324
+Završje Podbelsko	46.21	16.27	16/3194366
+Vrana	43.96	15.56	19/11054332
+Nova Kapela	45.20	17.64	02/11049498
+Turopolje	45.65	16.14	20/3188243
+Ključ	46.17	16.36	16/3194366
+Milna	43.33	16.45	15/11054613
+Hrvatska Dubica	45.19	16.80	14/11049226
+Gornji Hrašćan	46.38	16.35	09/11054847
+Valtura	44.91	13.96	04/11054806
+Šašinovec	45.85	16.17	21/3190965
+Garešnički Brestovac	45.61	16.95	01/3200709
+Vidovec	46.28	16.24	16/11049318
+Slavonski Šamac	45.07	18.49	02/11049506
+Koritna	45.38	18.57	10/11054480
+Petrovina Turopoljska	45.69	16.03	20/3188243
+Branjin Vrh	45.80	18.61	10/3204319
+Glogovac	46.12	16.87	06/11049374
+Vuka	45.43	18.50	10/11054488
+Greda	45.52	16.28	14/3190812
+Mece	45.62	18.72	10/11054454
+Selnik	46.26	16.61	16/3196119
+Jerovec	46.24	16.11	16/3199075
+Šibice	45.86	15.78	20/3186780
+Kninsko Polje	44.06	16.21	13/11054516
+Ljupina	45.22	17.38	02/3194448
+Vetovo	45.42	17.79	11/11049476
+Perušić	44.65	15.38	08/11049291
+Rajić	45.30	17.11	14/3194318
+Zadubravlje	45.16	18.15	02/11049493
+Breznica	46.07	16.27	16/11049298
+Gornja Stubica	45.98	16.02	07/11049010
+Briševo	44.16	15.30	19/11054336
+Hrastelnica	45.50	16.42	14/3190812
+Žarovnica	46.26	16.04	16/11049308
+Dubrovčan	46.05	15.80	07/11049219
+Laz Bistrički	45.98	16.11	07/11054890
+Orašac	42.70	18.01	03/7577034
+Topolovac	45.46	16.44	14/3190812
+Špičkovina	46.03	15.96	07/3186983
+Klokovec	46.09	15.83	07/11049189
+Dekanovec	46.45	16.58	09/11054832
+Popovac	45.81	18.66	10/11054478
+Udbina	44.53	15.77	08/11049294
+Velika Kosnica	45.76	16.08	20/3188243
+Demerje	45.73	15.88	21/8531834
+Donji Desinec	45.68	15.71	20/3198798
+Luka Vrbovečka	45.88	16.38	20/11048995
+Podgorje	45.82	17.35	17/3187693
+Zdenci	45.59	17.95	17/11049471
+Grabovac	45.70	18.74	10/11054394
+Garčin	45.18	18.18	02/11049493
+Markušica	45.37	18.71	18/11054541
+Dervišaga	45.33	17.73	11/3190588
+Vrpolje	43.68	16.01	13/3190938
+Gradina	45.85	17.51	17/11049459
+Rasinja	46.18	16.71	06/11049389
+Lovas	45.23	19.17	18/11054540
+Veliki Zdenci	45.67	17.09	01/3199514
+Sali	43.94	15.16	19/11054377
+Velika Ves	46.13	15.89	07/3197366
+Staro Pračno	45.49	16.35	14/3190812
+Staro Čiče	45.69	16.12	20/3188243
+Opric	45.31	14.27	12/3194097
+Betina	43.82	15.60	13/11054522
+Rakitovica	45.72	18.19	10/3201431
+Vrlika	43.91	16.40	15/11054741
+Poljica	43.52	16.13	15/11054612
+Oprisavci	45.15	18.22	02/11049500
+Vukojevci	45.48	18.16	10/3194580
+Zvekovica	42.58	18.24	03/11054972
+Ilova	45.46	16.84	14/3196862
+Lužan	45.88	16.20	21/3190965
+Poljica	43.42	17.11	15/11054617
+Črešnjevo	46.25	16.27	16/11049297
+Brtonigla	45.38	13.63	04/11054747
+Osekovo	45.52	16.62	14/11049232
+Kaniža	45.11	17.89	02/11049480
+Rugvica	45.74	16.23	20/11049004
+Sveti Ðurađ	45.74	18.25	10/3201431	Sveti Durag
+Paruževina	45.89	16.13	21/3190965
+Slakovci	45.22	18.95	18/11054546
+Galgovo	45.74	15.75	20/3191315
+Mokrice	46.00	15.90	07/11054895
+Posavski Bregi	45.68	16.35	20/3199068
+Trnjani	45.19	18.14	02/11049493
+Velika Ludina	45.61	16.59	14/11049235
+Cirkovljan	46.34	16.65	09/11054850
+Donji Kućan	46.28	16.39	16/3188382
+Novakovec	46.45	16.57	09/11054849
+Josipovac Punitovački	45.42	18.42	10/11054479
+Novi Jankovci	45.24	18.90	18/11054546
+Šiškovci	45.20	18.65	18/11054533
+Drežnik Brezovički	45.72	15.90	21/8531834
+Končanica	45.64	17.17	01/11049414
+Kupljenovo	45.93	15.81	20/3186780
+Selca	43.30	16.85	15/11054631
+Vid	43.08	17.63	03/11054969
+Ðurđekovec	45.88	16.12	21/3190965	Durgekovec
+Dicmo Kraj	43.64	16.58	15/11054601
+Otrić-Seoci	43.16	17.45	03/11054964
+Majerje	46.33	16.25	16/11049312
+Odra Sisačka	45.50	16.34	14/3190812
+Primošten Burnji	43.61	15.97	13/11054519
+Primorski Dolac	43.64	16.16	15/11054622
+Vrbova	45.22	17.58	02/11049508
+Podevčevo	46.21	16.29	16/3194366
+Štefanec	46.37	16.50	09/3202887
+Bregi	45.35	14.30	12/11049443
+Herešin	46.18	16.87	06/3197726
+Ilača	45.18	19.10	18/11054552
+Karakašica	43.73	16.64	15/3190864
+Radošić	43.70	16.60	15/3190864
+Marjanci	45.67	18.29	10/11054473
+Vinogradi Ludbreški	46.23	16.63	16/3196119
+Brezje	46.42	16.39	09/11054883
+Bratina	45.62	15.83	20/11048999
+Donji Lapac	44.55	15.96	08/11049285
+Mače	46.09	16.04	07/11049192
+Hrastovsko	46.25	16.58	16/3196119
+Trenkovo	45.40	17.66	11/11049479
+Bušetina	45.90	17.36	17/11049469
+Potok	45.55	16.59	14/11049232
+Gornje Jesenje	46.21	15.91	07/11049013
+Povljana	44.35	15.12	19/11054373
+Puhovo	45.79	16.25	20/3201007
+Višnjan - Visignano	45.28	13.72	04/11054824
+Šenkovec	45.89	15.70	20/11048982
+Tkon	43.92	15.42	19/11054384
+Donja Pačetina	46.09	15.88	07/11049213
+Veliki Bukovec	46.29	16.71	16/11049317
+Vinišće	43.49	16.11	15/11054612
+Molvice	45.77	15.76	20/3191315
+Bapska	45.20	19.26	18/11054537
+Jurdani	45.38	14.32	12/11049443
+Karanac	45.76	18.68	10/11054469
+Rajevo Selo	44.92	18.78	18/11054534
+Crnac	45.44	16.42	14/3190812
+Javorje	45.86	15.76	20/11048982
+Podravska Moslavina	45.79	17.98	10/11054477
+Prudnice	45.87	15.73	20/11048982
+Golubić	44.10	16.22	13/11054516
+Šiljakovina	45.63	16.02	20/3188243
+Bartolovec	46.30	16.44	16/11049315
+Vinkuran	44.84	13.86	04/11054809
+Doljani	45.57	17.23	01/3202183
+Donji Kneginec	46.26	16.38	16/11049302
+Kešinci	45.35	18.56	10/11054480
+Korija	45.85	17.33	17/3187693
+Prezid	45.64	14.58	12/3202931
+Mikleuš	45.62	17.80	17/11049464
+Čemernica	45.81	17.44	17/3187693
+Petrovcy	45.29	18.94	18/11054529
+Brezovica	45.73	15.91	21/8531834
+Nerežišće	43.33	16.58	15/11054615
+Sladojevci	45.72	17.66	17/3192931
+Gornja Jelenska	45.60	16.69	14/11049232
+Zagvozd	43.40	17.06	15/11054743
+Nova Bukovica	45.66	17.77	17/11049465
+Bartolovci	45.18	17.93	02/11049504
+Zoljan	45.48	18.06	10/3194580
+Sivica	46.45	16.50	09/11054849
+Gornje Plavnice	45.94	16.86	01/3203981
+Igrišće	45.96	15.88	20/11048986
+Kapelica	45.08	14.10	04/3196833
+Kučiće	43.43	16.80	15/3194113
+Stankovci	43.91	15.70	19/11054378
+Čehovec	46.36	16.62	09/11054850
+Črnkovci	45.71	18.30	10/11054473
+Podgradina	44.18	15.49	19/11054372
+Palinovec	46.40	16.60	09/11054836
+Podstrana - Strožanac Gornji	43.50	16.55	15/11054619
+Kovačić	44.05	16.22	13/11054516
+Kukljica	44.03	15.25	19/11054325
+Mihaljevci	45.38	17.67	11/3190588
+Donji Daruvar	45.61	17.23	01/3202183
+Poljana Čička	45.68	16.18	20/3188243
+Šandrovac	45.91	17.02	01/11049419
+Crno	44.11	15.29	19/11055010
+Benkovačko Selo	44.04	15.62	19/11049512
+Drum	43.42	17.18	15/11054617
+Donji Mihaljevec	46.34	16.71	09/11054880
+Mali Bukovec	46.28	16.74	16/11049309
+Kozarac	45.72	18.68	10/11054394
+Bogdanovci	45.34	18.93	18/11054529
+Vrbica	45.31	18.56	10/11054480
+Polje Krapinsko	46.14	15.88	07/3197366
+Sveti Petar	45.27	15.21	05/3194182
+Gorica	44.04	15.41	19/11054380
+Mala Gorica	45.76	15.78	20/11054889
+Črnec Biškupečki	46.27	16.35	16/3188382
+Beravci	45.15	18.43	02/11049509
+Gojanec	46.29	16.30	16/3188382
+Samoborski Otok	45.84	15.73	20/3191315
+Dicmo Prisoje	43.63	16.61	15/11054601
+Jertovec	46.04	16.19	07/11049014
+Dežanovac	45.57	17.09	01/11049399
+Gat	45.71	18.33	10/11054391
+Plano	43.54	16.28	15/3188762
+Cabuna	45.75	17.58	17/11049468
+Kaštel	45.43	13.67	04/3203088
+Banova Jaruga	45.44	16.89	14/3196862
+Kraljev Vrh	45.94	15.91	20/11048986
+Mala Rakovica	45.79	15.72	20/3191315
+Poljanec	46.27	16.57	16/3196119
+Antin	45.38	18.75	18/11054551
+Lug	45.66	18.78	10/11054392
+Moravče	45.93	16.17	21/3190965
+Lučane	43.72	16.59	15/3190864
+Bedenec	46.24	16.07	16/3199075
+Gornji Desinec	45.69	15.69	20/3198798
+Hlapičina	46.52	16.40	09/11054846
+Novoseljani	45.89	16.87	01/3203981
+Gata	43.47	16.70	15/3194113
+Prgomelje	45.89	16.75	01/3203981
+Badljevina	45.51	17.19	11/3193705
+Brestovac	45.33	17.60	11/11049472
+Fužine	45.31	14.72	12/11049434
+Sotin	45.30	19.09	18/3187046
+Bednja	46.23	15.98	16/11049296
+Selnica	46.03	16.04	07/11054890
+Sigetec Ludbreški	46.26	16.64	16/3196119
+Tribalj	45.22	14.68	12/11072235
+Beljevina	45.56	18.01	10/11055020
+Zaton	44.22	15.17	19/11054327
+Čara	42.94	16.93	03/3197709
+Batina	45.85	18.85	10/11054456
+Lug Poznanovečki	46.05	16.02	07/11049007
+Tordinci	45.37	18.80	18/11054551
+Trpanj	43.01	17.27	03/11054960
+Gerovo	45.51	14.64	12/3202931
+Škarićevo	46.13	15.85	07/3197366
+Mala Mlaka	45.73	15.98	21/8531825
+Nova Vas	45.26	13.66	04/3192696
+Drenje Brdovečko	45.87	15.71	20/11048982
+Prugovac	45.97	17.12	06/11049373
+Strmec	45.71	15.92	21/8531834
+Možđenec	46.15	16.35	16/3194366	Mozgenec
+Trema	45.98	16.60	06/11049393
+Donji Dragonožec	45.66	15.95	21/8531834
+Lazina Čička	45.72	16.14	20/3188243
+Bunjani	45.70	16.50	20/11048994
+Ivanovci Gorjanski	45.37	18.42	10/3202219
+Lug Zabočki	46.02	15.92	07/3186983
+Ćeralije	45.62	17.69	17/11049470
+Kunovec Breg	46.19	16.76	06/3197726
+Stare Plavnice	45.89	16.81	01/3203981
+Slano	42.79	17.89	03/11055009
+Staro Topolje	45.19	18.25	02/11049491
+Suhač	43.71	16.64	15/3190864
+Tuhovec	46.21	16.45	16/11049316
+Pavlovec-Zabočki	46.02	15.88	07/3186983
+Krištanovec	46.44	16.45	09/3202887
+Vranovci	45.18	18.09	02/11049482
+Dubrava Zabočka	46.02	15.95	07/3186983
+Oborovo	45.68	16.26	20/11049004
+Rogotin	43.05	17.48	03/3193146
+Narta	45.83	16.79	01/11049420
+Čista Mlaka	45.77	16.18	20/11049004
+Šćitarjevo	45.77	16.12	20/3188243
+Kostanje	43.44	16.83	15/3194113
+Petrcane	44.19	15.17	19/11055010
+Sveti Ilija	46.25	16.33	16/11049314
+Ličko Lešće	44.80	15.32	08/11049290
+Prugovo	43.63	16.48	15/11054607
+Borova	45.79	17.46	17/11049468
+Nova Subocka	45.37	16.92	14/3194318
+Vučetinec	46.44	16.37	09/11054883
+Čađavica	45.74	17.85	17/11049457	Cagavica
+Gornja Šemnica	46.16	15.94	07/11049212
+Skrad	45.43	14.91	12/11049452
+Belajske Poljice	45.44	15.55	05/11049266
+Godinjak	45.24	17.50	02/11049508
+Punitovci	45.43	18.42	10/11054479
+Pjescana uvala	44.84	13.85	04/11054809
+Ivanska	45.78	16.81	01/11049406
+Strmec Podravski	46.36	16.18	16/11049312
+Turanovac	45.89	17.40	17/11049462
+Tvrđavica	45.57	18.68	10/3193934	Tvrgavica
+Gornja Greda	45.81	16.32	20/11048981
+Kovačevac	45.27	17.35	02/3194448
+Eminovci	45.36	17.73	11/11049474
+Erdut	45.53	19.06	10/11054461
+Presika	45.08	14.12	04/3196833
+Veliškovci	45.69	18.32	10/11054391
+Vrbanovec	46.27	16.52	16/11049310
+Stubička Slatina	45.98	15.87	07/11054895
+Blaškovec	45.91	16.19	20/3186602
+Rakitovec	45.66	16.14	20/3188243
+Mrkopalj	45.32	14.86	12/11049446
+Novo Selo na Dravi	46.33	16.43	09/3202887
+Lipovac	45.05	19.07	18/11054543
+Stružec	45.53	16.55	14/11049232
+Sveti Ðurđ	46.28	16.60	16/11055013	Sveti Durg
+Podbrest	46.33	16.55	09/11054848
+Raslina	43.81	15.85	13/3190938
+Gašinci	45.33	18.32	10/11055021
+Zaboric	43.66	15.95	13/3190938
+Ciglenica Zagorska	46.08	15.92	07/11049213
+Prvča	45.24	17.36	02/3194448
+Cvetković	45.65	15.65	20/3198798
+Pretetinec	46.39	16.37	09/11054847
+Graberje Ivanićko	45.71	16.47	20/3199068
+Ključ Brdovečki	45.88	15.69	20/11048982
+Poljane	45.32	14.27	12/3194097
+Brestovac Daruvarski	45.62	17.13	01/11049414
+Sveti Petar Ludbreški	46.25	16.69	16/11049309
+Stančić	45.85	16.28	20/11048981
+Gornje Mrzlo Polje	45.47	15.50	05/3201029
+Zmajevac	45.80	18.81	10/11054469
+Podgajci Podravski	45.73	18.27	10/3201431
+Podgora Krapinska	46.18	15.86	07/3197366
+Tinj	44.02	15.47	19/11049512
+Krašić	45.66	15.52	20/11048992
+Lasinja	45.53	15.86	05/11049275
+Sveti Juraj	44.93	14.92	08/11049293
+Vrboska	43.18	16.67	15/11054605
+Donji Muć	43.69	16.46	15/11054614
+Gornja Pušća	45.93	15.77	20/11049002
+Gradna	45.82	15.73	20/3191315
+Martinska Ves	45.59	16.37	14/11049231
+Draškovec	46.35	16.68	09/11054850
+Gornji Bogičevci	45.26	17.24	02/11049495
+Jaruge	45.12	18.42	02/11049505
+Žbandaj	45.21	13.68	04/3192696
+Jadreški	44.87	13.92	04/11054806
+Križovec	46.49	16.49	09/11054846
+Nedeščina	45.14	14.11	04/11072234
+Podvrh	45.83	15.69	20/3191315
+Satnica	45.61	18.49	10/11054475
+Stari Gradac	45.92	17.29	17/11049466
+Budimci	45.47	18.32	10/11054476
+Kobilić	45.73	16.10	20/3188243
+Novi Mikanovci	45.29	18.59	18/11054547
+Novo Selo	45.42	16.38	14/3190812
+Jagodno	45.70	16.14	20/3188243
+Veli Brgud	45.42	14.27	12/11049443
+Drenovac	45.22	17.75	11/11049478
+Petlovac	45.76	18.53	10/11054474
+Praputnjak	45.30	14.57	12/11049429
+Tušilović	45.40	15.62	05/3198257
+Veliki Bastaji	45.65	17.33	01/11055019
+Otrovanec	45.92	17.21	17/11049466
+Šumeće	45.08	17.88	02/11049480
+Donji Macelj	46.23	15.84	07/11055011
+Potravlje	43.78	16.56	15/11054604
+Radovin	44.23	15.37	19/11054376
+Kukci	45.26	13.63	04/3192696
+Mala Erpenja	46.10	15.79	07/11049189
+Žerjavinec	45.87	16.17	21/3190965
+Jasenovac	45.27	16.91	14/11049227
+Blaguša	45.93	16.13	21/3190965
+Trnava	45.26	18.25	10/11054483
+Zrinski Topolovac	46.02	16.76	01/11049428
+Čepinski Martinci	45.51	18.47	10/11054395
+Grab	43.65	16.76	15/11054739
+Breznica Našička	45.54	18.21	10/11054470
+Suhovare	44.16	15.41	19/11054336
+Čovići	44.83	15.30	08/11049290
+Gornji Kraljevec	46.46	16.47	09/11054887
+Pavučnjak	45.71	15.76	20/3191315
+Račinovci	44.86	18.96	18/11054534
+Tugonica	46.03	16.10	07/11054890
+Obedišće	45.63	16.55	20/11048994
+Babinec	46.37	16.11	16/11049300
+Donja Vrba	45.17	18.11	02/11049494
+Kraj	43.14	17.28	15
+Baćina	43.08	17.39	03/3193146
+Čalinec	46.29	16.18	16/11049311
+Caginec	45.71	16.45	20/3199068
+Prikraj	45.83	16.31	20/11048981
+Donja Višnjica	46.29	16.01	16/11049308
+Budinšćina	46.13	16.21	07/11049008
+Kravarsko	45.58	16.05	20/11048993
+Marčan	46.33	16.15	16/11049320
+Dubravice	43.85	15.94	13/11054521
+Lišane Ostrovičke	43.97	15.76	19/11054326
+Moravice	45.42	15.01	12/3187256
+Samatovci	45.60	18.50	10/11054393
+Žagrović	44.06	16.17	13/11054516
+Družbinec	46.35	16.22	16/11049312
+Kelemen	46.26	16.44	16/11049303
+Kutinska Slatina	45.52	16.78	14/3196862
+Skradin	43.82	15.92	13/11054521
+Slakovec	46.41	16.38	09/11054847
+Vrbovac Podborski	45.59	17.25	01/3202183
+Cirkvena	45.93	16.66	06/11049393
+Donje Mrzlo Polje	45.46	15.50	05/3201029
+Greda Maruševečka	46.28	16.21	16/11049311
+Velika Rakovica	45.78	15.72	20/3191315
+Vukosavljevica	45.88	17.23	17/11049469
+Glavnica Donja	45.94	16.14	21/3190965
+Klanjec	46.05	15.74	07/3198102
+Livana	45.53	18.62	10/11054395
+Beketinci	45.46	18.48	10/11054395
+Mrzović	45.33	18.59	10/11054480
+Orubica	45.15	17.46	02/11049490
+Vardarac	45.63	18.77	10/11054392
+Deanovec	45.69	16.47	20/3199068
+Ivanovci Đakovački	45.37	18.41	10/3202219	Ivanovci GJakovacki
+Sveti Matej	45.97	16.07	07/11049010
+Ston	42.84	17.70	03/11054961
+Lovreć	43.49	16.99	15/11054611
+Velika Trnovitica	45.68	16.95	01/11049422
+Kanfanar	45.12	13.84	04/11054801
+Bedenica	46.03	16.24	20/11048980
+Generalski Stol	45.34	15.38	05/11049270
+Novigrad	44.18	15.55	19/9077071
+Cestica	46.37	16.13	16/11049300
+Čaglin	45.35	17.99	11/11049473
+Lobor	46.15	16.07	07/11049191
+Lokve	45.36	14.75	12/11049439
+Drenje	45.38	18.28	10/11054458
+Podbablje Gornje	43.39	17.18	15/11054617
+Dragalić	45.24	17.29	02/11049492
+Visoko	46.09	16.32	16/11049321
+Mošćenička Draga	45.24	14.25	12/11049445
+Sveti Martin na Muri	46.53	16.36	09/11054884
+Severin	45.84	16.97	01/11049417
+Grohote	43.39	16.29	15/11054737
+Pisarovina	45.59	15.86	20/11048999
+Štrigova	46.50	16.29	09/11054886
+Tinjan	45.22	13.84	04/11054821
+Sopje	45.80	17.74	17/11049467
+Gračišće	45.22	14.01	04/11054790
+Karojba	45.30	13.82	04/11054804
+Breznički Hum	46.11	16.28	16/11049299
+Oklaj	43.96	16.08	13/11055025
+Crnac	45.70	17.94	17/11049455
+Cista Provo	43.51	16.94	15/11054560
+Gradec	45.91	16.48	20/11048985
+Motovun	45.34	13.83	04/11054810
+Berek	45.74	16.83	01/11049398
+Jelenje	45.39	14.45	12/11049435
+Kamenmost	43.43	17.19	15/11054617
+Maruševec	46.28	16.19	16/11049311
+Nova Rača	45.80	16.95	01/11049415
+Srebreno	42.62	18.20	03/11054957
+Sokolovac	46.11	16.71	06/11049391
+Podcrkavlje	45.22	18.01	02/11049502
+Bebrina	45.10	17.83	02/11049480
+Šestanovac	43.45	16.91	15/11054733
+Karlobag	44.53	15.07	08/11049287
+Kamanje	45.64	15.40	05/11049272
+Rab	44.76	14.76	12/11049450
+Kapela	45.99	16.85	01/11049413
+Lokvičič	43.46	17.09	15/11054610
+Vrbje	45.19	17.42	02/11049510
+Lukač	45.87	17.42	17/11049462
+Draž	45.84	18.79	10/11054456
+Martijanec	46.27	16.54	16/11049310
+Pašman	43.96	15.38	19/11054333
+Kolan	44.49	14.96	19/11054323
+Gornja Rijeka	46.11	16.39	06/11049326
+Saborsko	44.98	15.48	05/11049280
+Desinić	46.15	15.67	07/11049009
+Čabar	45.60	14.65	12/3202931
+Tounj	45.25	15.33	05/11049281
+Kraljevec na Sutli	45.99	15.72	07/11049188
+Lastovo	42.77	16.90	03/3196753
+Kaštelir	45.30	13.69	04/11054952
+Pićan	45.21	14.04	04/11054813
+Štefanje	45.80	16.72	01/11049420
+Lupoglav	45.35	14.11	04/11054807
+Barilović	45.38	15.55	05/11049266
+Cetingrad	45.16	15.74	05/11049268
+Sućuraj	43.13	17.19	15/11054722
+Zadvarje	43.43	16.89	15/11054742
+Farkaševac	45.88	16.64	20/11048983
+Kalnik	46.13	16.46	06/11049372
+Kijevo	43.98	16.36	13/11054514
+Majur	45.26	16.53	14/11049230
+Brod Moravice	45.46	14.97	12/11049431
+Vižinada	45.33	13.76	04/11054825
+Vlaka	43.00	17.52	03/11054963
+Sveti Lovreč	45.18	13.74	04/11054818
+Šodolovci	45.40	18.62	10/11054482
+Biskupija	44.01	16.24	13/11054512
+Unešić	43.74	16.19	13/11054524
+Zagorska Sela	46.10	15.63	07/11049220
+Babino Polje	42.74	17.55	03/11054968
+Krnjak	45.33	15.60	05/11049273
+Mlinište	42.99	17.62	03/11054958
+Rakovica	44.99	15.65	05/11049278
+Kumrovec	46.08	15.68	07/11049190
+Svetvinčenat	45.09	13.88	04/11054820
+Klakar	45.10	18.13	02/11049497
+Lovinac	44.39	15.69	08/11049288
+Gornji Mihaljevec	46.43	16.33	09/11054839
+Marija Gorica	45.91	15.73	20/11048997
+Ružić	43.82	16.26	13/11054520
+Ervenik	44.11	15.94	13/11055022
+Kršan	45.17	14.14	04/11054805
+Tompojevci	45.23	19.09	18/11054550
+Rakovec	45.93	16.32	20/11049003
+Sveti Petar Orehovec	46.08	16.45	06/11049395
+Barban	45.06	14.01	04/11054746
+Vrhovine	44.85	15.42	08/11049295
+Levanjska Varoš	45.32	18.18	10/11054471
+Stara Gradiška	45.15	17.25	02/11049507
+Kula Norinska	43.03	17.61	03/11054971
+Cerovlje	45.28	14.01	04/11054749
+Petrovsko	46.17	15.84	07/11049195
+Tuhelj	46.08	15.75	07/11049218
+Novi Golubovec	46.17	15.98	07/11049194
+Donji Kukuruzari	45.27	16.48	14/11049225
+Pokupsko	45.49	15.99	20/11049000
+Janjina	42.93	17.43	03/11054973
+Lećevica	43.64	16.35	15/11054609
+Jesenice	44.23	15.58	19/11054321
+Grožnjan	45.38	13.72	04/11054800
+Žakanje	45.61	15.34	05/11049283
+Vučilčevo	45.96	15.72	20/11048984
+Dubravica	45.96	15.73	20/11048984
+Mrežničke Poljice	45.43	15.49	05/3201029
+Gornjaki	46.11	16.24	07/11049011
+Ribnik	45.58	15.35	05/11049279
+Magadenovac	45.66	18.19	10/11054472
+Dobrinj	45.13	14.60	12/11049433
+Prgomet	43.61	16.23	15/11054621
+Prosinec	45.97	15.72	20/11048984
+Preseka	45.98	16.39	20/11049001
+Hrašćina	46.11	16.23	07/11049011
+Oprtalj	45.38	13.83	04/11054812
+Orle	45.68	16.23	20/11048998
+Veliko Selce	45.43	14.91	12/11049452
+Lanišće	45.41	14.12	04/11129787
+Lugarski Breg	45.96	15.74	20/11048984
+Brodić	46.02	17.25	06/11049323
+Liberpolis	45.77	18.88	10
+Sela Žakanjska	45.61	15.34	05/11049283
+Civljane	43.95	16.40	13/11054513
+Bosiljevo	45.41	15.29	05/11049267
+Netretić	45.51	15.41	05/11049276
+Orišje	45.40	15.29	05/11049267
+Blato	42.76	17.48	03/11054968
+Veliki Prokop	45.63	16.84	01/3200709
+Krč Bosiljevski	45.41	15.28	05/11049267
+Podrebar	45.40	15.29	05/11049267
+Žumberak	45.77	15.41	20/11049006
+Lipošćaki	45.40	15.28	05/11049267
+Dubac-Varsan	44.62	14.82	08/11049289
+Doluš	45.50	14.91	12/11049431
+Klepeće Selo	45.49	14.95	12/11049431
+Naglići	45.51	14.92	12/11049431
+Pucak	45.45	14.89	12/11049452

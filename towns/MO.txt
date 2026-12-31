@@ -1,0 +1,16 @@
+=11875154	Nossa Senhora de Fátima
+=11875155	Santo António
+=11875156	São Lázaro
+=11875157	Sé
+=11875158	São Lourenço
+=11875159	Our Lady of Carmo
+=11875160	Cotai
+=11875161	Saint Francis Xavier
+Macau	22.20	113.55	02	Aomen|Aomin'|Au-mun|Aumwnz|Aumyn|Cidade de Macau|Cidade do Santo Nome de Deus de Macau|Ma Cao|Macao|Macaum|Makaa|Makaaw|Makao|Makaou|Makau|Makaw|Makawo|Makee|O-muong|ao men|maka|maka'o|maka'u|makavu|makayw|makkavu|mkaw
+Taipa	22.16	113.56	11875159	Dangzai|Lin-chia-ts'un|Lin-chia-ts’un|Nossa Senhora do Carmo|Vila da Taipa|dang zi
+Sé	22.19	113.55		Da Tangqu|da tang qu
+Luhuan	22.12	113.55	11875161	Coloane|Sao Francisco Xavier|lu huan|sheng fang ji tang qu
+Zhuojiacun	22.16	113.56	11875159	Cheoc Ca Chun|Tcheok-Ka-Tchin|Tcheok-La-Tchin|Ts'ao-chia-ts'un|Ts’ao-chia-ts’un|zhuo jia cun
+Lai Chi Van	22.12	113.55	11875161	Lizhiwan|Lui-Tchi-Van|Povoacao de Lai Chi Van|li zhi wan
+Jiu’ao	22.13	113.58	11875161	Jiu'ao
+Cotai	22.14	113.56	

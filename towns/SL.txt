@@ -1,0 +1,95 @@
+=01	Eastern Province
+=02	Northern Province
+=02/2403287	Tonkolili District
+=03	Southern Province
+=04	Western Area
+=04/9179950	Western Area Rural
+=05	North West
+Freetown	8.49	-13.24	04	Frijtaun|Fritaun|Fritauna|Fritaunas|Fritauno|Fritonn|Frytaun|Phritaoun|Saint George|Urbs Libera|farita'una|fri thawn|frita'una|frytawn|frytwn|fu li dun|furitaun|peulitaun|phrita'una|phritaun|piritavun|zi you shi
+Kenema	7.88	-11.19	01	Keneme|kai nei ma|knma|kynyma
+Bo	7.96	-11.74	03	bo cheng|bw  syralywn
+Koidu	8.64	-10.97	01	Koidu Taunas|Koidu Town|Koidu-Sefadu|Koidutauna|Koidutown-Sefadu|Kointou|Kojdu-Sefadu|Kojdutaun-Sefadu|Koldu|Sefadu|ka'iduta'una- sephadu|kao du|ke yi du|khxy du thaw se fadu|ko'idu|ko'iduta'una-sephadu|koidou|koy du pattanam|koyidutaun-sephud|koytutaun-cepatu|koyunuta'una-sephyudu|kwadytwn syfadw|kwydw
+Makeni	8.89	-12.04	02	Makenis|ma ka ni|makny|makyny
+Waterloo	8.34	-13.07	04	Gouoterlou|Uoterlu|Vaterloo|Vaterlu|hua tie lu  sai la li ang|oyataralu|seiyr ra li xon|uotaru|vatarlu|vattarlu|votaralu|watrlw
+Port Loko	8.77	-12.79	05	Port Loka|Port Lokko|Port-Loko|bwrt lwkw|porata loko|porta loko|potoroko|pwrt lwkw
+Njala	8.23	-12.02	03
+Lunsar	8.68	-12.53	02	Lansar|Lunsare
+Goderich	8.43	-13.29	04/9179950
+Kabala	9.59	-11.55	02	Kaballa|ka ba la|kabara|unguwance a kaduna
+Segbwema	7.99	-10.95	01	Segbvema|sai ge bu ma
+Bumpe	7.89	-11.91	03
+Mile 91	8.47	-12.21	02/2403287
+Magburaka	8.72	-11.95	02	Magburuka|ma bu la ka|maguburaka
+Kailahun	8.28	-10.57	01	Kailachoun|Kailahunas|Kajlakhun|kai la hong
+Binkolo	8.95	-11.98	02	bynqwlw
+Yengema	8.71	-11.17	01
+Rokupr	8.67	-12.38	02
+Gandorhun	7.49	-11.83	03
+Gandorhun	7.56	-11.69	03	Gandohun|Gandorkhun
+Kambia	9.13	-12.92	02	Kambia Town
+Bonthe	7.53	-12.51	03	Bonte|Bonth|bang te|bonti
+Pendembu	8.10	-10.69	01
+Mattru Jong	7.60	-12.17	03	Matru
+Blama	7.87	-11.35	01
+Kamakwie	9.50	-12.24	02	Kamakvi|Makwi|Makwie
+Panguma	8.19	-11.13	01
+Pujehun	7.36	-11.72	03	Pudzehunas|Pudzhekhun|pu jie hong
+Kukuna	9.40	-12.66	02	Kakuna
+Barma	8.35	-11.33	01
+Boajibu	8.19	-11.34	01
+Bunumbu	8.17	-10.86	01
+Sumbuya	7.65	-11.96	03
+Baoma	7.99	-11.71	03
+Moyamba	8.16	-12.43	03	Mojamba|mo yang ba|moyanba
+Mambolo	8.92	-13.04	02	Mambola
+Tombodu	8.14	-10.62	01	Fobu
+Daru	7.99	-10.84	01
+Foindu	7.41	-11.54	03
+Masingbi	8.78	-11.95	02
+Motema	8.61	-11.01	01
+Bomi	7.25	-11.53	03
+Tintafor	8.63	-13.21	02	Tintfor
+Buedu	8.28	-10.37	01	Bwedu
+Mamboma	8.09	-11.69	03
+Kassiri	8.94	-13.12	02	Karsarai|Kasiri
+Hastings	8.38	-13.14	04
+Hangha	7.94	-11.14	01
+Potoru	7.51	-11.48	03
+Rotifunk	8.23	-12.68	03
+Zimmi	7.31	-11.31	03
+Koribundu	7.71	-11.69	03
+Pepel	8.59	-13.05	02
+Serabu	7.79	-12.05	03
+Manowa	8.17	-10.75	01
+Gbewebu	7.55	-11.61	03
+Palima	8.12	-11.51	03
+Gorahun	7.46	-11.24	01
+Tombu	8.54	-10.73	01
+Baiima	8.11	-11.85	03
+Wima	8.30	-11.20	01
+Masoyila	8.61	-13.19	02
+Yonibana	8.44	-12.24	02
+Makali	8.63	-11.66	02
+Tefeya	8.70	-11.21	01
+Tongole	7.45	-11.90	03
+Sawkta	8.63	-13.20	02
+Largo	8.28	-12.16	03
+Mobai	7.99	-10.75	01
+Loma	9.76	-12.03	02
+Giehun	7.88	-11.05	01
+Mange	8.92	-12.86	02
+Bumbuna	9.04	-11.75	02
+Masaka	8.66	-11.80	02
+Bindi	9.91	-11.45	02
+Alikalia	9.15	-11.39	02
+Jojoima	7.88	-10.79	01
+Konakridee	8.70	-13.24	02
+Gberia Fotombu	9.88	-11.17	02
+Mogbwemo	7.76	-12.31	03
+Giehun	8.56	-11.04	01
+Koyima	8.71	-11.02	01
+Simbakoro	8.61	-11.01	01
+Seidu	9.02	-10.59	02
+Kayima	8.89	-11.16	01
+Kent	8.33	-13.07	04
+Dublin	8.14	-13.19	04

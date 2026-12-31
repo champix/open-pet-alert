@@ -1,0 +1,463 @@
+=01	Jeju-do
+=01/39010	Jeju-si
+=01/39020	Seogwipo
+=03	Jeollabuk-do
+=03/35010	Jeonju-si
+=03/35020	Gunsan
+=03/35030	Iksan-si
+=03/35040	Jeongeup-si
+=03/35050	Namwon
+=03/35060	Gimje
+=03/35320	Jinan-gun
+=03/35330	Muju-gun
+=03/35340	Jangsu-gun
+=03/35350	Imsil-gun
+=03/35360	Sunchang-gun
+=03/35370	Gochang-gun
+=03/35380	Buan-gun
+=05	North Chungcheong
+=05/33010	Cheongju-si
+=05/33020	Chungju
+=05/33320	Boeun-gun
+=05/33330	Okcheon-gun
+=05/33340	Yeongdong-gun
+=05/33350	Jincheon-gun
+=05/33360	Goesan-gun
+=05/33390	Jeungpyeong-gun
+=06	Gangwon-do
+=06/32010	Chuncheon-si
+=06/32020	Wonju-si
+=06/32030	Gangneung-si
+=06/32040	Donghae-si
+=06/32050	Taebaek-si
+=06/32060	Sokcho-si
+=06/32070	Samcheok-si
+=06/32310	Hongcheon-gun
+=06/32330	Yeongwol-gun
+=06/32340	Pyeongchang-gun
+=06/32360	Cheorwon-gun
+=06/32370	Hwacheon-gun
+=06/32380	Yanggu-gun
+=06/32400	Goseong-gun
+=10	Busan
+=10/21060	Dongnae-gu
+=10/21310	Gijang-gun
+=11	Seoul
+=11/11030	Yongsan-gu
+=11/11180	Geumcheon-gu
+=12	Incheon
+=12/23060	Bupyeong-gu
+=12/23310	Ganghwa-gun
+=12/23320	Ongjin-gun
+=13	Gyeonggi-do
+=13/31010	Suwon-si
+=13/31020	Seongnam-si
+=13/31030	Uijeongbu-si
+=13/31040	Anyang-si
+=13/31050	Bucheon-si
+=13/31060	Gwangmyeong-si
+=13/31070	Pyeongtaek
+=13/31090	Ansan-si
+=13/31100	Goyang-si
+=13/31120	Guri-si
+=13/31130	Namyangju-si
+=13/31140	Osan-si
+=13/31160	Gunpo-si
+=13/31180	Hanam-si
+=13/31200	Paju-si
+=13/31210	Icheon-si
+=13/31220	Anseong
+=13/31230	Gimpo-si
+=13/31240	Hwaseong-si
+=13/31250	Gwangju-si
+=13/31260	Yangju-si
+=13/31270	Pocheon-si
+=13/31280	Yeoju-si
+=13/31350	Yeoncheon-gun
+=13/31370	Gapyeong-gun
+=13/31380	Yangpyeong-gun
+=14	Gyeongsangbuk-do
+=14/37010	Pohang-si
+=14/37020	Gyeongju
+=14/37030	Gimcheon-si
+=14/37040	Andong-si
+=14/37050	Gumi
+=14/37060	Yeongju-si
+=14/37070	Yeongcheon-si
+=14/37080	Sangju-si
+=14/37090	Mungyeong-si
+=14/37100	Gyeongsan-si
+=14/37310	Gunwi-gun
+=14/37330	Cheongsong-gun
+=14/37350	Yeongdeok-gun
+=14/37390	Chilgok
+=14/37400	Yecheon-gun
+=14/37430	Ulleung-gun
+=15	Daegu
+=15/22310	Dalseong-gun
+=16	Jeollanam-do
+=16/36010	Mokpo-si
+=16/36020	Yeosu-si
+=16/36030	Suncheon-si
+=16/36040	Naju-si
+=16/36060	Gwangyang-si
+=16/36310	Damyang-gun
+=16/36330	Gurye-gun
+=16/36350	Goheung-gun
+=16/36360	Boseong-gun
+=16/36370	Hwasun-gun
+=16/36380	Jangheung-gun
+=16/36400	Haenam-gun
+=16/36410	Yeongam-gun
+=16/36420	Muan-gun
+=16/36430	Hampyeong-gun
+=16/36440	Yeonggwang-gun
+=16/36450	Jangseong-gun
+=16/36480	Sinan-gun
+=17	Chungcheongnam-do
+=17/34010	Cheonan
+=17/34020	Gongju-si
+=17/34030	Boryeong-si
+=17/34040	Asan
+=17/34050	Seosan-si
+=17/34060	Nonsan-si
+=17/34080	Dangjin-si
+=17/34310	Geumsan-gun
+=17/34330	Buyeo-gun
+=17/34340	Seocheon-gun
+=17/34350	Cheong-yang
+=17/34360	Hongseong-gun
+=17/34370	Yesan-gun
+=18	Gwangju
+=18/24020	Seo-gu
+=19	Daejeon
+=19/25040	Yuseong-gu
+=19/25050	Daedeok-gu
+=20	Gyeongsangnam-do
+=20/38030	Jinju
+=20/38050	Tong-yeong-si
+=20/38070	Gimhae-si
+=20/38080	Miryang-si
+=20/38090	Geoje-si
+=20/38100	Yangsan-si
+=20/38110	Changwon-si
+=20/38330	Changnyeong-gun
+=20/38340	Goseong-gun
+=20/38350	Namhae-gun
+=20/38360	Hadong-gun
+=20/38380	Hamyang-gun
+=21	Ulsan
+=22	Sejong-si
+=22/29010	Sejong-Si
+Seoul	37.57	126.98	11	Hanyang|Seoel|Seol|Seoul-si|Seuel|Seul|Seula|Seulas|Seulo|Seulum|Siul|Soeul|Sol|Soul|Sye-ul|Syou-ouen|Szoeul|Szöul|Wang-ching|Wo-jo|ciyol|gyeongseong|han-yang|hanseong|saul|seoulsi|seoulteugbyeolsi|seuli|shou er|shou er te bie shi|si'ula|siyola|sola|souru|souru te bie shi|sywl
+Busan	35.10	129.03	10	Bousan|Busan-si|Fousan|Fusan|Fuzan|Phu San|Pusan|Pusana|Pusano|Tsau-liang-hai|busana|busangwang-yeogsi|busani|busansi|bwsan|fu shan|fu shan guang yu shi|fu shan shi|pu san
+Incheon	37.46	126.71	12	Chemulpo|Incchon|Inch'on|Incheon-si|Inchkhon|Inchkhun|Inchon|Inchona|Incon|Inconas|Incono|Incshon|Incxon|Intson|Nhan Xuyen|anchn|anchywn|antshwn|aynchywn|inaci'ona|inacom|incevona|incheongwang-yeogsi|incheonsi|inciyona|inkiyon|ren chuan guang yu shi|xin chxn
+Daegu	35.87	128.60	15	Daegu Kong-hek-chhi|Daegu-si|Daikyu|GJai Khau|Ntenkou|Taegu|Taikando|Taiku|Taikyu|Tegu|Teguo|Tehgu|Tägu|da qiu guang yu shi|da'egu|daegugwang-yeogsi|daegusi|daigu|dayigu|dayjw|degu|dyghw|tgw|Đại Khâu
+Daejeon	36.35	127.38	19	Daejeon-si|Daejon|Daiden|Daigono|Taejon|Taiden|Tehdzhon|Tetyan|Thai-tyen|da tian guang yu shi|da'ejona|daejeongwang-yeogsi|daejeonsi|dayijoni|dayjywn|deji'ona
+Gwangju	35.15	126.92	18	Gouanjou|Gwangju Kong-hek-chhi|Gwangju-si|Koshu|Kosyu|Kuandzhu|Kuangju|Kuangjuo|Kvandzhu|Kvandzu|Kvangdzsu|Kvangdzu|Kvanju|Kvanzhe|Kwang-choo|Kwang-dschu|Kwangdzu|Kwangju|Quansua|ghwanghjw|goyanju|gu'angaju|guang zhou|guang zhou guang yu shi|guang zhou shi|gvangaju|gwang jw|gwangjugwang-yeogsi|gwangjusi|gwangjw|gwanjw|kh wang cu
+Suwon	37.28	127.03	13/31010	Sououon|Suigen|Suvon|Suwon-si|shui yuan shi|su'oyana|suvona|suwoni|suwonsi|suwxn|swwn|swwwn
+Ulsan	35.54	129.31	21	Ul'san|Ulsan-si|Ulsano|Urusan|alsan|alzan|awlsan|ulasana|ulsangwang-yeogsi|ulsansi|wei shan|wei shan guang yu shi
+Goyang-si	37.66	126.83	13/31100	Goyang|Goyang city|Kojan|Kojango|goyangsi
+Changwon	35.23	128.68	20/38110	Cangvonas|Cangvono|Cchangwon|Ch'angwon|Changuon|Chanvon|Chkhangvon|Chkhanvon|Ch’angwŏn|Cshangvon|Sangwon|Shogen|camoyana|canga vona|cangvona|chang wwn|chang yuan|chang yuan shi|chang-wonsi|changwn|changwwn|tshanghwwn|zngwwn
+Seongnam-si	37.44	127.14	13/31020	Seongnam|seongnamsi
+Cheongju-si	36.64	127.49	05/33010	Cheongju|Chkhundzhu|cheongjusi|chywngjw-sy|ci'ongaju-si|ci'onju-si|ciyonagju-si|qing zhou shi|tshywnghjw
+Bucheon-si	37.50	126.78	13/31050	Bucheon|Puchkhon|bucheonsi
+Cheonan	36.81	127.15	17/34010	Cchonan|Ch'onan|Chkhonan|Chonan'|Ch’ŏnan|Tenan|Thien-on-su|Thyen-an|cheon-an|cheon-ansi|chywnan|tian an shi|tshwnan
+Hwaseong-si	37.21	126.82	13/31240	Hwaseong|Khvason|hua cheng shi|hwaseongsi
+Jeonju	35.82	127.15	03/35010	Chenju|Chonchzhu|Chondzhu|Chongju|Chonju|Chunju|Condzu|Dzondzu|Jenchu|Jeon Ju|Tjyen-tjyou|Tschon-dschu|Tsiuentcheou|Tyondyu|je'onaju|jeonjusi|ji'onaju|jonju|jwnjw|jywnjw|quan zhou|quan zhou shi
+Ansan-si	37.32	126.82	13/31090	Ansan|an shan|an shan shi|ansansi
+Anyang-si	37.39	126.93	13/31040	Anjang-Si|Anyang|an-yang|an-yangsi
+Kimhae	35.23	128.88	20/38070	Gimhae|Gimhae-si|Kimkheh|Kinkai|Kumhae|gimhaesi
+Pohang	36.03	129.36	14/37010	Geijitsu|Hoko|Hoko-do|P'ohang|P'ohang-dong|Pkhokhan|P’ohang|P’ohang-dong
+Jeju City	33.51	126.52	01/39010	Chedzhu|Cheju|Chu-sung|Chyei Chyu|Czedzu|Jeju|Jeju Gida|Jeju Sehri|Jeju Shahri|Jiji la Jeju|Kota Jeju|Kutha Jeju|Magaalaa Jeju|Magaaladda Jeju|Saishu|Saisyu|Saisyu Yu|Shakhri Chedzhu|Tsche-dschu|Tse-tsiu|Tsitcheou|Tzetzou|chjw|jeju sahara|jejusi|ji zhou|ji zhou shi|jiju sahara|jyjw
+Uijeongbu-si	37.74	127.05	13/31030	Uijeongbu|uijeongbusi|yjdzhonbu
+Paju	37.76	126.77	13/31200	Kum-ch'on|Kumch'on-ni|Kŭm-ch’on|Kŭmch’on-ni|Munaemi|Munemi|P'aju|P’aju|Suhuhyon|Suyuhyon
+Masan	35.13	126.83	18/24020	Masan-ni
+Gumi	36.11	128.34	14/37050	Gumi-si|Kibi|Kumi|Kwimi|gui wei shi|gumisi
+Sejong	36.59	127.29	22/29010	Sedzong|Sejong Special Self-Governing City|Sezhon|Yeongi|sejam|sejonga|shi zong|syjwng|syjwngh
+Pyeongtaek	36.99	127.09	13/31070	Heitaku|Heitaku-ri|P'yongt'aek|P'yongt'aeng-ni|Peongtaek|Phyeng-thaik|Pyeongtaeg|Pyeongtaek-si|Pyongtak|P’yŏngt’aek|P’yŏngt’aeng-ni|pyeongtaegsi
+Yangsan	35.34	129.03	20/38100	Jangsan|Jansan|Ryosan|Ryozan|liang shan shi|yangsansi
+Gwangmyeong	37.48	126.87	13/31060	Gvangmeong|Kwangmyong|guang ming shi|gwangmyeongsi
+Wŏnju	37.35	127.95	06/32020	Genshu|Vondzhu|Wonju-si|wonjusi|yuan zhou shi
+Chinju	35.19	128.08	20/38030	Chindzhu|Jinju|Shinshu|Sinsyu|Tschin-dschu|jin zhou|jin zhou shi|jinjusi
+Iksan	35.94	126.95	03/35030	Iri|Riri|aksan|ayksan|igsansi|iksani|yi shan shi
+Gunpo	37.37	126.95	13/31160	Gunpo-si|Kunp'o|Kunpkho|Kunp’o|Tang-ni
+Chuncheon	37.88	127.73	06/32010	Cchuncchon|Ch'unch'on|Chhun-chhen|Chhun-chhon-su|Chkhunchkhon|Ch’unch’ŏn|Cunceon|Cuncon|Cunconas|Shunsen|Shusen|Syunsen|Tsch-hun-tsch-hon|chanchywn|chnchywn|chun chuan|chun chuan shi|chuncheonsi|chwnchywn|cunaci'ona|cunciyona|cuniconi|tshntshwn
+Suncheon	34.95	127.49	16/36030	Junten|Sunch'on|Sunchkhon|Sunchun|Sunch’ŏn
+Yeosu	34.76	127.66	16/36020	Josu|Yoch'on|Yosu|Yŏch’ŏn|iosu|li shui shi|yeosusi|ywsw|yywsw
+Mokpo	34.81	126.39	16/36010	Mogpkho|Mogpo|Mok-pho|Mokp'o|Mokp’o|Mokuho|Moppo
+Gyeongsan-si	35.82	128.74	14/37100	Gyeongsan|Kjonsan|Kyongsan-si|gyeongsansi|qing shan shi
+Gunsan	35.98	126.71	03/35020	Gunzan|Kunsan|Kunsanpo|Kunzan|gunsansi|qun shan shi
+Hanam	37.54	127.21	13/31180	Hanam-si|Khanam|hanamsi
+Gyeongju	35.84	129.21	14/37020	Gyeongju-si|Keishu|Keisyu|Kjondzhu|Kjong-dschu|Kyeng-chu|Kyeng-ju|Kyong-choo|Kyongju|Kyonju|gyeongjusi|qing zhou|qing zhou shi
+Osan	37.15	127.07	13/31140	Osan-ni|Usan'|Usan-ri|Vu-san-su|awsan|osansi|wu shan shi|xo san
+Geoje	34.81	128.71	20/38090
+Chungju	36.98	127.93	05/33020	Cchungdzu|Ch'ungju|Chhung|Chkhundzhu|Chung-chu-su|Chushu|Ch’ungju|Cungcu|Cungdzu|Tsch-hung|Tyusyu|chungjusi|chwngjw|cunju|tshnghjw|zhong zhou shi
+Gangneung	37.75	128.87	06/32030	Gangreung|Kaguun|Kang-neung|Kangnung|Kannyn|Koryo|gangleung|gangleungsi|jiang ling shi
+Gimpo-si	37.62	126.71	13/31230	Gimpo|Kimpcho|gimposi
+Icheon-si	37.28	127.44	13/31210	Icheon|icheonsi
+Guri-si	37.60	127.14	13/31120	Guri|Kuri|Kuri-si|guli|gulisi
+Yangju	37.83	127.06	13/31260	Jandzhu|Yangju-gun|Yangju-si|yang zhou shi|yangjusi|yangjw
+Seogwipo	33.25	126.56	01/39020	Sogvipkho
+Gijang	35.24	129.21	10/21310	Kichang|Kicho|Kijang
+Gwangyang	34.94	127.70	16/36060	Kvanujan|Kwangyang|Tonggwangyang|gwang-yang
+Andong	36.57	128.73	14/37040	An'dun|Andang|Andon|Andona|Andongas|Anto|adonga|an dong|an dong shi|andonga|andongsi|andoni|andwng|andwngh|xan dng
+Gimcheon	36.12	128.12	14/37030	Gimcheon-si|Kimcchon|Kimch'on-si|Kimchkhon|Kumch'on-si|gim cheonsi|gimcheonsi|gmchywn|gymchywn|jin quan shi
+Jeongeup	35.60	126.92	03/35040	Dzheongeup|Jeongeup-si|jeong-eubsi|jing yi shi
+Siheungdong	37.45	126.91	11/11180	Sihung-ni|Sikheungdong
+Yeoju	37.30	127.63	13/31280	Jodzhu|Reishu|Rishu|Yeoju-si|Yoju|Yoju-si|li zhou shi|yeojusi
+Hwado	37.65	127.31	13/31130	Khvado
+Sangju	36.42	128.16	14/37080	Ch'angju|Ch’angju|Sandzhu|Sang-dschu|Shoshu|Syosyu
+Donghae City	37.54	129.11	06/32040	Donghae|Dongkhae|Tonghae
+Asan	36.78	127.00	17/34040	Asan'|Asan-si|Aszan|Nga-san-su|Onyang|Onyo|acan|asansi|xa san|ya shan shi
+Wabu	37.59	127.22	13/31130
+Boryeong	36.35	126.60	17/34030	Daisen|Hannae-ri|Poryong|Taech'on|Taech'on-ni|Taech’ŏn|Taech’ŏn-ni|Taisen|Taisen-ri|bao ning|bao ning shi|bolyeong
+Muan	34.99	126.48	16/36420	Muan-gun|Muap|mu'ana|muwani|muyana|mwan|wu an
+Namyangju	37.64	127.21	13/31130	Nam-yong-chu-su|Namjandzhu|Namujandzhu|Namyangju-si|nam-yangju|nam-yangjusi|namyangjw|nan yang zhou shi
+Kwangyang	34.98	127.59	16/36060	Gwang-yang|Koyo|Kuwagyan
+Hongseong	36.60	126.66	17/34360	CaminodeFloresta|Hongsong|Hongsung|Khonson|Kojo|hang sywng|hanse'om|hong cheng|hongase'onga|hwnghsywngh|hwngsywng
+Yeongju	36.82	128.63	14/37060	Eisen|Eishu|Yongju|yeongjusi
+Wanju	35.85	127.15	03/35010	wanju-gun|wanjugun
+Yangp'yŏng	37.49	127.49	13/31380	Tohei|Yangp'yongumnae|Yangpyeong|Yanp'yong|yangpyeong-gun
+Ungsang	35.41	129.17	20/38100
+Sinhyeon	34.88	128.63	20/38090	Sinhyon
+Gwangju	37.41	127.26	13/31250	Gwangju-si|Kong-chu-su|Kvandzhu|Kwangdzu|Kwangju|guang zhou|guang zhou shi|gwang jw  gyywngy|gwangjusi|gwangjw  gywnggy|kh wang cu
+Nangen	35.41	127.39	03/35050	Mangen|Namvon|Namweon|Namwon|Namwun
+Sokcho	38.21	128.59	06/32060	Sogcho|Sokch'o|Sokch'o-ri|Sokchkho|Sokch’o|Sokch’o-ri
+Naesŏ	35.25	128.52	20/38110
+Mungyeong	36.59	128.20	14/37090	Bunke-gun|Bunkei-gun|Mun'gyong|Mun'gyong-gun|Mungjon|Mungjong|Mungyeong gun|Munkyong-Mining Region|mungyeongsi|mwngywang|wen qing shi
+Hongch’ŏn	37.69	127.89	06/32310	Hongch'on|Kosen|hongcheon|hongcheongun
+Changnyeong	35.54	128.50	20/38330	Ch'angnyong|Ch’angnyŏng|changnyeong-eub|changnyeong-gun
+Seosan	36.78	126.45	17/34050	Seosan City|Sosan|Suisan|rui shan shi|seosansi
+Koch'ang	35.43	126.70	03/35370	Kosho|gochang|gochang-gun
+Gongju	36.46	127.12	17/34020	Kochu|Kondzhu|Kong Tjou|Kong-dschu|Kongju|Koshu|Kosyu|gong zhou|gong zhou shi|gongjusi
+Kyosai	34.85	128.59	20/38090	Koje
+Tongyeong	34.85	128.43	20/38050	Ch'ungmu|Chungmoo|Ch’ungmu|T'ongyong|Toei|Toguyogu|T’ongyŏng|chungmu
+Anseong	37.01	127.27	13/31220	Anjo|Anson|Ansong|an cheng shi|anseongsi
+Hwawŏn	35.80	128.50	15/22310
+Uiwang	37.37	126.95	13/31160
+Pubal	37.29	127.51	13/31210
+Kosong	38.38	128.47	06/32400	goseong|goseong-gun
+Chinch'ŏn	36.86	127.44	05/33350	Chinchon|Chinsen|Jincheon|jincheongun
+Hwasun	35.06	126.99	16/36370	Hwansun|Hwason|Khvasun|Wajun
+Buyeo	36.27	126.91	17/34330	Fuyo|Pujo|Puyo
+Okcheon	36.30	127.57	05/33330	Kumgu-ri|ogcheon|ogcheongun
+Eisen	35.97	128.93	14/37070	Yongch'on|Yŏngch’ŏn
+Gapyeong	37.83	127.51	13/31370	District de Gapyeong|Gapyeong County|Gapyeong-gun|Kahei-gun|Kap'yong-gun|Kapkhjon|jia ping jun
+Tallang-dong	33.49	126.48	01/39010	Nohyeong-dong|Wollang-dong
+Yecheon	36.66	128.46	14/37400	Hosen|Reisen|Yech'on|Yech’ŏn
+Sinan	34.83	126.11	16/36480	sin-an|sin-angun
+Miryang	35.49	128.75	20/38080	Milbeol|Milyang|Mirjan|Mirjang|Mitsuyo|mi yang shi|mil-yangsi|mryang|myryang
+Yeonggwang	35.28	126.51	16/36440	Reiko|Yonggwang|yeong-gwang
+Yeongam	34.80	126.70	16/36410	yeong-am
+T’aebaek	37.18	128.99	06/32050	T'aebaek|Tkhehbehk|taebaeg
+Ido-dong	33.50	126.53	01/39010
+Kimje	35.80	126.89	03/35060	Kintei|Kum|Kumje
+Damyang	35.32	126.98	16/36310	Tamyang|Tanyang|Tanyo|dam-yang
+Koesan	36.81	127.79	05/33360	Goesan|Kaesong|Kaisan|Kaizan|Kwaesan|Kwaizan|goesangun
+Nonsan	36.20	127.08	17/34060	Lun-san-su|Nun'san'|Ronsan|Ronzan|lun shan shi|nnsan|nonsansi|nwnsan
+Yeongdong	36.17	127.78	05/33340	Eido|Yong-dong
+Munsan	37.86	126.78	13/31200	Munsan-ni
+Seodong	33.48	126.49	01/39010	So-dong
+Naju	35.03	126.72	16/36040	Nadzhu|Nadzu|Rashu|luo zhou shi|najusi|najw
+Santyoku	37.44	129.17	06/32070	Samch'ok|Samcheok|Samchkhok|Samch’ŏk|Samuchoku|Sanchoku|Sansho|samcheog
+Jangseong	35.30	126.78	16/36450	Changsong|Chojo|Chongsong
+Hadong	35.07	127.75	20/38360
+Cheorwon	38.21	127.22	06/32360	Ch'orwon|Cheolwan|Ch’ŏrwŏn|Tetsugen|Tetugen|Tsch-hol-won|cheol-won
+Ara-dong	33.47	126.53	01/39010	Ara-ri|Koma-dong
+Yesan	36.68	126.84	17/34370	Esan|Jesan|Reisan|Reizan|Yosan|yesangun
+Jungpyong	36.78	127.58	05/33390	Ch'ojung|Changjung|Chung-dong|Chungp'yong|Chungp'yong-ni|Chŭngp’yŏng|Chŭngp’yŏng-ni|Ch’ojung|Jeungpyeong|Sochu
+Boseong	34.77	127.08	16/36360
+Heunghae	36.11	129.35	14/37010	Funhai|Heung-hai|Hunghae|Kokai|Uich'ang|Ŭich’ang
+Yeonil	36.00	129.32	14/37010	Eijitsu|Enjitsu|Yonil|yeon-il
+Jangheung	34.68	126.91	16/36380	Changhung|Choko|Shoko
+Kunwi	36.23	128.57	14/37310	Guni|gun-wi|gun-wigun
+Tangjin	36.89	126.63	17/34080	Toshin|Tosin|dangjin|dangjinsi
+Cheongsong gun	36.43	129.06	14/37330	Ch'ongsong-gun|Seisho|Seisho-gun|cheongsong|cheongsong-eub|cheongsong-gun
+Jinan-gun	35.79	127.43	03/35320	jin-angun
+Kurye	35.21	127.46	16/36330	Kyurei|gulye|gulyegun
+Waegwan	35.99	128.40	14/37390	Chilgok|Oegwan|Waegwan-dong|Waegwan-ni|Waikan|Wakan|chungju
+Seonghwan	36.92	127.13	17/34010	Seikan-ri|Songhwan|Songhwan-ni|Songwon
+Hayang	35.91	128.82	14/37100	Kayo
+Goseong	34.98	128.32	20/38340	Kojo|Koson|Kosong|Kozyo
+Changsu	35.65	127.52	03/35340	Changsu-ri|Chosui-ri|jangsu|jangsugun
+Imsil	35.61	127.28	03/35350	Ninjitsu|imsilgun
+Ganghwa-gun	37.75	126.49	12/23310	ganghwagun
+Neietsu	37.18	128.47	06/32330	Yongwol|yeong-wol
+Kinzan	36.10	127.49	17/34310	Kinsan|Kumsan|Kumzan|geumsan
+Yŏnmu	36.13	127.10	17/34060
+Yanggu	38.11	127.99	06/32380	yang-gu|yang-gugun
+Haenam	34.57	126.60	16/36400	Kainan
+Gaigeturi	33.46	126.32	01/39010	Aewol|Aewol-li|Gaigetsu|Gaigetsu-ri
+Namsa	35.93	127.05	03/35030	Bokuho|Mukho|Mukp'o|Mukp’o|Namsa-ri
+Taesal-li	36.97	126.45	17/34050	Taesan|Taesan-ni|Taisan-ri|daesanli
+Hwacheon	38.11	127.71	06/32370	Huachon|Hwach'on|Hwach’ŏn|Kasen|hwacheongun
+Buan	35.73	126.73	03/35380	Fuan|Puan
+Jenzan	36.24	128.30	14/37050	Seonsan|Sonsan
+Jumunjin	37.89	128.83	06/32030	Chubunshin|Chumonjin|Chumonshin|Chumunjin
+Beolgyo	34.85	127.34	16/36360	Bakkyo-ri|Beolgyo-ri|Polgyo
+Ora-dong	33.48	126.51	01/39010
+Sintansin	36.45	127.43	19/25050	Shinnanri|Shintanshin|Shintanzhin|Sint'anjin|Sint’anjin|sintanjin
+Yongsan-dong	37.54	126.98	11/11030	yongsandong
+Songgangdong	36.43	127.38	19/25040	Sungan|song-gangdong
+Pyeongchang	37.37	128.39	06/32340	District de Pyeongchang|Heisho|P'yongch'ang|Pchjongcchang|Phin-chhong-khiun|Phjonchana|Phjongcshang|Pjoncango|Pjoncano apskritis|Pjongczang|Pkh'onchkhan|Pkhjonchkhan
+Dodong-ri	37.50	130.90	14/37430
+Sanji	33.52	126.53	01/39010	Sanchi
+Ponggae-dong	33.49	126.59	01/39010	Bonggae-dong
+Baengnyeongdo	37.95	124.67	12/23320
+Annae	36.39	127.66	05/33330
+Annam	36.36	127.67	05/33330
+Apae	34.87	126.31	16/36480
+Baekjeon	35.55	127.64	20/38380
+Baeksu	35.28	126.42	16/36440
+Bangsan	38.21	127.95	06/32380
+Bannam	34.90	126.65	16/36040
+Beobwon	37.85	126.88	13/31200
+Beonam	35.53	127.54	03/35340
+Beopseong	35.36	126.45	16/36440
+Biin	36.14	126.60	17/34340
+Bonggang	35.01	127.58	16/36060
+Bongnae	34.89	127.13	16/36360
+Bulgap	35.21	126.51	16/36440
+Bupyeong	37.51	126.72	12/23060
+Byeollyang	34.87	127.45	16/36030
+Byeonggok	35.53	127.68	20/38380
+Changpyeong	35.24	127.02	16/36310
+Cheongha	36.20	129.34	14/37010
+Cheongnam	36.35	126.95	17/34350
+Cheongpung	34.88	126.97	16/36370
+Cheongpyeong	37.74	127.42	13/31370
+Cheongsan	36.35	127.79	05/33330
+Cheongseong	36.33	127.76	05/33330
+Cheongyang	36.45	126.80	17/34350
+Chilbo	35.60	126.99	03/35040
+Chupungnyeong	36.22	127.99	05/33340
+Daehap	35.61	128.47	20/38330
+Daema	35.30	126.58	16/36440
+Daesan	35.34	126.60	03/35370
+Deokjin	34.82	126.70	16/36410
+Dongbok	35.07	127.13	16/36370
+Donggang	34.78	127.33	16/36350
+Donggye	35.44	127.24	03/35360
+Dongi	36.28	127.62	05/33330
+Dongmyeon	35.03	127.04	16/36370
+Dongmyeon	38.20	128.04	06/32380
+Dongnae	35.20	129.08	10/21060
+Dongnae	37.85	127.76	06/32010
+Dopo	34.85	126.64	16/36410
+Gampo	35.81	129.50	14/37020
+Gangdong	37.73	128.95	06/32030
+Gangjin	35.53	127.16	03/35350
+Geumjeong	34.86	126.75	16/36410
+Geumseong	34.96	127.79	20/38360
+Gongeum	35.38	126.51	03/35370
+Gujeong	37.72	128.88	06/32030
+Gunbuk	36.17	127.53	17/34310
+Gunbuk	36.33	127.53	05/33330
+Gunnam	35.24	126.45	16/36440
+Gunseo	35.26	126.48	16/36440
+Gunseo	36.28	127.53	05/33330
+Gurim	35.45	127.10	03/35360
+Guryongpo	35.99	129.55	14/37010
+Gwanchon	35.67	127.27	03/35350
+Gwangjeok	37.83	126.98	13/31260
+Gwangtan	37.78	126.85	13/31200
+Gwanin	38.16	127.25	13/31270
+Gyeombaek	34.83	127.15	16/36360
+Gyodong	37.78	126.28	12/23310
+Gyuam	36.28	126.88	17/34330
+Haean	38.29	128.14	06/32380
+Haebo	35.18	126.60	16/36430
+Haeje	35.11	126.29	16/36420
+Haeri	35.46	126.54	03/35370
+Haeryong	34.91	127.54	16/36030
+Hajeom	37.77	126.41	12/23310
+Haksan	36.10	127.68	05/33340
+Hamyeol	36.08	126.96	03/35030
+Hancheolli	34.97	127.00	16/36370
+Haseong	37.72	126.63	13/31230
+Hoenam	36.44	127.58	05/33320
+Hongnong	35.40	126.45	16/36440
+Hwanam	36.45	127.91	14/37080
+Hwanggan	36.23	127.91	05/33340
+Hwayang	34.71	127.61	16/36020
+Hyeonpung	35.70	128.45	15/22310
+Ilgwang	35.26	129.23	10/21310
+Illo	34.85	126.49	16/36420
+Imja	35.08	126.11	16/36480
+Ingye	35.41	127.14	03/35360
+Iwon	36.25	127.62	05/33330
+Iyang	34.89	126.99	16/36370
+Jangan	35.31	129.24	10/21310
+Jangheung	37.72	126.94	13/31260
+Jangpyeong	36.34	126.89	17/34350
+Jeongnyang	35.08	127.78	20/38360
+Jeongok	38.03	127.07	13/31350
+Jido	35.06	126.21	16/36480
+Jinjam	36.30	127.32	19/25040
+Jinjeop	37.73	127.19	13/31130
+Jinsang	35.02	127.72	16/36060
+Jinwol	34.98	127.76	16/36060
+Joseong	34.81	127.25	16/36360
+Juam	35.08	127.23	16/36030
+Mijo	34.71	128.05	20/38350
+Miryeok	34.80	127.09	16/36360
+Mundeok	34.93	127.17	16/36360
+Mungyeong	36.74	128.11	14/37090
+Myoryang	35.26	126.54	16/36440
+Nagwol	35.20	126.14	16/36440
+Nammyeon	34.77	127.89	20/38350
+Nammyeon	35.01	127.10	16/36370
+Nasan	35.11	126.61	16/36430
+Nodong	34.80	127.07	16/36360
+Ocheon	35.97	129.41	14/37010
+Oepo	34.94	128.72	20/38090
+Oeseo	34.91	127.28	16/36030
+Okgok	34.99	127.70	16/36060
+Onam	37.70	127.21	13/31130
+Ongnyong	35.02	127.62	16/36060
+Paju	37.83	126.82	13/31200
+Palgeum	34.79	126.14	16/36480
+Samseung	36.40	127.73	05/33320
+Sangha	35.44	126.50	03/35370
+Sangju	34.72	127.99	20/38350
+Sangsa	34.94	127.46	16/36030
+Sangwol	36.29	127.14	17/34060
+Sannae	35.57	127.03	03/35040
+Sanseo	35.58	127.40	03/35340
+Seji	34.92	126.75	16/36040
+Seogeom-ri	37.72	126.23	12/23310
+Seolcheon	36.01	127.79	03/35330
+Seongsu	35.63	127.33	03/35350
+Seonwon	37.71	126.48	12/23310
+Seosang	35.68	127.69	20/38380
+Seoseok	37.71	128.19	06/32310
+Seungju	35.02	127.39	16/36030
+Sijong	34.87	126.61	16/36410
+Simcheon	36.24	127.72	05/33340
+Simwon	35.52	126.55	03/35370
+Sinan	34.83	126.35	16/36480
+Sindong	37.82	127.72	06/32010
+Singwang	36.13	129.26	14/37010
+Sinseo	38.19	127.11	13/31350
+Songgwang	34.98	127.26	16/36030
+Songhae	37.76	126.47	12/23310
+Sora	34.79	127.63	16/36020
+Ssangchi	35.50	127.00	03/35360
+Su-dong	37.70	127.33	13/31130
+Tanhyeon	37.80	126.72	13/31200
+Tongjin	37.69	126.60	13/31230
+Toseong	38.26	128.56	06/32400
+Wolgot	37.72	126.55	13/31230
+Yangsa	37.80	126.41	12/23310
+Yeomsan	35.22	126.37	16/36440
+Yeoncheon	38.10	127.08	13/31350
+Yeongdeok	36.41	129.37	14/37350
+Yeosu	34.72	127.75	16/36020
+Yongan	36.12	126.95	03/35030
+Yonghwa	36.02	127.77	05/33340
+Yongsan	36.26	127.83	05/33340
+Yuchi	34.80	126.84	16/36380
+Yulchon	34.88	127.58	16/36020
+Yureo	34.87	127.19	16/36360
+Yuseong	36.35	127.34	19/25040

@@ -1,0 +1,93 @@
+=01	Central Province
+=01/2087633	Rigo
+=02	Gulf Province
+=02/2094002	Kikori
+=03	Milne Bay Province
+=04	Oro Province
+=04/2093690	Sohe
+=05	Southern Highlands Province
+=06	Western Province
+=06/9855465	North Fly
+=07	Bougainville
+=07/8714538	South Bougainville
+=08	Chimbu Province
+=09	Eastern Highlands Province
+=10	East New Britain Province
+=10/2087893	Rabaul
+=11	East Sepik Province
+=11/2083536	Wewak
+=11/2100764	Angoram
+=12	Madang Province
+=13	Manus Province
+=14	Morobe Province
+=14/8657188	Bulolo
+=15	New Ireland
+=15/2094341	Kavieng
+=16	Western Highlands Province
+=16/2090408	Hagen
+=17	West New Britain Province
+=18	Sandaun Province
+=19	Enga Province
+=20	National Capital
+=21	Hela Province
+=22	Jiwaka Province
+=22/8657197	Angalimp South Wahgi
+Port Moresby	-9.48	147.15	20	Po Moresbi|Port Moresmpi|Port Morsbi|Port Morsbis|Port-Moresbo|Port-Morsbi|Portmorsbi|Portus Moresbiensis|Pot Mosbi|Puerto Moresby|bwrt mwrsby|mo er ci bi gang|mo er zi bi gang|phxrt mxr sbi|porata moraisabi|porta moresbi|poteumoleujeubi|potomoresubi|pwrt mwrsby
+Lae	-6.72	147.00	14	Laeh|Laeh shaary|la'e|la'i|la-e|lai cheng|lay|layh|layi|rae
+Arawa	-6.23	155.57	07	Arava
+Mount Hagen	-5.86	144.23	16/2090408	Hagen|Maunt-Khagen|Mt Hagen|jbl hajn|ma'unta hegana|ma'unta hegena|mauntohagen|mwnt hyjn
+Popondetta	-8.77	148.23	04/2093690	Popendetta|bwbwndyta|popondeta|pwpwndta
+Madang	-5.22	145.79	12	Friedrich Wilhelms Harbour|Friedrich-Wilhelmshafen|madam|madan|madanga|madanj
+Kokopo	-4.34	152.27	10	Herbertshoehe|Herbertshöhe|kwkwbw|kwkwpw
+Mendi	-6.15	143.66	05	menidi|mndy|myndy
+Kimbe	-5.55	150.14	17	jin bei|kimabe|kinbe|kymbh|kymby
+Goroka	-6.08	145.39	09	Garoka|New Garoka|gwrwka|jwrwka
+Wewak	-3.55	143.63	11/2083536	Uevak|Vevak|Vevakas|oye'oyaka|uewaku|vevaka|wei wa ke|wewakeu|wwak|wywak
+Bulolo	-7.20	146.64	14/8657188	Bubolo
+Daru	-9.08	143.21	06	Dagwa|Daru Government Station|da lu|dalu|darw
+Wau	-7.34	146.72	14/8657188
+Kavieng	-2.57	150.80	15/2094341	Kaewieng|Kawieng|ka wei en|kabhiyem|kabien|kafynj|kavi'enga|kawyng
+Kiunga	-6.12	141.29	06
+Vanimo	-2.68	141.30	18	Angriffs-Hafen|Attack Bay|Vanimo Government Station|Wanimo|bhanimo|fanymw|wanymw
+Tabubil	-5.27	141.23	06/9855465	ta bu bi er
+Alotau	-10.32	150.46	03	a luo tao|alota'u|alwtaw|alwtayw|arotau
+Kundiawa	-6.02	144.97	08	Kundiava|kndyawa|kundi'a'oya|kundi'ava|kwndywa
+Kainantu	-6.29	145.87	09	kai nan tu|kainantou|kayynantw
+Tari	-5.84	142.95	21	Tauri|tary
+Rabaul	-4.20	152.16	10/2087893	Exung|Nankai Shi|Rabaulas|Simpson Harbour|Simpson-Hafen|Simpsonhafen|la bao er|labaul|li bao|rabaula|rabauli|rabauru
+Ialibu	-6.28	143.99	05	Jalibu|iaribu|ya li bu|yalybw
+Kokoda	-8.88	147.74	04/2093690	Kodoka
+Lorengau	-2.03	147.27	13	Leronguan|Lorangau|Lorungau|Losa|Rorengau|lorenaga'u|lorenga'u|lwrngaw|lwryngaw|lwrynjaw
+Kerema	-7.96	145.77	02	kryma|kyryma
+Aitape	-3.14	142.35	18	Ajtape|Berlin Harbour|Berlinhafen|Bodinhafen|Eitape|ai ta pei|ayytaph
+Wabag	-5.49	143.72	19
+Kieta	-6.21	155.63	07
+Panguna	-6.32	155.48	07
+Kulumadau	-9.09	152.72	03
+Morehead	-8.71	141.64	06
+Ambunti	-4.22	142.82	11
+Uritai	-8.21	146.14	02
+Popo	-8.18	146.28	02
+Londolovit	-3.07	152.64	15
+Samarai	-10.61	150.66	03
+Porgera	-5.46	143.15	19
+Bereina	-8.63	146.51	01
+Namatanai	-3.66	152.44	15
+Silo Number 1	-8.04	145.88	02
+Lelefiru	-8.08	146.06	02
+Finschhafen	-6.60	147.85	14
+Kandrian	-6.21	149.55	17
+Olsobip	-5.39	141.52	06
+Uamai Number 1	-8.05	145.88	02
+Laiagam	-5.33	143.79	19
+Kukipi	-8.21	146.14	02
+Buin	-6.75	155.69	07/8714538
+Ihu	-7.90	145.39	02/2094002
+Manumu	-9.07	147.57	01
+Wakunai	-5.87	155.21	07
+Angoram Village	-4.05	144.07	11/2100764
+Buka	-5.43	154.67	07
+Kurumul	-5.86	144.63	22
+Kwikila	-9.82	147.66	01/2087633
+Minj	-5.91	144.69	22/8657197
+Rauna	-5.74	144.29	16

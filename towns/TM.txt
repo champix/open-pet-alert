@@ -1,0 +1,211 @@
+=01	Ahal
+=01/13696810	Ak bugdaý District
+=01/13696811	Altyn asyr District
+=01/13696812	Arkadag
+=01/13696820	Gökdepe District
+=01/13696851	Kaka District
+=01/13696853	Tejen District
+=01/162157	Bäherden etraby
+=02	Balkan
+=02/13696863	Bereket District
+=02/13696933	Esenguly District
+=02/13696936	Magtymguly District
+=02/13696937	Türkmenbaşy
+=02/13696959	Balkanabat
+=03	Dasoguz
+=03/11820056	Akdepe District
+=03/13526879	Gubadag District
+=03/13696960	Saparmyrat Türkmenbaşy
+=04	Lebap
+=04/1218986	Halaç District
+=04/13696944	Dänew District
+=04/13696945	Darganata District
+=04/13696952	Kerki District
+=04/13696953	Köýtendag District
+=05	Mary
+=05/13526677	Baýramaly District
+=05/13526680	Sakarçäge District
+=05/13696956	Oguzhan District
+=S	Ashgabat
+Ashgabat	37.95	58.38	S	Achgabat|Achkhabad|Aschabad|Aschabadas|Aschchabad|Aschgabat|Asgabat|Asgabata|Asgabate|Asgabato|Ashabad|Ashabat|Ashgabad|Ashkabad|Ashkhabad|Ashkhabad osh|Ashqabad|Ashxabad|Ashxobod|Asjabad|Asjchabad|Asjchabat|Asjkhabad|Askabad|Askabat|Askhabad|Asnkampat|Asqabad|Asxabad|Aszchabad|GIashkuabad|Poltoratsk|a shen ha ba de|acukapat|asagabata|asakhabada|asgabad|asgabada|ashigabato|ashk abad|ashkhabadi|asigabateu|asqabada|asyuhabateu|xa chka bat|yashkhabad
+Türkmenabat	39.07	63.58	04	Tuerkmenabat|Caerjew|Chardzha|Chardzhev|Chardzhou|Chardzhui|Chardzhuy|Charjew|Charjou|Leninsk-Turkmenski|Leninsk-Turmenski|Nov Charjui|Novo Chardzhou|Novo-Chardzhuy|Turkmanobod|Turkmenabad|Turkmenabatas|charjw|chharjwy|teyurukumenabato|trkman abad|trkmn abad|trkmynabat|tu ku man na ba de|tuleukeumenabateu|turakamenabata|turikimenabati|turkamenabata|turkmenabadi|Çärjew
+Daşoguz	41.84	59.97	03	Dashaguz|Dashhowuz|Dashkhovuz|Dashoguz|Dashogyz|Dashowuz|Dasoguzas|Daszoguz|Tashauz|Tasjauz|Toshhovuz|da sha gu ci|dash awghwz|dashoguzi|dashoguzu|dashwghwz|dasoguja|dasoguza|daswghwz|daswgz|dasyogujeu
+Mary	37.59	61.83	05	Maras|Margiana|Mari|Mary shaary|Marı|Merv|ma lei|ma ri|mairi|mali|maru|mary  trkmanstan|meri|mrw
+Türkmenbaşy	40.02	52.96	02	Tuerkmenbasy|Krasnovodsk|Krasnowodsk|Krassnowodsk|Sagadam|Shagadam|Tourkmenmpasi|Tuerkmenbasi|Turkmanboshi|Turkmenbachi|Turkmenbashi|Turkmenbashy
+Balkanabat	39.51	54.37	02	Balkanabad|Balkanabatas|Bolqonobod|Nebit-Dag|Nebitdag|Neftedag|ba er kan na ba de|balakanabata|balaqanabata|balkanabateu|barukanabato|blkhan abad
+Bayramaly	37.62	62.17	05	Bahram Ali|Bairam Ali|Bajramali|Bayram-Ali
+Tejen	37.38	60.51	01	Tedjen|Tedzen|Tedzhen|Tejend
+Gyzylarbat	38.98	56.28	02	Kizil-Arvat|Kizyl-Arvat|Kyzyl-Arvat|Serdar
+Magdanly	37.81	66.06	04/13696953	Gaurdak|Gaurdakstroy|Gaurdstroi|Gaurdstroy|Gowurdak
+Boldumsaz	42.13	59.67	03	Boldumsoz|Bolntoumsaz|Buldymsaz|Kalinin|Kalininsk|Porsu|Porsy|bwldwm saz|bwldwmsaz
+Büzmeýin	38.05	58.20	S	Buezmeyin|Abadan|Bezmein|Bjuzmein
+Yolöten	37.30	62.36	05	Yoloeten|Iolotan'|Iolotan’|Joljoten|Joloten|Yolotan|ywlwtn
+Bäherden	38.44	57.43	01/162157	Baeherden|Baharli|Baharly|Baharlı|Bakharden|Bakharlj|Bakherdehn|Bakherden|Beherden|Bexerden|ba ha er deng|baharuri
+Köneürgenç	42.33	59.15	03	Koeneuergenc|Koneurgench|Konye-Urgench|Kounia-Ourguentch|Kuhna Gurganj|Kunja-Urgench|Kunja-Urgentj|Kunya-Urgen|Kunya-Urgench|kone-uleugenchi
+Yylanly	41.83	59.65	03	Andalyp|Gorbansoltan|Gorbansoltan Eje adyndaky|Gurbansoltan|Gurbansoltan Eje adyndaky|Gurbansoltan-Ehdzhe|Il'jaly|Il'yaly|Ilyanli|Il’yaly|Iyanli|Jylanly
+Gökdepe	38.16	57.96	01/13696820	Goekdepe|Geok-Tepe|Gjokdepe
+Kaka	37.35	59.61	01	Chaacha|Kaakcha|Kaakhka|Kaxka
+Kerki	37.84	65.21	04	Atamurat|Atamyrat|Qarki|Zamm|atamulateu|ke er ji|keruki|krky
+Sarahs	36.52	61.21	01	Saragt|Sarakhs|Serakhs
+Gumdag	39.20	54.59	02	Gumdage|Khudaidag|Khuday-Dag|Komtau|Kum-Dag|Qumdag|Qumdog' shahri|qwmdagh
+Seýdi	39.48	62.91	04/13696944	Neftezavodsk|Sejdi
+Änew	37.89	58.52	01	AEnew|Aen'ju|Anau|Anev|Annau|Enev|ab nw|aenyu|aynyw|eneva|eni'u
+Görogly	41.65	59.92	03	Goerogly|Tagta|Takhta
+Bereket	39.24	55.52	02	Gazandzhyk|Gazanjyk|Kasandshik|Kazandzhik|Kazanjik
+Oýrat	41.95	59.91	03	Kyzyl-Oktyabr'|Kyzyl-Oktyabr’|Oktyabr'|Oktyabr’
+Gazojak	41.19	61.40	04/13696945	Gaz-Achak|Gazadzhak|Gazajak|Gazuchak|Qazocaq|gaz ajaq|gyazojakku
+Halaç	38.07	64.88	04/1218986	Jalach|Khalach|khlch|khlj
+Saparmyrat Türkmenbaşy	42.38	58.81	03/13696960	Saparmyrat Tuerkmenbasy|Leningrad|Oktyabr'sk|Oktyabr’sk|Saparmyrat Tuerkmenbasy adyndaky|Saparmyrat Türkmenbaşy adyndaky
+Şabat	41.83	60.13	00	Andreyevsk|Imeni Andreyeva|Imeni Andreyeva A. A.|Nijazovsk|Nyyazow|Shabat|Taezebazar|Taza-Bazar|Tezebazar|Tezebezar|Täzebazar
+Gämi	37.91	58.47	01/13696810	Gaemi|Geami|Gjami|Gyami|Tuerkmenistan|Türkmenistan
+Saýat	38.78	63.88	04
+Gubadag	42.08	59.95	03/13526879	Imeni Tel'mana|Imeni Tel’mana|Tel'mansk|Tel’mansk
+Türkmengala	37.42	62.34	05	Tuerkmengala|Tuerkmengala District|Turkmen-Kala|Türkmengala District
+Ahal	38.22	58.02	01/13696820	Akhal|Birleshik Pervyj|Birleshik Pervyy|Birlyashik|Birlyashik Pervyy|Orta-Yaylya
+Çaşgyn	37.80	61.55	05/13526680	Caskent|Chashkent|Kommunizm
+Dänew	39.26	63.18	04/13696944	Daenew|Deanew|Deinach|Deinau|Deynau|Djanev|Galkynys|dyanw|qalkynysh
+Magtymguly	38.44	56.28	02/13696936	Garrygala|Kara-Kala|Makhtumkuli
+Jebel	39.63	54.24	02	Dzhebel
+Kerkiçi	37.85	65.24	04	Kerkichi
+Murgap	37.50	61.97	05	Murgab|Stalino
+Hazar	39.40	53.13	02	Celeken|Cheleken|Khazar
+Farap	39.17	63.61	04	Farab|frb|frp
+Akdepe	42.06	59.38	03/11820056	Ak-Tepe|Ak-Tyube|Leninsk
+Darganata	40.48	62.16	04/13696945	Birata|Darganatinskiy
+Altyn asyr	37.28	60.70	01/13696811	Altyn asyr saeheri|Altyn asyr şäheri|Bereket|Tedzhen Sovkhoz|sovhoz Tejen|sovkhoz Tedzhen
+Dostluk	37.75	65.34	04	Yuzhnyy
+Hojambaz	38.12	65.00	04	Hocambaz|Joyambaz|Khodzhambas|Khodzhambass|Khodzhambaz
+Babadaykhan	37.68	60.43	00	Baba-Deykhan|Baba-Deykhan Vtoroy|Baba-Deykhan-Pervyy|Babadajkhan|Babadaykhan Vtoroy
+Babadaýhan	37.69	60.39	01	Babadaihanas|Babadaijan|Babadajkhan|Bampantaichan|Kirovsk|babadhqan
+Tagtabazar	35.96	62.92	05	Takhta-Bazar
+Esenguly	37.47	53.98	02	Aul Gassan-Kuli|Esenguli|Gasan-Kuli|Gassan-Kuli|Hasan Quili|Hasan-Kuli|hsn qly
+Etrek	37.66	54.76	02	Bayat-Khadzhi|Gyzyletrek|Kizel-Atrek|Kizil-Atrek|Kizyl-Atrek|Kyzyl-Atrek|Kyzylay
+Sakarçäge	37.66	61.66	05/13526680	Sakarcaege|Cetili|Sagar-Chaga|Sakar-Chaga|Sakarchage|Sakardzhkhage
+Astanababa	37.90	65.13	04/13696952	Astana-Baba|Astanabava
+Bereket	37.84	58.91	01/13696810	S.A. Nyyazow ad.|S.A. Nyyazow adyndaky|imeni S.A. Nyjazova|sovkhoz Leninizm Joly
+Ýagtyýol	37.80	62.02	00	Yagty-yel
+Bagtyýarlyk	37.41	60.44	01/13696853	Bagtyjarlyk|Berkarar|Moskva|Moskwa
+Babaarap	38.10	58.11	01/13696820	Baba-Arab|Babarabkala|Babarap
+Aşyr Kakabaýew	42.28	58.72	03	Akjadepe|Ashyr Kakabayev|Asyr Kakabayew adyndaky|Gyzyl-Baydak|imeni Ashyra Kakabaeva|imeni Ashyra Kakabayeva|posjolok imeni Ashyra Kakabaeva
+Hurmantgökje	38.07	58.02	01/13696820	Hurmantgoekje|Khurman-Kala|Khurmangeokcha|Khurmantgjokdzhe|Khurmat-Kala
+Magtymguly	37.88	58.52	01/13696810	Magtymguly ad.|Magtymguly adyndaky|imeni Magtymguly
+Gökdepe obasy	38.23	57.97	01/13696820	Goekdepe obasy|Bol'shevik|Bolsewik|Bol’shevik|Geok-Tepe 1-j|Geok-Tepe Nomer Pervyy|Geok-Tepe-Pervyy|Gjoktepe|Goekdepe|Gökdepe
+Akdepe	38.31	57.60	01	Ak-Tepe|Aktepe
+Garadepe	38.03	54.03	02/13696933	Karadepe
+Garaşsyzlyk	37.39	60.43	00	Garashsyzlyk|Komsomol|kolkhoz imeni XXII Partsuezda
+Ýaňgala	38.12	57.95	01	Jangala|Kolkhoz Komsomol|Yak-Kala|Yankala
+Köýtendag	37.52	66.01	04	Koeytendag|Carsanny|Charshanga|Charshangngy|Charshangu|Charshangy|Tscharschanga|chharshngh
+Duşak	37.20	60.02	01	Duschak|Dushak
+Ýaşlyk	37.78	58.89	01/13696810	Jashlyk|PMK-16|Yashlyk
+Garabogaz	41.54	52.57	02	Bek-Dafh|Bekdash|Bik-Dafh|Bik-Dash|Garabogazas|Karabogaz|Karabugaz|Qarabogaz|bei ke da shen|bekudashi|galabogajeu|garabogazi
+Bokurdak	38.76	58.49	01	Bakhardok|Bokhurdok
+Şatlyk	37.61	61.59	05	Shatlyk
+Türkmenistan	38.20	57.95	01	Tuerkmenistan|Imeni Politotdela|Kersagyr|Kursagir
+Gökçäge	42.02	59.86	03	Goekcaege|Gokchage
+Türkmenbaşy	40.01	53.11	02	Tuerkmenbasy|Dzhanga|Janga|Jangnga
+Kelejar	38.10	58.05	01/13696820	Keladzhar|Keledzhar|Keleyazhar|Kelyazyar
+Täzedurmuş	37.93	58.59	01/13696810	Taezedurmus|Sovkhoz Imeni Devyati Ashkhabadskikh Komissarov|Tjazedurmush|sovkhoz imeni 9 Ashkhabadskikh Komissarov|sovkhoz imeni Devjati Ashkhabadskikh Komissarov
+Gökdepe	37.51	62.02	05	Goekdepe|Gjokdepe|Kolkhoz imeni Kujbysheva|Sevdager|Soewdaegaer|Söwdägär
+Akdaş	40.04	53.13	02
+Ýaşyldepe	37.80	58.84	01/13696810	Jashyldepe|Plodosovkhoz Nomer Odin
+Yzgant	38.18	58.11	01/13696820	Izgant
+Oguzhan	37.32	61.09	05/13696956	Gulanly|Kulanly
+Nohur	38.48	57.03	01	Nokhur|Nukhur
+Arçman	38.54	57.16	01	Archman
+Karabekaul	38.48	64.15	04	Garabekewuel|Garabekewul
+Akgoňur	38.09	58.06	01/13696820	Akgongur|Gosplodopitomnik
+Serhetabat	35.28	62.34	05	Gusgy|Gushgy|Kushk Post|Kushka|Kushkinskiy Post|Serkhetabat|srhd abad
+Täze eýýam	38.17	58.05	01/13696820	Taeze eyyam|Jantakly|Taze ehjjam|Yandakly|Yantakly
+Mehinli	37.47	59.42	01/13696851	Megeli|Mekhenli|Mekhinli
+Çaçe	36.76	60.47	01	Akchadepe|Akhcha-Tepe|Akhchadepe|Akjadepe|Akzhadepe|Caece|Chaacha
+Döwletli	38.01	65.57	04	Doewletli
+Deňizhan	37.24	61.25	05/13696956
+Parahat	37.83	59.04	01/13696810
+Burdalyk	38.45	64.38	04
+Şorgala	38.11	58.03	01/13696820
+Gyzylgaýa	38.80	63.92	04
+Arapgala	37.35	59.53	01/13696851
+Bowga	38.12	58.00	01
+Ajyýap	37.42	54.16	02/13696933
+Ekerem	38.07	53.84	02/13696933
+Orazow	38.12	58.35	01/13696820
+Janahyr	38.97	56.23	02
+Gaňňaly	37.03	60.80	01
+Gyzylbaýyr	38.22	55.65	02
+Tallymerjen	38.16	65.50	04
+Gäwers	37.79	58.73	01	Gaewers
+Serhetçi	35.29	62.39	05
+Lebap	41.05	61.88	04/13696945
+Bugdaýly	38.49	54.38	02/13696933
+Akgüzer	37.30	62.27	00	Akguezer
+Könekesir	38.22	56.92	02/13696936	Koenekesir
+Çarwadar	40.86	61.98	04/13696945
+Berkarar	37.65	59.15	01/13696810
+Mekan	38.27	64.58	04
+Öňaldy	38.00	58.61	01/13696810	OEnaldy
+Parahat	37.51	61.04	05/13696956
+Bugdaýly	37.85	58.75	01/13696810
+Garaköl	36.85	62.48	05	Garakoel
+Bükri	38.11	57.98	01	Buekri
+Zynhary	38.11	64.75	04
+Gamyşlyja	38.39	54.02	02/13696933
+Gulmaç	39.06	55.94	02
+Hojagala	38.71	56.34	02
+Guwlymaýak	40.25	52.74	02
+Çärjew	39.09	63.49	04	Caerjew
+Bagtyýarlyk	38.09	62.80	05/13526677
+Belek	39.94	53.85	02
+Oglanly	39.85	54.49	02
+Gögerendag	38.88	54.33	02/13696933	Goegerendag
+Kommunizm	37.61	61.92	05
+Alnyş	37.26	62.39	00
+Talhanly	38.11	58.20	01/13696820
+Garagum	37.85	59.10	01/13696810
+Ýasga	39.71	55.56	02/13696863
+Bereketli zaman	37.80	58.71	01/13696810
+Şahman	38.41	54.46	02/13696933
+Berkarar	37.95	62.67	05/13526677
+Gyzylymam	38.15	56.04	02/13696936
+Akýaýla	37.78	58.97	01/13696810
+Lälezar	37.31	62.25	05	Laelezar
+Ýuwangala	38.45	56.50	02/13696936
+Sakgar	38.43	56.39	02/13696936
+Balykçy	37.70	59.11	01/13696810
+Daýna	38.19	57.01	02/13696936
+Kuruždeý	38.34	56.74	02/13696936
+Tutlygala	38.41	56.73	02/13696936
+Paraw	39.03	56.06	02
+Könegümmez	38.38	56.96	01	Koeneguemmez
+Hojeýpil	37.95	66.64	04/13696953
+Saryk	37.97	58.80	01/13696810
+Gyzylgaýa	40.62	55.47	00
+Täzeoba	37.98	58.86	01/13696810	Taezeoba
+Ýaňyajy	40.02	53.33	00
+Ýartygala	38.16	56.24	02/13696936
+Garakel	38.43	56.33	02/13696936
+Ak	38.15	56.12	00
+Gulangyrlan	37.93	58.91	01/13696810
+Ýankel	38.43	56.36	02/13696936
+Nowata	38.08	57.97	01
+Garlyk	37.59	66.34	03
+Gyzylsuw	39.80	53.01	02
+Isgender	39.08	55.93	02
+Gäwers bekedi	37.83	58.75	01/13696810	Gaewers bekedi
+Çagyl	40.78	55.38	02
+Sähra	37.89	58.84	01/13696810	Saehra
+Tozanly	38.05	58.45	01/13696810
+Duzlydepe	38.30	56.74	02/13696936
+Garagöl	39.38	53.17	02	Garagoel
+Derýa	37.89	58.75	01
+Nazarly	38.16	58.39	01/13696810
+Hojagala	38.25	56.81	02/13696936
+Künjek	37.56	66.42	04	Kuenjek
+Uzboý	39.34	54.15	02/13696959
+Toraňňyly	38.14	58.40	01/13696810
+Gargyly	38.24	56.83	02/13696936
+Näre	38.45	56.36	02/13696936	Naere
+Hudaýberdi	39.94	54.78	02/13696937
+Arkadag	38.07	58.07	01/13696812
+Durdyhan	38.38	56.74	02/13696936
+Çukurýurt	38.23	56.89	02/13696936
+Hasan	40.18	53.53	02

@@ -1,0 +1,629 @@
+=01	Abyan Governorate
+=01/1201	Al Mahfad
+=01/1202	Mudiyah
+=01/1203	Jayshan
+=01/1204	Lawdar
+=01/1205	Sibah
+=01/1206	Rasad
+=01/1207	Sarar
+=01/1208	Al Wade'a
+=01/1209	Ahwar
+=01/1210	Zingibar
+=01/1211	Khanfir
+=02	Aden
+=02/2402	Ash Shaikh Outhman
+=02/2403	Al Mansura
+=02/2404	Al Buraiqeh
+=02/2405	Attawahi
+=02/2406	Al Mualla
+=02/2407	Craiter
+=02/2408	Khur Maksar
+=03	Al Mahrah Governorate
+=03/2801	Shahan
+=03/2802	Hat
+=03/2804	Al Ghaydah
+=03/2805	Man'ar
+=03/2806	Al Masilah
+=03/2807	Sayhut
+=03/2808	Qishn
+=03/2809	Huswain
+=04	Muhafazat Hadramaout
+=04/1901	Rumah
+=04/1902	Thamud
+=04/1903	Al Qaf
+=04/1904	Zamakh wa Manwakh
+=04/1905	Hagr As Sai'ar
+=04/1906	Al Abr
+=04/1907	Al Qatn
+=04/1908	Shibam
+=04/1909	Sah
+=04/1910	Sayun
+=04/1911	Tarim
+=04/1912	As Sawm
+=04/1913	Ar Raydah Wa Qusayar
+=04/1914	Ad Dis
+=04/1915	Ash Shihr
+=04/1916	Ghayl Bin Yamin
+=04/1917	Ghayl Ba Wazir
+=04/1918	Daw'an
+=04/1919	Wadi Al Ayn
+=04/1920	Rakhyah
+=04/1921	Amd
+=04/1922	Adh Dhlia'ah
+=04/1923	Yabuth
+=04/1924	Hajr
+=04/1925	Brom Mayfa
+=04/1928	Huraidhah
+=04/1929	Al Mukalla City
+=05	Shabwah
+=05/2101	Dhar
+=05/2102	Al Talh
+=05/2103	Jardan
+=05/2104	Arma
+=05/2105	Usaylan
+=05/2106	Ain
+=05/2107	Bayhan
+=05/2108	Merkhah Al Ulya
+=05/2109	Merkhah As Sufla
+=05/2110	Nisab
+=05/2111	Hatib
+=05/2112	As Said
+=05/2113	Ataq
+=05/2114	Habban
+=05/2115	Ar Rawdah
+=05/2116	Mayfa'a
+=05/2117	Rudum
+=08	Al Hudaydah
+=08/1801	Az Zuhrah
+=08/1802	Alluheyah
+=08/1804	As Salif
+=08/1805	Al Munirah
+=08/1806	Al Qanawis
+=08/1807	Az Zaydīyah
+=08/1808	Al Mighlaf
+=08/1809	Ad Dahi
+=08/1810	Bājil
+=08/1811	Al Hajjaylah
+=08/1812	Bura
+=08/1813	Al Marawi'ah
+=08/1814	Ad Durayhimi
+=08/1815	As Sukhnah
+=08/1816	Al Mansuriyah
+=08/1817	Bayt al Faqīh
+=08/1818	Jabal Ra's
+=08/1819	Hays
+=08/1820	Khawlān
+=08/1821	Al Hawak
+=08/1824	Zabīd
+=08/1825	Al Garrahi
+=08/1826	At Tuhayat
+=10	Al Mahwit Governorate
+=10/2701	Shibām Kawkabān
+=10/2702	Aţ Ţawīlah
+=10/2703	Ar Rujum
+=10/2704	Al Khabt
+=10/2705	Milhan
+=10/2706	Hufash
+=10/2707	Bani Sa'd
+=10/2708	Al Mahwait City
+=11	Dhamār
+=11/2001	Al Hada
+=11/2002	Jahran
+=11/2003	Jabal Ash sharq
+=11/2004	Maghirib Ans
+=11/2005	Utmah
+=11/2006	Wusab Al Ali
+=11/2007	Wusab As Safil
+=11/2008	Madīnat Dhamār
+=11/2009	Mayfa'at Anss
+=11/2011	Dawran Aness
+=11/2012	Al Manar
+=14	Ma’rib
+=14/2601	Majzar
+=14/2602	Raghwan
+=14/2603	Medghal
+=14/2604	Harib Al Qaramish
+=14/2605	Bidbadah
+=14/2606	Sirwah
+=14/2607	Al Jubah
+=14/2608	Rahabah
+=14/2609	Ḩarīb
+=14/2610	Mahliyah
+=14/2611	Al Abdiyah
+=14/2612	Marib City
+=14/2613	Marib
+=15	Şa‘dah
+=15/2201	Baqim
+=15/2202	Qatabir
+=15/2203	Monabbih
+=15/2204	Ghamr
+=15/2205	Rāziḩ
+=15/2206	Shada'a
+=15/2207	Al Dhaher
+=15/2208	Haydan
+=15/2209	Saqayn
+=15/2210	Majz
+=15/2212	As Safra
+=15/2213	Al Hashwah
+=15/2214	Kitaf wa Al Boqe'e
+=15/2215	Şa‘dah
+=16	Sanaa Governorate
+=16/2301	Hamdān
+=16/2302	Arhab
+=16/2303	Nihm
+=16/2305	Sanhan
+=16/2306	Bilad Ar Rus
+=16/2307	Bani Matar
+=16/2308	Al Haymah Ad Dakhiliyah
+=16/2309	Al Haymah Al Kharijiyah
+=16/2310	Manakhah
+=16/2311	Sa'fan
+=16/2316	Jihanah
+=18	Aḑ Ḑāli‘
+=18/3001	Juban
+=18/3002	Damt
+=18/3003	Qa'atabah
+=18/3004	Ash Shu'ayb
+=18/3005	Al Hussein
+=18/3006	Ad Dhale'e
+=18/3007	Jahaf
+=18/3008	Al Azariq
+=18/3009	Al Husha
+=19	Omran
+=19/2901	Harf Sufyan
+=19/2902	Ḩūth
+=19/2903	Al Ashah
+=19/2904	Al Qaflah
+=19/2905	Shahārah
+=19/2906	Al Madan
+=19/2907	Suwayr
+=19/2908	Habur Zulaymah
+=19/2909	Dhi Bin
+=19/2910	Kharif
+=19/2911	Raydah
+=19/2912	Jabal Iyal Yazid
+=19/2913	As Sudah
+=19/2914	As Sawd
+=19/2915	‘Amrān
+=19/2916	Maswar
+=19/2917	Thula
+=19/2918	Iyal Surayh
+=19/2919	Khamir
+=20	Al Bayda
+=20/1401	Na'man
+=20/1402	Nati'
+=20/1403	Maswarah
+=20/1404	As Sawma'ah
+=20/1405	Az Zahir
+=20/1406	Dhi Na'im
+=20/1407	At Taffah
+=20/1408	Mukayras
+=20/1409	Al Bayda City
+=20/1411	As Sawadiyah
+=20/1412	Radman Al Awad
+=20/1413	Radā‘
+=20/1414	Al Quraishyah
+=20/1416	Al A'rsh
+=20/1417	Sabah
+=20/1418	Ar Ryashyyah
+=20/1419	Ash Sharafayn
+=21	Al Jawf
+=21/1601	Khabb wa ash Sha'af
+=21/1602	Al Humaydat
+=21/1603	Al Matammah
+=21/1604	Az Zahir
+=21/1605	Al Hazm
+=21/1606	Al Maton
+=21/1607	Al Maslub
+=21/1608	Al Ghayl
+=21/1609	Al Khalq
+=21/1610	Barţ al ‘Anān
+=21/1611	Rajuzah
+=21/1612	Kharab Al Marashi
+=22	Ḩajjah
+=22/1702	Harad District
+=22/1703	Midi
+=22/1704	Abs
+=22/1706	Mustaba
+=22/1707	Kushar
+=22/1708	Al Jamimah
+=22/1711	Khayran Al Muharraq
+=22/1712	Aslem
+=22/1713	Qafl Shamer
+=22/1715	Al Mahabishah
+=22/1716	Al Miftah
+=22/1717	Al Maghrabah
+=22/1718	Kuhlan Affar
+=22/1719	Sharas
+=22/1720	Mabyan
+=22/1721	Ash Shahil
+=22/1722	Ku'aydinah
+=22/1723	Wadhrah
+=22/1725	Ash Shaghadirah
+=22/1726	Najrah
+=22/1727	Bani Al Awam
+=22/1728	Hajjah City District
+=22/1730	Washḩah
+=23	Ibb Governorate
+=23/1101	Al Qafr
+=23/1102	Yarīm
+=23/1103	Ar Radmah
+=23/1104	An Nādirah
+=23/1105	Ash Sha'ir
+=23/1106	As Saddah
+=23/1107	Al Makhādir
+=23/1108	Hubaysh
+=23/1109	Hazm Al Udayn
+=23/1110	Far Al Udayn
+=23/1111	Al ‘Udayn
+=23/1112	Jiblah
+=23/1113	Ba'dan
+=23/1114	As Sabrah
+=23/1115	As Sayyani
+=23/1116	Dhī as Sufāl
+=23/1117	Mudhaykhirah
+=23/1118	Al Mashannah
+=24	Laḩij
+=24/2501	Al Had
+=24/2502	Yafa'a
+=24/2503	Al Maflahy
+=24/2504	Yahr
+=24/2505	Habil Jabr
+=24/2506	Halimayn
+=24/2507	Radfan
+=24/2508	Al Milah
+=24/2509	Al Musaymir
+=24/2510	Al Qabbaytah
+=24/2511	Tur Al Bahah
+=24/2512	Al Maqatirah
+=24/2513	Al Madaribah Wa Al Arah
+=24/2514	Al  Hawtah
+=25	Ta‘izz
+=25/1501	Māwīyah
+=25/1503	Shara'b As Salam
+=25/1504	Shara'b Ar Rawnah
+=25/1505	Maqbanah
+=25/1506	Al Mukhā’
+=25/1507	Dhubab
+=25/1508	Mawza
+=25/1509	Jabal Habashy
+=25/1510	Mashra'a Wa Hadnan
+=25/1511	Sabir Al Mawadim
+=25/1512	Al Misrakh
+=25/1513	Dimnat Khadir
+=25/1514	As Silw
+=25/1515	Ash Shamayatayn
+=25/1516	Al Wazi'iyah
+=25/1517	Hayfan
+=25/1520	Salh
+=25/1521	Al Ma'afer
+=25/1522	Al Mawasit
+=25/1523	Sama
+=26	Amanat Alasimah
+=26/1310	Bani Al Harith
+=27	Raymah
+=27/3101	Bilad At Ta'am
+=27/3102	Al Jabin
+=27/3103	As Salafiyah
+=27/3104	Kusmah
+=27/3105	Al Jafariyah
+=28	Soqatra
+=28/1926	Hidaybu
+=28/1927	Qulensya Wa Abd Al Kuri
+Sanaa	15.35	44.21	26	Sano|San'a|San'ah|San`a'|Sana|Sana'a|Sana'a'|Sanao|San’ah|sa na|sanua
+Aden	12.78	45.04	02/2407	Adan|Adehn|Adem|Aden khot|Aden shaary|Adena|Adenas|Adeni|Adeno|Aidin|Anten|Cadan|`Adan|adana|edana|xeden|ya ding|Ɛaden
+Taiz	13.58	44.02	25/1520	Ta'izz|Ta`izz|Taaciz|Taez|Taizi|Taizz|ta'ija|ta'iza|taizu
+Ibb	13.97	44.18	23/1118	Ibas|Ibbu|ay by|iba|ibba|ibeu|yi bo
+Al Ḩudaydah	14.80	42.95	08/1821	Al Hudaidha|Al Xudayda|Al'-Khudajda|Al'khudajda|Ehl'-Khudajda|El Hudeyda|El-Hodeidah|Elhudayda|Hodaidah|Hodeida|Hudaida|Hudaydah|ala hudayadaha|ala hudeda|alahuda'ida|alhdydh|alhdydt|arufudaida|hdydh
+Mukalla	14.54	49.12	04/1929	Al Mukalla|Al'-Mukalla|Al-Mukalla|El'-Mukalla|Mukala|Mukella|Mukolla|Muqadisho|almkla|mkla|mukarra
+Dhamār	14.54	44.41	11/2008	Damar|Damari|Damor|damaru|dhamara|dhmar
+‘Amrān	15.66	43.94	19/2915	'Amran|Amran|Amrani|Amrao|Amron|Camraan|`Amran|`Umran|amarana|amuran|Əmran
+Sayyān	15.17	44.32	16/2305	Saiyan|Seijan|Sian|Siryan|syan
+Zabīd	14.20	43.32	08/1824	Zebid|zbyd
+Sa'dah	16.94	43.76	15/2215	Caadah|Sa'da|Sa`da|Sa`dah|Saada|Sada|Sadaa|Sadah|Sa’dah|Soda|sadaha
+Bājil	15.06	43.29	08/1810	Badjil|Bagil|bajl
+Ḩajjah	15.69	43.61	22/1728	Hacca|Haccah|Hage|Haggah|Haggiah|Hajja|Hajje|Hojja|Khadzh|Khadzha|Khazhzha|haja
+Dhī as Sufāl	13.83	44.11	23/1116	Dhi Sifal|Dhi Sufal|Dhi es-Sifal|dhy alsfal|dhy sfal
+Al Bayda	13.99	45.57	20/1409	Al Bayda'|Al Baydha|Al Bayḑā’|Al Beidha|Al'-Bajda|Al'bajda|Al-Baida|Al-Baidhah|Beida|Beidha|Ehl'-Bajda|El Bayda
+Ataq	14.54	46.83	05/2113	'Ataq|Aataq|Atak|Ataki|Ataque|Atoq|Attak|Attaq|`Ataq|ataka|ataku|ataqa
+Bayt al Faqīh	14.52	43.32	08/1817	Bait al Faqih|Bayt al Fakih Ibn `Udjayl|Bayt al Fakih al-Saghir|Bayt al-Fakih|Beit Faqih|Beit el-Faqih|Beit-el-Fakih|byt alfqyh
+Yarīm	14.30	44.38	23/1102	Jarim|Yerim|yrym
+Saḩar	15.32	44.31	16/2305	shr
+Laḩij	13.06	44.88	24/2514	Al Hawtah|Lahaaj|Lahaj|Lahej|Lahic|Lahiji|Lahj|Lakhidzh|Lakhydzh|alhwtt|lahija|lhj
+Ghayl Bā Wazīr	14.78	49.37	04/1917	Ghail Ba Wazir|Gheil Ba Wazir|ghyl ba wzyr
+Zinjibār	13.13	45.38	01/1210	Az Zanjabar|Sinjibaar|Zanjibar|Zincibar|Zindzhibar|Zinjebar|Zinjibari|Zinyibar|Zmjibar|jinajibara|jinjibaru|zinijibari
+Al Ḩazm	16.16	44.78	21/1605	Al Hazmi|Al'-Khazm|Al'khazm|Ehl'-Khazm|El Hazm|El-Hazm|Elhazm|Hazm|Hazm al Jawf|ala hajama|ala hazama|alahazama
+Ma'rib	15.46	45.33	14/2612	Maarib|Magreb|Mar`rib|Marib|Maribu|Morib|marb|mariba
+Mocha	13.32	43.25	25/1506	Al Mukha|Makha|Moca|Mocka|Moka|Mokha|Mokka|Moxa|Muha|Mukha|almkha|mkha
+Aḑ Ḑāli‘	13.70	44.73	18/3006	Ad Dali`|Ad Dali|Ad Doli|Ad-Dali|Addali|Addoli|Adh Dhala`|Dali`|Dhala|Dhale|Dhalie|Ed Dali
+Jawf al Maqbābah	13.84	45.83	01/1204	Al Jawf|Al Jouf|Al-Jauf|Jawf|Jawf Umm Maqbabah|Jawf am Maqbabah
+Al Ghayz̧ah	16.21	52.18	03/2804	Al Gaiza|Al Ghaydah|Al Ghayzahi|Al'-Gajza|Al'gajza|Ehl'-Gajza|El Gayza|Elgayza|Ghaidha|al-Ghaida|ala ga'ija|ala gaija
+Al Maḩwīt	15.47	43.54	10/2708	Al Mahwiti|Al Mexvit|Al'-Makhvit|Al'makhvit|Ehl'-Makhvit|El Mahvit|El-Mahwit|Mahwait|Mahweit|Mahwit|ala maha'u'ita|ala mahavita
+Jadder Cemetery	15.47	44.18	26/1310
+Hadibu	12.65	54.02	28/1926	Bilad-as-Sulyan|Hadibo|Hadiboh|Hudaybu|Khadibo|Tamarida|Tamaridah|Tamrida|hdybw
+Shibām	15.93	48.63	04/1908	Schibam|Sibam|shbam
+CPF	15.59	49.14	04/1909
+Al Madakisha	13.24	44.41	24/2510
+Village of ALAMRAH	13.74	43.73	25/1505
+Qalansīyah	12.69	53.49	28/1927
+Khimār	14.32	46.74	05/2112
+Kilmia	12.19	52.23	04
+Al Qabyal	13.24	44.41	24/2510
+Al-Medy Village, قرية المدي	14.40	43.79	11/2006	Al-Medy Village, qryt almdy
+Al Madu	13.86	44.82	18/3004
+Ahl Mohammed bin Ahmed	13.28	45.39	01/1211
+At Taḩāluf	15.94	48.79	04/1910
+Al Ḩamdī	15.95	48.78	04/1910
+AL-khashā upper	14.34	46.71	05/2112
+Najd Al Tha'ub	13.22	44.41	24/2510
+Salābah	14.32	46.72	05/2112
+Al ‘Ummāl	15.95	48.80	04/1910	Al 'Ummal
+AL-khashā Lower	14.35	46.73	05/2112
+Qaryat Al kudshi al Ra'inah	13.69	43.87	25/1504
+Suḩayl Shibām	15.91	48.64	04/1908
+Ath Thawrah	15.95	48.79	04/1910
+Bāḩashawān	15.94	48.79	04/1910
+Al-Shabatayn	13.74	44.64	18/3007
+Al ‘Inān	16.72	44.31	21/1610	Al `Inan
+Banī al ‘Awwām	15.58	43.59	22/1727	Bani al `Awwam
+Sāqayn	16.88	43.52	15/2209
+Ash Shawātī	16.78	43.81	15/2212
+Al Musaymīr	13.44	44.62	24/2509
+Al Khāniq	15.50	44.18	16/2301
+Abs	16.00	43.20	22/1704
+Ad Dann	14.35	43.85	11/2006
+Ad Dimnah	13.45	44.18	25/1513
+Ad Durayhimī	14.64	43.06	08/1814
+Ad Dīs ash Sharqīyah	14.91	49.95	04/1914
+Al Aqţa‘	14.66	45.35	14/2611	Al Aqta'
+Al Aḩad	14.26	43.64	11/2007
+Al Bilād	16.14	49.29	04/1912
+Al Burayqah	12.74	44.88	02/2404
+Al Bāţinah	15.48	48.43	04/1919
+Al Ghayl	16.11	44.68	21/1608
+Al Ghaylah	14.60	45.58	20/1402
+Al Hijrah	17.30	43.39	15/2202
+Al Jabīn	14.70	43.60	27/3102
+Al Jamīmah	16.02	43.60	22/1708
+Al Jarrāḩī	14.13	43.39	08/1825
+Al Jawl	14.46	48.28	04/1924
+Al Jum‘ah	14.74	43.96	11/2003	Al Jum`ah
+Al Jurbah	13.79	45.16	24/2503
+Al Khamīs	15.19	43.51	10/2707
+Al Kharāb	16.99	43.34	15/2204
+Al Khawkhah	13.81	43.25	08/1820
+Al Khirāb	16.55	44.29	21/1612
+Al Luḩayyah	15.70	42.69	08/1802
+Al Madān	16.22	43.64	19/2906
+Al Madīd	15.64	44.47	16/2303
+Al Maghrabah	15.88	43.67	22/1717
+Al Makhādir	14.12	44.20	23/1107
+Al Malāḩīţ	16.77	43.28	15/2207
+Al Manşūrah	12.86	44.98	02/2403
+Al Manşūrīyah	14.69	43.30	08/1816
+Al Marāwi‘ah	14.83	43.15	08/1813	Al Marawi`ah
+Al Mashāf	16.86	43.20	15/2206
+Al Masālīyah	13.53	44.00	25/1510
+Al Matūn	16.23	44.58	21/1606
+Al Mayfa’ah	14.46	44.55	11/2009	Al Mayfa'ah
+Al Maşlūb	16.18	44.63	21/1607
+Al Maḩfid	14.06	46.91	01/1201
+Al Maḩjal	16.71	44.85	21/1601
+Al Maḩābishah	15.95	43.44	22/1715
+Al Ma‘allā’	12.79	45.00	02/2406	Al Ma`alla'
+Al Miftāḩ	15.97	43.46	22/1716
+Al Mighlāf	15.29	43.19	08/1808
+Al Milāḩ	13.43	44.83	24/2508
+Al Mirwāḩ	15.47	43.43	10/2704
+Al Misrākh	13.46	44.02	25/1512
+Al Munīrah	15.32	42.93	08/1805
+Al Māfūd	15.34	47.25	05/2104
+Al Nashmah	13.39	43.97	25/1521
+Al Qaflah	16.32	43.77	19/2904
+Al Qanāwiş	15.49	43.13	08/1806
+Al Qaţan	15.84	48.46	04/1907
+Al Qurayshīyah	14.51	44.85	20/1414
+Al Qurḩ	16.73	51.48	03/2805
+Al Shirūj	14.69	47.77	04/1923
+Al Wuday‘	13.77	46.02	01/1208	Al Wuday`
+Al Ḩabīlayn	13.52	44.85	24/2507
+Al Ḩadīyah	14.53	43.57	27/3105
+Al Ḩajab	14.85	45.53	05/2106
+Al Ḩarf	16.36	44.09	19/2901
+Al Ḩarjah	15.49	44.67	14/2604
+Al Ḩashwah	16.91	44.28	15/2213
+Al Ḩayfah	15.73	44.24	16/2302
+Al Ḩazm	14.69	45.61	20/1401
+Al Ḩumaydāt	16.48	44.43	21/1602
+Al Ḩusayn	13.79	44.77	18/3005
+Al Ḩuşūn	15.47	45.37	14/2613
+Al ‘Abr	16.14	47.24	04/1906	Al `Abr
+Al ‘Amūd	14.72	45.21	14/2610	Al `Amud
+Al ‘Aqabah	14.27	44.79	20/1418	Al `Aqabah
+Al ‘Ashshah	16.26	43.85	19/2903	Al `Ashshah
+Al ‘Awābil	13.84	44.86	18/3004	Al `Awabil
+Al ‘Ayn	13.33	44.09	25/1522	Al `Ayn
+Al ‘Udayn	13.97	44.00	23/1111	Al `Udayn
+Al ‘Ulayb	15.15	49.07	04/1916	Al 'Ulayb
+Al ‘Urrah	15.25	43.89	16/2308	Al `Urrah
+Al ‘Āqir	14.57	45.91	05/2108	Al `Aqir
+An Najd	14.42	45.30	20/1412
+An Naz̧īr	16.91	43.26	15/2205
+An Nādirah	14.10	44.48	23/1104
+An Nāşirah	15.77	43.81	19/2914
+Ar Ramādī	13.96	43.78	23/1110
+Ar Rawnah	13.76	43.80	25/1504
+Ar Rawḑ	16.06	44.81	21/1609
+Ar Rawḑah	14.47	47.28	05/2115
+Ar Rawḑah	15.43	44.22	26/1310
+Ar Raydah	15.04	50.48	04/1913
+Ar Raḑmah	14.22	44.59	23/1103
+Ar Riḑā’ī	14.02	44.39	23/1105	Ar Rida'i
+Ar Rubū‘	13.78	43.87	25/1503	Ar Rubu`
+Ar Rujum	15.46	43.63	10/2703
+As Saddah	14.12	44.42	23/1106
+As Salāsil	16.48	48.83	04/1903
+As Sawādīyah	14.30	45.22	20/1411
+As Sayyānī	13.84	44.17	23/1115
+As Sukhnah	14.79	43.44	08/1815
+As Suwaydā	13.79	45.23	24/2504
+As Sūdah	15.96	43.78	19/2913
+As Sūq al Jadīd	15.82	44.06	19/2910
+Asdās	15.77	45.08	14/2602
+Ash Shaghādirah	15.62	43.52	22/1725
+Ash Sharyah	14.36	45.02	20/1419
+Ash Shaykh ‘Uthmān	12.88	44.99	02/2402	Ash Shaykh `Uthman
+Ash Shaţţ	12.89	44.04	24/2513
+Ash Shiḩr	14.76	49.61	04/1915
+Ash Shuqayrah	13.13	43.79	25/1516
+Ash Shāhil	15.87	43.40	22/1721
+Aslam	16.06	43.33	22/1712
+At Tawāhī	12.78	44.98	02/2405
+At Turbah	13.21	44.12	25/1515
+At Tuḩaytā’	14.18	43.23	08/1826	At Tuhayta'
+Az Zaydīyah	15.33	43.01	08/1807
+Az Zuhrah	15.72	43.00	08/1801
+Az Zāhir	13.97	45.48	20/1405
+Az Zāhir	16.32	44.50	21/1604
+Az̧ Z̧alī‘ah	15.02	48.02	04/1922	Az Zali`ah
+Aş Şafaqayn	15.38	43.42	10/2706
+Aş Şalw	13.33	44.22	25/1514
+Aş Şalīf	15.31	42.67	08/1804
+Aş Şarārah	15.79	43.87	19/2912
+Aş Şawma‘ah	14.09	45.80	20/1404	As Sawma`ah
+Aş Şa‘īd	14.33	46.87	05/2112	As Sa`id
+Aţ Ţalḩ	15.16	47.40	05/2102
+Aţ Ţawīlah	15.49	43.75	10/2702
+Aḑ Ḑaḩī	15.22	43.07	08/1809
+Aḑ Ḑil‘	14.67	43.82	27/3103	Ad Dil`
+Aḩwar	13.52	46.71	01/1209
+Banī Bakr	13.93	45.27	24/2501
+Banī an Nahārī	15.64	43.56	22/1726
+Banī Ḩujjāj	15.42	43.32	10/2705
+Bayt Marrān	15.69	44.21	16/2302
+Bayt ‘Adhāqah	15.62	43.70	19/2916	Bayt `Adhaqah
+Bayḩān	14.80	45.72	05/2107
+Bidbadah	15.43	44.70	14/2605
+Bi’r Ḩāt	17.32	52.10	03/2802	Bi'r Hat
+Burūm	14.36	48.98	04/1925
+Bāqim as Sūq	17.40	43.48	15/2201
+Crater	12.78	45.04	02/2407
+Daḩasuways	15.72	50.73	03/2806
+Dhaybīn	15.98	44.13	19/2909
+Dhubāb	12.94	43.41	25/1507
+Dhī Jalāl	13.62	44.71	18/3008
+Dhī Nā‘im	14.11	45.45	20/1406	Dhi Na`im
+Dār an Nāşir	13.56	44.02	25/1511
+Jawl al Majma‘	14.93	47.03	05/2103	Jawl al Majma'
+Jayshān	14.25	46.18	01/1203
+Ja‘ār	13.22	45.31	01/1211	Ja`ar
+Jiblah	13.92	44.15	23/1112
+Jiḩānah	15.23	44.48	16/2316
+Juban	14.01	44.87	18/3001
+Judaydah	15.08	45.30	14/2607
+Khamir	15.99	43.95	19/2919
+Khawr Maksar	12.81	45.03	02/2408
+Khawrah	14.43	46.15	05/2109
+Khayrān	16.02	43.38	22/1711
+Kirsh	13.36	44.49	24/2510
+Kitāf	17.03	44.11	15/2214
+Kushar	16.16	43.42	22/1707
+Kusmah	14.58	43.64	27/3104
+Kuḩlān ‘Affār	15.73	43.72	22/1718	Kuhlan `Affar
+Ku‘aydinah	15.82	43.34	22/1722	Ku`aydinah
+Lawdar	13.88	45.87	01/1204
+Mabyan	15.74	43.56	22/1720
+Madghil	15.60	45.04	14/2603
+Madīnat Lab‘ūs	13.87	45.25	24/2502	Madinat Lab`us
+Mafḩaq	15.10	43.90	16/2309
+Majz	17.07	43.58	15/2210
+Majzar	15.85	44.77	14/2601
+Manākhah	15.07	43.74	16/2310
+Maqbanah	13.66	43.69	25/1505
+Marbāţ	14.21	46.39	05/2111
+Markaz Bilād aţ Ţa‘ām	14.83	43.54	27/3101	Markaz Bilad at Ta`am
+Markaz Mudhaykirah	13.89	43.97	23/1117
+Markaz al Marīr	13.98	43.60	08/1818
+Maswarah	14.34	45.73	20/1403
+Matnah	15.25	44.02	16/2307
+Matwaḩ	15.07	43.64	16/2311
+Mawza‘	13.27	43.51	25/1508	Mawza`
+Mayfa‘ah	14.28	47.58	05/2116	Mayfa`ah
+Maţarah	15.53	47.63	05/2101
+Ma‘bar	14.79	44.29	11/2002	Ma`bar
+Milāḩ	14.42	44.79	20/1416
+Minwakh	16.80	48.11	04/1904
+Mukayrās	13.94	45.67	20/1408
+Mustabā’	16.23	43.25	22/1706	Mustaba'
+Māwiyah	13.58	44.35	25/1501
+Mīdī	16.32	42.81	22/1703
+Mūdīyah	13.93	46.08	01/1202
+Najd al Jamā‘ī	13.92	44.32	23/1114	Najd al Jama`i
+Nişāb	14.51	46.49	05/2110
+Qaryat ad Da‘īs	13.99	44.27	23/1113	Qaryat ad Da`is
+Qaryat al Qābil	15.45	44.13	26/1310
+Qa‘ţabah	13.85	44.71	18/3003	Qa`tabah
+Qishn	15.42	51.68	03/2808
+Radā‘	14.42	44.84	20/1413	Rada`
+Rajūzah	16.70	44.41	21/1611
+Raydah	15.81	44.04	19/2911
+Raşad	13.71	45.30	01/1206
+Raḩabah	14.90	44.99	14/2608
+Riqāb	14.89	43.46	08/1812
+Riḩāb	14.23	44.19	23/1101
+Rumāh	17.46	50.58	04/1901
+Ruḑūm	14.09	47.74	05/2117
+Sayḩūt	15.21	51.25	03/2807
+Saḩḩab	15.60	44.02	19/2918
+Shahārat al Ghīs	16.18	43.70	19/2905
+Sharas	15.71	43.65	22/1719
+Shibām	15.51	43.90	10/2701
+Shiḩan as Suflá	17.77	52.49	03/2801
+Sirār	13.64	45.31	01/1207
+Sāh	15.58	48.85	04/1909
+Sūq Shamar	15.88	43.37	22/1713
+Sūq Sibāḩ	13.81	45.39	01/1205
+Sūq al Khamīs	17.18	43.29	15/2203
+Sūq ar Rubū‘	14.51	44.02	11/2005	Suq ar Rubu`
+Sūq Şirwāḩ	15.45	45.02	14/2606
+Tarim	16.06	49.00	04/1911
+Thamūd	17.29	49.92	04/1902
+Washḩah	16.31	43.41	22/1730
+Waḑarah	15.71	43.48	22/1723
+Wa‘lān	15.07	44.28	16/2306	Wa`lan
+Yufrus	13.46	43.95	25/1509
+Zakhim	14.29	44.69	20/1417
+Zarājah	14.87	44.38	11/2001
+Z̧abah	14.49	44.13	11/2004
+Z̧almah al ‘Ulyā	14.10	44.09	23/1108	Zalmah al `Ulya
+Āl Ma‘ūdah	14.21	45.39	20/1407	Al Ma`udah
+Şanā’	15.40	47.77	04/1920	Sana'
+Şuwayr	16.18	43.61	19/2907
+Şīf	15.31	48.33	04/1918
+Ţawr al Bāḩah	13.18	44.30	24/2511
+Ḑawrān	13.77	44.44	18/3009
+Ḑawrān ad Daydah	14.74	44.21	11/2011
+Ḩabbān	14.35	47.08	05/2114
+Ḩabābah	15.54	43.88	19/2917
+Ḩabīl al Jabr	13.60	44.99	24/2505
+Ḩabīl ar Raydah	13.64	44.85	24/2506
+Ḩabūr	16.05	43.71	19/2908
+Ḩadādah	13.18	44.27	24/2512
+Ḩajar al Mashā’ikh	16.14	47.83	04/1905	Hajar al Masha'ikh
+Ḩammām Damt	14.09	44.67	18/3002
+Ḩammām ‘Alī	14.66	44.15	11/2012	Hammam `Ali
+Ḩaraḑ	16.41	43.06	22/1702
+Ḩarīb	14.93	45.50	14/2609
+Ḩawf	16.63	53.03	03
+Ḩawrah	13.36	44.15	25/1523
+Ḩaydān	16.78	43.43	15/2208
+Ḩayfān	13.32	44.28	25/1517
+Ḩays	13.93	43.48	08/1819
+Ḩazm al ‘Udayn	14.03	44.01	23/1109	Hazm al `Udayn
+Ḩaşwayn	15.59	52.10	03/2809
+Ḩişn Banī Sa‘d	16.27	44.48	21/1603	Hisn Bani Sa`d
+Ḩurayḑah	15.60	48.18	04/1928
+Ḩūth	16.23	43.97	19/2902
+‘Amd	15.30	47.98	04/1921	`Amd
+‘Ubāl	14.99	43.54	08/1811	`Ubal
+‘Usaylān	15.03	45.83	05/2105	`Usaylan

@@ -1,0 +1,383 @@
+=05	Nairobi County
+=10	Baringo
+=11	Bomet County
+=12	Bungoma County
+=13	Busia County
+=14	Elegeyo-Marakwet
+=15	Embu County
+=16	Garissa County
+=17	Homa Bay County
+=18	Isiolo County
+=19	Kajiado County
+=20	Kakamega County
+=21	Kericho County
+=22	Kiambu County
+=23	Kilifi County
+=24	Kirinyaga County
+=25	Kisii County
+=26	Kisumu County
+=27	Kitui County
+=28	Kwale County
+=29	Laikipia
+=30	Lamu
+=31	Machakos County
+=32	Makueni County
+=33	Mandera County
+=34	Marsabit County
+=35	Meru County
+=36	Migori County
+=37	Mombasa County
+=38	Murang'A
+=39	Nakuru County
+=40	Nandi
+=41	Narok County
+=42	Nyamira county
+=43	Nyandarua County
+=44	Nyeri County
+=45	Samburu County
+=46	Siaya County
+=47	Taita Taveta
+=48	Tana River County
+=49	Tharaka - Nithi
+=50	Trans Nzoia
+=51	Turkana County
+=52	Uasin Gishu County
+=53	Vihiga County
+=54	Wajir County
+=55	West Pokot County
+Nairobi	-1.28	36.82	05	Nai-lok-pi|Nairoba|Nairobia|Nairobis|Nairoby|Nairompi|Nairovi|Najrobi|Najrobi osh|Najrobio|Najrobo|Nayiiroobii|Nayrobi|Nayroobi|Nayropi|Nayrubi|lai luo bi|na'irobi|nai luo bi|nailobi|nairopi|nayreabi|nayrwby|nei luo bi|nirobi|nyrwby|nyyrwby
+Kakamega	0.28	34.75	20	Kakamege|ka ka mei jia|kakamga  knya
+Mombasa	-4.05	39.66	37	Mambasa|Mombaaso|Mombaca|Mombaso|Mombassa|Mompasa|Mvita|meng ba sa|mmbasa|momabaka|monbasa|mwmbasa|mwmbsh
+Nakuru	-0.31	36.07	39	na ku lu|nakulu|nakwrw|nakwrw  knya
+Ruiru	-1.15	36.96	22	lu yi lu|rwyrw|rwyrw  knya
+Eldoret	0.52	35.27	52	Ehldoret|Eldoretas|Olderet|Olteret|ai er duo lei te|aldwrt|aldwrt  knya|eldoleteu|erudoretto|xel do ret
+Kisumu	-0.10	34.76	26	Kisumo|Lady Whitehouse|Port Florence|Winam|ji su mu|kyswmw  knya|kyzymw
+Kikuyu	-1.25	36.66	22	Gikuyu|Kikuju|kykwyw  kynya
+Thika	-1.03	37.07	05	Dhika|Tik
+Naivasha	-0.71	36.43	39	Naivasa|Najvasha|Najvaso|nai wa sha|naibasha|nayfasha|naywasha|naywasha  knya
+Karuri	-0.70	37.18	38
+Karuri	-1.18	36.76	22
+Matuga	-4.17	39.57	28
+Mwala	-1.35	37.45	31	Muala
+Lang'ata	-1.37	36.73	05	Langata
+Ongata Rongai	-1.40	36.76	19	Langata Rongai
+Jomvu	-3.99	39.61	37	Dzhomvu|Jumvu
+Garissa	-0.45	39.65	16	Gaarisa|Garisa|galisa|garysa|garysa  knya|gharysa|jia li sa
+Kitale	1.02	35.01	50	ji ta lai|kitare|kytalh  knya
+Limuru	-1.11	36.64	22	li mu lu|lymwrw|rimuru
+Juja	-1.10	37.01	22	Dzhuja
+Kitengela	-1.48	36.96	19
+Kiambu	-1.17	36.84	22	Kiambuu
+Mlolongo	-1.40	36.94	31
+Malindi	-3.22	40.12	23	Malindis|Malinti|Melinde|ma lin di|malinadi|mallindi|malyndy|malyndy  knya|marindi|milindi
+Mandera	3.94	41.86	33	Madera|Mandere
+Khwisero	0.17	34.59	20	Khuisero
+Kisii	-0.68	34.77	25	Kisii town|ji xi|kysy  knya|kysyy  kynya
+Ngong	-1.35	36.67	19
+Mtwapa	-3.94	39.75	23
+Wajir	1.75	40.06	54	El Sadi|Uadzhir|Vadzhir|Vadziras|Wajeer|vajiri|wa ji er|wajiru|wajyr|wajyr  knya
+Lodwar	3.12	35.60	51	Lodvar|Lodvaras|lodvari|luo de wa er|lwdwar
+Athi River	-1.46	36.98	31
+Meru	0.05	37.66	35	Mero|Mery
+Nyeri	-0.42	36.95	44	N'eri|Njeri|Njeris|Nyiri|ni ye li|nieli|nieri|nyry  knya|nyyry
+Isiolo	0.35	37.58	18
+Ukunda	-4.29	39.56	28	Ukundu
+Kiserian	-1.43	36.69	19	Kiseryan|Kisserian
+Kilifi	-3.63	39.85	23	ji li fei|kylyfy|kylyfy  knya
+Nanyuki	0.01	37.07	29	Nanjuki|na niu ji|nanywky|nanywky  knya
+Busia	0.47	34.11	13
+Migori	-1.06	34.47	36
+Bungoma	0.56	34.56	12	bugoma
+Narok	-1.08	35.87	41
+Embu	-0.54	37.46	15	Ehmba|Ehmbu|Kirimari|ambw  knya|en bu
+Machakos	-1.52	37.27	31	Machakosskij|Makhakos|Masaku|ma cha ke si|machakoseu|machakosu|machakws|machakws  knya
+Githunguri	-1.06	36.78	22
+Githunguri	-1.30	36.99	31
+El Wak	2.81	40.93	33	Eil Wak
+Gilgil	-0.50	36.32	39
+Upper Gilgil	-0.21	36.27	43	Gilgil|Khirgil
+Mbale	0.08	34.72	53
+Kimilili	0.79	34.72	12	kimiriri|kymylyly
+Kapenguria	1.24	35.11	55	Kap-Nguria
+Kericho	-0.37	35.28	21
+Voi	-3.40	38.56	47	boi|wwy
+Imara Daima Estate	-1.32	36.88	05	Imara Daima|ImaraDaima|ImaraDaimaEstate
+Wanguru	-0.68	37.36	24	Wang'uru|Wang’uru
+Habaswein	1.02	39.49	54	habasuuein|hbs wayn
+Molo	-0.25	35.73	39	moro
+Moyale	3.53	39.06	34	Fort Harrington|MoTown|Port Harrington|mo ya lei|moyalle|moyare
+Ol Kalou	-0.27	36.38	43	Ol-Kalou|awl kalw|ola kalau|orukarou
+Mumias	0.33	34.49	20	Mumia's|mu mi ya si|mumiasi|mumiasu|mwmyas|mwmyas  knya
+Homa Bay	-0.53	34.46	17	Homa
+Kenol	-0.94	37.12	38
+Kinoi	-1.66	37.37	31	Kenol
+Masalani	-1.69	40.17	48	Massalani|masarani
+Murang’a	-0.72	37.15	38	Murang'a|Fort Hall
+Webuye	0.60	34.77	12	Broderick Falls
+Njoro	-0.33	35.94	39	Enchorro|Enjoro
+Iten	0.67	35.51	14
+Kapsabet	0.20	35.10	40	Nandi
+Lugulu	0.39	34.30	13	Busia
+Tetu	-0.43	36.92	44	Teto
+Nyahururu	0.04	36.36	29	Nyahururu Falls|Thompsons Falls|Thomson's Falls|Thomson’s Falls|Thorason's Falls|Thorason’s Falls|ni ya hu lu lu|niahururu|nyafururu|nyahwrwrw|nyahwrwrw  knya|nyhwrwrw
+Marsabit	2.33	37.99	34
+Ramu	3.93	41.22	33
+Siaya	0.06	34.29	46	Siaja|shiaya|si'aya|siyaya|syaya
+Mariakani	-3.86	39.47	23	ma li ya ka ni
+Maralal	1.10	36.70	45
+Mairo Inya	0.03	36.41	43
+Rongai	-0.17	35.86	39
+Kerugoya	-0.50	37.28	24	Keruguya
+Pumwani	-1.28	36.85	05	Pumuani
+Kitui	-1.37	38.01	27
+Makutano	1.26	35.10	55
+Elburgon	-0.30	35.81	39	eruburugon
+Watamu	-3.35	40.02	23	wa ta mu
+Lamu	-2.27	40.90	30	Amu|Antiga Cidade de Lamu|Lama|la mu|lamw|ramu
+Kajiado	-1.85	36.78	19	Ol Kejuado
+Kabarnet	0.49	35.74	10
+Nyamira	-0.56	34.94	42
+Isebania	-1.23	34.46	36
+Karatina	-0.48	37.13	44	Caratina|ka la di na
+Kakuma	3.71	34.86	51
+Lafey	3.15	41.19	33
+Bondo	-0.10	34.27	46
+Chuka	-0.33	37.65	49
+Kihancha	-1.19	34.62	36	Kehancha|Kinancha
+Maua	0.23	37.94	35
+Taveta	-3.40	37.68	47
+Takaba	3.36	40.22	33
+Eldama Ravine	0.05	35.73	10	Eldama|Shimoni|aldama rafyn|erudama xia gu
+Hola	-1.48	40.03	48	Galole
+Maai Mahiu	-0.99	36.59	39
+Mai	-0.98	36.59	39
+Rongo	-0.76	34.60	36
+Makueni Boma	-1.80	37.62	32	Makueni
+Ogembo	-0.80	34.73	25
+Oyugis	-0.51	34.73	17
+Wote	-1.78	37.63	32
+Emali	-2.08	37.47	32	ai ma li
+Garba Tula	0.53	38.52	18
+Mwingi	-0.94	38.06	27
+Awendo	-0.50	34.40	17
+Awendo	-0.91	34.53	36
+Kiminini	0.89	34.92	50
+Moi‘s Bridge	0.87	35.12	52	Moi's Bridge|Hoeys Bridge|Moi`s Bridge|Moi’s Bridge
+Mazeras	-3.96	39.55	28
+Malaba	0.64	34.28	13	Singapur
+Muhoroni	-0.16	35.20	26
+Makindu	-2.28	37.82	32	Makendo|Makintou|ma jin du|makindou|makintu|makyndw
+Banissa	3.94	40.34	33
+Msambweni	-4.46	39.48	28
+Mbita	-0.42	34.21	17
+Magadi	-1.90	36.29	19
+Isinya	-1.68	36.85	19	Senya|Sinya
+Bute	3.36	39.42	54
+Kawaida	-1.15	36.76	22
+Kagio	-0.62	37.26	24	Cagio
+Bura Tana	-1.19	39.84	48
+Nyambunwa	-0.68	34.71	25	Suneka
+Litein	-0.58	35.19	21
+Mogotio	-0.02	35.96	10
+Luanda	0.02	34.59	53	Lwanda
+Ol Kalau South Settlement	-0.27	36.34	43
+Rumuruti	0.27	36.54	29
+Sagana	-0.67	37.21	24
+Sawa Sawa	-4.47	39.48	28	Sawasawa
+Lokichar	2.38	35.65	51	lwkychar
+Chavakali	0.12	34.73	53	Chavakale|Kyavakali
+Wundanyi	-3.40	38.36	47
+Makutano	-1.41	37.47	31
+Eldas	2.49	39.57	54
+Port Victoria	0.10	33.97	13	Bunyala|Port Bunyala
+Vipingo	-3.81	39.81	23	Vipingoni
+Matuu	-1.15	37.55	31
+Majengo	0.05	34.72	53
+Mado Gashi	0.73	39.17	16	Muddo Gashi
+Mau Narok	-0.61	36.01	39
+Ahero	-0.17	34.92	26
+Ijara	-1.60	40.51	16
+Bomet	-0.78	35.34	11	Sotik|Sotik Post|bometa|bometi|bometto|bwmt
+Lokichokio	4.21	34.35	51	Loki|Lokichiogio|Lokichoggio|Lokichogio|Lokiehoggio|Lokkichoggio
+Dadaab	0.05	40.31	16	dadab|ddab
+Tala	-1.27	37.32	31
+Butere	0.21	34.49	20
+Kinna	0.32	38.20	18
+Gongoni	-3.04	40.14	23
+Merti	1.07	38.67	18
+Keroka	-0.78	34.95	42
+Kilgoris	-1.01	34.88	41	Kilkoris
+Matunda	0.84	35.14	52
+Takaungu	-3.68	39.86	23	ta ka wen gu
+Timau	0.08	37.24	35
+Oloitokitok	-2.93	37.51	19	Laitokitok
+Kainuk	1.77	35.51	51	Kainok|Nakululumaet
+Subukia	-0.02	36.21	39
+Sindo	-0.54	34.17	17
+Kangundo	-1.30	37.35	31	Kangundu
+Kimana	-2.80	37.54	19
+Kwale	-4.17	39.45	28	kua lei
+Luanda	0.31	34.07	13	Lwanda
+Chwele	0.76	34.55	12
+Mwatate	-3.50	38.38	47
+Marigat	0.47	35.99	10	marigatto
+Kapsowar	0.98	35.56	14	Marakwet
+Kutus	-0.58	37.33	24	Gutu|Kutu|Mucakuthi
+Naro Moru	-0.16	37.02	44	na luo mo lu|naro-moru
+Sultan Hamud	-2.02	37.37	32	su dan ha mao de
+Bondo	0.24	34.28	46
+Maragua	-0.80	37.13	38	Maragua Station|Maragwa
+Kibwezi	-2.41	37.97	32	Libwezi
+Rodi	-0.62	34.50	17
+Kinango	-4.14	39.32	28
+Nandi Hills	0.10	35.18	40
+Usenge	-0.07	34.06	46	Usengi
+Gatundu	-1.05	36.90	22
+Giriftu	2.00	39.75	54
+Brooke	-0.33	35.33	21
+Il	-2.10	36.79	19
+Sololo	3.56	38.64	03
+Nkubu	-0.07	37.67	35	Mkubu|Nhubu Mission
+Baringo	0.47	35.97	10
+Chogoria	-0.23	37.63	49
+Shianda	0.32	34.57	20
+Garsen	-2.27	40.11	48	garusen
+Marereni	-2.86	40.15	23
+Kapsokwony	0.85	34.70	12
+Ogunja	0.19	34.30	46	Ugunja
+Sori	-0.84	34.16	36
+Kaloleni	-3.81	39.63	23
+Sondu	-0.39	35.01	21
+Kimbimbi	-0.62	37.36	24
+Maseno	-0.01	34.60	26	ma xi nuo|masynw
+Othaya	-0.55	36.93	44
+Mukurwe-ini	-0.56	37.05	44	Mucurueini
+Bura	-1.09	39.94	16
+Kangema	-0.69	36.96	38	Cangema
+Kendu Bay	-0.36	34.65	17	Kendu|Kendu-Bej|Kindu|khlyj kndw
+Tinganga	-1.13	36.81	22
+Lolgorien	-1.23	34.81	41
+Nyansiongo	-0.76	35.01	42
+Chaka	-0.36	37.00	44
+Mpeketoni	-2.39	40.70	30
+Mtito Andei	-2.69	38.17	32	Mutitu Andei|mtytw andyy|mu di tuo an dai
+Olulung’a	-1.00	35.66	41	Olulung'a|Ol Lalunga|Ol Latunga|Ol Olong'a|Ol Olong’a|Olololong'a|Olololong’a
+Githiga A	-1.09	36.73	22
+Rironi	-1.15	36.64	22
+Dundori	-0.25	36.24	39	Dondori
+Witu	-2.39	40.44	30
+Jebilat	-0.69	35.07	42
+Lare	0.34	37.94	35
+Engineer	-0.61	36.58	43
+Gazi	-4.42	39.51	28	Gasi|Gaze
+Loiyangalani	2.74	36.71	34
+North Horr	3.32	37.07	34	Horr Kaskazini|North Horr Constituency
+Maji Mazuri	-0.02	35.69	10
+Malava	0.45	34.85	20
+Katito	-0.27	34.97	26
+Awasi	-0.17	35.08	26
+Laisamis	1.59	37.81	34
+Nairagi Enkare	-1.04	36.16	41
+Runyenjes	-0.42	37.57	15
+Muhuru	-1.00	34.10	36
+Mosoriot	0.32	35.18	40
+Kiambur	0.41	36.30	29
+Keringet	-0.47	35.68	39
+Ndhiwa	-0.73	34.37	17
+Londiani	-0.17	35.59	21
+Timboroa	0.09	35.53	08
+Burnt Forest	0.22	35.43	52
+Maungu	-3.56	38.75	47
+Kebirigo	-0.60	34.96	42
+Kijabe	-0.95	36.60	39
+Illasit	-2.96	37.57	19
+Archers Post	0.64	37.67	45
+Wamba	0.98	37.32	45
+Samburu	-3.79	39.26	28
+Isineti	-2.74	37.51	19
+Cheptai	0.80	34.48	12
+Kimende	-0.98	36.63	22
+Ndunyu Njeru	-0.55	36.56	43
+Malikisi	0.68	34.42	12
+Siakago	-0.58	37.64	15
+Kithii	-1.40	37.31	31
+Baragoi	1.78	36.79	45
+Mokowe	-2.24	40.85	30
+Sotik	-0.69	35.11	11
+Amagoru	0.63	34.33	13
+Sega	0.25	34.23	46
+Kipini	-2.53	40.53	48
+Kangare	-0.80	36.88	38
+Nyandiwa	-0.72	34.06	17
+Kiganjo	-0.40	37.00	44
+Nambare	0.46	34.25	13
+Serem	0.08	34.85	53
+South Kinangop	-0.73	36.65	43
+Mackinnon Road	-3.72	39.03	28
+Khayega	0.21	34.77	20
+Rombo	-3.05	37.70	19
+Mosocho	-0.59	34.73	25
+Kiriaini	-0.88	36.89	38
+Ndori	-0.08	34.36	46
+Kagumo	-0.47	37.24	24
+Masii	-1.46	37.44	31
+Funyula	0.28	34.12	13
+Mogonga	-0.86	34.76	25
+Mweiga	-0.32	36.90	44
+Nyangusu	-0.93	34.84	25
+Kapsoit	-0.32	35.22	21
+Magena Marabu	-0.91	34.80	25
+Ntulelei	-1.10	36.09	41
+Ortum	1.44	35.36	55
+Ol Donyo	-1.08	37.25	31
+Mitunguu	-0.11	37.78	35
+Kikima	-1.66	37.45	32
+Kapcherop	1.04	35.32	50
+Yala	0.09	34.54	46
+Bahati	-0.15	36.15	39
+Mulot	-0.94	35.42	11
+Tarbaj	2.21	40.12	54
+Kianyaga	-0.50	37.35	24
+Kipkelion	-0.20	35.47	21
+Rabuor	-0.15	34.83	26
+Kithimani	-1.18	37.45	31
+Tabaka	-0.75	34.67	25
+Faza	-2.06	41.11	30
+Olenguruone	-0.59	35.69	39
+Kampi Ya Moto	-0.12	35.94	39
+Marimanti	-0.15	37.98	49
+Endarasha	-0.31	36.80	44
+Kiboko	-2.21	37.72	32
+Kenyenya	-0.89	34.73	25
+Kinungi	-0.80	36.53	39
+Turbo	0.63	35.05	52
+Lunga-Lunga	-4.55	39.12	28
+Ikinu	-1.11	36.79	22
+Simba	-2.16	37.59	19
+Kapkatet	-0.63	35.19	21
+Ngewa	-1.09	36.87	22
+Wiyumiririe	-0.08	36.58	29
+Saba Saba	-0.88	37.14	38
+Kavati	-1.23	37.92	27
+Shimoni	-4.65	39.38	28
+Suguta	0.82	36.69	45
+Karuga	0.04	36.29	29
+Kesses	0.30	35.31	52
+Nunguni	-1.79	37.36	32
+Kasuku	-0.13	36.38	43
+Wamunyu	-1.41	37.56	31
+Muchorwi	-0.33	35.69	39
+Kiirua	0.12	37.56	35
+Ewuaso	-1.15	36.50	19
+Ol Joro Orok	-0.07	36.36	43
+Sirisia	0.75	34.50	12
+Baraton	0.26	35.08	40
+Bamba	-3.54	39.52	23
+Konza	-1.74	37.13	31
+Chepareria	1.31	35.20	55
+Funzi	-4.58	39.44	28
+Sirisia	0.12	34.00	13
+Kandara	-0.90	37.00	38
+Bungoma	0.58	34.58	12
+Kathwana	-0.33	37.87	49
+Thomas Magena home	-0.77	34.75	25

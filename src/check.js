@@ -71,7 +71,11 @@ async function collect(cfg, sources, listings, state, all, save, outdated) {
     const store = async (items, reading) => {
       if (outdated()) throw new Outdated();
       site.reading = { ...reading, delay };
+      // A whole country takes a while the first time: the latest first.
+      if (wide) items = [...items].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+      let n = 0;
       for (const item of items) {
+        if (wide && ++n % 10 === 0) { if (outdated()) throw new Outdated(); save(); }
         if (!wanted(cfg, item) || listings[item.id] || known.has(item.url)) continue;
         known.add(item.url);
         // Lists of a whole country: only what was found around here is kept.
@@ -241,10 +245,11 @@ export async function check({ all = false } = {}) {
   const settings = fallback => { const c = read('config', fallback); return c && { ...c, lang: language() }; };
   let cfg = settings(null);
   if (!cfg?.ready) { log('not configured yet'); return; }
+  if (read('home', null)) return; // the pet is back
   const ran = await withLock(async () => {
     for (let before; searchKey(cfg) !== before; cfg = settings(cfg)) {
       const now = before = searchKey(cfg);
-      await checkOnce(cfg, all, () => searchKey(settings(cfg)) !== now);
+      await checkOnce(cfg, all, () => !!read('home', null) || searchKey(settings(cfg)) !== now);
       all = false;
     }
   });

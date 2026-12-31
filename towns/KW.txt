@@ -1,0 +1,34 @@
+=02	Al Asimah
+=04	Al Aḩmadī
+=05	Al Jahra Governorate
+=07	Al Farwaniyah
+=08	Hawalli
+=09	Mubārak al Kabīr
+Al Aḩmadī	29.08	48.08	04	Ahmad|Ahmadi|Ahmedi|Al Aħmadi|Ehl'-Akhmadi|El Ahmedi|aalaahmadi|ahmdy|ala ahamadi|alahmdy|aruahamadi|Əl-Ahmadi|Əl-Akhmadi
+Ḩawallī	29.33	48.03	08	Havalli|Hawali-nogra|Hawally|Hawaly|Khavalli|ha'oyali|havali|hawali|hawaliy|hawari|hwly
+As Sālimīyah	29.33	48.08	08	Ad Dumna|Ad Dumnah|Al Salmiya|As-Salimiyah|Dimnah|Sal'mija|Salimiyah|Salmiya|Salmiyah|Salmiyyeh|aalsaalimiat|alsalmyt
+Şabāḩ as Sālim	29.26	48.06	09	Sabah Al Salem|Sabah as Salim as Sabbah|Sabakh As Salim|sabah aalsaalim
+Al Farwānīyah	29.28	47.96	07	Al Farvaniya|Al Farwania|Al-Farawaniyah|Al-Farwaniyyah|Ehl'-Farvanija|El Farvaniye|Farwaniah|Farwaniyyeh|aalfarwaniat|ala phara'oyaniyaha|ala pharavani'a|ala pharavaniya
+Al Faḩāḩīl	29.08	48.13	04	Al Fuhaihil|Al Fuhayhil|Al Fuħaiħil|Al Ifhaihil|Al-Fahaheel|Al-Fahahhel|Al-Fahahil|Fahaheel|Fahahil|Fahaihil|Fahayhil|Fuhayhil
+Kuwait City	29.37	47.97	02	Al Kuwait|Al Kuwayt|Al-Kuwait|Ciudad de Kuwait|Ehl'-Kuvejt|Koeweit|Kota Kuwait|Koveyit|Koweit|Kuvaeyt|Kuvajt|Kuvajto
+Ar Rumaythīyah	29.31	48.07	08	Rumaithiya|aalrumaythiat|alrmythyt
+Ar Riqqah	29.15	48.09	04	Al-Riqqah|Reqqa|aalriqat|alrqt
+Salwá	29.30	48.08	08	Sal'va|salway|slwy
+Al Manqaf	29.10	48.13	04	Al Manjaf|Al-Mangaf|Manqaf|aalmanqaf|almnqf
+Ar Rābiyah	29.30	47.93	02	aalraabiat
+Bayān	29.30	48.05	08	Bajan|byan
+Al Jahrā’	29.34	47.66	05	Al Jahra'|Al Jahara|Al Jahra|Al Jahrah|Al-Jaharah|Ehl'-Dzhakhra|El Chra|Iahara|Jahra Village|Jahrah|ala jahara|arujafura
+Al Finţās	29.17	48.12	04	Al Fantas|Al Fintass|Fantas|Fantass|Finatus|Fintas|Fintass|Funtas|aalfintas|alfntas
+Janūb as Surrah	29.27	47.98	07	South Surra|janub aalsurat
+Al Mahbūlah	29.14	48.13	04	Al-Mahabulah|Mahboola|aalmahbulat|almhbwlt
+Ad Dasmah	29.36	48.00	02	Ad Dasma'|Ad Dasmā’|Dasma|Dasmah|aaldasmat
+Ash Shāmīyah	29.35	47.96	02	Al Shamiya|Shamiya|Shamiyah|Shamiyeh|Shamiyyeh|aalshaamiat
+Al Wafrah	28.64	47.93	04	aalwafrat
+Mazāri‘ al ‘Abdalī	30.04	47.72	05	Mazari' al 'Abdali|Abdali|Al `Abdali Farms|Mazari` al `Abdali
+Az Zawr	29.44	48.27	02	Az Zaur|Az Zor|Failakka Village|Zor|aalzawr
+Al Murqāb	29.37	47.98	02
+Al-Masayel	29.24	48.09	09
+Al Funayţīs	29.23	48.10	09
+Abu Al Hasaniya	29.19	48.11	09
+Abu Fatira	29.20	48.10	09
+Mubārak al Kabīr	29.19	48.09	09

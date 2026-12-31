@@ -1,0 +1,29 @@
+=01	Hhohho Region
+=02	Lubombo Region
+=03	Manzini Region
+=04	Shiselweni
+Manzini	-26.50	31.38	03	Bremersdorp|Maneini|Manzinis|man qi ni|manajini|manazini|manizini|manjini|manzyny|mnzyny
+Mbabane	-26.32	31.13	01	Embabane|Mabane|Mbaban|Mbabaneh|Mbabano|Mpampane|ababane|ambabane|ambabany|eumbabane|impapan|mbabanh
+Malkerns	-26.53	31.19	03
+Nhlangano	-27.11	31.20	04	Goedgegun|Nkhlangano|nahalangano|nhlanganw|nhlanjanw|nihilanigano|nrangano
+Mhlume	-26.03	31.81	02
+Hluti	-27.22	31.59	04
+Big Bend	-26.79	31.94	02
+Siteki	-26.45	31.95	02	Stegi|shiteki|sytky|sytyky
+Piggs Peak	-25.96	31.25	01	Piggs-Pik|byjz byk|pgs pyk|pigasa pika|piggusupiku|pigsa pika|pygs pyk|pygz pyk
+Lobamba	-26.47	31.20	01
+Vuvulane	-26.07	31.88	02
+Kwaluseni	-26.48	31.33	03
+Bhunya	-26.54	31.01	03
+Mhlambanyatsi	-26.45	31.05	03
+Hlathikhulu	-26.98	31.33	04
+Ezulwini	-26.40	31.17	02
+Bulembu	-25.95	31.13	01
+Kubuta	-26.88	31.48	04
+Lavumisa	-27.31	31.89	04
+Thunzini	-25.96	31.73	02
+Sidvokodvo	-26.63	31.42	03
+Darkton	-26.23	31.03	01
+Nsoko	-27.03	31.94	02
+Ngwenya	-26.23	31.04	02
+Ntfonjeni	-25.83	31.33	01

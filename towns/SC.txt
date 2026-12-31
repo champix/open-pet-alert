@@ -1,0 +1,54 @@
+=01	Anse-aux-Pins
+=02	Anse Boileau
+=03	Anse Etoile
+=05	Anse Royale
+=06	Baie Lazare
+=07	Baie Sainte Anne
+=08	Beau Vallon
+=09	Bel Air
+=10	Bel Ombre
+=11	Cascade
+=11876017	Outer Islands
+=12	Glacis
+=12200079	Ile Perseverance I
+=12200080	Ile Perseverance II
+=14	Grand Anse Praslin
+=17	Mont Buxton
+=18	Mont Fleuri
+=19	Plaisance
+=20	Pointe La Rue
+=22	Saint Louis
+=23	Takamaka
+=24	Grand Anse Mahe
+=25	La Digue and Inner Islands
+=26	La Rivière Anglaise
+=27	Port Glaud
+=28	Au Cap
+=29	Les Mamelles
+=30	Roche Caiman
+Victoria	-4.62	55.46	26	Biktoria|Fiktoria|Mahe|Port Victoria|Victoria pa Seychellane|Viktori|Viktoria|Viktorii|Viktorija|Viktorio|Viktoriya|Viktorya
+Cascade	-4.67	55.50	11	Kaskad|kaisakeda|kaiskeda|kasikadi|kasukedo|khæ s khed|kyasakeda
+Perseverance	-4.60	55.46		Perseverans
+Baie Sainte Anne	-4.32	55.75	07
+Baie Lazare	-4.75	55.48	06
+Anse aux Pins	-4.69	55.52	01
+Plaisance	-4.64	55.46	18
+Glacis	-4.58	55.44	12
+Grand'Anse	-4.33	55.72	14
+English River	-4.61	55.45	26
+Anse Boileau	-4.72	55.48	02
+Bel Ombre	-4.62	55.42	10
+Beau Vallon	-4.62	55.43	08
+Grand'Anse	-4.67	55.47	24
+Mont Fleuri	-4.63	55.45	09
+La Digue	-4.36	55.84	25
+Roche Caïman	-4.64	55.47	30
+Anse Royale	-4.73	55.52	05
+Pointe La Rue	-4.67	55.51	20
+Saint Louis	-4.62	55.44	22
+Mont Buxton	-4.62	55.45	17
+Port Glaud	-4.66	55.42	27
+Bel Air	-4.63	55.45	09
+Les Mamelles	-4.65	55.47	29
+Takamaka	-4.77	55.50	23
+La Passe	-4.35	55.83	25

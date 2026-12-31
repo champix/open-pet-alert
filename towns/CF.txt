@@ -1,0 +1,119 @@
+=01	Bamingui-Bangoran
+=01/9143459	Bamingui
+=01/9143460	Ndélé
+=02	Basse-Kotto
+=02/7731890	Kembe
+=02/7731891	Mobaye
+=03	Haute-Kotto
+=03/9143465	Bria
+=03/9143466	Ouadda
+=04	Mambéré-Kadéï
+=04/7732685	Berberati
+=04/7732916	Gamboula
+=05	Haut-Mbomou
+=05/9143463	Obo
+=05/9143464	Zémio
+=06	Kémo
+=06/7732483	Sibut
+=06/9143484	Dékoa
+=07	Lobaye
+=07/7731898	Mongoumba
+=07/7732068	Mbaiki
+=07/9143467	Boda
+=08	Mbomou
+=08/7731888	Ouango
+=08/7731889	Gambo
+=08/7732064	Bangassou
+=09	Nana-Mambéré
+=09/2390511	Baboua Sub-Prefecture
+=09/7732085	Bouar Sub-Prefecture
+=09/7732103	Baoro Sub-Prefecture
+=09/9143482	Abba
+=11	Ouaka
+=11/7731893	Kouango
+=11/7732062	Bambari
+=11/7732067	Ippy
+=11/7732377	Grimari
+=12	Ouham
+=12/7732115	Bossangoa
+=12/9143480	Nana-Bakassa
+=13	Ouham-Pendé
+=13/8299286	Bozoum Sub-Prefecture
+=13/9143483	Bossemtélé
+=13/9143491	Bocaranga
+=14	Vakaga
+=14/9143458	Birao
+=14/9143495	Ouanda-Djallé
+=15	Nana-Grébizi
+=15/9143469	Kaga-Bandoro
+=15/9143470	Mbrès
+=16	Sangha-Mbaéré
+=16/7731904	Nola
+=16/7731905	Bayanga
+=17	Ombella-M'Poko
+=17/7731895	Damara
+=17/7731896	Bimbo Sub-Prefecture
+=17/7732372	Yaloke Sub-Prefecture
+=17/7732723	Bossembele Sub-Prefecture
+=17/8299285	Boali Sub-Prefecture
+=18	Bangui
+=18/7731897	Bangui Sub-Prefecture
+=19	Mambéré
+=19/2387494	Carnot
+=20	Ouham-Fafa
+=20/9143472	Batangafo
+=20/9143477	Bouca
+=20/9143478	Kabo
+=21	Lim-Pendé
+=21/9143494	Paoua
+Bangui	4.36	18.55	18/7731897	Bangi|Bangis|Mpan'nkoui|ban ji|bang-gi|bangwyy
+Bimbo	4.26	18.42	17/7731896	Bimo|bimabo|binbo|bmbw|bymbw
+Bégoua	4.45	18.53	17/7731896	Begua
+Carnot	4.94	15.88	19/2387494	Karno|karano|karino|karnata|karnw|karuno
+Berbérati	4.26	15.79	04/7732685	barabarati|barberati|beriberati|beruberati|brbaraty|brbraty|brbyraty
+Bambari	5.77	20.68	11/7732062	babari|bambary|banbari|bmbry
+Bouar	5.93	15.60	09/7732085	Buar|Buara|Buare|Bvaras|bowari|boyara|bu a er|bu'ara|bualeu|buwaru|bwar
+Bossangoa	6.49	17.46	12/7732115	Amangba|Bosangoa|Bossango|bosango'a|bosangoya|bosanigowa|bwsangwa|bwsanqwa
+Kaga-Bandoro	6.99	19.19	15/9143469	Crampel|Fort-Crampel|Kaga Bandoro|kaga-badoro|kaga-bandwrw|kaga-banidoro|kaga-bndwrw|kagabandoro|kagha bandwrw
+Bangassou	4.74	22.82	08/7732064	Bangassu|Bangasu|bagasu|bangasw|banigasu|banqasw|bngasw
+Paoua	7.24	16.44	21/9143494	Pahua|bawa|pa'o'a|pa'uya|paou'a|paowa|pawa
+Bria	6.54	21.99	03/9143465	bari'a|biriya|briya|brya|buria
+Kouango	4.99	19.96	11/7731893	Kuango
+Bocaranga	6.99	15.64	13/9143491	Bokaran'nka|Bokarandza|Bokaranga|Bougarnga|Bugarnga|bo ka jia jia|bo kha ran ka|bokalang-ga|bokarnga|bwkarangha|bwkaranja|bwkarnga
+Baboua	5.80	14.83	09/2390511	Babua
+Alindao	5.03	21.21	02	Alinda|Alindo
+Sibut	5.72	19.07	06/7732483	Fort-Sibut|shibuto|sibuta|sibuti|sybwt
+Nola	3.52	16.05	16/7731904	nora|nwla
+Ippy	6.27	21.22	11/7732067	Ippi
+Ndélé	8.41	20.65	01/9143460	N'Delle|Nadele|N’Delle|aindele|andlh|endele|ndere|ndyly|nidele
+Batangafo	7.30	18.28	20/9143472	Devo|batangapho|batanqafw|batngafw
+Mbaïki	3.87	17.99	07/7732068	emaba'iki|maba'iki|mba'iki|mbayky|mubaiki|mubeki
+Yaloké	5.32	17.10	17/7732372	Bandourou|Bobandoro|Yalouke
+Bozoum	6.32	16.38	13/8299286	Bosum|Bozum|Bozume|bojama|bojuma|bozumu|bwzwm
+Abba	5.33	15.15	09/9143482	Aba|Aboa
+Dekoa	6.32	19.08	06/9143484	Dekoua
+Bouca	6.51	18.28	20/9143477	Bouka|Buka|bu ka|shhrstan bwka
+Boali	4.80	18.13	17/8299285	Bouali
+Baoro	5.67	15.97	09/7732103	Baoro-Boubangoui|Baoro-Boudinghe
+Zemio	5.03	25.14	05/9143464	zmyw
+Bossembélé	5.27	17.65	17/7732723	Bosambele|Bosembele|Bossembale|bosenbere
+Bobangui	4.05	18.12	07/7732068	Babangi|Bobangi|Bobongui|Boubangui|Bubangi|Bubangui|bo ban ji|bwbangwyy|bwbanqwyy|bwbngy
+Kabo	7.70	18.63	20/9143478	kabw
+Grimari	5.74	20.06	11/7732377
+Obo	5.40	26.49	05/9143463	awbw
+Gamboula	4.12	15.14	04/7732916	Gamoula
+Boda	4.32	17.47	07/9143467	bo da xian|bwda  lwbayh
+Bossemtele I	5.80	16.52	13/9143483	Bossemptele I
+Mbrés	6.67	19.80	15/9143470	Kaga Mbre|Les Mbre|Les Mbres
+Mongoumba	3.64	18.59	07/7731898
+Damara	4.96	18.70	17/7731895
+Bayanga	2.90	16.26	16/7731905
+Birao	10.28	22.79	14/9143458	bira'o|birawo|byraw
+Kembé	4.62	21.89	02/7731890	kanbe|ken bei|kmbh
+Mobaye	4.32	21.18	02/7731891	Mobaje|Mobie|moba'e|mobaie|mwbay|mwbayh|mwbayy
+Bamingui	7.56	20.18	01/9143459
+Ouadda	8.08	22.40	03/9143466	Quadda|Uadda|awada|wadda
+Gambo	4.65	22.26	08/7731889
+Ouango	4.31	22.56	08/7731888
+Kaboro	6.97	17.53	12/9143480
+Ouanda Djallé	8.90	22.80	14/9143495

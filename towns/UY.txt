@@ -1,0 +1,267 @@
+=01	Artigas
+=01/01	Baltasar Brum
+=01/02	Bella Union
+=01/03	Tomas Gomensoro
+=02	Canelones
+=02/01	Nicolich
+=02/02	Santa Lucia
+=02/03	Aguas Corrientes
+=02/04	Atlantida
+=02/05	Barros Blancos
+=02/06	Canelones
+=02/07	Los Cerrillos
+=02/09	Empalme Olmos
+=02/10	La Floresta
+=02/11	La Paz
+=02/12	Las Piedras
+=02/13	Migues
+=02/14	Montes
+=02/15	Pando
+=02/16	Parque Del Plata
+=02/17	Paso Carrasco
+=02/18	Progreso
+=02/19	Salinas
+=02/20	San Antonio
+=02/22	San Bautista
+=02/23	San Jacinto
+=02/24	San Ramon
+=02/25	Santa Rosa
+=02/26	Sauce
+=02/27	Soca
+=02/28	Joaquin Suarez
+=02/29	Tala
+=02/30	Toledo
+=03	Cerro Largo
+=03/01	Rio Branco
+=03/02	Isidoro Noblia
+=03/03	Acegua
+=03/04	Tupambae
+=03/09	Fraile Muerto
+=04	Colonia
+=04/01	Carmelo
+=04/02	Nueva Helvecia
+=04/03	Nueva Palmira
+=04/04	Rosario
+=04/05	Tarariras
+=04/06	Juan Lacaze
+=04/07	Ombues De Lavalle
+=04/08	Florencio Sanchez
+=04/09	Colonia Valdense
+=05	Durazno Department
+=05/01	Sarandí Del Yí
+=05/02	Villa Carmen
+=06	Flores Department
+=07	Florida
+=07/01	Casupá
+=07/02	Sarandí Grande
+=07/03	Fray Marcos
+=08	Lavalleja
+=08/01	Jose Pedro Varela
+=08/02	Solis De Mataojo
+=08/03	Jose Batlle Y Ordoñez
+=09	Maldonado
+=09/01	Aiguá
+=09/03	Maldonado
+=09/04	Pan De Azucar
+=09/05	Piriapolis
+=09/06	Punta Del Este
+=09/07	San Carlos
+=10	Montevideo Department
+=10/01	Municipio A
+=10/02	Municipio B
+=10/08	Municipio G
+=11	Paysandú Department
+=11/01	Porvenir
+=11/02	Guichon
+=11/03	Quebracho
+=11/04	Piedras Coloradas
+=11/07	Chapicuy
+=12	Río Negro Department
+=12/01	Nuevo Berlin
+=12/02	Young
+=12/03	San Javier
+=13	Rivera Department
+=13/01	Tranqueras
+=13/02	Vichadero
+=13/03	Minas De Corrales
+=14	Rocha Department
+=14/01	Castillos
+=14/02	Chuy
+=14/03	La Paloma
+=14/04	Lascano
+=15	Salto Department
+=15/01	Pueblo Belen
+=15/02	Villa Constitucion
+=15/03	Lavalleja
+=15/05	San Antonio
+=16	San José Department
+=16/01	Ciudad Del Plata
+=16/02	Libertad
+=16/03	Ecilda Paullier
+=16/04	Rodriguez
+=17	Soriano
+=17/01	Cardona
+=17/02	Dolores
+=17/03	Jose Enrique Rodo
+=17/04	Palmitas
+=18	Tacuarembó Department
+=18/01	Paso De Los Toros
+=18/02	San Gregorio De Polanco
+=19	Treinta y Tres Department
+=19/01	Santa Clara De Olimar
+=19/02	Municipio de Vergara
+Montevideo	-34.90	-56.19	10/02	Ciudad de Montevideo|Mantehvideha|Montebideo|Montevidejas|Montevideu|Montevidiejos|Muntivideu|Muntividew|Muy Fiel y Reconquistadora Ciudad de San Felipe y Santiago de Montevideo|Urbs Montis Videi|mantibhiri'o|meantevidiyea|meng de wei de ya|meng te wei duo|montebide'o|montebide-o|montevide'o|montevidi'o|montevidiyo|montevitiyo|mwntfydw|mwnth wydyw|mwntybydyw|mxn te wi de xo
+Salto	-31.39	-57.96	15	Ciudad del Salto|Sal'to|Salta|Saltas|sa er tuo|sal to|salato|saltw|saltw  arwgwyh|saltw  awrwghway|saruto|sltw
+Maldonado	-34.90	-54.95	09/03	Mal'donado|Maldonadas|San Fernando de Maldonado|ma er duo na duo|maladonado|maldwnadw|maldwnadw  arwgwyh|marudonado
+Rivera	-30.91	-55.55	13	Villa de Rivera|li wei la|libela|ri be ra|ribera|rybrh|ryfyra|rywra|rywyra
+Paysandú	-32.32	-58.08	11	Ciudad de Paysandu|Paisandu|Pajsandu|baysandw|pa'esandu|pai sang du|paisandou|payasandu|paysandw|piy san du
+Las Piedras	-34.73	-56.22	02/12	Las Pedras|Las Piedrasas|Las Pjedras|Las-P'edras|Piedras|San Isidrio|Villa de las Piedras|la si bi de la si|lasa piyedrasa|laseupiedeulaseu
+Tacuarembó	-31.72	-55.98	18	San Fructuoso|Takuarembo|Villa de San Fructuoso|Villa de Tacuarembo|ta kua lun bo|takkuvarimpo|taku'aremabo|taku'arembo|takuarenbo|takuyarembo|takwalembo|takwarmbw
+Melo	-32.37	-54.16	03	Ciudad de Melo|Mel|Melas|mei luo|mello|mero|mlw  arwgwyh|mylw
+Artigas	-30.40	-56.47	01	Artigasas|San Eugenio|a di jia si|aleutigaseu|aratigasa|artigasa|artygas|artygas  arwgwyh|artyjas|arutigasu
+Mercedes	-33.25	-58.03	17	Ciudad de Mercedes|Mersedes|Mersedesas|marasidija|marsidija|mei sai de si|meleusedeseu|merisedisi|mersedesa|mersedesi|merusedesu|mrsds  arwgwyh
+Durazno	-33.38	-56.52	05	Duranzo|Durasnas|Durasno|dourasuno|du la si nuo|dulaseuno|durajano|durajno|durazano|dwrasnw|dwraznw
+Minas	-34.38	-55.24	08	Ciudad de Minas|Lavalleja|Minasas|mi na si|minasa|minaseu|minasi|minasu|myna|mynas  arwgwyh
+Florida	-34.10	-56.21	07	Ciudad de la Florida|Floride|flwryda|furorida|phalorida|phlorida
+San José de Mayo	-34.34	-56.71	16	Ciudad de San Jose|San Chose de Majas|San Jose|San Khose de Majo|San Xose de Mayo|San-Khose-de-Majo|saina josa di mayo|saina jose di mayo|san jwsh dy mayw|san khwsyh dy mayw|san khwzh dmayw|san-khose-de-maio
+Colonia del Sacramento	-34.46	-57.84	04	Ciudad de la Colonia del Sacramento|Colonia|Colonia do Sacramento|Kolonia del Sacramento|Kolonia del Sakramento|Kolonia ntel Sakramento|Kolonija|Kolonija del Sakramentas|Kolonija del Sakramento|Kolonija del' Sakramento|Kolonija-del'-Sakramento|La Ciudad de Colonia
+Barros Blancos	-34.75	-56.00	02/05
+San Carlos	-34.79	-54.92	09/07	San Karlos|San Karlosas|San-Karlos|Sankarlosa|Villa de San Carlos|can karlas|saina karlosa|san karlws|san karlws  awrwghway|san kharlxs|sana karlosa|sankaleulloseu
+Rocha	-34.48	-54.33	14	Ciudad de Rocha|Roca|locha|luo qia|rwcha|rwtsha
+Fray Bentos	-33.12	-58.31	12	Frai Bentosas|Fraj Bentos|Fraj-Bentos|Frej Bentos|Independencia|Villa Fray Bentos|Villa Independencia|Villa de Fray Bentos|fray bntws|fray byntws|fu lai ben tuo si|peulaibentoseu
+Treinta y Tres	-33.23	-54.39	19	Treinta i Tresas|Trejnta i Tres|Trejnta-i-Tres|Treynta i Tres|Trinta-i-Tres|Villa de Treinta y Tres|san shi san ren cheng|teuleintaiteuleseu|tirenita yi tiresi|trainta va'i tresa|tre'inta i tresa|trenta va'i tresa
+Canelones	-34.52	-56.28	02/06	Guadalupe|Kanelones|Villa de Canelones|kainelonesa|kainilonesa|kanelonisi|kaneronesu|kanlwns|kanylwns|kyanelonesa|kynylwnz
+Pando	-34.72	-55.96	02/15	Panda|Pandas|Panto|Villa de Pando|bandw|bandw  awrwghway|pan duo|pndw|pndw  arwgwyh
+Trinidad	-33.52	-56.90	06	Porongos|Trindade|Trinidadas|Trinite|Villa de Porongos|Villa de Trinidad|Villa de la Santisima Trinidad|Villa de la Trinidad|te li ni da|teulinidadeu|tirinidadi|torinida
+La Paz	-34.76	-56.23	02/11	La Pas|La Pasas|La-Pas|Laspasa|la ba si|la baz|la paj|la paja|la pajha|la paz  arwgwyh|la paza|lapas
+Carmelo	-34.00	-58.28	04/01	Karmela|Karmelas|Karmelo|Las Viboras|ka mei luo|kamello|kar melo|karamelo|karmlw  arwgwyh|karmylw|karmylw  awrwghway|karumero
+Delta del Tigre	-34.76	-56.36	16/01
+Dolores	-33.53	-58.22	17/02	Doloresa|Doloresas|Ntolores|daloresa|do lores|dolaresa|dololeseu|dolorasa|doloresi|dororesu|duo luo lei si|dwlwrs  arwgwyh
+Young	-32.70	-57.63	12/02	Gian'nk|Jang|Janga|Jangas|Yang|iangi|iyam|yan|yang ge|yang  arwgwyh|yanga|yeong
+Santa Lucía	-34.45	-56.39	02/02	San Juan Bautista|Santa Loutsia|Santa Lusia|Santa Lusija|Santa-Lusija|Santalusija|canta luciya|sainta lusiya|san talu chi xa|sant lwsya|santa luseya|santa lusi'a
+Progreso	-34.67	-56.22	02/18	Ingeniero Eduardo Garcia de Zuniga|Progresas|Pronkreso|brwghrysw|brwjrysw|peulogeuleso|porkers so|progre so|prokreco|pu luo ge lei suo|puroguresso
+Paso de Carrasco	-34.86	-56.05	02/17
+Río Branco	-32.60	-53.39	03/01	Artigas|La Cuchilla|Rio Branko|Rio-Branko|li ao bu lan ke|liobeulangko|ryw brankw  arwgwyh
+Paso de los Toros	-32.82	-56.52	18/01	Paso Nte Los Toros|Paso de los Torosas|Paso-de-los-Toros|Santa Isabel|basw dy lws twrws|pa suo de luo si tuo luo si|paso de lasa torosa|paso de losa torosa|paso di las toros|paso te las toros|pasodeloseutoloseu|pyaso de las toros
+Juan L. Lacaze	-34.42	-57.45	04/06	J.L. Lacaze|Juan Lacaze|Pueblo Juan L. Lacaze
+Bella Unión	-30.26	-57.60	01/02	Bel'ja Union|Bel'ja-Un'on|Belja Unionas|Belya Ownon|Santa Rosa|Santa Rosa del Cuareim|bei ya wu ni weng|bla ywnywn|bya awnyn
+Libertad	-34.63	-56.62	16/02	Liberfad|Libertada|Libertadas|Limpertant|li bo ta de|libaratada|libartad|libartada|libarteda|libeleutadeu|liperttat|lybrtad
+Rosario	-34.32	-57.35	04/04	Rasarija|Villa del Rosario|losalio|luo sa li ao|ro sa ri xo|rocariyo|rojari'o|rojariyo|rojhariyo|rosariyo|rozariyo|rwsaryw
+Nueva Helvecia	-34.30	-57.23	04/02	Colonia Suiza|Nuehva-Ehl'vesija|Nueva Elvesia|nwywa hlwka|xin ai er wei xi ya
+Nueva Palmira	-33.87	-58.41	04/03	Nuehva-Pal'mira|nwywa palmyra|xin pa er mi la
+Chui	-33.70	-53.46	14/02	Chuj|Chuy|chwy
+Punta del Este	-34.95	-54.93	09/06	Pounta ntel Este|Punta del' Ehste|Punta-del'-Ehste|Punta-del'-Este|Punte del Este|ai si te jiao cheng|bwnta dl aysty|pun ta del xe s te|puntadel-eseute|pwnta dl asth
+Colonia Nicolich	-34.82	-56.02	02/01
+Salinas	-34.78	-55.84	02/19	Balneario Salinas|Balneario de Pando
+Piriápolis	-34.86	-55.27	09/05	Pirlapolis|pi li ya bo li si|piriaporisu|pyryaplys|pyryapwlys
+Castillos	-34.20	-53.86	14/01	Palmara de Castillos|Pueblo de San Vicente de Castillos|San Vicente de Castillos
+Tranqueras	-31.20	-55.75	13/01	Paso Tranqueras
+Sarandí del Yi	-33.35	-55.63	05/01
+San Ramón	-34.29	-55.96	02/24
+Lascano	-33.67	-54.21	14/04	Lazcano
+Tarariras	-34.27	-57.62	04/05	J. Suarez|Joaquin Suarez|Suarez|ta la li la si|talalilaseu|tararirasu|tararyras
+Pan de Azúcar	-34.78	-55.24	09/04
+Joaquín Suárez	-34.74	-56.03	02/28	J. Suarez|Pueblo Joaquin Suarez|Suarez
+Sarandí Grande	-33.73	-56.33	07/02	Sarandi|Sarandi-Grande|Villa Sarandi|da sa lan di|sarandy grandh
+Sauce	-34.65	-56.06	02/26	Sause|shao sai|ss  arwgwyh
+Atlántida	-34.77	-55.76	02/04	Atlantyda|Playa Atlantida|a te lan di da|atlantyda  arwgwyh
+Barra de Carrasco	-34.88	-56.03	02/17	bara dw karaskw
+José Pedro Varela	-33.45	-54.54	08/01	J.P. Varela|Jose P. Varela
+Guichón	-32.36	-57.20	11/02
+Tala	-34.34	-55.76	02/29
+Cardona	-33.87	-57.37	17/01
+Toledo	-34.74	-56.09	02/30
+Empalme Olmos	-34.70	-55.89	02/09
+San Jacinto	-34.54	-55.87	02/23
+Vergara	-32.94	-53.94	19/02
+Minas de Corrales	-31.57	-55.47	13/03
+Santa Rosa	-34.50	-56.04	02/25
+Florencio Sánchez	-33.88	-57.37	04/08
+Vichadero	-31.78	-54.69	13/02
+Marindia	-34.77	-55.82	02/19
+La Paloma	-34.66	-54.16	14/03
+San Gregorio de Polanco	-32.62	-55.83	18/02
+Ombúes de Lavalle	-33.94	-57.81	04/07
+Colonia Valdense	-34.34	-57.26	04/09
+Fraile Muerto	-32.52	-54.53	03/09
+Las Toscas	-34.73	-55.72	02/16
+Tomás Gomensoro	-30.43	-57.44	01/03
+Quebracho	-31.94	-57.90	11/03
+Villa Constitución	-31.07	-57.85	15/02
+Solís de Mataojo	-34.60	-55.47	08/02
+Villa del Carmen	-33.24	-56.01	05/02
+Fray Marcos	-34.19	-55.73	07/03
+Santa Teresa	-34.43	-57.72	04
+Rodríguez	-34.38	-56.54	16/04
+Ecilda Paullier	-34.36	-57.05	16/03
+Baltasar Brum	-30.72	-57.33	01/01
+Los Cerrillos	-34.60	-56.36	02/07
+Aiguá	-34.20	-54.76	09/01
+Nuevo Berlín	-32.98	-58.06	12/01
+Casupá	-34.10	-55.65	07/01
+Santa Clara de Olimar	-32.92	-54.94	19/01
+Isidoro Noblía	-31.96	-54.12	03/02
+José Batlle y Ordóñez	-33.47	-55.15	08/03
+Las Piedras	-30.26	-57.58	01/02
+Palmitas	-33.51	-57.80	17/04
+José Enrique Rodó	-33.70	-57.53	17/03
+Migues	-34.49	-55.63	02/13
+Belén	-30.79	-57.78	15/01
+Pajas Blancas	-34.80	-56.33	10/01
+San Bautista	-34.44	-55.96	02/22
+25 de Mayo	-34.19	-56.34	07
+25 de Agosto	-34.41	-56.40	07
+San Javier	-32.67	-58.13	12/03
+Montes	-34.49	-55.56	02/14
+Soca	-34.68	-55.70	02/27
+San Félix	-32.35	-58.10	11
+Mariscala	-34.04	-54.78	08
+Cebollatí	-33.27	-53.79	14
+La Paloma	-32.73	-55.58	05
+Tambores	-31.88	-56.24	18
+Aceguá	-31.87	-54.16	03/03
+Puntas de Valdéz	-34.59	-56.70	16
+Santiago Vázquez	-34.79	-56.35	10/01
+San Antonio	-34.45	-56.08	02/20
+General Enrique Martínez	-33.20	-53.81	14
+Alejandro Gallinal	-33.86	-55.54	07
+Puimayen	-33.77	-53.41	08
+Juanicó	-34.59	-56.25	02/06
+Cardal	-34.29	-56.39	07
+Rafael Perazza	-34.52	-56.80	16
+Villa Sara	-33.25	-54.42	19
+Porvenir	-32.39	-57.97	11/01
+Pueblo Sequeira	-30.99	-56.87	01
+Pueblo Centenario	-32.87	-56.47	05
+Villa Soriano	-33.40	-58.32	17
+Tupambaé	-32.83	-54.77	03/04
+La Floresta	-34.76	-55.68	02/10
+Piedras Coloradas	-32.37	-57.61	11/04
+Santa Bernardina	-33.35	-56.52	05
+Costa Azul	-34.63	-54.15	14/03
+Blanquillo	-32.77	-55.63	05
+Santa Catalina	-33.79	-57.49	17
+Estación Porvenir	-32.37	-57.85	11/01
+Aguas Corrientes	-34.52	-56.39	02/03
+Curtina	-32.15	-56.12	18
+Cuareim	-30.23	-57.57	01/02
+Velázquez	-34.04	-54.28	14
+Miguelete	-34.01	-57.65	04
+Dieciocho de Julio	-33.68	-53.55	14
+Carlos Reyles	-33.06	-56.48	05
+Colonia Lavalleja	-31.09	-57.02	15/03
+Abayuba	-34.76	-56.21	10/08
+Barra del Chuy	-33.75	-53.38	14
+Algorta	-32.42	-57.39	12
+Capurro	-34.44	-56.46	16
+Ituzaingó	-34.42	-56.42	16
+Raigón	-34.34	-56.66	16
+Chapicuy	-31.66	-57.89	11/07
+Gallinal	-31.88	-57.48	11
+Agraciada	-33.81	-58.27	17
+Zapicán	-33.52	-54.94	08
+Albisu	-31.38	-57.81	15/05
+Ingeniero Agrónomo Alfredo Mones Quintela	-30.37	-57.66	01/02
+Merinos	-32.38	-56.90	11/02
+La Coronilla	-33.56	-53.86	14
+Paso Bonilla	-31.81	-55.98	18

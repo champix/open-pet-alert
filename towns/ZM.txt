@@ -1,0 +1,113 @@
+=01	Western Province
+=02	Central Province
+=03	Eastern Province
+=03/899821	Petauke District
+=04	Luapula Province
+=05	Northern Province
+=06	North-Western
+=07	Southern Province
+=07/906042	Monze District
+=07/910107	Livingstone District
+=07/917743	Choma District
+=08	Copperbelt
+=08/919006	Chingola District
+=09	Lusaka Province
+=10	Muchinga
+Lusaka	-15.41	28.29	09	Lousaka|Louzaka|Lusaca|Lusak|Lusako|lu sa ka|lu sha ka|lucakka|lwsaka|lwsqh|lwwsaka|rusaka
+Kitwe	-12.80	28.21	08	Kitoue|Kitue|Kitve|Kitve-Nkana|Kitwe Nkana|Nkana-Kitwe|ji te wei|kiteuwe|kytwy
+Ndola	-12.96	28.64	08	Ntola|ainadola|en duo la|enadola|eundolla|ndora|ndwla|nidola
+Chipata	-13.63	32.65	03	Cipata|Fort Jameson|Tsipata|chpata|chypata|qi pa ta|tshybata
+Solwezi	-12.17	26.39	06	Solouezi|Soluezi|Solvezi|Solvezis|Solwesi|sol-weji|sola'oyeji|solaveji|solavezi|soruueji|suo lu wei qi|swlwyzy|swlwzy
+Kabwe	-14.45	28.45	02	Broken Hill|Kabue|Kabve|Kabveh|ka bu wei|kaba'oye|kabave|kabeuwe|kabiwe|kabuue|kabwh|kabwy
+Chingola	-12.53	27.88	08/919006	Cingola|ching-golla|chingora|chngwla|qin ge la|shynghwla
+Luanshya	-13.14	28.42	08	Luansh'ja|Luansha|Luanshyo|Luansija|lu an xia|luansya|lwanshya|ruansha
+Kasama	-10.21	31.18	05	Arcidiocesi di Kasama|Kazama|ka sa ma|kasama  zymbya|kasma
+Livingstone	-17.84	25.85	07/910107	Livin'nkston|Livingston|Livingston shaary|Livingstonas|Livingstore|Livingstun|Maramba|li wen si dun|libingseuteon|lywwyngstwn
+Mansa	-11.20	28.89	04	Fort Rosebery|Mbila|Roseberry|man sa|manasa|manisa|mansa  zymbya
+Mufulira	-12.55	28.24	08	Mufulire
+Chunga	-15.32	28.27	09	Kkhunga
+Chililabombwe	-12.36	27.82	08	Bancroft|Chilabombwe|Chiliabombwe|Chiliadomewe|Chililabombve
+Mongu	-15.25	23.13	01	Monqu|Mungu|monigu|mwnghw|mwngw
+Mazabuka	-15.86	27.75	07
+Kafue	-15.77	28.18	09	Kafe
+Kalulushi	-12.84	28.09	08	Kalulshi
+Choma	-16.81	26.99	07/917743	Coma|chwma|tshwma
+Namalombwe	-15.39	28.19	09
+Nakonde	-9.34	32.74	10
+Kapiri Mposhi	-13.97	28.67	02	Kapiri Imposhi
+Madido	-15.35	28.37	09
+Nchelenge	-9.35	28.73	04	en qie lun ge|ncherenge|ryf nshylnjy
+Mpika	-11.83	31.45	10	mupika
+Monze	-16.27	27.48	07/906042	Chief Monze
+Petauke	-14.24	31.32	03/899821	pei tao ke
+Chongwe	-15.33	28.68	09
+Mpulungu	-8.76	31.11	05	Mpolungu
+Chilanga Township	-15.57	28.27	09
+Samfya	-11.36	29.56	04	Samf'ja|Samfja|sa mu fei ya|samuhya|smpyh
+Mumbwa	-14.98	27.06	02
+Mkushi	-13.62	29.39	02	Mkusis|mu ku xi|mukushi
+Katete	-14.05	32.08	03
+Lundazi	-12.29	33.18	03	lndazy|long da ji|rundaji
+Mbala	-8.84	31.37	05	Abercorn|Aberkorn|mu ba la|mubara
+Chisankane	-15.48	28.35	09
+Kansanshi	-12.10	26.43	06	Kansanshi Mine|Kansenshi
+Chinsali	-10.54	32.08	10	Chinsala|Cinsali|chinsari|chnsaly|chynsaly|cinasali|cinisali|tshynsaly
+Kaputa	-8.47	29.66	05
+Chirundu	-16.04	28.84	07
+Chambishi	-12.63	28.05	08	Chambezi
+Kaoma	-14.78	24.80	01	Mankoya|Mankoye|Nankoya|Nunkoya
+Isoka	-10.16	32.63	10
+Kawambwa	-9.79	29.08	04	Kauambua|Kavambva|Kawamowa|ka wan bu wa|kawanbuwa
+Kalomo	-17.03	26.48	07	ka luo mo|karomo
+Mporokoso	-9.37	30.13	05	Mpolokoso
+Serenje	-13.23	30.24	02	Serendzhe|sai lun jie|srnz'h
+Sesheke	-17.48	24.30	01	Shesheke|Sisheke
+Kasempa	-13.46	25.83	06	Kasama|ka sen pa|kasymba
+Manyama	-12.31	25.85	06
+Luwingu	-10.26	29.93	05	Luingu|Luwingo
+Mapalo	-12.94	28.67	08
+Siavonga	-16.54	28.71	07	Chapvonga
+Zambezi	-13.54	23.10	06	Balovale|Rio Zambeze|Sambesi|Zambesi|Zambeze|zan bi xi he|zanbeji chuan|zmbzy
+Mufumbwe	-13.14	25.01	06
+Mwinilunga	-11.74	24.43	06	Mvinilunga|Wwinilunga
+Mpongwe	-13.51	28.16	08
+Itezhi-Tezhi	-15.74	26.04	07	Itezhitezhi
+Maamba	-17.37	27.15	07
+Lusaka West	-15.32	28.11	09
+Senanga	-16.12	23.27	01	Sinanga|sai nan jia|synangha|synanja
+Ntandabale	-15.39	28.42	09
+Palabana	-15.45	28.53	09
+Lukulu	-14.37	23.24	01
+Manyinga	-13.42	24.34	06
+Nyimba	-14.56	30.81	03
+Chavuma	-13.07	22.68	06
+Sinda	-14.21	31.76	03
+Kalabo	-14.99	22.68	01
+Chisasa	-12.11	25.50	06
+Nampundwe	-15.51	27.92	02
+Mwansabombwe	-9.82	28.76	04
+Namwala	-15.75	26.44	07
+Sinazongwe	-17.26	27.46	07	Sinasongwe
+Chiengi	-8.66	29.16	04	Chienge|Chienji|lu a pu la
+Kabompo	-13.59	24.20	06
+Ibenga	-13.37	28.43	08
+Chinkuli	-15.30	28.42	09
+Kataba	-11.88	29.78	08
+Chilongolo	-15.49	28.16	09
+Chama	-11.21	33.15	10
+Lubwe	-11.12	29.65	04	Saint Joseph's|Saint Joseph’s
+Mungwi	-10.17	31.37	05
+Kazungula	-17.79	25.27	07	Kasungula|Kasungulu
+Limulunga	-15.10	23.14	01
+Nakambala	-15.83	27.78	07
+Chalimbana	-15.39	28.70	09
+Chilubi	-11.11	29.95	05
+Lubombo	-15.87	27.88	07	Lubombo Siding
+Luangwa	-15.62	30.42	09	Feira
+Mununga	-9.05	29.04	04
+Kalengwa	-13.47	25.00	06
+Mufumbwe	-13.68	24.80	06
+Chadiza	-14.07	32.44	03	qia di zha
+Chibombo	-14.66	28.07	02
+Mwense	-10.38	28.70	04
+Gwembe	-16.50	27.61	07

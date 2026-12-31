@@ -1,0 +1,466 @@
+=GZ	Gaza Strip
+=GZ/11184609	Gaza
+=GZ/7870260	Rafah
+=GZ/7870263	North Gaza
+=GZ/7870268	Deir Al Balah
+=GZ/7871092	Khan Yunis Governorate
+=WE	West Bank
+=WE/7828733	Jenin
+=WE/7870463	Bethlehem
+=WE/7870555	Nablus
+=WE/7870644	Tulkarm
+=WE/7870648	Tubas
+=WE/7870649	Qalqilya
+=WE/7870652	Salfit
+=WE/7870653	Jericho
+=WE/7870654	Al Quds
+=WE/7870657	Ramallah
+=WE/7870658	Al Khalil
+East Jerusalem	31.78	35.23	WE/7870654	Aust-Jerusalem|Baitulmuqaddis Timur|Dogu Kudues|Doğu Kudüs|Ekialdeko Jerusalem|GJong Jerusalem|Gerusalemme Est|Ida-Jeruusalemm|Istochen Erusalim|Istocni Jerusalem|Istocni Jeruzalem|Iztochen Jerusalim|Jerusalem East|Jerusalem Est|Jerusalem Oriental|Jerusalem-Est|Jerusalen Este|OEstra Jerusalem|Oost-Jeruzalem|Orienta Jerusalemo|Ost-Jerusalem|Ostjerusalem|Skhidnij Erusalim|Urselime Rocvetisi|Urşelimê Rocvetışi|Uskhodni Ierusalim|Vostochnyj Ierusalim|Vychodni Jeruzalem|Vzhodni Jeruzalem|Wschodnia Jerozolima|Yerusalem Timur|Yerusalem Wetan|Yerusalemu ya Mashariki|Yerushalayim Oryentala|alqds alshrqyt|dong ye lu sa leng|dong-yelusallem|dongerusaremu|kilakku erucalem|mshrqy yrwshlm|mzrh yrwslym|qds shrqy|ye ru sa lem tawan xxk|Östra Jerusalem|Øst-Jerusalem|Østjerusalem|Đông Jerusalem
+Gaza	31.50	34.47	GZ/11184609	Azzah|Dakbayan sa Gaza|Gaaza|Gaesa|Gasa|Gaz|Gaza City|Gaza by|Gaza-urbo|Gazae|Gazza|Gazze|Ghazah|Ghazza|Ghazzah|Ghazze|Ghazzi|Ghuzze|Xeze|`Azza|gaja|gaja sahara|gaja siti|gajha|gaza sahira|ghzh|ghzt|jia sa|jia sha|jia sha cheng|kaca
+Khān Yūnis	31.34	34.31	GZ/7871092	Hanut Yona|Jan Yunis|Khan Younes|Khan Younis|Khan Yumus|Khan Yunus|Khan-Junis|Yunas|Yunus|khan ywns
+Jabālyā	31.53	34.48	GZ/7870263	Dzhabalija|Jabalia|Jabaliya|jbalya
+Hebron	31.53	35.09	WE/7870658	Al Khalil|Al-Khalil|Chevrona|El Halil|El Khalil|El Khulil|Habrun|Hebrom|Hebronas|Hebroni|Hevron|Khalil'|Khalil-el-Rahman|Khebron|Kheuron|Khevron|alkhlyl|epiron|hbrwn|hebarana|hebeulon|hebrona|heburon|hi brxn|xi bo lun
+Nablus	32.22	35.25	WE/7870555	Flavia Neapolis|Nablusas|Nablusz|Nabulus|Namplous|Naplouse|Naplusa|Napouse|Neapolis|Schechem|Shechem|Shekhem|Sichem|Sihhem|Siquem|Sychem|Sykhem|na bu lu si|nabeulluseu|nabls|nablws|naburusu|skm
+Rafaḩ	31.30	34.24	GZ/7870260	Er Rafa|Rafa|Rafaa|Rafakh|Rafia|Rafiah|Raphia|Rifah|la fa shi|rfh|rpyh
+Dayr al Balaḩ	31.42	34.35	GZ/7870268	Belar|Deir el-Balah|Der el Bela|Dier El Balah|dyr alblh
+Bayt Lāhyā	31.55	34.50	GZ/7870263	Bayt Lahiya|Bayt Lahiyah|Beit Lahia|Beit Lahiya|Beit Lahya|byt lahya
+Battir	31.70	35.12	WE/7870463	Beitar Illit|Betar|Betar Illit
+Ţūlkarm	32.31	35.03	WE/7870644	Keram|Toelkarem|Toulkarm|Tul Kerem|Tul'karm|Tulkarem|Tulkarim|Tulkarmas|tlkrm|tourukamu|tu lei kai er mu|tulakarema
+Ramallah	31.90	35.20	WE/7870657	Rahm Alla|Ram Allah|Ramala|Ramalah|Ramall|Ramalla|Ramallae|Ramallag'|Ramallakh|Ramal·lah|Ramella|la mu an la
+Qalqīlyah	32.19	34.97	WE/7870649	Kal Kiliya|Kal'kilija|Kalkilieh|Kfar Saba|Qalkilya|Qalqiliya|Qalqilye|qlqylyh|qlqylyt
+Yaţţā	31.45	35.09	WE/7870654	Jatta|Yattah|Yuta|yta
+Ma‘ale Adummim	31.78	35.30	WE	Ma'ale Adummim|Ma`ale Adummim|Ma`ale Ha`adumim
+Al Bīrah	31.91	35.22	WE/7870657	Al Bira|Al'-Bira|Be-erot|Be-eroth|Bira|Birah|Bire|El Bira|albyrt
+Bayt Ḩānūn	31.54	34.54	GZ/7870263	Bait Hanun|Bajt Hanun|Beit Chanoun|Beit Hanoon|Beit Hanoum|Beit Hanoun|Beit Hanun|Beit Hanuna|Bejt-Khanun|Beyt Hanun|bai te ha nen|byt hanwn
+An Nuşayrāt	31.45	34.39	GZ/7870268	Nusayrat|Nuseira|Nuseirat|alnsyrat
+Old City	31.78	35.23	WE	Altstadt|Citta Vecchia|Stari grad|Starij Gorod|Staryj Gorod|Vieille Ville|al-Madina al-Qadima|alqds alqdymt
+Shu‘fāţ	31.82	35.23	WE	Shu'fat|Shu`fat
+Al Burayj	31.44	34.40	GZ/7870268	Al Buraij|Al-Bureij|Bureij|El Bureij|albryj
+Janīn	32.46	35.30	WE/7828733	Djenin|Dschenin|Dzhenin|Engannim|Jenin|Jenine|Jinin|`Ein Gannim|gnyn|jnyn
+Banī Suhaylā	31.34	34.32	GZ/7871092	Bani Sueheyla|Bani Suhajla|Bani Suhayl|Bani Suhaylah|Bani Suheila|Bani Süheyla|Bani-Sukhajla|bny shyla|bny swhylh
+Bethlehem	31.70	35.20	WE/7870463	Bait Lahm|Bayt Lahm|Beit Lahm|Beit Lehem|Beitheal|Belem|Belen|Belen de Juda|Bet-Lehem|Bethleem|Bethleem Efrata|Betlehem
+Az̧ Z̧āhirīyah	31.41	34.97	WE/7870658	Ad Dahiriyah|Adh Dhahiriya|Debir|Devir|Dhahiriya|Ed Dhaherie|Edh Dhahiriya|Edh Dhahriye|Edh Dhairiya|El Dahaheriya|alzahryt
+Bayt Ḩanīnā	31.83	35.23	WE	Beit Hanina|byt hnyna
+‘Aţārūt	31.87	35.22	WE	'Atarut|Kalandia|`Atarot|`Atarut
+Surif City	31.65	35.06	WE/7870658	Surif|swryf|zwryp
+Ar Rām wa Ḑāḩiyat al Barīd	31.85	35.23	WE/7870654	Al Ram|Ar Ram|Er Ram|Ram|alram wdahyt albryd
+Ḩalḩūl	31.58	35.10	WE/7870658	hlhwl
+Dūrā	31.51	35.03	WE/7870658	Durah|Dury|dwra
+Banī Na‘īm	31.52	35.16	WE	Bani Na'im|Bani Na`im
+Jericho	31.87	35.45	WE/7870653	Ariha|Arihon|Arihoo|Arihoon|Arisa|Cherico|Eriha|Erihon|Gerico|Iericho|Ierihon|Ierikhon
+Al Qarārah	31.37	34.34	GZ/7871092	Al Qarara|Al'-Karara|Al-Karara|Al-Qarara|El-Karara|alqrart
+As Samū‘	31.40	35.07	WE/7870658	As Samu'|Al-Samou'|Al-Samou’|As Samu`|As-Samu|Es Samu|Es Samu`|Eshtemoa`|Samu'a|al-Samu'
+Qabāţīyah	32.41	35.28	WE/7828733	Kubatie|Kubatiya|Qabatiya|Qabatye|qbatyt
+Idhnā	31.56	34.97	WE/7870658	Idna|Idnah|adhna
+‘Abasān al Kabīrah	31.32	34.34	GZ/7871092	'Abasan al Kabirah|Abasan|Abasan Kabera|Abasan al Kabir|Abasan al-Kabera|Abasan alkabir|Abasan el-Kabir|`Abasan al Kabirah
+Sa‘īr	31.58	35.14	WE	Sa'ir|Sa`ir|Si`ir
+Al ‘Ayzarīyah	31.77	35.27	WE/7870654	Al 'Ayzariyah|Aizaria|Al `Ayzariyah|Al `Eizariya|Betania (Lasaros)|Betania (Lazar)|Betania (Lazaro)|Betania (Lazzaro)|Betanie (Lazar)|Bethanie (Lazare)|Bethanie (Lazarus)|Bethanien (Lazarus)
+Balāţah	32.21	35.29	WE/7870555	Balata
+Az Zuwāydah	31.44	34.38	GZ	Alzwaydt|Ar Ruwaydah
+Bayt Jālā	31.72	35.19	WE/7870463	Beit Jala|byt jala
+Al Yāmūn	32.49	35.23	WE/7828733	Al Yamoun|Alyamoun|El Yamun|Yamun|alyamwn
+Ţūbās	32.32	35.37	WE/7870648	twbas
+Shokat as-Sufi	31.26	34.28	GZ/7870260	Al Shuka|Shoka
+Şūr Bāhir	31.74	35.23	WE	Sur Bahit|swr bahr
+Bayt Sāḩūr	31.70	35.23	WE/7870463	Beit Sahur|Bettsahour|Haql ar Ru`ah|Haql ar Ru`at|Haql er Ru`at|byt sahwr
+Tarqūmyā	31.58	35.01	WE/7870658	Tarqumia|Tarqumiya|Tarqumiyah|Tarqumye|Terkumie|Turqumiya|trqwmya
+Ya‘bad	32.45	35.17	WE	Ya'bad|Ya`bad|Ya`bud
+Wadi al-Joz	31.79	35.24	WE/7870654	wady aljwz
+Baytūnyā	31.90	35.17	WE/7870657	Baituniya|Bajtunija|Beitunia|Beituniya|Beitunya|Betounia|Betunia|Betunija|Beytunya|Bituniya|bytwnya
+Bayt Ūmmar	31.62	35.10	WE/7870658	Bayt Immar|Bayt `Umar|Beit Immar|Beit Ummar|byt awmr
+‘Anātā	31.81	35.26	WE/7870654	'Anata|`Anata|`Anatot
+Givat Zeev	31.86	35.17	WE
+Abū Dīs	31.76	35.26	WE/7870654	abw dys
+Salfīt	32.08	35.18	WE/7870652	slfyt
+Al ‘Ubaydīyah	31.72	35.29	WE	Al 'Ubaydiyah|Al `Ubaydiyah
+Bayt Fajjār	31.62	35.15	WE/7870463	Beit Fajjar|byt fjar
+Shūkat aş Şūfī	31.26	34.28	GZ	Shawkat as Sufi|Shoket es Sufi|shwkt alswfy
+Ţammūn	32.28	35.38	WE/7870648	tmwn
+Bayt Fūrīk	32.18	35.34	WE/7870555	Bayt Nurik|Beit Furik|byt fwryk
+‘Attīl	32.37	35.07	WE/7870644	'Attil|`Attil
+Efrata	31.65	35.15	WE	Efrat|Efratah
+‘Arrābah	32.41	35.20	WE	'Arrabah|Arabeh|`Arava|`Arraba|`Arrabah|`Arrabe
+Ad Dawḩah	31.70	35.18	WE/7870463	aldwht
+Sīlat al Ḩārithīyah	32.51	35.23	WE/7828733	Silat al Harithiya|Silat el Harithiya|sylt alharthyt
+Taffūḩ	31.54	35.05	WE/7870658	Taffouh|Tapuah|tfwh
+Dayr al Ghuşūn	32.35	35.08	WE/7870644	Dayr al Ghusn|Dayr al-Ghuson|Dayr al-Ghusoun|Deir Al Ghusoon|Deir al Ghusan|Deir al Ghusun|Deir el Ghusun|dyr alghswn
+Bayt Ūlā	31.60	35.03	WE/7870658	Bayt Aula|Bayt Awla|Beit Aula|Beit Ula|Beitula|byt awla
+Khuzā‘ah	31.31	34.36	GZ	Khuza'ah|Kh Ikhza`a|Khirbat Ikhza`a|Khirbat Ikhza`ah|Khuza`ah
+Al Khaḑir	31.69	35.17	WE/7870463	Al Khadr|Al Khidr|El Khader|El Khadr|Khadr|alkhdr
+Oranit	32.13	34.99	WE
+Baytā al Fawqā	32.14	35.29	WE	Beita al Fauqa|Beita el Fauqa
+Qaffīn	32.43	35.08	WE/7870644	Kuffin|Quffin|fqyn|qfyn
+Jaba‘	32.32	35.22	WE	Jaba'|Geva`|Jaba`|Jeba
+Kokhav Ya‘aqov	31.88	35.24	WE	Kokhav Ya'aqov|Kokhav Ya'akov
+Dhannābah	32.31	35.04	WE/7870644	Dannaba|Dannabah
+Ash Shuyūkh	31.57	35.16	WE	Esh Shuyukh|Shuyukh|alshywkh
+Bidyā	32.11	35.08	WE/7870652	Bedia|Biddiya|Biddya|Bidia|Bidieh|Bidiye|Biryah|bdya
+Alfei Menasheh	32.17	35.01	WE
+Bayt ‘Awwā	31.51	34.95	WE/7870658	Bayt 'Awwa|Bayt `Awwa|Khirbat Bayt `Awwa'|Khirbat Beit `Awwa
+Bayt Liqyā	31.87	35.07	WE/7870657	Beit Liqya|Biet Liqia|Likia|byt lqya
+‘Azzūn	32.17	35.06	WE/7870649	'Azzun|`Azzun
+Qarne Shomeron	32.17	35.08	WE	Ginnot Shomeron|Karnei Shomron|gynwt swmrwn|qareney swomerwon|qrny swmrwn
+‘Aqrabā	32.12	35.35	WE/7870555	'Aqraba|`Aqraba|`Aqrabe
+‘Aşīrah ash Shamālīyah	32.25	35.27	WE/7870555	'Asirah ash Shamaliyah|As Sira ash Shamaliyah|Asira ash Shamaliya|`Asira|`Asira esh Shamaliya|`Asira esh Shamaliye|`Asirah ash Shamaliyah
+Kafr Rā‘ī	32.37	35.15	WE	Kafr Ra'i|Kafr Ra`i|Kufr Ra`i|Raay
+Qaţanah	31.83	35.12	WE/7870654	Katanneh|Qatana|Qatanna|Qatannah|Qatanne|qtnh
+‘Anabtā	32.31	35.12	WE/7870644	'Anabta|`Anabta|`Anabtah|`Anebta
+Qabalān	32.10	35.29	WE/7870555	Kubalan|qblan
+Silwād	31.98	35.26	WE/7870657	slwad
+Khārās	31.61	35.04	WE
+Maythalūn	32.35	35.27	WE/7828733	Maysalun|Meithalun|mythlwn
+Dayr Dibwān	31.91	35.27	WE/7870657	Deir Dibwan|Dier Dibwan|dyr dbwan
+‘Illār	32.37	35.11	WE/7870644	'Illar|`Illar
+Bal‘ā	32.33	35.11	WE/7870644	Bal'a|Bal`a|Bal`ah
+Al Mughrāqah	31.47	34.41	GZ/11184609	Abu Mudayin|abw mdyn|almghraqh
+Bīr Zayt	31.97	35.19	WE/7870657	Az Zayt|Bi'r az Zayt|Bir Zait|Bir Zajt|Bir Zeit|Bir Ziet|Birzeit|Bi’r az Zayt|bi er zai te|biruzeito|byr zyt|byrzyt
+Naḩḩālīn	31.69	35.12	WE/7870463	nhalyn
+An Naşr	31.28	34.30	GZ/7870260	Al Bayk|Al Bayuk|albywk|alnsr
+Za‘tarah	31.67	35.26	WE	Za'tarah|Za `Tara|Za`tarah
+Biddū	31.83	35.15	WE	Beddo|Bidu|bdw
+Jammā‘īn	32.13	35.20	WE	Jamma'in|Djemmain|Jamma`in|Jemma`in
+Dayr Sāmit	31.52	34.97	WE	Khirbat Dayr Samit|Khirbat Deir Samit|dyr samt
+Az Zaytūnīyah	31.95	35.16	WE	Al Mazra`ah al Qibliyah|Al Mazra`at al Qibliyah|El Mazra`a al Qibliya|El Mazra`a el Qibliya|Mazra`a al Qibliya|Mazra`at Bani Harith|alzytwnyt
+Sīlat az̧ Z̧ahr	32.32	35.18	WE/7828733	Saylat ad Dahr|Silat adh Dhahr|Silat edh Dhahr|Silet edh Dhahr|sylt alzhr
+Beit El	31.94	35.22	WE
+‘Abasān al Jadīdah	31.34	34.35	GZ	'Abasan al Jadidah|`Abasan al Jadida|`Abasan al Jadidah|`Abasan as Saghirah
+Ḩablah	32.17	34.98	WE/7870649	Habla|hblt
+Ḩizmā	31.83	35.26	WE	Hizmah|hzma
+Bayt Līd	32.26	35.13	WE/7870644	Beit Leed|Beit Lid|byt lyd
+Birqīn	32.45	35.26	WE	Burqin|brqyn
+Bayt Kāḩil	31.57	35.07	WE	Beit Kahil|byt kahl
+Ḩuwwārah	32.15	35.26	WE	Huwarah|Huwwara|hwart
+Huwara	32.15	35.26	WE/7870555	Hawara|Howwara|Howwarah|Huvara|Huwarah|Huwwarah|Khuvara|fuwara|hwarh|hwart
+‘Awartā	32.16	35.28	WE/7870555	'Awarta|`Awarta
+Ḩūsān	31.71	35.13	WE/7870463	hwsan
+Geva Binyamin	31.85	35.27	WE	Adam
+Dayr Abū Ḑa‘īf	32.46	35.36	WE	Dayr Abu Da'if|Dayr Abu Da`if|Deir Abu Da`if
+Al Fukhkhārī	31.29	34.33	GZ	Al Fakhkhari|El Fukhkhari|alfkhary
+Banī Zayd	32.04	35.10	WE	bny zyd
+Sinjil	32.03	35.27	WE/7870657	Saint Gilles|Sindjil|Sinjel|snjl
+Jannātah	31.67	35.22	WE/7870463	Bayt Faluh|Khirbat Badd Falluh|Khirbat Badd Faluh|byt flwh|jnatt
+Kharbathā al Mişbāḩ	31.89	35.07	WE/7870657	Khirbat al Misbah|Khirbat el Misbah|khrbtha almsbah
+Bet Arye	32.03	35.05	WE
+Banī Zayd ash Shārqīyah	32.05	35.17	WE	Mazari` an Nubani|Mazari` en Nubani|bny zyd alshrqyt
+‘Ajjah	32.36	35.20	WE	'Ajjah
+Kafr ad Dīk	32.07	35.08	WE/7870652
+Kafr Dān	32.48	35.25	WE
+Sālim	32.21	35.33	WE/7870555
+Az Zāwiyah	32.10	35.04	WE/7870652
+Sīrīs	32.33	35.29	WE
+Bīr Nabālā	31.85	35.20	WE
+Qibyah	31.98	35.01	WE/7870657
+Al Judayyidah	32.34	35.30	WE
+Till	32.20	35.21	WE/7870555
+Qedumim	32.21	35.16	WE/7870649
+Wādī as Salqā	31.39	34.36	GZ/7870268
+Kefar Adummim	31.83	35.34	WE
+Ni‘līn	31.95	35.02	WE	Ni'lin
+Al Jīb	31.85	35.18	WE
+Al Mazra‘ah ash Sharqīyah	32.00	35.28	WE	Al Mazra'ah ash Sharqiyah
+Nūbā	31.61	35.03	WE
+Quşrah	32.09	35.33	WE/7870555
+Bayt ‘Ūr at Taḩtā	31.90	35.08	WE	Bayt 'Ur at Tahta
+Alei Zahav	32.07	35.06	WE
+Kafr Thulth	32.15	35.05	WE
+Shuqbā	31.99	35.04	WE
+Bāqah ash Sharqīyah	32.41	35.07	WE
+Dayr Jarīr	31.97	35.29	WE/7870657
+Şānūr	32.36	35.25	WE/7828733
+Barţa‘ah ash Sharqīyah	32.47	35.09	WE	Barta'ah ash Sharqiyah
+Battīr	31.72	35.14	WE/7870463
+Al ‘Awjā	31.95	35.47	WE/7870653	Al 'Awja
+Khirbat Abū Falāḩ	32.02	35.30	WE
+Bayt ‘Anān	31.85	35.11	WE	Bayt 'Anan
+Kafr al Labad	32.30	35.11	WE
+Şaffā	31.91	35.06	WE
+Elqana	32.11	35.03	WE
+Rūjayb	32.19	35.29	WE/7870555
+Qarāwat Banī Ḩasan	32.13	35.10	WE
+Az Zabābidah	32.39	35.32	WE
+Dayr Istiyā	32.13	35.14	WE/7870652
+Bayt Sūrīk	31.82	35.15	WE
+‘Immanu‘el	32.16	35.14	WE	'Immanu'el
+Turmus‘ayyā	32.04	35.29	WE/7870657	Turmus'ayya
+Al Karmil	31.42	35.13	WE
+Al Jiftlik	32.14	35.49	WE/7870653
+‘Anīn	32.50	35.17	WE	'Anin
+Burqah	32.30	35.19	WE
+Dayr Ballūţ	32.07	35.02	WE/7870652
+Arţās	31.69	35.19	WE/7870463
+Kūbar	31.99	35.16	WE
+Brūqīn	32.07	35.10	WE/7870652
+Bayt Dajan	32.19	35.37	WE
+Dayr Abū Mash‘al	32.00	35.07	WE	Dayr Abu Mash'al
+Faqqū‘ah	32.49	35.40	WE	Faqqu'ah
+Khursā	31.48	35.02	WE
+Kafr Qaddūm	32.22	35.14	WE/7870649
+Az Za‘ayyim	31.79	35.27	WE	Az Za'ayyim
+Ar Rīḩīyah	31.47	35.08	WE
+Rummanah	32.52	35.20	WE
+Al Fandaqūmīyah	32.32	35.20	WE/7828733
+Ar Ramāḑīn	31.38	34.91	WE
+Jaba‘	31.86	35.26	WE	Jaba'
+Jayyūs	32.20	35.03	WE/7870649
+Bayt Ībā	32.24	35.21	WE/7870555
+Alon shvut	31.65	35.13	WE
+Kifil Ḩāris	32.12	35.16	WE/7870652
+Rammūn	31.93	35.30	WE/7870657
+‘Ibwayn	32.03	35.20	WE	'Ibwayn
+Far‘ūn	32.29	35.02	WE	Far'un
+Zaytā	32.39	35.05	WE
+Ofra	31.96	35.26	WE/7870657
+Şaydā	32.38	35.12	WE/7870644
+Al Ittiḩād	31.98	35.12	WE
+Ḩāris	32.11	35.14	WE/7870652
+‘Ayn Yabrūd	31.95	35.25	WE	'Ayn Yabrud
+Rābā	32.39	35.38	WE
+Baytīn	31.93	35.24	WE/7870657
+Talfīt	32.09	35.29	WE/7870555
+Kafr Mālik	31.99	35.31	WE
+Yatmā	32.11	35.27	WE/7870555
+‘Ūrīf	32.16	35.22	WE/7870555	'Urif
+Sannīryā	32.13	35.05	WE/7870649
+Juḩr ad Dīk	31.46	34.44	GZ/11184609
+Dūrā al Qar‘	31.96	35.23	WE	Dura al Qar'
+Sabasţīyah	32.28	35.20	WE/7870555
+Şarrah	32.21	35.19	WE/7870555
+Kharbathā Banī Ḩārith	31.95	35.07	WE
+Rantīs	32.03	35.02	WE
+Bayt Imrīn	32.29	35.22	WE
+Umm an Naşr	31.56	34.52	GZ/7870263
+Bayt Sīrā	31.89	35.05	WE
+Dayr Sharaf	32.25	35.19	WE/7870555
+Qarāwat Banī Zayd	32.05	35.13	WE
+Mevo H̱oron	31.85	35.04	WE
+‘Azmūţ	32.22	35.31	WE/7870555	'Azmut
+Ţallūzah	32.27	35.29	WE/7870555
+Bayt Maqdum	31.54	34.97	WE/7870658
+al-Kum	31.53	34.96	WE/7870658
+Şarţah	32.10	35.09	WE/7870652
+Būrīn	32.18	35.25	WE/7870555
+Ganei Modi'in	31.93	35.02	WE
+Kafr Jammāl	32.23	35.04	WE
+Al Bādhān	32.26	35.33	WE
+Ḩajjah	32.20	35.13	WE
+Al Lubban ash Sharqīyah	32.07	35.24	WE
+Jalbūn	32.46	35.42	WE
+Kafr Qallīl	32.19	35.28	WE/7870555
+Qaryūt	32.07	35.29	WE
+Al Burj	31.44	34.92	WE
+Kufayrit	32.44	35.20	WE
+Faḩmah	32.38	35.18	WE
+Immātīn	32.19	35.16	WE/7870649
+‘Aşīrah al Qiblīyah	32.18	35.22	WE/7870555	'Asirah al Qibliyah
+Al Mughayyir	32.02	35.35	WE
+Tayāsīr	32.34	35.40	WE/7870648
+Neve Daniel	31.68	35.14	WE
+‘Aynabūs	32.15	35.25	WE	'Aynabus
+Nazlat ‘Īsá	32.42	35.06	WE	Nazlat 'Isa
+‘Ez Efrayim	32.12	35.05	WE	'Ez Efrayim
+An Nazlah	31.53	34.48	GZ/7870263
+Jīt	32.21	35.17	WE
+‘Aţārah	32.00	35.20	WE	'Atarah
+Burqah	31.90	35.25	WE/7870657
+As Sāwiyah	32.09	35.26	WE
+Rābūd	31.44	35.02	WE
+Yāşīd	32.30	35.28	WE/7870555
+Nayot	31.80	35.25	WE/7870654
+Dayr al Ḩaţab	32.22	35.32	WE/7870555
+Mislīyah	32.39	35.29	WE
+Yaqqir	32.15	35.12	WE
+Al Mughayyir	32.42	35.38	WE
+Shūfah	32.28	35.08	WE
+Dūmā	32.06	35.37	WE
+Khallat ad Dār	31.50	35.11	WE
+Mardā	32.11	35.20	WE/7870652
+Al ‘Araqa	32.47	35.20	WE/7828733	Al 'Araqa
+Bayt ‘Amrah	31.45	35.05	WE	Bayt 'Amrah
+Aţ Ţaybah	32.51	35.19	WE
+Rās ‘Aţīyah	32.16	34.99	WE	Ras 'Atiyah
+Majdal Banī Fāḑil	32.08	35.36	WE
+Dayr as Sūdān	32.03	35.15	WE
+Zaytā Jammā‘īn	32.14	35.19	WE	Zayta Jamma'in
+Bazzāryah	32.31	35.17	WE
+Jinşāfūţ	32.18	35.13	WE/7870649
+Zubūbah	32.54	35.22	WE/7828733
+Rāfāt	31.87	35.19	WE
+Al Rashaydeh	31.75	35.35	WE/7870654
+Al Judayrah	31.86	35.20	WE
+‘Ābūd	32.02	35.07	WE	'Abud
+Dayr Ibzī‘	31.92	35.12	WE	Dayr Ibzi'
+Rāmīn	32.29	35.15	WE/7870644
+Al Jalamah	32.51	35.31	WE
+Al Qubaybah	31.84	35.14	WE
+Masḩah	32.11	35.05	WE/7870652
+‘Arrānah	32.50	35.32	WE	'Arranah
+Jalqamūs	32.42	35.36	WE
+Rāfāt	32.08	35.04	WE/7870652
+Ash Shaykh Sa‘d	31.74	35.26	WE/7870654	Ash Shaykh Sa'd
+Iktābah	32.33	35.05	WE/7870644
+Dayr Qiddīs	31.95	35.04	WE
+Pedu’el	32.06	35.05	WE	Pedu'el
+Pesagot	31.90	35.22	WE/7870657
+Al Majd	31.48	34.95	WE
+Aş Şūrrah	31.47	35.00	WE
+Dayr al ‘Asal al Fawqā	31.47	34.94	WE	Dayr al 'Asal al Fawqa
+Zawātā	32.25	35.23	WE/7870555
+‘Anzah	32.36	35.22	WE	'Anzah
+Al Muşaddar	31.41	34.38	GZ/7870268
+Barqan	32.11	35.11	WE
+Bayt ‘Īnūn	31.56	35.12	WE	Bayt 'Inun
+Azun Atme	32.12	35.02	WE/7870649
+Mādamā	32.19	35.23	WE/7870555
+Bayt Iksā	31.82	35.18	WE
+Ash Shuhadā’	32.43	35.27	WE	Ash Shuhada'
+Kafr ‘Ayn	32.05	35.12	WE	Kafr 'Ayn
+Jifnā	31.96	35.21	WE/7870657
+Qūşīn	32.24	35.18	WE/7870555
+Bil‘īn	31.93	35.07	WE	Bil'in
+Jammālah	31.97	35.09	WE
+Rās Karkar	31.94	35.11	WE
+Imrīsh	31.47	35.01	WE
+Bayt Duqqū	31.86	35.13	WE
+Yiẕhar	32.17	35.24	WE/7870555
+Bāqat al Ḩaţab	32.20	35.11	WE/7870649
+Bardalah	32.39	35.48	WE/7870648
+Yāsūf	32.11	35.24	WE/7870652
+Ūşarīn	32.12	35.31	WE
+Mirkah	32.40	35.24	WE
+Har Gillo	31.72	35.17	WE/7870463
+An Naşşārīyah	32.24	35.39	WE
+Qedar	31.75	35.31	WE
+‘Ayn ‘Arīk	31.91	35.14	WE/7870657	'Ayn 'Arik
+Bat A'in	31.66	35.10	WE
+An Nāqūrah	32.27	35.20	WE
+Shuyūkh al ‘Arrūb	31.62	35.14	WE	Shuyukh al 'Arrub
+An Nazlah ash Sharqīyah	32.41	35.11	WE
+H̱allamish	32.00	35.12	WE
+Jūrat ash Sham‘ah	31.65	35.17	WE	Jurat ash Sham'ah
+Ma‘ale Mikhmas	31.88	35.31	WE	Ma'ale Mikhmas
+Mikhmās	31.87	35.28	WE
+Al Lubban al Gharbī	32.04	35.04	WE
+Kafr ‘Abbūsh	32.22	35.09	WE/7870649	Kafr 'Abbush
+‘Arab ar Rashāydah	31.57	35.23	WE	'Arab ar Rashaydah
+Aţ Ţaybah	31.95	35.30	WE/7870657
+Bayt Qād	32.47	35.36	WE
+Az Zubaydāt	32.17	35.53	WE
+Wādī Raḩḩāl	31.67	35.17	WE
+Khallat an Nu‘mān	31.72	35.24	WE	Khallat an Nu'man
+Khallat Ḩamāmah	31.72	35.19	WE/7870463
+Khallat al Mayyah	31.44	35.14	WE
+Abū Qashsh	31.95	35.18	WE
+Jūrīsh	32.10	35.32	WE
+Budrus	31.97	34.99	WE
+‘Almon	31.83	35.30	WE	'Almon
+Karmah	31.45	35.03	WE
+Farkhah	32.07	35.15	WE/7870652
+Aţ Ţīrah	31.87	35.13	WE
+H̱innanit	32.48	35.17	WE
+Marāḩ Rabbāḩ	31.63	35.19	WE
+Suseya	31.39	35.11	WE
+Bīr al Bāshā	32.42	35.23	WE/7828733
+Al Midyah	31.94	35.01	WE
+Al Ḩīlah	31.47	35.11	WE
+Ma‘ale Efrayim	32.07	35.40	WE	Ma'ale Efrayim
+Itamar	32.17	35.31	WE
+An Nuway‘imah	31.89	35.44	WE/7870653	An Nuway'imah
+‘Ajjūl	32.02	35.18	WE	'Ajjul
+Bayt Ta‘mar	31.68	35.24	WE	Bayt Ta'mar
+Al Buq‘ah	31.54	35.14	WE	Al Buq'ah
+Sal‘it	32.24	35.05	WE	Sal'it
+Qalandiyā	31.86	35.21	WE
+An Nabī Ilyās	32.18	35.02	WE/7870649
+Wādī Fūkīn	31.71	35.10	WE/7870463
+Kefar ‘Eẕyon	31.65	35.12	WE	Kefar 'Ezyon
+Al Jāniyah	31.94	35.12	WE
+Al ‘Aţţārah	32.33	35.16	WE	Al 'Attarah
+‘Ayn al Bayḑā	32.38	35.51	WE	'Ayn al Bayda
+Qalqas	31.49	35.10	WE
+Qīrah	32.12	35.17	WE/7870652
+Kafr Qūd	32.46	35.23	WE
+Ūdalah	32.15	35.28	WE
+Rosh Ẕurim	31.67	35.13	WE
+Bayt Ḩasan	32.24	35.40	WE
+Kafr Şūr	32.24	35.06	WE/7870649
+Bruchin	32.08	35.09	WE
+Khallat Şāliḩ	31.42	35.12	WE
+Kafr Zībād	32.23	35.07	WE/7870649
+Al Faşāyil	32.03	35.44	WE/7870653
+Bayt Wazan	32.23	35.22	WE
+Al Hāshimīyah	32.46	35.22	WE
+Otniel	31.44	35.03	WE
+Karme Ẕur	31.61	35.10	WE
+Surdā	31.94	35.20	WE/7870657
+Al Manīyah	31.62	35.22	WE
+Bayt Amīn	32.13	35.02	WE
+Al ‘Aqrabānīyah	32.25	35.38	WE	Al 'Aqrabaniyah
+Ti‘innik	32.52	35.22	WE	Ti'innik
+Umm at Tūt	32.43	35.34	WE
+Shaked	32.47	35.17	WE
+Bayt ar Rūsh al Fawqā	31.45	34.93	WE
+Ar Rāmah	32.36	35.17	WE
+Umm Salmūnah	31.64	35.17	WE
+Zabdah	32.45	35.13	WE
+An Nazlah al Gharbīyah	32.40	35.08	WE/7870644
+Shave Shomeron	32.26	35.18	WE
+Al Jārūshīyah	32.35	35.05	WE
+Ţūrah al Gharbīyah	32.47	35.15	WE
+Iskākā	32.10	35.22	WE/7870652
+Qilā‘ Zaytā	31.55	35.12	WE	Qila' Zayta
+Dayr Ghazālah	32.50	35.35	WE
+Ḩattā	31.62	35.02	WE
+Dayr Niz̧ām	32.00	35.11	WE
+Bayt ‘Ūr al Fawqā	31.89	35.12	WE	Bayt 'Ur al Fawqa
+Kafr Lāqif	32.18	35.09	WE/7870649
+‘Aslah	32.17	35.04	WE/7870649	'Aslah
+Sikkah	31.49	34.94	WE
+Umm Laşafā	31.44	35.16	WE
+Zīf	31.47	35.14	WE
+Shabtīn	31.97	35.05	WE
+‘Ayn ad Duyūk al Fawqā	31.89	35.43	WE/7870653	'Ayn ad Duyuk al Fawqa
+Umm ad Daraj	31.45	35.20	WE
+‘Ayn Qīniyā	31.93	35.15	WE	'Ayn Qiniya
+‘Arabbūnah	32.51	35.36	WE	'Arabbunah
+Al Ma‘şarah	31.66	35.18	WE	Al Ma'sarah
+Ad Dayrāt	31.44	35.16	WE
+Wādī an Nīş	31.65	35.16	WE
+Az Zāwiyah	32.38	35.23	WE
+‘Irāq Būrīn	32.20	35.24	WE/7870555	'Iraq Burin
+Kurzah	31.44	35.00	WE
+Saffārīn	32.26	35.11	WE
+Al Funduq	32.19	35.14	WE
+Badiw al Mu‘arrajāt	31.93	35.32	WE	Badiw al Mu'arrajat
+Şīr	32.36	35.32	WE
+Jiljīlīyā	32.03	35.22	WE
+‘Arab al Jahālīn	31.76	35.28	WE	'Arab al Jahalin
+‘Izbat Salmān	32.14	35.00	WE	'Izbat Salman
+Marj Na‘jah	32.18	35.54	WE	Marj Na'jah
+Wādī ash Shājinah	31.47	35.03	WE
+‘Ayn Sīnyā	31.97	35.23	WE	'Ayn Sinya
+Nazlat ash Shaykh Zayd	32.46	35.18	WE
+Bayt Ijzā	31.85	35.15	WE
+Al Ka‘ābinah (Tajammu‘ Badawī)	31.81	35.33	WE	Al Ka'abinah (Tajammu' Badawi)
+Al Buwayrah	31.49	35.12	WE
+Marāḩ Ma‘allā	31.65	35.17	WE	Marah Ma'alla
+Bi’r ‘Awnah	31.72	35.18	WE/7870463	Bi'r 'Awnah
+Yabrūd	31.97	35.25	WE
+Far‘atā	32.19	35.17	WE/7870649	Far'ata
+Ḩadb al ‘Alqah	31.46	34.99	WE	Hadb al 'Alqah
+Falāmyah	32.22	35.02	WE/7870649
+Ţarrāmah	31.48	35.03	WE
+Burhām	31.99	35.17	WE
+Umm Şafā	32.01	35.16	WE/7870657
+Al Buwayb	31.46	35.15	WE
+Khashm ad Daraj	31.42	35.24	WE
+Khallat al Lūzah	31.67	35.20	WE
+‘Arab al Furayjāt	31.36	34.92	WE	'Arab al Furayjat
+Umm Dār	32.46	35.14	WE
+Dayr al ‘Asal at Taḩtā	31.47	34.94	WE	Dayr al 'Asal at Tahta
+Ath Thaghrah	32.33	35.39	WE
+Ar Rās	32.25	35.06	WE/7870649
+An Nabī Şāliḩ	32.02	35.12	WE
+Umm al Khayr	31.43	35.20	WE
+Al Khuljān	32.45	35.14	WE
+Karney Shomron	32.17	35.10	WE

@@ -1,0 +1,314 @@
+=01	Aizkraukle Municipality
+=01/0320201	Aizkraukle
+=01/0321007	Jaunjelgava
+=01/0321413	Pļaviņas
+=01/0326160	Kokneses pagasts
+=01/0327170	Neretas pagasts
+=01/0328200	Skrīveru pagasts
+=02	Alūksne Municipality
+=02/0360201	Alūksne
+=03	Balvi Municipality
+=03/0380201	Balvi
+=03/0381615	Viļaka
+=04	Bauska Municipality
+=04/0400201	Bauska
+=04/0406400	Iecavas pagasts
+=04/0407776	Rundāles pagasts
+=04/0409594	Vecumnieku pagasts
+=05	Cēsis Municipality
+=05/0420201	Cēsis
+=05/0421211	Līgatne
+=05/0424746	Drabešu pagasts
+=05/0427372	Priekuļu pagasts
+=05/0427580	Stalbes pagasts
+=05/0429392	Vecpiebalgas pagasts
+=06	Daugavpils
+=08	Dobele Municipality
+=08/0460201	Dobele
+=08/0460805	Auce
+=08/0468988	Tērvetes pagasts
+=09	Gulbene Municipality
+=09/0500201	Gulbene
+=10	Jēkabpils Municipality
+=10/0560805	Aknīste
+=10/0561815	Viesīte
+=10/0568786	Salas pagasts
+=11	Jelgava
+=11/0090000	Jelgava
+=12	Jelgava Municipality
+=12/0540258	Kalnciema pagasts
+=12/0540286	Valgundes pagasts
+=12/0540290	Vilces pagasts
+=12/0546766	Ozolnieku pagasts
+=13	Jūrmala
+=13/0130000	Jūrmala
+=14	Krāslava Municipality
+=14/0600201	Krāslava
+=14/0601009	Dagda
+=15	Kuldīga Municipality
+=15/0620201	Kuldīga
+=15/0620246	Ēdoles pagasts
+=15/0621209	Skrunda
+=15/0624200	Alsungas novads
+=16	Liepaja
+=16/0170000	Liepāja
+=18	Limbaži Municipality
+=18/0660201	Limbaži
+=18/0661007	Aloja
+=18/0661017	Staicele
+=18/0661405	Ainaži
+=18/0661415	Salacgrīva
+=19	Ludza Municipality
+=19/0680201	Ludza
+=19/0681009	Kārsava
+=19/0681817	Zilupe
+=20	Madonas novads
+=20/0700201	Madona
+=20/0700268	Liezēres pagasts
+=20/0700282	Ošupes pagasts
+=20/0700807	Cesvaine
+=20/0701413	Lubāna
+=20/0705554	Ērgļu pagasts
+=21	Ogre
+=21/0740201	Ogre
+=21/0740605	Ikšķile
+=21/0741009	Ķegums
+=21/0741413	Lielvārde
+=22	Preiļu novads
+=22/0604342	Aglonas pagasts
+=22/0760201	Preiļi
+=22/0766362	Riebiņu pagasts
+=23	Rēzekne
+=23/0210000	Rēzekne
+=24	Rēzekne Municipality
+=24/0781817	Viļāni
+=25	Riga
+=25/0010000	Rīga
+=27	Saldus Rajons
+=27/0840201	Saldus
+=27/0840625	Cieceres pagasts
+=28	Talsu novads
+=28/0880201	Talsi
+=28/0880213	Sabile
+=28/0880215	Stende
+=28/0880217	Valdemārpils
+=28/0885150	Dundagas pagasts
+=28/0887600	Mērsraga novads
+=28/0888301	Rojas novads
+=29	Tukums Municipality
+=29/0900201	Tukums
+=29/0901211	Kandava
+=29/0905166	Lapmežciema pagasts
+=29/0905182	Smārdes pagasts
+=29/0905756	Jaunpils pagasts
+=30	Valka
+=30/0940201	Valka
+=31	Valmiera
+=31/0250000	Valmiera
+=31/0941813	Seda
+=31/0941817	Strenči
+=31/0960264	Kocēnu pagasts
+=31/0961011	Mazsalaca
+=31/0961615	Rūjiena
+=31/0964762	Kauguru pagasts
+=31/0967170	Matīšu pagasts
+=31/0967372	Naukšēnu pagasts
+=32	Ventspils
+=32/0270000	Ventspils
+=33	Ventspils Municipality
+=33/0980213	Piltene
+=33/0980256	Popes pagasts
+=33/0980270	Ugāles pagasts
+=34	Ādaži
+=34/0804400	Ādažu novads
+=34/0805200	Carnikavas novads
+=80	Ķekava
+=80/0800605	Baldone
+=80/0800807	Baloži
+=80/0800870	Ķekavas pagasts
+=90	Līvāni
+=90/0761211	Līvāni
+=95	Mārupe
+=95/0804948	Babītes pagasts
+=95/0807600	Mārupes novads
+=A2	Olaine
+=A2/0801009	Olaine
+=AN	Augšdaugava Municipality
+=AN/0440286	Skrudalienas pagasts
+=AN/0440807	Ilūkste
+=B5	Ropaži Municipality
+=B5/0801817	Vangaži
+=B5/0806000	Garkalnes pagasts
+=B5/0808400	Ropažu pagasts
+=B5/0809600	Stopiņu pagasts
+=C3	Salaspils Municipality
+=C3/0801211	Salaspils
+=C5	Saulkrasti Municipality
+=C5/0801413	Saulkrasti
+=C7	Sigulda Municipality
+=C7/0801615	Sigulda
+=C7/0801864	Inčukalna pagasts
+=C7/0806968	Krimuldas pagasts
+=D1	Smiltene Municipality
+=D1/0360805	Ape
+=D1/0427776	Raunas pagasts
+=D1/0941615	Smiltene
+=DN	South Kurzeme Municipality
+=DN/0640605	Aizpute
+=DN/0640807	Durbe
+=DN/0640888	Tadaiķu pagasts
+=DN/0641009	Grobiņa
+=DN/0641413	Pāvilosta
+=DN/0641615	Priekule
+=DN/0647978	Nīcas pagasts
+=DN/0648584	Rucavas pagasts
+=DN/0649392	Vaiņodes pagasts
+=E1	Varakļāni Municipality
+=E1/0701817	Varakļāni
+Riga	56.95	24.11	25/0010000	Reiga|Rigae|Rige|Rigg-a|Rigo|Riia|Riigaa|Riika|Rija|Riqa|Ryga|li jia|liga|ri ka|rika|rygh|rygha|ryja
+Daugavpils	55.88	26.53	06	Borisoglebsk|Daugaupil|Daugaupils|Daugawpils|Daugpelis|Daugpilis|Daugpils|Duenaburg|Duneburgum|Dvinograd|Dvinopol|Dvinsk
+Liepāja	56.50	21.01	16/0170000	Leepaja|Lepaya|Libau|Libava|Liepagia|Liepaiya|Liepaya|Liepoja|Lietaja|Lietaya|Lijepaja|Lipawa
+Jelgava	56.65	23.71	11/0090000	Elgava|Iyelgava|Jelgawa|Mitau|Mitava|Mitawa|Yelgava|ierugavua|jelagabha|jelagava|jlgawa|ylgawa
+Jūrmala	56.97	23.77	13/0130000	Riga Beach|Riga-Strand|Rigas Iurmala|Rigas Jormalas Pilseta|Rigas Jurmala|Rigas Yurmala|Rigastrand|Rizhskoye Vzmor'ye|Yuomala|Yurmala|jrmala|juramala
+Ventspils	57.39	21.56	32/0270000	Ventograd|Ventopol|Ventspil|Ventspilis|Vindau|Vindava|Wentspils|Windau|bhentaspilasa|fntsbyls|vaintasapilasa|ventsapilsa
+Rēzekne	56.51	27.34	23/0210000	Rehzehkneh|Rezhitsa|Rezne|Riezekne|Rositten|Ryezhitsa|Rzezyca|lei ze ke nei|lejekeune|rejekane|rezekane|rezekine
+Valmiera	57.54	25.43	31/0250000	Valmeena|Valmeera|Valmeira|Valmera|Valmieras|Valmijera|Vol'mar|Wolmar|balmiela|bhalamiyera|falmyra|valami'ara
+Ogre	56.82	24.61	21/0740201	Uogre|agre|awghry|awgrh|awgry|ogure
+Jēkabpils	56.50	25.86	10	Ekabpils|Jakobstadt|Jakubmists|Jekabopol|Jekabpeles|Jekabpilis|Jekapil|Jiekabpelis|iekabupirusu|jekabapilasa|jekabapilsa|jikabapilasa
+Mārupe	56.91	24.05	95/0807600	marph|marwyb
+Salaspils	56.86	24.37	C3/0801211	Kirchholm|Kircholm|Kirkholm|Salaspeles|Salaspil|Salaspilis|Salaspol|sa la si pi er si|salasapilasa|salasbyls|salaspilasa|salaspilsa
+Dārzciems	56.95	24.17	25/0010000
+Tukums	56.97	23.16	29/0900201	Tuckum|Tukamo|Tukkum|Tukum|Tukumas|Tukumes|toukumusu|tu ku mu si|tukumasa|tukumsa|tukumseu|twkwms
+Cēsis	57.31	25.27	05/0420201	Cesys|Ciesis|Kies|Sesis|Tsesis|Venden|Wenden|cai xi si|chesiseu|chyss|sesisa|sesisi
+Bolderaja	57.03	24.06	25/0010000	Bol'deraa|Bolderaa|Bolderaj
+Sigulda	57.15	24.86	C7/0801615	Segewold|Segolda|Zygwold|sigulada|suiguruda|syghwlda|sygwlda|sygwldh|xi gu er da
+Mežciems	56.97	24.23	25/0010000	Gailumuiza|Mezhciems
+Daugavgrīva	57.04	24.04	25/0010000	Dinamjunde|Duenamuende|Dynemunt|Dünamünde|Ust'-Dvinsk
+Kuldīga	56.97	21.96	15/0620201	Goldingen|Kuldigas|Kuldyga|ku er di jia|kuladiga|kurudiga|kwldyga|kwldygha
+Bauska	56.41	24.19	04/0400201	Baouska|Bausk|Bauske|Bosko|ba'uska|bao si ka|basaka|bausaka|bauseuka|bausuka|bawska
+Olaine	56.80	23.94	A2/0801009	Olajne|Olayne|awlayn|awlyn|ola'ina|olaina|olena|orain
+Preiļi	56.29	26.72	22/0760201	Prehjli|Preila|Preiliai|Prejli|Preli|Preyli|Prieli|bryly|peuleilli|pre'ili|pryly|pu lei li
+Saldus	56.66	22.49	27/0840201	Frauenburg|Saldos|sa er du si|saladasa|saladusa|salduseu|saldws|sarudousu
+Talsi	57.25	22.58	28/0880201	Tal'sen|Talsai|Talse|Talsen|Talsy|Telsy|ta er xi|talasi|tarushi
+Dobele	56.62	23.28	08/0460201	Doblen|Doubele|Duobele|dobelle|dobere|duo bei lai|dwbl|dwbl  ltwny|dwblh
+Aizpute	56.72	21.60	DN/0640605	Aispute|Ajzpute|Ayzpute|Gazenpot|Hasenpot|Hasenpoth|Hazenpot
+Čiekurkalns	56.98	24.17	25/0010000	Chiekurkalns|Tsiyekurkalns
+Karosta	56.55	21.01	16/0170000	Kara Osta|Karaosta|Karya Osta|Port Aleksandra III
+Ikšķile	56.83	24.50	21/0740605	Ikshkile|Ikshtile|Ykskylae|Ykskylä
+Ludza	56.53	27.72	19/0680201	Loutza|Lucyn|Ludsen|Ludze|Lyutsin|lu zha|ludaja|ludaza|ludiza|luja|lwdza|lwdzh
+Dreiliņi	56.94	24.24	25	Drejlini|Rump'i|Rumpa|Rumpji|Rumpmuiza|Rumpmuyzha Myza|Rump’i
+Krāslava	55.90	27.17	14/0600201	Dynasaiforgardr|Dynasaiforgarðr|Kraaslava|Krasdava|Kraslau|Kraslaw|Krasław|Kreslau|Kreslavka|Kreslawka|Kruoslova|karasalava
+Līvāni	56.35	26.18	90/0761211	Leivuons|Livane|Livany|Lyvanai|li wa ni|libhani|lyfany|lywany|lywny|rivuani
+Baloži	56.88	24.12	80/0800807	Balozhi|Rollbusch
+Ādaži	57.07	24.34	34/0804400	Adazhi|adaji|adazy
+Gulbene	57.18	26.75	09/0500201	Alt-Schwaneburg|Golbene|Gulbehneh|ghwlbyn|glbyn|gu er bei nei|gulabene|gurubene|gwlbn
+Aizkraukle	56.60	25.26	01/0320201	Aizkraukles Muiza|Ajzkraukle|Ajzkraukleh|Ascheraden|Asscrade|Ayzkraukle|a'ijakra'ukale|ai zi ke lao ke lei|aiseukeulaukeulle|aizukuraukure|ayzakrawkl|ayzkrawkl
+Krustpils	56.51	25.86	10	Kreutzburg|Krustpilis|Krystapils|Kryzborg
+Madona	56.85	26.22	20/0700201	Maduona|ma duo na|madonawa|madwna|madwna  ltwny|maidona
+Limbaži	57.51	24.72	18/0660201	Lemsal|Lemsalu|Lemzal|Limbaz|Limbaze|Limbazhi|Limbaziai|limabazi|limbaji|lin ba ri|lmbazy|lymbajy
+Alūksne	57.42	27.05	02/0360201	Alksne|Alouksne|Aluksneh|Marienburg|a lu ke si nei|allugseune|alukasana|aluksane|alwksnh|alwksny|arukusune
+Ulbroka	56.94	24.30	B5/0809600	Sarkanmuiza|Ulbroke|albrwka|awlbrwka|ulabaroka|ulabroka|uruburoka
+Lielvārde	56.72	24.81	21/0741413	Liyelvarde|li ye er wa er dai|lielbaleude|lyfardy|lylwardh|ryeruvuade
+Balvi	57.13	27.27	03/0380201	Balvai|Balve|Balvy|Bolowsk|Bolvi|ba er wei|balavi|balbhi|balbi|balfy|balwy|balwy  ltwny
+Ķekava	56.83	24.23	80/0800870	Liel Kekava|Tekava|kekabha|kekavua|khkawa|kykafa|kykawa
+Kārsava	56.78	27.69	19/0681009	Korsovka|Korsowka
+Smiltene	57.42	25.90	D1/0941615	Smilten|samilatane|smilatene|smyltnh|smyltyn|smyltyny|sumirutene
+Valka	57.78	26.01	30/0940201
+Aloja	57.77	24.88	18/0661007
+Mežaparks	57.00	24.16	25/0010000
+Iecava	56.60	24.21	04/0406400
+Grobiņa	56.54	21.17	DN/0641009
+Baldone	56.74	24.40	80/0800605
+Jaunmārupe	56.87	23.94	95/0807600
+Ozolnieki	56.69	23.78	12/0546766
+Tērvete	56.48	23.39	08/0468988
+Kandava	57.04	22.77	29/0901211
+Vangaži	57.09	24.54	B5/0801817
+Saulkrasti	57.26	24.41	C5/0801413
+Nīca	56.35	21.06	DN/0647978
+Piņķi	56.94	23.91	95/0804948
+Berģi	56.99	24.30	25/0010000
+Koknese	56.65	25.44	01/0326160
+Pļaviņas	56.62	25.73	01/0321413
+Brocēni	56.68	22.57	27/0840625
+Viļāni	56.55	26.92	24/0781817
+Rūjiena	57.90	25.33	31/0961615
+Kalnciems	56.80	23.62	12/0540258
+Aknīste	56.16	25.75	10/0560805
+Salacgrīva	57.75	24.36	18/0661415
+Skrīveri	56.65	25.12	01/0328200
+Jaunciems	57.04	24.17	25/0010000
+Drabeši	57.24	25.28	05/0424746
+Ērgļi	56.90	25.64	20/0705554
+Jumprava	56.68	24.97	21
+Auce	56.46	22.90	08/0460805
+Vecrīga	56.95	24.10	25/0010000
+Priekuļi	57.31	25.36	05/0427372
+Tīreļi	56.84	23.59	12/0540286
+Vecumnieki	56.61	24.52	04/0409594
+Ķegums	56.75	24.72	21/0741009
+Ilūkste	55.98	26.30	AN/0440807
+Inčukalns	57.10	24.69	C7/0801864
+Jaunjelgava	56.61	25.08	01/0321007
+Lubāna	56.90	26.72	20/0701413
+Zilupe	56.39	28.12	19/0681817
+Mērsrags	57.34	23.12	28/0887600
+Priekule	56.45	21.59	DN/0641615
+Roja	57.50	22.81	28/0888301
+Dagda	56.10	27.54	14/0601009
+Skrunda	56.68	22.02	15/0621209
+Dundaga	57.50	22.35	28/0885150
+Varakļāni	56.61	26.75	E1/0701817
+Engure	57.16	23.23	29
+Stende	57.14	22.53	28/0880215
+Ugāle	57.27	22.03	33/0980270
+Viesīte	56.35	25.56	10/0561815
+Vilce	56.42	23.55	12/0540290
+Sabile	57.05	22.57	28/0880213
+Nereta	56.20	25.31	01/0327170
+Ainaži	57.86	24.36	18/0661405
+Cesvaine	56.97	26.31	20/0700807
+Viļaka	57.18	27.67	03/0381615
+Valdemārpils	57.37	22.59	28/0880217
+Mazsalaca	57.86	25.05	31/0961011
+Seda	57.65	25.75	31/0941813
+Jaunaglona	56.16	27.01	22
+Liezēre	57.02	26.06	20/0700268
+Jaunpils	56.73	23.01	29/0905756
+Līgatne	57.23	25.04	05/0421211
+Ēdole	57.02	21.69	15/0620246
+Strenči	57.63	25.69	31/0941817
+Zaķumuiža	56.97	24.48	B5/0808400
+Alsunga	56.98	21.56	15/0624200
+Pilsrundāle	56.43	23.99	04/0407776
+Aglona	56.13	27.01	22/0604342
+Ošupe	56.85	26.74	20/0700282
+Pāvilosta	56.89	21.19	DN/0641413
+Piltene	57.22	21.67	33/0980213
+Silene	55.75	26.79	AN/0440286
+Staicele	57.84	24.75	18/0661017
+Kalngale	57.08	24.16	34/0805200
+Ape	57.54	26.69	D1/0360805
+Smārde	56.95	23.34	29/0905182
+Milzkalne	56.98	23.23	29/0905182
+Bukulti	57.02	24.26	25/0010000
+Ragaciems	57.02	23.50	29/0905166
+Subate	56.01	25.91	AN
+Vecpiebalga	57.06	25.82	05/0429392
+Beberbeķi	56.94	23.96	25/0010000
+Pope	57.40	21.85	33/0980256
+Durbe	56.59	21.37	DN/0640807
+Rucava	56.16	21.16	DN/0648584
+Garkalne	57.04	24.42	B5/0806000
+Kocēni	57.52	25.34	31/0960264
+Lieģi	56.58	21.33	DN/0640888
+Matīši	57.70	25.16	31/0967170
+Mūrmuiža	57.47	25.49	31/0964762
+Naukšēni	57.88	25.46	31/0967372
+Ragana	57.18	24.71	C7/0806968
+Rauna	57.33	25.61	D1/0427776
+Riebiņi	56.34	26.80	22/0766362
+Sala	56.51	25.76	10/0568786
+Stalbe	57.37	25.03	05/0427580
+Vaiņode	56.42	21.85	DN/0649392
+Zelmeņi	56.45	23.35	08/0468988

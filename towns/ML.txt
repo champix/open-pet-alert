@@ -1,0 +1,120 @@
+=01	Bamako
+=03	Kayes
+=03/7701481	Kayes Cercle
+=03/7701501	Kita Cercle
+=04	Mopti
+=05	Ségou
+=05/7701202	Segou
+=05/7701496	Bla
+=05/8631514	Cercle de Niono
+=05/8631515	Cercle de Macina
+=06	Sikasso
+=06/7670554	Koutiala Cercle
+=06/7701502	Bougouni Cercle
+=06/8631512	Cercle de Kadiolo
+=07	Koulikoro
+=07/7701199	Kati Cercle
+=07/7701503	Koulikoro
+=08	Tombouctou
+=08/7701473	Dire
+=09	Gao
+=09/8631537	Cercle de Bourem
+=09/8631538	Ansongo Cercle
+=10	Kidal
+=12070575	Taoudénit
+=12070577	Ménaka
+=12070577/8631539	Cercle de Ménaka
+Bamako	12.61	-7.98	01	Bamaco|Bamaco - Bamako|Bamakas|Bamaku|Bammaco|Bammako|Mpamako|ba ma ke|bamakw|bmqw
+Sikasso	11.32	-5.67	06	Sikasas|Sikaso|shikaso|sykasw|xi ka suo
+Koutiala	12.39	-5.47	06	Kucala|Kutiala|ku jia la
+Ségou	13.44	-6.26	05/7701202	Segi|Segoukoro|Segu|Senkou|sai gu|sgw|syghw|sygw|syjw
+Kayes	14.45	-11.44	03/7701481	Kaes|Kagies|Kajes|Kajesas|Kayi|ka yi|ka'esa|kai|kay|kayesa|kayesi|kays|keseu|kyz
+Mopti	14.48	-4.18	04	Moptis|Moti|mapti|mbty|mo pu ti|mobti|mopati|moputi|mwbty|mwpty
+Kalaban-Koro	12.57	-8.02	01	Kalaba|Kalaban Koro|Kalabancoro
+Gao	16.27	-0.04	09	Gawo|Nkao|ga'o|gaw|gayw|ghaw|jaw|jia ao|ka xo
+Kati	12.74	-8.07	07	Kati Ville|Katis|ka di|katy
+San	13.30	-4.90	05
+Bougouni	11.42	-7.48	06	Bougoum|Buguni|Bugunin
+Timbuktu	16.77	-3.01	08	Timbocto|Timboctu|Timboektoe|Timbouctou|Timbuctoo|Timbuctu|Timbuktuo|Timpouktou|Tiombuctu|Tombouctou|Tombuctu|Tombuktu
+Kita	13.04	-9.49	03
+Dialakorodji	12.70	-7.96	07	Dialakoroji
+Koulikoro	12.86	-7.56	07	Koulikoro-Liberte|Kulikoras|Kulikoro|kaulikoro|ku li ke luo|kulikwero|kullikolo|kurikoro|kwlykwrw
+Fana	12.78	-6.96	07
+Markala	13.68	-6.07	05/7701202	Marakala
+Niono	14.25	-5.99	05/8631514
+Nioro	15.23	-9.59	03	Nioro du Sahel|Nioro-du-Sahel|Noiro|Ɲooro
+Pèlèngana	13.43	-6.22	05/7701202	Flangana|Palenguena|Pelenguena|Pelennguena
+Kolokani	13.57	-8.03	07	Kokolani
+Bourem	16.95	-0.35	09	Burem
+Sangarébougou	12.71	-7.90	07/7701199
+Massiogo	10.31	-6.11	06/8631512
+Djenné	13.91	-4.55	04	Dzhene|Jene|jnh
+Kidal	18.44	1.41	10	Kidal'|Kidali|Kidalis|Kintal|ji da er|kidala|kidaru|kydal
+Kadiolo	10.55	-5.77	06	Kajolo
+Douentza	15.01	-2.95	04	Douenza|Duwanza
+Bla	12.95	-5.76	05/7701496	Bila
+Moninnpébougou	14.15	-5.52	05	Manimpe|Monempe|Monimpe|Monimpebougou|Monimpebugu
+Zégoua	10.49	-5.65	06/8631512	Zegua|Zeguwa|Zekoua
+Diré	16.26	-3.40	08/7701473
+Diéma	14.54	-9.19	03	Diena|Jema
+Banamba	13.55	-7.45	07	Bananba
+Bankass	14.08	-3.52	04	Bankas|Bankasse|Bankassi
+Bamba	10.38	-7.15	09/8631537	Banba
+Bafoulabé	13.81	-10.83	03	Bafulabe
+Mahina	13.90	-10.10	03
+Sibi	12.38	-8.34	07	Siby
+Diourou	13.69	-5.83	05
+Bandiagara	14.35	-3.61	04	Banjagara
+Dougabougou	13.82	-6.12	05/7701202	Douabougou
+Koro	14.06	-3.08	04
+Yanfolila	11.18	-8.15	06
+Siribala Coro	14.04	-6.11	05	Siribala|Siribala-Koro
+Kabala	12.53	-8.03	01
+Finnkolo	11.27	-5.51	06	Fenkolo|Finkolo
+Moribabougou	12.69	-7.86	07	Maribabougou|Moribabugu
+Nara	15.17	-7.29	07
+Dioïla	12.49	-6.80	07	Doila
+Kouri	12.18	-4.80	06	Koury|Kuri
+Sirakoro Méguétana	12.56	-7.92	07/7701199	Siracoro Meguetana|Sirakoro
+I-n-Tillit	15.55	-0.46	09
+Toubakoura	13.46	-7.38	07	Touba
+Goundam	16.41	-3.67	08	Gundamu
+Andéranboukan	15.43	3.02	12070577	Amderamboukan|Amderamboukane|Anderabukani|Anderamboukan|Anderamboukane|Anderanboukane|Anderanbukani
+Yorosso	12.36	-4.78	06	Joroso
+Kangaba	11.93	-8.42	07	Kaba|Kangara
+Sagalo	12.20	-10.70	03	Sagallo
+Ké-Macina	13.96	-5.36	05/8631515	Ke Machine|Ke Macina|Ke Massina|Ke-Masina|Ke-Masino
+Ménaka	15.92	2.40	12070577/8631539	Menaca|mei na ka|mnaka|mnka|mynka
+Tessit	15.22	-0.30	09	Tesiti
+Kokofata	12.88	-9.95	03/7701501
+Abdel Begrou	15.50	-6.95	01	'Adel Bagrou|Abdel Bagrou|’Adel Bagrou
+Kolondiéba	11.09	-6.89	06
+Inékar	15.96	3.14	12070577	Inekari
+Ntossoni	12.53	-5.77	06/7670554	Ntosoni
+Aguelhok	19.46	0.86	10	Aguel-Hoc|Aguelock|Aguelok
+Ténenkou	14.46	-4.92	04
+Niafunké	15.93	-3.99	08	Matounke|Niafounke|Ɲafunke
+Kinmparana	12.84	-4.92	05	Kemparana|Kimpanana|Kimparala|Kimparana
+Sokolo	14.73	-6.12	05
+Araouane	18.90	-3.53	12070575
+Faladié	13.14	-8.34	07
+Taoudenni	22.68	-3.98	12070575
+Ansongo	15.66	0.50	09/8631538
+Zambla	10.24	-6.99	06/7701502
+Abeïbara	19.12	1.75	10
+Barouéli	13.08	-6.83	05
+Doumba	13.10	-7.61	07
+Figuira-Toma	11.92	-8.37	01
+Gourma Rharous	16.88	-1.92	08
+Koula	13.11	-7.65	07/7701503
+Kènènkoun	13.11	-7.24	07/7701503
+Leleni	12.39	-5.25	06
+Molodo	14.24	-6.02	05/8631514
+N'Débougou	14.37	-5.98	05/8631514
+Sagala	14.11	-6.73	05/7701202
+Tessalit	20.20	1.01	10
+Ti-n-Essako	18.45	2.49	10
+Tominian	13.29	-4.59	05
+Werekela	14.33	-5.95	05/8631514
+Youwarou	15.37	-4.26	04
+Yélimané	15.12	-10.58	03

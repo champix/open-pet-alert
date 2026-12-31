@@ -1,0 +1,973 @@
+=01	Banská Bystrica Region
+=01/601	Okres Banská Bystrica
+=01/602	Okres Banská Štiavnica
+=01/603	Okres Brezno
+=01/604	Okres Detva
+=01/605	Okres Krupina
+=01/606	Okres Lučenec
+=01/607	Okres Poltár
+=01/608	Okres Revúca
+=01/609	Okres Rimavská Sobota
+=01/610	Okres Veľký Krtíš
+=01/611	Okres Zvolen
+=01/612	Okres Žarnovica
+=01/613	Okres Žiar nad Hronom
+=02	Bratislava Region
+=02/101	Okres Bratislava I
+=02/102	Okres Bratislava II
+=02/103	Okres Bratislava III
+=02/104	Okres Bratislava IV
+=02/105	Okres Bratislava V
+=02/106	Okres Malacky
+=02/107	Okres Pezinok
+=02/108	Okres Senec
+=03	Košice Region
+=03/801	Okres Gelnica
+=03/802	Košice I
+=03/806	Okres Kosice-okolie
+=03/807	Okres Michalovce
+=03/808	Okres Rožňava
+=03/809	Okres Sobrance
+=03/810	Okres Spišská Nová Ves
+=03/811	Okres Trebišov
+=04	Nitra Region
+=04/401	Okres Komárno
+=04/402	Okres Levice
+=04/403	Okres Nitra
+=04/404	Okres Nové Zámky
+=04/405	Okres Šaľa
+=04/406	Okres Topoľčany
+=04/407	Okres Zlaté Moravce
+=05	Prešov Region
+=05/701	Okres Bardejov
+=05/702	Okres Humenné
+=05/703	Okres Kežmarok
+=05/704	Okres Levoča
+=05/705	Okres Medzilaborce
+=05/706	Okres Poprad
+=05/707	Okres Prešov
+=05/708	Okres Sabinov
+=05/709	Okres Snina
+=05/710	Okres Stará Ĺubovňa
+=05/711	Okres Stropkov
+=05/712	Okres Svidník
+=05/713	Okres Vranov nad Topľou
+=06	Trenčín Region
+=06/301	Okres Bánovce nad Bebravou
+=06/302	Okres Ilava
+=06/303	Okres Myjava
+=06/304	Okres Nové Mesto nad Váhom
+=06/305	Okres Partizánske
+=06/306	Okres Považská Bystrica
+=06/307	Okres Prievidza
+=06/308	Okres Púchov
+=06/309	Okres Trenčín
+=07	Trnava Region
+=07/201	Okres Dunajská Streda
+=07/202	Okres Galanta
+=07/203	Okres Hlohovec
+=07/204	Okres Piešťany
+=07/205	Okres Senica
+=07/206	Okres Skalica
+=07/207	Okres Trnava
+=08	Žilina Region
+=08/501	Okres Bytča
+=08/502	Okres Čadca
+=08/503	Okres Dolný Kubín
+=08/504	Okres Kysucké Nové Mesto
+=08/505	Okres Liptovský Mikuláš
+=08/506	Okres Martin
+=08/507	Okres Namestovo
+=08/508	Okres Ružomberok
+=08/509	Okres Turčianske Teplice
+=08/510	Okres Tvrdošín
+=08/511	Okres Žilina
+Bratislava	48.15	17.11	02	An Bhrataslaiv|Baratislawa|Bracislava|Bratislav|Bratislava osh|Bratislavae|Bratislavo|Bratislawa|Bratisllava|Bratisława|Bratyslawa|Bratysława|Mpratislaba|Posonium|Pozsony|Presbourg|Presburg|Presporok|Prespurk|Pressburg|Preszburg|Preßburg|beulatiseullaba|bra ti sla wa|bratisalava|bratislabha|bratislavha|bratslawa|bratsylava|bratyslafa|bratyslava|bratyslaw|bu la di si la fa|burachisuravua|pirattislava
+Košice	48.71	21.26	03	Cassovia|Kaschau|Kassa|Koesice|Koshice|Koshici|Koshycy|Kositse|Koszyce|ke xi ce|koshitsue|kosiche|kositsa|kweshice|kwshychh|kwshytsh|qwsyzh
+Petržalka	48.12	17.13	02/105	Bratislava - mestska cast Petrzalka|Engerau|Petrzhalka|Pozsonyligetfalu|pei te zha er ka
+Nitra	48.31	18.08	04/403	Neutra|Njitra|Nyitra|ni te la|niteula|nitira|nitora|nytra|nytrh
+Prešov	49.00	21.24	05/707	Eperies|Eperjes|Prasiv|Preschau|Preshov|Presova|Preszow|Prjashev|bryshwf|presabha|prswb|pryshwf
+Žilina	49.22	18.74	08/511	Jilina|Silina|Sillein|Solna|Zhilina|Zhilinae|Zhylina|Zsolna|Zylina|jillina|jirina|jylyna
+Banská Bystrica	48.74	19.15	01/601	Bans'ka Bistricja|Banska Bistrica|Banska Bistritsa|Banska Bistryca|Banska Bystrzyca|Banska-Bistrica|Besztercebanya|Beszterczebanya|Neosolium|Neusohl|ban si ka-bi si te li cha|ban ska bi stri t sa
+Trnava	48.38	17.59	07/207	Nagyszombat|Trnawa|Turnava|Tyrnau|te er na wa|teuleunaba|texr nawa|tirinava|torunavua|tranabha|tranava|trnafa
+Trenčín	48.89	18.04	06/309	Trenchin|Trencsen|Trenczyn|Trentschin|Trentsen|tirenicini|torenchin|traincina|trenacina|trencina|trnchyn|tryntshyn
+Martin	49.07	18.92	08/506	Marcin|Martin i Slovakia|Martina|Martinas|Turciansky Svaty Martin|Turocszentmarton|Turz-Sankt Martin|Turz-St. Martin|ma ding|maleutin|martn|maruchin
+Poprad	49.06	20.30	05/706	Deutschendorf
+Staré Mesto	48.15	17.09	02/101	Bratislava - mestska cast Stare Mesto|Bratislavan vanhakaupunki|Ciudad Vieja|Malnova Urbo|Old Town|Stare Miasto|Stari grad|Vieille ville|bu la ti si la wa lao cheng
+Prievidza	48.77	18.63	06/307	Pr'evidza|Previdza|Privigye|Prjevidza|bryfydza|peuliebideuja|pu lie wei zha|purievuidoza
+Zvolen	48.57	19.15	01/611	Altsohl|Zolyom|Zwolen
+Považská Bystrica	49.12	18.42	06/306	Bystrica|Pavazhska-Bistryca|Povajska Bistritsa|Povashka Bistrica|Povaska Bistrica|Povazhs'ka Bistricja|Povazhska-Bistrica|Povazska Bistrica|Povazske Bystraica|Powaska Bystrzyca|Vagbeszterce|Waagbistritz
+Nové Zámky	47.99	18.16	04/404	Ersekujvar|Neuhaeusel|Neuhaus|Neuhäusel|Nove-Zamki|Novi Zamak|Uyvar|awywar
+Michalovce	48.75	21.92	03/807	Grossmichel|Großmichel|Mihalovce|Mikhajlivci|Mikhajlovce|Mikhalaucy|Mikhalovce|Mixalovtse|Nagymihaly|mi ha luo fu cai|mihallopeuche|miharofutsue
+Karlova Ves	48.15	17.06	02/104
+Dúbravka	48.19	17.04	02/104	Bratislava - mestska cast Dubravka|Pozsonyhidegkut|du bu la fu ka
+Spišská Nová Ves	48.94	20.56	03/810	Iglo|Neudorf|Spishska Nova Ves|Spiska Nowa Wies|Spisska
+Komárno	47.76	18.12	04/401	Comorn|Eszak-Komarom|Komarna|Komarnas|Komarnom|Komarom|Komoran|Komorn|Revkomarom|ke ma er nuo|komaleuno|komaruno
+Komárno	48.12	18.32	04/404	Dvor Komarno
+Levice	48.22	18.61	04/402	Leua|Leva|Leviceh|Levitse|Lewenz|Ljevice|lai wei cai|lwh|lyfytsa
+Humenné	48.94	21.92	05/702	Gumenne|Homenau|Homonna
+Bardejov	49.29	21.27	05/701	Bardejova|Bardejovas|Bardeyov|Bardiiv|Bardiow|Bardjejov|Bardzejou|Bartfa|Bartfeld|ba er dai yue fu|baleudeyopeu|bardeiovi
+Liptovský Mikuláš	49.08	19.62	08/505	Liptau-Sankt-Nikolaus|Liptoszentmiklos|Liptovski-Mikulash|Liptovsky Svaty Mikulas|Liptowski Mikulasz
+Dlhé diely	48.15	17.05	02/104
+Piešťany	48.59	17.83	07/204	P'eshtjani|Peshcjany|Peshtjani|Pieshhjani|Piest'anoch|Piest'any|Pieszczany|Piešťanoch|Pjeshtjani|Pjestjani|Poestyen|Pöstyén
+Ružomberok	49.07	19.31	08/508	Rosenberg|Rozahegy|Rozsahegy|Rujomberok|Ruzhamberak|Ruzhomberok|Ruzomberk|Ruzomberoka|Ruzomberokas|lu rong bei luo ke|lujombelokeu|rujomuberoku
+Lučenec	48.33	19.67	01/606	Loshonc|Losonc|Losoncz|Luchenec
+Pezinok	48.29	17.27	02/107	Bazin|Boesing|Bösing|Pezinak|byzynwk|pei ji nuo ke|pejinoku|pzynk|pzynwk
+Topoľčany	48.56	18.17	04/406	Nagy Tapolcsan|Nagytapolcsany|Topal'chany|Topol'cany|Topol'chani|Topolcani|Topolchani|Topolczany|Topoljcani|Topoltschan|Topolçanı|tplchany
+Podunajské Biskupice	48.13	17.21	02/102	Biskupice|Biskupice pri Dunaji|Podunaj Biskupice|Puspoki
+Trebišov	48.63	21.72	03/811	Toketerebes|Trebishov|Trebisova|Trebisovas|te lei bi shao fu|teulebisyopeu|trbyshw|trybyshwf
+Dunajská Streda	47.99	17.61	07/201	Duna-Szerdahely|Dunaiska Streda|Dunajska-Streda|Dunajska-Strehda|Dunaszerdahely|Dunavska Sreda|Dunayska Streda|dunaiseukaseuteuleda|duo nao si te lei da|dwnyska stryda
+Čadca	49.44	18.79	08/502	Chadca|Csaca|Csacza|Czaca
+Snina	48.99	22.15	05/709	Snjina|Szinna|si ni na|snyna
+Dubnica nad Váhom	48.96	18.17	06/302	Dubnica na Vakhu|Dubnica pie Vahas|Dubnica prie Vaho|Dubnica-nad-Vagam|Dubnica-nad-Vagom|Dubnitsa nad Vahom|Dubnjica na Vahu|Mariatoelgyes|Máriatölgyes|dubeunichanateubahom|dwbnytsa nad fahwm|dwbnytsa nad wahm
+Rimavská Sobota	48.38	20.02	01/609	Rima-Szombat|Rimaszombat|Rimavska Subota|Sobota Rimavska
+Partizánske	48.63	18.38	06/305	Bat'ovany|Baťovany|Partizans'ke|Partyzanske|Simonovany|Simony|bartyzansky|pa di zan si ke|partyzanskh
+Vrakuňa	48.14	17.21	02/102	Verekne
+Vranov nad Topľou	48.89	21.68	05/713	Varanno|Voroniv nad Topljov|Vranov|Vranov na Toploj|Vranov nad Topl'ou|Vranov nad Toplyou|Vranov-nad-Topl'ou|Vranov-nad-Topljou|Vranova pie Toplas|Vranovas prie Toplios|franwf nad twblwa|tuo pu la he pan fu la nuo fu
+Šaľa	48.15	17.88	04/405	Sal'a|Sala nad Vahom|Sellye|Shala|Shalja|Shele|Vagsellye
+Senec	48.22	17.40	02/108	Senecas|Senets|Senjec|Szenc|sai nei ci|senecheu|snts  aslwaky|snz|synts
+Hlohovec	48.43	17.80	07/203	Galgoc|glogovec
+Brezno	48.80	19.64	01/603	Brezno nad Hronom|Breznobanya|Breznon|Bries
+Senica	48.68	17.37	07/205	Senjica|Szenice|sai ni cha|senicha|snytsa|synytsa
+Nové Mesto nad Váhom	48.76	17.83	06/304	Neustadt an der Waag|Nove Mesto-nad-Vagom|Nove-Mesto-nad-Vagom|Otura|Vagujhely
+Malacky	48.44	17.02	02/106	Malacka|Malacke|Malacki|Malaczka|Malatski|Malczka|ma la ci ji|malatsky
+Dolný Kubín	49.21	19.30	08/503	Alsokubin|Dol'nij Kubin|Dol'ny-Kubin|Dolni Kubin|Dolni Kubina|Dolny Kubynas|Dolnı Kubin|Unterkubin|dlny kwbyn|dolnikubin|dwlny kwbyn|dwlny qwbyn
+Devínska Nová Ves	48.21	16.98	02/104	Devenyujfalu|Devinskanova Vesmlyl|Theben-Neudorf
+Rožňava	48.66	20.54	03/808	Rosenau|Rozhnava|Rozhnjava|Rozhno|Rozsnyo
+Púchov	49.12	18.33	06/308	Pucho|Puchovas|Puho|Puhov|Puhova|Pukhov|Puxov|bwkhwf|pu huo fu|puhopeu|pwkhw
+Žiar nad Hronom	48.59	18.85	01/613	Svaty Kriz nad Hronom
+Bánovce nad Bebravou	48.72	18.26	06/301	Ban|Banovce|Banovce na Bebravi|Banovce pie Bebravas|Banovce-nad-Bebravou|Banovtse nad Bebravou|banovtse-nad-bebravou|banwfts nad bybrafw|banwtsh nad bbraww|bei bu la wa he pan ba nuo wei cai
+Handlová	48.73	18.76	06/307	Gandlava|Gandlova|Khandlova|Mercatoria|Nyitrabanya|han de luo wa|handlwa|handlwfa
+Stará Ľubovňa	49.30	20.69	05/710	Lubowla|Olublo|Stara L'ubovna|Stara LJubovna|Stara Liubovnia|Stara Ljubovnja|Stara Lyubovnya|jiu liu bo fu ni ya|stara lwbwfna
+Skalica	48.84	17.23	07/206
+Galanta	48.19	17.73	07/202
+Kežmarok	49.14	20.43	05/703	Kaesmark|Kasmark|Kejmarok|Kesmark|Kezhmarak|Kezhmarok|Kezmaroka|Kezmarokas|Kiezmark|kai ri ma luo ke|kejumalokeu|kejumaroku
+Sereď	48.29	17.73	07/202	Sereg|Sered'|Szered
+Kysucké Nové Mesto	49.30	18.78	08/504	Kisucke Nove Mesto|Kisucke-Nove-Mesto|Kisutske Nove Mesto|Kiszucaujhely|ku shu ji xin mei si tuo|kyswtskh nwh mstw|kyswtsky nwfy mystw
+Levoča	49.02	20.59	05/704	Leutschau|Levacha|Levocha|Lewocza|Ljevocha|Locse|lai wo qia|lbwzh|lebocha|lwcha|lyfwtsha|revuocha
+Detva	48.56	19.42	01/604	Djetva|Gyetva|dai te wa|dtwa|dytfa
+Šamorín	48.03	17.31	07/201	Shamorin|Shomorja|Somorja|sha mo lin|shamryn|shamwryn|smwryn
+Stupava	48.27	17.03	02/106	Stampfen|Stomfa|si tu pa wa|stwbafa|stwpawa  nahyh malatsky
+Sabinov	49.10	21.10	05/708	Kisseben|Kisszeben|Sabinau|Sabiniv|Sabinova|Sabinovas|Zeben|sa bi nuo fu|sabynw|sabynwf
+Zlaté Moravce	48.39	18.40	04/407	Aranyosmarot|Zlata-Moraucy|Zlate Moravtse|Zlate-Moravce|zi la te mo la fu cai|zlath mrawtsh|zlaty mwraftsy
+Bytča	49.22	18.56	08/501	Bitca|Bitcha|Nagybiccse|bi te qia|bytcha|byttsha|bytzh
+Revúca	48.68	20.12	01/608	Nagyroce|lebucha|lei wu cha|rwfytsa|rwwtsa
+Holíč	48.81	17.16	07/206	Golich|Holics|Kholich|hlych|hlytsh|huo li qi
+Myjava	48.76	17.57	06/303	Miava
+Veľký Krtíš	48.21	19.35	01/610	Krtis|Nagykuertoes|Nagykürtös|Vel'ki Krcish|Vel'ki Krtish|Vel'ki-Krtish|Vel'ky Krtis|Veljki Krtis|Velki Krtis|Velki Krtisa|Velki Krtish|da ke er ji shen
+Kolárovo	47.92	17.98	04/401	Guta|Gutta|ke la luo wo|klarwfw|klarww
+Nová Dubnica	48.93	18.15	06/302	Kiskelecseny|Ujtoelgyes|Újtölgyes
+Bernolákovo	48.20	17.30	02/108	Ceklis|Chekles
+Moldava nad Bodvou	48.61	21.00	03/806	Moldava na Bodvi|Moldava nad Bodvu|Moldava pie Bodvas|Moldava-nad-Bodvou|Sepsi|Szepsi|bo de wa he pan mo er da wa|mldawa nad bdww|mwldwfa nad bwdfwa
+Svidník	49.31	21.57	05/712	Felsovizkoez|Felsővízköz|Vysnyj Svidnik
+Stropkov	49.20	21.65	05/711	Stropkova|Stropkovas|Sztropko|si te luo pu ke fu|strwbkwf|strwpkw
+Fiľakovo	48.27	19.82	01/606	Fil'akovo|Filek|Filjakovo|Fuelek|Fulek|fei la ke wo|fylakwfw|fylakww|fylk
+Banská Štiavnica	48.45	18.91	01/602	Bans'ka Shtjavnicja|Banska Shhjavnica|Banska Shtjavnica|Banska Stiavnica a Banska Bela|Banska Stjavnica|Banska Szczawnica|Banska-Shc'jaunica|Banska-Sht'javnica|Schemnitz|Selmecbanya|Selmeczbanya|ban si ka shen jia fu ni cha
+Štúrovo	47.79	18.72	04/404	Parkan|Parkany|Shturava|Shturovo|shen tu luo wo|shtwrwfw|shtwrww
+Šurany	48.09	18.18	04/404	Nagysurany|Shurani|Shurany|Suran|Surani|shu la ni|shwran
+Modra	48.33	17.31	02/107	Modern|Modor|mdra|mo de la|mwdra
+Smižany	48.95	20.52	03/810	Szepessuemeg|Szepessümeg
+Tvrdošín	49.34	19.56	08/510	Turdossin|Tvrdoshin|Tvrdoshyn|Tvrdosina|Twardoszyn|te fu er duo xin|tfrdwshyn|twrdshyn
+Krompachy	48.91	20.88	03/810	Korompa|Krompachi|Krompahi|Krompakhi|ke long pa xi|krmbakhy|krmpakhy|qrwmpky
+Sečovce	48.70	21.66	03/811	Galszecs|Sechovce|sai qiao fu cai|schwts|sytswfs
+Veľké Kapušany	48.55	22.08	03/807	Kaposh|Kapusany|Nagy-Kapos|Nagykapos|Vel'ke Kapusany|Vel'ke Kapushani|Vel'ke-Kapushany|Veljke Kapusani|Velke Kapusani|Velke Kapushani|da ka pu sha ni|fylky kabwshany
+Stará Turá	48.78	17.69	06/304	Otura|Stara
+Vráble	48.24	18.31	04/403	Verebely
+Veľký Meder	47.86	17.77	07/201	Calovo|Međer|Nagy Meder|Nagymegyer|Vel'ki-Meder|Veljki Medjer|Velki Medjer|da mei jie er|fylky mydar|wlky mdr
+Chorvátsky Grob	48.23	17.29	02/108	Horvatgurab|Horvatsky Grob
+Dunajská Lužná	48.08	17.26	02/108	Dunajskaja Luzhnja
+Chorvátsky Grob - Čierna Voda	48.22	17.23	02/108	Feketevizpuszta
+Lamač	48.19	17.05	02/104
+Svit	49.06	20.21	05/706	Swit|Szvit
+Krupina	48.36	19.06	01/605	Korpona|ke lu pi na|keulupina|krwbyna|krwpyna
+Námestovo	49.41	19.48	08/507	Nameszto|Namiestow|na mei si tuo wo|namstww|namystwfw
+Hurbanovo	47.87	18.19	04/401	Altdala|Gurbanovo|Ogyalla|Stara d'ala|Stara Đala|Stará ďala|hu er ba nuo wo|hwrbanwfw|hwrbanww
+Vrútky	49.11	18.92	08/506	Ruttka|Vrutkai|Vrutki|fu lu te ji|fwrtky|wrwtky
+Kráľovský Chlmec	48.42	21.98	03/811	Kiraly Helmecz|Kiraly-Helmec|Kiralyhelmec|Kral'ovski-Khlmec|Kral'ovsky Chlmec|Kral'ovsky Chlumec|Kralevski Khumac|Kraljovski Hlmec|Kraljovski-Khl'mec|Kralovski Hlmeca|Kralovski Khlmec|Krulovsky
+Jarovnice	49.06	21.06	05/708
+Ivanka pri Dunaji	48.19	17.26	02/108	Ivanka|Pozsonyivanka
+Hriňová	48.58	19.53	01/604	Grinjova|Herencsvoelgy|Herencsvölgy|Hrinjova|Khrinova|he li ni ao wa|hrynwa|hrynwfa
+Turzovka	49.40	18.62	08/502	Turzofalva|Turzowka|tu er zuo fu ka|twrzwfka|twrzwka
+Liptovský Hrádok	49.04	19.72	08/505	Liptoujvar|Liptovski Hradok|Liptovski Hradoka|Liptovski Khradok|Liptovski-Gradok|Liptowski Grodek|Neuhaeusel in der Liptau|Neuhäusel in der Liptau|li pu tuo fu bao|lybtwfsky hradwk|lyptwsky hradk
+Trstená	49.36	19.61	08/510	Trsztena|Trzciana|te er si tai na|trstna|trystyna
+Miloslavov	48.11	17.30	02/108
+Šahy	48.07	18.95	04/402	Ipoly Sagh|Ipolysag|Sag|Sahi|Shag|Shagi|Shakhi|sha xi|shahy|shahy  aslwaky|shy
+Veľký Šariš	49.04	21.20	05/707	Vel'ky Saris
+Nová Baňa	48.42	18.64	01/612	Konigsberg|Nova Banja|Nova-Banja|Ujbanya|nwa bana|nwfa bana|xin ba ni ya
+Tornaľa	48.42	20.33	01/608	Safarikovo|Tornal'a|Tornalja|trnala|tuo er na la|twrnala
+Spišská Belá	49.19	20.46	05/703	Biala Spiska|Biała Spiska|Spis'ka Bela|Spishka Bela|Spishska-Bela|Spiska Bela|Szepesbela|sbyshska byla|si pi shen si ka bei la|spyshska bla
+Hnúšťa	48.57	19.95	01/609	Gnushtja|Hnust'a|Hnustja|Khnushtja|Nyustya|he nu shen jia|hnwshta
+Želiezovce	48.05	18.65	04/402	Zeljezovce|Zhel'ezovce|Zhelezovce|Zheliz|Zseliz|jylyzwftsy|re lie zuo fu cai
+Krásno nad Kysucou	49.40	18.83	08/502	Krasno
+Rovinka	48.10	17.24	02/108	Cela|Stefanikovce|Waltersdorf
+Lipany	49.15	20.96	05/708	Hethars|Lipani|Lipiany|li pa ni|lybany|lypany
+Slovenský Grob	48.26	17.27	02/107	Totgurab
+Nemšová	48.97	18.12	06/309
+Turčianske Teplice	48.86	18.86	08/509	Stubnianske Teplice|Stubnyafuerdo|Stubnyafürdő|Turcanske Teplice|Turch'janske-Teplice|Turchjanske Tjeplice|Turcjanske Tjeplice|tu er qian si kai te pu li cai|twrchyanskh tplytsh|twrtshynsky tyblytsy
+Čaňa	48.61	21.33	03/806
+Beluša	49.06	18.33	06/308	Bellils|Bellus
+Svätý Jur	48.25	17.22	02/107	Svaety Jur|Jur pri Bratislave|Sanct Georgius|Sankt Georgen|Sveti Jur|Sveti-Jur|Svety-Jur|Szentgyoergy|Szentgyörgy|sfaty jwr|sheng qiao zhi|swty ywr
+Sobrance	48.74	22.18	03/809	Sobranci|Szobranc|sbrantsh|sobeulanche|suo bu lan cai|swbrantsy
+Gelnica	48.86	20.94	03/801	Gelnicja|Gelnjica|Goelnicbanya|Gollnitz|Gölnicbánya|gai er ni cha|ghylnytsa|glyntsa
+Rajec	49.09	18.64	08/511
+Medzilaborce	49.27	21.90	05/705	Boro|Medzhilabirci|Mezolaborc|Mezolaborcz|Midzhilabirci|mdzylabrtsh|mei ji la bo er cai|mydzylabwrtsy
+Oščadnica	49.44	18.88	08/502
+Zákamenné	49.39	19.29	08/507
+Žarnovica	48.48	18.72	01/612	Zarovnica|Zharnovica|Zsarnoca|jarnwfytsa|zha er nuo wei cha|zharnwytsa
+Lendak	49.23	20.36	05/703
+Vrbové	48.62	17.72	07/204	Verbo|Vrbovje|fu er bo wei|fwrbwf|wrbwbh|wrbwh
+Raková	49.44	18.74	08/502
+Veľká Lomnica	49.11	20.36	05/703	Gross-Lomnica|Grosslomnitz|Großlomnitz
+Bratislava - Vajnory	48.21	17.21	02/103	Pozsonyszolos|Pracsa|Vajnory|Weinern
+Sládkovičovo	48.20	17.64	07/202	Dioseg|Diosek|Dioszeg|Kis-Dioszeg|Maly Diosek|Nagy-Dioszeg|Sladkovichovo|Vel'ky Diosek|Veldiosek|Veľký Diosek
+Ilava	49.00	18.24	06/302	Hava|Illava|alawa|aylafa|aylawa|yi la wa
+Šenkvice	48.30	17.35	02/107	Nagysenkoc|Senkoc|Vel'ke Canikovce|Vel'ke-Senkvice|Veľké Čaníkovce|Veľké-Šenkvice
+Gabčíkovo	47.89	17.58	07/201	Bes|Besh|Bos|Gabchikovo
+Skalité	49.50	18.90	08/502	Skalitje|Sziklaszoros
+Poltár	48.43	19.79	01/607	Poltara|bo er ta er|bwltar|pltar|pwltar
+Rabča	49.49	19.48	08/507
+Dobšiná	48.82	20.37	03/808	Dobschau|Dobshina|Dobszyna|dbshyna|duo bu xi na
+Veľké Úľany	48.17	17.58	07/202	Nagy-Fodemes|Vel'ke Ul'any|Vel'ky Fedymes|Veľký Fedýmeš
+Tvrdošovce	48.09	18.07	04/404	Tardosked|Tardoskedd
+Nesvady	47.93	18.13	04/401	Nasvad|Naszvad
+Bojnice	48.79	18.59	06/307	Bajmoc|Bojnicy|Bojnjice|Weinitz|bo yi ni cai|boiniche|bwynytsy|bynytsh
+Dvory nad Žitavou	47.99	18.27	04/404	Udvard
+Čierny Balog	48.75	19.65	01/603
+Cífer	48.32	17.49	07/207
+Gbely	48.72	17.12	07/206
+Šaštín-Stráže	48.64	17.15	07/205
+Rudňany	48.88	20.68	03/810
+Sliač	48.62	19.14	01/611
+Kremnica	48.71	18.92	01/613
+Sučany	49.10	18.99	08/506
+Pavlovce nad Uhom	48.61	22.07	03/807
+Markušovce	48.91	20.63	03/810
+Brezová pod Bradlom	48.66	17.54	06/303
+Ľubica	49.12	20.45	05/703
+Most pri Bratislave	48.14	17.27	02/108
+Valaliky	48.64	21.30	03/806
+Čierne	49.49	18.82	08/502
+Rusovce	48.05	17.14	02/105
+Cabaj-Čápor	48.24	18.03	04/403
+Močenok	48.23	17.93	04/405
+Veľké Zálužie	48.31	17.94	04/403
+Teplička nad Váhom	49.22	18.80	08/511
+Komjatice	48.16	18.17	04/404
+Malinovo	48.15	17.30	02/108
+Strážske	48.87	21.84	03/807
+Palárikovo	48.04	18.07	04/404
+Šoporňa	48.25	17.82	07/202
+Nováky	48.71	18.53	06/307
+Turany	49.12	19.04	08/506
+Medzev	48.70	20.89	03/806
+Bošany	48.58	18.25	06/305
+Terchová	49.26	19.03	08/511
+Štiavnik	49.24	18.47	08/501
+Hviezdoslavov	48.07	17.35	07/201
+Oravská Polhora	49.53	19.44	08/507
+Medné	49.09	18.29	06/308
+Jelka	48.15	17.51	07/202
+Giraltovce	49.11	21.52	05/712
+Kúty	48.66	17.03	07/205
+Nižná	49.31	19.52	08/510
+Leopoldov	48.45	17.76	07/203
+Borský Mikuláš	48.63	17.21	07/205
+Trenčianske Teplice	48.91	18.17	06/309
+Veľká Ida	48.60	21.17	03/806
+Kanianka	48.82	18.59	06/307
+Trstice	48.01	17.81	07/202
+Varín	49.20	18.87	08/511
+Zohor	48.32	16.98	02/106
+Lednické Rovne	49.07	18.28	06/308
+Lomnička	49.25	20.57	05/710
+Vysoké Tatry	49.14	20.24	05/706
+Podbrezová	48.81	19.53	01/603
+Hanušovce nad Topľou	49.03	21.50	05/713
+Marcelová	47.79	18.28	04/401
+Spišské Podhradie	49.00	20.75	05/704
+Veľké Leváre	48.50	17.00	02/106
+Lehota pod Vtáčnikom	48.69	18.60	06/307
+Veľké Rovné	49.29	18.58	08/501
+Kecerovce	48.83	21.41	03/806
+Bystrany	48.95	20.76	03/810
+Jasov	48.68	20.98	03/806
+Okoč	47.89	17.81	07/201
+Liptovské Sliače	49.06	19.39	08/508
+Novoť	49.43	19.27	08/507
+Ľubotice	49.01	21.27	05/707
+Turňa nad Bodvou	48.60	20.88	03/806
+Nová Dedinka	48.19	17.36	02/108
+Bánov	48.05	18.19	04/404
+Tešedíkovo	48.11	17.85	04/405
+Tisovec	48.68	19.94	01/609
+Čachtice	48.71	17.79	06/304
+Štrba	49.06	20.08	05/706
+Zborov	49.37	21.31	05/701
+Nálepkovo	48.84	20.62	03/801
+Valaská	48.81	19.57	01/603
+Zlaté Klasy	48.12	17.42	07/201
+Tlmače	48.29	18.53	04/402
+Trenčianska Turná	48.85	18.02	06/309
+Rohožník	48.46	17.17	02/106
+Oravská Lesná	49.37	19.18	08/507
+Belá nad Cirochou	48.97	22.11	05/709
+Trenčianske Stankovce	48.84	17.99	06/309
+Rakúsy	49.19	20.38	05/703
+Špačince	48.44	17.61	07/207
+Horná Poruba	48.94	18.30	06/302
+Svrčinovec	49.48	18.80	08/502
+Prakovce	48.82	20.90	03/801
+Lužianky	48.35	18.03	04/403
+Zámutov	48.90	21.56	05/713
+Spišské Vlachy	48.95	20.80	03/810
+Dedinka pri Dunaji	48.18	17.35	02/108
+Bátorove Kosihy	47.83	18.42	04/401
+Rosina	49.18	18.77	08/511
+Huncovce	49.12	20.38	05/703
+Horná Súča	48.97	17.98	06/309
+Horné Saliby	48.12	17.76	07/202
+Slovenská Ľupča	48.77	19.28	01/601
+Pata	48.28	17.82	07/202
+Smolenice	48.50	17.43	07/207
+Gajary	48.47	16.93	02/106
+Hranovnica	48.99	20.31	05/706
+Neded	48.02	17.96	04/405
+Vlčany	48.03	17.95	04/405
+Nesluša	49.32	18.74	08/504
+Richnava	48.93	20.92	03/801
+Jelšava	48.63	20.24	01/608
+Lozorno	48.33	17.04	02/106
+Jarovce	48.06	17.11	02/105
+Topoľníky	47.97	17.79	07/201
+Hruštín	49.32	19.35	08/507
+Klenovec	48.60	19.89	01/609
+Nitrianske Pravno	48.87	18.63	06/307
+Podhorany	49.24	20.48	05/703
+Mútne	49.46	19.32	08/507
+Hamuliakovo	48.04	17.25	02/108
+Lehnice	48.06	17.46	07/201
+Veľký Biel	48.21	17.36	02/108
+Podolínec	49.26	20.54	05/710
+Vechec	48.87	21.63	05/713
+Likavka	49.09	19.31	08/508
+Dolná Súča	48.96	18.03	06/309
+Rajecké Teplice	49.13	18.69	08/511
+Liesek	49.36	19.67	08/510
+Oravské Veselé	49.47	19.38	08/507
+Nová ľubovňa	49.27	20.68	05/710
+Vysoká nad Kysucou	49.38	18.54	08/502
+Veľký Kýr	48.18	18.16	04/404
+Mojmírovce	48.21	18.07	04/403
+Polomka	48.85	19.85	01/603
+Višňové	49.16	18.78	08/511
+Spišský Štiavnik	48.99	20.36	05/706
+Lysá pod Makytou	49.20	18.20	06/308
+Závod	48.54	17.03	02/106
+Spisska Sobota	49.06	20.32	05/706
+Družstevná pri Hornáde	48.79	21.24	03/806
+Tomášov	48.14	17.34	02/108
+Veľké Kostoľany	48.51	17.72	07/204
+Vrakúň	47.94	17.60	07/201
+Selice	48.10	17.96	04/405
+Ivanka pri Nitre	48.24	18.12	04/403
+Viničné	48.27	17.30	02/107
+Tekovské Lužany	48.10	18.54	04/402
+Krásnohorské Podhradie	48.65	20.60	03/808
+Košeca	49.01	18.26	06/302
+Staškov	49.42	18.69	08/502
+Stará Bystrica	49.35	18.95	08/502
+Svätý Peter	47.84	18.25	04/401	Svaety Peter
+Žehra	48.98	20.79	03/810
+Trnovec nad Váhom	48.15	17.93	04/405
+Pribeta	47.90	18.32	04/401
+Horné Srnie	48.99	18.10	06/309
+Poproč	48.71	20.98	03/806
+Nová Bystrica	49.34	19.01	08/502
+Zavar	48.35	17.67	07/207
+Topoľčianky	48.42	18.41	04/407
+Plavecký Štvrtok	48.38	17.00	02/106
+Zeleneč	48.33	17.60	07/207
+Veľká Mača	48.24	17.69	07/202
+Kopčany	48.79	17.11	07/206
+Chtelnica	48.57	17.62	07/204
+Moravské Lieskové	48.82	17.80	06/304
+Budmerice	48.36	17.41	02/107
+Biely Kostol	48.37	17.53	07/207
+Heľpa	48.86	19.97	01/603
+Krížová Ves	49.19	20.49	05/703
+Ladce	49.04	18.29	06/302
+Jaslovské Bohunice	48.48	17.65	07/207
+Dolná Krupá	48.48	17.55	07/207
+Limbach	48.29	17.22	02/107
+Nitrianske Hrnčiarovce	48.33	18.13	04/403
+Častá	48.40	17.36	02/107
+Boleráz	48.47	17.49	07/207
+Soblahov	48.86	18.07	06/309
+Diakovce	48.13	17.84	04/405
+Kostolište	48.45	16.98	02/106
+Hrabušice	48.98	20.41	03/810
+Papradno	49.23	18.41	06/306
+Svodín	47.91	18.50	04/404
+Kysucký Lieskovec	49.34	18.82	08/504
+Zubrohlava	49.45	19.51	08/507
+Dolné Vestenice	48.70	18.40	06/307
+Stakčín	49.00	22.23	05/709
+Suchá nad Parnou	48.41	17.49	07/207
+Kamenica nad Cirochou	48.93	22.00	05/702
+Marianka	48.25	17.06	02/106
+Nový Život	48.11	17.47	07/201
+Zálesie	48.17	17.27	02/108
+Pruské	49.03	18.21	06/302
+Klokočov	48.81	22.03	03/807
+Zemianska Olča	47.81	17.87	04/401
+Kráľová pri Senci	48.20	17.45	02/108
+Brodské	48.69	17.01	07/206
+Zálesie	49.33	20.39	05/703
+Zbehy	48.37	18.02	04/403
+Láb	48.37	16.98	02/106
+Kvetoslavov	48.06	17.34	07/201
+Jablonica	48.61	17.42	07/205
+Majcichov	48.28	17.63	07/207
+Lehota	48.31	17.99	04/403
+Vysoká pri Morave	48.33	16.91	02/106
+Branč	48.22	18.14	04/403
+Výčapy-Opatovce	48.41	18.08	04/403
+Trhová Hradská	47.99	17.76	07/201
+Hrnčiarovce nad Parnou	48.34	17.57	07/207
+Zborov nad Bystricou	49.38	18.89	08/502
+Brusno	48.79	19.38	01/601
+Spišská Stará Ves	49.38	20.36	05/703
+Drietoma	48.89	17.95	06/309
+Holice	47.99	17.48	07/201
+Letanovce	48.98	20.46	03/810
+Selce	48.76	19.20	01/601
+Plešivec	48.55	20.40	03/808
+Moravský Svätý Ján	48.59	17.00	07/205	Moravsky Svaety Jan
+Zemné	47.98	17.99	04/404
+Trhovište	48.70	21.80	03/807
+Devín	48.17	16.98	02/104
+Čečejovce	48.59	21.07	03/806
+Jelenec	48.38	18.22	04/403
+Pružina	49.02	18.48	06/306
+Kotešová	49.24	18.60	08/501
+Nedožery-Brezany	48.82	18.64	06/307
+Horná Potôň	48.04	17.49	07/201
+Brusno	48.77	18.72	06/307
+Kálna	48.20	18.52	04/402
+Jarok	48.28	17.96	04/403
+Badín	48.66	19.12	01/601
+Rišňovce	48.37	17.89	04/403
+Gbelce	47.85	18.51	04/404
+Golianovo	48.27	18.19	04/403
+Divín	48.45	19.54	01/606
+Malá Maňa	48.15	18.26	04/404
+Komjatná	49.15	19.24	08/508
+Bzince pod Javorinou	48.79	17.77	06/304
+Imeľ	47.90	18.14	04/401
+Horné Orešany	48.47	17.44	07/207
+Olešná	49.42	18.68	08/502
+Zuberec	49.26	19.61	08/510
+Strekov	47.90	18.42	04/404
+Mužla	47.79	18.60	04/404
+Ochodnica	49.35	18.79	08/504
+Dolný Štál	47.93	17.72	07/201
+Omšenie	48.90	18.23	06/309
+Geča	48.63	21.31	03/806
+Kameničná	47.82	18.04	04/401
+Gemerská Poloma	48.72	20.48	03/808
+Harichovce	48.96	20.58	03/810
+Horná Kráľová	48.25	17.91	04/405
+Malé Leváre	48.50	16.98	02/106
+Jakubov	48.42	16.93	02/106
+Slovenská Ves	49.22	20.43	05/703
+Dohňany	49.15	18.29	06/308
+Záhorská Ves	48.38	16.85	02/106
+Rudina	49.29	18.74	08/504
+Mníšek nad Hnilcom	48.80	20.80	03/801
+Veľký Lapáš	48.29	18.18	04/403
+Margecany	48.89	21.01	03/801
+Kráľová nad Váhom	48.17	17.84	04/405
+Tomášikovo	48.08	17.69	07/202
+Pusté Úľany	48.23	17.57	07/202
+Kolárovice	49.27	18.53	08/501
+Báhoň	48.31	17.45	02/107
+Vydrany	48.02	17.59	07/201
+Iža	47.75	18.23	04/401
+Župčany	49.01	21.16	05/707
+Krížovany nad Dudváhom	48.33	17.67	07/207
+Zemplínska Teplica	48.65	21.57	03/811
+Kuchyňa	48.41	17.16	02/106
+Andovce	47.99	18.11	04/404
+Hrubá Borša	48.18	17.48	02/108
+Blatné	48.27	17.42	02/108
+Lazany	48.82	18.62	06/307
+Tesárske Mlyňany	48.33	18.35	04/407
+Čereňany	48.64	18.49	06/307
+Štvrtok na Ostrove	48.10	17.35	07/201
+Studienka	48.53	17.14	02/106
+Kamenec pod Vtáčnikom	48.67	18.55	06/307
+Ružindol	48.37	17.49	07/207
+Sekule	48.60	17.00	07/205
+Svederník	49.27	18.65	08/511
+Melčice-Lieskové	48.84	17.91	06/309
+Nemecká	48.81	19.41	01/603
+Horný Vadičov	49.28	18.89	08/504
+Lietava	49.17	18.68	08/511
+Reca	48.23	17.45	02/108
+Žihárec	48.07	17.89	04/405
+Orechová Potôň	48.02	17.54	07/201
+Zemianske Kostoľany	48.69	18.53	06/307
+Bystričany	48.66	18.52	06/307
+Beladice	48.34	18.29	04/407
+Radošovce	48.77	17.28	07/206
+Makov	49.37	18.48	08/502
+Zákopčie	49.41	18.73	08/502
+Šintava	48.28	17.76	07/202
+Dechtice	48.55	17.60	07/207
+Sl’ažany	48.39	18.33	04/407	Sl'azany
+Alekšince	48.37	17.95	04/403
+Veľké Janíkovce	48.28	18.14	04/403
+Modrý Kameň	48.24	19.33	01/610
+Sebedražie	48.73	18.62	06/307
+Voderady	48.28	17.56	07/207
+Sološnica	48.47	17.23	02/106
+Chocholná-Velčice	48.87	17.95	06/309
+Vinosady	48.31	17.29	02/107
+Plevník-Drienové	49.17	18.50	06/306
+Lúčky	49.13	19.40	08/508
+Malcov	49.30	21.06	05/701
+Kováčová	48.60	19.10	01/611
+Dulovce	47.87	18.27	04/401
+Petrovice	49.26	18.52	08/501
+Bolešov	48.99	18.16	06/302
+Breza	49.39	19.38	08/507
+Vinné	48.81	21.97	03/807
+Borský Svätý Jur	48.61	17.05	07/205	Borsky Svaety Jur
+Svinná	48.79	18.16	06/309
+Veľké Blahovo	48.00	17.58	07/201
+Ihľany	49.18	20.54	05/703
+Gbelany	49.21	18.84	08/511
+Kalinkovo	48.06	17.25	02/108
+Poniky	48.71	19.29	01/601
+Štefanov	48.68	17.20	07/205
+Hybe	49.04	19.83	08/505
+Jurské	49.20	20.53	05/703
+Bohdanovce nad Trnavou	48.43	17.54	07/207
+Kolíňany	48.36	18.20	04/403
+Vrbov	49.09	20.43	05/703
+Veľký Cetín	48.22	18.19	04/403
+Lubina	48.78	17.74	06/304
+Radoľa	49.29	18.79	08/504
+Obyce	48.43	18.46	04/407
+Nová Lesná	49.12	20.27	05/706
+Opatovce nad Nitrou	48.76	18.57	06/307
+Telgárt	48.85	20.19	01/603
+Sobotište	48.74	17.41	07/205
+Kamenín	47.89	18.64	04/404
+Veľké Ludince	47.96	18.51	04/402
+Kútniky	47.97	17.67	07/201
+Výborná	49.23	20.40	05/703
+Okoličná na Ostrove	47.80	17.92	04/401
+Krakovany	48.61	17.75	07/204
+Domaša	48.01	18.66	04/402
+Dolné Orešany	48.44	17.43	07/207
+Bíňa	47.92	18.64	04/404
+Hrochoť	48.66	19.31	01/601
+Kostolné Kračany	47.98	17.58	07/201
+Chrenovec-Brusno	48.78	18.73	06/307
+Mást	48.26	17.03	02/106
+Vyšné Ružbachy	49.30	20.57	05/710
+Čierna Voda	48.13	17.65	07/202
+Gánovce	49.03	20.33	05/706
+Dolná Streda	48.27	17.75	07/202
+Vrbovce	48.80	17.47	06/303
+Málinec	48.50	19.68	01/607
+Trstín	48.53	17.47	07/207
+Medzibrod	48.79	19.35	01/601
+Dojč	48.68	17.25	07/205
+Klasov	48.28	18.26	04/403
+Poruba	48.83	18.59	06/307
+Dudince	48.17	18.89	01/605
+Ždiar	49.27	20.26	05/706
+Oravský Podzámok	49.26	19.36	08/503
+Veľké Dvorníky	48.00	17.66	07/201
+Svätoplukovo	48.23	18.06	04/403	Svaetoplukovo
+Ohrady	47.98	17.70	07/201
+Nová Ves nad Žitavou	48.29	18.32	04/403
+Mošovce	48.91	18.88	08/509
+Vištuk	48.33	17.40	02/107
+Predmier	49.20	18.53	08/501
+Jablonové	48.35	17.10	02/106
+Opoj	48.30	17.64	07/207
+Žirany	48.38	18.18	04/403
+Mojzesovo	48.13	18.23	04/404
+Hájske	48.25	17.87	04/405
+Šumiac	48.84	20.13	01/603
+Trebatice	48.60	17.75	07/204
+Čirč	49.28	20.92	05/710
+Šíd	48.28	19.88	01/606
+Brekov	48.91	21.84	05/702
+Pribylina	49.10	19.79	08/505
+Vlkanová	48.67	19.15	01/601
+Farná	48.01	18.51	04/402
+Kavečany	48.78	21.21	03/802
+Tureň	48.19	17.39	02/108
+Bošáca	48.83	17.84	06/304
+Chminianska Nová Ves	49.00	21.08	05/707
+Pravenec	48.86	18.65	06/307
+Cigeľ	48.71	18.64	06/307
+Modrany	47.82	18.35	04/401
+Svätý Anton	48.42	18.94	01/602	Svaety Anton
+Čilizská Radvaň	47.83	17.70	07/201
+Čáry	48.66	17.09	07/205
+Ráztočno	48.77	18.76	06/307
+Horný Bar	47.95	17.46	07/201
+Nové Sady	48.42	17.98	04/406
+Kolta	48.02	18.41	04/404
+Čechynce	48.25	18.16	04/403
+Gemerská Hôrka	48.53	20.38	03/808
+Ľubietová	48.75	19.36	01/601
+Trenčianske Jastrabie	48.80	18.11	06/309
+Veselé	48.55	17.73	07/204
+Krasňany	49.21	18.89	08/511
+Borovce	48.57	17.75	07/204
+Mnichova Lehota	48.84	18.06	06/309
+Bajč	47.93	18.21	04/401
+Udavské	48.98	21.97	05/702
+Ostrov	48.63	17.77	07/204
+Sokolce	47.85	17.83	04/401
+Dolné Kočkovce	49.09	18.33	06/308
+Lazy pod Makytou	49.23	18.21	06/308
+Podvysoká	49.41	18.66	08/502
+Dubová	48.37	17.34	02/107
+Tužina	48.89	18.62	06/307
+Malý Lapáš	48.30	18.18	04/403
+Číčov	47.77	17.77	04/401
+Nána	47.81	18.70	04/404
+Banská Belá	48.47	18.93	01/602
+Hostie	48.45	18.44	04/407
+Pohronský Ruskov	47.97	18.66	04/402
+Lenartov	49.31	21.02	05/701
+Zamarovce	48.91	18.05	06/309
+Skalka nad Váhom	48.93	18.07	06/309
+Čataj	48.27	17.48	02/108
+Dolné Obdokovce	48.31	18.21	04/403
+Nemce	48.76	19.19	01/601
+Teplička	48.91	20.59	03/810
+Čierne Kľačany	48.35	18.42	04/407
+Lukáčovce	48.40	17.94	04/403
+Unín	48.73	17.21	07/206
+Povina	49.31	18.81	08/504
+Obid	47.78	18.65	04/404
+Čakajovce	48.37	18.04	04/403
+Moča	47.76	18.41	04/401
+Báb	48.31	17.87	04/403
+Abrahám	48.25	17.62	07/202
+Hrubý Šúr	48.17	17.42	02/108
+Kurima	49.23	21.45	05/701
+Pobedim	48.65	17.80	06/304
+Jamník	48.94	20.66	03/810
+Kátlovce	48.52	17.61	07/207
+Kľušov	49.25	21.26	05/701
+Fričovce	49.02	20.96	05/707
+Malachov	48.71	19.09	01/601
+Rohovce	48.00	17.41	07/201
+Vozokany	48.57	17.99	04/406
+Abraham	48.52	18.62	01/612
+Čalovec	47.82	17.99	04/401
+Kráľovičove Kračany	47.99	17.55	07/201
+Machulince	48.41	18.43	04/407
+Pohranice	48.33	18.18	04/403
+Čenkovce	48.11	17.43	07/201
+Dubovany	48.53	17.73	07/204
+Hažlín	49.30	21.42	05/701
+Lakšárska Nová Ves	48.58	17.19	07/205
+Cerová	48.59	17.38	07/205
+Petrova Ves	48.72	17.16	07/206
+Ivanovce	48.83	17.91	06/309
+Snežnica	49.27	18.79	08/504
+Šajdíkove Humence	48.65	17.27	07/205
+Streženice	49.11	18.31	06/308
+Slovenské Nové Mesto	48.40	21.67	03
+Veľké Orvište	48.62	17.79	07/204
+Doľany	48.42	17.38	02/107
+Sokolníky	48.38	18.11	04/403
+Cerová	48.57	18.52	06/307
+Michal na Ostrove	48.02	17.52	07/201
+Gerlachov	49.32	21.12	05/701
+Jablonec	48.33	17.45	02/107
+Košecké Podhradie	48.97	18.31	06/302
+Kľačno	48.92	18.66	06/307
+Čeľadice	48.33	18.24	04/403
+Turčianske Kľačany	49.12	18.95	08/506
+Mikušovce	49.06	18.21	06/302
+Zemplínska Široká	48.69	21.98	03/807
+Štitáre	48.35	18.16	04/403
+Olcnava	48.93	20.76	03/810
+Zvončín	48.40	17.51	07/207
+Hertník	49.21	21.24	05/701
+Čata	47.95	18.65	04/402
+Kamenný Most	47.85	18.66	04/404
+Rudinská	49.31	18.72	08/504
+Maršová-Rašov	49.18	18.51	08/501
+Dolná Breznica	49.08	18.26	06/308
+Tekovské Nemce	48.36	18.53	04/407
+Selec	48.78	17.99	06/309
+Poráč	48.88	20.72	03/810
+Kružlov	49.31	21.13	05/701
+Koš	48.74	18.59	06/307
+Starý Smokovec	49.14	20.22	05/706
+Volkovce	48.34	18.46	04/407
+Richvald	49.28	21.19	05/701
+Bežovce	48.63	22.15	03/809
+Červenica pri Sabinove	49.14	21.02	05/708
+Priechod	48.78	19.24	01/601
+Modra nad CIrochou	48.94	22.04	05/702
+Osikov	49.17	21.26	05/701
+Malinová	48.85	18.61	06/307
+Jelšovce	48.38	18.06	04/403
+Dolné Srnie	48.80	17.82	06/304
+Popudinské Močidľany	48.78	17.22	07/206
+Nová Bošáca	48.88	17.80	06/304
+Visolaje	49.07	18.36	06/308
+Lodno	49.33	18.87	08/504
+Janíky	48.14	17.40	07/201
+Ličartovce	48.88	21.25	05/707
+Súľov-Hradná	49.15	18.59	08/501
+Bijacovce	49.02	20.80	05/704
+Skýcov	48.50	18.42	04/407
+Iliašovce	48.99	20.53	03/810
+Marhaň	49.17	21.45	05/701
+Gemerská Ves	48.48	20.27	01/608
+Dubodiel	48.76	18.11	06/309
+Dolný Lopašov	48.57	17.65	07/204
+Kaplna	48.29	17.46	02/108
+Brestovec	48.79	17.57	06/303
+Gregorovce	48.45	20.19	01/609
+Borinka	48.26	17.09	02/106
+Horovce	49.05	18.26	06/308
+Odorín	48.93	20.63	03/810
+Betliar	48.70	20.51	03/808
+Kostolná pri Dunaji	48.19	17.44	02/108
+Kráľ	48.33	20.34	01/609
+Prievaly	48.56	17.35	07/205
+Smolinské	48.68	17.13	07/205
+Krušetnica	49.38	19.34	08/507
+Petrova	49.39	21.12	05/701
+Lipovec	49.13	18.93	08/506
+Fiľakovské Kováče	48.29	19.78	01/606
+Podkonice	48.80	19.26	01/601
+Chrasť nad Hornádom	48.93	20.70	03/810
+Dunajov	49.36	18.82	08/502
+Na Starom Majeri	49.13	18.18	06/308
+Svätý Kríž	49.05	19.53	08/505	Svaety Kriz
+Úbrež	48.79	22.13	03/809
+Papín	49.09	22.06	05/702
+Hvozdnica	49.21	18.49	08/501
+Šelpice	48.43	17.53	07/207
+Dlhá nad Váhom	48.17	17.86	04/405
+Pernek	48.37	17.14	02/106
+Lednica	49.11	18.22	06/308
+Dulov	49.04	18.26	06/302
+Jedľové Kostoľany	48.47	18.50	04/407
+Lúky	49.19	18.23	06/308
+Horné Lefantovce	48.42	18.14	04/403
+Tuchyňa	49.04	18.22	06/302
+Veľká Lehôtka	48.75	18.67	06/307
+Utekáč	48.60	19.80	01/607
+Gemer	48.45	20.32	01/608
+Košolná	48.42	17.46	07/207
+Lekárovce	48.60	22.16	03/809
+Gerlachov	49.10	20.21	05/706
+Kobyly	49.21	21.30	05/701
+Adamovské Kochanovce	48.85	17.93	06/309
+Arnutovce	48.98	20.49	03/810
+Gáň	48.23	17.72	07/202
+Vrádište	48.82	17.19	07/206
+Velčice	48.41	18.30	04/407
+Župkov	48.53	18.63	01/612
+Harmanec	48.79	19.08	01/601
+Lackovce	48.94	21.96	05/702
+Zubák	49.15	18.22	06/308
+Riečka	48.76	19.08	01/601
+Lada	49.04	21.36	05/707
+Babindol	48.29	18.24	04/403
+Ľubiša	49.01	21.95	05/702
+Štiavnické Bane	48.44	18.86	01/602
+Rumanová	48.33	17.87	04/403
+Pataš	47.88	17.65	07/201
+Párnica	49.19	19.20	08/503
+Slepčany	48.31	18.34	04/407
+Ulič	48.96	22.43	05/709
+Sasinkovo	48.37	17.85	07/203
+Tatranská Lomnica	49.17	20.28	05/706
+Topoľovka	48.92	21.81	05/702
+Slavnica	49.00	18.18	06/302
+Radôstka	49.32	18.94	08/502
+Vysoká nad Uhom	48.63	22.09	03/807
+Motešice	48.83	18.19	06/309
+Čab	48.41	17.99	04/403
+Dolná Poruba	48.91	18.30	06/309
+Dobrá Voda	48.60	17.54	07/207
+Zemianske Podhradie	48.84	17.83	06/304
+Strelníky	48.72	19.39	01/601
+Zlaté	49.34	21.20	05/701
+Bohunice	49.02	18.20	06/302
+Veľká Hradná	48.77	18.14	06/309
+Mokroluh	49.31	21.21	05/701
+Spišské Hanušovce	49.33	20.34	05/703
+Beloveža	49.30	21.37	05/701
+Horné Dubové	48.52	17.56	07/207
+Borčice	48.98	18.14	06/302
+Zbudské Dlhé	49.08	21.96	05/702
+Hosťovce	48.42	18.36	04/407
+Stará Myjava	48.79	17.59	06/303
+Ubľa	48.90	22.39	05/709
+Bobot	48.81	18.19	06/309
+Kuklov	48.64	17.07	07/205
+Hradec	48.76	18.68	06/307
+Dunajský Klátov	48.03	17.70	07/201
+Abranovce	48.93	21.35	05/707
+Ladice	48.40	18.26	04/407
+Plavecký Mikuláš	48.51	17.30	02/106
+Haniska	48.95	21.24	05/707
+Kochanovce	48.95	21.94	05/702
+Plavecké Podhradie	48.49	17.26	02/106
+Bartošovce	49.20	21.28	05/701
+Fričkovce	49.19	21.24	05/701
+Bešeňová	49.10	19.43	08/508
+Neverice	48.37	18.27	04/407
+Veľké Bierovce	48.85	17.98	06/309
+Lovce	48.44	18.36	04/407
+Hurbanova Ves	48.15	17.44	02/108
+Malá Čausa	48.80	18.70	06/307
+Dolné Lefantovce	48.42	18.12	04/403
+Gemerský Jablonec	48.19	19.98	01/609
+Kravany nad Dunajom	47.76	18.48	04/401
+Nimnica	49.14	18.36	06/308
+Maťovské Vojkovce	48.57	22.14	03/807
+Zariečie	49.18	18.24	06/308
+Blatné Remety	48.71	22.10	03/809
+Granč-Petrovce	49.00	20.80	05/704
+Zlatníky	48.71	18.12	06/301
+Smilno	49.39	21.35	05/701
+Kurov	49.34	21.14	05/701
+Králiky	48.73	19.04	01/601
+Snakov	49.32	21.05	05/701
+Mokrý Háj	48.81	17.24	07/206
+Suchohrad	48.40	16.87	02/106
+Betlanovce	48.98	20.39	03/810
+Koválov	48.70	17.28	07/205
+Veľká Dolina	48.19	18.03	04/403
+Gyňov	48.59	21.30	03/806
+Hradište pod Vrátnom	48.63	17.49	07/205
+Nemčiňany	48.31	18.45	04/407
+Hažín nad Cirochou	48.93	21.96	05/702
+Hronsek	48.65	19.16	01/601
+Lučatín	48.78	19.32	01/601
+Kostolná-Záriečie	48.88	17.97	06/309
+Tajov	48.75	19.07	01/601
+Fačkov	49.01	18.60	08/511
+Buková	48.54	17.40	07/207
+Poľný Kesov	48.17	18.07	04/403
+Koprivnica	49.16	21.39	05/701
+Ňárad	47.83	17.61	07/201
+Stráža	49.23	18.91	08/511
+Rakovice	48.56	17.74	07/204
+Lukov	49.29	21.08	05/701
+Ptičie	48.91	21.96	05/702
+Voznica	48.46	18.70	01/612
+Prenčov	48.36	18.92	01/602
+Horná Mičiná	48.70	19.21	01/601
+Čakany	48.12	17.37	07/201
+Siladice	48.36	17.74	07/203
+Šiba	49.23	21.23	05/701
+Kvašov	49.07	18.23	06/308
+Ohradzany	49.00	21.85	05/702
+Ňárad	47.83	17.62	07/201
+Červený Kameň	49.09	18.18	06/302
+Košarovce	49.04	21.78	05/702
+Kátov	48.83	17.17	07/206
+Žlkovce	48.46	17.72	07/203
+Dubovce	48.77	17.25	07/206
+Lošonec	48.48	17.40	07/207
+Cigelka	49.41	21.15	05/701
+Záhor	48.62	22.20	03/809
+Sveržov	49.33	21.16	05/701
+Abovce	48.32	20.34	01/609
+Brestov	48.96	21.89	05/702
+Liptovská Sielnica	49.14	19.51	08/505
+Hrabskě	49.34	21.07	05/701
+Lipník	48.78	18.71	06/307
+Plavecký Svätý Peter	48.54	17.33	07/205	Plavecky Svaety Peter
+Poruba pod Vihorlátom	48.83	22.14	03/807
+Osuské	48.62	17.44	07/205
+Malá Mača	48.22	17.64	07/202
+Jalovec	48.77	18.74	06/307
+Myslina	48.95	21.86	05/702
+Šurianky	48.42	18.02	04/403
+Lascov	49.16	21.48	05/701
+Trnava pri Laborci	48.82	21.93	03/807
+Kolinovce	48.93	20.85	03/810
+Mlynky	48.85	20.43	03/810
+Nevidzany	48.28	18.38	04/407
+Remetské Hámre	48.85	22.18	03/809
+Koškovce	49.05	21.95	05/702
+Rokytov	49.32	21.19	05/701
+Trnávka	48.01	17.40	07/201
+Pečeňady	48.48	17.72	07/204
+Slovenská Volová	48.98	21.84	05/702
+Zliechov	48.95	18.43	06/302
+Chlmec	48.89	21.94	05/702
+Lenartovce	48.30	20.31	01/609
+Gemerská Panica	48.47	20.35	03/808
+Slovenská Nová Ves	48.29	17.53	07/207
+Igram	48.29	17.46	02/108
+Látky	48.58	19.64	01/604
+Vágfüzes	47.85	18.05	04/401	Vagfuezes
+Smrdáky	48.72	17.30	07/205
+Veľká Čausa	48.78	18.70	06/307
+Prietržka	48.80	17.20	07/206
+Stuľany	49.14	21.40	05/701
+Kameničcany	48.99	18.17	06/302
+Staré Hory	48.84	19.11	01/601
+Liptovský Trnovec	49.12	19.55	08/505
+Častkov	48.75	17.35	07/205
+Hnilčík	48.86	20.57	03/810
+Nižný Tvarožec	49.36	21.19	05/701
+Mýto pod Ďumbierom	48.85	19.63	01/603	Myto pod DZumbierom
+Tibava	48.74	22.21	03/809
+Závadka	48.93	21.85	05/702
+Boldog	48.24	17.43	02/108
+Gaboltov	49.37	21.14	05/701
+Klubina	49.35	18.89	08/502
+Nižná	48.53	17.65	07/204
+Hruboňovo	48.44	18.03	04/403
+Mestečko	49.17	18.26	06/308
+Martin nad Žitavou	48.39	18.36	04/407
+Kamienka	48.91	22.00	05/702
+Medveďov	47.80	17.67	07/201	Medvegov
+Kocurany	48.77	18.54	06/307
+Žikava	48.44	18.38	04/407
+Mankovce	48.43	18.33	04/407
+Pavlice	48.26	17.58	07/207
+Veľké Revištia	48.73	22.10	03/809
+Hiadeľ	48.81	19.32	01/601
+Danišovce	48.95	20.62	03/810
+Hrabovec	49.27	21.38	05/701
+Vyšný Medzev	48.71	20.90	03/806
+Gôtovany	49.06	19.50	08/505
+Choňkovce	48.78	22.24	03/809
+Hervartov	49.25	21.21	05/701
+Svätá Mária	48.43	21.84	03/811	Svaeta Maria
+Slovenské Ďarmoty	48.09	19.30	01/610	Slovenske DZarmoty
+Hrabovec nad Laborcom	49.10	21.94	05/702
+Dolný Vadičov	49.27	18.85	08/504
+Kočín-Lančár	48.60	17.65	07/204
+Zemplínsky Branč	48.54	21.72	03/811
+Vyšný Hrušov	48.99	22.01	05/702
+Hankovce	49.03	21.95	05/702
+Horný Lieskov	49.06	18.44	06/306
+Krajná Bystrá	49.39	21.67	05/712
+Radimov	48.75	17.20	07/206
+Čaradice	48.36	18.51	04/407

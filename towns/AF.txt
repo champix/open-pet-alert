@@ -1,0 +1,649 @@
+=01	Badakhshan
+=01/1101	Faīẕābād
+=01/1102	Kishim
+=01/1103	Jurm
+=01/1104	Kuran Wa Munjan
+=01/1105	Zaybāk
+=01/1106	Wākhān
+=01/1107	Ishkāshim
+=01/1108	Bahārak
+=01/1110	Darwāz-e Pā’īn
+=01/1111	Khwāhān
+=01/1112	Rāghistān
+=01/1115	Argō
+=01/1116	Darāyim
+=01/1117	Darwāz-e Bālā
+=01/1118	Khāsh
+=01/1119	Kōhistān
+=01/1120	Kūf Āb
+=01/1124	Tashkān
+=01/1125	Wardūj
+=01/1127	Yamgān
+=01/1128	Yāwān
+=02	Badghis
+=02/1901	Qal‘ah-ye Now
+=02/1902	Āb-e Kamarī
+=02/1903	Qādis
+=02/1904	Jowand
+=02/1905	Ghōrmāch
+=02/1906	Murghāb
+=02/1907	Muqur
+=03	Baghlan
+=03/1301	Puli Khumri
+=03/1302	Pul-e Ḩişār
+=03/1303	Dahanah-ye Ghōrī
+=03/1304	Dōshī
+=03/1305	Tālah wa Barfak
+=03/1306	Khinjān
+=03/1307	Andarāb
+=03/1309	Nahrīn
+=03/1310	Būrkah
+=03/1311	Baghlān-e Jadīd
+=03/1312	Deh-e Şalāḩ
+=05	Bamyan
+=05/2801	Bamyan
+=05/2802	Shibar
+=05/2803	Kahmard
+=05/2804	Yakāwlang
+=05/2805	Panjāb
+=05/2807	Sayghān
+=06	Farah
+=06/2101	Farah
+=06/2102	Bakwāh
+=06/2103	Gulistān
+=06/2104	Pur Chaman
+=06/2107	Anār Darah
+=06/2108	Qal‘ah-ye Kāh
+=06/2109	Lāsh-e Juwayn
+=06/2110	Shayb Kōh
+=07	Faryab
+=07/1801	Maīmanah
+=07/1803	Almār
+=07/1804	Qaīşār
+=07/1805	Kōhistān
+=07/1806	Bal Chirāgh
+=07/1807	Gurzīwān
+=07/1808	Shīrīn Tagāb
+=07/1809	Dowlatābād
+=07/1810	Qaram Qōl
+=07/1811	Khān-e Chahār Bāgh
+=07/1812	Andkhōy
+=07/1814	Qurghān
+=08	Ghazni
+=08/601	Ghaznī
+=08/603	Khwājah ‘Omarī
+=08/604	Nāwur
+=08/607	Jāghūrī
+=08/608	Muqêr
+=08/609	Gēlān
+=08/611	Āb Band
+=08/613	Qarah Bāgh
+=08/614	Andaṟ
+=08/615	Deh Yak
+=08/619	Walī Muḩammad Shahīd Khūgyāṉī
+=09	Ghowr
+=09/2701	Chaghcharān
+=09/2702	Shahrak
+=09/2703	Tūlak
+=09/2704	Sāghar
+=09/2705	Taywarah
+=09/2706	Pasāband
+=09/2707	La‘l wa Sar Jangal
+=09/2709	Dowlatyār
+=09/2710	Dū Laīnah
+=10	Helmand
+=10/2301	Lashkar Gāh
+=10/2302	Nahr-e Sarāj
+=10/2304	Mūsá Qal‘ah
+=10/2306	Naw Zad
+=10/2307	Wāshēr
+=10/2308	Nād ‘Alī
+=10/2310	Dīshū
+=10/2311	Garmsīr
+=10/2312	Sangīn
+=10/2313	Rēg-e Khān Neshīn
+=11	Herat
+=11/2001	Herat District
+=11/2002	Injīl
+=11/2003	Guz̄arah
+=11/2005	Karukh
+=11/2006	Kushk
+=11/2007	Gulrān
+=11/2008	Kuhsān
+=11/2009	Ghōriyān
+=11/2010	Zindah Jān
+=11/2011	Adraskan
+=11/2012	Ōbêh
+=11/2013	Farsī
+=11/2014	Shīnḏanḏ
+=11/2015	Chisht-e Sharīf
+=11/2016	Kushk-e Kuhnah
+=13	Kabul
+=13/101	Kabul
+=13/102	Deh-e Sabz
+=13/103	Mīr Bachah Kōṯ
+=13/104	Kalakān
+=13/105	Qarah Bāgh
+=13/106	Istālif
+=13/107	Shakar Darah
+=13/108	Paghmān
+=13/109	Chahār Āsyāb
+=13/110	Bagrāmī
+=13/111	Khāk-e Jabār
+=13/112	Surobi
+=13/113	Gul Darah
+=13/115	Farzah
+=14	Kapisa
+=14/201	Maḩmūd-e Rāqī
+=14/203	Kōh Band
+=14/204	Nijrāb
+=14/205	Tagāb
+=14/206	Alah Sāy
+=17	Logar
+=17/501	Pul-e ‘Alam
+=17/502	Charkh
+=17/503	Barakī Barak
+=17/504	Khōshī
+=17/505	Muḩammad Āghah
+=17/506	Azrah
+=18	Nangarhar
+=18/801	Jalālābād
+=18/802	Surkh Rōd
+=18/804	Shērzād
+=18/805	Khūgyāṉī
+=18/806	Chaparhār
+=18/807	Pachīr wa Āgām
+=18/808	Deh Bālā
+=18/810	Achīn
+=18/814	Mohmand Darah
+=18/816	Gōshtah
+=18/817	Batī Kōṯ
+=18/818	Kāmah
+=18/819	Kūz Kunaṟ
+=18/820	Darah-ye Nūr
+=19	Nimroz
+=19/2201	Zaranj
+=19/2203	Chahār Burjak
+=19/2205	Khāsh Rōd
+=23	Kandahar
+=23/2401	Kandahar District
+=23/2404	Arghandāb
+=23/2405	Khākrēz
+=23/2406	Ghōrak
+=23/2407	Maywand
+=23/2410	Shōrābak
+=23/2411	Spīn Bōldak
+=23/2412	Arghistān
+=23/2414	Myā Neshīn
+=23/2415	Nēsh
+=23/2416	Zhaṟêy
+=24	Kunduz
+=24/1401	Kunduz
+=24/1402	Imām Şāḩib
+=24/1404	Chahar Dara
+=24/1405	‘Alīābād
+=24/1406	Khānābād
+=24/1407	Dasht-e Archī
+=26	Takhar
+=26/1201	Tāluqān
+=26/1202	Bangī
+=26/1204	Chāl
+=26/1206	Farkhār
+=26/1207	Kalafgān
+=26/1208	Rustāq
+=26/1209	Chāh Āb
+=26/1210	Yangī Qal‘ah
+=26/1211	Darqad
+=26/1212	Khwājah Ghār
+=26/1214	Dasht-e Qal‘ah
+=26/1217	Namak Āb
+=27	Maidan Wardak Province
+=27/401	Maīdān Shahr
+=27/402	Jalrayz
+=27/404	Markazi Bihsud
+=27/405	Day Mirdad
+=27/407	Sayyidābād
+=27/409	Jaghatū
+=28	Zabul
+=28/2501	Qalāt
+=28/2502	Shāh Jōy
+=28/2503	Arghandāb
+=28/2504	Dāychōpān
+=28/2505	Mīzān
+=28/2506	Tarnêk wa Jaldak
+=28/2507	Shīnkaī
+=28/2508	Aṯghar
+=28/2510	Kākar
+=29	Paktika
+=29/2901	Sharan
+=29/2902	Zarghūn Shahr
+=29/2903	Ḏīlah
+=29/2906	Gōmal
+=29/2907	Ōmnah
+=29/2908	Saṟōbī
+=29/2910	Giyān
+=29/2911	Urgun District
+=29/2912	Zīṟūk
+=29/2913	Nīkêh
+=29/2915	Mutā Khān
+=29/2916	Jānī Khēl
+=29/2918	Yaḩyá Khēl
+=29/2919	Yōsuf Khēl
+=30	Balkh
+=30/1601	Mazār-e Sharīf
+=30/1604	Shōr Tepah
+=30/1605	Dowlatābād
+=30/1606	Balkh District
+=30/1608	Chimtāl
+=30/1610	Kishindeh
+=30/1612	Dehdādī
+=30/1613	Kaldār
+=30/1614	Khulm
+=31	Jowzjan
+=31/1701	Shibirghān
+=31/1702	Khwājah Dū Kōh
+=31/1703	Darzāb
+=31/1704	Mingajik
+=31/1705	Qarqīn
+=31/1706	Āqchah
+=31/1707	Mardīān
+=31/1708	Faīẕābād
+=31/1709	Khamyāb
+=31/1710	Khānaqāh
+=32	Samangan
+=32/1501	Aībak
+=32/1504	Darah-ye Şūf-e Pā’īn
+=32/1505	Rūy Dūāb
+=32/1506	Khuram wa Sār Bāgh
+=33	Sar-e Pol Province
+=33/3101	Sar-e Pul
+=33/3102	Sangchārak
+=33/3103	Kōhistānāt
+=33/3104	Balkhāb
+=33/3105	Sōzmah Qal‘ah
+=33/3106	Şayād
+=34	Kunar
+=34/1001	Asadābād
+=34/1003	Bar Kunaṟ
+=34/1004	Dāngām
+=34/1005	Nāṟay
+=34/1007	Shīgal wa Shêltan
+=34/1008	Wuṯahpūr
+=34/1009	Chapah Darah
+=34/1010	Darah-ye Pēch
+=34/1011	Narang
+=34/1012	Tsowkêy
+=34/1013	Nūrgal
+=34/1015	Sirkanay
+=35	Laghman
+=35/901	Mehtar Lām
+=35/902	Qarghah’ī
+=35/903	‘Alīngār
+=35/904	Dowlat Shāh
+=36	Paktia
+=36/701	Gardez
+=36/702	Zurmat
+=36/703	Shwāk
+=36/705	Aḩmadābād
+=36/706	Jānī Khēl
+=36/707	Ḏanḏ Paṯān
+=36/708	Tsamkanī
+=36/710	Sayyid Karam
+=36/711	Jājī
+=37	Khowst
+=37/3201	Khōst
+=37/3204	Spērah
+=37/3205	Mūsá Khēl
+=37/3207	Têrayzaī
+=37/3209	Şabarī
+=37/3211	Gurbuz
+=37/3213	Shamul
+=38	Nuristan
+=38/3001	Pārūn
+=38/3004	Mandōl
+=38/3005	Barg-e Matāl
+=39	Oruzgan
+=39/2601	Tarīn Kōṯ
+=39/2603	Khāş Uruzgān
+=40	Parwan
+=40/301	Chārīkār
+=40/302	Jabal us Sarāj
+=40/303	Sālang
+=40/304	Shīnwārī
+=40/305	Siyāhgird Ghōrband
+=40/306	Shaykh ‘Alī
+=40/308	Bagrām
+=40/309	Kōh-e Şāfī
+=40/310	Sayyid Khēl
+=41	Daykundi
+=41/3401	Nīlī
+=41/3402	Gīzāb
+=41/3403	Ishtarlay
+=41/3404	Kajrān
+=41/3405	Khadīr
+=41/3406	Gaytī
+=42	Panjshir
+=42/3301	Bāzārak
+=42/3302	Darah-e Hazara
+=42/3303	Khinj
+=42/3304	Parīān
+=42/3306	‘Unābah
+Kabul	34.53	69.17	13/101	Cabool|Caboul|Cabul|Cabura|Caubul|Kabil|Kaboel|Kabol|Kaboul|Kabula|Kabulas|Kabuli|Kabulo|Kabura|Kampoul|Kobul|Kubha|ka bu er|kabl|kaburu|kabwl|kapul|ke bu er|khabul
+Herāt	34.35	62.20	11/2001	Gerat|Gerot|Kherat|Shahr-e Herat|he la te|herata|herati|herato|hrat
+Kandahār	31.61	65.71	23/2401	Candahar|Kandagar|Kandaharo|Kandehar|Kandhar|Qandahar|Qandahor|kadhara|kan da ha|kandahara|kandaharu|kandhara|kndhar|qanidahari|qndhar
+Mazār-e Sharīf	36.71	67.11	30/1601	Masar-e Scharif|Mazar-e Charif|Mazar-e Sarif|Mazar-e-Sharif|Mazar-i Sharif|Mazar-i Szarif|Mazar-i-Sharif|Mazare Srif|Mazari Sharif|Mazari-Sharif|Mazori Sharif|Mezirek-i Serif|majaleu-isyalipeu|majara-i saripha|mazara-e saripha|mazarisharifu|mzar shryf
+Jalālābād	34.43	70.45	18/801	Celalabad|Djelalabad|Dschalalabad|Dzalalabad|Dzhalalabad|Dzhelalabad|Jalakot|Jalal-Kut|Jalalkoat|Jalalkot|Jalolobod|Jelalabad|Tarun City|jalalabada|jalalabadi|jararabado|jlal abad
+Kunduz	36.73	68.86	24/1401	Kondoz|Konduz|Kundus|Kunduz khot|Kunduzas|Qonduz|Qunduz|Shahr-e Qondoz|kantacu|kndwz|kndz|kuduza|kun dou shi|kundouzu|kunduja|kundujeu|kunduza|qndwz|qndz
+Ghazni	33.55	68.42	08/601	Gazna|Gazni|Qazni|Shahr-e Ghazni|gazani|gazuni|ghajani|ghazani|ghznt|ghzny|ghznyn
+Balkh	36.76	66.90	30/1606	Bactra|Bactresh|Bakhtar|Balch|Balchas|Balh|Balhika|Balho|Balj|Balx|Bamik|Bazirabad|Belh|Belx|Bkahdi|Daerah Balkh|Quan Balkh|Vazirabad|ba er he|balakha|balheu|balkha|barufu|blk|blkh
+Bagrām	34.97	69.27	40/308	Bagrami|Begram|bgram
+Baghlān	36.13	68.71	03/1311	Baghlan - bghlan|Baghlan-e Jadid|Baghlin|Baglan|Baglon|Bagolaggo|Sana `Ati|Sana`ati|baghalana|baguran|bghlan|bghlan jdyd
+Gardez	33.60	69.23	36/701	Gardeyz|Gardiz|garadeza|gardeja|gardeza|garudezu|grdyz
+Khōst	33.34	69.92	37/3201	Houst|Khowst|Matun|Xost|hosuto|khosata|khosta|khwst|kihositi|mtwn
+Maymana	35.92	64.78	07/1801	Daerah Maymana|Maimana|Maimanah|Majmana|Maymanah|Meimana|Mejmene|Meymaneh|Meymene|Mimana|Quan Maymana|mai ma na
+Khanabad	36.68	69.11	24/1406	Khan Abad|hanabaddo|kanabadi|khanabada
+Bāzārak	35.31	69.52	42/3301	bajaraka|bazaraka|bazaraki|bazaraku|bazark
+Khulm	36.70	67.70	30/1614	Bazar-e Khulm|Kholm|Kulm|Tashkurgan|Tashkurghan|Tashqorghan|Tashqurghan|bazar khlm|khlm|khulama|khulma|kurumu
+Taloqan	36.74	69.53	26/1201	Khanabad|Taikhan|Taleqan|Talikan|Talikhan|Taliqan|Talkan|Talogan|Talokan|Talugan|Talukan|Talukanas
+Bāmyān	34.82	67.83	05/2801	Bamian|Bamion|Bamiyan|Bomijon|Kala Sarkari|Qal`a Sarkarit|Qala Sarkari|bami'ana|bamiyana|bamiyani
+Pul-e Khumrī	35.94	68.72	03/1301	Pol-e Khomri|Poul-e Khoumri|Pul'-i-Khumri|Pul-i-Khomri|Pul-i-Khumri|Pule Humri|Pule Khumri|Puli Khumri|Puli Xumri|Puli-Khumri|pl khmry|pula-e khumari
+Shibirghān	36.67	65.75	31/1701	Chibirchan|Markaz-e Wilayat-e Shibirghan|Schibirgan|Seberghan|Shahr-e Sheberghan|Shayurgan|Shebergan|Sheberghan|Sheberkhan|Shefrogan|Shibarghan|Shibergan
+Charikar	35.01	69.17	40/301	Caharikar|Carikar|Carikaras|Chaharikar|Chairkar|Charekar|Charikor|Czarikar|Tcharikar|Tscharikar|carikara|carikari
+Sar-e Pul	36.22	65.93	33/3101	Sar-e Pol|Sar-e Poul|Sar-i-Pul|Sari Pul|Sari-Pul|Sari-Pul'|Saripo'l|sara-e pula|sara-i pula|sarepuru|sr pl|srpl
+Zaranj	30.96	61.86	19/2201	Sarandsch|Zaranas|Zarandj|Zarandz|Zarandzas|Zarandzh|Zarang|Zarani|Zaranzh|Zerenc|Zhazang|jaranja
+Paghmān	34.59	68.95	13/108	Paghman Palace|Pagman|pghman
+Asadābād	34.87	71.15	34/1001	Asadabada|Asadabadas|Asadobod|Assad-Abad|Caghasaray|Chagha Serai|Chagha-Sari|Chaghah Saray|Chaghasarai|Chaghasaray|Chagsarai|Chegheh Saray
+Aībak	36.26	68.02	32/1501	Ajbak|Aybak|Eybak|Haibak|Samagan|Samangan|a'ibaka|aibaka|aibaku|ay bk|aybk|smngan
+Fayzabad	37.12	70.58	01/1101	Faizabad|Fajzabad|Fajzobod|Faydz Abad|Fayzobod|Fazelabad|Feyzabad|faizabada|faizabado|fyd abad|phayajabada
+Lashkar Gāh	31.59	64.37	10/2301	Bist|Bost|Bust|Lachkargah|Lashkargah|Lashkargah Bust|Lashkargakh|Laskargah|Nawab City|lasakara gaha|lasikari gahi|laskara gaha
+Gereshk	31.82	64.57	10/2302	Geresk|Girishk|Nahr-e Saraj|geresaka|gereshiki|gereshiku|grshk|gryshk
+Farah	32.37	62.12	06/2101	Farahas|Farakh|Faro|Ferah|Fora|fa la|fara|faraha|frah|pala|para|pharaha
+Dasht-e Qal‘ah	37.15	69.44	26/1214	Dasht-e Qal'ah|Dasht Qala|Dasht-e Kale|Dasht-e Qal'a|Dasht-e Qal`ah|Dasht-e Qal`eh|Dasht-e-Kala|Dashti-Kala|Dast-i-Qal'a|Daste Qal`a|Shahr-e Dasht-e Qal`eh|dasata-e kalaha
+Istālif	34.83	69.08	13/106	Estalef|Istalef|Istilif|Takht-e Istalif|astalf|astalyf|isatalipha|istalifa|istalipha|isutarifu|tkht astalf
+Andkhoy	36.95	65.12	07/1812	Andkho'y|Andkhoi|Andkhoj|Andkhui|Andkhuj|Andkhvoy|Ankhoi|adhakho'i|andhakhoya|andkhwy|andohoi
+Bahārak	37.00	70.91	01/1108	Bagorak|Baharestan|Baharistan|Bakharak|Barak|Becharek|Bekharek|baharaka|baharaki|baharaku|bhark
+Nīlī	33.72	66.13	41/3401	Qaryah-e Nili|niri|nyly
+Ghormach	35.73	63.78	02/1905	Garmak|Ghormac|Ghowrmach|Gormach|garimaci|gharamaca|gharmaca|ghoramaca|ghrmach|ghwrmach|ghwrmch|gorumachi
+Shīnḏanḏ	33.30	62.15	11/2014	Asfazar|Sabzavar|Sabzawar|Sabzevar|Shindan|Shyndan|Sindand|shindando|shinidanidi|shndnd|shyndnd|sidanda
+Rustāq	37.13	69.83	26/1208	Rostaq|Rustak|rstaq|rusataka|rusitaqi|rustaka|rusutaku|rwstaq
+Khān Neshīn	30.55	63.79	10/2313	Khan Nashim|Khan Nashin|Khan Nishin|Khan-Neshin|Khanashin|Khaneshin|Khannesin|khan nshyn|khana nesina
+Qarāwul	37.22	68.78	24/1402	Hazrat Imam|Hazrat Imam Saiyid|Karaul|Qaravol|qrawl
+Jurm	36.86	70.83	01/1103	Jarm|Jorm|Jurn|Shahr-e Jorm|Zhurm|jrm|jurama|jurma|jurumu
+Nahrīn	36.06	69.13	03/1309	Nakhrin|Narain|Narin|naharin|naharina|nahirini|nahryn|nhryn
+Baraki Barak	33.97	68.95	17/503	Barah Ki Barak|Baraki Burak|Barakibarak|Barqi Barq|baraki baraka|baraki baraki|baraky barak|barky bark|brh ky brk|brky brk
+Ārt Khwājah	37.09	69.48	26/1214	Art Khvajeh (1)|At Khvajeh|At Khwaja|art khwajh
+Eslam Qaleh	34.67	61.07	11/2008	Eslam Qal`eh|Eslamqal`a|Islam Kala|Islam Killa|Islam Qal`ah|Islam Qala|Kafar Qal`eh|Kafir Kala|Kafir Qala
+Karukh	34.48	62.59	11/2005	Karokh|Karrukh|karufu|karukha|karuki|karwkh|krkh
+Mehtar Lām	34.67	70.21	35/901	Laghman|Mekhtar-Lam|Mekhtari Lom|Mekhtarlam|Metarlam|Mextar Lam|Mir Talam Saheb Ziarat|Mitarlam|Miterlam|Nawar Lam|mehatara lama|mehataramu
+Kushk	33.30	61.95	11/2014	Kusk|kshk
+Shahrak	34.11	64.31	09/2702	Bati Dara|Kala Shaharak|Kala Shahrak|Markaz-e Shahrak|Qal`eh Shaharak|Qal`eh-ye Bati Darrah|Qala Bati Dara|Qala Shaharak|Qala Sharak|Sahrak|Shahrag|Shakhrak
+Āsmār	35.03	71.36	34/1003	Asma|Asmor|asamara|asmara|asumaru
+Sang-e Chārak	35.85	66.44	33/3102	Sangcharak|sngchark
+Khāsh	31.53	62.79	19/2205	Khas
+Markaz-e Woluswalī-ye Āchīn	34.13	70.71	18/810	Achin|Achin-Ulusvali|Acin Oluswali|Kahi|achyn|khy
+Jabal os Saraj	35.12	69.24	40/302	Djabal-ul-Seradj|Dzhabal'-Ussaradzh|Dzhabal’-Ussaradzh|Jabal Saraj|Jabal us Siraj|Jabal-us-Sirai|Jabalussaraj|Jabl-us-Seraj|Jabl-us-Siraj|Jabul Saraj|Jibal-as-Seraj|Parwan
+Qarqīn	37.42	66.04	31/1705	Karkin|Karkin Bazar|Kkhanika|Qarkin|Qarqın|Quarkin|karakina|karukin|qariqini|qrqyn
+Barakī	33.94	68.92	17/503	Bar Rajan|Baraki Rajan|Baraki Rijan|Barqi Rajan|brky
+Fayrōz Kōh	34.52	65.25	09/2701	Caghcaran|Cakhcaran|Chaghcharan|Chakcharan|Chakhcharan|Chekcheran|Fajruzkukh|Fayruz Koh|Fejruz-Kokhi|Feyruz Koh|Feyruz Kuh|chghchran
+Mīrābād	30.44	61.84	19/2203	Mirabad-e Mohammad Akbar|myr abad
+Zarghūn Shahr	32.85	68.45	29/2902	Katawaz|Khayr Kot|Khayr Kut|Zaraghun Sahr|Zarghun Sahr|Zargun Shahr|Zargunsahr|zrghwn shhr
+Sangīn	32.07	64.84	10/2312	Sandzhin|Sarban Qal`eh|sangina|sanigini|sngyn
+Panjāb	34.39	67.02	05/2805	Pandzhab|Pandzhau|Panjao|Panjaw|bnjab|pajaba|panjaba|panjabu|pnjab
+Uruzgān	32.93	66.63	39/2603	Orozgan|Oruzgan|Qala-i-Hazar Qadam|arwzgan|arzgan
+Pul-e ‘Alam	34.00	69.02	17/501	Pul-e 'Alam|Pol-e `Alam|Poul-e Alam|Pul'-i-Alam|Pul-e Alam|Pul-e `Alam|Pul-e Əlem|Pul-i-Alam|Pule Alam|Puli Olam|pula-e alama|pula-i alama
+Chīras	35.42	65.98	33/3103	Ciras
+Ḩukūmatī Azrah	34.17	69.65	17/506	Azra|Azrah|Azraw|Azreh|Azrow|Azru|Hazrah|Hazro|Hokumati Azraw|Hokumati Azrow|Khukumati Azra|Khukumati-Azrau
+Qarah Bāgh	34.94	61.78	11/2007	Kara Bag|Karabagh|Karo Bag|Kharabagh|Qara Bag|Qara Baqh|Qarabagh|Qareh Bagh|kara baga|karabagu|qaraha baga|qrh bagh
+Qalāt	32.11	66.91	28/2501	Kalat|Kalat-i-Ghilzai|kalata|karatto|qalata|qlat|qwalati
+Ashkāsham	36.68	71.53	01/1107
+Kuhsān	34.65	61.20	11/2008	Kohistan|Kohsan|Koshan|Kuhestan|Kukhsan|khsan|kufusan|kuhasana|kuhisani|kwhsan|kwhstan
+Tukzār	35.95	66.42	33/3102	Kala Sangcharak|Qal`eh Sangcharek|Qala Sangcharak|Sangcarak|Sangcharak|Takzar|Tokzar|Tuksar|tkzar|tokuzaru|tukajara|tukazara
+Chahār Burj	34.24	62.19	11/2003	Car Burj|Chahar Borj|Chahar Burjak|Char Burj|Charburdzh|chhar brj
+Larkird	35.49	66.66	33/3104	Lar Gerd|Largird|Largirid|Larkerd|lrkrd
+Yangī Qal‘ah	37.47	69.61	26/1210	Yangi Qal'ah|Yangi Kala|Yangi Qal`ah|Yangi Qal`eh|Yangi Qala|Yengi Qal`eh
+Rūdbār	30.15	62.60	19/2203
+Farkhār	36.57	69.86	26/1206	Farikhar|Farikhor|farukuharu|frkhar|pharakhara
+Zindah Jān	34.34	61.75	11/2010	Fusanj|Fushanj|Zendajan|Zendeh Jan|Zindai Zhon|Zindajan|Zindakh Zhan|Zyndakh Zhan|jindaha jana|jindajan|zida jana|zindaha jana
+Anār Darah	32.76	61.65	06/2107	Anar Dara|Anar Darrah|Anar Darreh|Anardara|Anardarra|Ano Dara|Saykh Abad|Shaykh Abad|anar drh|anara dara|anara daraha|shykh abad
+Tarinkot	32.63	65.88	39/2601	Tareen|Tarin Kowt|Tirin|Tirinkot|tarinakota|tarinikweti|tarinkotto|tryn kwt
+Imām Şāḩib	37.19	68.94	24/1402	Emam Saheb|Hazrat|Imam Saheb|Imam Sakhib|Imam Sohib|Imam Sokhib|Imamsakhib|Khwaja|Khwaja Imam Saiyid|Khwaja Iman Saiyid|amam sahb|imama sahiba
+Darzāb	35.98	65.38	31/1703	Durzab|darajaba|darazaba|darizabi|darjaba|daruzabu|drz ab|drzab
+‘Alāqahdārī Dīshū	30.43	63.30	10/2310	'Alaqahdari Dishu|Alakakhdari Dishu|Alaqahdari Dishu|Dishu|`Alaqadari Dehe Su|`Alaqahdari Deh-e Shu|`Alaqahdari Dishu|`Alaqehdari Deh-e Shu|alakahadari disu
+Tagāw-Bāy	35.70	66.06	33/3103	Bai|Bay|Tagow Bay|tgaw bay
+Markaz-e Ḩukūmat-e Darwēshān	31.13	64.19	10/2311	Darvishan|Darwesan|Markaz-e Hukumat-e Darwayshan|Markaz-e Hukumati Darwayshan|Markaze Hokumati Darwesan|mrkz hkwmty drwyshan|mrkzi hkwmti drwyshan
+Qala i Naw	34.99	63.13	02/1901	Kala Nao|Kala-i Naw|Kala-i-Nau|Kalai-Naw|Kalayi-Nau|Qal'ai Now|Qal'eh Now|Qal`a-i-Naw|Qal`ah-ye Now|Qal`eh Nau|Qal`eh-ye Now|Qala Nau
+Qarchī Gak	37.04	66.79	30/1605	qrchy gk
+Chīchkah	37.07	69.30	24/1407	Archi|Arci|Chichka|Chichkeh|Chika|Cicka|chychkh
+Dasht-e Archī	37.13	69.17	24/1402
+Qal‘ah-ye Shahr	35.55	65.57	33/3103	Qal'ah-ye Shahr|Faoghan|Kala Shahar|Qal`a-i-Sahr|Qal`ah-ye Shahr|Qal`eh Shahar|Qal`eh Shahr|Qala Sahr|Qala Shahar
+Sidqābād	35.02	69.35	14/201	Makhmudraki|Qal'eh-i-Wazir|Qal`a Wazir|Qal`ah-ye Wazir|Qal’eh-i-Wazīr|Sedgabad|Sedqabad|Sidkabad|Sidqobod|sdg abad|sdq abad|sdqabad
+Zaṟah Sharan	33.15	68.79	29/2901	Sharan|Sharnah|Sherana|Sheranna|Zara Saran|Zara-Sharan|Zareh Sharan
+Markaz-e Sayyidābād	34.00	68.71	27/407	Markaz-e Sajidabad|Markaz-e Seyydabad|Markaz-e Seyyedabad|Markaze Saydabad|Markazi Sajidobod|Markazi-Saidabad|Merkez-i Seyyidabad|Saydabad|Sayyidabad|Seyyedabad|marakaza-e saiyadabada|marakaza-i saiyadabada
+Tīr Pul	34.59	61.27	11/2008	Tir Pol|Tirpul|tyr pl
+Muhmand Dara	34.25	70.87	18/814	Basavul'|Basavul’|Basawul|Basowl|Mohmand Darrah|Mukhmand Dara|baswl|mhmnd drh|mhmnddrh|muhamada dara|muhamanda dara|mumunidi dara
+Tagāb	34.86	69.65	14/205	Pagab|Tagao|tgab
+Khandūd	36.95	72.32	01/1106	Khandut|handoudo|kanidudi|khanaduda|khanduda|khndwd
+Mīr Bachah Kōṯ	34.75	69.12	13/103	Mir Bachcheh Kowt|Mir Bachcheh Kut|Mir Bachchen Kut|Mir Bacheh Kowt|Mir Bacheh Kut|Mir Baga Kot|Mir Dacha Kote|Mir-Bacha-Kot|Mir-Basha-Kot|Mirbaca Kot|Mirbachakot|Sara-ye Khvajeh
+Islām Chumgar	37.30	66.46	30/1604	Eslam Chungar|Islam Chomgar|Islomchumgar|aslam chmgr
+Mazad	31.55	62.73	19/2205
+Ḩukūmatī Dahanah-ye Ghōrī	35.91	68.49	03/1303
+Sharan	33.18	68.73	29/2901
+Rāẕay Balochi	31.46	62.70	19/2205
+Maydanshakhr	34.40	68.87	27/401
+Lab-Sar	36.03	66.84	30/1610
+Pārūn	35.42	70.92	38/3001
+Arghestān	31.56	66.49	23/2412
+Adraskan	33.65	62.27	11/2011
+Alah Sāy	34.90	69.72	14/206
+Amānzī	30.21	66.05	23/2410
+Aqcha	36.91	66.18	31/1706
+Bagrāmī	34.49	69.27	13/110
+Bal Chirāgh	35.84	65.23	07/1806
+Bala Murghab	35.58	63.33	02/1906
+Banū	35.63	69.26	03/1307
+Barg-e Matāl	35.67	71.34	38/3005
+Bati	34.24	70.73	18/817
+Bulōlah	34.88	68.09	05/2802
+Bābā Şāḩib	31.66	65.66	23/2404
+Bāgh-e Maīdān	35.22	69.21	40/303
+Bāzār-e Tashkān	36.88	70.28	01/1124
+Bāzār-e Tālah	35.39	68.22	03/1305
+Būrkah	36.22	69.15	03/1310
+Chahār Bāgh	37.00	65.22	07/1811
+Chahār Qal‘ah	33.55	68.30	08/619	Chahar Qal'ah
+Chakaray	34.34	69.44	13/111
+Chandal Bā’ī	34.58	68.96	13/108	Chandal Ba'i
+Charkh	33.80	68.94	17/502
+Chimtāl	36.68	66.80	30/1608
+Chinār	32.02	65.11	23/2406
+Chisht-e Sharīf	34.35	63.74	11/2015
+Chowṉêy	33.38	66.27	41/3402
+Chāh Āb	37.40	69.81	26/1209
+Chākarān	36.91	71.07	01/1125
+Dahan-e Jarf	34.93	68.46	40/306
+Darqad	37.38	69.45	26/1211
+Darāyim	36.87	70.38	01/1116
+Dasht-e Qal‘ah	33.03	63.84	06/2104	Dasht-e Qal'ah
+Deh Khwāhān	37.89	70.22	01/1111
+Deh-e Now	34.75	69.05	13/113
+Deh-e Şalāḩ	35.69	69.32	03/1312
+Dehdādī	36.66	66.99	30/1612
+Dehī	35.96	67.28	32/1504
+Dowlat Shāh	34.95	70.07	35/904
+Dowlatyār	34.55	65.79	09/2709
+Dowlatābād	36.43	64.92	07/1809
+Dowlatābād	36.99	66.82	30/1605
+Dowr-e Rabāţ	36.69	68.79	24/1404
+Dwah Manḏay	33.28	69.59	37/3213
+Dê Nārkhēl Kêlay	32.43	65.63	23/2415
+Dāngām	34.99	71.42	34/1004
+Dōshī	35.61	68.68	03/1304
+Dū Laīnah	34.16	64.79	09/2710
+Dū Qal‘ah	32.14	61.45	06/2110	Du Qal'ah
+Dūāb	35.56	67.82	32/1505
+Fayẕābād	36.29	64.86	07/1808
+Faīẕābād	36.82	66.46	31/1708
+Ghulām ‘Alī	34.95	69.23	40/308	Ghulam 'Ali
+Ghurayd Gharamē	36.52	70.79	01/1127
+Ghōriyān	34.34	61.49	11/2009
+Guz̄arah	34.21	62.21	11/2003
+Gōmal Kêlay	32.51	68.86	29/2906
+Gōshtah	34.36	70.76	18/816
+Ibrāhīm Khān	35.05	69.26	40/310
+Injīl	34.30	62.25	11/2002
+Jalrēz	34.47	68.65	27/402
+Jawand	35.06	64.15	02/1904
+Jānī Khēl	32.76	68.40	29/2916
+Kajrān	33.20	65.47	41/3404
+Kalafgān	36.77	69.94	26/1207
+Kalakān	34.78	69.15	13/104
+Kalān Deh	33.84	68.40	27/409
+Kanḏay	34.95	70.78	34/1009
+Karbōṟī	34.97	71.27	34/1007
+Kaz̲h̲ah	34.24	70.18	18/805
+Khadīr	33.92	65.93	41/3405
+Khamyāb	37.53	65.76	31/1709
+Khayr Kōṯ	32.85	68.45	29/2902
+Khinj	35.43	69.73	42/3303
+Khinjān	35.59	68.90	03/1306
+Khudāydād Khēl	35.18	67.69	05/2807
+Khulbisāt	33.49	70.01	37/3209
+Khwājah Dū Kōh	36.83	65.62	31/1702
+Khwājah Ghār	37.07	69.42	26/1212
+Khākirān	32.84	67.07	28/2510
+Khānaqāh	36.63	69.54	26/1204
+Khānaqāh	36.86	66.17	31/1710
+Khōshāmand	32.69	68.24	29/2903
+Khōshī	34.00	69.22	17/504
+Khūgyāṉī	31.56	66.58	23/2412
+Kirāmān	35.30	69.68	42/3302
+Kishk-e Nakhūd	31.63	65.06	23/2407
+Kuran wa Munjan	36.03	70.77	01/1104
+Kushk-e Kuhnah	34.87	62.55	11/2016
+Kushkak	32.29	61.52	06/2108
+Kā’ī	34.13	70.72	18/810	Ka'i
+Kōṯowāl	34.10	70.46	18/808
+Langar	35.99	68.05	32/1506
+La‘l	34.50	66.28	09/2707	La'l
+Lāsh	35.38	64.77	07/1805
+Lāsh-e Juwayn	31.71	61.62	06/2109
+Mandōl	35.28	70.17	38/3004
+March	37.53	70.45	01/1128
+Mardīān	36.99	66.30	31/1707
+Markaz-e Ḩukūmat-e Sulţān-e Bakwāh	32.24	62.95	06/2102
+Mashhad	36.82	70.10	01/1102
+Maīdān Khūlah	33.65	69.78	36/706
+Mingajik	37.03	66.13	31/1704
+Muqêr	32.82	67.77	08/608
+Mutā Khān	33.24	68.87	29/2915
+Muḩammad Āghah Wuluswālī	34.21	69.10	17/505
+Māmā Khēl	34.24	70.00	18/804
+Māymay	38.41	71.04	01/1117
+Māṉōgay	34.99	70.91	34/1010
+Mīray	33.32	68.44	08/614
+Mīrān	34.22	68.31	27/405
+Mīzān ‘Alāqahdārī	32.18	66.51	28/2505	Mizan 'Alaqahdari
+Mūsá Qal‘ah	32.45	64.74	10/2304	Musa Qal'ah
+Narang	34.76	71.05	34/1011
+Nayak	34.73	66.95	05/2804
+Now Dahānak	35.62	70.01	42/3304
+Now Zād	32.40	64.47	10/2306
+Nāyak	32.57	66.77	28/2504
+Nāṟay	35.22	71.52	34/1005
+Nīkêh	33.19	69.27	29/2913
+Nūrgal	34.61	70.76	34/1013
+Nūsay	38.44	70.80	01/1110
+Pachīr wa Āgām	34.20	70.28	18/807
+Pas Pul	37.47	70.62	01/1119
+Pasnay	35.77	65.76	33/3103
+Pasāband	33.69	64.85	09/2706
+Pul-e Sangī	34.60	69.26	13/102
+Pul-e Ḩişār	35.62	69.47	03/1302
+Pāshmūl	31.56	65.43	23/2416
+Qal‘ah-ye Fārsī	33.79	63.25	11/2013	Qal'ah-ye Farsi
+Qal‘ah-ye Kuhnah	32.62	63.67	06/2103	Qal'ah-ye Kuhnah
+Qal‘ah-ye Kūf	38.04	70.47	01/1120	Qal'ah-ye Kuf
+Qal‘ah-ye Na‘īm	34.40	69.17	13/109	Qal'ah-ye Na'im
+Qal‘ah-ye Shāhī	34.65	70.59	18/820	Qal'ah-ye Shahi
+Qarah Bāgh	33.20	68.11	08/613
+Qarah Bāgh Bāzār	34.85	69.17	13/105
+Qaram Qōl	36.83	65.04	07/1810
+Qaranghū Tōghaī	37.22	67.64	30/1613
+Qarghah’ī	34.55	70.24	35/902	Qarghah'i
+Qaīşār	35.69	64.29	07/1804
+Quchanghī	34.06	66.28	41/3403
+Qurghān	36.92	65.06	07/1814
+Qādis	34.81	63.43	02/1903
+Qāshqāl	35.04	69.01	40/304
+Rabāţ-e Sangī-ye Pā’īn	34.80	62.14	11/2006	Rabat-e Sangi-ye Pa'in
+Rāmak	33.52	68.63	08/615
+Rū-ye Sang	35.32	67.63	05/2803
+Salām Khēl	33.67	69.33	36/705
+Sang Atesh	35.25	63.00	02/1907
+Sang-e Māshah	33.14	67.44	08/607
+Sangar Sarāy	34.41	70.64	18/818
+Sar Chakān	35.70	65.23	07/1807
+Sar Kāṉī	34.79	71.11	34/1015
+Sar-e Tayghān	33.51	65.68	41/3406
+Sarfirāz Kalā	32.98	67.97	08/611
+Sarōbī	34.59	69.76	13/112
+Shahr-e Şafā	31.80	66.32	28/2506
+Shahrān	36.98	70.74	01/1118
+Shaykh Amīr Kêlay	33.29	69.91	37/3211
+Shwāk	33.42	69.38	36/703
+Shērwānī-ye Bālā	35.01	69.60	14/204
+Siyāhgird	35.01	68.86	40/305
+Spērah	33.20	69.52	37/3204
+Spīn Bōldak	31.01	66.40	23/2411
+Stêr Giyān	32.98	69.37	29/2910
+Sulţānpūr-e ‘Ulyā	34.41	70.30	18/802	Sultanpur-e 'Ulya
+Surkh Bilandī	34.68	69.03	13/107
+Sāyagaz	32.57	67.03	28/2503
+Sōzmah Qal‘ah	36.10	66.21	33/3105	Sozmah Qal'ah
+S̲h̲ēwah	34.57	70.59	18/819
+Taywarah	33.52	64.42	09/2705
+Tsamkanī	33.80	69.82	36/708
+Tsapêraī	33.83	69.92	36/707
+Tsowkêy	34.69	70.93	34/1012
+Tītān	33.69	63.86	09/2704
+Tōrmay	33.69	68.40	08/603
+Tūlak	33.98	63.73	09/2703
+Urgun	32.95	69.18	29/2911
+Wuluswālī ‘Alīngār	34.84	70.36	35/903	Wuluswali 'Alingar
+Wulêswālī Bihsūd	34.34	67.91	27/404
+Wulêswālī Sayyid Karam	33.69	69.37	36/710
+Wuṯahpūr	34.92	71.10	34/1008
+Wāshēr	32.25	63.86	10/2307
+Yaḩyá Khēl	32.94	68.65	29/2918
+Zamtō Kêlay	32.37	66.18	23/2414
+Zargarān	34.79	69.06	13/115
+Zaybāk	36.53	71.34	01/1105
+Zurmat	33.44	69.03	36/702
+Zīrakī	37.59	70.56	01/1112
+Zīārat-e Shāh Maqşūd	31.98	65.47	23/2405
+Zīṟūk ‘Alāqahdārī	33.16	69.31	29/2912	Ziruk `Alaqahdari
+Zōr Kōṯ	33.54	69.73	37/3205
+Āb-e Kamarī	35.09	63.07	02/1902
+Āfāqī	36.66	69.35	26/1202
+Āq Kupruk	36.08	66.84	30/1610
+Ōbêh	34.37	63.18	11/2012
+Ōkak	33.90	67.96	08/604
+Ōmnah	32.90	68.80	29/2907
+Şayād	36.14	65.83	33/3106
+Ţāqchah Khānah	36.62	69.63	26/1217
+Ḏanḏar	34.79	69.48	40/309
+Ḩukūmat-e Nād ‘Alī	31.64	64.24	10/2308	Hukumat-e Nad 'Ali
+Ḩukūmat-e Shīnkaī	31.98	67.34	28/2507
+Ḩāfiz̧ Moghul	37.06	70.40	01/1115
+Ḩāfiz̧ān	34.29	70.37	18/806
+Ḩājī Khēl	35.11	69.43	14/203
+‘Alāqahdārī Aṯghar	31.74	67.36	28/2508	'Alaqahdari Atghar
+‘Alāqahdārī Gēlān	32.73	67.64	08/609	'Alaqahdari Gelan
+‘Alāqahdārī Saṟōbī	32.79	69.09	29/2908	'Alaqahdari Sarobi
+‘Alāqahdārī Shāh Jōy	32.52	67.41	28/2502	'Alaqahdari Shah Joy
+‘Alāqahdārī Yōsuf Khēl	33.05	68.65	29/2919	'Alaqahdari Yosuf Khel
+‘Alāqahdārī-ye Almār	35.85	64.53	07/1803	'Alaqahdari-ye Almar
+‘Alī Khēl	33.94	69.72	36/711	'Ali Khel
+‘Alī Shēr ‘Alāqahdārī	33.44	70.07	37/3207	'Ali Sher 'Alaqahdari
+‘Alīābād	36.52	68.90	24/1405	`Aliabad
+’Unābah	35.23	69.38	42/3306	'Unabah

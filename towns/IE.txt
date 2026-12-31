@@ -1,0 +1,599 @@
+=C	Connacht
+=C/10	County Galway
+=C/14	County Leitrim
+=C/20	Mayo County
+=C/24	Roscommon
+=C/25	Sligo
+=L	Leinster
+=L/01	County Carlow
+=L/12	Kildare
+=L/13	Kilkenny
+=L/15	Laois
+=L/18	An Longfort
+=L/19	Louth
+=L/21	Meath
+=L/23	Uíbh Fhailí
+=L/29	Westmeath
+=L/30	Wexford
+=L/31	Wicklow
+=L/33	Dublin City
+=L/34	Dún Laoghaire-Rathdown
+=L/35	Fingal County
+=L/39	South Dublin
+=M	Munster
+=M/03	Clare
+=M/04	County Cork
+=M/11	Kerry
+=M/26	County Tipperary
+=M/42	Limerick City and County Council
+=M/44	County Waterford
+=U	Ulster
+=U/02	An Cabhán
+=U/06	County Donegal
+=U/22	County Monaghan
+Dublin	53.33	-6.25	L/33	Baile Atha Cliath|Ciuda de Dublin|Dablin|Diblin|Difelin|Divlyn|Doublino|Dublin city|Dublina|Dublinas|Dublini|Dublino|Dublinu|Dueblin|Dulenn|Dulyn|Dyflinn|Eblana|dabalina|dablina|daburin|dbln|dblyn|deobeullin|dou bai lin|dwblyn|taplin
+South Dublin	53.29	-6.34	L/39	Comte de Dublin Sud|Condado de Dublin Sur|Condado de South Dublin|Condau de Dublin Sur|Contae Atha Cliath Theas|Contea di South Dublin|Divlyn Yiass|Dublin Poludniowy|Dublin Południowy|Dublin South|Dublin Sud|Hego Dublineko konderria|Jizni Dublin|Juzhni Dablin|Juzhnyj Dublin|Juzni Dublin|Pietu Dublinas|Pivdennij Dublin|Swydd De Dulyn|nan dou bai lin jun|samkhret dublinis sagrapo|sauseudeobeullin ju
+Cork	51.90	-8.47	M/04	Corc|Corcagia|Corcaigh|Cork - Corcaigh|Cork city|Corkee|Kork|Korka|Korkas|Korkig|ke ke|khxrk|kokeu|koku|kwrk|qwrq
+Limerick	52.66	-8.62	M/42	Limereick|Limerick city|Limerik|Limerika|Limerikas|Luimneach|lymryq|rimurikku
+Galway	53.27	-9.05	C/10	Gaillimh|Galway - Gaillimh|Galway city|Goluehj|Goluej|Golveja|Golvejus|ge er wei|goruuei
+Tallaght	53.29	-6.37	L/39	Talagtas|Talat|Talla|Tallakht|Tamhlacht|ta la|tla
+Waterford	52.26	-7.11	M/44	Port Lairge|Purt Largey|Uoterford|Uoturford|Voterford|Voterfordas|Waterford city|uotafodo|watrfwrd|wo te fu de|woteopeodeu
+Drogheda	53.72	-6.35	L/19	Droeda|Droehda|Drogeda|Droghad Aah|Droheda|Droichead Atha|Droida|Ntroente|de luo he da|deuloida|doroheda|drahyda
+Dundalk	54.00	-6.42	L/19	Dandalk|Dandolk|Dandolkas|Doon Jialgan|Dun Dealgan|Dundolk|dandak|dandoku|deng duo ke|deondokeu
+Swords	53.46	-6.22	L/35	Sord|Sord Cholmcille|Sords|Sordsas|Sordz|Suords|aswrdz|seuwojeu|si wo si|swwrds
+Navan	53.65	-6.68	L/21	An Uaimh|An-Uav'|Navanas|Yn Ooive|na wen|naebeon|navani|navuan|nawyn
+Bray	53.20	-6.10	L/31	Bray - Bre|Bray  County Wicklow|Bre|Brehj|Brej|Brejus|Brey|Bri Chualann|beulei|brei|bry  ayrlnd|bryy
+Dún Laoghaire	53.29	-6.14	L/34	Dan Lere|Dan Leri|Dan Liri|Dun Laoire|Dun-Lehare|Dunleary|Dunum Loigarii|Kingstown|danlyry|deng lai li|deonleleo|dn lyry
+Ennis	52.84	-8.99	M/03	Ehnnis|Enis|Enisas|Inis|Innys|anys|en ni si|eniseu|enisi|enisu
+Carlow	52.84	-6.93	L/01	Ceatharlach
+Douglas	51.87	-8.44	M/04	Dubhglas|Duglas|Duqlas|Ntanklas|daglas|dao ge la si|dwghlas
+Tralee	52.27	-9.70	M/11	Tra Li|Traie Lee|Trali|te la li|teuleolli|torari|traly
+Portlaoise	53.03	-7.30	L/15	Maryboro'|Maryborough|Port Laoighise|Port Laoise|Port Leix
+Athlone	53.42	-7.94	L/29	Athlone - Baile Atha Luain|Atlon|Atlona|Atlonas|Atloun|Baile Atha Luain|Balley Aah Luain|a si long|aeseullon|asuron|athlwn|athlwnh
+Droichead Nua	53.18	-6.80	L/12	Droichead Nuadh|Newbridge
+An Muileann gCearr	53.52	-7.34	L/29	Mullingar
+Letterkenny	54.95	-7.73	U/06	Leitir Ceanainn|Leterkeni|Leterkenis|Letterkenni|Leturkeni|Littyr Kennain|lai te ken ni
+Sandyford	53.27	-6.23	L/34	Ath an Ghainimh|Sandiford|Sandjford|sang di fu de
+Greystones	53.14	-6.06	L/31	Greistonsas|Grejstons|Grejstouns|Na Clocha Liatha|ge lei si tong|geuleiseutonseu|grystwnz|gureisutonzu
+Balbriggan	53.61	-6.18	L/35	Baile Brigin|Balbrigan|Balbriganas|Balmprinkan|ba er bu li gen|balbrigani|balbrygan|baruburigan
+Kilkenny	52.65	-7.25	L/13	Canicopolis|Cill Chainnigh|Keeill Chennee|Kilkeni|Kilkenis|Kilkenni|kirukeni
+Wexford	52.33	-6.46	L/30	Loch Garman
+Naas	53.22	-6.67	L/12	An Nas|Nas na Riogh|Neisas|Nejs|nei si|neiseu|neisi|nys
+Sligo	54.27	-8.47	C/25	Shliggagh|Slaigo|Slajgo|Slajgou|Sligeach|aslaygw|seullaigo|slyjw|suraigo
+Celbridge	53.34	-6.54	L/12	Cill Droichid|Selbridzas|Selbridzh|sai er bu li qi|slbryj
+Finglas	53.39	-6.30	L/33	Finglasas|Fionnghlas|Tinglas|fingurasu|fyngls
+Ballincollig	51.88	-8.58	M/04	Baile an Chollaigh|Ballinkollig|ba lin ke li ge|balynkwlyg
+Cluain Meala	52.35	-7.70	M/26	Clonmel
+Carrigaline	51.81	-8.40	M/04	Carraig Ui Leighin|Karigalajn|Karigalinas|Karrigalin|ka li ge lai en|karigarain|karygalayn
+Templeogue	53.30	-6.31	L/39	Teach Mealog|Temploug|tmplwg
+Rathfarnham	53.30	-6.28	L/39	Ratfarnem|Ratfarnemas|Rath Fearnain|Ratkhfarnkham|la si fa nai mu|laseupanhaem|radhfranham|rasufanamu|ratfarnham|rt'prnhm
+Maynooth	53.38	-6.59	L/12	Maigh Nuad|Meinutas|Mejnut|mei nu si|meinusu|mnwth|myynwt'
+Malahide	53.45	-6.15	L/35	Malahaidas|Malakhajd|Mullach Ide|ma la hai de|malaha'ida|malahayd|marahaido
+Blanchardstown	53.39	-6.38	L/35	Baile Bhlainseir|Blachardstown|Blancardstaunas|Blanchardstaun|blanchrdstawn|bu lan cha si dun|bu lan cha si zhen|buranchazutaun
+Tullamore	53.27	-7.49	L/23	Talamor|Talamoras|Tallamor|Tulach Mhor|Tulamor|ta la mo er|taramoa|teolleomo-eo|thul la mxr|twlamwr
+Leixlip	53.37	-6.50	L/12	Leikslipas|Leim an Bhradain|Lejkslip|Lijkslip|Likslip|lai ke si li pu|lykslyp
+Donaghmede	53.40	-6.16	L/33	Domhnach Mide
+Lucan	53.36	-6.45	L/39	Leamhcan|Lucanas|Lukan|lu ken|lwkan|rukan
+Kilquade	53.10	-6.08	L/31	Cill Chomhaid|Killcowade
+Castletroy	52.67	-8.55	M/42	Caladh an Treoigh
+Knocklyon	53.28	-6.33	L/39	Cnoc Lin|Noklajn
+Clondalkin	53.32	-6.40	L/39	Cluain Dolcain|Klondolkin|klandalkyn
+Killarney	52.06	-9.51	M/11	Cill Airne
+Shankill	53.23	-6.12	L/34	Sankilis|Seanchill|Shankil|Shankill Castle|shnkyl|xiang ji er
+Cobh	51.85	-8.29	M/04	An Cobh|Kob|Kouv|Kov|Kovas|Queenstown|kbh|ke fu|khof|kobeu|kovu|kwf
+Mallow	52.13	-8.63	M/04	Mala|Mallou|Malou|Malovas|ma luo|maello|malw|maro|mlw
+Arklow	52.79	-6.15	L/31	An tInbhear Mor|Arklou|Inver Mooar|a ke luo|akeullo|arklw
+Castlebar	53.85	-9.30	C/20	Caislean an Bharraigh|Kaslbar|Kaslbaras|Kasulbar|ka si er ba|kaeseulba|kasuruba|kslbar|kyslbar
+Wicklow	52.98	-6.05	L/31	Cill Maintain|Cill Maintainn|Cill Manntein|Cill Mantan|Cill Mhanntain|Cill Mhantain
+Foxrock	53.27	-6.17	L/34	Carraig an tSionnaigh|Foksrok|faksrak|fokkusurokku|fu ke si luo ke|pwqsrwq
+Ashbourne	53.51	-6.40	L/21	Ashborn|Cill Dheaglain
+Midleton	51.92	-8.18	M/04	Mainister na Corann|Mainistir na Corann|Middleton|Midlton|Midltonas|Midultun|mi de lei dun|middoruton
+Dundrum	53.29	-6.26	L/34	Dandrum|Dun Droma|Dundrumas|dandram|deng de la mu
+Cavan	53.99	-7.36	U/02	An Cabhan|Kavan|Kavanas|Yn Cavan|ka wen|kaebeon|kyaban|kywan
+Crumlin	53.32	-6.31	L/33	Cromghlinn
+Palmerstown	53.35	-6.38	L/39	Baile Phamar|Palmerstaun|pa mo si dun|palmrstawn
+Rathmines	53.32	-6.26	L/33	Rath Maonais|Ratmajns
+Marino	53.37	-6.24	L/33	An Mairine
+Longford	53.73	-7.80	L/18	An Longfort|Longfordas|lamgafarda|lang fu de|longpeodeu|longpordi|lwnjfwrd|rongufodo
+Laytown	53.68	-6.24	L/21	An Inse|Leitaunas|Lejtaun
+Jobstown	53.28	-6.41	L/39	Dzhobstaun|Rath Miontain
+Donnybrook	53.31	-6.22	L/33	Domhnach Broc|Donibrukas|Donnibruk|dwnybrwk
+Ballina	54.12	-9.17	C/20	Balina|Beal An Atha|Beeal yn Aah|ba li na|baellina|balyna|barina
+Trá Mhór	52.16	-7.15	M/44	Tramor|Tramoras|Tramore|te la mo er|toramoa|tramwr
+Shannon	52.70	-8.86	M/03	An tSionna|Sanonas|Shannon Town|Shanun|Shehnan|Shenon|Sionainn|syaeneon
+Skerries	53.58	-6.11	L/35	Na Sceiri|Skerijs|Skerris
+Cabinteely	53.27	-6.16	L/34	Caban tSile|Kabintili|Kabintilis|kbyntyly|kyabintiri
+Nenagh	52.86	-8.20	M/26	An tAonach|Aonach Urmhumhan|Nina|The Meeting|ni na|nyna
+Gorey	52.67	-6.29	L/30	Gori|Goris|Guaire|ge li|gwry
+Oldbawn	53.28	-6.37	L/39	An Seanbhabhun
+Enniscorthy	52.50	-6.56	L/30	Ehnniskorti|Eniskorti|Eniskortis|Enniscorthy - Inis Corthaidh|Enniskorti|Inis Corthaidh|anyskwrthy|en ni si ke xi|enisukoshi
+Athy	52.99	-6.98	L/12	Adaj|Ataj|Baile Atha I|atai
+Tuam	53.52	-8.85	C/10	Chum|Tuaim|Tuam - Tuaim|Tuamas|Tuamum|Tuum|chuamu|chumi|tu an|tu er mu|twam
+Ballyboden	53.28	-6.32	L/39	Baile Baodain
+Trim	53.55	-6.79	L/21	Baile Atha Troim|Trim - Baile Atha Troim|Trima|Trimas|Truma|te li mu|torimu|tqlym
+Portmarnock	53.42	-6.14	L/35	Port Mearnog|Portmarnok|Portmarnuk|bo te ma nuo ke|bwrtmarnwk|potomanokku
+An Ros	53.52	-6.10	L/35	Ros Eo|Rush
+Balally	53.28	-6.24	L/34	Baile Amhlaoibh|Balalj
+Ratoath	53.51	-6.46	L/21	Rath To|Ratot|Ratout
+Sandymount	53.33	-6.22	L/33	Dumhach Thra
+Glanmire	51.92	-8.40	M/04	Gleann Maghair
+Blackrock	53.30	-6.18	L/34	An Charraig Dhubh|Blackrock  Dublin|Blakrokas|Blehkrok|Carraig Dubh|blakrwk|blkrak|blqrwq|bu lai ke luo ke
+Kildare	53.16	-6.91	L/12	Cill Dara|Keeill Darey|Kildehr|Kilderas|Kildeur
+Beaumont	53.39	-6.23	L/33
+Ballyfermot	53.34	-6.35	L/33	Baile Formaid|Ballifermot
+Ballinteer	53.27	-6.25	L/34	Baile an tSaoir
+Rathgar	53.31	-6.28	L/33	Ratgar|Rath Garbh|Ratkhgar|Ratqar|la si jia|rasuga
+Castleknock	53.37	-6.36	L/35	Caislean Cnucha|Kaslnok|ka suo nuo|kaslnwk|kassurunokku|kslnak
+Howth	53.39	-6.07	L/35	Binn Eadair|Khout|hoseu
+Ringsend	53.34	-6.23	L/33	An Rinn
+Baldoyle	53.40	-6.13	L/35	Baile Duill|Baldojl|Baldojle|barudoiru
+New Ross	52.40	-6.94	L/30	N'ju-Ros|N'ju-Ross|Niu Rosas|Nju Ros|Ros Mhic Thriuin|Ross|nyw ras|nyw rws|xin luo si
+Little Bray	53.20	-6.12	L/31	Bre Beag
+Youghal	51.95	-7.85	M/04	Eochaill|Iogalia|Jol|Joulas|Yoal|ioli|ya ge ha|yoru|yue er|ywghl|ywgl|ywjal
+Thurles	52.68	-7.80	M/26	Durlas|Durlas Eile|Durlus|Terlas|Terls|Terlsas|Tjorls|Turles|saresu|se lei si|teolleseu|thwrlz
+Cherry Orchard	53.34	-6.38	L/33	Gort na Silini
+Monaghan	54.25	-6.97	U/22	Monachanas|Monakhan|Muineachan|monahan|monahani
+Mount Merrion	53.30	-6.22	L/34	Cnoc Mhuirfean|Merrion
+Portarlington	53.16	-7.19	L/15	Cuil an tSudaire|Portarlingtun
+Lusk	53.53	-6.16	L/35	Lask|Lusca|Luskas|lu si ke|rasuku
+Terenure	53.31	-6.29	L/39	Roundtown|Teren'jur|Tir an Iuir|terenyua
+Donnycarney	53.37	-6.21	L/33	Domhnach Cearna
+Dungarvan	52.09	-7.63	M/44	Dangarvan|Dun Garbhan|dangarvani|deng jia wen|deongabeon
+Donabate	53.49	-6.15	L/35	Domhnach Bat|Donabejt|Dounabejt
+Edenderry	53.34	-7.05	L/23	Eadan Doire|Eaden Doire|Idenderri|Idunderi|edenderi
+Clane	53.29	-6.69	L/12	Claonadh|Klejn|klyyn
+Dunboyne	53.42	-6.47	L/21	Danbojn|Dun Buinne|Dunbojn
+Raheny	53.39	-6.18	L/33	Rahenis|Rakheni|Rakhenj|Rath Eanaigh|la he ni|raseni
+Booterstown	53.30	-6.20	L/34	Baile an Bhothair
+Bandon	51.75	-8.74	M/04	Bandan|Bandonas|Bandun|Droichead na Bandan|Droichead na Bandon|ban dun|bandoni|bandwn|bndwn
+Sallynoggin	53.28	-6.14	L/34	An Naigin|Saile an Cnocain
+Greenhills	53.33	-6.30	L/39	Na Glaschnoic
+Firhouse	53.28	-6.34	L/39	Fergaus|Feyrhaus|Firkhouse|Fjorkhaus|Teach Giuise|Teach na Giuise|fahausu|frhaws
+Walkinstown	53.33	-6.34	L/33	Baile Bhailcin|Uolkinstaun
+Buncrana	55.13	-7.45	U/06	Bankrana|Bun Cranncha|Bunkrana|bankurana
+Newtown Trim	53.56	-6.77	L/21	An Baile Nua
+Nenagh Bridge	52.88	-8.20	M/26	Droichead an Aonaigh
+Ballinasloe	53.33	-8.22	C/10	Balinaslou|Ballinaslo|Beal Atha na Sluaighe|Beeal Aah ny Sluigh|balinaslo|ballinaseullo|barinasuro
+Dalkey	53.28	-6.10	L/34	Deilginis|Dolki
+Newcastle West	52.45	-9.06	M/42	An Caislean Nua|An Caislean Nua Thiar|N'jukasl-Uehst|Newcastle|Niukasl Vestas|Njukasul Uest|nywkasl ghrby|xi niu ka si er
+Fermoy	52.14	-8.28	M/04	Fermoi|Fermoj|Fermojus|Fermoy - Mainistir Fhear Mai|Furmoj|Mainistir Fhear Mai|Mainistir Fhear Maigh|Mannishter 'er Maigh|famoi|fu mo yi
+Roscommon	53.63	-8.18	C/24	Ros Comain|Rosecommon|Roskommon|Roskomon|Roskomonas|Roskomun|loseukeomeon|luo si kang mang
+Cherryville	53.16	-6.97	L/12	Baile na Silini|Coill an Bhaile Nua
+Ballymun	53.40	-6.27	L/33	Baile Munna|Balimunas|Baljmun|Ballimun|ba li meng|barimun
+Westport	53.80	-9.52	C/20	Caair ny Mart|Cathair na Mart|Uehstport|Uestport|uesutopoto|weseuteupoteu
+Hartstown	53.39	-6.43	L/35	Baile an Hartaigh
+Passage West	51.87	-8.34	M/04	An Pasaiste|Pasaz Vestas|Pasidzh Uest|Passage|Passidzh-Uehst
+Kinsealy-Drinan	53.44	-6.20	L/35	Cionn Saile|Cionn Saile-Draighnean|Draighnean|Drinan|Drynam|Kinsaley|Kinsealy
+Carrick-on-Suir	52.35	-7.41	M/26	Carraig na Siuire|Karik on Shur|Karrik-on-Shur|kyrk-an-swyr
+Birr	53.09	-7.91	L/23	Biorra|Bir|Parsonstown|biri
+Sutton	53.39	-6.11	L/35	Cill Fhionntain
+Darndale	53.40	-6.19	L/33	Darndal
+Loughrea	53.20	-8.57	C/10	Baile Locha Riach|Lokhrej|Lokrej|lokhrei|rohhori
+Monkstown	53.29	-6.15	L/34	Baile na Manach
+Kilcock	53.40	-6.67	L/12	Cill Choca|Kilkok|Kilkokas|Kilkuk|klkwk|qylqwq
+Blessington	53.17	-6.53	L/31	Baile Coimin|Bledingtonas|Blesingtun|blsyngtwn|bu lai xin dun|buresshinton
+Roscrea	52.95	-7.80	M/26	Ros Cre|Roskrej
+Confey	53.38	-6.49	L/12	Confai
+Eadestown	53.20	-6.58	L/12	Baile Eide
+Artane	53.39	-6.21	L/33	Ard Aidhin
+Chapelizod	53.35	-6.34	L/33	Chejplizod|Seipeal Iosoid|Seipeal losoid|chaperizoddo|qia pei li zuo de
+Sallins	53.25	-6.67	L/12	Na Sollain|Salins|sarinzu
+Kinsale	51.71	-8.53	M/04	Cionn tSaile|Kinseilis|Kinsejl|Kione Sailley|knsyyl|qynsyyl
+Killester	53.37	-6.20	L/33	Cill Easra|Kilester
+Carrigtwohill	51.91	-8.26	M/04	Carraig Thuathail|Carrigtohill|Karigtohilis|Karrigtokhill|kyaritohiru
+Dollymount	53.36	-6.18	L/33	Cnocan Doirinne|Doljmount|Dollimaunt
+Carrickmacross	53.97	-6.72	U/22	Carraig Mhacaire Rois|Carraig Mhachaire Rois|Karikmakros|Karikmakrosas|Karrikmakross|Magheross|karikumakurosu|kyrkmykras|qryqmqrws
+Blackrock	53.96	-6.37	L/19	Na Creagacha Dubha
+Oranmore	53.27	-8.92	C/10
+Tipperary	52.47	-8.16	M/26
+Ardee	53.86	-6.54	L/19
+Ballybofey	54.80	-7.78	U/06
+Kells	53.73	-6.88	L/21
+Listowel	52.45	-9.48	M/11
+Carrick-on-Shannon	53.95	-8.09	C/14
+Tullow	52.80	-6.74	L/01
+Clonakilty	51.62	-8.87	M/04
+Bonnybrook	53.40	-6.21	L/33
+Bayside	53.39	-6.14	L/35
+Clonskeagh	53.31	-6.23	L/33
+Drumcondra	53.37	-6.25	L/33
+Moyross	52.68	-8.64	M/42
+Athenry	53.30	-8.74	C/10
+Cashel	52.52	-7.89	M/26
+Cabra	53.37	-6.29	L/33
+Monasterevin	53.14	-7.07	L/12
+Kilcoole	53.10	-6.07	L/31
+Duleek	53.66	-6.42	L/21
+Gweedore	55.05	-8.23	U/06
+Milltown	53.31	-6.25	L/34
+Dunshaughlin	53.51	-6.54	L/21
+Charleville	52.35	-8.68	M/04
+Mulhuddart	53.40	-6.40	L/35
+Fairview	53.37	-6.24	L/33
+Macroom	51.91	-8.97	M/04
+Mitchelstown	52.27	-8.27	M/04
+Kilcullen	53.13	-6.74	L/12
+Claremorris	53.72	-9.00	C/20
+Loughlinstown	53.24	-6.13	L/34
+Rialto	53.34	-6.30	L/33
+Glasnevin	53.38	-6.28	L/33
+Castleblayney	54.12	-6.73	U/22
+Cahir	52.38	-7.92	M/26
+Courtown	52.64	-6.23	L/30
+Mountmellick	53.11	-7.32	L/15
+Rathcoole	53.28	-6.47	L/39
+Tower	51.93	-8.61	M/04
+Dunlewy	55.02	-8.10	U/06
+Stamullin	53.63	-6.27	L/21
+Kill	53.25	-6.59	L/12
+Clara	53.34	-7.61	L/23
+Enfield	53.41	-6.83	L/21
+Saggart	53.28	-6.44	L/39
+Gort	53.07	-8.82	C/10
+Rathnew	52.99	-6.09	L/31
+Annacotty	52.67	-8.53	M/42
+Bagenalstown	52.70	-6.96	L/01
+Newtownmountkennedy	53.09	-6.11	L/31
+Ballinrobe	53.63	-9.23	C/20
+Skibbereen	51.55	-9.27	M/04
+Moate	53.39	-7.72	L/29
+Moate	53.55	-7.72	L/29
+Bantry	51.68	-9.45	M/04
+Kilrush	52.64	-9.49	M/03
+Bailieborough	53.92	-6.97	U/02
+Kinnegad	53.45	-7.10	L/29
+Ballyjamesduff	53.87	-7.20	U/02
+Newcastle	53.30	-6.50	L/39
+Virginia	53.83	-7.08	U/02
+Coolock	53.39	-6.20	L/33
+Sixmilebridge	52.74	-8.77	M/03
+Donegal	54.65	-8.11	U/06
+Crosshaven	51.80	-8.30	M/04
+Boyle	53.97	-8.30	C/24
+Blarney	51.93	-8.57	M/04
+Kingscourt	53.91	-6.81	U/02
+Castleisland	52.23	-9.47	M/11
+Callan	52.55	-7.39	L/13
+Carndonagh	55.25	-7.27	U/06
+Thomastown	52.53	-7.14	L/13
+Ballina	52.81	-8.44	M/26
+Athboy	53.62	-6.91	L/21
+Rathangan	53.22	-7.00	L/12
+Ballyhaunis	53.77	-8.77	C/20
+Kanturk	52.17	-8.90	M/04
+Ballyshannon	54.50	-8.18	U/06
+Prosperous	53.29	-6.75	L/12
+Killorglin	52.10	-9.78	M/11
+Kenmare	51.88	-9.58	M/11
+Clogherhead	53.79	-6.24	L/19
+Baltinglass	52.94	-6.71	L/31
+Old Kilcullen	53.11	-6.77	L/12
+Castleconnell	52.71	-8.50	M/42
+Edgeworthstown	53.70	-7.62	L/18
+Dingle	52.14	-10.27	M/11
+Abbeyfeale	52.38	-9.30	M/42
+Balrothery	53.59	-6.19	L/35
+Bearna	53.25	-9.15	C/10
+Castlerea	53.77	-8.50	C/24
+Tobercurry	54.05	-8.73	C/25
+Bunclody	52.66	-6.65	L/30
+Bundoran	54.48	-8.28	U/06
+Templemore	52.79	-7.83	M/26
+Enniskerry	53.19	-6.17	L/31
+Clones	54.18	-7.23	U/22
+Ballymahon	53.57	-7.77	L/18
+Cootehill	54.07	-7.08	U/02
+Castlebridge	52.39	-6.45	L/30
+Ballaghaderreen	53.90	-8.58	C/24
+Dunleer	53.84	-6.40	L/19
+Ballivor	53.53	-6.96	L/21
+Dunmore East	52.15	-7.00	M/44
+Newport	52.71	-8.41	M/26
+Cloyne	51.86	-8.12	M/04
+Charlesland	53.13	-6.06	L/31
+Newmarket on Fergus	52.76	-8.90	M/03
+Abbeyleix	52.91	-7.34	L/15
+Rathcormac	52.08	-8.28	M/04
+Banagher	53.19	-7.99	L/23
+Valleymount	53.10	-6.55	L/31
+Strandhill	54.27	-8.59	C/25
+Moycullen	53.34	-9.18	C/10
+Portlaw	52.29	-7.32	M/44
+Kilmallock	52.40	-8.58	M/42
+Mountrath	53.00	-7.47	L/15
+Dunmanway	51.72	-9.12	M/04
+Leifear	54.83	-7.48	U/06
+Collooney	54.18	-8.49	C/25
+Derrinturn	53.34	-6.94	L/12
+Clifden	53.49	-10.02	C/10
+Rathdrum	52.93	-6.23	L/31
+Longwood	53.45	-6.92	L/21
+Termonfeckin	53.76	-6.27	L/19
+Millstreet	52.06	-9.06	M/04
+Derrybeg	55.08	-8.29	U/06
+Rathkeale	52.52	-8.94	M/42
+Ballymote	54.08	-8.52	C/25
+Rosslare	52.27	-6.39	L/30
+Tullyallen	53.74	-6.42	L/19
+Fethard	52.47	-7.69	M/26
+Convoy	54.86	-7.67	U/06
+Castlecomer	52.81	-7.21	L/13
+Rochfortbridge	53.41	-7.30	L/29
+Killaloe	52.81	-8.44	M/03
+Moville	55.19	-7.04	U/06
+Caherconlish	52.59	-8.47	M/42
+Castledermot	52.91	-6.84	L/12
+Graiguenamanagh	52.54	-6.95	L/13
+Manorhamilton	54.31	-8.18	C/14
+Lanesborough	53.67	-7.98	L/18
+Portumna	53.09	-8.22	C/10
+Carlingford	54.04	-6.19	L/19
+Aughrim	52.85	-6.33	L/31
+Ashford	53.01	-6.11	L/31
+Ferns	52.59	-6.50	L/30
+Ardnacrusha	52.71	-8.61	M/03
+Swinford	53.94	-8.94	C/20
+Oldcastle	53.77	-7.16	L/21
+Moroe	52.65	-8.40	M/42
+Portraine	53.50	-6.11	L/35
+Killucan	53.51	-7.14	L/29
+Belturbet	54.10	-7.45	U/02
+Slane	53.71	-6.54	L/21
+Ballybunnion	52.51	-9.67	M/11
+Ballysadare	54.21	-8.51	C/25
+Stradbally	53.02	-7.15	L/15
+Lismore	52.14	-7.93	M/44
+Watergrasshill	52.01	-8.34	M/04
+Ballygar	53.52	-8.33	C/10
+Ballisodare	54.21	-8.51	C/25
+Ballybay	54.13	-6.90	U/22
+Oughterard	53.28	-6.56	L/12
+Oughterard	53.42	-9.33	C/10
+Foxford	53.98	-9.12	C/20
+Dromiskin	53.93	-6.40	L/19
+Kilbeggan	53.37	-7.50	L/29
+Kilpedder	53.11	-6.11	L/31
+Castlemartyr	51.91	-8.05	M/04
+Ramelton	55.04	-7.65	U/06
+Claregalway	53.34	-8.95	C/10
+Killybegs	54.63	-8.45	U/06
+Muff	55.07	-7.27	U/06
+Rathwire	53.51	-7.14	L/29
+Kilkee	52.68	-9.64	M/03
+Rathdowney	52.85	-7.58	L/15
+Castletown	52.72	-6.19	L/30
+Moone	52.98	-6.82	L/12
+Piltown	52.35	-7.34	L/13
+Kentstown	53.63	-6.53	L/21
+Athgarvan	53.15	-6.78	L/12
+Mooncoin	52.29	-7.25	L/13
+Ferbane	53.27	-7.83	L/23
+Dungloe	54.95	-8.36	U/06
+Castlepollard	53.68	-7.30	L/29
+Ballinroad	52.52	-6.41	L/30
+Croom	52.52	-8.72	M/42
+Raphoe	54.87	-7.60	U/06
+Inishcrone	54.22	-9.09	C/25
+Whitegate	51.83	-8.23	M/04
+Askeaton	52.60	-8.98	M/42
+Mullagh	53.81	-6.95	U/02
+Killumney	51.87	-8.65	M/04
+Adare	52.56	-8.80	M/42
+Castlebellingham	53.90	-6.39	L/19
+Ballygerry	52.25	-6.36	L/30
+Ballyconnell	54.12	-7.58	U/02
+Ballylinan	52.94	-7.04	L/15
+Ballyragget	52.79	-7.33	L/13
+Kiltamagh	53.85	-9.00	C/20
+Newtown Cunningham	55.00	-7.52	U/06
+Kilworth	52.18	-8.24	M/04
+Carnew	52.71	-6.49	L/31
+Ennistimon	52.94	-9.29	M/03
+Crossmolina	54.10	-9.32	C/20
+Cahersiveen	51.95	-10.22	M/11
+Urlingford	52.72	-7.58	L/13
+Daingean	53.30	-7.29	L/23
+Charlestown	53.96	-8.79	C/20
+Kinlough	54.45	-8.28	C/14
+Aghada	51.84	-8.21	M/04
+Kilmacanoge	53.17	-6.13	L/31
+Belmullet	54.23	-9.99	C/20
+Toormakeady	53.65	-9.37	C/20
+Johnstown	53.24	-6.62	L/12
+Kilmeage	53.25	-6.84	L/12
+Fountainstown	51.78	-8.30	M/04
+Coolaney	54.17	-8.60	C/25
+Newmarket	52.22	-9.00	M/04
+Headford	53.47	-9.10	C/10
+Knock	53.79	-8.92	C/20
+Buttevant	52.23	-8.67	M/04
+Millford	55.09	-7.70	U/06
+Drommahane	52.10	-8.69	M/04
+Tallow	52.09	-8.01	M/44
+Rathvilly	52.88	-6.69	L/01
+Borrisokane	53.00	-8.13	M/26
+Tinahely	52.80	-6.46	L/31
+Ballinagh	53.93	-7.42	U/02
+Kilcormac	53.17	-7.73	L/23
+Quin	52.82	-8.87	M/03
+Drumlish	53.82	-7.77	L/18
+Newcastle	53.07	-6.07	L/31
+Ballinamore	54.05	-7.80	C/14
+Drumshanbo	54.05	-8.03	C/14
+Ardfinnan	52.31	-7.88	M/26
+Killeagh	51.94	-8.00	M/04
+Collon	53.78	-6.49	L/19
+Carragh	53.24	-6.73	L/12
+Ballymore Eustace	53.13	-6.61	L/12
+Kilmacthomas	52.21	-7.43	M/44
+Ballyclerahan	52.41	-7.76	M/26
+Castletownbere	51.65	-9.91	M/04
+Falcarragh	55.13	-8.10	U/06
+Mohill	53.92	-7.87	C/14
+Patrickswell	52.60	-8.71	M/42
+Brownstown Cross Roads	53.14	-6.84	L/12
+Allenwood Cross Roads	53.28	-6.86	L/12
+Baile an Mhuilinn	52.15	-9.72	M/11
+Dunlavin	53.06	-6.70	L/31
+Durrow	52.84	-7.39	L/15
+Roundwood	53.06	-6.23	L/31
+Summerhill	53.48	-6.74	L/21
+Leighlinbridge	52.74	-6.97	L/01
+Belgooly	51.74	-8.48	M/04
+Clonee	53.41	-6.44	L/21
+Mucklagh	53.25	-7.55	L/23
+Strokestown	53.78	-8.10	C/24
+Rosses Point	54.31	-8.57	C/25
+Greencastle	55.20	-6.98	U/06
+Granard	53.78	-7.49	L/18
+Scarriff	51.86	-10.17	M/11
+Carraroe	53.26	-9.60	C/10
+Kilsheelan	52.36	-7.58	M/26
+Rhode	53.35	-7.20	L/23
+Mucklagh	52.81	-6.39	L/31
+Dromahair	54.23	-8.30	C/14
+Passage East	52.23	-6.97	M
+Glenties	54.80	-8.28	U/06
+Gowran	52.63	-7.07	L/13
+Ballitore	53.01	-6.82	L/12
+Paulstown	52.68	-7.02	L/13
+Rathmore	52.08	-9.22	M/11
+Cill Fhíonáin	52.36	-8.47	M/42
+Castlefin	54.80	-7.60	U/06
+Bruff	52.47	-8.55	M/42
+Doneraile	52.22	-8.58	M/04
+Kilfinnane	52.36	-8.47	M/42
+Newtownforbes	53.77	-7.83	L/18
+Omeath	54.09	-6.26	L/19
+Miltown Malbay	52.86	-9.40	M/03
+Corofin	52.95	-9.06	M/03
+Mountbellew	53.47	-8.50	C/10
+Scarriff	52.91	-8.53	M/03
+Balla	53.80	-9.13	C/20
+Craughwell	53.23	-8.73	C/10
+Innishannon	51.77	-8.66	M/04
+Donore	53.69	-6.42	L/21
+Cappoquin	52.15	-7.85	M/44
+Avoca	52.85	-6.22	L/31
+Kilmacrenan	55.03	-7.78	U/06
+Ardfert	52.32	-9.78	M/11
+Blackwood	53.29	-6.82	L/12
+Suncroft	53.10	-6.86	L/12
+Bennettsbridge	52.59	-7.18	L/13
+Delvin	53.61	-7.09	L/29
+Lisdoonvarna	53.03	-9.29	M/03
+Ardara	54.76	-8.41	U/06
+Ballyheige	52.38	-9.83	M/11
+Kilmuckridge	52.51	-6.29	L/30
+Moneenroe	52.84	-7.16	L/13
+Blennerville	52.25	-9.73	M/11
+Louth	53.95	-6.54	L/19
+Holycross	52.64	-7.86	M/26
+Clonlara	52.72	-8.55	M/03
+Ballyhaise	54.05	-7.32	U/02
+Emyvale	54.34	-6.96	U/22
+Enniskeane	51.74	-8.93	M/04
+Schull	51.52	-9.55	M/04
+Calverstown	53.08	-6.80	L/12
+Glenealy	52.96	-6.16	L/31
+Killinaboy	52.97	-9.08	M/03
+Ballon	52.74	-6.77	L/01
+Crinkill	53.08	-7.90	L/23
+Borrisoleigh	52.75	-7.95	M/26
+Cappamore	52.61	-8.34	M/42
+Manorcunningham	54.95	-7.62	U/06
+Cratloe	52.70	-8.76	M/03
+Kilcornan	52.62	-8.88	M/42
+Kilconnell	53.33	-8.39	C/10
+Loughshinny	53.55	-6.08	L/35
+Robertstown	53.27	-6.82	L/12
+Tallanstown	53.92	-6.55	L/19
+Knockbridge	53.97	-6.49	L/19
+Clonmellon	53.66	-7.02	L/29
+Pallaskenry	52.64	-8.87	M/42
+Kildalkey	53.57	-6.90	L/21
+Freshford	52.73	-7.40	L/13
+Tulla	52.86	-8.76	M/03
+Ford	52.51	-6.28	L/30
+Kilmessan	53.56	-6.66	L/21
+Borris	52.60	-6.92	L/01
+Killenaule	52.57	-7.67	M/26
+Johnstown Bridge	53.40	-6.86	L/12
+Kilmacow	52.32	-7.18	L/13
+Ballycannan	52.70	-8.65	M/03
+Shinrone	52.98	-7.92	L/23
+Lehinch	52.93	-9.34	M/03
+Straffan	53.31	-6.61	L/12
+Lixnaw	52.41	-9.62	M/11
+Carlanstown	53.76	-6.84	L/21
+Hospital	52.47	-8.43	M/42
+Corrofin	53.44	-8.87	C/10
+Newport	53.89	-9.55	C/20
+Killenard	53.13	-7.15	L/15
+Kinvarra	53.14	-8.93	C/10
+Julianstown	53.67	-6.29	L/21
+Killygordon	54.80	-7.68	U/06
+Cloughjordan	52.94	-8.04	M/26
+Knocknalower	54.24	-9.82	C/20
+Glanworth	52.19	-8.36	M/04
+Cloghan	53.22	-7.88	L/23
+Dunmore	53.62	-8.73	C/10
+Hacketstown	52.86	-6.56	L/01
+Churchtown	52.27	-8.73	M/04
+Aughrim	53.30	-8.31	C/10
+Kilrane	52.24	-6.36	L/30
+Leitrim	53.99	-8.06	C/14
+Riverstick	51.77	-8.49	M/04
+Fahan	55.09	-7.47	U/06
+Shercock	54.00	-6.90	U/02
+Taghmon	52.32	-6.65	L/30
+Dooagh	53.97	-10.13	C/20
+Keenagh	53.62	-7.81	L/18
+Kildrum	54.98	-7.41	U/06
+Ringaskiddy	51.83	-8.32	M/04
+Grange	54.39	-8.53	C/25
+Glin	52.57	-9.28	M/42
+Whitechurch	51.98	-8.51	M/04
+Twomileborris	52.67	-7.72	M/26
+Aherla	51.85	-8.73	M/04
+Boston	53.03	-8.93	M/03
+Timahoe	52.96	-7.21	L/15
+Pallasgreen	52.57	-8.34	M/42
+Clonaslee	53.15	-7.52	L/15
+Elphin	53.85	-8.20	C/24
+Roosky	53.83	-7.92	C/24
+Grenagh	52.02	-8.61	M/04
+Killala	54.21	-9.22	C/20
+Kilkishen	52.81	-8.75	M/03
+Rathard	51.85	-8.74	M/04
+The Ballagh	52.48	-6.42	L/30
+Fieries	52.17	-9.60	M/11
+Ballygarvan	51.82	-8.46	M/04
+Dromod	53.86	-7.92	C/14
+Piercetown	52.28	-6.49	L/30
+Dromcollogher	52.34	-8.91	M/42
+Crusheen	52.94	-8.89	M/03
+Rivermeade	53.45	-6.29	L/35
+Foynes	52.61	-9.11	M/42
+Bruree	52.42	-8.66	M/42
+Ardrahan	53.16	-8.81	C/10
+Tarbert	52.57	-9.38	M/11
+Fenit	52.28	-9.87	M/11
+Shanagarry	51.85	-8.03	M/04
+Ross Carbery	51.58	-9.03	M/04
+Conna	52.09	-8.11	M/04
+Bweeng	52.05	-8.73	M/04
+St Johnston	54.94	-7.46	U/06
+Ballingarry	52.47	-8.86	M/42
+Tarmon	52.54	-9.38	M/11
+Courtmacsherry	51.63	-8.71	M/04
+Carrignavar	51.99	-8.48	M/04
+Dromcolliher	52.34	-8.91	M/42
+Ballyduff	52.46	-9.66	M/11
+Doon	52.60	-8.24	M/42
+Knockaderry	52.47	-8.97	M/42
+Borris in Ossory	52.94	-7.64	L/15
+Lackagh	53.37	-8.88	C/10
+Moylough	53.48	-8.57	C/10
+Ballycanew	52.61	-6.30	L/30
+Courtbrack	51.97	-8.65	M/04

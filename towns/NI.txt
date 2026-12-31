@@ -1,0 +1,257 @@
+=01	Boaco Department
+=01/5005	Municipio de San José de los Remates
+=01/5015	Municipio de Camoapa
+=01/5020	Municipio de Santa Lucía
+=01/5025	Municipio de Teustepe
+=01/5030	Municipio de San Lorenzo
+=02	Carazo Department
+=02/7505	Municipio de San Marcos
+=02/7510	Municipio de Jinotepe
+=02/7515	Municipio de Dolores
+=02/7520	Municipio de Diriamba
+=02/7525	Municipio de El Rosario
+=02/7530	La Paz de Carazo
+=02/7535	Municipio de Santa Teresa
+=02/7540	Municipio de La Conquista
+=03	Chinandega Department
+=03/3010	Municipio de San Francisco del Norte
+=03/3015	Municipio de Cinco Pinos
+=03/3020	Municipio de Santo Tomás del Norte
+=03/3025	Municipio de El Viejo
+=03/3030	Municipio de Puerto Morazán
+=03/3035	Municipio de Somotillo
+=03/3040	Municipio de Villanueva
+=03/3050	Municipio de El Realejo
+=03/3055	Municipio de Corinto
+=03/3060	Municipio de Chichigalpa
+=03/3065	Municipio de Posoltega
+=04	Chontales Department
+=04/6505	Municipio de Comalapa
+=04/6507	Municipio de San Francisco de Cuapa
+=04/6510	Municipio de Juigalpa
+=04/6515	Municipio de La Libertad
+=05	Estelí Department
+=05/2530	Municipio de San Nicolás
+=06	Granada Department
+=06/7020	Municipio de Nandaime
+=07	Jinotega Department
+=07/1005	Wiwilí de Jinotega
+=07/1010	Municipio El Cua
+=07/1012	Municipio de San José de Bocay
+=07/1015	Municipio de Santa María de Pantasma
+=07/1020	Municipio de San Rafael del Norte
+=07/1025	Municipio de San Sebastián de Yalí
+=07/1030	Municipio de La Concordia
+=08	León Department
+=08/3505	Municipio de Achuapa
+=08/3525	Municipio de Larreynaga
+=08/3535	Municipio de Quezalguaque
+=08/3545	La Paz Centro
+=09	Madriz Department
+=10	Managua Department
+=10/5510	Municipio de Tipitapa
+=10/5520	Villa El Carmen
+=10/5522	Ciudad Sandino
+=10/5530	Ticuantepe
+=10/5532	El Crucero
+=11	Masaya Department
+=11/6005	Municipio de Nindirí
+=11/6040	Municipio de San Juan de Oriente
+=12	Matagalpa Department
+=12/4025	Municipio de Sébaco
+=12/4040	Municipio de Matiguás
+=12/4045	Municipio de Muy Muy
+=12/4050	Municipio de Esquipulas
+=12/4055	Municipio de San Dionisio
+=12/4060	Municipio de Terrabona
+=13	Nueva Segovia Department
+=13/0505	Municipio de Jalapa
+=13/0515	El Jícaro
+=13/0545	Municipio de Ocotal
+=13/0555	Municipio de Quilalí
+=13/0560	Wiwilí de Nueva Segovia
+=14	Río San Juan Department
+=14/8525	El Castillo
+=14/8530	Grey Town
+=15	Rivas Department
+=15/8025	Municipio de Moyogalpa
+=15/8030	Municipio de Altagracia
+=15/8040	Municipio de Rivas
+=15/8045	Municipio de San Juan del Sur
+=15/8050	Municipio de Cárdenas
+=17	North Caribbean Coast
+=17/9135	Municipality of Prinzapolka
+=18	South Caribbean Coast
+=18/9312	Desembocadura de Río Grande
+=18/9325	Municipality of Muelle de los Bueyes
+=18/9335	Corn Islands
+Managua	12.13	-86.25	10	Managoua|Managuae|Managva|Managvo|Manahuac|Manankoua|Manaqua|Manawa|ma na gua|managhwa|managu'a|managwa|manakaw|manakuva
+León	12.44	-86.88	08	Leonas|lai ang|le'ona|le-on|leoni|li'ona|liyona|lywn|lywn  nkaragwa|reon
+Masaya	11.97	-86.10	11	Masaja|ma sa ya|masaia
+Chinandega	12.63	-87.13	03	Chinandege|cinandega|cinanidega|tshynandyja
+Matagalpa	12.93	-85.92	12	Matagal'pa|matagalapa|matagarupa|matajalba|myatagalapa
+Estelí	13.09	-86.36	05	Ehsteli|ai si te li|aisateli|astly|astyly|aystaly|eseutelli|esuteri
+Granada	11.93	-85.95	06	Granadae|Granado|Grenada|ge la na da|geulanada|ghrnatt|grnath|grynada  nkaragwa|guranada
+Mateare	12.24	-86.43	10	Meteare
+Jinotega	13.09	-86.00	07	Khinotega|jynwtga|khynwtyja
+El Viejo	12.66	-87.17	03/3025	Ehl'-V'ekho|Viejo
+Nueva Guinea	11.69	-84.46	18	Colonia Nueva Guinea
+Ciudad Sandino	12.16	-86.34	10/5522
+Juigalpa	12.11	-85.37	04/6510	Ciudad de Juigalpa|Khuigal'pa|fuigarupa|ju'igalapa|ju'igalpa|jwygalpa|jwyglpa|khwyjalba
+Tipitapa	12.20	-86.10	10/5510
+Bluefields	12.01	-83.76	18	Blewfield|Bljufilds|Blufilds|baluphiladaza|beullupiljeu|bluphildasa|bluphildsa|blwfyldz|blwfyldz  nykaraghwa|blwpylds|bu lu fei er zi|burufiruzu
+Diriamba	11.86	-86.24	02/7520	Diriambo
+Ocotal	13.63	-86.47	13/0545	Ciudad de Ocotal|Ocotal (Ciudad)|Okotal|Okotal'|akwtal|awkwtal|okotala|okotaru
+Puerto Cabezas	14.04	-83.39	17	Bilwi|Bragman's Bluff|Bragman’s Bluff|Puehrto-Kabesas|Puerto Kabezas|bwyrtw kabyzas|pi'urato kabezasa|puerutokabesasu|puyerto kabejasa|pwyrtw kabzas|pyurto kaibejasa
+Chichigalpa	12.57	-87.03	03/3060
+Rivas	11.44	-85.83	15/8040	Nicaragua|Villa of Nicaragua|ribasu|ribhasa|rivasa|rivasi|ryfas|rywas
+San Rafael del Sur	11.85	-86.44	10	San Rafael
+Jinotepe	11.85	-86.20	02/7510	Jinotepe City|Khinotepe|jynwtph|khynwtyby
+Boaco	12.47	-85.66	01	Boako|bo'ako|boyako|bwakw
+Nagarote	12.27	-86.56	08	Nagorote
+Jalapa	13.92	-86.12	13/0505	Khalapa
+La Paz Centro	12.34	-86.68	08/3545	La Paz|La Paz Central|Paz Central
+San Marcos	11.91	-86.20	02/7505
+Masatepe	11.91	-86.14	11
+Nandaime	11.76	-86.05	06/7020
+Rama	12.16	-84.22	18
+Somoto	13.48	-86.58	09	Samota|Somotas|suo mo tuo|swmwtw|swmwtw  madrys
+Corinto	12.48	-87.17	03/3055
+Río Blanco	12.93	-85.22	12
+Camoapa	12.38	-85.51	01/5015	Camaopa
+El Crucero	11.99	-86.31	10/5532	Crucero|El Cirucero
+Siuna	13.73	-84.78	17	Suina
+Somotillo	13.04	-86.91	03/3035	Poyas
+Santo Tomás	12.07	-85.09	04	Santa Tomas
+San Carlos	11.13	-84.78	14	San Carlos (City)|San Karlos|San Karlosas|San-Karlos|saina karalosa|san karlws|san karlws  ryw san khwan|sana karlosa|sani karilosi|sankaleulloseu|sankarurosu|sheng ka luo si
+Ciudad Darío	12.73	-86.12	12	Dario|Metapa
+Ticuantepe	12.02	-86.20	10/5530
+El Sauce	12.89	-86.54	08	Sauce
+Condega	13.37	-86.40	05
+Acoyapa	11.97	-85.17	04	San Sebastian de Acoyapa
+Matiguás	12.84	-85.46	12/4040
+Diriomo	11.88	-86.05	06
+Telica	12.52	-86.86	08
+San Lorenzo	12.38	-85.67	01/5030
+South End	12.17	-83.04	18/9335
+Bocana de Paiwas	12.79	-85.12	18	Paigua|Paiguas|Paiwas|San Jose de Paiwas
+Las Praderas	13.35	-85.94	07/1015
+Villa Sandino	12.05	-84.99	04	Viila Somoza|Villa Somoza
+San Juan del Sur	11.25	-85.87	15/8045	San Juan de la Concordia
+Niquinohomo	11.91	-86.09	11	Niqui|Niquinomo
+Larreynaga	12.68	-86.57	08
+Puerto Morazán	12.85	-87.17	03/3030	Morazan
+San Jorge	11.46	-85.80	15
+Nindirí	12.00	-86.12	11/6005
+Dolores	11.86	-86.22	02/7515
+Wiwilí	13.63	-85.83	13/0560	Gueigueili|Guiguili|Guiquili|Wiwili de Nueva Segovia
+La Concepción	11.94	-86.19	11	Concepcion|La Cancepcion
+Nandasmo	11.92	-86.12	11	Nandasma
+Pearl City	12.34	-83.67	18	English Bank|Pearl Lagoon
+Waslala	13.34	-85.37	17
+Posoltega	12.54	-86.98	03/3065	Posoletega
+Waspán	14.74	-83.97	17	Huaspan|Waspam
+Bonanza	14.03	-84.60	17	Bonanza Bodega
+El Realejo	12.54	-87.17	03/3050	Realejo
+Santo Domingo	12.26	-85.08	04	Santa Domingo
+Quilalí	13.57	-86.03	13/0555
+San Rafael del Norte	13.21	-86.11	07/1020
+Belén	11.50	-85.89	15
+Los Copeles	12.21	-85.31	04/6510
+Potosí	11.49	-85.86	15
+Villa El Carmen	11.98	-86.51	10/5520	Carlos Fonseca Amador|El Carmen|Villa Carlos Fonseca|Villa Carlos Fonseca Amador
+Tisma	12.08	-86.02	11
+Masachapa	11.79	-86.51	10	Puerto Masachapa|Puerto Somoza
+San Juan de Limay	13.18	-86.61	05
+Muy Muy	12.76	-85.63	12/4045
+Pueblo Nuevo	13.38	-86.48	05
+San Sebastián de Yalí	13.31	-86.19	07/1025
+Puerto Sandino	12.20	-86.76	08
+Teustepe	12.42	-85.80	01/5025
+Poneloya	12.38	-87.04	08
+San Miguelito	11.40	-84.90	14
+Jiquilillo	12.75	-87.45	03
+Moyogalpa	11.54	-85.70	15/8025
+San Dionisio	12.76	-85.85	12
+Diriá	11.88	-86.06	06
+San Fernando	13.68	-86.31	13
+San Juan de Río Coco	13.54	-86.16	09
+Palacagüina	13.46	-86.41	09
+Muelle de los Bueyes	12.07	-84.54	18/9325
+Achuapa	13.05	-86.59	08/3505
+La Libertad	12.22	-85.17	04/6515
+Momotombo	12.40	-86.62	08/3545
+El Rosario	11.78	-86.37	02
+Santa Rosa del Peñón	12.80	-86.37	08
+San Ramón	12.92	-85.84	12
+Altagracia	11.57	-85.58	15/8030
+El Almendro	11.68	-84.70	14
+Tola	11.44	-85.94	15
+La Paz de Carazo	11.82	-86.13	02/7530
+San Francisco de Cuapa	12.27	-85.38	04/6507
+San José de Bocay	13.54	-85.54	07/1012
+Mozonte	13.66	-86.44	13
+Catarina	11.91	-86.07	11
+Totogalpa	13.56	-86.49	09
+Yalagüina	13.48	-86.49	09
+La Concordia	13.20	-86.17	07/1030
+Valle San Francisco	12.52	-86.29	10
+San José de los Remates	12.60	-85.76	01/5005
+San Juan de Oriente	11.91	-86.07	11/6040
+Telpaneca	13.53	-86.29	09
+Quezalguaque	12.51	-86.90	08/3535
+Terrabona	12.73	-85.96	12/4060
+Santa Lucía	12.53	-85.71	01/5020
+Ciudad Antigua	13.64	-86.31	13
+Buenos Aires	11.47	-85.82	15
+La Cruz de Río Grande	13.11	-84.19	18
+LLano de La Cruz	13.12	-86.01	07
+El Jicaral	12.73	-86.38	08
+San José de Cusmapa	13.29	-86.66	09
+Morrito	11.62	-85.08	14
+El Tortuguero	12.82	-84.20	18
+Comalapa	12.28	-85.51	04/6505
+Las Sabanas	13.34	-86.62	09
+Cárdenas	11.20	-85.51	15/8050
+Murra	13.76	-86.02	13
+Nuevo Renacer	12.48	-86.48	08/3525
+La Conquista	11.73	-86.19	02/7540
+San Lucas	13.41	-86.61	09
+Krukira	14.17	-83.31	17
+El Corozo	12.79	-85.88	12/4055
+Cinco Pinos	13.23	-86.87	03/3015
+El Castillo de La Concepción	11.02	-84.40	14
+Santa María	13.75	-86.71	13
+Grey Town	10.95	-83.73	14/8530
+Santo Tomás del Norte	13.19	-86.92	03/3020
+Dipilto	13.72	-86.51	13
+Prinzapolka	13.41	-83.56	17
+Macuelizo	13.65	-86.61	13
+Alamikambang	13.50	-84.22	17/9135
+Boca de Sábalos	11.05	-84.47	14/8525
+El Ayote	12.50	-84.82	18
+El Coral	11.92	-84.65	04
+El Cuá	13.37	-85.67	07/1010
+El Jícaro	13.72	-86.14	13/0515
+El Rosario	11.83	-86.17	02/7525
+Esquipulas	12.66	-85.79	12/4050
+Karawala	12.93	-83.58	18/9312
+Kukra Hill	12.24	-83.75	18
+La Dalia	13.14	-85.74	12
+La Trinidad	12.97	-86.24	05
+Malpaisillo	12.59	-86.68	08
+Mulukukú	13.18	-84.96	17
+Pantasma	13.36	-85.94	07
+Rancho Grande	13.24	-85.56	12
+San Francisco Libre	12.50	-86.30	10
+San Francisco del Norte	13.20	-86.77	03/3010
+San Isidro	12.93	-86.20	12
+San Nicolás	12.93	-86.35	05/2530
+San Pedro de Lóvago	12.13	-85.12	04
+San Pedro del Norte	13.28	-86.88	03
+Santa Maía de Pantasma	13.35	-85.94	07/1015
+Santa Teresa	11.80	-86.16	02/7535
+Sébaco	12.85	-86.10	12/4025
+Tonalá	12.77	-87.13	03/3030
+Villanueva	12.96	-86.82	03/3040
+Wiwilí de Jinotega	13.61	-85.82	07/1005

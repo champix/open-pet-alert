@@ -1,0 +1,38 @@
+=03	Annobon
+=04	Bioko Norte
+=05	Bioko Sur
+=06	Centro Sur
+=07	Kié-Ntem
+=07/11237869	Ncue
+=08	Litoral
+=08/11237864	Río Campo
+=09	Wele-Nzas
+=10	Djibloho
+Bata	1.86	9.77	08	Batao|Kokapipa|ba ta
+Malabo	3.76	8.78	04	Ciudad de Malabo|Malaba|Malabas|Malampo|Port Clarence|Rev Malebo|Santa Isabel|ma la bo|mala bo|malabw|malapo|mallabo|marabo|mlabw
+Ebebiyin	2.15	11.33	07	Ebebiin|Ebebijinas|Ebibeyin|Ebibeying|Ehbeb'in|ai bei bi yin|ebebiini
+Añisoc	1.87	10.77	09	Anisok|a ni suo ke|anisoku|ashyswk
+Aconibe	1.30	10.94	09	Akonebe|Akonibe
+Luba	3.46	8.55	05	Ciudad de Luba|San Carlos|lu ba|ruba
+Evinayong	1.44	10.55	06	Ebinayon|Ebinayong|Ebineyon|Ebinoyon
+Rebola	3.72	8.83	04
+Abaamang	1.68	10.63	09
+Mongomo	1.63	11.31	09	Margomo|Mongomo de Guadalupe
+Aual	-1.45	5.63	03	Santa Cruz
+Mikomeseng	2.14	10.61	07	Mekomeseng|Micomeseng|Mikamesen|Mikomesen
+Cogo	1.08	9.69	08
+San Antonio de Palé	-1.41	5.63	03
+Mbini	1.58	9.61	08
+Nsok	1.13	11.27	09
+Ayene	1.86	10.69	09
+Machinda	1.88	9.95	08
+Acurenam	1.03	10.65	06
+Santiago de Baney	3.70	8.91	04
+Bicurga	1.58	10.47	06
+Nsang	2.02	10.95	07
+Ciudad de la Paz	1.59	10.82	10
+Ncue	2.02	10.47	07/11237869
+Bitica	1.43	9.62	08
+Río Campo	2.34	9.82	08/11237864
+Moca	3.33	8.67	05
+Riaba	3.38	8.76	05

@@ -1,0 +1,118 @@
+=01	Cabo Delgado Province
+=02	Gaza Province
+=02/7874104	Chokwe District
+=02/9252728	Guija
+=02/9408663	Xai-Xai District
+=03	Inhambane Province
+=04	Maputo Province
+=04/1090080	Manhica
+=05	Sofala
+=05/1051852	Concelho do Búzi
+=06	Nampula
+=06/7732034	Malema
+=06/7732035	Ribaue
+=06/9252730	Ilha de Mocambique
+=07	Niassa Province
+=07/7874414	Lago District
+=07/7874417	Mecanhelas District
+=08	Tete
+=09	Zambezia Province
+=09/7874711	Maganja da Costa District
+=10	Manica
+=10/1040948	Concelho de Manica
+=11	Maputo City
+=11/10683815	KaMubukwana
+Maputo	-25.97	32.58	11	Can Pfumo|Kapfumo|Lourenco Marques|Mabuto|Mabutu|Mapouto|Maputu|ma pu to|ma pu tuo|mabwtw|maputto|mapwtw|mpwtw
+Matola	-25.96	32.46	04	Cidade da Matola|Vila Salazar|matora|matwla
+Nampula	-15.12	39.27	06	Nampoula|namapula|nambwla|nampulla|nampwla|nan pu la|nanpura
+Beira	-19.84	34.84	05	Bejra|Beyra|be'ira|bei la|beila|bera|byra|byra  mwzambyk|byyra  mwzmbyq
+Chimoio	-19.12	33.48	10	Chimojo|Chimoyo|Shimojo|Simojas|Vila Pery|chymwayw|cimo'i'o|cimoyo|shimoio|shymwyw|simoiu|tshymwayw|xi mo you
+Tete	-16.16	33.59	08	Vila-de-Santiago-Maior|tai te|teteu|tth|tyth|tyty
+Quelimane	-17.88	36.89	09	Kelimane|Kelimaneh|kavelimana|ke li ma nei|kelimena|kellimaneu|kerimane|klyman|kuwilimane|kuyelimena|kwylyman|kylymany
+Lichinga	-13.31	35.24	07	Lishinga|Lisinga|Vila Cabral|li xin jia|licinga|liciniga|lising-ga|lychynga|lytshynja|rishinga
+Nacala	-14.56	40.69	06	Cidade de Nacala|Fernao Veloso|Gorod-de-Nakala|Maaia|Maiaia|Nacala-Porto
+Pemba	-12.97	40.52	01	Pempa|Porto Amelia|bymba|paba|penba|peng ba|pmba|pymba  mwzmbyq
+Mocuba	-16.84	36.99	09	Mokuba|Mukuba|Vila de Mocuba|mo ku ba|mwkwba  mwzambyk
+Gurúè	-15.47	36.98	09	Gerju|Guruje|Vila Junqueiro|grwyh  mwzambyk|gu lu ai
+Xai-Xai	-25.05	33.64	02/9408663	Chai Chai|Joa Belo|Joao Belo|Khaj-Khaj|Khoj-Khoj|Sai Sajus|Sai-Sai|Shai-Shai|Vila de Joao Belo|Vila-Joao-Belo|Xai Xai|Xay-Xay|ja'i-ja'i|khay khay|khay-khay|kisayi-kisayi|sa'i-sa'i|sai sai|shaishai|shay-shay|syaisyai
+Maxixe	-23.86	35.35	03	Mashishe|Masise|ma si se|ma xi xie|maiksiksa|maksi mocampik|maksy  mwzambyk|maksyksy|masiseu|mazyzy   mwzambyqwy|meksi'eksa|meksiksa|myaksiks|myaksikse|myasise-mojambika
+Mandimba	-14.35	35.65	07
+Ressano Garcia	-25.44	32.00	04	Resano Garcia|Ressano Garkia
+Angoche	-16.23	39.91	06	An'nkotse|Antonio Enes|Antonio Engs|Antonio Ennes|Vila de Antonio Enes|an ge xie|anghwtshy|angoshe|angwsh  mwzambyk|anjwtshy
+Inhambane	-23.86	35.38	03	In'jambane|Injambane|Inkhambane|anhamban|aynhambanh|inahamabana|inahambena|iniambane|inyambaneu|inyanbane shi|yi ni yang ba nei
+Cuamba	-14.80	36.54	07	Cuanda|Guamba|Kwamba|Mucuamba|Mukwamba|Nova Freixo|ku an ba|kua mu ba
+Montepuez	-13.13	39.00	01	Distretto di Montepuez|Montepveze|Vila de Montepuez|meng te pu ai zi|mwntpwz  mwzambyk|mwntybwyz
+Dondo	-19.61	34.74	05	Vila do Dondo
+Chibuto	-24.69	33.53	02	Vila do Chibuto
+Manhiça	-25.40	32.81	04	Vila da Manhica
+Chokwé	-24.53	32.98	02/7874104	Chokue|Choque|Trigo Morais|Trigo de Morais|Vila Trigo de Morais
+Mozambique	-15.03	40.73	06/9252730	Ilha de Mocambique|Mocambique
+Nametil	-15.72	39.34	06
+Monapo	-14.92	40.30	06
+Alto Molocue	-15.64	37.69	09	Alto Molokwe|Molocue
+Marromeu	-18.29	35.95	05	Marrumeu
+Mocímboa da Praia	-11.35	40.35	01	Mocimboa|Vila de Mocimboa da Praia
+Moatize	-16.12	33.73	08	Maotize|Muatize|Vila Moatize
+Vilankulo	-22.00	35.32	03	Vilan'koulo|Vilanculo|Vilanculos|Vilankulas|Villancuios|vuirankuro|wei lan ku luo|wylankwlw  mwzambyk|wylnqwlw
+Manica	-18.93	32.88	10
+Gondola	-19.09	33.65	10
+Chiúre	-13.38	39.78	01
+Namialo	-14.92	39.98	06	namialu
+Milange	-16.10	35.77	09
+Mutuáli	-14.87	37.00	06
+Macia	-25.03	33.10	02	Vila de Macia
+Songo	-15.60	32.76	08
+Ribáuè	-14.94	38.32	06/7732035
+Nhamatanda	-19.27	34.21	05	Vila Macahdo|Vila Machado|Vila Sede|en ya ma tan da
+Micolene	-16.73	39.23	06
+Mocímboa	-11.32	40.35	01
+Boane	-26.04	32.33	04
+Mueda	-11.66	39.55	01
+Namapa-erati	-13.71	39.83	06
+Catandica	-18.06	33.17	10	Catambica|Vila Gouveia|Vila Goveia
+Massinga	-23.33	35.38	03
+Mossuril	-14.97	40.66	06
+Morrumbala	-17.33	35.58	09	Marrumbala|Murrumbala
+Xilembene	-24.69	33.26	02/7874104
+Malema	-14.95	37.42	06/7732034
+Macomia	-12.25	40.12	01
+Namacurra	-17.49	37.03	09	Namakoura|Nhamacurra|namkwra
+Gorongosa	-18.68	34.07	05	Vila Gorongosa|Vila Paiva d'Andrada|Vila Paiva de Andada|Vila Paiva de Andrada|Vila Paiva d’Andrada
+Caia	-17.82	35.34	05	Vila Fontes
+Iapala	-15.03	38.04	06
+Murrupula	-15.46	38.68	06
+Maganja	-17.31	37.51	09/7874711	Maganja da Costa|Vila Maganja da Costa|Vila da Maganja
+Chinde	-18.58	36.46	09	Shinde|Vila do Chinde|chyndh  mwzambyk|xin dai
+Pebane	-17.26	38.13	09
+Búzi	-19.86	34.47	05/1051852
+Machipanda	-18.99	32.74	10
+Messica	-18.99	33.08	10/1040948
+Ulongué	-14.72	34.36	08
+Moamba	-25.60	32.25	04
+Metangula	-12.70	34.82	07	Augusto Cardoso|M'tangula|M’tangula|mei tan gu la
+Namaacha	-25.98	32.02	04	Namahacha
+Inhassoro	-21.53	35.20	03	inyasoro|yi ni ya suo luo
+Marracuene	-25.74	32.68	04	Vila Luisa|Vila Luiza|ma la kua nei|marakyn  mwzambyk
+Morrumbene	-23.66	35.34	03
+Magude	-25.02	32.65	04
+Quissico	-24.72	34.74	03
+Manjacaze	-24.72	33.86	02
+Inhaminga	-18.42	35.02	05
+Xinavane	-25.16	32.80	04/1090080
+Meconta	-14.99	39.85	06
+Nhamayabué	-17.42	35.07	08	Don 'Nana|Don ’Nana|Dona Ana|Donana|Nhamalabue
+Vila Eduardo Mondlane	-22.08	31.68	02	Chicualacuala|Chiqualaquala|Chirotera|Malvernia
+Marrupa	-13.19	37.50	07
+Inharrime	-24.48	35.03	03	Poelelane|yi ni ya li mei
+Bilene	-25.27	33.24	02	Praia do Bilene|Vila Praia Do Bilene
+Homoíne	-23.88	35.15	03	Manhica
+Luabo	-18.39	36.11	09
+Insaca	-15.20	35.87	07/7874417
+Caniçado	-24.42	32.94	02/9252728
+Ibo	-12.34	40.59	01	Vila do Ibo
+Sanga	-12.91	35.05	07/7874414
+Bela Vista	-26.34	32.67	04
+Ponta d'Ouro	-26.85	32.89	04
+Nova Mambone	-20.99	35.02	03
+Bairro 25 de Junho A	-25.90	32.56	11/10683815
+Bairro 25 de Junho B	-25.90	32.58	11

@@ -1,0 +1,564 @@
+=01	Tanger-Tetouan-Al Hoceima
+=01/051	Al-Hoceima
+=01/151	Chefchaouen Province
+=01/331	Larache
+=01/405	Ouezzane Province
+=01/511	Tanger-Assilah
+=01/571	Tetouan
+=01/573	M'Diq-Fnideq
+=02	Oriental
+=02/113	Berkane
+=02/167	Driouch Province
+=02/251	Figuig
+=02/275	Jerada
+=02/381	Nador
+=02/411	Oujda-Angad
+=02/533	Taourirt
+=03	Fes-Meknes
+=03/061	Meknes
+=03/131	Boulemane
+=03/171	El-Hajeb
+=03/231	Fes
+=03/271	Ifrane
+=03/451	Sefrou
+=03/531	Taounate
+=03/561	Taza
+=03/591	Moulay-Yacoub
+=04	Rabat-Salé-Kénitra
+=04/281	Kenitra Province
+=04/291	Khemisset
+=04/421	Rabat
+=04/441	Sale
+=04/481	Sidi-Kacem
+=04/491	Sidi Slimane
+=04/501	Skhirate-Temara
+=05	Beni Mellal-Khenifra
+=05/081	Azilal Province
+=05/091	Beni-Mellal
+=05/255	Fquih Ben Salah Province
+=05/301	Khenifra
+=05/311	Khouribga Province
+=06	Casablanca-Settat
+=06/111	Benslimane
+=06/117	Berrechid Province
+=06/141	Casablanca
+=06/181	El-Jadida
+=06/355	Mediouna
+=06/371	Mohammedia
+=06/385	Nouaceur
+=06/461	Settat Province
+=06/467	Sidi Bennour
+=07	Marrakesh-Safi
+=07/041	Al-Haouz
+=07/161	Chichaoua
+=07/191	Kelaa-Des-Sraghna
+=07/211	Essaouira
+=07/351	Marrakech
+=07/427	Rehamna
+=07/431	Safi
+=07/585	Youssoufia
+=08	Drâa-Tafilalet
+=08/201	Errachidia
+=08/363	Midelt
+=08/401	Ouarzazate
+=08/577	Tinghir Province
+=08/587	Zagora
+=09	Souss-Massa
+=09/001	Agadir-Ida-ou-Tnan
+=09/163	Chtouka-Ait-Baha
+=09/273	Inezgane-Ait Melloul
+=09/541	Taroudannt
+=09/551	Tata
+=09/581	Tiznit
+=10	Guelmim-Oued Noun
+=10/071	Assa-Zag
+=10/261	Guelmim
+=10/473	Sidi Ifni
+=10/521	Tan-Tan
+=11	Laayoune-Sakia El Hamra
+=11/121	Boujdour
+=11/221	Es-Semara
+=11/537	Tarfaya
+=12	Dakhla-Oued Ed-Dahab
+=12/066	Aousserd
+=12/391	Oued-Ed-Dahab
+Casablanca	33.59	-7.61	06/141	Ad Dar al Bayda|Ad Dar al Bayda'|Ad Dār al Bayḑā’|Anafi|Anfa|Casa Branca|Casabranca|Dar-el-Beida|Dar-uel-Beyda|Darul Baidha|Dâr-ül-Beydâ|Ed Dar el Baida|Kasablank|Kasablanka|Kasablankae|Kazablanka|Kazablanko|Kazamplan'ka|Tigemmi Tamellalt|White House|daralbyda|ka sa bu lan ka|ka sab l xng ka|kacapilanka|kasabalanka|kasabeullangka|kasabilanika|kasaburanka|qzblnqh
+Rabat	34.01	-6.83	04/421	Raba|Rabata|Rabatas|Rabato|Rabatum|Rabot|Rampat|Rbat|al-Rabat|al-Ribat|alrbat|ar-Rabat|ar-Ribat|la ba|la ba te|labateu|raba t|rabota|rapat
+Fes	34.03	-5.00	03/231	Fez|fas|fezu|phesa
+Tangier	35.77	-5.80	01/511	Tanca|Tanger|Tangeri|Tangero|Tangiers|Tanjer|Tanzha|Tanzher|Tingis|tan ji ya|tanijeri|tanje|tanji'ara|tanji'e|tanjiyara|tnjh|tnjt
+Marrakesh	31.63	-8.00	07/351	Marakes|Marakesh|Marakeso|Maraksh|Marrakech|Marrakes|Marrakesch|Marrakesz|Marraqueix|Marraquexe|Marrokesh|Merrakex|Morocco City|ma la ke shen|marakesa|marakeshi|marakeshu|mraksh
+Salé	34.05	-6.80	04/441	Sala|Sali|Sallee|Sla
+Agadir	30.42	-9.60	09/001	Agadair|Agadir - akadyr|Agadir Ighir|Agadiras|Agadyr|Ankantir|Irhir|Santa Cruz|a jia di er|agadileu|agadira|agadiru|aghadyr|akadyr
+Meknes	33.89	-5.55	03/061	Mekinez|mei ke nei si|mekunesu|mknas|mqns
+Oujda	34.68	-1.91	02/411	Oudja|Oudjda|Ouja|Oujda-Angad|Ucda|Udzda|Udzhda|Ugda|Ujda|Uzhda|Wadzda|Wejda|ujada|ujida|wgdh|wjdh|wjdt|wjdt-anjad|wjdt-ankad|wu ji da
+Kenitra	34.26	-6.58	04/281	Al Qunaytirah|Al-Kunajtira|Kenitre|Kenitro|Khenifra|Lyautey|Mina Hassan Tani|Port Laoti|Port-Lyautey|Ville de Kenitra|alqnytrt|gai ni te la|keniteula|kenitira|kenitora|knytra|qnytrh
+Tétouan	35.58	-5.37	01/571	Tehtuan|Tetuan|Tetuanas|Tetuano|Tetuao|de tu an|teto'una|ttwan
+Al Hoceïma	35.25	-3.94	01/051	Al Huceima|Al Husaymat|Al-Hoceima|Al-Husajma|Alhacemas|Alhucemas|Ehl'-Khosejma|Villa Alhucemas|Villa Sanjurjo|alhsymt|hsymh
+Temara	33.93	-6.91	04/501	Kasba Temara
+Safi	32.30	-9.24	07/431	Asafi|Asfi|Safim|asfy|asfy  mraksh|sa fei|sapi
+Mohammedia	33.69	-7.38	06/371	Al Muhammadiyah|Al-Muhammadijja|Fadalah|Fdala|Fedala|Fedalah|Fedhala|Mohamedija|Mohamedio|Mohammadia|Mokhammedija|Muhammediye|Sedala|alhrawyyn|almhmdyt|mhmdyh|mohamedia|mu han mo di ye
+Khouribga	32.88	-6.91	05/311	Khouribja|Khuribga|Kouriga|Kourigha|khrybkt
+El Jadida	33.26	-8.51	06/181	Al Jadida|Al Yadida|Al-Djadida|Al-Dzadida|Castilho Real|Dzadida|Ehl'-Dzhadida|Ehl'-Dzhadzida|El Jadid|El-Jadida|El-Yadida|Mazagan|Mazagao|Mazaghan|Mazargan|aljdydh|aljdydt|ela jadida|eljadida|jie di dai|xælcha di da
+Beni Mellal	32.34	-6.35	05/091	Ayt Mellal|Bani Mallal|Beni Melal|Beni Melalis|Beni-Mellal|Beni-Mellal'|Beni-Mellal-Centre|Beni-Millal'|bei ni mai la lei|beni melala|benimellal|bny mlal|bny mll
+Salé Al Jadida	34.00	-6.74	04/441	Sale Al Dzhadida
+Ait Melloul	30.34	-9.50	09/273
+Nador	35.17	-2.93	02/381	Nadora|Nadoras|Nnadur|Villa Nador|alnazwr|na zu er|nad xr|nadoleu|nazwr
+Dar Bouazza	33.52	-7.82	06/385
+Taza	34.21	-4.01	03/561	ta zha|tazh|tazt
+Fès al Bali	34.07	-4.95	03/231	Fes ehl'-Bali|Fes le Vieux|Fes-l'Ancien|Fès-l’Ancien|Medina|Old Fes
+Settat	33.00	-7.62	06/461	Azettad|Sattat|Setatas|sai ta te|setateu|sltat|stat
+Berrechid	33.27	-7.59	06/461	Barrechid|Bev-rechid
+Khemisset	33.82	-6.07	04/291	Al Khmissat|Kimisset
+Inezgane	30.36	-9.54	09/273	Imezgane|Inezgan|Insgane
+Ksar El Kebir	35.00	-5.90	01/331	Alcazarquebir|Alcazarquivir|Alcazquivir|Ehl'-Ksar-ehl'-Kebir|El Ksar El Kbir|El Ksar El Kebir
+Larache	35.19	-6.16	01/331	Al `Ara'ish|Al-Araisz|El Aaraich|El Araish|Larasas|Larash|Larasha|Laraso|Laraxe|Larraix|Lavache|araishu|la la shen|la rach|lalasyu
+Guelmim	28.99	-10.06	10/261	Gel'mim|Gelmima|Gelmimas|Goulimine|Gulimin|Kulmim|gai lei min|gelmim|gerumin|gu'elamima|gulimimi|guyelamima|gwlmym|klmym|nglmym
+Khenifra	32.93	-5.66	05/301	Chenifra|Chunajfira|Jenifra|Xnifra|hai ni fu la|khnyfrh|khnyfrt
+Berkane	34.92	-2.32	02/113	Berkan|Berkawe|Birkani|bai er kan|brkan
+Taourirt	34.41	-2.90	02/533	Taurirt
+Bouskoura	33.45	-7.65	06/385
+Al Fqih Ben Çalah	32.50	-6.69	05/255	Al Fkikh Ben Kalakh|Fkih Ben Salah|Fquih Ben Salah
+Dchira El Jihadia	30.37	-9.55	09/273	Dcheira El Jihadia|Dchira El Dzhikhadia
+Oued Zem	32.86	-6.57	05/311	Uehd-Zem|Wadi Zam|wad zm|wady zm
+El Kelaa des Srarhna	32.05	-7.41	07/191	El Kelaa Des Srarkhna|El Kelaa des Sraghna|El Kelaa des Srharna|Kelaa|Kelaa Des Srarhna
+Sidi Slimane	34.26	-5.93	04/281	Sidi Slamain|Sidi Sliman|Sidi-Slimane
+Errachidia	31.93	-4.43	08/201	Al-Rashidiyya|Ar-Raszidijja|Ehr-Rashidija|Er Rachidia|Er-Rachidia|Ksar es-Souk|Rachidia|Rasidija|alrshydyt|ar-Rachidiya|la xi di ye
+Guercif	34.23	-3.35	03/561	Garsif
+Oulad Teïma	30.39	-9.21	09/541	Ouled Teima
+Ben Guerir	32.24	-7.95	07/427	Benguerir
+Ouislane	33.91	-5.49	03/061
+Tiflet	33.89	-6.31	04/291
+Lqoliaa	30.30	-9.47	09/273	Lqliaa
+Taroudant	30.47	-8.88	09/541	Taroudannt|Tarudant|Tarudantas|Tarudante|ta lu dan te|tarwdant
+Sefrou	33.83	-4.83	03/451	Sefru
+Essaouira	31.51	-9.77	07/211	Amegdul|As Suwayrah|As-Sawira|As-Shawirah|Ehs-Suvejra|Ehssuehjra|Es Suira|Es-Suvejra|Esauira|Essauira|Magador|Medino de Esauiro
+Fnidek	35.85	-5.36	01/571	Castillejos|Fnideq|Fnides|Los Castillejos
+Sidi Kacem	34.22	-5.71	04/481	Petitjean|Pettijean|Sidi Qacem|Sidi Qasim|sdy qasm
+Tiznit	29.70	-9.73	09/581	Tiznitas|ti zi ni te|tznyt
+Tan-Tan	28.44	-11.10	10/521	Tantan|Tantanas
+Ouarzazate	30.92	-6.89	08/401	Ouarzazat|Ouarzazte|Ouorzazate|Uarzazat|Uarzazatas|Varzazat|Warzazat|wrzazat|wrzzat
+Souk El Arbaa	34.68	-6.00	04/281
+Youssoufia	32.25	-8.53	07/431	Louis Gentil
+Ifrane	33.53	-5.11	03/271	Ifran|Ifranas|afran|ipeulan|yi fu lan
+Lahraouyine	33.54	-7.53	06/355
+Martil	35.62	-5.28	01/571	Rio Martin|Rio Martine|Wad Martin
+Aïn Harrouda	33.64	-7.45	06/371	Ain el Harrouda
+Souq Sebt Oulad Nemma	32.30	-6.70	05/255	Es Sebt|Souk Sebt des Oulad Nemaa|Souk es Sebt
+Skhirate	33.85	-7.03	04/501	Ac Ckhirat|Kasba Skira|Minaret de Skhirat|Skhirat
+Ouezzane	34.80	-5.58	01/405	Ouazzane|Quazzane|Uazan|Wazzan
+Benslimane	33.62	-7.12	06/111	Ben Sliman|Bouhault|Boulhaut|Boulhout|Camp Boulhaut|O Ben Slimane
+Beni Enzar	35.26	-2.93	02/381	Beni Anzar|Beni Ensar
+Mdiq	35.68	-5.33	01/573	Al Mediq|El Medik|El Rincon|M'dia|M'dik|M'diq|Mdic|Mdik|M’dia|M’dik|M’diq|Ricon el Medik
+Sidi Bennour	32.65	-8.43	06/181
+Midelt	32.69	-4.75	05/301
+Azrou	33.43	-5.22	03/271	Azru|ai zi lu|azrw
+Tirhanimîne	35.24	-3.95	01/051
+My Drarga	30.38	-9.47	09/001
+Dakhla	30.41	-9.55	09/001	Dajla|Villa Cisneros
+Ain El Aouda	33.80	-6.79	04/501	'Ain al 'Awda|'Ain el 'Aouda|Ain el Apuda|’Aïn al ’Awda|’Aïn el ’Aouda
+Ben Jerrar	30.26	-9.50	09/163	Ben Jarrar Ait Amira|Ben Jerra|Zaouia Ben Jerrar
+Ad Darwa	33.37	-7.54	06/117	Deroua|Derroua
+Al Aaroui	35.01	-3.01	02/381	Mont Arrouit|Mont-Aroui|Mont-Arruit|Monte 'Arrouit|Monte Arruit|Monte ’Arrouit
+Kasba Tadla	32.60	-6.27	05/091	Kasbah Tadla|Tadla
+Bejaâd	32.77	-6.39	05/311
+Sidi Taibi	34.19	-6.68	04/281
+Jerada	34.31	-2.16	02/275	Djerada|Dzherada|Jarada
+Chefchaouen	35.17	-5.26	01/151	Chaouen|Chauen|Chechaouen|Chechaouene|Chefchaouene|Chichaouene|Ech Chaouene|Scheschauen|Shefshauen|Ville de Chechaouen|Xauen|Xexauen
+Mrirt	33.16	-5.57	05/301	Djemaa de Mrirt|Ej Jema de Mrirt|Jema de Mrirt|Jemaa de Mrirt|Jemaa del Mrirt|Souk Jemaa de Mrirt
+Tinghir	31.51	-5.53	08/577	Tineghir|Tinerhir|Tinrhir
+El Aïoun	34.58	-2.51	02/533	Aioun Sidi Mellouk|Al 'Youn|Al ’Youn|El Aioun Sidi Mellouk
+Azemmour	33.29	-8.34	06/181	Azamor|Azimur|Azzegour
+Souq Larb’a al Gharb	34.69	-6.00	04/281	Souq Larb'a al Gharb|El Arba du Gharb|El Arba du Rharb|El Arbaa du Rharb|El Arboa du Rharb|Souk-el-Arba-du-Gharb
+Zagora	30.33	-5.84	08/587
+Ait Ourir	31.57	-7.66	07/041	Ait Urir|Et Tleta|Tleta des Ait Ourir
+Azilal	31.96	-6.57	05/081	Arilal|Asila|Asilal
+Smara	26.74	-11.67	11/221	Asmara|Es-Semara|Es-Smara|Esmara|Semara|Smar|alsmarh|alsmart|camara|seumala|si ma la|sma ra
+Sidi Yahia El Gharb	34.30	-6.30	04/491	Sidi Yahia al Gharb|Sidi Yahia del Garb|Sidi Yahia el Rharb|Sidi Yahya du Rharb|Sidi Yanya du Rharb|Sidi Yaya du Rhanb
+Tine Biougra	30.21	-9.38	09/163
+Taounate	34.54	-4.64	03/531	Taounat|Taunat|Tawnat
+Bouznika	33.79	-7.16	06/111	Bouzhika|Bouzniqa|Buznike|Kasba bou Znika
+Had Soualem	33.42	-7.85	06/117
+Imzouren	35.15	-3.85	01/051	Ain Zoren|Amzourhen-Khemis-Mrabten|Eimoren|Einzoren|Einzorene|Imsouren|Imzourene|Izourene
+Zaïo	34.94	-2.73	02/381	Toumiat Zaio|Tumiat|Tumiat Zaio
+Aourir	30.49	-9.64	09/001
+El Hajeb	33.69	-5.37	03/171
+Zeghanghane	35.16	-3.00	02/381	Segangan|Segangane
+Ben Ahmed	33.07	-7.24	06/461	Benahmed|Kasba Ben Ahmed
+Tit Mellil	33.56	-7.49	06/355
+Mechraa Bel Ksiri	34.57	-5.96	04/481	Ksiri|Mechra Belqsiri|Mechra al Ksiri|Mechra-bel-Kairi
+Asilah	35.47	-6.03	01/511	Arcila|Arcilas|Arsila|Arzila|Arzilah|Asila|Asilakh|Assila|Assilah|Augusta Zilil|Colonia Augusti Iulia Constantia Zilil|Ville d'Arcila
+Tabount	30.90	-6.92	08/401
+Laâttaouia	31.84	-7.31	07/191
+Sidi Slimane Echcharaa	34.91	-2.35	02/113
+Demnate	31.73	-7.01	05/081	Demnat|Demnot
+Arfoud	31.44	-4.23	08/201	Ehrfud|Erfoud
+Bouarfa	32.53	-1.96	02/251	Bordj de Bou Arfa|Bou Arfa|Buarfa
+Souk et Tnine Jorf el Mellah	34.49	-5.51	04/481	El Zoco el Tenin de Yorf el-lah|Et Tnine Jorf el Mellah|Jorf-el-Melha|Souk et Tnine Djorf el Mellah
+Mehdya	34.26	-6.67	04/281	Mahdia Plage|Media|Mehdaia|Mehdia|Mehdia-Plage|Mehdiya|Mehdya-Port|Mehedia|Mehediya|Mehediyah|Mehedyia|Mendiya-Plage
+Aïn Taoujdat	33.94	-5.21	03/171	Ain Taoudjad|Ain Taoudjat|Ain Taoujat|Ain Taoujdate|Ait Taoujdate
+Tamesna	33.82	-6.92	04/501
+Oadar Temsia	30.37	-9.41	09/273	Temsia
+Chichaoua	31.54	-8.76	07/161	Chichaua|Mzala Chichaoua
+Tahla	34.05	-4.42	03/561	El Ayba Tahalla|Tahala
+Sabaa Aiyoun	33.90	-5.37	03/171
+Rich	32.26	-4.50	08/363
+Missour	33.05	-3.99	03/131	Misour
+Zawyat ech Cheïkh	32.64	-5.92	05/091	Zaouia ech Cheikh|Zavijja ash Shejkh|Zouiat ech Cheikh
+Bouknadel	34.12	-6.74	04/441	Bou Knadel|Buknadel|Sidi Bou Knadel|Sidi Bouqnadel
+Aïn Attig	33.89	-6.97	04/501
+Tamansourt	31.75	-8.11	07/351
+Echemmaia Est	32.08	-8.62	07/585	Chemaia|Kasba el Chemaia
+Oulad Barhil	30.64	-8.47	09/541	Ksar Oulad Abbou|Oulad Abbou|Oulad Barrehil|Oulad Ber Rehil
+Bir Jdid	33.37	-7.99	06/181	Bir Jdid Chavent|Bir Jedid Chavent|Bir Jedid Saint-Hubert
+Oulad Ayad	32.20	-6.80	05/091
+Zawyat an Nwaçer	33.38	-7.62	06/385	Nouaceur|Nouaseur|Nwacer
+Gueznaia	35.70	-5.89	01/511	Badriouene|Gzanaia|Gzennaia|Sgouennaia
+Mediouna	33.45	-7.52	06/355
+Moulay Ali Cherif	31.28	-4.27	08/201
+Sidi Ifni	29.38	-10.17	09/581	Ifni|Sidi Ifnis|Sidi-Ifni|Sidifni|sidiipeuni|sydy afny
+Selouane	35.07	-2.94	02/381	Zelaun|Zelouan|Zelouane|Zeluan
+Azla	35.55	-5.24	01/571
+El Gara	33.28	-7.23	06/117	Boucheron|El-Guara
+Imi-n-Tanout	31.17	-8.85	07/161	Imi n'Tanout|Imi n’Tanout|Imi-N-Tanoute|Kasba Kahira
+Sidi Rahal	33.48	-7.94	06/117
+New Fes	34.05	-5.01	03/231	Djedid|Fes Djedid|Fes Jdid|Fes Jedid|Fes le Nouveau|Fes-le-Neuf|Mechouar Fes Jdid
+Ras el Ma	33.97	-5.10	03/591	Domaine de Ras el Ma|Rasse-Ma
+Setti Fatma	31.23	-7.68	07/041	Sette Fatna|Setti Fadma|Sti Fadma|Sti-Fadma|Zaouia Sti Fatma
+El Ksiba	32.57	-6.02	05/091	Ksiba
+El Mansouria	33.75	-7.30	06/111	Al Mancouriya|Kasba Mansouriah|Mansoriyeh|Mansouria|Mansouriah|Minaret de Mansuria
+Ahfir	34.95	-2.10	02/113	Martimprey du Kiss
+Al Brouj	32.50	-7.19	06/461	El Borch|El Borouj
+Imouzzer Kandar	33.73	-5.01	03/451	Immouzer|Imouzzer|Imouzzer du Kandar
+Douar Toulal	33.88	-5.60	03/061	Dar Toulal|Toulal
+Karia Ba Mohamed	34.37	-5.21	03/531	Karia Ba Mohammed
+Reçani	31.28	-4.27	08/201	Risani|Rissani
+Tata	29.74	-7.97	09/551	Tatta
+Sebt Gzoula	32.11	-9.08	07/431	Es Sebt|Es Sebt Gzoula|Gzoula|Sebt des Gzoula|Sebt-Gzoula
+Bni Bouayach	35.11	-3.84	01/051	Bni Bojazh
+Beni Yakhlef	33.68	-7.34	06/371	Al Luwayziyah|Al Lwiziya|Ellouizia|Elluoizia|Louizia|Saint-Jean de Fedala
+Oulmes	33.43	-6.00	04/291	Oulmes-Les Thermes|Ul'mes|awlmas|wlmas
+Aoulouz	30.67	-8.18	09/541	Dar Caid
+Asni	31.25	-7.98	07/041
+Kelaat Mgouna	31.25	-6.13	08/577	El Kelaa|El Kelaa des Mgouna|Kelaat Mguna|Qala'at Mgouna|Qala’at Mgouna
+Méchouar-Kasba	31.60	-7.99	07/351
+Ribat Al Khayr	33.82	-4.41	03/451	Ribat al Kheir|Ribat el Kheir
+Agouraï	33.63	-5.58	03/171
+Tamallalt	31.82	-7.51	07/191	Kasba Tamlalt el Djedid|Tamelelt|Tamelelt Jdida|Tamelelt el Jedid|Tamelelte el Djedid|Tamelet ej Jdid|Tamelet el Djedid|Tamelit ej Jedid
+Goulmima	31.69	-4.95	08/201	Goulmina|Guelmina|Kulmima|klmymt
+Outat Oulad Al Haj	33.34	-3.70	03/131	Outat Oulad el Hajj|Outat el Hadj|Outat el Haj|Outat el Hajj
+Aïn Beni Mathar	34.01	-2.03	02/275	Ajn Bni Matar|Beni Mattar Ahel Ras-el-Ain|Berguent|Ras el Ain des Beni Mathar
+Boujniba	32.90	-6.77	05/311	Boujniba (Commune Urbaine)|Boujniba (MU)
+Mers El Kheir	33.86	-6.93	04/501
+Sidi Allal El Bahraoui	34.01	-6.53	04/291	Monod|Sidi Allal al Bahrawi|Sidi-Allal-Bahraoui
+Lalla Mimouna	34.85	-6.07	04/281	Lal-la Mimuna|Lalla miouna-adachra
+Boumia	32.72	-5.10	05/301
+El Harhoura	33.94	-6.93	04/501	Miramar
+Midar	34.94	-3.53	02/381	Arba Laazib Midar|Azib de Midar|El Arba de Midar|Soko Arbaa Laazib Midar
+Driouch	34.98	-3.38	02/167	Dar Driuch|Dar Drius
+Assa	28.61	-9.43	10/071	Zaouia Assa
+Amizmiz	31.22	-8.23	07/041	Amimiz|Amismiz
+Ait Yazza	30.50	-8.80	09/541	Ait Lazza|Yazza
+Ben Taieb	35.04	-3.45	02/167	Ben Tieb|Ben-Tib
+Bou Izakarn	29.18	-9.71	10/261	Bou Izakaren|Bou Izakarene|Bu Isacarn
+Oulad Tayeb	33.95	-5.00	03/231	Ulad Tajib
+Aguelmous	33.16	-5.85	05/301	Aguelmouss
+Sidi Lmokhtar	31.58	-9.02	07/161	Sidi Mojtar|Sidi Mokhtar|Sidi Moktar|Zaouia Sidi Moktar
+Targuist	34.94	-4.32	01/051	Targvist
+Zemamra	32.62	-8.70	06/467	El Khemis|El Khemis des Zemamra|Khemis des Zemamra|Khmis Village|Souk el Khemis-des Zemamra
+Oulad Frej	32.96	-8.23	06/181	El Had|Had Oulad Frej|Had Ouled Frej Centre|Had des Oulad Frej|Souk el Had
+Afourer	32.21	-6.54	05/081	Afouraire|Afourar
+Bouizazarene Ihaddadene	35.16	-2.97	02/381
+Bhalil	33.85	-4.87	03/451	Bahlil|Behalil
+Bou Fekrane	33.76	-5.49	03/061
+Sidi Zouine	31.67	-8.35	07/351	Sidi Zuin|Sidi-Zouina|Zaouia nta Sidi Zouine
+Zag	28.02	-9.29	10/071
+Sidi Bou Lanouar	32.86	-6.88	05/311
+El Menzel	33.84	-4.54	03/451	El Mennzel
+Loudaya	31.63	-8.25	07/351
+Moulay Abdallah	33.20	-8.59	06/181	Tett
+Boumalne Dades	31.38	-5.99	08/577	Bou Malem|Boumalne
+El Guerdane	30.38	-9.02	09/541
+Jorf	31.49	-4.41	08/201	Djorf|Oulad Rhanem ej Jorf
+Ar Rommani	33.53	-6.60	04/291	Ar Rumman|Marchand|Romani|Rommani
+Zaouïa Aït Ishak	32.76	-5.73	05/301	Ait Ichek|Ait Isehak|Ait Ishak|Ait Issehak|Ait Shak|Zaouia Ait Issehak|Zawyat Ait Ishag|Zawyat Ait Ishaq
+Tahannout	31.35	-7.95	07/041	Tahanaout|Tahanaoute|Tahanaut|Tahannaout|Tahannawt|Tahnaout
+Ifrane	31.70	-6.35	05/081	Ifran|Lfrane
+Moulay Driss Zerhoun	34.06	-5.52	03/061	Moulay Idris|Moulay Idriss|Moulay-Idriss du Zarhoun
+Dar Ould Zidouh	32.31	-6.90	05/091	Dar Oulad Zidouh|Dar-Oould-Zidouh
+Figuig	32.11	-1.23	02/251	Figuiq|Markaz Fikik|mrkz fkyk
+Boudenib	31.95	-3.61	08/201	Boudenib Centre
+Jem’at Oulad ’Abbou	33.11	-7.93	06/117	Jem'at Oulad 'Abbou|Foucald|Foucauld|Foucault|Souk Jemaa des Oulad Abbou|Souk Jemaa des Oulad Arbou|Souk-Jemaa-Oulad-Abbou|Souk-Jemad-Oulad-Abbou|Suq Jum`ah Awlad `Abbu
+Jamaat Shaim	32.35	-8.84	07/431	Ej Jema Sahim|El Djema Sahim|El Djemaa Sahim|El Jema Sahim|Jema Sahim|Jemaa-Shaim|Souk el Jema Sahim
+Tissa	34.29	-4.66	03/531	El Arbaa de Tissa|L'Arba de Tissa|L’Arba de Tissa|Village de Tissa
+Bni Drar	34.86	-1.99	02/411	Beni Drar
+Oulad Embarek	32.27	-6.45	05/091	Oulad Mbarek|Ulad Embarek
+Agdz	30.69	-6.45	08/587	Agoz|Ksar Agdz
+Hattane	32.84	-6.80	05/311
+Tamanar	31.00	-9.68	07/211
+Tassila	29.97	-9.64	09/163	Tissila Exterieur|Tissila Interieur
+Oued Amlil	34.20	-4.28	03/561
+Sebt Bni Garfett	35.26	-5.83	01/331	Beni Gorfet|Beni Zarfet|Bni Garfett|Es Sebt|Sebt des Beni Zarfet|Souk-Sebt-des-Beni-Zarfet|Zoco el Sebt de Beni Gorfet
+Khenichet-sur Ouerrha	34.44	-5.68	04/481	Jenichet|Khemichet|Khenichet|Khenichet Sur Ouerrha
+Almis du Guigou	33.39	-4.83	03/131	Almis
+Aïn Cheggag	33.89	-5.04	03/451	Ecole d'Ain Chegag|Ecole d’Aïn Chegag
+Zoualet	33.94	-5.47	03/061
+Sidi Yahya Zaer	33.83	-6.91	04/501	Sidi Yahia|Sidi Yahia Zaer|Sidi Yahia Zaire|Sidi Yahia az Za'er|Sidi Yahia az Za’er|Sidi Yahia des Zaer|Sidi Yahya|Sidi Yahya des Zaer
+Sidi Rahhal	31.65	-7.47	07/191	Sidi Rahal|Zaouia Sidi Rahal|Zaouia Sidi Rahhal|Zaouia Sidi Rahkal
+Aklim	34.92	-2.43	02/113
+Oulad Yaïch	32.43	-6.32	05/091	Oulad Yaiche|Ouled Aich
+Oued Laou	35.45	-5.10	01/571	Oued Lahou|Oued Lao|Oued Lou|Uad Lau|wady lw
+Ouaouizeght	32.16	-6.35	05/081
+El Ouatia	28.50	-11.33	10/521
+Sidi Bou Othmane	31.90	-7.94	07/191	Sidi Bou Otmane|Sidi Bu Osman
+Cap Negro II	35.66	-5.29	01	Cabo Negro|Kabo Negro
+Mhamid	29.82	-5.72	08/587	Mkhamid
+Tameslouht	31.49	-8.10	07/041	Tamesloht|Tameslout|tamslwht
+Talsint	32.54	-3.44	02/251	Talsinnt
+Foum Zguid	30.09	-6.87	09/551	fm zkyd
+Tinajdad	31.51	-5.03	08/201	Tindjad|Tindjadj|Tinejad|Tinejdad|Tinjdad
+Al M’aziz	33.67	-6.32	04/291	Al M'aziz|El Maaziz|Maaziz
+Tirhassaline	32.78	-5.65	05/301	Dechra Maamar|Maama|Mammar|Tighassaline
+Saidia	35.08	-2.23	02/113	Saida|Saidia du Kiss|Saidija
+Oulad M'Rah	32.91	-7.26	06/461
+Ighram Laalam	32.52	-6.15	05/091
+Sidi Ali Ben Hamdouche	33.29	-8.33	06/181
+Tendrara	33.05	-2.00	02/251	Ain Tendrara
+Bni Tajjit	32.29	-3.47	02/251	Beni Tadjit|Beni Tajit|Beni Tajjite|Tadjit
+Al Qbab	32.74	-5.52	05/301	El Kbab|El Kebab|Kebbab
+Souq Al Had Bradya	32.45	-6.54	05/255	Souk el Had des Bradia|Souq al Had Bradia
+Tounfit	32.47	-5.25	08/363	Tounfite|Tounfite-centre
+Zirara	34.24	-5.74	04/481
+Bouderbala	33.82	-5.28	03/171
+Had Kourt	34.62	-5.74	04/481	El Had Kourt|Had-Hourt|Had-Kurt
+Laouamra	35.07	-6.09	01/331	Aauamara|Aouamara|Aumara|El Aouamra
+Oualidia	32.73	-9.03	06/181	El Oualidia|Kasba Oualidia|Koudia Oualidia|Oualidiya|Qasbah al Walidiyah|Qualidia|Ualidija
+Ras Kebdana	35.14	-2.42	02/381	Ras el Ma
+Moulay Bousselham	34.88	-6.29	04/281	Mamorah|Moulay Bou Selham
+Melqa el Ouidane	34.56	-3.02	02/533	Berteaux|Camp Berteau|Camp Berteaux|Melg el Ouidane|Melga al Widane|Melga el Ouidane|Melqu-el-Ouidane
+Taznakht	30.58	-7.20	08/401	Tazenakht|Tazenskht
+Souq Khmis Aït Yadine	33.97	-6.02	04/291
+Zayda	32.82	-4.96	08/363	Kasba Zaida|Zaida|Zeida
+Kahf Nssar	32.91	-5.96	05/301
+Sidi Ahmed	32.21	-8.49	07/585
+Ain Aicha	34.46	-4.69	03/531	Ain Alcha
+Boulemane	33.36	-4.73	03/131	Boulmane
+Talat-n-Ya’qoub	30.99	-8.19	07/041	Talat-n-Ya'qoub|Kasba Goundafa|Kasba Goundala|Rasoa Goundafa|Talaat n' Yakoub|Talate n'Yakoub|Talate n'Yakour|Talate n’Yakoub|Talate n’Yakour|Talâat n’ Yakoub|Tlate n'Yacoub|Tlate n’Yacoub
+Akka	29.39	-8.25	09/551	Akka Centre
+Aghbala	32.48	-5.64	05/091	Arbala|Arhabala|Arhbala
+Taliouine	30.53	-7.91	09/541	Talioune
+Tarhjicht	29.06	-9.43	10/261	Taghjicht|Tagjist|Tarhjijt|Tarjicht
+Douar el Caïd el Gueddari	34.42	-6.09	04/481	Dar Guedari|Dar Gueddari|Dar al Gaddari|Dar el Gueddari|Douar Caid el Gueddari|El Caid el Gueddari|El Gueddari
+Haj Kaddour	33.83	-5.43	03/061	Hadj Kaddour
+Ben Qarrich	35.51	-5.42	01/571	Ben Carrich|Ben Karrich|Beni-Kriche-El Fouki|Dar Ben Karrich|Dar beni Kriche Bahri
+Ghafsaï	34.63	-4.91	03/531	Rafsai
+Fam El Hisn	29.02	-8.89	09/551
+Tafraout	29.72	-8.97	09/581	Tafraoute|Tafraut
+Khemis Sahel	35.25	-6.08	01/331	El Jmis|El Khemis|Jemis del Sahel|Khemis du Sahel|Soko el Jemis|Souk Khemis du Sahel|Zoco el Jemis|khmys alsahl
+Sidi Bouzid	33.23	-8.55	06/181
+Gueltat Zemmour	25.14	-12.37	11/121
+Sidi Bibi	30.24	-9.53	09/163	Sidi Bidi
+Oulad El Rhadabne	33.18	-8.61	06/181
+Souq at Tlata des Loulad	32.99	-7.12	06/461	Loulad|Souk Tleta Loulad|Souk-Tlet-de-Loulad|Venet-Ville
+Bab Taza	35.06	-5.20	01/151	Bab Tasa|Bab Tazza
+Itzer	32.88	-5.05	05/301
+Foum Jam’a	31.96	-6.98	05/081	Foum Jam'a|Foum Jem`a|Foum ej Jemaa|Souk de Foum Jemaa
+Lemhaya	33.98	-5.25	03/061
+Souk El Arba Des Aït Baha	30.07	-9.15	09/163
+Gourrama	32.34	-4.07	08/363
+Had Oulad Zbair	34.29	-4.32	03/561
+Sidi Smai’il	32.82	-8.51	06/181	Sidi Smai'il|Sidi Smail|Sidi Smaine|Sidi-Smain|Zaouia Sidi Smain
+Aït Ouaoumana	32.71	-5.81	05/301	Dechra Ouaoumana|Ouaoumana
+Kariat Arkmane	35.11	-2.75	02/381	El Arba|El Arbaa|El Arbaa Soko|Karia Arkeman|Karia d'Arkemane|Karia da Arkeman|Karia de Arkeman|Karia de Arkenan|Karia d’Arkemane|Karia-Arakmane-Afso|Kariat Arekmam|Kariat akmane
+Skhour Rehamna	32.48	-7.92	07/427	Les Skhour des Rehamna|Skhour des Rehamna|Souk El Arba des Skour|Souk el Arba des Skhour
+Aousserd	22.55	-14.33	12/066	Aousred|Auserd|Ausert|Ausserd|Aussert|Awsard|alwsrd|awsrd
+Ajdir	35.20	-3.91	01/051	Adzdir|Ajddir|Atzntir|Axdir|a jie di er|ajdyr
+Moulay Bou ’azza	33.23	-6.20	05/301	Moulay Bou 'azza|Moulay Bou Azza
+Arbaa Laaounate	32.74	-8.20	06/467	Aounat|Aounate|Arba Aounate|Arbaa du Aounates|El Arba des Aounat|El Arba el Aounata|El Arba el Aounate|El Khemis el Aounat|Souk el Arba el Aounate
+Dhar Souk	34.65	-4.28	03/531	Tahar Souk|Tahr Souk
+Tarfaya	27.94	-12.93	11/537	Cabo Juby|Cabo Yubi|Cap Juby|Talfaia|Tarfaia|Tarfaja|Villa Bens|tarufaya|trfayh|trfayt
+Boureït	35.00	-4.89	01/151	Bab-Berret|Bouret
+Aïn Leuh	33.29	-5.34	03/271	Ajn Ljokh
+Tlet El Hanchane	31.52	-9.44	07/211	Et Tleta Hanchene|Et Tleta el Hanchene|Tlata Hanchane|Tleta Hanchen|Tleta Hannchene
+Debdou	33.98	-3.04	02/533	Dabdou|Debdau|Debdu|Dubdu|dbdw
+Ain Karma	34.01	-5.62	03/061
+Sidi Allal Tazi	34.52	-6.32	04/281	Allal Tazi|Sidi 'Allal Tazi|Sidi ’Allal Tazi
+Taghazout	30.54	-9.71	09/001	Tarhazoute
+Tiztoutine	34.97	-3.15	02/381	Tistoutine|Tistutin
+Bellaa	30.05	-9.56	09/163
+Lakhsas	29.37	-9.75	10/473
+Alnif	31.11	-5.17	08/201
+Sidi Jaber	32.39	-6.42	05/091	Sidi Jabeur
+Al Machouar - Stinia	33.89	-5.56	03/061
+Mirleft	29.58	-10.03	10/473	Ahl Sahel|Mighleft|Mirhlef|Mirhleft
+Moulay Yacoub	34.09	-5.18	03/591	Moulay Yakoub|Muley Yacub
+Had Beni Chiker	35.28	-3.01	02/381
+Zoumi	34.80	-5.34	01/151
+Aknoul	34.65	-3.87	03/561
+El Akarta	32.67	-9.10	07/431
+Skoura	31.06	-6.55	08/401
+Talmest	31.81	-9.34	07/211
+Sidi ’Addi	33.40	-5.33	03/271	Sidi 'Addi
+Imouzzer des Marmoucha	33.47	-4.30	03/131
+Bzou	32.09	-7.05	05/081
+Zerarda	33.97	-4.38	03/561
+Za Bougrine	33.86	-4.49	03/451
+Ighram	30.09	-8.46	09/541
+Lake Lalla Takerkoust	31.36	-8.13	07/041
+Oukaïmedene	31.21	-7.86	07/351
+Touarga	34.01	-6.83	04/421
+Idmine	30.61	-9.35	09/001
+Ezzhiliga	33.30	-6.53	04/291
+Jebha	35.21	-4.67	01/151
+Sebt Jahjouh	33.72	-5.67	03/171
+Kantina	33.73	-5.58	03/171
+Ras El Aïn	32.98	-7.40	06/461
+Dar Kebdani	35.12	-3.33	02/167
+Timahdit	33.24	-5.06	03/271
+Tiddas	33.57	-6.27	04/291
+Essekhinat	34.03	-4.86	03/231
+Ain Dourij	34.61	-5.29	01/405
+Douar Sidi Bouafif	35.17	-3.87	01/051
+Bou’nane	32.04	-3.05	02/251	Bou'nane
+Smimou	31.21	-9.71	07/211
+Tafersit	35.01	-3.54	02/167
+Touissite	34.48	-1.77	02/275
+Moulay Brahim	31.29	-7.97	07/041
+Arbaoua	34.90	-5.95	04/281
+Had Bouhssoussen	33.15	-6.08	05/301
+Aït Lous	31.11	-9.34	07/211
+Mosquée	34.81	-2.41	02/113
+Souq al Had	33.29	-5.49	03/271
+Ain Erreggada	34.93	-2.23	02/113
+Kassita	34.89	-3.73	02/167
+Méchouar de Casablanca	33.58	-7.61	06/141
+Korouna	35.12	-3.64	02/167
+Aïn Jemaa	34.03	-5.79	03/061
+Issaguen	34.92	-4.57	01/051
+Guisser	32.77	-7.50	06/461
+Madagh	35.01	-2.34	02/113
+Matmata	34.10	-4.55	03/561
+Aghbalou N Sardane	32.68	-5.30	08/363
+Skoura	33.52	-4.54	03/131
+Oulad Saïd	32.97	-7.81	06/461
+Bni Hadifa	35.02	-4.14	01/051
+Imlili	23.23	-16.08	12/391
+Kerrouchen	32.80	-5.32	05/301
+Aç-çahrij	31.80	-7.15	07/191
+Tlet Sidi Bouguedra	32.26	-8.98	07/431
+Ait Khallouf	31.26	-9.27	07/161
+Boubker	34.47	-1.73	02/275
+Sebt El Maarif	32.50	-8.57	06/467
+Tamassint	35.07	-3.96	01/051
+Tlet Ighoud	31.86	-8.88	07/585
+Oulad Amrane	32.39	-8.52	06/467
+Tighza	33.19	-5.62	05/301
+Had Abdallah Rhiat	31.52	-7.84	07/041
+Taïneste	34.55	-4.14	03/561
+Tizi Ouzli	34.76	-3.80	03/561
+Mokrisset	34.93	-5.35	01/405
+Akhfennir	28.09	-12.05	11/121
+Ajdir	34.74	-3.98	03/561
+Tah	27.67	-12.96	
+Messeïed	28.02	-10.81	10/521
+Dar Chaoui	35.54	-5.72	01/511
+Oued el Himer	34.45	-1.90	02/275
+Had Hrara	32.44	-9.13	07/431
+Tafetachte	31.58	-9.26	07/211
+Ounagha	31.53	-9.55	07/211
+Aghmat	31.42	-7.80	07/041
+Aoufous	31.68	-4.17	08/201
+M'Nabha	31.87	-8.18	07/351
+Brikcha	34.97	-5.57	01/151
+Tmourghout	33.91	-4.03	03/561
+N'zalat	34.12	-5.43	03/061
+Jebel Tiskaouine	31.03	-5.12	08/577
+Karia	35.47	-5.80	01/571
+Naima	34.60	-2.22	02/411
+Tnine Sidi Lyamani	35.37	-5.97	01/511
+Mahroun	35.04	-5.23	01/151
+Abadou	31.58	-7.31	07/041
+Adar	30.14	-8.37	09/541
+Adassil	31.11	-8.49	07/161
+Agadir Melloul	30.22	-7.80	09/541
+Almis Marmoucha	33.32	-4.18	03/131
+Amalou	30.19	-8.75	09/541
+Amersid	32.75	-4.47	05/301
+Amerzgane	31.04	-7.21	08/401
+Amouguer	32.27	-4.94	08/201
+Anergui	32.07	-5.94	05/081
+Arazane	30.50	-8.61	09/541
+Argana	30.78	-9.12	09/541
+Assads	30.23	-8.86	09/541
+Assoul	31.95	-5.21	08/201
+Azgour	31.14	-8.31	07/041
+Bigoudine	30.72	-9.21	09/541
+Bouabout	31.27	-9.18	07/161
+Bouarouss	34.36	-4.81	03/531
+Boudinar	35.16	-3.62	02/381
+Boukhalef	35.73	-5.90	01/511
+Boulaouane	32.86	-8.06	06/181
+Derdara	35.11	-5.29	01/151
+Fezna	31.53	-4.46	08/201
+Fifi	34.95	-5.25	01/151
+Galaz	34.54	-4.80	03/531
+Ghouazi	34.48	-5.30	03/531
+Guenfouda	34.48	-2.05	02/275
+Hassi Berkane	34.84	-2.87	02/381
+Iguidi	30.84	-7.90	09/541
+Imider	31.37	-5.79	08/401
+Imilchil	32.15	-5.62	08/201
+Isseksi	32.23	-6.28	05/081
+Mellila	33.38	-7.14	06/111
+Moulay Bouchta	34.49	-5.13	03/531
+Ouaoula	31.87	-6.75	05/081
+Ouijjane	29.63	-9.54	09/581
+Oulad Daoud	34.40	-4.69	03/531
+Ourtzagh	34.53	-4.97	03/531
+Ratba	34.78	-4.94	03/531
+Reggada	29.58	-9.70	09/581
+Riah	33.15	-7.38	06/461
+Rislane	34.77	-2.46	02/113
+Rouadi	35.14	-4.14	01/051
+Saddina	35.61	-5.45	01/571
+Senada	35.07	-4.22	01/051
+Sidi Abdallah	32.54	-7.83	07/191
+Sidi Abdallah Ghiat	31.52	-7.83	07/041
+Sidi Amar	32.95	-5.83	05/301
+Sidi Bousber	34.56	-5.36	04/481
+Sidi Harazem	34.03	-4.88	03/231
+Sidi Lamine	32.91	-6.05	05/301
+Sidi Moussa	32.27	-7.20	07/191
+Sidi Redouane	34.69	-5.45	04/481
+Sidi Yahya Ou Saad	32.68	-5.58	05/301
+Tabant	31.65	-6.41	05/081
+Tabia	30.03	-8.88	09/541
+Tabia	32.03	-6.80	05/081
+Tabouda	34.72	-5.14	03/531
+Tadrart	30.77	-9.46	09/001
+Talzemt	33.59	-4.19	03/131
+Tamorot	34.94	-4.78	01/151
+Tamri	30.70	-9.83	09/001
+Tanalt	29.78	-9.17	09/163
+Taouima	35.13	-2.93	02/381
+Taouloukoult	31.22	-9.08	07/161
+Taounza	32.09	-6.61	05/081
+Tarsouat	29.58	-9.03	09/581
+Tazarine	33.88	-4.19	03/561
+Tazemmourt	30.41	-8.83	09/541
+Tazouta	33.67	-4.63	03/451
+Telouet	31.29	-7.24	08/401
+Teroual	34.67	-5.27	04/481
+Tidili Mesfioua	31.47	-7.61	07/041
+Tifni	31.63	-6.94	05/081
+Tilmi	31.82	-5.77	08/401
+Timezgadiouine	30.88	-9.05	07/161
+Timezgana	34.58	-4.73	03/531
+Timoulilt	32.20	-6.47	05/081
+Tiouli	34.37	-1.84	02/275
+Tiout	30.39	-8.70	09/541
+Tizgane	35.41	-5.07	01/151
+Tizguine	31.23	-8.32	07/041
+Touama	31.54	-7.49	07/041
+Zawit Al Bour	30.67	-8.17	09/541
+Zerkten	31.44	-7.39	07/041
+Zinat	35.43	-5.40	01/571

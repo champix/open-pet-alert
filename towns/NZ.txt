@@ -1,0 +1,814 @@
+=10	Chatham Islands
+=E7	Auckland
+=E7/076	Auckland
+=E8	Bay of Plenty
+=E8/022	Western Bay of Plenty District
+=E8/023	Tauranga City
+=E8/024	Rotorua District
+=E8/025	Whakatane District
+=E8/026	Kawerau District
+=E8/027	Opotiki District
+=E9	Canterbury
+=E9/054	Kaikoura District
+=E9/058	Hurunui District
+=E9/059	Waimakariri District
+=E9/060	Christchurch City
+=E9/062	Selwyn District
+=E9/063	Ashburton District
+=E9/064	Timaru District
+=E9/065	Mackenzie District
+=E9/066	Waimate District
+=F1	Gisborne
+=F1/028	Gisborne District
+=F2	Hawke's Bay Region
+=F2/029	Wairoa District
+=F2/030	Hastings District
+=F2/031	Napier City
+=F2/032	Central Hawke's Bay District
+=F3	Manawatu-Wanganui
+=F3/036	Ruapehu District
+=F3/037	Whanganui District
+=F3/038	Rangitikei District
+=F3/039	Manawatu District
+=F3/040	Palmerston North City
+=F3/041	Tararua District
+=F3/042	Horowhenua District
+=F4	Marlborough
+=F4/053	Marlborough District
+=F5	Nelson Region
+=F5/052	Nelson City
+=F6	Northland
+=F6/001	Far North District
+=F6/002	Whangarei
+=F6/003	Kaipara District
+=F7	Otago
+=F7/069	Central Otago District
+=F7/070	Queenstown-Lakes District
+=F7/071	Dunedin City
+=F7/072	Clutha District
+=F8	Southland
+=F8/073	Southland District
+=F8/074	Gore District
+=F8/075	Invercargill City
+=F9	Taranaki Region
+=F9/033	New Plymouth District
+=F9/034	Stratford District
+=F9/035	South Taranaki District
+=G1	Waikato Region
+=G1/011	Thames-Coromandel District
+=G1/012	Hauraki District
+=G1/013	Waikato District
+=G1/015	Matamata-Piako District
+=G1/016	Hamilton City
+=G1/017	Waipa District
+=G1/018	Otorohanga District
+=G1/019	South Waikato District
+=G1/020	Waitomo District
+=G1/021	Taupo District
+=G2	Wellington Region
+=G2/043	Kapiti Coast District
+=G2/044	Porirua City
+=G2/045	Upper Hutt City
+=G2/046	Lower Hutt City
+=G2/047	Wellington City
+=G2/048	Masterton District
+=G2/049	Carterton District
+=G2/050	South Wairarapa District
+=G3	West Coast
+=G3/055	Buller District
+=G3/056	Grey District
+=G3/057	Westland District
+=TAS	Tasman District
+=TAS/051	Tasman District
+Auckland	-36.85	174.76	E7/076	Aucland|Aucopolis|Auklando|Awklanda|Oklan|Okland|Oklandas|Oklant|Oklend|Oklenda|Tamaki-makau-rau|akalainda|akalyanda|akland|aklant|aklnd|ao ke lan dou hui qu|awkland|awklnd|okalanda|okalenda|okeullaendeu|oklainda|okurando|xokh lænd|yavkland
+Christchurch	-43.53	172.63	E9/060	Christopolis|Cristcirice|Kraistcerca|Kraistcercas|Kraisttserts|Krajstchehrch|Krajstcherch|Krajstchjorch|Krajstchurch|Krayscoerc|Kraystcherch|Kraysçörç|Kristkirko|Otautahi|ji du cheng|ke lai si te che qi|keulaiseuteucheochi|khi rstcheirch|kiraistcerc|kirayisiticurici|kra'isatacaraca|kra'istacarca|kraystshrsh|kuraisutochachi|qryystzrz
+Wellington	-41.29	174.78	G2/047	Hie-ling-dong|Ouellin'nkton|Ouellinkton|Te Whanga-nui-a-Tara|Ueligitone|Uelingtun|Velingtan|Velington|Velingtona|Velingtonas|Velingtono|Vellington|Vellingtonia|Vellinqton|Welinton|Wellinton|Weolingtun|Whanga-nui-a-Tara|hui ling dun|oyelintana|raelintana|uerinton|vailigatana|velingatana|velingtana|velingtoni|velintan|vellingtan|wei ling dun|wellingtan|wellingteon|wlyngtwn|wylynghtwn|wylynjtwn
+Manukau City	-36.99	174.88	E7/076	Manukau
+North Shore	-36.80	174.75	E7/076	Boreia Akte|Nort-Shor|bei an shi
+Hamilton	-37.78	175.28	G1/016	Gamil'tan|Gamil'ton|Hameldun|Hamilton City|Hamilton pa New Zealand|Hamiltonas|Khamiltn|Khamilton|Kirikiriroa|amiltan|ha mi er dun|haemilteon|haimilatana|haimiltana|hamiruton|hamltn|hamyltwn|hemiltana|hyamilatana
+Tauranga	-37.69	176.17	E8/023	Tauranga-moana|ta'iranga|tao lang jia|taranga|taulang-ga|taywranga
+Dunedin	-45.87	170.50	F7/071	Danidin|Danidn|Dunidin|Otepoti|Taieri|dan ni ding|danedina|daniden|danydyn|dnydyn|duniedni
+Lower Hutt	-41.22	174.92	G2/046	Awakairangi|Dolen Khat|Ha Hutt|Hutt Bawah|Loouer Chat|Louehr-Khatt|Louer Hatas|Lover-Gatt|Loverhata|Lower Hutt City|Te Awakairangi|lo wexr hath|lo'ara hata|lo-eoheos|lovar hat|lovara hatta|loyar hat|loyara hata|loyer hatt|lwr hwt|lwwr hwtt|rowahatto|xia ha te
+Palmerston North	-40.36	175.61	F3/040	Palmerston Nort|Palmerston Nortas|Palmerston Norte|Palmerston North City|Palmerston Utara|Palmerston-Nort|Palmy|Te Papa-i-oea|balmrstwn nwrth|bei pa mo si dun|palamarasatana naratha|palmrstwn nwrth
+New Plymouth	-39.07	174.08	F9/033	Aberplymm Nowydh|Distretto di New Plymouth|N'ju Plimut|N'ju-Plimut|Naujasis Plimutas|New Plymouth City|New Plymouth Ngamotu|Ngamotu|Nieu-Plymouth|Nju Plimut|Nueva Plymouth|n'yu plimatha
+Hastings	-39.64	176.85	F2/030	Daerah Hastings|Hastings pa New Zealand|Heretaunga|Khejstings|hastynjs|heiseutingseu|heisutinguzu
+Napier	-39.49	176.91	F2/031	Ahuriri|Nap'e|Napier City|Napier pa New Zealand|Neipiras|Nejpijer|Nejpir|nabyyr|naipi'ara|nei pi er|neipieo|nepia
+Rotorua	-38.14	176.25	E8/024	Distretto di Rotorua|Rotorua-nui-a-Kahu|Te Rotorua nui a Kahumatamomoe|lotolua|luo tuo lu ya|rwtwrwa
+Porirua	-41.13	174.85	G2/044	Pari-a-Rua|Poriroua|bo li lu a|bwryrywa|pariruya|po ri ru xa|polilua|poriru'a|porirua shi|poriruva|poruru'a|pwryrwa
+Invercargill	-46.40	168.35	F8/075	Inbhir Chargaill|Invergargill|Inverkargilas|Inverkargill|Ostium Cargillense|Waihopai|anfrkarjl|anwrkargl|aynwrkargyl|inabharakargila|inavarakaragila|inbakagiru
+Papatoetoe	-36.97	174.84	E7/076
+Nelson	-41.27	173.28	F5/052	Nel'san|Nel'son|Nelson City|Nelson eskualdea|Nelson pa New Zealand|Nelsonas|Nelsun|Whakatu|nailasana|nelasana|nelcan|nelsana
+Whangarei	-35.73	174.32	F6/002	Distretto di Whangarei|Fangarei|Fangarej|Vangarei|Vangarej|Vangarejus|Whangarei-terenga-paraoa|fanaryy|hoyangare'i|hwang-alei|uangarei|vangare'i
+Whanganui	-39.93	175.05	F3/037	Fanganui|Gouan'nkanoui|Uanganui|Vanaganuja|Vanganui|Vanganujis|Wanganui|distretto di Whanganui|oyengana'i|uonganui|vanganu'i|vanganuyi
+Upper Hutt	-41.14	175.05	G2/045	Aper Chat|Aper-Hatas|Aper-Khat|Aperhuta|Apper Khatt|Apper-Khatt|Goren Khat|Hutt Atas|Te Awa Kairangi ki Uta|Thuong Hutt|apara hata|appahatto
+Manurewa	-37.02	174.88	E7/076
+Gisborne	-38.65	178.00	F1/028	East Cape|Gisborn|Gisborne eskualdea|Te Tai-rawhiti|gijeubeon|gisabarna|gisaborana|gisborna|gizborni|gizubon|gyzbrn|gyzbwrn
+Papakura	-37.06	174.94	E7/076
+Rolleston	-43.58	172.38	E9/062	Tauwharekakaho
+Paraparaumu	-40.92	175.02	G2/043
+Blenheim	-41.52	173.95	F4/053	Blenem|Blenkhajm|Blenkhejm|Waiharakeke|balenaha'ima|beulleneom|blenaha'ima|blenahe'ima|blnhaym|blyn haym|blynhaym|bu lun heng
+Timaru	-44.40	171.25	E9/064	Distretto di Timaru|Te Tihi-o-Maru|Timaru City|Timaru-Distrikt|ti ma lu|tim-alu
+Masterton	-40.96	175.66	G2/048	Distretto di Masterton|Whakaoriori|ma si te dun|maeseuteoteon|mstrtn
+Mangere East	-36.97	174.82	E7/076
+Remuera	-36.88	174.80	E7/076
+Taupo	-38.68	176.08	G1/021	Taupo Town District|Taupo-nui-a-Tia|tao bo
+Avondale	-36.88	174.70	E7/076
+Otara	-36.95	174.87	E7/076	Manukau City
+New Lynn	-36.91	174.69	E7/076
+Mangere	-36.97	174.80	E7/076
+Massey	-36.84	174.61	E7/076
+Massey East	-36.83	174.62	E7/076
+Ashburton	-43.90	171.73	E9/063	Ashberton|Ashburton pa New Zealand|Distretto di Ashburton|Hakatere|aesyubeoteon|ashubaton
+Pukekohe East	-37.20	174.95	E7/076
+Wainuiomata	-41.27	174.95	G2/046	Homedale
+Stoke	-41.32	173.23	F5/052
+Epsom	-36.89	174.77	E7/076
+Richmond	-41.33	173.18	TAS/051	Richmond Borough|lichimeondeu|ricamada|ricamanda|richmondi|ricimenidi|ritchimondo|rychmwnd|rytshmwnd
+Levin	-40.63	175.28	F3/042	Taitoko
+Rangiora	-43.30	172.58	E9/059
+Henderson	-36.88	174.62	E7/076
+Whakatane	-37.96	176.99	E8/025	Distretto di Whakatane|Fakatane|Vakatane|fakatany|hoyakatana|hua ka ta ni|hwakatane|vhakatena|wakatane|whakatan
+Otahuhu	-36.94	174.84	E7/076
+Lincoln	-36.86	174.62	E7/076
+Te Atatu South	-36.86	174.65	E7/076
+Takanini	-37.04	174.93	E7/076	Takaanini
+Mount Eden	-36.88	174.76	E7/076	Mt Eden
+Titirangi	-36.94	174.66	E7/076
+Karori	-41.28	174.74	G2/047	ka luo li
+Hamilton East	-37.79	175.29	G1/016
+Te Atatu Peninsula	-36.84	174.65	E7/076
+Cambridge	-37.88	175.44	G1/017	Cambridge pa New Zealand|Kejmbridzh
+Havelock North	-39.67	176.88	F2/030	Havelock North Town District
+Mosgiel	-45.88	170.35	F7/071
+Te Aro	-41.29	174.78	G2/047
+Blockhouse Bay	-36.92	174.70	E7/076
+Tokoroa	-38.23	175.87	G1/019	Patetere|Te Kaokaoroa
+Homai	-37.02	174.88	E7/076
+Te Awamutu	-38.01	175.33	G1/017
+Kaiapoi	-43.38	172.64	E9/059
+Halswell	-43.58	172.57	E9/060	Khalsvell
+Waikanae	-40.88	175.07	G2/043
+Hillsborough	-36.92	174.75	E7/076
+Wanaka	-44.70	169.15	F7/070	Pembroke|wa na ka
+Gore	-46.10	168.94	F8/074	Distretto di Gore|Gor|Gore pa New Zealand|Maruawai|go-eo
+Oamaru	-45.10	170.97	F7	Te Oha-a-Maru|omaru
+Taradale	-39.53	176.85	F2/031	Taradale Town District
+Albany	-36.72	174.70	E7/076	Albani|Albany Village|Okahukura|Olmpani
+Sandringham	-36.89	174.73	E7/076
+Onehunga	-36.92	174.78	E7/076
+Howick	-36.89	174.93	E7/076	Howick Town District
+Orewa	-36.58	174.68	E7/076	ao lei wa
+Wigram	-43.55	172.55	E9/060
+Whitby	-41.11	174.89	G2/044
+Johnsonville	-41.22	174.80	G2/047	Johnsonville Town District
+West Harbour	-36.82	174.61	E7/076
+Takapuna	-36.79	174.78	E7/076	ta ka pu na|takabwna|takapwna|tkapwna|tqpwnh
+Grey Lynn	-36.86	174.74	E7/076
+Saint Heliers	-36.85	174.87	E7/076
+Hokowhitu	-40.36	175.63	F3/040
+Riccarton	-43.53	172.59	E9/060
+Hillcrest	-36.79	174.73	E7/076
+Redwoodtown	-41.53	173.95	F4/053
+Flaxmere	-39.62	176.78	F2/030
+Favona	-36.93	174.80	E7/076
+Beach Haven	-36.79	174.68	E7/076
+Stokes Valley	-41.18	174.98	G2/046
+Browns Bay	-36.72	174.74	E7/076	Brauns Bej
+Parklands	-43.48	172.69	E9/060
+Forrest Hill	-36.76	174.75	E7/076
+Birkenhead	-36.81	174.72	E7/076
+Hawera	-39.59	174.28	F9/035	hauera|havera
+Te Puke	-37.78	176.33	E8/022
+Queenstown	-45.03	168.66	F7/070	Distretto di Queenstown|Kvinstaun|Queenstown pa New Zealand|huang hou zhen|kuinzutaun|kwinseutaun|kwyynztawn  nywzylnd
+Balmoral	-36.89	174.74	E7/076
+Carterton	-41.02	175.53	G2/049	Carterton pa New Zealand|Distretto di Carterton|Taratahi
+Avonhead	-43.51	172.55	E9/060
+Newtown	-41.31	174.78	G2/047
+Ilam	-43.52	172.57	E9/060
+Pakuranga	-36.88	174.92	E7/076
+Spreydon	-43.56	172.62	E9/060
+Western Heights	-36.88	174.61	E7/076
+Pakuranga Heights	-36.91	174.88	E7/076
+Waiuku	-37.25	174.73	E7/076	Waiuku Town District
+Bishopdale	-43.48	172.58	E9/060
+Wattle Downs	-37.04	174.89	E7/076
+North East Valley	-45.85	170.53	F7/071	Northeast Valley
+Ellerslie	-36.90	174.81	E7/076
+Burnside	-43.50	172.56	E9/060
+Bryndwr	-43.50	172.59	E9/060
+Glen Innes	-36.87	174.86	E7/076
+Naenae	-41.20	174.94	G2/046
+Birkdale	-36.80	174.70	E7/076
+Morrinsville	-37.65	175.52	G1/015
+Tawa	-41.17	174.83	G2/047	Tawa Flat Town District
+Hoon Hay	-43.56	172.61	E9/060
+Bucklands Beach	-36.86	174.90	E7/076
+Greymouth	-42.47	171.20	G3/056	Grejmut|Grejsmut|Mawhera|geuleimauseu|grema'utha|gremawtha|grymawt|gureimausu|jrymawth
+Bethlehem	-37.69	176.11	E8/023
+Cannons Creek	-41.14	174.87	G2/044
+Lincoln	-43.65	172.48	E9/062	Linkol'n|lingkeon|rinkan
+Lynfield	-36.93	174.72	E7/076
+Mahora	-39.62	176.84	F2/030
+Awapuni	-40.38	175.58	F3/040
+Glendowie	-36.86	174.87	E7/076
+Point Chevalier	-36.86	174.70	E7/076
+Newlands	-41.22	174.82	G2/047
+Huntly	-37.56	175.16	G1/013
+Greenhithe	-36.77	174.69	E7/076
+Hornby	-43.55	172.53	E9/060
+New Windsor	-36.90	174.70	E7/076
+Kaiti	-38.67	178.03	F1/028
+Frankton Junction	-37.80	175.27	G1/016
+Te Hapara	-38.65	177.99	F1/028
+Khandallah	-41.24	174.79	G2/047
+Otumoetai	-37.67	176.14	E8/023
+Kumeu	-36.77	174.57	E7/076
+Ngaruawahia	-37.67	175.16	G1/013
+Redwood	-43.47	172.61	E9/060
+Tikipunga	-35.69	174.32	F6/002
+Kerikeri	-35.23	173.95	F6/001	kai li kai li|kelikeli
+Petone	-41.23	174.87	G2
+Glendene	-36.89	174.64	E7/076
+Beachlands	-36.88	175.00	E7/076
+East Gore	-46.09	168.95	F8/074
+Half Moon Bay	-36.88	174.89	E7/076
+Churton Park	-41.21	174.81	G2/047
+Bell Block	-39.03	174.15	F9/033
+Kelvin Grove	-40.33	175.65	F3/040
+Upper Riccarton	-43.53	172.57	E9/060
+Papanui	-43.50	172.62	E9/060
+Waitara	-39.00	174.24	F9/033
+Parnell	-36.87	174.78	E7/076	pa nai er
+Kawerau	-38.10	176.70	E8/026	Distretto di Kawerau
+Rosedale	-46.39	168.36	F8/075
+Mount Cook	-41.30	174.77	G2/047
+Motueka	-41.13	173.02	TAS/051
+Solway	-40.96	175.61	G2/048	Manaia
+Onekawa	-39.51	176.89	F2/031
+Mount Maunganui	-37.64	176.19	E8/023	Gunung Maunganui|Maunt Maunganui
+Claudelands	-37.78	175.28	G1/016
+Island Bay	-41.34	174.77	G2/047
+Thames	-37.14	175.54	G1/011	Tems|Thames pa New Zealand|tai wu shi
+Mairehau	-43.50	172.64	E9/060
+Somerfield	-43.56	172.63	E9/060
+Shirley	-43.50	172.65	E9/060
+Taita	-41.18	174.95	G2/046
+Warkworth	-36.40	174.67	E7/076	Mahurangi|Uorkuehrt|Warkworth Town District|Warkworth pa New Zealand
+Cashmere	-43.57	172.63	E9/060
+Epuni	-41.20	174.93	G2/046
+Titahi Bay	-41.10	174.83	G2/044
+Allenton	-43.89	171.74	E9/063
+Wiri	-37.00	174.86	E7/076
+Milson	-40.33	175.61	F3/040
+Terrace End	-40.35	175.63	F3/040
+Sunnyvale	-36.89	174.63	E7/076
+Unsworth Heights	-36.75	174.72	E7/076
+Papatowai	-46.56	169.47	F7/072
+Onerahi	-35.77	174.37	F6/002	Grahamtown|Onerahi Town District
+New Brighton	-43.52	172.73	E9/060
+Stratford	-39.34	174.28	F9/034	Distretto di Stratford|Stratford pa New Zealand|Whakaahurangi|sutoratofodo
+Matamata	-37.81	175.76	G1/015	mtmatt
+Saint Johns	-36.87	174.84	E7/076
+Homedale	-41.27	174.95	G2/046
+Sydenham	-43.55	172.64	E9/060
+Whitianga	-36.83	175.70	G1/011
+Springlands	-41.51	173.94	F4/053
+Tuakau	-37.27	174.94	G1/013	Tuakau Town District
+Vogeltown	-39.08	174.08	F9/033
+Royal Oak	-36.91	174.77	E7/076
+Otaki	-40.76	175.15	G2/043
+Takaro	-40.36	175.59	F3/040
+Witherlea	-41.53	173.95	F4/053
+Katikati	-37.55	175.92	E8/022
+Owairaka	-36.89	174.71	E7/076
+Omokoroa	-37.65	176.03	E8/022
+Raumanga	-35.74	174.31	F6/002
+Waterloo	-41.22	174.93	G2/046
+Sunnyhills	-36.90	174.88	E7/076
+Oteha Valley	-36.72	174.72	E7/076
+Alexandra	-45.25	169.37	F7/069	Manuherikia|aleksandra|arekusandora
+Botany Downs	-36.91	174.92	E7/076
+Kelston	-36.90	174.66	E7/076
+Prebbleton	-43.58	172.52	E9/062
+Marton	-40.07	175.38	F3/038
+Raureka	-39.64	176.82	F2/030
+Saint Kilda	-45.90	170.50	F7/071
+Burwood	-43.50	172.70	E9/060
+Ngaio	-41.25	174.77	G2/047
+Dannevirke	-40.21	176.10	F3	Dannevirke pa New Zealand|Tamaki-nui-a-Rua
+Hataitai	-41.30	174.79	G2/047
+Avalon	-41.20	174.92	G2/046
+Meadowbank	-36.87	174.82	E7/076
+Ponsonby	-36.85	174.73	E7/076
+Waikowhai	-43.45	169.88	G3/057
+West End	-40.37	175.60	F3/040
+Woodend	-43.32	172.67	E9/059
+Raumati Beach	-40.92	174.98	G2/043	Raumati
+Merivale	-43.51	172.61	E9/060
+Addington	-43.55	172.62	E9/060
+Milford	-36.77	174.77	E7/076
+Casebrook	-43.48	172.59	E9/060
+Ngongotaha	-38.08	176.20	E8/024
+Akina	-39.65	176.84	F2/030
+Dargaville	-35.93	173.88	F6/003	Dargavill|Takiwira|da ge wei er
+Cromwell	-45.04	169.20	F7/069	Kromvel'
+Mangapapa	-38.64	178.01	F1/028
+Tamaki	-36.89	174.86	E7/076
+Dairy Flat	-36.67	174.65	E7/076
+Pokeno	-37.25	175.02	G1/013
+Green Bay	-36.93	174.67	E7/076
+Murrays Bay	-36.73	174.75	E7/076
+Judea	-37.70	176.14	E8/023
+Taumarunui	-38.88	175.26	F3/036
+Wairoa	-39.04	177.42	F2/029
+Waiwhetu	-41.22	174.91	G2/046
+Konini	-36.93	174.64	E7/076
+Belfast	-43.45	172.63	E9/060
+Opotiki	-38.01	177.29	E8/027
+Kaikohe	-35.40	173.80	F6/001
+Kelburn	-41.28	174.77	G2/047
+Te Kuiti	-38.34	175.17	G1/020
+Fendalton	-43.52	172.60	E9/060
+Kilbirnie	-41.32	174.80	G2/047
+Picton	-41.29	174.01	F4/053
+Temuka	-44.23	171.28	E9/064
+Mount Victoria	-41.30	174.79	G2/047
+Westown	-39.07	174.06	F9/033
+Foxton	-40.47	175.29	F3/042
+Te Aroha	-37.53	175.71	G1/015
+Putaruru	-38.05	175.78	G1/019
+Richmond	-43.51	172.65	E9/060
+Waihi	-37.38	175.83	G1/012
+Westport	-41.75	171.60	G3/055
+Glendale	-41.25	174.95	G2/046
+Greerton	-37.73	176.13	E8/023
+Mission Bay	-36.85	174.83	E7/076
+Moturoa	-39.06	174.04	F9/033
+Sockburn	-43.53	172.56	E9/060
+Waitangirua	-41.12	174.88	G2/044
+Rosebank	-36.87	174.67	E7/076
+Aranui	-43.51	172.70	E9/060
+Balclutha	-46.23	169.75	F7/072
+Kohimarama	-36.86	174.84	E7/076
+Panmure	-36.88	174.87	E7/076
+Wakari	-45.85	170.48	F7/071
+Fitzherbert	-40.38	175.63	F3/040
+Freemans Bay	-36.85	174.74	E7/076
+Narrow Neck	-36.82	174.80	E7/076
+Waltham	-43.55	172.65	E9/060
+Whataupoko	-38.65	178.02	F1/028
+Jack's Point	-45.07	168.75	F7/070
+Schnapper Rock	-36.75	174.69	E7/076
+Maungaraki	-41.21	174.87	G2/046
+Gleniti	-44.38	171.20	E9/064
+Whangamata	-37.20	175.87	G1/011
+Northwood	-43.46	172.61	E9/060
+Hauraki	-36.80	174.78	E7/076
+Wairoa	-39.03	177.37	F2/029
+Three Kings	-36.90	174.75	E7/076
+Gate Pa	-37.72	176.14	E8/023
+Strathern	-46.43	168.36	F8/075
+Aidanfield	-43.57	172.57	E9/060
+Aotea	-39.63	175.31	G2/044
+Cockle Bay	-36.90	174.94	E7/076
+Pegasus	-43.31	172.69	E9/059
+Morningside	-36.87	174.73	E7/076
+Mellons Bay	-36.88	174.93	E7/076
+New Brighton North	-43.49	172.72	E9/060
+Thorndon	-41.28	174.78	G2/047
+Spotswood	-39.07	174.03	F9/033
+Highland Park	-36.90	174.90	E7/076
+Aro Valley	-41.29	174.76	G2/047
+Mount Pleasant	-43.56	172.72	E9/060
+Parkway	-41.25	174.92	G2/046
+Maraenui	-39.51	176.90	F2/031
+Rosedale	-36.75	174.71	E7/076
+Tinwald	-43.92	171.72	E9/063
+Wairau Valley	-36.77	174.74	E7/076
+Windsor Park	-36.74	174.74	E7/076
+Paeroa	-37.37	175.67	G1/012
+Inglewood	-39.16	174.18	F9/033
+Turangi	-38.99	175.81	G1
+Strathmore Park	-41.33	174.82	G2/047
+Corstorphine	-45.90	170.46	F7/071
+Waterview	-36.88	174.69	E7/076
+Brooklyn	-41.31	174.76	G2/047
+Birchville	-41.09	175.09	G2/045
+Raglan	-37.80	174.88	G1/013
+Whangaparaoa	-36.63	174.77	E7/076
+Frankton	-45.02	168.73	F7/070
+Brown Owl	-41.10	175.09	G2/045
+Kihikihi	-38.03	175.35	G1/017
+Snells Beach	-36.41	174.72	E7/076
+Marchwiel	-44.38	171.23	E9/064
+Northland	-41.28	174.76	G2/047
+Te Kauwhata	-37.40	175.15	G1/013
+Wadestown	-41.27	174.77	G2/047
+Riverhead	-36.75	174.60	E7/076
+McLaren Park	-36.89	174.61	E7/076
+Fitzroy	-39.05	174.10	F9/033
+Waimate	-44.73	171.05	E9/066
+Maoribank	-41.11	175.09	G2/045
+Welbourn	-39.07	174.09	F9/033
+Strowan	-43.51	172.61	E9/060
+Frankleigh Park	-39.08	174.06	F9/033
+Silverstream	-41.15	175.00	G2/045
+Chatswood	-36.82	174.71	E7/076
+Glengarry	-46.40	168.37	F8/075
+Kingsland	-36.87	174.73	E7/076
+Leigh	-36.28	174.82	E7/076
+Oranga	-36.91	174.79	E7/076
+Sumner	-43.57	172.76	E9/060
+Te Papapa	-36.92	174.80	E7/076
+Hei Hei	-43.53	172.52	E9/060
+Otatara	-46.43	168.30	F8/075
+Helensville	-36.68	174.45	E7/076
+Windsor	-46.40	168.36	F8/075
+Darfield	-43.48	172.12	E9/062
+Opaheke	-37.08	174.97	E7/076
+Paremoremo	-36.77	174.67	E7/076
+Ashhurst	-40.29	175.75	F3/040
+Hokitika	-42.72	170.97	G3/057
+Wellington Central	-41.29	174.78	G2/047
+Eden Terrace	-36.87	174.76	E7/076
+Otorohanga	-38.18	175.20	G1/018
+Mornington	-41.32	174.77	G2/047
+Arakura	-41.23	174.95	G2/046
+Grasmere	-46.38	168.33	F8/075
+Ohope Beach	-37.98	177.08	E8/025
+Belmont	-36.81	174.79	E7/076
+South New Brighton	-43.52	172.73	E9/060
+Lyttelton	-43.60	172.72	E9/060
+Enner Glynn	-41.31	173.25	F5/052
+Kelson	-41.18	174.93	G2/046
+Merrilands	-39.07	174.10	F9/033
+Grafton	-36.86	174.77	E7/076
+Washington Valley	-41.27	173.27	F5/052
+Moana	-41.28	173.25	F5/052
+Rothesay Bay	-36.73	174.74	E7/076
+Mornington	-45.88	170.47	F7/071
+Ramarama	-37.15	174.95	E7/076
+Roslyn	-45.87	170.48	F7/071
+Whitford	-36.93	174.97	E7/076
+Belmont	-41.19	174.91	G2/046
+Ascot Park	-41.12	174.87	G2/044
+Tahunanui	-41.29	173.25	F5/052
+Alicetown	-41.21	174.89	G2/046
+Campbells Bay	-36.75	174.76	E7/076
+Greytown	-41.08	175.46	G2/050
+Wainoni	-43.51	172.68	E9/060
+Hampstead	-43.91	171.75	E9/063
+Richmond	-46.41	168.36	F8/075
+Ruakaka	-35.91	174.45	F6/002
+Te Anau	-45.42	167.72	F8/073
+Manurewa East	-37.02	174.91	E7/076
+Atawhai	-41.23	173.32	F5/052
+Totara Park	-41.11	175.07	G2/045
+West End	-44.39	171.22	E9/064
+Pahiatua	-40.45	175.84	F3
+Mangawhai Heads	-36.09	174.57	F6/003
+Saint Martins	-43.56	172.65	E9/060
+Shelly Park	-36.91	174.95	E7/076
+Bayswater	-36.82	174.77	E7/076
+Paparangi	-41.22	174.82	G2/047
+Boulcott	-41.20	174.91	G2/046
+Waimate North	-35.32	173.88	F6/001
+Amberley	-43.16	172.73	E9/058
+Waverley	-45.88	170.54	F7/071
+Maraetai	-36.88	175.05	E7/076
+Eastbourne	-41.30	174.90	G2/046
+Featherston	-41.11	175.32	G2/050
+Lynmouth	-39.06	174.05	F9/033
+Newmarket	-36.87	174.78	E7/076
+Tamarau	-38.68	178.05	F1/028
+Waima	-36.94	174.63	E7/076
+Fairfield	-45.90	170.40	F7/071
+West Melton	-43.52	172.37	E9/062
+Bexley	-43.51	172.71	E9/060
+Lyall Bay	-41.33	174.79	G2/047
+Nelson South	-41.29	173.27	F5/052
+Wakefield	-41.40	173.05	TAS/051
+Waihi Beach	-37.40	175.93	E8/022
+Roslyn	-40.34	175.63	F3/040
+Bishopdale	-41.29	173.26	F5/052
+Northcote	-43.49	172.61	E9/060
+Maori Hill	-45.86	170.49	F7/071
+Queenwood	-37.75	175.27	G1/016
+Morningside	-35.73	174.32	F6/002
+Hurdon	-39.08	174.04	F9/033
+Wallaceville	-41.13	175.05	G2/045
+East Taieri	-45.90	170.33	F7/071
+Hillsborough	-43.56	172.67	E9/060
+Dallington	-43.51	172.67	E9/060
+Red Hill	-37.06	174.97	E7/076
+Renwick	-41.50	173.83	F4/053
+Avondale	-43.50	172.69	E9/060
+Paremata	-41.12	174.87	G2/044
+South Dunedin	-45.89	170.49	F7/071
+Andersons Bay	-45.90	170.53	F7/071
+Huntsbury	-43.57	172.65	E9/060
+Parkside	-44.40	171.25	E9/064
+Brockville	-45.86	170.45	F7/071
+Gladstone	-46.39	168.35	F8/075
+Heretaunga	-41.14	175.02	G2/045
+Heretaunga	-41.15	175.03	G2/045
+Oropi	-37.84	176.16	E8/022
+Waikiwi	-46.38	168.33	F8/075
+Beckenham	-43.56	172.64	E9/060
+Russley	-43.52	172.53	E9/060
+Leeston	-43.77	172.30	E9/062
+Balaclava	-45.89	170.46	F7/071
+Maryhill	-45.88	170.48	F7/071
+Loburn	-43.25	172.53	E9/059
+Monaco	-41.30	173.21	F5/052
+Pine Hill	-45.84	170.52	F7/071
+Green Island	-45.89	170.43	F7/071
+Seatoun	-41.32	174.83	G2/047
+Heathcote Valley	-43.58	172.71	E9/060
+Grenada North	-41.19	174.84	G2/047
+Watlington	-44.40	171.23	E9/064
+Bay View	-39.42	176.87	F2/031
+Brightwater	-41.38	173.12	TAS/051
+Saint Clair	-45.92	170.48	F7/071
+Seaview	-44.40	171.24	E9/064
+Silverdale	-36.62	174.68	E7/076
+Waiatarua	-36.93	174.58	E7/076
+Heidelberg	-46.43	168.37	F8/075
+Mangorei	-39.15	174.08	F9/033
+Geraldine	-44.09	171.24	E9/064
+Papakowhai	-41.11	174.87	G2/044
+Otangarei	-35.69	174.31	F6/002
+Victoria	-38.14	176.25	E8/024
+Awakeri	-38.00	176.90	E8/025
+Yaldhurst	-43.52	172.52	E9/060
+Kingswell	-46.44	168.36	F8/075
+Oxford	-43.30	172.18	E9/059
+Westmere	-36.86	174.72	E7/076
+Caversham	-45.89	170.47	F7/071
+Farm Cove	-36.89	174.88	E7/076
+Wairau Valley	-41.57	173.53	F4/053
+Georgetown	-46.42	168.36	F8/075
+Taupiri	-37.61	175.19	G1/013
+Waimataitai	-44.38	171.24	E9/064
+Wilton	-41.27	174.76	G2/047
+Westmorland	-43.58	172.60	E9
+Winton	-46.15	168.33	F8/073
+Eastern Beach	-36.87	174.90	E7/076
+Foxton Beach	-40.46	175.23	F3/042
+Lake Hawea	-44.61	169.26	F7/070
+Days Bay	-41.28	174.91	G2/046
+Oratia	-36.92	174.62	E7/076
+Arrowtown	-44.94	168.81	F7/070
+Bulls	-40.17	175.38	F3/038
+Eltham	-39.43	174.30	F9/035
+Normandale	-41.20	174.88	G2/046
+Redcliffs	-43.56	172.74	E9/060
+Methven	-43.63	171.65	E9/063
+Netherby	-43.90	171.76	E9/063
+Plimmerton	-41.08	174.87	G2/044
+Clive	-39.58	176.92	F2/030
+Otaki Beach	-40.75	175.12	G2/043
+Newfield	-46.42	168.38	F8/075
+Wellsford	-36.28	174.52	E7/076
+Tainui	-45.90	170.52	F7/071
+Saint Marys Bay	-36.84	174.74	E7/076
+Kew	-46.43	168.35	F8/075
+Rahotu	-39.33	173.80	F9/035
+Martinborough	-41.21	175.43	G2/050
+Pinehaven	-41.16	175.00	G2/045
+Camborne	-41.09	174.87	G2/044
+Owhiro Bay	-41.34	174.75	G2/047
+Ladbrooks	-43.62	172.53	E9/062
+Milton	-46.12	169.97	F7/072
+Vogeltown	-41.31	174.77	G2/047
+Clifton	-46.45	168.36	F8/075
+Onepoto	-41.11	174.84	G2/044
+Woodridge	-41.22	174.83	G2/047
+Halfway Bush	-45.85	170.47	F7/071
+Pukerua Bay	-41.03	174.90	G2/044
+Ostend	-36.80	175.04	E7/076
+Kenmure	-45.88	170.46	F7/071
+Bluff	-46.60	168.33	F8/075
+Cloverlea	-40.35	175.59	F3/040
+Glenwood	-44.38	171.19	E9/064
+Riverstone Terraces	-41.11	175.04	G2/045
+Moerewa	-35.38	174.03	F6/001
+Templeton	-43.55	172.47	E9/060
+Clifton	-43.56	172.75	E9/060
+Edgecumbe	-37.98	176.83	E8/025
+Hawthorndale	-46.40	168.38	F8/075
+Waipawa	-41.41	175.52	G2/050
+Murupara	-38.47	176.70	E8/025
+Acacia Bay	-38.70	176.03	G1/021
+Drury	-37.10	174.95	E7/076
+Grenada Village	-41.21	174.82	G2/047
+Mayfield	-41.50	173.95	F4/053
+Woburn	-41.22	174.90	G2/046
+Moera	-41.23	174.90	G2/046
+Rangiriri	-37.43	175.13	G1/013
+Shiel Hill	-45.89	170.53	F7/071
+Waitakere	-36.85	174.54	E7/076
+Roseneath	-41.29	174.80	G2/047
+Mapua	-41.25	173.10	TAS/051
+Taihape	-39.68	175.80	F3/038
+Whakarongo	-40.33	175.67	F3/040
+Hikurangi	-35.60	174.30	F6/002
+Tangiteroria	-35.82	174.05	F6/003
+Coromandel	-36.76	175.50	G1/011
+Twizel	-44.26	170.10	E9/065
+Avonside	-43.52	172.66	E9/060
+Houghton Bay	-41.34	174.79	G2/047
+Maramarua	-37.25	175.23	G1/013
+Ealing	-44.05	171.42	E9/063
+Taipa	-35.00	173.47	F6/001
+Paekakariki	-40.99	174.95	G2/043
+Crofton Downs	-41.26	174.76	G2/047
+Diamond Harbour	-43.63	172.73	E9/060
+Oakura	-39.12	173.95	F9/033
+Waikawa	-41.27	174.05	F4/053
+Wainui	-38.69	178.07	F1/028
+Castlepoint	-40.90	176.22	G2/048
+Mataura	-46.18	168.85	F8/074
+Rakaia	-43.75	172.02	E9/063
+Riverton	-46.35	168.02	F8/073
+Woodville	-40.34	175.87	F3/041
+Macandrew Bay	-45.87	170.60	F7/071
+Paihia	-35.28	174.09	F6/001
+Newton	-36.86	174.75	E7/076
+Kensington	-44.41	171.25	E9/064
+Utuhina	-38.14	176.23	E8/024
+West Eyreton	-43.35	172.38	E9/059
+Kaharoa	-38.00	176.23	E8/024
+Shannon	-40.55	175.42	F3/042
+Musselburgh	-45.90	170.51	F7/071
+Tairua	-37.02	175.85	G1/011
+Brighton	-45.95	170.33	F7/071
+Concord	-45.90	170.45	F7/071
+Karaka Bays	-41.31	174.83	G2/047
+Ohakune	-39.41	175.40	F3/036
+Clarks Beach	-37.14	174.71	E7/076
+Clarkville	-43.42	172.62	E9/059
+Tiniroto	-38.77	177.57	F1/028
+Waharoa	-37.77	175.77	G1/015
+Clevedon	-37.00	175.05	E7/076
+Kawakawa	-35.38	174.07	F6/001
+Taneatua	-38.07	177.02	E8/025
+Opunake	-39.46	173.86	F9/035
+Maupuia	-41.30	174.82	G2/047
+Colville	-36.63	175.47	G1/011
+Pleasant Point	-44.27	171.13	E9/064
+Port Chalmers	-45.82	170.62	F7/071
+Oriental Bay	-41.29	174.79	G2/047
+Patumahoe	-37.18	174.83	E7/076
+Temple View	-37.82	175.23	G1/016
+Takaka	-40.85	172.80	TAS/051
+Avenal	-46.40	168.34	F8/075
+Maketu	-37.77	176.45	E8/022
+Waipu	-35.98	174.45	F6/002
+Melrose	-41.32	174.79	G2/047
+Hamilton West	-37.79	175.27	G1/016
+Hicks Bay	-37.60	178.30	F1/028
+Harewood	-43.48	172.58	E9/060
+Mangawhai	-36.12	174.57	F6/003
+Pirongia	-38.00	175.20	G1/017
+Ngunguru	-35.62	174.50	F6/002
+Oneroa	-36.78	175.01	E7/076
+Waimairi Beach	-43.48	172.72	E9/060
+Opawa	-43.55	172.66	E9/060
+Waikouaiti	-45.59	170.65	F7/071
+Waimauku	-36.75	174.50	E7/076
+Opoho	-45.85	170.52	F7/071
+Patea	-39.76	174.48	F9/035
+Arthurs Point	-44.98	168.67	F7/070
+Opua	-35.32	174.12	F6/001
+Runanga	-42.40	171.25	G3/056
+Ohinemutu	-38.15	176.28	E8/024
+Burnham	-43.62	172.32	E9/062
+Rawene	-35.40	173.50	F6/001
+Haruru	-35.28	174.05	F6/001
+Rapaura	-41.47	173.90	F4/053
+Ravensbourne	-45.87	170.55	F7/071
+Washdyke	-44.35	171.23	E9/064
+Weston	-45.08	170.92	F7
+Raupunga	-39.03	177.22	F2/029
+Hanmer Springs	-42.52	172.82	E9/058
+Kirwee	-43.50	172.22	E9/062
+Waitoa	-37.62	175.63	G1/015
+Haumoana	-39.60	176.95	F2/030
+Jerusalem	-39.55	175.07	F3/037
+Portobello	-45.85	170.65	F7/071
+Ngatea	-37.28	175.50	G1/012
+Cable Bay	-34.99	173.49	F6/001
+Hamurana	-38.03	176.27	E8/024
+Kopuaranga	-40.83	175.67	G2/048
+Muriwai Beach	-36.84	174.43	E7/076
+Raetihi	-39.43	175.28	F3/036
+Waikuku Beach	-43.28	172.72	E9/059
+Karoro	-42.47	171.19	G3/056
+Kaukapakapa	-36.62	174.50	E7/076
+Marybank	-41.23	173.32	F5/052
+Parakai	-36.65	174.43	E7/076
+Sawyers Bay	-45.82	170.60	F7/071
+Ahipara	-35.17	173.16	F6/001
+Kennedys Bush	-43.60	172.58	E9/060
+Judgeford	-41.12	174.93	G2/044
+Manaia	-39.55	174.13	F9/035
+Normanby	-39.53	174.28	F9/035
+Pauanui	-37.02	175.87	G1/011
+Piha	-36.95	174.47	E7/076
+Woodlands Park	-36.95	174.62	E7/076
+Palmerston	-45.48	170.72	F7
+Swannanoa	-43.38	172.47	E9/059
+Southshore	-43.55	172.75	E9/060
+Pauatahanui	-41.10	174.92	G2/044
+Wingatui	-45.88	170.38	F7/071
+Awarua Plains	-46.48	168.38	F8/075
+Southbridge	-43.82	172.25	E9/062
+Maungatapere	-35.75	174.20	F6/002
+Hope	-41.37	173.15	TAS/051
+Riwaka	-41.08	173.00	TAS/051
+Tuahiwi	-43.33	172.65	E9/059
+Penrose	-36.92	174.82	E7/076
+Awapuni	-38.66	177.99	F1/028
+Islington	-43.54	172.50	E9/060
+Leithfield	-43.20	172.73	E9/058
+Whangarei Heads	-35.82	174.50	F6/002
+Tokomaru	-38.13	178.30	F1/028
+Fairlie	-44.10	170.83	E9/065
+Gladstone	-41.08	175.65	G2/049
+Governors Bay	-43.62	172.65	E9/060
+Maungaturoto	-36.10	174.37	F6/003
+Wharewaka	-38.73	176.07	G1/021
+Tolaga Bay	-38.37	178.30	F1/028
+Arthur’s Pass	-42.95	171.57	E9/062	Arthur's Pass
+Reefton	-42.12	171.87	G3/055
+Ohariu	-41.20	174.77	G2/047
+Hakataramea	-44.73	170.48	E9/066
+Paengaroa	-37.82	176.42	E8/022
+Ruatoria	-37.88	178.33	F1/028
+Clyde	-45.19	169.32	F7/069
+Aokautere	-40.37	175.67	F3/040
+Kaitangata	-46.27	169.85	F7/072
+Southbrook	-43.33	172.60	E9/059
+Te Puru	-37.05	175.52	G1/011
+Te Poi	-37.88	175.83	G1/015
+Dobson	-42.45	171.35	G3/056
+Waverley	-39.77	174.63	F9/035
+Blaketown	-42.45	171.20	G3/056
+Tirau	-37.98	175.75	G1/019
+Cardrona	-44.88	169.00	F7/070
+Waitangi	-35.27	174.08	F6/001
+Port Waikato	-37.39	174.73	G1/013
+Outram	-45.87	170.23	F7/071
+Te Awanga	-39.63	176.98	F2/030
+Waiouru	-39.48	175.67	F3/036
+Ohaeawai	-35.35	173.88	F6/001
+Russell	-35.26	174.12	F6/001
+Mamaku	-38.10	176.08	E8/024
+Bunnythorpe	-40.28	175.63	F3/040
+Scarborough	-43.57	172.77	E9/060
+Bombay	-37.17	174.98	E7/076
+Ranfurly	-45.13	170.10	F7/069
+Waimana	-38.15	177.08	E8/025
+Akaroa	-43.80	172.97	E9/060
+Rongotea	-40.29	175.43	F3/039
+Te Horo	-40.80	175.10	G2/043
+Kaikoura	-42.42	173.68	E9/054
+Matata	-37.88	176.75	E8/025
+Otautau	-46.15	168.00	F8/073
+Ahaura	-42.35	171.54	G3/056
+Halcombe	-40.14	175.49	F3/039
+Sanson	-40.22	175.42	F3/039
+Moawhango	-39.58	175.86	F3/038
+Whakatu	-39.60	176.88	F2/030
+Wallacetown	-46.33	168.28	F8/073
+Murchison	-41.80	172.33	TAS/051
+Okato	-39.20	173.88	F9/033
+Puniho	-39.20	173.83	F9/035
+Roxburgh	-45.54	169.31	F7/069
+Reporoa	-38.44	176.34	E8/024
+Edendale	-46.32	168.78	F8/073
+Havelock	-41.28	173.77	F4/053
+Huia	-37.00	174.57	E7/076
+Gloriavale Christian Church	-42.61	171.70	G3/056
+Ratapiko	-39.20	174.32	F9/033
+Kaiwaka	-36.17	174.45	F6/003
+Athenree	-37.47	175.92	E8/022
+Tokomaru	-40.47	175.51	F3/042
+Tuatapere	-46.13	167.68	F8/073
+Seddon	-41.67	174.08	F4/053
+Wyndham	-46.33	168.85	F8/073
+Sefton	-43.25	172.67	E9/059
+Kawhia	-38.07	174.82	G1/018
+Himatangi	-40.39	175.32	F3/039
+Kerepehi	-37.30	175.53	G1/012
+Springston	-43.65	172.42	E9/062
+Waitati	-45.75	170.57	F7/071
+Te Karaka	-38.47	177.87	F1/028
+Otane	-39.88	176.63	F2/032
+Takapau	-40.03	176.35	F2/032
+Wairakei	-38.63	176.10	G1/021
+Kaeo	-35.10	173.78	F6/001
+Piopio	-38.47	175.02	G1/020
+Waitangi	-43.95	-176.56	10
+Kaitaia	-35.11	173.26	F6/001

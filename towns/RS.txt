@@ -1,0 +1,519 @@
+=SE	Central Serbia
+=SE/0	Belgrade
+=SE/10	Podunavlje District
+=SE/11	Branicevo
+=SE/12	Šumadija
+=SE/13	Pomoravlje
+=SE/14	Bor
+=SE/15	Zaječar
+=SE/16	Zlatibor
+=SE/17	Morava
+=SE/18	Raška
+=SE/19	Rasina
+=SE/20	Nišava
+=SE/21	Toplica
+=SE/22	Pirot
+=SE/23	Jablanica
+=SE/24	Pčinja
+=SE/8	Mačva
+=SE/9	Kolubara
+=VO	Vojvodina
+=VO/1	North Bačka
+=VO/2	Central Banat
+=VO/3	North Banat
+=VO/4	South Banat
+=VO/5	West Bačka
+=VO/6	South Bačka
+=VO/7	Srem
+Belgrade	44.80	20.47	SE/0	Belehrad|Belgrad|Belgrada|Belgradas|Belgrado|Belgradu|Belgrau|Belgrað|Beligradi|Belogradum|Belohrod|Belqrad|Beograd|Beogradi|Beogrado|Bjalgrad|Běłohród|Nandorfehervar|Singidunum|be-ogeuladeu|bei er ge lai de|belagreda|belgradi|beogurado|blghrad|blgrd|pelkiret
+Niš	43.32	21.90	SE/20	Nich|Nisch|Nish|Niso|Nissa|Nisz|Nix
+Novi Sad	45.25	19.84	VO/6	Neoplanta|Neusatz|Novi Sadas|Novi Sant|Novi-Sad|Novi-Sad khot|Novij Sad|Novisada|Novu Sadu|Novy Sad|Nowy Sad|O-petervaradja|Petervarad|Ujvidek|Varadinum Petri|Vasaros-Varad|nobisadeu|novhi sada|novi-sadi|nuo wei sa|nwfy sad|nwwy sad|nx wi sad
+Novi Beograd	44.81	20.42	SE/0	Gradska opshtina Novi Beograd|New Belgrade|Nova Belgrado|Novbeogrado|Novi Belgrad|Novi Belgrade|Novi Beonkrant|Novi-Beograd|Novy Belehrad|Nowy Belgrad|Opstina Novi Beograd|Yeni Belgrad|xin bei er ge lai de
+Zemun	44.85	20.40	SE/0	Opstina Zemun|Semlin|Semlino|Taurunum|Zemlen|Zimony|jemun|ze meng|zmwn
+Kragujevac	44.02	20.92	SE/12	Krabujevac|Kragiyevac|Kraguevac|Kraguevac'|Kragujevaca|Kragujevacas|Krankougievats|ke la gu ye wa ci|keulaguyebacheu|khra kuye wat s|kraghwyyfats|kragwywats|kragwywts|kragwyywach|kuraguievuatsu|qrgwyybz
+Čačak	43.89	20.35	SE/17	Cacakas|Chachak|Gradac|Tsatsak|cha cha ke|cha chak|chachakeu|chachaku|tshatshak
+Subotica	46.10	19.67	VO/1	Maria-Theresianopel|Maria-Theresiopel|Maria-Theresiopolis|Sawaditz|Subotiza|Szabadka|Szent-Maria|Theresiopel|Zubotica
+Leskovac	43.00	21.95	SE/23	Leshkuqi|Leskofca|Leskovacas|Leskovats|lai si ke wa ci|leseukobacheu|lskwas|lsqwbz|lyskwfats|lyskwwach|lyskwwats|resukovuatsu
+Novi Pazar	43.14	20.51	SE/18	Novi Pazaras|Novi-Pazar|Pazari i Ri|Yeni Pazar|Yenipazar|nobipajaleu|nwfy bazar|nwwy pazar|xin pa zha er
+Kraljevo	43.73	20.69	SE/18	Karanovac|Kralevas|Kralevo|Kralievo|Rankovicevo|ke la lie wo|keulallebo|kralyfw|kralyyfw|kralyyww|kuraryevuo|qrlywbw
+Zrenjanin	45.38	20.38	VO/2	Bechkerek|Becicherecu Mare|Becicherecul Mare|Beckerek|Becskerek|Betschkerek|Gross-Betschkerek|Nagybecskerek|Petrovgrad|Veliki Beckerek|Zrenanin|Zrenianin
+Pančevo	44.87	20.64	VO/4	Banstadt|Hertelendyfalva|Marienfeld|Pancevas|Panchava|Panchevo|Panciova|Pancsal|Pancsaly|Pancsova|Pantschowa|Pantsevo
+Kruševac	43.58	21.33	SE/19	Alacahisar|Krousevats|Krusevacas|Krushavac|Krushevac|alajh hsar|ke lu she wa ci|keulusyebacheu|krwshwas|krwshyfats|krwshywach|krwshywats
+Užice	43.86	19.85	SE/16	Oujiste|Ouzhice|Ouzitse|Titovo Uzice|Ussitza|Uzhice|Uzhycy|awzhytsh|ujiche|ujitsue|wu ri ce|xu sit se
+Smederevo	44.66	20.93	SE/10	Semendire|Semendria|Smedarava|Smedere|Smederevas|Smedereve|Smederewo|Smenterevo|Szendro|asmdrfw|seumedelebo|si mei dai lei wo
+Valjevo	44.28	19.90	SE/9	Valevas|Valevo|Valievo|ballebo|falyfw|vuaryevuo|wa lie wo|walyfw|walyyww|wayyww|wlyybw
+Vranje	42.55	21.90	SE/24	Ivranya|Vrane|Vranie|Vranja|Vranya|beulane|franyy|fu la nie|vuranye|wranyh
+Šabac	44.75	19.69	SE/8	Boeguerdelen|Böğürdelen|Chabats|Sampats|Shabac|Szabacs|sha ba ci|shabach|shabas|shabats|shabatsu|syabacheu
+Zaječar	43.90	22.26	SE/15	Zaechar|Zagetsar|Zaicear|Zaiciar|Zajchar|Zajechar|Zaychar|jayechaleu|zaechari|zaiecharu|zayychar|zayytshar
+Trstenik	43.62	21.00	SE/19	Trustenik|te lei si ta ni ke|trstynk
+Sombor	45.77	19.11	VO/5	Coborszentmihaly|Kiszombor|Mezozombor|Nagy-Zombor|Opstina Sombor|Schomburg|Sombar|Sompor|Szentmihaly|Zombor|somboleu|sonboru
+Kikinda	45.83	20.47	VO/3	Chichinda Mare|Gross-Kikinda|Kikinta|Kokend|Nagykikinda|Velika Kikinda|ji jin da|kyknda|kykynda|qyqyndh
+Požarevac	44.62	21.19	SE/11	Pasarofca|Pazharavac|Pozarevacas|Pozarevats|Pozarewac|Pozerevac|Pozharev'c'|Pozharevac|Pozharevac'|Pozsarevac|bo zha lei wa ci|pojalebacheu
+Pirot	43.15	22.59	SE/22	pi luo te|piloteu|piroto|pyrwt
+Bor	44.07	22.10	SE/14	Boras|bo er|boleu|bori|boru|bwr|bwr  srbya
+Sremska Mitrovica	44.98	19.61	VO/7	Dimitrofce|Mitraja|Mitrovic|Mitrovica|Mitrovicz|Mitrovicza|Mitrovitza|Mitrowitz|Opstina Sremska Mitrovica|Sirmijum|Sirmion|Sirmium
+Vršac	45.12	21.30	VO/4	Hennemannstadt|Varset|Versec|Versecz|Vershice|Vrsacas|Vrsats|Vrshac|Vurshac|Werschetz|Werschitz|beuleusyacheu
+Jagodina	43.98	21.26	SE/13	Giankontina|Svetozarevo|ya ge ding na|yaghwdyna|yaghwdynh|yagodina|yagwdyna
+Ruma	45.01	19.82	VO/7	Arpatarlo|Rouma|lu ma|luma|ru ma|rwma|rwma  srbya|rwmh
+Bačka Palanka	45.25	19.40	VO/6	Alt-Palanka|Bachka Palanka|Bachka-Palanka|Deutsch-Palanka|Nemet-Palanka|Nova Palanka|Opalanka|Palanka|Plakenburg|Stara Palanka|Ujpalanka|ba qi ka pa lan ka
+Prokuplje	43.23	21.59	SE/21	Prokuple|peulokupeulle|prwkwplyh|pu luo ku pu lie|purokupurye
+Smederevska Palanka	44.37	20.96	SE/10	Palanka|Palanka Smederevska|Smederevska-Palanka|asmdrfska planka|si mei dai lei wo pa lan ka|smydyrywska planka
+Vrbas	45.57	19.64	VO/6	Alt-Werbass|Neu-Werbass|Overbasz|Titov Vrbas|Ujverbasz|Verbas|Verbasz|Weidenheim|beuleubaseu|frbas|fu er ba si|wrbas
+Bečej	45.62	20.03	VO/6	Alt-Betsche|Bece|Becejus|Bechej|Becse|Becsej|Obecse|Stari Becej|bchy|bechei|bei qie yi|bychyy
+Knjazevac	43.57	22.26	SE/15
+Inđija	45.05	20.08	VO/7	Ingija|India|Indija|Indjija|Indzhija|Indzija|Ingyia|andya|aynjyya|injiya|yin ji ya|yyndya
+Aranđelovac	44.31	20.56	SE/12	Arangelovac|Arandzhelovac|Arangjelovac|a lan jie luo wa ci|arandjylwfats|arandylwwach|aranjlwwas
+Gornji Milanovac	44.03	20.46	SE/17	Gorni Milanovac|Gorni Milanovacas|ghwrnyy mylanwfats|gwrny mylanwwach|gwrnyy mylanwwas|shang mi la nuo wa ci
+Lazarevac	44.39	20.26	SE/0	Lazarevacas|Lazarevats|Opstina Lazarevac|la zha lei wa ci|lazarwas
+Sremčica	44.68	20.39	SE/0
+Ćuprija	43.93	21.37	SE/13	Chuprija|Tsoupria|chwprya|qiu pu li ya|swpryya
+Senta	45.93	20.08	VO/3	Szenta|Szintarev|Zenta|sen ta|snth|synta
+Loznica	44.53	19.24	SE/8	Loznicae|lojeunicha|luo ci ni cha|lwznycha|lwznysa
+Apatin	45.67	18.98	VO/5	Abthausen|Apathin|Apati|Apatinas|a pa ding|abatyn|apatn
+Futog	45.24	19.71	VO/6	Alt-Futok|Altfuttak|Futak|Neu-Futak|Neu-Futok|Neufuttak|Novi Futok|Ofutak|Ofuttak|Stari Futog|Ujfutak|fu tuo ge
+Negotin	44.23	22.53	SE/14	Negotin Krajina|Negotin Krajinski|Nenkotin|nei ge ting|nygwtn
+Obrenovac	44.65	20.20	SE/0	Obrenovacas|Omprenovats|Opstina Obrenovac|Palezh|ao bu lei nuo wa ci|awbrnwwas|awbrynwwas
+Stara Pazova	44.98	20.16	VO/7	Alt-Pasua|Alt-Pazua|Opazova|Pazua|jiu pa zuo wa|stara pazwwa
+Bačka Topola	45.82	19.63	VO/1	Andrasfoldje|Bacstopolya|Batsch-Topola|Kisbelgrad|Mali Beograd|Topolo|Topolya
+Nova Pazova	44.94	20.22	VO/7	Neu-Pasua|Ujpazova
+Aleksinac	43.54	21.71	SE/20	Alexinatz|a lai ke xi na ci|alksynak|alksynatsh|alyksynach
+Kovin	44.75	20.98	VO/4	Cubin|Cuvin|Kevevara|Kubin|Temes-Kubin|Temeschkubin|ke wen|kwwyn
+Sremska Kamenica	45.22	19.84	VO/6	Kamanc|Kamancz|Kamenica|Kamenicz|Kamenitz|Kamonc|Srems'ka Kamenicja|Sremska-Kamenica|Srijemska Kamenica|si lei mu si ka ka mei ni cha|srmska kamnytsa|srymska kamynyka
+Petrovaradin	45.25	19.88	VO/6	Petervarad|Petervaradin|Peterwardein|bi de luo wa la ding|peteulobaladin|petorovuaradin
+Surčin	44.79	20.28	SE/0	Gradska opshtina Surchin|Opstina Surcin|Surchin|Surcsin|Szurcsin|Szurcsin varosi koezseg|Szurcsin városi község|su er qin|suruchin
+Ugrinovci	44.88	20.19	SE/0	awgrynwchy
+Kać	45.30	19.94	VO/6	Katj|Katy|Schanzdorf
+Ripanj	44.64	20.52	SE/0	Ripan'|rypang
+Bela Crkva	44.90	21.42	VO/4	Bela curkva|Bela-Crkva|Biserica Alba|Feheregyhaz|Fehertemplom|Fejeregyhaz|Ungarisch Weisskirchen|Weisskirchen|Weißkirchen|bei la ci er ke wa|blh zrqwwh|byla chrkwa
+Veternik	45.25	19.76	VO/6	Ofutak
+Vrnjačka Banja	43.63	20.90	SE/18	Vrnachka Bana|Vrniacka Bania|Vrnjachka-Banja|Vurnjachka banja|frnyatshka banya|fu er ni ya qi ka kuang quan zhen|wrnyachka banya
+Kanjiža	46.07	20.05	VO/3	Alt-Kanischa|Kanizha|Kanizsa|Kanjija|Magyarkanizsa|Pavlovgrad|Stara Kanjiza|Ungarisch-Kanischa|Ungarische Kanischa|ka ni zha|kanyyzha
+Majdanpek	44.43	21.95	SE/14	Maidan|ma yi dan pei ke|mayydanpyk
+Čurug	45.47	20.07	VO/6	Churug|Csurog|chwrwg|z'wrwg
+Vrčin	44.67	20.59	SE/0	Vrchin|frtshyn|wrchyn
+Bačko Petrovo Selo	45.71	20.08	VO/6	Bachko Petrovo Selo|Bachko-Petrovo-Selo|Peterreve|Petrovosello|Petrovoszello|bachkw ptrwww slw|batshkw bytrwfw sylw
+Sremski Karlovci	45.20	19.93	VO/6	Carlovit|Carolovicia|Karloca|Karlocza|Karlofca|Karlovci|Karlovicz|Karloviczi|Karlowice|Karlowitz|Karom|Opstina Sremski Karlovci
+Bajina Bašta	43.97	19.57	SE/16	Baina Bashha|Baina-Bashta|Bajina Bashta|ba yi na ba shen ta|bayyna bashta
+Crvenka	45.66	19.45	VO/5	Crevenka|Cservenka|Rotweil|Tscherwenka
+Padinska Skela	44.94	20.43	SE/0
+Žabalj	45.37	20.06	VO/6	Jabalj|Josefsdorf|Josephsdorf|Josipovac|Zhabal|Zsablya|Zseblye|jabaly|zha ba li|zhabaly
+Novi Kneževac	46.05	20.10	VO/3	Josephova|Josephsdorf|Kanisa|Kanizsa|Kis-Kanizsa|Neukanischa|Nova Kanjiza|Novi Knejevac|Novi Knezhevac|Novi-Knezhevac|Rev-Kanizsa|Toeroekkanizsa
+Mol	45.76	20.13	VO/3	Mohol|Mohorreve
+Novo Miloševo	45.72	20.30	VO/2	Beodra|Beodra-Dragutinovo|Dragutinovo|Karlova|Karlovo|Milosevo
+Melenci	45.52	20.32	VO/2	Meleanz|Melencze|Melentz|Melenze
+Dobanovci	44.83	20.22	SE/0	Dobanovce|Dobanovcze|dwbanwchh
+Lapovo	44.18	21.10	SE/12
+Kovačica	45.11	20.62	VO/4	Antalfalva|Covacita|Kovachica|Kovacsica|Kovacsicza|Kowatschitza|ke wa qi cha|kwwachycha
+Bački Petrovac	45.36	19.59	VO/6	Bachki Petrovac|Bachki-Petrovac|Petroc|Petrocz|Petrovac|Petrovacz|Petrovec|Petrowatz|ba qi ji bi de luo wa ci|bachky pytrwwach|batshky bytrwfats
+Bogatić	44.84	19.48	SE/8	Bocatic|Bogatich|bwgats|bwghatytsh
+Sivac	45.70	19.38	VO/5	Alt-Sivac|Alt-Siwatz|Eimannsruh|Oszivac|Oszivacz|Racz-Szivac|Siwatz|Szivac|Szivacz|Ujszivac|Ujszivacz
+Arilje	43.75	20.10	SE/16	Arile|a li lie|arylyyh
+Starčevo	44.81	20.71	VO/4	Starchevo|Stratschowa|Sztarcsova|Tarcso
+Vinča	44.76	20.62	SE/0	Donja Vinca|Gornja Vinca|Vincha|fyntsha
+Mokrin	45.93	20.41	VO/3	Homokrev
+Debeljača	45.07	20.60	VO/4	Torontalvasarhely
+Beška	45.13	20.07	VO/7	Beschka|Beshka|Besska
+Padina	45.12	20.73	VO/4	Lajosfalva|Ludwigsdorf|Naglajosfalva|Nagylajosfalva
+Banatski Karlovac	45.05	21.02	VO/4	Banat Karlovac|Banatsko Rankovicevo|Dragutinovo|Karlovo Selo|Karlsdorf|Karoljfalva|Karolyfalva|Nagykarolyfalva|Novo Milosevo|Rankovicevo
+Titel	45.21	20.29	VO/6	Tetol|Theisshugel|Titol|Tittel|Titul|Titulium|di tai er|tytal
+Filmski Grad	44.76	20.44	SE/0
+Paraćin	43.86	21.41	SE/13	Parachin|Paracinas|Parakin|pa la qin|palachin|parachyn|parasn
+Sonta	45.59	19.10	VO/5	Szond|Szonta|Waldau an der Donau
+Badovinci	44.79	19.37	SE/8
+Bačko Gradište	45.53	20.03	VO/6	Bacsfoeldvar|Bacsfoldvar|Foeldvar|Foldvar|Tisza-Foeldvar|Tisza-Foldvar
+Umka	44.68	20.30	SE/0	wu mu ka
+Palić	46.11	19.76	VO/1	Palich|Palics|Palicsfurdo|pa li qi|palych|parichi
+Stanišić	45.94	19.17	VO/5	Deutschwachenheim|Orszallas|Stanischitz|Steinsitz|Sztanisics|Tannenschutz|Wachenheim
+Srpska Crnja	45.73	20.69	VO/2	Crnja|Csernye|Czernya|Deutsch -Tschernja|Nemacka-Crnja|Nemacske-Csernye|Nemetcsernye|Racz-Czernya|Serbish Zerne|Szerb-Csernya|Szerbcsernye
+Čoka	45.94	20.14	VO/3	Choka|Csoka|Tschoka|chwka|cuo ka
+Crepaja	45.01	20.64	VO/4	Cserepalja|Czrepaj|Czrepaja
+Zvečka	44.64	20.16	SE/0	Zvechka|Zvetska|zfytshka|zwchka
+Ečka	45.32	20.44	VO/2	Deutsch Etschka|Ecska|Nemet-Ecska|Pavlovo|Pavlovo Ecka
+Kovilj	45.23	20.02	VO/6	Alsokabol|Alsokovil|Dolnji Kovilj|Donji Kovilj|Felso-Kovil|Felsokabol|Gornji-Kovil|Gornji-Kovilj|Kabol|Kovil|Kovil'|Kovili
+Vladimirovac	45.03	20.87	VO/4	Petersdorf|Petre|Petrovosello|Roman-Petre
+Bavanište	44.82	20.88	VO/4	Balvanjestie|Balvanyesti|Bavanishte|Bawanischte|Homokbalvanyos
+Barič	44.65	20.26	SE/0	Barich|Barits|barych|baryk|baryk  bywghrad
+Prigrevica	45.68	19.09	VO/5	Bacsszentivan|Batsch-Sentiwan|Priglevicza-Szent-Ivan|Priglewitz|Prigrevica Sveti Ivan|Prigrevica Sveti Ivon|Prigrevicja|Sonnhofen|Szent-Ivany|prygrwytsa
+Čelarevo	45.27	19.52	VO/6	Bac-Ceb|Bacs-Cseb|Bleyersdorf|Celarevas|Chelarevo|Cib|Cseb|Dunacseb|Tscheb|cherarevuo|chlarww
+Majur	44.77	19.66	SE/8
+Elemir	45.44	20.30	VO/2
+Prnjavor	44.70	19.39	SE/8
+Irig	45.05	19.84	VO/7
+Opovo	45.05	20.43	VO/4
+Rušanj	44.68	20.45	SE/0
+Lešnica	44.65	19.31	SE/8
+Ðurđevo	45.33	20.07	VO/6	Durdevo
+Jakovo	44.75	20.26	SE/0
+Ruski Krstur	45.56	19.42	VO/5
+Zmajevo	45.45	19.69	VO/6
+Golubinci	44.99	20.06	VO/7
+Rumenka	45.29	19.74	VO/6
+Vojka	44.94	20.15	VO/7
+Kumane	45.54	20.23	VO/2
+Torak	45.51	20.61	VO/2
+Perlez	45.21	20.38	VO/2
+Plandište	45.23	21.12	VO/4
+Uljma	45.04	21.15	VO/4
+Ostružnica	44.73	20.32	SE/0
+Pocerski Pričinović	44.72	19.71	SE/8
+Novi Banovci	44.96	20.28	VO/7
+Boljevci	44.72	20.22	SE/0
+Feketić	45.66	19.70	VO/1
+Uzdin	45.21	20.62	VO/4
+Bašaid	45.64	20.41	VO/3
+Aradac	45.38	20.30	VO/2
+Alibunar	45.08	20.97	VO/4
+Krupanj	44.37	19.36	SE/8
+Vrdnik	45.12	19.79	VO/7
+Mačvanska Mitrovica	44.97	19.59	VO/7
+Rusko Selo	45.76	20.57	VO/3
+Klenje	44.81	19.44	SE/8
+Jaša Tomić	45.45	20.86	VO/2
+Ravno Selo	45.45	19.62	VO/6
+Dublje	44.80	19.51	SE/8
+Šajkaš	45.27	20.09	VO/6
+Lokve	45.15	21.03	VO/4
+Lazarevo	45.39	20.54	VO/2
+Padej	45.83	20.16	VO/3
+Osečina	44.37	19.60	SE/9
+Ratkovo	45.46	19.34	VO/5
+Ostojićevo	45.89	20.17	VO/3
+Stari Banovci	44.98	20.28	VO/7
+Klenak	44.79	19.71	VO/7
+Banatsko Veliko Selo	45.82	20.61	VO/3
+Lugavčina	44.52	21.07	SE/10
+Srpski Itebej	45.57	20.71	VO/2
+Lipolist	44.70	19.50	SE/8
+Novi Slankamen	45.13	20.24	VO/7
+Kulpin	45.40	19.59	VO/6
+Čenta	45.11	20.39	VO/2
+Riđica	45.99	19.11	VO/5	Rigica
+Obrovac	45.32	19.35	VO/6
+Čajetina	43.75	19.71	SE/16
+Lovćenac	45.68	19.69	VO/1
+Putinci	44.99	19.97	VO/7
+Grabovac	44.60	20.09	SE/0
+Aleksandrovo	45.64	20.59	VO/2
+Žitište	45.48	20.55	VO/2
+Novi Karlovci	45.08	20.18	VO/7
+Vranić	44.60	20.33	SE/0
+Ljig	44.23	20.24	SE/9
+Ralja	44.57	20.56	SE/0
+Stubline	44.57	20.13	SE/0
+Krčedin	45.14	20.13	VO/7
+Miratovac	42.26	21.66	SE/24
+Banatsko Karađorđevo	45.59	20.56	VO/2	Banatsko Karagorgevo
+Hrtkovci	44.88	19.76	VO/7
+Samoljica	42.38	21.74	SE/24
+Sefkerin	45.01	20.48	VO/4
+Platičevo	44.82	19.79	VO/7
+Stepojevac	44.51	20.30	SE/0
+Velika Moštanica	44.66	20.35	SE/0
+Nova Crnja	45.67	20.61	VO/2
+Erdevik	45.12	19.41	VO/7
+Maglić	45.36	19.53	VO/6
+Sečanj	45.37	20.77	VO/2
+Ljubovija	44.19	19.38	SE/8
+Torda	45.58	20.46	VO/2
+Kupusina	45.74	19.01	VO/5
+Novi Kozarci	45.78	20.62	VO/3
+Drenovac	44.87	19.71	SE/8
+Ritopek	44.74	20.65	SE/0
+Crna Bara	44.87	19.39	SE/8
+Nakovo	45.88	20.57	VO/3
+Botoš	45.31	20.64	VO/2
+Ovča	44.88	20.53	SE/0
+Gornji Breg	45.92	20.02	VO/3
+Glušci	44.89	19.55	SE/8
+Krajišnik	45.45	20.73	VO/2
+Bečmen	44.78	20.21	SE/0
+Gložan	45.28	19.57	VO/6
+Mošorin	45.30	20.17	VO/6
+Belegiš	45.02	20.33	VO/7
+Ilandža	45.17	20.92	VO/4
+Nikinci	44.85	19.82	VO/7
+Donji Milanovac	44.47	22.15	SE/14
+Novi Žednik	45.94	19.67	VO/1
+Šimanovci	44.87	20.09	VO/7
+Jadranska Lešnica	44.59	19.35	SE/8
+Sumulicë	42.39	21.73	SE/24
+Biljača	42.35	21.74	SE/24
+Klek	45.42	20.48	VO/2
+Zlatibor	43.73	19.70	SE/16
+Iđoš	45.83	20.32	VO/3	Idos
+Bogojevo	45.53	19.13	VO/5
+Jarkovac	45.27	20.76	VO/2
+Sakule	45.15	20.49	VO/4
+Boka	45.36	20.83	VO/2
+Lipnički Šor	44.58	19.27	SE/8
+Pećinci	44.91	19.97	VO/7
+Knićanin	45.19	20.32	VO/2
+Ribari	44.71	19.42	SE/8
+Lukićevo	45.34	20.50	VO/2
+Štitar	44.79	19.60	SE/8
+Orlovat	45.24	20.58	VO/2
+Tomaševac	45.27	20.62	VO/2
+Sutjeska	45.38	20.70	VO/2
+Pavliš	45.11	21.24	VO/4
+Doroslovo	45.61	19.19	VO/5
+Čenej	45.37	19.80	VO/6
+Gakovo	45.90	19.06	VO/5
+Bočar	45.77	20.28	VO/2
+Izbište	45.02	21.18	VO/4
+Jarak	44.92	19.75	VO/7
+Despotovo	45.46	19.53	VO/6
+Vojvoda Stepa	45.69	20.66	VO/2
+Višnjićevo	44.97	19.29	VO/7
+Rajince	42.38	21.70	SE/24
+Dobrica	45.21	20.85	VO/4
+Kupinovo	44.71	20.05	VO/7
+Zuce	44.70	20.56	SE/0
+Buđanovci	44.89	19.86	VO/7	Buganovci
+Stepanovićevo	45.41	19.70	VO/6
+Banatski Despotovac	45.37	20.66	VO/2
+Stajićevo	45.29	20.46	VO/2
+Šašinci	44.97	19.74	VO/7
+Jelenča	44.73	19.73	SE/8
+Stari Žednik	45.95	19.63	VO/1
+Jevremovac	44.72	19.66	SE/8
+Ledinci	45.19	19.81	VO/6
+Nikolinci	45.05	21.07	VO/4
+Draginje	44.53	19.76	SE/8
+Kolut	45.89	18.93	VO/5
+Salaš Noćajski	44.95	19.59	VO/7
+Radojevo	45.75	20.79	VO/2
+Vladimirci	44.61	19.79	SE/8
+Čortanovci	45.15	20.02	VO/7
+Preljina	43.91	20.41	SE/17
+Duboka	44.52	21.76	SE/11
+Belotić	44.82	19.55	SE/8
+Bački Breg	45.92	18.93	VO/5
+Seleuš	45.13	20.91	VO/4
+Belo Blato	45.27	20.38	VO/2
+Prislonica	43.95	20.44	SE/17
+Banovo Polje	44.91	19.45	SE/8
+Veliko Središte	45.18	21.40	VO/4
+Donji Dobrić	44.61	19.33	SE/8
+Ravnje	44.94	19.42	VO/7
+Brdarica	44.55	19.77	SE/8
+Farkaždin	45.19	20.47	VO/2
+Samoš	45.20	20.77	VO/4
+Neuzina	45.34	20.71	VO/2
+Baranda	45.08	20.44	VO/4
+Ravni Topolovac	45.46	20.57	VO/2
+Golubac	44.65	21.63	SE/11
+Sajan	45.84	20.28	VO/3
+Međa	45.54	20.81	VO/2	Mega
+Velika Greda	45.24	21.03	VO/4
+Velika Ivanča	44.43	20.58	SE/0
+Sanad	45.98	20.11	VO/3
+Čestereg	45.56	20.53	VO/2
+Novi Itebej	45.56	20.70	VO/2
+Margita	45.22	21.18	VO/4
+Jarebice	44.54	19.42	SE/8
+Varna	44.68	19.65	SE/8
+Kisač	45.35	19.73	VO/6
+Gornja Bukovica	44.34	19.79	SE/9
+Radenka	44.58	21.76	SE/11
+Salaš Crnobarski	44.83	19.39	SE/8
+Zminjak	44.76	19.47	SE/8
+Hajdučica	45.25	20.96	VO/4
+Gardinovci	45.20	20.14	VO/6
+Lok	45.22	20.21	VO/6
+Grabovci	44.76	19.84	VO/7
+Brasina	44.47	19.16	SE/8
+Banatska Topola	45.67	20.47	VO/3
+Ševarice	44.87	19.66	SE/8
+Jermenovci	45.19	21.05	VO/4
+Novo Selo	44.67	19.34	SE/8
+Gudurica	45.17	21.44	VO/4
+Idvor	45.19	20.51	VO/4
+Osječenik	43.15	19.86	SE/16
+Progar	44.72	20.16	SE/0
+Metković	44.86	19.55	SE/8
+Mali Požarevac	44.56	20.65	SE/0
+Dobrić	44.70	19.58	SE/8
+Banatski Dvor	45.52	20.51	VO/2
+Janošik	45.17	21.01	VO/4
+Kamenica	44.34	19.72	SE/9
+Vlajkovac	45.07	21.20	VO/4
+Stari Lec	45.28	20.96	VO/4
+Surduk	45.07	20.33	VO/7
+Taraš	45.47	20.20	VO/2
+Mihajlovo	45.47	20.42	VO/2
+Bosut	44.93	19.36	VO/7
+Krivaja	44.55	19.59	SE/8
+Tabanović	44.82	19.64	SE/8
+Žujince	42.32	21.70	SE/24
+Uzveće	44.88	19.60	SE/8
+Čokešina	44.65	19.39	SE/8
+Jazovo	45.90	20.22	VO/3
+Sokolovo Brdo	43.14	19.81	SE/16
+Ševica	44.51	21.72	SE/11
+Borča	44.87	20.45	SE/0
+Sinošević	44.62	19.64	SE/8
+Joševa	44.59	19.41	SE/8
+Petkovica	44.67	19.44	SE/8
+Mala Ivanča	44.59	20.62	SE/0
+Tršić	44.50	19.26	SE/8
+Konak	45.32	20.91	VO/2
+Rumska	44.57	19.59	SE/8
+Adorjan	46.00	20.04	VO/3
+Kozjak	44.59	19.28	SE/8
+Rudnik	44.14	20.49	SE/17
+Lagja e Poshtme	42.39	21.73	SE/24
+Bogosavac	44.72	19.60	SE/8
+Ljukovo	45.03	20.03	VO/7
+Kuštilj	45.03	21.38	VO/4
+Laznica	44.24	21.81	SE/11
+Kozjak	45.18	20.86	VO/4
+Bukor	44.50	19.57	SE/8
+Hetin	45.66	20.79	VO/2
+Mala Moštanica	44.64	20.31	SE/0
+Jajinci	44.74	20.49	SE/0
+Toba	45.69	20.56	VO/2
+Vilovo	45.25	20.16	VO/6
+Ðurići	43.85	19.41	SE/16	Durici
+Radovnica	42.43	22.23	SE/24
+Barice	45.18	21.08	VO/4
+Radenković	44.92	19.50	VO/7
+Turija	44.52	21.64	SE/11
+Veliki Gaj	45.29	21.17	VO/4
+Sokolovica	43.22	20.32	SE/18
+Brezovica	42.95	22.18	SE/23
+Brezovica	43.75	20.41	SE/17
+Glogovac	44.04	21.31	SE/8
+Glogovac	44.86	19.42	SE/8
+Buštranje	42.33	21.75	SE/24
+Donja Dubona	44.52	20.73	SE/0
+Donja Gorevnica	43.88	20.50	SE/17
+Ritiševo	45.06	21.23	VO/4
+Sremska Rača	44.92	19.29	VO/7
+Zasavica Prva	44.95	19.49	VO/7
+Gornji Dobrić	44.58	19.31	SE/8
+Dolac naselje	43.30	22.21	SE/22
+Bešenovo	45.08	19.70	VO/7
+Jankov Most	45.47	20.44	VO/2
+Culjković	44.67	19.55	SE/8
+Gornje Nedeljice	44.52	19.34	SE/8
+Miletićevo	45.31	21.06	VO/4
+Žitni Potok	43.09	21.57	SE/21
+Kovilovo	44.91	20.42	SE/0
+Prahovo	44.29	22.58	SE/14
+Belotić	44.58	19.72	SE/8
+Beloljin	43.24	21.40	SE/21
+Donja Badanja	44.51	19.48	SE/8
+Nakučani	44.60	19.67	SE/8
+Kremna	43.84	19.57	SE/16
+Vojvodinci	45.02	21.35	VO/4
+Lagja e Shimshirve	42.38	21.74	SE/24
+Markovac	45.15	21.47	VO/4
+Mrovska	44.54	19.68	SE/8
+Lukino Selo	45.30	20.43	VO/2
+Kriva Feja	42.56	22.17	SE/24
+Lagja e Korbajve	42.39	21.74	SE/24
+Sot	45.16	19.32	VO/7
+Crna Bara	45.97	20.28	VO/3
+Vrbica	46.01	20.31	VO/3
+Braničevo	44.70	21.54	SE/11
+Sirogojno	43.69	19.89	SE/16
+Stari Slankamen	45.14	20.26	VO/7
+Tekeriš	44.56	19.53	SE/8
+Grnčara	44.54	19.30	SE/8
+Mokra Gora	43.79	19.50	SE/16
+Suvi Do	43.26	21.33	SE/21
+Spančevac	42.36	21.86	SE/24
+Banatska Dubica	45.27	20.83	VO/2
+Mali Žam	45.21	21.34	VO/4
+Kupinik	45.29	21.14	VO/4
+Ravanica	43.75	20.88	SE/18
+Ugao	43.05	20.06	SE/16
+Gamzigrad	43.91	22.18	SE/15
+Jablanka	45.08	21.39	VO/4
+Tulare	43.23	21.38	SE/21
+Lagja e Ternovcalive	42.39	21.74	SE/24
+Bace	43.22	21.34	SE/21
+Donja Konjuša	43.22	21.41	SE/21
+Zapadni Mojstir	42.91	20.41	SE/18
+Mali Zvornik	44.37	19.11	SE/8
+Raška	43.29	20.62	SE/18
+Tutin	42.99	20.33	SE/18
+Ćićevac	43.72	21.44	SE/19
+Priboj	43.58	19.53	SE/16
+Prijepolje	43.39	19.65	SE/16
+Ada	45.80	20.13	VO/3
+Aleksandrovac	43.46	21.05	SE/19
+Barajevo	44.58	20.42	SE/0
+Batočina	44.15	21.08	SE/12
+Bač	45.39	19.24	VO/6
+Bela Palanka	43.22	22.31	SE/22
+Beočin	45.21	19.72	VO/6
+Blace	43.30	21.29	SE/21
+Bojnik	43.01	21.72	SE/23
+Boljevac	43.83	21.95	SE/15
+Bosilegrad	42.50	22.47	SE/24
+Bujanovac	42.46	21.77	SE/24
+Crna Trava	42.81	22.30	SE/23
+Despotovac	44.09	21.45	SE/13
+Dimitrovgrad	43.01	22.78	SE/22
+Doljevac	43.20	21.83	SE/20
+Gadžin Han	43.22	22.03	SE/20
+Grocka	44.67	20.72	SE/0
+Irig	45.10	19.86	VO/7
+Ivanjica	43.58	20.23	SE/17
+Kladovo	44.61	22.61	SE/14
+Knić	43.93	20.72	SE/12
+Koceljeva	44.47	19.81	SE/8
+Kosjerić	44.00	19.91	SE/16
+Kula	45.61	19.53	VO/5
+Kuršumlija	43.14	21.27	SE/21
+Kučevo	44.48	21.67	SE/11
+Lajkovac	44.37	20.17	SE/9
+Lebane	42.92	21.74	SE/23
+Lučani	43.86	20.14	SE/17
+Mali Iđoš	45.71	19.67	VO/1	Mali Igos
+Malo Crniće	44.56	21.29	SE/11
+Medveđa	42.84	21.58	SE/23	Medvega
+Merošina	43.28	21.72	SE/20
+Mionica	44.25	20.08	SE/9
+Mladenovac	44.44	20.70	SE/0
+Niška Banja	43.30	22.01	SE/20
+Nova Varoš	43.46	19.81	SE/16
+Novi Bečej	45.60	20.14	VO/2
+Odžaci	45.51	19.26	VO/5
+Palilula	44.81	20.52	SE/0
+Petrovac	44.38	21.42	SE/11
+Pirot Centralni Trg	43.16	22.59	SE/22
+Požega	43.85	20.04	SE/16
+Preševo	42.31	21.65	SE/24
+Rakovica	44.74	20.44	SE/0
+Rača	44.23	20.98	SE/12
+Ražanj	43.67	21.55	SE/20
+Rekovac	43.86	21.09	SE/13
+Savski Venac	44.78	20.45	SE/0
+Sjenica	43.27	20.00	SE/16
+Soko Banja	43.64	21.87	SE/15
+Sopot	44.52	20.57	SE/0
+Srbobran	45.55	19.80	VO/6
+Stari Grad	44.82	20.46	SE/0
+Surdulica	42.69	22.17	SE/24
+Svilajnac	44.23	21.20	SE/13
+Svrljig	43.41	22.12	SE/20
+Temerin	45.41	19.89	VO/6
+Topola	44.25	20.68	SE/12
+Trgovište	42.36	22.08	SE/24
+Ub	44.46	20.07	SE/9
+Varvarin	43.72	21.36	SE/19
+Velika Plana	44.33	21.08	SE/10
+Veliko Gradište	44.76	21.52	SE/11
+Vladičin Han	42.71	22.06	SE/24
+Vlasotince	42.97	22.13	SE/23
+Voždovac	44.78	20.48	SE/0
+Vranjska Banja	42.55	21.99	SE/24
+Vračar	44.79	20.47	SE/0
+Zvezdara	44.77	20.53	SE/0
+Čukarica	44.78	20.42	SE/0
+Šid	45.13	19.23	VO/7
+Žabari	44.36	21.21	SE/11
+Žagubica	44.20	21.79	SE/11
+Žitorađa	43.19	21.71	SE/21	Zitoraga

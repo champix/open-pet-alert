@@ -1,0 +1,507 @@
+=001	Adjuntas
+=001/7268167	Adjuntas Pueblo Barrio
+=003	Aguada
+=003/7268170	Aguada Barrio-Pueblo
+=003/7268695	Naranjo Barrio
+=005	Aguadilla
+=005/7268111	Corrales Barrio
+=005/7268171	Aguadilla Barrio-Pueblo
+=005/7268443	Guerrero Barrio
+=005/7268669	Montaña Barrio
+=007	Aguas Buenas
+=007/7268173	Aguas Buenas Barrio-Pueblo
+=007/7269015	Sumidero Barrio
+=009	Aibonito
+=009/7268178	Aibonito Barrio-Pueblo
+=009/7268735	Pasto Barrio
+=011	Añasco
+=011/7268196	Añasco Barrio-Pueblo
+=011/7268378	Espino Barrio
+=011/7268621	Marías Barrio
+=011/7268768	Playa Barrio
+=013	Arecibo
+=013/7268150	Domingo Ruíz Barrio
+=013/7268205	Arecibo Barrio-Pueblo
+=013/7268384	Factor Barrio
+=013/7268942	Sabana Hoyos Barrio
+=015	Arroyo
+=015/7268197	Ancones Barrio
+=015/7268213	Arroyo Barrio-Pueblo
+=015/7268722	Palmas Barrio
+=015/7269088	Yaurel Barrio
+=017	Barceloneta
+=017/7268394	Florida Afuera Barrio
+=017/7268408	Garrochales Barrio
+=019	Barranquitas
+=019/7268235	Barranquitas Barrio-Pueblo
+=021	Bayamón
+=021/7268246	Bayamón Barrio-Pueblo
+=023	Cabo Rojo
+=023/7268260	Boquerón Barrio
+=023/7268279	Cabo Rojo Barrio-Pueblo
+=023/7268568	Llanos Costa Barrio
+=023/7268657	Miradero Barrio
+=023/7268670	Monte Grande Barrio
+=025	Caguas
+=025/7268222	Bairoa Barrio
+=025/7268313	Cañabón Barrio
+=027	Camuy
+=027/7268310	Camuy Arriba Barrio
+=027/7268311	Camuy Barrio-Pueblo
+=027/7268848	Quebrada Barrio
+=029	Canóvanas
+=029/7268326	Canóvanas Barrio
+=029/7268328	Canóvanas Barrio-Pueblo
+=029/7268462	Hato Puerco Barrio
+=029/7268573	Lomas Barrio
+=029/7269046	Torrecilla Alta Barrio
+=031	Carolina
+=031/7268346	Carolina Barrio-Pueblo
+=033	Cataño
+=033/7268356	Cataño Barrio-Pueblo
+=035	Cayey
+=035/7268359	Cayey Barrio-Pueblo
+=035/7269072	Vegas Barrio
+=037	Ceiba
+=037/7268054	Ceiba Barrio-Pueblo
+=037/7268072	Chupacallos Barrio
+=039	Ciales
+=039/7268073	Ciales Barrio-Pueblo
+=041	Cidra
+=041/7268080	Cidra Barrio-Pueblo
+=041/7268245	Bayamón Barrio
+=041/7268873	Rabanal Barrio
+=041/7268880	Rincón Barrio
+=043	Coamo
+=043/7268092	Coamo Barrio-Pueblo
+=043/7268577	Los Llanos Barrio
+=043/7268717	Palmarejo Barrio
+=043/7268971	San Ildefonso Barrio
+=045	Comerío
+=045/7268100	Comerío Barrio-Pueblo
+=045/7268729	Palomas Barrio
+=047	Corozal
+=047/7268110	Corozal Barrio-Pueblo
+=049	Culebra
+=049/7268134	Culebra Barrio-Pueblo
+=051	Dorado
+=051/7268474	Higuillar Barrio
+=051/7268913	Río Lajas Barrio
+=053	Fajardo
+=053/7268385	Fajardo Barrio-Pueblo
+=053/7268863	Quebrada Vueltas Barrio
+=054	Florida
+=054/7268393	Florida Adentro Barrio
+=055	Guánica
+=055/7268084	Ciénaga Barrio
+=055/7268343	Carenero Barrio
+=055/7268422	Guánica Barrio-Pueblo
+=057	Guayama
+=057/7268181	Algarrobo Barrio
+=057/7268291	Caimital Barrio
+=057/7268439	Guayama Barrio-Pueblo
+=057/7268525	Jobos Barrio
+=059	Guayanilla
+=059/7268440	Guayanilla Barrio-Pueblo
+=059/7268493	Indios Barrio
+=059/7268588	Magas Barrio
+=061	Guaynabo
+=061/7268441	Guaynabo Barrio-Pueblo
+=063	Gurabo
+=063/7268058	Celada Barrio
+=063/7268448	Gurabo Barrio-Pueblo
+=065	Hatillo
+=065/7268108	Corcovado Barrio
+=065/7268308	Campo Alegre Barrio
+=065/7268351	Carrizales Barrio
+=065/7268453	Hatillo Barrio-Pueblo
+=067	Hormigueros
+=067/7268482	Hormigueros Barrio-Pueblo
+=069	Humacao
+=069/7268203	Antón Ruíz Barrio
+=069/7268322	Candelero Arriba Barrio
+=069/7268486	Humacao Barrio-Pueblo
+=069/7268837	Punta Santiago Barrio
+=069/7268886	Río Abajo Barrio
+=071	Isabela
+=071/7268444	Guerrero Barrio
+=071/7268496	Isabela Barrio-Pueblo
+=073	Jayuya
+=073/7268523	Jayuya Barrio-Pueblo
+=075	Juana Díaz
+=075/7268339	Capitanejo Barrio
+=075/7268433	Guayabal Barrio
+=075/7268501	Jacaguas Barrio
+=075/7268533	Juana Díaz Barrio-Pueblo
+=075/7268898	Río Cañas Abajo Barrio
+=075/7268943	Sabana Llana Barrio
+=077	Juncos
+=077/7268292	Caimito Barrio
+=077/7268535	Juncos Barrio-Pueblo
+=079	Lajas
+=079/7268544	Lajas Barrio-Pueblo
+=079/7268719	Palmarejo Barrio
+=079/7268731	Parguera Barrio
+=081	Lares
+=081/7268548	Lares Barrio-Pueblo
+=083	Las Marías
+=083/7268615	Maravilla Sur Barrio
+=085	Las Piedras
+=085/7268261	Boquerón Barrio
+=085/7268367	El Río Barrio
+=085/7268555	Las Piedras Barrio-Pueblo
+=087	Loíza
+=087/7268571	Loíza Barrio-Pueblo
+=087/7268647	Medianía Alta Barrio
+=087/7268648	Medianía Baja Barrio
+=089	Luquillo
+=089/7268608	Mameyes I Barrio
+=089/7268637	Mata de Plátano Barrio
+=089/7268763	Pitahaya Barrio
+=091	Manatí
+=091/7268611	Manatí Barrio-Pueblo
+=091/7269036	Tierras Nuevas Poniente Barrio
+=091/7269037	Tierras Nuevas Saliente Barrio
+=093	Maricao
+=093/7268625	Maricao Barrio-Pueblo
+=095	Maunabo
+=095/7268370	Emajagua Barrio
+=095/7268642	Maunabo Barrio-Pueblo
+=095/7268727	Palo Seco Barrio
+=097	Mayagüez
+=097/7268645	Mayagüez Barrio-Pueblo
+=099	Moca
+=099/7268165	Aceitunas Barrio
+=099/7268664	Moca Barrio-Pueblo
+=101	Morovis
+=101/7268231	Barahona Barrio
+=101/7268400	Fránquez Barrio
+=101/7268681	Morovis Barrio-Pueblo
+=103	Naguabo
+=103/7268142	Daguao Barrio
+=103/7268160	Duque Barrio
+=103/7268690	Naguabo Barrio-Pueblo
+=103/7268746	Peña Pobre Barrio
+=103/7268897	Río Blanco Barrio
+=105	Naranjito
+=105/7268694	Naranjito Barrio-Pueblo
+=107	Orocovis
+=107/7268710	Orocovis Barrio-Pueblo
+=109	Patillas
+=109/7268223	Bajo Barrio
+=109/7268740	Patillas Barrio-Pueblo
+=111	Peñuelas
+=111/7268372	Encarnación Barrio
+=111/7268747	Peñuelas Barrio-Pueblo
+=111/7269000	Santo Domingo Barrio
+=111/7269023	Tallaboa Alta Barrio
+=113	Ponce
+=113/7268115	Coto Laurel Barrio
+=113/7268634	Marueño Barrio
+=113/7269005	Segundo Barrio
+=115	Quebradillas
+=115/7268283	Cacao Barrio
+=115/7268868	Quebradillas Barrio-Pueblo
+=115/7268964	San Antonio Barrio
+=117	Rincón
+=117/7268789	Pueblo Barrio
+=117/7268883	Rincón Barrio-Pueblo
+=119	Río Grande
+=119/7268083	Ciénaga Baja Barrio
+=119/7268449	Guzmán Abajo Barrio
+=119/7268609	Mameyes II Barrio
+=119/7268909	Río Grande Barrio-Pueblo
+=119/7269094	Zarzal Barrio
+=121	Sabana Grande
+=121/7268584	Machuchal Barrio
+=121/7268941	Sabana Grande Barrio-Pueblo
+=121/7269020	Susúa Barrio
+=123	Salinas
+=123/7268174	Aguirre Barrio
+=123/7268546	Lapa Barrio
+=123/7268864	Quebrada Yeguas Barrio
+=123/7268912	Río Jueyes Barrio
+=123/7268953	Salinas Barrio-Pueblo
+=125	San Germán
+=125/7268616	Maresúa Barrio
+=125/7268970	San Germán Barrio-Pueblo
+=127	San Juan
+=127/7268464	Hato Rey Norte Barrio
+=127/7268975	San Juan Antiguo Barrio
+=129	San Lorenzo
+=129/7268506	Jagual Barrio
+=129/7268979	San Lorenzo Barrio-Pueblo
+=131	San Sebastián
+=131/7268456	Hato Arriba Barrio
+=131/7268534	Juncal Barrio
+=131/7268984	San Sebastián Barrio-Pueblo
+=133	Santa Isabel
+=133/7268148	Descalabrado Barrio
+=133/7268388	Felicia 2 Barrio
+=133/7268519	Jauca 1 Barrio
+=133/7268520	Jauca 2 Barrio
+=133/7268989	Santa Isabel Barrio-Pueblo
+=135	Toa Alta
+=135/7268405	Galateo Barrio
+=135/7268685	Mucarabones Barrio
+=135/7268844	Quebrada Arenas Barrio
+=135/7269039	Toa Alta Barrio-Pueblo
+=137	Toa Baja
+=137/7268318	Candelaria Barrio
+=137/7268646	Media Luna Barrio
+=137/7268946	Sabana Seca Barrio
+=139	Trujillo Alto
+=139/7269052	Trujillo Alto Barrio-Pueblo
+=141	Utuado
+=141/7268286	Caguana Barrio
+=141/7269060	Utuado Barrio-Pueblo
+=143	Vega Alta
+=143/7268937	Sabana Barrio
+=143/7269067	Vega Alta Barrio-Pueblo
+=145	Vega Baja
+=145/7268053	Ceiba Barrio
+=145/7268078	Cibuco Barrio
+=145/7268182	Algarrobo Barrio
+=145/7268188	Almirante Sur Barrio
+=145/7269068	Vega Baja Barrio-Pueblo
+=147	Vieques
+=147/7268495	Isabel Segunda
+=147/7268829	Puerto Real Barrio
+=149	Villalba
+=149/7269081	Villalba Barrio-Pueblo
+=151	Yabucoa
+=151/7268298	Calabazas Barrio
+=151/7268307	Camino Nuevo Barrio
+=151/7268561	Limones Barrio
+=151/7268772	Playa Barrio
+=151/7269085	Yabucoa Barrio-Pueblo
+=153	Yauco
+=153/7269019	Susúa Baja Barrio
+=153/7269087	Yauco Barrio-Pueblo
+San Juan	18.47	-66.11	127/7268975	Caparra|Ciudad de Puerto Rico|Portorico|Prico|Puerto Rico|Saint Iuan|Saint John de Porto Rico|Sainte Jean de Porto-rico|San Chouan|San Chuanas|San Huan|San Ian de Porto Rico|San Ioanni|San Jean de Portorico|San Juan Batista de Puerto Rico|San Juan Bautistade de Puerto Rico|San Juan de Puerto Rico|San Khuan|San Xoan|San Xuan|San-Juano|San-Khuan|Sanhuana|The City of Saint John|Ville de Porto-Rico|Ville de Sainte Jean de Porto Rico|can van|saenhwan|san hwn|san khwan|san-khuani|sana hu'ana|sana huraana|sanfuan|sanhuan|sheng hu an
+Bayamón	18.40	-66.16	021/7268246	Bajamon|Bajamonas|ba a meng|bayamana|bayamona|bayamoni|bayamwn
+Carolina	18.38	-65.96	031/7268346	Caroline|Karolina|San Fernando de la Carolina|kairolina|karolayina|karorina|karwlyna|kyarolina|kyrwlyna
+Ponce	18.01	-66.62	113/7269005	La Ciudad Senorial|La Ciudad de las Quenepas|La Perla del Sur|Ponce Senorial|Ponse|Porto 4 e Ponce|The Pearl of the 54 uth|bwnthy|pang sai|pansa|ponase|ponsa|pwnsh
+Arecibo	18.47	-66.72	013/7268205	Arecivo|Arezibo|Ariezibo|Arrec2 bo|Arresibo|El Arecibo|La Ribera del A recibo|La Villa del Capitan Correa|areshibo|aresibo|arsybw|arysybw
+Caguas	18.23	-66.05	025/7268313	Kaguas|Kaguasas|Kagvas|ka gua si|kaghwas|kagu'asa|kaguasu|kaguraasa|kaguyasa|kagwas
+Guaynabo	18.36	-66.11	061/7268441	Guajnabo|gu'ayanabo|guainabo|guwayinabo|guya'inabo|gwynabw|jwynabw
+Trujillo Alto	18.35	-66.01	139/7269052	Trukhil'jo-Al'to|Trukhil'o-Al'to|Trukhilo Alto|shang te lu xi e|tarujilo alato|teuluhiyoalto|toruhiyoaruto|trujilo alato|trujilo alto|trwkhylw altw|trwzhylw altw  pwrtwrykw
+Mayagüez	18.20	-67.14	097/7268645	Mayagueez|Magiagoues|Majaguehs|Majagues|Majaguesas|Majagvez|ma ya gui si|ma'i'agayuza|mayagu'eza|mayaguesu|mayaguraeja|mayaguyeja
+Fajardo	18.33	-65.65	053/7268385	Fakhardo|Faxardo|Fayjardo|fa ha duo|faharudo|fakhardw|phajarado|phajardo
+Levittown	18.45	-66.18	137/7268946	Levitaun|lai wei dun
+Vega Baja	18.44	-66.39	145/7269068	Vega Bakha|Vega-Bakha|begabaha|bhega baja|fygha bakha|wga baja  pwrtwrykw|xia wei jia
+Cataño	18.44	-66.12	033/7268356	Katano|katanw|katanyo|kyatano
+Barceloneta	18.45	-66.54	017/7268394	Barrgeloneta|Barseloneta|barasiloneta|bariseloneta|barsiloneta|barslwnta|baruseroneta|brshlwnyta|brslwnyta
+Guayama	17.98	-66.11	057/7268439	City of Witches|Guajama|Gvajama|Quayama|gaweyama|ghwayamt|gu'ayama|gua ya ma|guraayama|guyayama|gwayama
+Humacao	18.15	-65.83	069/7268486	Umakao|fumakao|humaka'o|hwmakaw|wu ma kao
+Yauco	18.03	-66.85	153/7269087	Coayuco|Jauko|Yauko|iya'uko|ya'uko|yao ke|yawkw
+Cayey	18.11	-66.17	035/7268359	Cayey de Muesas|Kaej|Kayey|ka'i|kaiei|kaye|kayeyi|kayi|kayy
+Candelaria	18.40	-66.21	137/7268318
+Manatí	18.43	-66.49	091/7268611	mnaty
+Aguadilla	18.43	-67.15	005/7268171	Aguadil'ja|Agvadila|Guadilla|Guadiya|a gua di ya|aghwadyya|agu'adila|agu'adilla|aguadija|aguraadila|aguyadila|agwadyla  pwyrtw rykw
+Río Grande	18.38	-65.83	119/7268909	Rio-Grande|li ao ge lan de|ri'o grande|riogurande|riyo grande|ryw ghrandy|ryw grandh
+Dorado	18.46	-66.27	051/7268474	duo la duo|dwradw
+Isabela	18.50	-67.02	071/7268496	Izabela|ayzabla|ayzabyla|azabyla|isabera
+San Germán	18.08	-67.04	125/7268970	Ciudad de la s Lomas|La Villa San German|Nueva Villa de Salamanca|San 7 ermani|San Herman|San Jermani|San Kherman|San-Kherman|San-Zhermen|saina jaramana|saina jarmana|san jrman
+Vega Alta	18.41	-66.33	143/7269067	Vega-Al'ta|begaaruta|bhega alata|fygha alta|shang wei jia|vega alata|wga alta  pwrtwrykw
+Coamo	18.08	-66.36	043/7268092	Koamo|San Blas de Cuam o|San Blas de Illescas|ke a mo|ko'amo|koyamo|kwamw
+Hormigueros	18.14	-67.13	067/7268482	Ormigero|Ormigeros|ao er mi ge luo si|haramiguyerosa|horamigu'erosa|horimigerosi|hormigu'erosa|hormiguraerosa|hwrmyghyrws|hwrmygwyrws|orumigerosu
+San Sebastián	18.34	-66.99	131/7268984	San Sebastiao|San-Sebast'jan|saina sebasati'ana|saina sebastiyana|san sbastyan|san sybaschn|san sybastyan|sana sebastiyana|sani sebasitiyani|sansebasuchan
+Corozal	18.34	-66.32	047/7268110	Korosal'|Korozal|korojala|korosaru|korozala|kwrwzal|kwrwzl
+Cabo Rojo	18.09	-67.15	023/7268279	El Pueblo|Kabo Rokho|Kabo-Rokho|ka wo luo huo|kabo roho|kabo rojo|kaboroho|kabw rwjw|kabw rwkhw
+Utuado	18.27	-66.70	141/7269060	awtwadw|utouado|utu'ado|uturaada|utuyado|wu tu a duo
+Pájaros	18.37	-66.22	135/7268685
+Juana Díaz	18.05	-66.51	075/7268533	Khuana Dias|Khuana Dijaz|Khuana-Dias|hu an na di ya si|ju'ana di'aza|juyana diyaja|khwana dyaz
+San Lorenzo	18.19	-65.96	129/7268979	San Miguel de Hato Grande|San-Lorenco|saina lorenjo|saina lorenzo|san lwrnzw|san lwrynzw|sana lorenjo|sani lorenizo|sanrorenso
+Isabel Segunda	18.15	-65.44	147/7268495	El Pueblo|Isabell II|Izabel' Segunda|Vieques|ayzabl sgwnda|ayzabyl syghwnda|azabyl sygnda|isabela saiguda|isabela segunda
+Guánica	17.97	-66.91	055/7268422	Guanika|Gvanika|gawanika|ghwanyka|gu'anika|gua ni ka|guraanika|guyanika|gwanyka
+Gurabo	18.25	-65.97	063/7268448	grabw|gu la wo|jwrabw
+Sabana Grande	18.08	-66.96	121/7268941	Sabana-Grande|da sa wa na|sabana ghrandy|sabana grandh|sabanagurande
+Aibonito	18.14	-66.27	009/7268178	Ajbonito|Jatibonicu|a'ibonito|aybwnytw
+Juncos	18.23	-65.92	077/7268535	Khunkos|funkosu|jnkws|junakosa|junkosa|jwnkws
+Canovanas	18.38	-65.90	029/7268328	Kanovannas|kanobanasu|kanovanasa|kanovanasi|kanwans|kanwfana|kanwfans|kyanobhanasa
+Luquillo	18.37	-65.72	089/7268637	Laquilo|Loquillo|Lukil'o|lukilo|lwkylw|rukijo
+San Isidro	18.39	-65.89	029/7268326
+Campanilla	18.42	-66.24	137/7268646
+Arroyo	17.97	-66.06	015/7268213	Arrojo|araroyo|aroyo|arwy|arwyw|arwyyw
+Santa Isabel	17.97	-66.40	133/7268989	Santa-Isabel'|santa ayzabl|santa ayzabyl|santa azabyl|santa isabela|santa izabela|santaisaberu
+Lares	18.29	-66.88	081/7268548	Santuario de la Patna|la lei si|laresa|laresi|larys|raresu
+Yabucoa	18.05	-65.88	151/7269085	Jabukoa|iyabukoya|yabuko'a|yabukoa|yabukwewa|yabwkwa
+Peñuelas	18.06	-66.72	111/7268747	Pen'uehlas|bynwylas|pen'yu'elasa|penu'elasa|penuyelasa|penyuerasu|pynwylas
+Las Piedras	18.18	-65.87	085/7268555	Las P'edras|Ribera de las Piedras|las bydras|las pydras|lasa pi'edarasa|lasa pi'edrasa|lasa piyedrasa
+Ceiba	18.45	-66.35	143
+San Antonio	18.45	-66.30	051/7268474
+Salinas	17.98	-66.30	123/7268953	Porto de las Salinas|salanas|salinasa|salinasi|salnas|salynas|salyns|sarinasu
+Ceiba	18.26	-65.65	037/7268054	Seiba|Sejba|sai wa|se'iba|seba|seyiba|siba|syba
+Sabana Seca	18.43	-66.18	137/7268946	Sabana Seco
+Puerto Real	18.07	-67.19	023/7268657
+Añasco	18.28	-67.14	011/7268196	An'jasko|Anansko|Anasko|a ni ya si ke|anasako|anaskw|anasuko|annasako
+Estancias de Florida	18.37	-66.57	054/7268393
+Candelaria Arenas	18.42	-66.22	137/7268318
+Coco	18.01	-66.26	123/7268546
+Punta Santiago	18.17	-65.75	069/7268837
+Ingenio	18.44	-66.23	137/7268946
+Florida	18.36	-66.56	054/7268393	Floride|flwryda|furorida|phalorida|phlorida
+Hatillo	18.49	-66.83	065/7268453	Atil'jo|Atillo|Atilo|Hatillo del Corazon|a ti yue|hatijo|hatilo|hatylw
+Quebradillas	18.47	-66.94	115/7268868	Kebradil'jas|Kebradilas|kbradyys|ke bu la di ya si|kebaradilasa|kebiradiyasi|kebradilasa|keburadijasu|kvebradilasa|kwybraadylas
+Lajas	18.05	-67.06	079/7268544	Lakhas|la ha si|lahas|lahasa|lahasi|lajasa|rahasu
+Guayanilla	18.02	-66.79	059/7268440	Guadanilh a|Guadanillo|Guadianella|Guajanil'ja|Guajanillja|gu'ayanila|gu'ayanilla|guayanija|guwayanila|guya'iyanila|gwayanyla|jwayanyla
+Santa Barbara	18.39	-65.92	029/7269046
+Adjuntas	18.16	-66.72	001/7268167	Adjuntas Pueblo|Adkhuntas|adajuntasa|adajutasa|adjwntas|adofuntasu
+Eleanor Roosevelt	18.42	-66.06	127/7268464
+Cidra	18.18	-66.16	041/7268080	Sidra|shidora|sidara|sidira|sydra
+Moca	18.39	-67.11	099/7268664
+Aguilita	18.02	-66.53	075/7268943
+Comerío	18.22	-66.23	045/7268100
+Naguabo	18.21	-65.73	103/7268690
+Aguas Buenas	18.26	-66.10	007/7268173
+Villalba	18.13	-66.49	149/7269081
+Toa Alta	18.39	-66.25	135/7269039
+Celada	18.27	-65.97	063/7268058
+Vieques	18.42	-65.83	087/7268647
+Loíza	18.43	-65.88	087/7268571
+Patillas	18.01	-66.02	109/7268740
+Camuy	18.48	-66.84	027/7268311
+Aguada	18.38	-67.19	003/7268170
+Caban	18.44	-67.14	005/7268111
+Bajadero	18.43	-66.68	013/7268150
+Potala Pastillo	17.99	-66.50	075/7268339
+Santo Domingo	18.06	-66.75	111/7269000
+Coto Laurel	18.05	-66.55	113/7268115
+Coquí	17.97	-66.23	123/7268174
+Jayuya	18.22	-66.59	073/7268523
+Luyando	18.36	-67.16	003/7268695
+La Dolores	18.38	-65.86	119/7268083
+Aguas Claras	18.25	-65.65	037/7268072
+Jobos	17.96	-66.17	057/7268525
+Luis Llorens Torres	18.06	-66.53	075/7268501
+San José	18.40	-66.26	137/7268646
+Ciales	18.34	-66.47	039/7268073
+Campo Rico	18.34	-65.90	029/7268462
+Capitanejo	18.01	-66.53	075/7268339
+La Fermina	18.18	-65.85	085
+Emajagua	18.00	-65.88	095/7268370
+Barranquitas	18.19	-66.31	019/7268235
+Imbery	18.44	-66.55	017/7268394
+Corazón	17.99	-66.08	057/7268181
+La Luisa	18.45	-66.51	091/7269036
+Martorell	18.08	-65.90	151/7268561
+Palmas	17.99	-66.03	015/7268722
+Monserrate	18.44	-66.36	145/7268053
+Galateo	18.36	-66.26	135/7268405
+Luis M. Cintron	18.30	-65.64	053/7268863
+Barahona	18.35	-66.45	101/7268231
+Carrizales	18.48	-66.79	065/7268351
+Olimpo	18.00	-66.11	057/7268291
+Hato Candal	18.37	-65.79	119/7269094
+Morovis	18.33	-66.41	101/7268681
+Mariano Colón	18.02	-66.33	043/7268971
+H. Rivera Colon	18.35	-66.27	135/7268844
+Guayabal	18.08	-66.50	075/7268433
+Tierras Nuevas Poniente	18.46	-66.49	091/7269037
+Bairoa	18.26	-66.04	025/7268222
+Río Lajas	18.39	-66.27	051/7268913
+Rafael Gonzalez	18.43	-66.79	065/7268308
+Palomas	18.01	-66.87	153/7269019
+Los Llanos	18.06	-66.41	043/7268577
+San Antonio	18.49	-67.10	005/7268669
+Vázquez	18.07	-66.24	123/7268546
+Suárez	18.43	-65.85	087/7268648
+Tallaboa Alta	18.05	-66.70	111/7269023
+Playita	18.04	-65.91	151/7268298
+Maunabo	18.01	-65.90	095/7268642
+La Alianza	18.40	-66.60	013/7268942
+La Playa	18.29	-67.19	011/7268768
+Brenas	18.47	-66.34	143/7268937
+Cacao	18.44	-66.94	115/7268964
+Miranda	18.39	-66.38	145/7268188
+Playa Fortuna	18.38	-65.75	089/7268608
+Comunas	18.09	-65.84	151/7268772
+Buena Vista	18.00	-66.05	015/7268197
+Franquez	18.34	-66.43	101/7268400
+Boquerón	18.03	-67.17	023/7268260
+Lluveras	18.04	-66.90	121/7269020
+Naranjito	18.30	-66.24	105/7268694
+Ramos	18.34	-65.71	089/7268763
+El Mangó	18.23	-65.88	077/7268292
+Las Ollas	18.01	-66.42	133/7268148
+Sabana	18.46	-66.36	145/7268078
+Piedra Gorda	18.43	-66.89	027/7268310
+Toa Baja	18.44	-66.26	137
+Rafael Capo	18.41	-66.78	065/7268308
+Mora	18.46	-67.03	071/7268444
+Sabana Eneas	18.09	-67.08	125/7268616
+Jauca	17.97	-66.37	133/7268519
+Pole Ojea	17.97	-67.19	023/7268568
+Las Marias	18.29	-67.15	011/7268621
+Sabana Hoyos	18.43	-66.61	013/7268942
+Monte Grande	18.09	-67.11	023/7268670
+G. L. Garcia	18.13	-66.10	035/7269072
+Antón Ruiz	18.19	-65.81	069/7268203
+Palomas	18.23	-66.26	045/7268729
+Indios	17.99	-66.82	059/7268493
+El Ojo	18.00	-66.39	133/7268388
+Bayamon	18.18	-66.11	041/7268245
+Mucarabones	18.39	-66.22	135/7268685
+Aceitunas	18.44	-67.06	099/7268165
+Playita Cortada	17.98	-66.44	133/7268148
+El Negro	18.04	-65.85	151/7268307
+Parcelas Nuevas	18.14	-66.17	041/7268880
+Central Aguirre	17.95	-66.22	123/7268174
+Duque	18.24	-65.74	103/7268160
+Pastos	18.12	-66.26	009/7268735
+Corcovado	18.46	-66.78	065/7268108
+Rafael Hernandez	18.47	-67.08	005/7268443
+Rincón	18.34	-67.25	117/7268883
+Daguao	18.23	-65.68	103/7268142
+Culebra	18.30	-65.30	049/7268134
+Pueblito del Rio	18.23	-65.86	085/7268367
+Maria Antonia	17.98	-66.89	055/7268343
+Yaurel	18.03	-66.06	015/7269088
+Animas	18.45	-66.63	013/7268384
+Espino	18.28	-67.12	011/7268378
+Bajandas	18.16	-65.78	069/7268886
+Río Blanco	18.22	-65.79	103/7268897
+Jagual	18.16	-66.00	129/7268506
+Coto Norte	18.43	-66.44	145/7268182
+Candelero Arriba	18.10	-65.84	069/7268322
+Parcelas La Milagrosa	18.17	-66.19	041/7268873
+Benitez	18.27	-65.88	029/7268573
+Liborio Negron Torres	18.04	-66.94	121/7268584
+Stella	18.32	-67.25	117/7268789
+Cayuco	18.29	-66.74	141/7268286
+Bartolo	18.36	-65.84	119/7268449
+Rosa Sanchez	18.06	-65.91	151/7268298
+Boqueron	18.21	-65.85	085/7268261
+Garrochales	18.45	-66.57	017/7268408
+Palmer	18.37	-65.77	119/7268609
+Fuig	17.99	-66.92	055/7268084
+San Antonio	18.44	-66.93	115/7268283
+Las Ochenta	17.98	-66.32	123/7268912
+Río Cañas Abajo	18.04	-66.47	075/7268898
+Maricao	18.18	-66.98	093/7268625
+Palmarejo	18.04	-67.08	079/7268719
+Juncal	18.31	-66.92	131/7268534
+Palo Seco	18.01	-65.94	095/7268727
+Tallaboa	17.99	-66.72	111/7268372
+Sumidero	18.22	-66.13	007/7269015
+La Parguera	17.97	-67.05	079/7268731
+Santa Clara	18.21	-66.13	007/7269015
+Parcelas Peñuelas	18.00	-66.34	133/7268520
+Quebrada	18.36	-66.83	027/7268848
+Lamboglia	17.98	-65.99	109/7268223
+Bufalo	18.42	-66.57	017/7268394
+Esperanza	18.10	-65.47	147/7268829
+Palmarejo	18.07	-66.33	043/7268717
+Magas Arriba	18.02	-66.77	059/7268588
+La Plena	18.05	-66.20	123/7268864
+Las Marías	18.25	-66.99	083/7268615
+Peña Pobre	18.22	-65.82	103/7268746
+Lomas	18.27	-65.91	029/7268573
+Orocovis	18.23	-66.39	107/7268710
+Marueño	18.06	-66.66	113/7268634
+Betances	18.03	-67.14	023/7268568
+Pajonal	18.38	-66.56	054/7268393
+Hato Arriba	18.36	-67.03	131/7268456
+Tiburones	18.43	-66.58	017/7268394
+Playita	17.96	-66.29	123/7268174

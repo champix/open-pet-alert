@@ -1,0 +1,1595 @@
+=01	Hanoi
+=01/001	Quận Ba Đình
+=01/002	Quận Hoàn Kiếm
+=01/003	Quận Tây Hồ
+=01/004	Quận Long Biên
+=01/005	Quận Cầu Giấy
+=01/006	Quận Đống Đa
+=01/007	Quận Hai Bà Trưng
+=01/008	Quận Hoàng Mai
+=01/009	Quận Thanh Xuân
+=01/016	Huyện Sóc Sơn
+=01/017	Huyện Đông Anh
+=01/018	Huyện Gia Lâm
+=01/019	Quận Nam Từ Liêm
+=01/020	Huyện Thanh Trì
+=01/021	Quảng trường Ba Đình
+=01/250	Huyện Mê Linh
+=01/268	Quận Hà Đông
+=01/269	Thị Xã Sơn Tây
+=01/271	Huyện Ba Vì
+=01/272	Huyện Phúc Thọ
+=01/273	Huyện Đan Phượng
+=01/274	Huyện Hoài Đức
+=01/275	Huyện Quốc Oai
+=01/276	Huyện Thạch Thất
+=01/277	Huyện Chương Mỹ
+=01/278	Huyện Thanh Oai
+=01/279	Huyện Thường Tín
+=01/280	Huyện Phú Xuyên
+=01/281	Huyện Ứng Hòa
+=01/282	Huyện Mỹ Đức
+=04	Cao Bằng Province
+=04/040	Thành Phố Cao Bằng
+=04/042	Huyện Bảo Lâm
+=04/043	Huyện Bảo Lac
+=04/044	Huyện Thông Nông
+=04/045	Huyện Hà Quảng
+=04/046	Huyện Trà Lĩnh
+=04/047	Huyện Trùng Khánh
+=04/048	Huyện Hạ Lang
+=04/049	Huyện Quảng Uyên
+=04/050	Huyen Phuc Hoa
+=04/051	Huyện Hòa An
+=04/052	Huyện Nguyên Bình
+=04/053	Huyện Thạch An
+=08	Tuyen Quang
+=08/024	Thành Phố Hà Giang
+=08/026	Huyện Đồng Văn
+=08/027	Huyện Mèo Vạc
+=08/028	Huyện Yên Minh
+=08/029	Huyện Quản Bạ
+=08/030	Huyện Vị Xuyên
+=08/031	Huyện Bắc Mê
+=08/032	Huyện Hoàng Su Phì
+=08/034	Huyện Bắc Quang
+=08/035	Huyện Quang Bình
+=08/070	Thành Phố Tuyên Quang
+=08/072	Huyện Na Hang
+=08/073	Huyện Chiêm Hóa
+=08/074	Huyện Hàm Yên
+=08/076	Huyện Sơn Dương
+=11	Điện Biên Province
+=11/094	Thành Phố Điện Biên Phủ
+=11/095	Thị Xã Mưòng Lay
+=11/096	Huyện Mường Nhé
+=11/097	Huyện Mường Chà
+=11/098	Huyện Tủa Chùa
+=11/099	Huyện Tuần Giáo
+=11/100	Huyện Điện Biên
+=11/101	Huyện Điện Biên Đông
+=11/102	Huyện Mường Ảng
+=11/103	Huyện Nậm Pồ
+=12	Lai Châu Province
+=12/105	Thành phố Lai Châu
+=12/106	Huyện Tam Đường
+=12/107	Huyện Mưòng Tè
+=12/108	Huyện Sìn Hồ
+=12/109	Huyện Phong Thổ
+=12/110	Huyện Than Uyên
+=14	Sơn La Province
+=14/116	Thành Phố Sơn La
+=14/118	Huyện Quỳnh Nhai
+=14/119	Huyện Thuận Châu
+=14/120	Huyện Mường La
+=14/121	Huyện Bắc Yên
+=14/122	Huyện Phù Yên
+=14/123	Huyện Mộc Châu
+=14/124	Huyện Yên Châu
+=14/125	Huyện Mai Sơn
+=14/126	Huyện Sông Mã
+=15	Lao Cai
+=15/080	Thành Phố Lào Cai
+=15/082	Huyện Bát Xát
+=15/083	Huyện Mường Khương
+=15/084	Huyện Si Ma Cai
+=15/085	Huyện Bắc Hà
+=15/086	Huyện Bảo Thắng
+=15/087	Huyện Bảo Yên
+=15/088	Huyện Sa Pa
+=15/089	Huyện Văn Bàn
+=15/132	Thành Phố Yên Bái
+=15/133	Nghĩa Lộ
+=15/135	Huyện Lục Yên
+=15/137	Huyện Mù Cang Chải
+=15/138	Huyện Trấn Yên
+=15/139	Huyện Trạm Tấu
+=15/140	Huyện Văn Chấn
+=15/141	Huyện Yên Bình
+=19	Thai Nguyen
+=19/058	Thành Phố Bắc Kạn
+=19/060	Huyện Pác Nặm
+=19/061	Huyện Ba Bể
+=19/062	Huyện Ngân Sơn
+=19/063	Huyện Bạch Thông
+=19/064	Huyện Chợ Đồn
+=19/065	Huyện Chợ Mới
+=19/066	Huyện Na Rì
+=19/164	Thành Phố Thái Nguyên
+=19/165	Thị Xã Sông Công
+=19/167	Huyện Định Hóa
+=19/168	Huyện Phú Lương
+=19/169	Huyện Đồng Hỷ
+=19/170	Huyện Võ Nhai
+=19/171	Huyện Đại Từ
+=19/172	Huyện Phổ Yên
+=19/173	Huyện Phú Bình
+=20	Lạng Sơn Province
+=20/178	Thành Phố Lạng Sơn
+=20/180	Huyện Tràng Định
+=20/181	Huyện Bình Gia
+=20/182	Huyện Văn Lãng
+=20/183	Huyện Cao Lộc
+=20/184	Huyện Vặn Quan
+=20/185	Huyện Bắc Sơn
+=20/186	Huyện Hũu Lũng
+=20/187	Huyện Chi Lăng
+=20/188	Huyện Lộc Bình
+=20/189	Huyện Đình Lập
+=22	Quảng Ninh
+=22/193	Hạ Long District
+=22/194	Thành Phố Móng Cái
+=22/195	Cẩm Phả District
+=22/196	Thành Phố Uông Bí
+=22/198	Huyện Bình Liêu
+=22/199	Huyện Tiên Yên
+=22/200	Huyện Đầm Hà
+=22/201	Huyện Hải Hà
+=22/202	Huyện Ba Chẽ
+=22/203	Huyện Vân Đồn
+=22/204	Huyện Hoành Bồ
+=22/205	Huyện Đông Triều
+=22/206	Thị Xã Quảng Yên
+=22/207	Huyện Cô Tô
+=24	Bac Ninh
+=24/213	Thành phố Bắc Giang
+=24/215	Huyện Yên Thế
+=24/216	Huyện Tân Yên
+=24/217	Huyện Lạng Giang
+=24/218	Huyện Lục Nam
+=24/219	Huyện Lục Ngạn
+=24/220	Huyện Sơn Động
+=24/221	Huyện Yên Dũng
+=24/222	Huyện Việt Yên
+=24/223	Huyện Hiệp Hòa
+=24/256	Thành Phố Bắc Ninh
+=24/258	Huyện Yên Phong
+=24/259	Huyện Quế Võ
+=24/260	Huyện Tiên Du
+=24/261	Thị Xã Từ Sơn
+=24/262	Huyện Thuận Thành
+=24/263	Huyện Gia Bình
+=24/264	Huyện Lương Tài
+=25	Phu Tho
+=25/148	Thành Phố Hòa Bình
+=25/150	Huyện Đà Bắc
+=25/151	Huyện Kỳ Sơn
+=25/152	Huyện Lương Sơn
+=25/153	Huyện Kim Bôi
+=25/154	Huyện Cao Phong
+=25/155	Huyện Tân Lạc
+=25/157	Huyện Lạc Sơn
+=25/158	Huyện Yên Thủy
+=25/159	Huyện Lạc Thủy
+=25/227	Thành Phố Việt Trì
+=25/228	Thị xã Phú Thọ
+=25/230	Huyện Đoan Hùng
+=25/231	Huyện Hạ Hòa
+=25/232	Huyện Thanh Ba
+=25/233	Huyện Phù Ninh
+=25/234	Huyện Yên Lập
+=25/235	Huyện Cẩm Khê
+=25/236	Huyện Tam Nông
+=25/237	Huyen Lam Thao
+=25/238	Huyện Thanh Sơn
+=25/239	Huyện Thanh Thuỷ
+=25/240	Huyện Tân Sơn
+=25/243	Thành Phố Vĩnh Yên
+=25/244	Thị xã Phúc Yên
+=25/246	Huyện Lập Thạch
+=25/247	Huyện Tam Dương
+=25/248	Huyện Tam Đảo
+=25/249	Huyện Bình Xuyên
+=25/251	Huyện Yên Lạc
+=25/252	Huyện Vĩnh Tường
+=31	Hai Phong
+=31/288	Thành Phố Hải Dương
+=31/290	Thành Phố Chí Linh
+=31/291	Huyện Nam Sách
+=31/292	Thị Xã Kinh Môn
+=31/293	Huyện Kim Thành
+=31/294	Huyện Thanh Hà
+=31/295	Huyện Cẩm Giàng
+=31/296	Huyện Bình Giang
+=31/297	Huyện Gia Lộc
+=31/298	Huyện Tứ Kỳ
+=31/299	Huyện Ninh Giang
+=31/300	Huyện Thanh Miện
+=31/307	Quận Kiến An
+=31/308	Quận Đồ Sơn
+=31/311	Huyện Thủy Nguyên
+=31/312	Huyện An Dương
+=31/313	Huyện An Lão
+=31/314	Huyện Kiến Thụy
+=31/315	Huyện Tiên Lãng
+=31/317	Huyện Cát Hải
+=31/318	Huyện Bạch Long Vỹ
+=33	Hưng Yên Province
+=33/323	Thành Phố Hưng Yên
+=33/325	Huyện Văn Lâm
+=33/326	Huyện Văn Giang
+=33/327	Huyện Yên Mỹ
+=33/328	Huyện Mỹ Hào
+=33/329	Huyện Ân Thi
+=33/330	Huyện Khoái Châu
+=33/331	Huyện Kim Động
+=33/332	Huyện Tiên Lữ
+=33/333	Huyện Phù Cừ
+=33/336	Thành Phố Thái Bình
+=33/338	Huyện Quỳnh Phụ
+=33/339	Huyện Hưng Hà
+=33/340	Huyện Ðông Hưng
+=33/341	Huyện Thái Thụy
+=33/342	Huyện Tiền Hải
+=33/343	Huyện Kiến Xương
+=33/344	Huyện Vũ Thư
+=37	Ninh Binh
+=37/347	Thành Phố Phủ Lý
+=37/349	Thị Xã Duy Tiên
+=37/350	Huyện Kim Bảng
+=37/351	Huyện Thanh Liêm
+=37/352	Huyện Bình Lục
+=37/353	Huyện Lý Nhân
+=37/356	Thành Phố Nam Định
+=37/358	Huyện Mỹ Lộc
+=37/359	Huyện Vụ Bản
+=37/361	Huyện Nghĩa Hưng
+=37/362	Huyện Nam Trực
+=37/363	Huyện Trực Ninh
+=37/364	Huyện Xuân Trường
+=37/365	Huyện Giao Thủy
+=37/366	Huyện Hải Hậu
+=37/369	Thành Phố Ninh Bình
+=37/370	Thị Xã Tam Điệp
+=37/372	Huyện Nho Quan
+=37/373	Huyện Gia Viễn
+=37/374	Huyện Hoa Lư
+=37/375	Huyện Yên Khánh
+=37/376	Huyện Kim Sơn
+=37/377	Huyện Yên Mô
+=38	Thanh Hóa Province
+=38/380	Thành Phố Thanh Hóa
+=38/381	Thị Xã Bỉm Sơn
+=38/382	Thành Phố Sầm Sơn
+=38/384	Huyện Mường Lát
+=38/385	Huyện Quan Hóa
+=38/386	Huyện Bá Thước
+=38/387	Huyện Quan Sơn
+=38/388	Huyện Lang Chánh
+=38/389	Huyện Ngọc Lặc
+=38/390	Huyện Cẩm Thủy
+=38/391	Huyện Thạch Thành
+=38/392	Huyện Hà Trung
+=38/393	Huyện Vĩnh Lộc
+=38/394	Huyện Yên Định
+=38/395	Huyện Thọ Xuân
+=38/396	Huyện Thường Xuân
+=38/397	Huyện Triệu Sơn
+=38/398	Huyện Thiệu Hóa
+=38/399	Huyện Hoằng Hóa
+=38/400	Huyện Hậu Lộc
+=38/401	Huyện Nga Sơn
+=38/402	Huyện Như Xuân
+=38/403	Huyện Như Thanh
+=38/404	Huyện Nông Cống
+=38/405	Huyện Đông Sơn
+=38/406	Huyện Quảng Xương
+=38/407	Huyện Tĩnh Gia
+=40	Nghệ An Province
+=40/412	Thành Phố Vinh
+=40/413	Thị Xã Cửa Lò
+=40/414	Thị Xã Thái Hòa
+=40/415	Huyện Quế Phong
+=40/416	Huyện Quỳ Châu
+=40/417	Huyện Kỳ Sơn
+=40/418	Huyện Tương Dương
+=40/420	Huyện Quỳ Hợp
+=40/421	Huyện Quỳnh Lưu
+=40/422	Huyện Con Cuông
+=40/423	Huyện Tân Kỳ
+=40/424	Huyện Anh Sơn
+=40/425	Huyện Diễn Châu
+=40/426	Huyện Yên Thành
+=40/427	Huyện Đô Lương
+=40/428	Huyện Thanh Chương
+=40/429	Huyện Nghi Lộc
+=40/430	Huyện Nam Đàn
+=40/431	Huyện Hưng Nguyên
+=40/432	Thị Xã Hoàng Mai
+=42	Hà Tĩnh Province
+=42/436	Thành Phố Hà Tĩnh
+=42/437	Thị Xã Hồng Lĩnh
+=42/439	Huyện Hương Sơn
+=42/440	Huyện Ðức Thọ
+=42/441	Huyện Vũ Quang
+=42/442	Huyện Nghi Xuân
+=42/443	Huyện Can Lộc
+=42/444	Huyện Hương Khê
+=42/445	Huyện Thạch Hà
+=42/446	Huyện Cẩm Xuyên
+=42/447	Huyện Kỳ Anh
+=42/448	Huyện Lộc Hà
+=44	Quang Tri
+=44/450	Thành Phố Đồng Hới
+=44/452	Huyện Minh Hóa
+=44/453	Huyện Tuyên Hóa
+=44/455	Huyện Bố Trạch
+=44/456	Huyện Quảng Ninh
+=44/457	Huyện Lệ Thủy
+=44/458	Thị xã Ba Đồn
+=44/461	Thành Phố Đông Hà
+=44/462	Thị Xã Quảng Trị
+=44/464	Huyện Vĩnh Linh
+=44/465	Huyện Hướng Hóa
+=44/466	Huyện Gio Linh
+=44/467	Huyện ĐaKrông
+=44/468	Huyện Cam Lộ
+=44/469	Huyện Triệu Phong
+=44/470	Huyện Hải Lăng
+=46	Thừa Thiên Huế Province
+=46/474	Thành Phố Huế
+=46/476	Huyện Phong Điền
+=46/477	Huyện Quảng Ðiền
+=46/478	Huyện Phú Vang
+=46/479	Thị Xã Hương Thủy
+=46/480	Thị Xã Hương Trà
+=46/481	Huyện A Lưới
+=46/482	Huyện Phú Lộc
+=46/483	Huyện Nam Đông
+=48	Da Nang City
+=48/490	Quận Liên Chiểu
+=48/491	Quận Thanh Khê
+=48/493	Quận Sơn Trà
+=48/494	Quận Ngũ Hành Sơn
+=48/495	Quận Cẩm Lệ
+=48/497	Huyện Hòa Vang
+=48/498	Huyện Hoàng Sa
+=48/502	Thành Phố Tam Kỳ
+=48/503	Thành Phố Hội An
+=48/504	Huyện Tây Giang
+=48/505	Huyện Đông Giang
+=48/506	Huyện Đại Lộc
+=48/507	Huyện Điện Bàn
+=48/508	Huyện Duy Xuyên
+=48/509	Huyện Quế Sơn
+=48/510	Huyện Nam Giang
+=48/511	Huyện Phước Sơn
+=48/512	Huyện Hiệp Đức
+=48/513	Huyện Thăng Bình
+=48/514	Huyện Tiên Phước
+=48/515	Huyện Bắc Trà My
+=48/517	Huyện Núi Thành
+=48/518	Huyện Phú Ninh
+=51	Quang Ngai
+=51/522	Thành Phố Quảng Ngãi
+=51/524	Huyện Bình Sơn
+=51/525	Huyện Trà Bồng
+=51/526	Huyện Tây Trà
+=51/527	Huyện Sơn Tịnh
+=51/528	Huyện Tư Nghĩa
+=51/529	Huyện Sơn Hà
+=51/531	Huyện Minh Long
+=51/532	Huyện Nghĩa Hành
+=51/533	Huyện Mộ Đức
+=51/534	Huyện Đức Phổ
+=51/535	Huyện Ba Tơ
+=51/536	Huyện Lý Sơn
+=51/608	Thành Phố Kon Tum
+=51/610	Huyện Đắk Glei
+=51/611	Huyện Ngọc Hồi
+=51/612	Huyện Đắk Tô
+=51/613	Huyện Kon Plông
+=51/614	Huyện Kon Rẫy
+=51/615	Huyện Đắk Hà
+=51/616	Huyện Sa Thầy
+=52	Gia Lai
+=52/542	Huyện An Lão
+=52/543	Thị Xã Hoài Nhơn
+=52/544	Huyện Hoài Ân
+=52/545	Huyện Phù Mỹ
+=52/546	Huyện Vĩnh Thạnh
+=52/547	Huyện Tây Sơn
+=52/548	Phu Cat District
+=52/549	Thị Xã An Nhơn
+=52/550	Huyện Tuy Phước
+=52/551	Huyện Vân Canh
+=52/622	Thành Phố Pleiku
+=52/623	Thị Xã An Khê
+=52/624	Thị Xã A Yun Pa
+=52/625	Huyện KBang
+=52/626	Huyện Đak Đoa
+=52/627	Huyện Chư Păh
+=52/628	Huyện Ia Grai
+=52/629	Huyện Mang Yang
+=52/630	Huyện Kông Chro
+=52/631	Huyện Đức Cơ
+=52/632	Huyện Chư Prông
+=52/633	Huyện Chư Sê
+=52/635	Huyện Ia Pa
+=52/637	Huyện Krông Pa
+=56	Khanh Hoa
+=56/568	Thành Phố Nha Trang
+=56/569	Thành Phố Cam Ranh
+=56/570	Huyện Cam Lâm
+=56/571	Huyện Vạn Ninh
+=56/572	Thị Xã Ninh Hòa
+=56/573	Huyện Khánh Vĩnh
+=56/574	Huyện Diên Khánh
+=56/575	Huyện Khánh Sơn
+=56/582	Thành Phố Phan Rang-Tháp Chàm
+=56/584	Huyen Bac Ai
+=56/585	Huyện Ninh Sơn
+=56/586	Huyện Ninh Hải
+=56/587	Huyện Ninh Phước
+=66	Dak Lak
+=66/555	Thành Phố Tuy Hòa
+=66/557	Thị Xã Sông Cầu
+=66/558	Huyện Đồng Xuân
+=66/559	Huyện Tuy An
+=66/560	Huyện Sơn Hòa
+=66/561	Huyện Sông Hinh
+=66/643	Thành Phố Buôn Ma Thuột
+=66/645	Huyện Ea H'Leo
+=66/646	Huyện Ea Súp
+=66/648	Huyện Cư M’Gar
+=66/650	Huyện Krông Năng
+=66/651	Huyện Ea Kar
+=66/652	Huyện M’Đrắk
+=66/653	Huyện Krông Bông
+=66/654	Huyện Krông Pắk
+=66/655	Huyện Krông Ana
+=66/656	Huyện Lắk
+=68	Lam Dong
+=68/593	Thành Phố Phan Thiết
+=68/594	Thị Xã La Gi
+=68/595	Huyện Tuy Phong
+=68/596	Huyện Bắc Bình
+=68/597	Huyện Hàm Thuận Bắc
+=68/598	Huyện Hàm Thuận Nam
+=68/599	Huyện Tánh Linh
+=68/600	Huyện Đức Linh
+=68/602	Huyện Phú Quý
+=68/660	Thành Phố Gia Nghĩa
+=68/662	Huyện Cư Jút
+=68/663	Huyện Đắk Mil
+=68/664	Huyện Krông Nô
+=68/665	Huyen Dak Song
+=68/672	Thành Phố Đà Lạt
+=68/673	Thành Phố Bảo Lộc
+=68/675	Huyện Lạc Dương
+=68/676	Huyện Lâm Hà
+=68/677	Huyện Đơn Dương
+=68/678	Huyện Đức Trọng
+=68/679	Huyện Di Linh
+=68/680	Huyện Bảo Lâm
+=68/681	Huyện Đạ Huoai
+=68/682	Huyện Đạ Tẻh
+=68/683	Huyện Cát Tiên
+=75	Dong Nai
+=75/689	Thị Xã Đồng Xoài
+=75/690	Thị Xã Bình Long
+=75/691	Huyện Bù Gia Mập
+=75/692	Huyện Lộc Ninh
+=75/693	Huyện Bù Đốp
+=75/695	Huyện Đồng Phú
+=75/696	Huyện Bù Đăng
+=75/697	Huyện Chơn Thành
+=75/731	Thành Phố Biên Hòa
+=75/732	Thị Xã Long Khánh
+=75/734	Huyện Tân Phú
+=75/735	Huyện Vĩnh Cửu
+=75/737	Huyện Trảng Bom
+=75/738	Huyện Thống Nhất
+=75/740	Huyện Long Thành
+=75/741	Huyện Xuân Lộc
+=75/742	Huyện Nhơn Trạch
+=79	Ho Chi Minh City (HCMC)
+=79/718	Thành Phố Thủ Dầu Một
+=79/720	Huyện Dầu Tiêng
+=79/721	Thị Xã Bến Cát
+=79/724	Thành Phố Dĩ An
+=79/725	Thành Phố Thuận An
+=79/726	Tân Uyên
+=79/747	Thành Phố Vũng Tàu
+=79/748	Thành Phố Bà Rịa
+=79/750	Huyện Châu Đức
+=79/751	Huyện Xuyên Mộc
+=79/752	Huyện Long Điền
+=79/753	Huyện Đất Đỏ
+=79/754	Thị Xã Phú Mỹ
+=79/755	Huyện Côn Đảo
+=79/760	Quận Một
+=79/762	Quận Thủ Đức
+=79/763	Quận Chín
+=79/764	Quận Gò Vấp
+=79/765	Quận Bình Thạnh
+=79/766	Quận Tân Bình
+=79/767	Tân Phú District
+=79/768	Phu Nhuan
+=79/769	Quận Hai
+=79/770	Quận Ba
+=79/771	Quận Mười
+=79/772	Quận Mười Một
+=79/773	Quận Bốn
+=79/774	Quận Năm
+=79/775	Quận Sáu
+=79/778	Quận Bảy
+=79/783	Huyện Củ Chi
+=79/784	Huyện Hóc Môn
+=79/785	Huyện Bình Chánh
+=79/786	Huyện Nhà Bè
+=79/787	Huyện Cần Giờ
+=80	Tay Ninh
+=80/703	Thành Phố Tây Ninh
+=80/705	Huyện Tân Biên
+=80/706	Huyện Tân Châu
+=80/707	Huyện Dương Minh Châu
+=80/708	Huyện Châu Thành
+=80/709	Huyện Hòa Thành
+=80/710	Huyện Gò Dầu
+=80/711	Huyện Bến Cầu
+=80/712	Huyện Trảng Bàng
+=80/794	Thành Phố Tân An
+=80/796	Huyện Tân Hưng
+=80/797	Huyện Vĩnh Hưng
+=80/799	Huyện Tân Thạnh
+=80/800	Huyện Thạnh Hóa
+=80/801	Huyện Đức Huệ
+=80/802	Huyện Đức Hòa
+=80/804	Huyện Thủ Thừa
+=80/805	Huyện Tân Trụ
+=80/806	Huyện Cần Đước
+=80/807	Huyện Cần Giuộc
+=80/808	Huyện Châu Thành
+=82	Dong Thap
+=82/1577922	Xã Lai Vung
+=82/815	Thành Phố Mỹ Tho
+=82/816	Thị Xã Gò Công
+=82/817	Thị xã Cai Lậy
+=82/818	Huyện Tân Phước
+=82/821	Huyện Châu Thành
+=82/822	Huyện Chợ Gạo
+=82/823	Huyện Gò Công Tây
+=82/824	Huyện Gò Công Đông
+=82/866	Thành Phố Cao Lãnh
+=82/867	Sa Dec city
+=82/868	Thị Xã Hồng Ngự
+=82/869	Huyện Tân Hồng
+=82/871	Huyện Tam Nông
+=82/873	Huyện Cao Lãnh
+=82/874	Huyện Thanh Bình
+=82/875	Huyện Lấp Vò
+=82/877	Huyện Châu Thành
+=86	Vinh Long
+=86/829	Thành Phố Bến Tre
+=86/831	Huyện Châu Thành
+=86/832	Huyện Chợ Lách
+=86/833	Huyện Mỏ Cày Nam
+=86/834	Huyện Giồng Trôm
+=86/835	Huyện Bình Đại
+=86/836	Huyện Ba Tri
+=86/837	Huyện Thạnh Phú
+=86/838	Huyện Mỏ Cày Bắc
+=86/842	Thành Phố Trà Vinh
+=86/845	Huyện Cầu Kè
+=86/846	Huyện Tiểu Cần
+=86/847	Huyện Châu Thành
+=86/849	Huyện Trà Cú
+=86/850	Huyện Duyên Hải
+=86/855	Thành phố Vĩnh Long
+=86/857	Huyện Long Hồ
+=86/858	Huyện Mang Thít
+=86/859	Huyện Vũng Liêm
+=86/860	Huyện Tam Bình
+=86/861	Thị Xã Bình Minh
+=86/862	Huyện Trà Ôn
+=91	An Giang
+=91/883	Long Xuyên City
+=91/884	Thành phố Châu Đốc
+=91/886	Huyện An Phú
+=91/887	Thị Xã Tân Châu
+=91/888	Huyện Phú Tân
+=91/889	Huyện Châu Phú
+=91/890	Thị Xã Tịnh Biên
+=91/891	Huyện Tri Tôn
+=91/892	Huyện Châu Thành
+=91/893	Huyện Chợ Mới
+=91/894	Huyện Thoại Sơn
+=91/899	Thành Phố Rạch Giá
+=91/900	Thành Phố Hà Tiên
+=91/902	Kien Luong Town
+=91/903	Huyện Hòn Đất
+=91/904	Huyện Tân Hiệp
+=91/905	Huyện Châu Thành
+=91/906	Huyện Giồng Riềng
+=91/907	Huyện Gò Quao
+=91/908	Huyện An Biên
+=91/909	Huyện An Minh
+=91/910	Huyện Vĩnh Thuận
+=91/911	Thành Phố Phú Quốc
+=91/912	Huyện Kiên Hải
+=92	Can Tho City
+=92/916	Quận Ninh Kiều
+=92/917	Quận Ô Môn
+=92/918	Quận Bình Thủy
+=92/919	Cái Răng
+=92/923	Quận Thốt Nốt
+=92/924	Huyện Vĩnh Thạnh
+=92/925	Huyện Cờ Đỏ
+=92/926	Huyện Phong Điền
+=92/927	Huyện Thới Lai
+=92/930	Thành Phố Vị Thanh
+=92/931	Thành Phố Ngã Bảy
+=92/932	Huyện Châu Thành A
+=92/933	Huyện Châu Thành
+=92/934	Huyện Phụng Hiệp
+=92/935	Vị Thủy District
+=92/936	Huyện Long Mỹ
+=92/941	Thành Phố Sóc Trăng
+=92/942	Huyện Châu Thành
+=92/943	Huyện Kế Sách
+=92/944	Huyện Mỹ Tú
+=92/945	Huyện Cù Lao Dung
+=92/946	Huyện Long Phú
+=92/947	Huyện Mỹ Xuyên
+=92/948	Huyen Nga Nam
+=92/949	Huyện Thạnh Trị
+=92/950	Thị Xã Vĩnh Châu
+=96	Ca Mau
+=96/954	Thành phố Bạc Liêu
+=96/956	Huyện Hồng Dân
+=96/957	Huyện Phước Long
+=96/959	Huyện Giá Rai
+=96/960	Huyện Đông Hải
+=96/961	Huyện Hoà Bình
+=96/964	Thành Phố Cà Mau
+=96/966	Huyện U Minh
+=96/967	Huyện Thới Bình
+=96/968	Huyện Trần Văn Thời
+=96/969	Huyện Cái Nước
+=96/970	Huyện Đầm Dơi
+=96/971	Huyen Nam Can
+=96/972	Huyện Phú Tân
+=96/973	Huyện Ngọc Hiển
+Ho Chi Minh City	10.82	106.63	79	Cathair Ho Chi Minh|Cidade de Ho Chi Minh|Ciudad Ho Chi Minh|Gia GJinh|Gia Định|HCM City|HCMC|HCMV|Hcm|Ho Chi Minh|Ho Chi Minh Ville|Ho Chi Minh-borg|Ho Chi Minh-byen|Ho Chi Minh-staden|Ho Chi Minhin kaupunki|Ho Chi Minhstad|Ho Ci Minovo Mesto|Ho Si Min|Ho Si Min Grad|Ho Si Minh-varos|Ho-Chi-Minh-Stadt|Ho-Chi-Minh-Ville|Ho-Ci-Min-urbo|Hociminovo Mesto|Hosimin|Hosimina|Hosiminh|Khashymin|Kho Shi Min|Khoshimin|Kota Ho Chi Minh|Sai Gon|Saigon|Sajgon|Sayqon|T.P. Ho Chi Minh|TP Ho Chi Minh|TPHCM|Thanh pho Ho Chi Minh|hochimin|hochimin shi|hojjimin|hu zhi ming shi|hw z'y myn syty|mdynt hw tshy mynh|saygwn
+Hanoi	21.02	105.84	01	Anoi|Anoy|Ganoj|Ha Noi|Ha Nui|Hanoj|Hanoja|Hanojo|Hanojus|Hanoy|Ho-nui-su|Ke Cho|Kecho|Keicho|Kescio|Khanoj|Thang Long|hano'i|hanwy|hanxy|he nei|he nei shi|hyanaya|khanwy
+Haiphong	20.86	106.68	31	Hai Phong|Hajfong|Hajfongo|Hayfon|Khajfon|ha'ipham|ha'iphanga|ha'iphaunga|hai fang shi|haifon|hayfwng|hayfwngh|hayfwnj|hi fxng
+Cần Thơ	10.04	105.79	92/916	Kan Tho|Kan Tkho|kaina tho|kan thw|kana tho|kani to|kanto|kantw|kyana tho|qin ju shi
+Huế	16.46	107.60	46/474	Choue|Huje|Khjue|Khjueh|Khue|Sun-fa-su|Thanh pho Hue|fue|hi'u|hwyh|hyu|hyw|shun hua|shun hua shi
+Da Nang	16.07	108.22	48	Danan|Danang|GJa Nang|Thanh Thai Phien|Tourane|Turan|da nam|da nanga|da nanj|xian gang|Đà Nẵng
+Biên Hòa	10.94	106.82	75/731	B'en Khoa|Ben Khoa|Bia Hoa|Bien Hoa City|Bienhoa|bi'ena ho'a|biyena hoya|biyeni howa|byan hwa
+Thanh Hóa	19.80	105.77	38/380	Tan Khoa|Than Hoa|Tkhan Khoa|Tkhan' Khoa|Tkhan'khaa|Tkhan'khoa|qing hua shi|tainhoa|tainhoa shi|tan hwa|tana ho'a|tanh hwa|tanhoa|tanhuaia|tani howa|thanha ho'a|thantha hoya
+Vinh	18.67	105.69	40/412	Vin|Vin'|Vinis|bhinaha|bin|fynh|rong shi|vina|vinha|vinihi|vuin|wiy|wyn|wyn  wytnam|wynh
+Thuận An	10.92	106.71	79/725	Tuan An
+Nha Trang	12.25	109.19	56/568	INhatrang|Kanh-Hoa|Nacana|Nga-tsong-su|Niacangas|Nja Chang|Njachang|naha tranga|nateulang|nha tram|nha tranga|nha tranj|nha trng|nyachan|nyajjang|ya cang|ya zhuang|ya zhuang shi
+Chợ Lớn	10.75	106.66	79/775	Sholon|Tjolon
+Bình Thạnh	10.81	106.71	79/769	Bin'tkhan'
+Thủ Đức	10.85	106.77	79/762	Thu GJuc|Thu Duc|Tkhudyk
+Qui Nhon	13.78	109.22	52/548	Ki N'on|Ki N’on|Kin-hon|Kui Nkhon|Kuinjon|Kwinhon|Qui Nhan|Quinn Yan|Quinton|Quy Nhon|gui ren shi|kku-inyeon|ku nihoni|ku'i nhana|ku'i nhona|kuinyon|kwyh nhwn|kwyy nhwn|kyu'i nhona
+Vũng Tàu	10.35	107.08	79/747	Cap-Saint-Jacques|Cape Saint James|Saint James|St. James|Ville du Cap|Vungtau|Xa Vung Tau|bungttau|buntau|tou dun shi
+Dĩ An	10.91	106.77	79/724
+Rạch Giá	10.01	105.08	91/899	Lit-ka-su|Rac'zja|Rach Zha|Rach Zhia|Racza|Rat'zja|Zhac Zhja|di shi shi|lagja|raca ji'a|raca jiya|rach jya|racha gya|raci jiya|rakkuza|ratsh jya|rch gya|sak sa
+Bắc Giang	21.27	106.19	24/213	Bakziangas|Bakzjang|Pet-kong|Phu Lang Thong|Phu Lang Thuong|Phu Long Thuong|Thuong|Vilojati Bak Giang|bagjang|bak gyang|bak zyang|bakuzan|bei jiang shi
+Nam Định	20.43	106.18	37/356	Nam GJinh|Nam Din|Nam Din'|Nam Dinh|Namdin'|Thanh Pho Nam Dinh|Thành Phố Nam Định|nam dyh|nam dynh|nama dina|nama dinaha|nama dinha|namudin
+Buôn Ma Thuột	12.67	108.04	66/643	Ban Me Thaut|Ban Me Thnot|Ban Me Thot|Ban Me Thout|Ban Me Thuot|Ban-me-Thurt|Benmethout|Buon Ma Tkhuot|Buon Me Thuot|Lac Giao|Me Thuot|Metuotas|bu'ona ma thu'ota|buonmatouotto|bwwn ma thwt|bwwn ma twt
+Thái Nguyên	21.59	105.85	19/164	Taj-Nguen|Thanh Pho Thai Nguyen|Tkhaj Nguen|ta'i nagu'ena|taiguen|tay njwyn|tayi niguyeni|tayy ngwyyn|tha'i n'guyena|tha'i naguyena
+Việt Trì	21.32	105.40	25/227	V'et Tri|Vietri|betotori|bhiyeta tri|fyt try|vi'eta tri|viyata tri|viyeti tiri|wyt try
+Quận Mười	10.77	106.67	79/771	Kuan Muoi|Q10|Quan 10
+Thủ Dầu Một	10.98	106.65	79/718	Phu Cuong|Thu Dau Mot City|Tkhu Dau Mot|Tkhuzaumot|thu da'u mata|thu da'u mota|thu seiwhmt|thw daw mwt|touzaumotto|tu long mu shi she|tujeoumos|tw daw mwt|tw dayw mwt
+Đống Đa	21.01	105.83	01/006	GJong GJa|Dong Da|Dongda
+Bến Cát	11.15	106.60	79/721	Ben Kat
+Long Bien	21.03	105.90	01/004
+Bắc Từ Liêm	21.07	105.75	01/021	Bak Tu Liem
+Quận Mười Một	10.76	106.64	79/772	Kuan Muoi Mot|Q11|Quan 11
+Hoa Lư	20.26	105.98	37/369	Nin Bin|Nin' Bin'|Ninbinh|Ninh Binh|Thanh Pho Ninh Binh|nina bina|ninaha binaha|ninbin|ninha binha|ninihi binihi|nynh bynh
+Gia Lâm	21.02	105.94	01/018
+An Nhơn	13.89	109.11	52/549	An Nkhon|Bhin-Dinh|Bin Din|Binh Dinh
+Hai Bà Trưng	21.01	105.85	01/007	Hai BaTrung|Khai Ba Trung
+Nghi Sơn	19.33	105.82	38/407	Bien Son|Ngkhi Son
+Phu Quoc	10.22	103.97	91/911	Fukuok|Koh Trol|fu guo dao|fukokku dao|pukkog
+Thanh Xuân	20.99	105.80	01/009	Tankh Ksuan
+Cầu Giấy	21.03	105.80	01/005	Kau Giaj
+Bắc Ninh	21.19	106.08	24/256	Bacht Ninh|Bak Nin|Bak Nin'|Bak Ninh|baika nina|baika ninha|bak nynh|baka ninha|baki ninihi|bakunin
+Phú Mỹ	10.63	107.07	79/754	Fu Mij
+Long Xuyên	10.39	105.44	91/883	Cholong Xuyen|Long Suehn|Long Swiyen|Long-Shuyen|lam juyena|lang zwyin|lang zwyyn|langa ju'ena|langa svena|lwnj swyn|ronguzuen
+Ba Vì	21.08	105.38	01/271	X. Lung
+Quảng Ngãi	15.12	108.79	51/522	Kang Ngei|Kong-ngi-su|Kuang Ngaj|Kuangngaj|Kvang Ngaj|Kwang Ngai|Thanh pho Quang Ngai|Vilojati Kuang Ngaj|guang yi shi|kkwang-eung-ai|koyam enaga'i|ku'anga naga'i|kuangai|kvanga naga'i|kwang ngay|kwang ngayy|kwanj njay
+Quận Sáu	10.75	106.65	79/775	Kuan Sau|Quan 6
+Mỹ Tho	10.36	106.36	82/815	Mita|Mitho|ma'i tho|may tw|maya tho|mi to|miso|my thw
+Hạ Long	20.95	107.07	22/193	Hon Cay|Hon Gai|Hon Gay|Hon Goi|Hong Gai|Honggay|Khalong|Thanh Pho Ha Long|ha lam|ha lang|ha langa|ha lon'ga|ha lwng|hallong|halwnj|haron shi|xia long shi
+Hà Tĩnh	18.34	105.91	42/436	Ha Thin|Ha Tin|Ho-tshin-su|Kha Tin|Kha Tin'|Khatin'|Thanh Sen|ha tina|ha tinha|ha tinihi|ha tiy|ha tyn|ha tynh|hatin|hattin|he jing shi
+Ðà Lạt	11.95	108.44	68/672	Da Lat|Dalat|da laita|da lata|da lati|daratto
+Xuân Lộc	10.93	107.23	75/732	Ksuan Lok|Xa Xuan Loc
+Thị Trấn Đông Triều	21.08	106.51	22/205	Thi Tran GJong Trieu|Dong Trieu|Thi Tran Dong Trieu|Ti Tran Zong Trieu|Đông Triều
+Hải Dương	20.94	106.33	31/288	Hai Doong|Hai dzung|Hai-Doung|Haidong|Khajzyong|Thanh Pho Hai Duong
+Thành Phố Bà Rịa	10.50	107.17	79/748	Ba Ria|Tanh Fo Ba Ria|Tkhan' Fo Ba Ria|tainfobaria|than fw ba rya|thana pho ba ri'a|thanh fw ba rya|thanha pho ba riya
+Phổ Yên	21.42	105.89	19/172	Fo En
+Sơn Tây	21.14	105.51	01/269	Son-Taj|Sontai
+Ninh Hòa	12.49	109.12	56/572	Ninkh Khoa
+Phan Thiết	10.93	108.10	68/593	Fan Thiet|Fan Tkhiet|Fant'et|Fanthit|Fantiet|Fantkh'et|Phan Tiet|Xa Phan Thiet|fan tyt|fan tyyt|fantietto|pan qie|phana thi'eta|phana thiyeta
+Điện Bàn	15.89	108.25	48/507	GJien Ban|Dien Ban|Kwang Nam|Quang Nam|Vinh Dien|Vĩnh Điện|Zien Ban
+Cà Mau	9.18	105.15	96/964	Camo|Cu Mau|Ka Mau|Kamao|Kamau|Quan Long|Quang Long|Song Kualon|ka ma'u|ka maw|kamaw
+Ba Dinh	21.04	105.84	01/001	Ba Dinkh|Ba GJinh|Ba Đình
+Sóc Trăng	9.60	105.97	92/941	Khanh Hong|Khanh Hung|Shokchang|Sok Chang|Sok Trang|soka tram|soka tranga|sokkuchan|swk trang|swk tranj
+Chí Linh	21.07	106.32	31/290	Chi Linkh
+Quận Ba	10.77	106.69	79/770	Kuan Ba|Quan 3
+Tân An	10.54	106.41	80/794	Tan|Tan Am|tan'an|tana ana
+Sa Dec	10.29	105.76	82/867	Sa Dek|Sa GJec|Sa Đéc
+Cao Lãnh	10.46	105.63	82/866	Kao Lanh|Kao Lankh|Phong Thanh|ka'o lanha|kaoran|kaw lanh|kawlanh
+Phan Rang-Tháp Chàm	11.56	108.99	56/582	Fan Rang-Tkhap Cham|Fanrang-Tkhaptjam|Phan Rang|Phan Rang- Thap Cham|Phan Ranh|fan rang-tap cham|fan ranj-thab tsham|fanran=tappuchamu|phana ram-thapa cama|phana ranga-thapa cama
+Việt Yên	21.27	106.13	24/222	Distretto di Viet Yen|V'etjen|Viet Yen District
+Kon Tum	14.35	108.01	51/608	Cong Tum|Kontum|Tinh Kontum
+Thanh Khê	16.07	108.19	48/491	Tankh Khe
+Lạng Sơn	21.85	106.76	20/178	Langson|Thanh Pho Lang Son|lang swn|langa sona|lanj swn|lyam sana|ranguson
+Thuận Thanh	21.05	106.08	24/262	Tuan Tankh
+Quận Bốn	10.77	106.71	79/773	Kuan Bon|Quan 4
+Cẩm Phả	21.01	107.27	22/195	Kamfa|jin pu shi|kam fa|kamufa
+Quận Năm	10.76	106.67	79/774	Kuan Nam|Quan 5
+Vĩnh Châu	9.32	105.98	92/950	Vinkh Chau
+Phúc Yên	21.24	105.70	25/244	Fuk En
+Phú Quốc	10.29	104.01	91/911	Fu Kuok
+Thị Trấn Đại Từ	21.63	105.64	19/171	Thi Tran GJai Tu|Dai Tu|Thi Tran Dai Tu|Ti Tran Zai Tu|Đại Từ
+Tân Châu	10.80	105.24	91/887
+Long Khánh	10.93	107.25	75/732	Long Khankh
+Bảo Lộc	11.55	107.81	68/673	Ap Thanh Tam|Ban Lao|Baolok|Blao|Cong Hinh
+Tây Hồ	21.07	105.81	01/003	Taj Kho
+Đồng Xoài	11.53	106.88	75/689	GJong Xoai|Ap Dong Xoai|Cong Xoai|Don Luan|Dong Xoa|Dong Xoai|Dong Xoi|Zong Khoaj|gajaunga khu'a'i|gajon'ga khva'i|jiyam khoya'i|jywng khwayy|jywng khwy|jywnj khwy|zonhoai|Ấp Đồng Xoài
+Tam Kỳ	15.57	108.47	48/502	Tam Ki|Tanky|tama ki|tamuki
+Ðông Hà	16.82	107.10	44/461	Dong Ha|Dong Kha|Dong Na|GJong Ha|Thi Xa Dong Ha|Thi Xã Ðòng Hà|dam ha|daunga ha|donga ha|donha|dwng ha|dwnj ha|Đông Hà
+Trảng Bàng	11.03	106.36	80/712	Changbang
+Đưc Trọng	11.74	108.37	68/678	GJuc Trong|Duc Trong|Dyk Trong|Lien Nghia
+La Gi	10.66	107.77	68/594	La Ghi|La-Gi|Lag|Lagi|la gy|la jy|laji|luo yi shi she|raji
+Trà Vinh	9.95	106.34	86/842	Phu Vinh|Thanh pho Tra Vinh|Tkhan' Fo Tra Vin'|Tra Vin|tan fw tra wynh|tana pho tra vina|tanfotorabin|thanh fw tra fyn|thanha pho tra vinha|thantha pho tra bhinaha
+Thốt Nốt	10.27	105.53	92/923	Tho Not|Tot Not
+Bạc Liêu	9.29	105.73	96/954	Bac-Lien|Bach Lieu|Bak Lieu|Bakl'eu|Thanh Pho Bac Lieu|Vinh Loi
+Tuy Hòa	13.10	109.32	66/555	Chau Thanh|Thanh pho Tuy Hoa|Thuy Hoa|Toy Hoa|Tuikhoa|Tuj Khoa|sui he shi|touihoa|tu'e ho'a|tu'i hoya|tuya ho'a|tuyi howa|twy hwa|twyy hwa
+Đức Phổ	14.81	108.96	51/534	GJuc Pho|Duc Pho|Pho Duc|Zuk Fo
+Thị Trấn Thuận Châu	21.44	103.69	14/119	Ban Chieng Ly|Ban Dhieng Ly|Thuan Chau|Ti Tran Tuan Chau
+Cần Giuộc	10.61	106.67	80/807	Can Duoc|Can Gioc|Kan Giuok
+Kỳ Anh	18.06	106.30	42/447	Kij Ankh
+Hòa Thành	11.29	106.13	80/709	Khoa Tankh
+Cam Ranh	11.92	109.16	56/569	Cam Linh|Cam Ranh Port|Kamran'|Thon Cam Ranh|cheng bu gan ling|jin lan shi
+Giá Rai	9.23	105.46	96/959	Xom Gia Rai
+Huyện Lâm Hà	11.82	108.21	68/676	Khuen Lam Kha|Lam Ha|Lam Ha District
+Tịnh Biên	10.60	104.94	91/890	Tinkh Bien
+Cai Lậy	10.40	106.12	82/817	Kai Laj|Khiem Ich
+Vĩnh Long	10.25	105.97	86/855	Vin' Long|bhinaha lam|binron|fyn lwnj|vina langa|vinha langa|wynh lang
+Phủ Lý	20.55	105.91	37/347	Fu Li|Ha-Nam|Phu-li|Thanh Pho Phu Ly|furi|fw ly|phu li
+Tương Mai	20.99	105.86	01/008
+Hoàn Kiếm	21.03	105.85	01/002	Khoan Kiem
+Cẩm Phả Mines	21.02	107.30	22/195	Cam Pha|Kam Fa Mines
+Tây Ninh	11.31	106.10	80/703	Tai nin|Taj Nin'|Tehjnin'|Tei Nin|Vilojati Tej Nin|tainin|tay nynh|tay nynha|taya ninaha|taya ninha|tayi ninihi|te nina|tteoinin|xi ning shi
+Đồng Hới	17.47	106.62	44/450	GJong Hoi|Dong Hoi|Dongkhoj|Kwang Binh|tong hai shi
+Quận Đức Thịnh	10.31	105.74	00	Quan GJuc Thinh|GJuc Thinh Sa GJec|Kuan Zuk Tinkh|Đức Thịnh Sa Đéc
+Hải Châu	15.92	108.13	48/506	Khai Chau
+Lào Cai	22.49	103.97	15/080	Lao Cai Lalawigan|Lao Kaj|Lao Kay|Laokai|Laokaj|Laokajus|Laos|Lo-kie-su|Vilojati Lao Kai|hla wkay|la'o ka'i|lao jie shi|laokkai|law kay|law kayy|lawa kayi|layw kay|raokai
+Sầm Sơn	19.73	105.90	38/382
+Ô Môn	10.11	105.62	92/917	Phong Phu
+Thành phố Sông Công	21.48	105.84	19/165	Song Cong|Tankh Fo Song Kong
+Buôn Hồ	12.95	108.30	66/650	Ban Ho|Buon Kho
+Chũ	21.37	106.57	24/219
+Bến Tre	10.24	106.38	86/829	Truc Giang|bena tare|bena tre|beni tire|bentore|bn trh|bn try
+Chơn Thành	11.43	106.64	75/697	Ap Chon Thanh|Chon Tankh|Thanh Ghon
+Bồ Đề	21.06	105.87	01/004	Bo GJe|Bo De|Bo Ze
+Hòa Cường	16.04	108.18	48/495	Binh Thuan|Khoa Kuong
+Vĩnh Yên	21.31	105.60	25/243	Vieh Yen|Vin'jen|Yen
+Bắc Quang	22.48	104.87	08/034	Bac Kwang|Bac Quong|Bak Kang|Bak Kuang|Ban Kwang|Ban Quong|Tan Quang
+Hưng Yên	20.65	106.05	33/323	Hong-Yen|Khungjen|fun'ien|ham iyena|huga i'ana|hunga yena|hwng yn|hwnj yn
+Kiến An	20.81	106.63	31/307
+Cờ Đỏ	10.09	105.43	92/925	Co GJo|Co Do|Ko Zo
+Mỹ Hào	20.92	106.08	33/328	Mij Khao
+Phong Điền	16.58	107.36	46/476	Phong GJien|Fong Zien|Phong Dien
+Pleiku	13.98	108.00	52/622	Gia Lai|Play Cu|Play Ku|Plei Cu|Plejku|Po-loi-ku|Tinh Pleiku|blykw|bo lai gu shi|paleku|pel yku|ple'iku|plykw|ppeullaeikku|pureiku
+Bình Thủy	10.07	105.74	92/918	Binkh Tuj
+Hoàng Mai	19.27	105.72	40/432	Khoang Mai|hoanmai
+Gò Vấp	10.82	106.68	79/764
+Thới Lai	10.07	105.56	92/927	Toi Lai
+Móng Cái	21.52	107.97	22/194	Mon Cay|Mon Gay|Mongkaj|Monkai|Wangchieh
+Yên Vinh	18.67	105.67	40/412	En Vinkh
+Ba Đồn	17.75	106.42	44/458	Ba GJon|Ba Don|Ba Zon|Quang Trach
+Sơn La	21.33	103.92	14/116	Son La Chau|Son Lu|Son-La|Thanh Pho Son La|sana la|shan luo shi|sona la|soni la|sonra|swn la
+Hòa Bình	20.82	105.34	25/148	Hao Binh|Hoa Bin|Khoabin'|Thanh Pho Hoa Binh
+Tuyên Quang	21.82	105.21	08/070	Thanh Pho Tuyen Quang|Tujen Kuang|Tuyen Kang|Tuyen Kwang|touienkuan|tu'ena ku'anga|tuyena koyam|tuyena kvanga|tuyin kwang|twyyn kwang|twyyn kwanj
+Ngã Bảy	9.81	105.82	92/931	Nga Baj
+Hồng Ngự	10.80	105.35	82/868	Khong Ngu
+Yên Bái	21.72	104.91	15/132	Jenbaj|Yen Bay
+Hà Tiên	10.38	104.49	91/900	Khat'en|hatien
+Phong Điền	10.00	105.67	92/926	Phong GJien|Phong Dien
+Vĩnh Thạnh	10.22	105.40	92/924
+Gò Công	10.37	106.67	82/816
+Nghĩa Đô	21.05	105.80	01/003	Nghia GJo|Nghia Do
+Hương Thủy	16.42	107.64	46/479
+Bình Minh	10.07	105.82	86/861	Cai Von
+Sông Cầu	13.46	109.22	66/557	Bong Cau|Song Ka|Song Ko|Songkau
+Khương Đình	20.98	105.82	01/009	Khuong GJinh
+Phú Thọ	21.40	105.22	25/228	Pho Tho|Phu To|Thi Xa Phu Tho
+Bạch Mai	20.98	105.83	01/008	Hanoi Bac Mai
+Tân Bình	10.80	106.66	79/766
+Thượng Cát	21.09	105.73	01/021
+Sơn Trà	16.06	108.23	48/493
+Vĩnh Tuy	21.00	105.88	01/008
+Cái Răng	10.00	105.75	92/919	Chau Thanh
+Định Công	20.98	105.83	01/008	GJinh Cong
+Sóc Sơn	21.26	105.85	01/016
+Gia Nghĩa	12.00	107.69	68/660	Nghia Duc|Nghiã Đức|Quang Duc|Zja Ngia|gi'a naghi'a|jiya naghiya|jiya nghiya|jya nghya|jya nya|zanya
+Dien Bien Phu	21.39	103.02	11/094	D'enb'enfu|D'enbenfu|Dien Ben Fu|Dienbienfu|Dienbjenfu|Dijen Bijen Fu|GJien Bien Phu|Thien-pien-fu|deiy n beiyn fu|di'ena bi'ena phu|dian bian fu|dienbienpu
+Đông Ngạc	21.08	105.77	01/021	GJong Ngac
+An Hải	16.07	108.23	48/493
+An Khê	13.95	108.66	52/623	An Kahe|An Tuc
+Lai Vung	10.26	105.59	82/1577922
+Cung Kiệm	21.19	106.16	24/259
+Cẩm Lệ	16.02	108.20	48/495
+Yên Hòa	21.02	105.79	01/005
+Giảng Võ	21.03	105.81	01/001
+Thanh Liệt	20.97	105.82	01/020
+Củ Chi	10.97	106.49	79/783	Ku-Chi
+Cao Bằng	22.67	106.26	04/040	Cao Pang|Kao Bang|Kao banh|Kaobang|Thanh Pho Cao Bang|ka'o bainga|ka'o bam|ka'o banga|kaoban|kaoban shi|kaw bang|kaw banj
+Hương Trà	16.53	107.48	46/480
+Thị Trấn Mạo Khê	21.06	106.59	22/205	Mao Khe
+Kiến Hưng	20.96	105.79	01/268
+Cổ Đô	21.28	105.36	01/271	Co GJo|Co Do
+Châu Đốc	10.70	105.12	91/884	Chau GJoc|Angiang|Chau Doc|Chau Phu|Chaudok|Cho Dok
+Linh Đàm	20.96	105.83	01/008	Linh GJam|Khu go thi Linh GJam|Khu đô thị Linh Đàm|Linh Dam
+Duyên Hải	9.63	106.49	86/850
+Núi Thành	15.43	108.66	48/517
+Nghĩa Lộ	21.60	104.52	15/133
+Phúc Lợi	21.05	105.93	01/004
+Thái Hòa	18.92	104.97	40/422
+Từ Sơn	21.10	105.97	24/261	Phu Tu Son|Treabong
+Thành Phố Uông Bí	21.03	106.77	22/196	Uong Bi
+Long Mỹ	9.68	105.57	92/936
+Vinhomes Ocean Park	20.99	105.95	01/018	Ocean City|Ocean Park|Vinhomes Ocean City
+Dại Mỗ	20.99	105.77	01/268
+Ngã Năm	9.57	105.60	92/948	enaga nama|naga nama|nganamu|nja nam
+Trảng Bom	10.95	107.01	75/737	Xa Trang Bom
+Châu Phong	10.72	105.13	91/887
+Dương Nội	20.98	105.75	01/268
+Trần Văn Thời	9.08	104.98	96/968
+Hoàng Liệt	20.96	105.84	01/008
+Hà Giang	22.82	104.98	08/024	Thanh Pho Ha Giang|hazan shi
+Cần Giờ	10.41	106.95	79/787	Can Thanh
+Phong Thạnh	9.32	105.35	96/957
+Bỉm Sơn	20.08	105.86	38/381	Bien Son
+Thái Bình	20.45	106.34	33/336	Kua Loc|Taibinh|Thai Bin|Thanh Pho Thai Binh
+Tân Uyên	11.08	106.79	79/726	Uyen Hung
+Cửa Nam	21.02	105.85	01/002
+Thị Trấn Phước Bửu	10.53	107.40	79/751	Ap Phuoc Buu|Lang Phuoc Buu|Phuoc Buu
+Đố Sơn	20.71	106.79	31/308	GJo Son|Do Son
+Hà Đông	20.97	105.78	01/268	Ha GJong|Ha Dong
+Cần Đước	10.51	106.60	80/806	Can GJuoc|Can Duoc
+Mui Ne	10.93	108.28	68/593	Mui-Ne|Mujne
+Vinhomes Smart City	21.00	105.74	01/019	Smart City
+Vinhomes Times City	20.99	105.87	01/009	Times City|Times City-Parkhill
+Yên Nghĩa	20.95	105.73	01/004
+Thị Trấn Ngải Giao	10.65	107.25	79/750	Ngai Giao
+Phú Khương	11.28	106.13	80/709
+Nga Sơn	20.01	105.97	38/401
+Thị Trấn Đầm Hà	21.35	107.60	22/200	Thi Tran GJam Ha|Dam Ha|Thi Tran Dam Ha|Đầm Hà
+Tây Mỗ	21.00	105.75	01/019
+Bắc Kạn	22.15	105.83	19/058	Bac Can|Bak Kan
+Thị Trấn Sao Vàng	19.89	105.46	38/395
+Hoàn Lão	17.58	106.53	44/455	Bo Trach
+Lai Châu	22.40	103.46	12/105	Laj Chau|Muang Lay|la'i ca'u|lay chaw|lay tshaw|layy chaw|raichau
+Ấp Một	9.84	105.54	92/935	Ap 1|Vi Thanh 1|Vi Thanh Mot
+Mai Dịch	21.03	105.78	01/005
+Đan Phượng	21.09	105.66	01/273	GJan Phuong|Dan Phuong|Phuong Tri
+Óc Eo	10.24	105.16	91/894
+Tây Tựu	21.07	105.73	01/021
+Lương Bằng	20.74	106.06	33/331
+Phú Thương	21.09	105.81	01/003
+Hưng Mỹ	8.90	104.98	96/969
+Thới Bình	9.36	105.10	96/967	Thot Binh
+Hồng Lĩnh	18.53	105.71	42/437	Khon Lin'|Khong Lin'|Khonglin'|Khonlin'|hong ling shi she|honrin
+Cái Đôi Vàm	8.86	104.81	96/972	Cai GJoi Vam|Cai Doi Vam|Xom Cai Doi Vam|Xóm Cái Đôi Vàm
+Ô Chợ Dừa	21.02	105.82	01/006
+Quán Hàu	17.40	106.64	44/456	Quang Ninh
+Dương Minh Châu	11.38	106.23	80/707
+Xã Long Hải	10.39	107.24	79/752	Ap Long Hai|Long Hai
+A Yun Pa	13.40	108.44	52/624	Ayun Pa|Cheo Reo|Hau Bon|Phu Bon|ayunpa
+Ấp Long Thạnh	10.76	105.27	91/888	Long Thanh
+Đông Phú	15.67	108.22	48/509	GJong Phu|Dong Phu|Que Son
+Hàm Ninh	10.18	104.05	91/911
+Thị Trấn Lam Sơn	19.90	105.41	38/395	Lam Son
+Thị Trấn Phố Lu	22.32	104.19	15/086	Pho Lu|Phu-Lu
+Hoi An	15.88	108.33	48/503	Cidade Antiga de Hoi An|Faifo|Faifoh|Faifoo|Feifu|Hojanas|Khoj An|Khoj An'|Khojan|ho'i ena pracina sahara|hoi-ani|hoian
+Xóm Mỹ Xuân	10.62	107.07	79/754	My Xuan
+Gành Hào	9.03	105.42	96/960
+Láng Thượng	21.02	105.80	01/006
+Cô Tô	10.35	105.02	91/891
+Năm Căn	8.76	104.99	96/971	Nam Ca
+Cam Lộ	16.81	106.99	44/468	Thon Cam Lo
+Trâu Quỳ	21.02	105.94	01/018
+Cát Bà	20.73	107.05	31/317	Apowan|Cac Ba|Kat Ba|Pho Cac Ba|Pho Cat Ba
+Tu Bông	12.77	109.30	56/571
+An Trạch	9.07	105.40	96/960
+Kiến An	10.57	105.37	91/893
+Bố Hạ	21.45	106.20	24/215
+Dịch Vọng	21.03	105.80	01/005
+Long Thành	10.79	106.95	75/740
+Cầu Diễn	21.04	105.77	01/019
+Quảng Phú	12.82	108.08	66/648
+Núi Sập	10.26	105.27	91/894
+Khánh Hòa	10.68	105.17	91/889
+Phú Quý	10.52	108.93	68/602
+Phước An	12.71	108.30	66/654
+Xuân Mai	20.90	105.58	01/277
+Ecopark	20.96	105.93	33/326	Ecopark Township
+Quang Minh	21.19	105.77	01/250
+Kim Liên	18.88	105.32	40/427
+Vị Thanh	9.78	105.47	92/930	Duc Long|Vi Tanh|Vi Tkhan'|bhi thana|fy than|vi tani|vi thana|wy tan|Đức Long
+Thị Trấn Na Dương	21.70	106.96	20/188	Na Dzuong
+Thị Trấn Vân Du	20.15	105.73	38/391
+Mỹ Khê	15.15	108.90	51	Tu Cung
+Mỹ Lại	15.19	108.89	51/527	Binh Tuong Tay|Binhtay|My Khe Tay|Somlang|Thuan An|Tucong|Xomlang
+Yên Phụ	21.03	105.83	01/001	Yen Phu Phuong
+Nha Bích	11.49	106.69	75/697	Sroc Nha Bich|Sroc Nha Binh|Srok Nha Bich
+Buôn Trấp	12.48	108.03	66/655	Ban Trap
+thị xã Quảng Trị	16.75	107.18	44/462	Quang Tri
+Tam Giang	8.80	105.18	96/971
+Kiên Hải	9.97	104.85	91/912	GJac khu Kien Hai|Đặc khu Kiên Hải
+Tràm Chim	10.67	105.56	82/871
+Chiềng Cơi	21.30	103.90	14/116
+Ấp Hô Phòng	9.23	105.42	96/959	Ho Phong
+Lý Sơn	15.37	109.12	51/536
+Thị Trấn Tiên Yên	21.33	107.41	22/199	Tienan|Tien Yen|Tien Yer
+Ấp Phước Tĩnh	10.40	107.18	79	Phuoc Tinh
+Diễn Thành	18.98	105.60	40/425	Dien Chau|Phu Dien|Phu Dien Chau
+Lĩnh Nam	20.98	105.89	01/008
+Ea Drăng	13.20	108.21	66/645
+Liễu Giai	21.03	105.82	01/001
+Mường Lay	22.00	103.13	11/095
+Thị Trấn Nước Hai	22.74	106.15	04/051	Hoa An|Nouc Hai|Nuoc Hai
+Thị Trấn Đất Đỏ	10.49	107.27	79/753	Thi Tran GJat GJo|Phuoc Tho|Thi Tran Dat Do|Xa Phuoc Tho
+Thị Trấn Thất Khê	22.26	106.47	20/180	That Ke|That Khe
+Vinhomes Royal City	21.00	105.82	01/009	Royal City
+Nghèn	18.45	105.78	42/443	Dai Loc|GJai Loc|dairokku|gen|Đại Lộc
+Hoang Cau	21.02	105.83	01/006	Thanh Nhan
+Long Diền	10.48	107.22	79/752	Xa Long Dien
+Thị Trấn Trùng Khánh	22.84	106.52	04/047	Trung Khanh|Trung Khanh Phu
+Thị Trấn Ba Chẽ	21.27	107.28	22/202	Pho Ba Che
+Nhà Bè	10.70	106.74	79/786	Lazaret
+Bến Thủy	18.65	105.70	40/412	Benhuy
+Trung Phụng	21.00	105.83	01/006	Trung-Phuong
+Bản Na Hỷ	19.56	104.53	40/418	Na Hy
+Cổ Lóa	21.12	105.87	01/017
+Đại Lộc	15.88	108.12	48/506	GJai Loc|Ai Nghia|Dai Loc
+Ít Ong	21.52	104.03	14/120	Ban Hit Ong|Ban It Ong
+Thị Trấn Việt Quang	22.42	104.81	08/034	Viet Quang
+Đinh Văn	11.79	108.24	68/676	GJinh Van|Din' Van|Dinh Van
+Ea Pốc	12.78	108.07	66/648	Buon Ea Poc|Buon Poch
+Phú Đô	21.02	105.77	01/019	Phu GJo|Phu Do|lang Phu GJo|làng Phú Đô
+Khánh Hải	11.59	109.04	56/586
+Phước Hòa	12.10	107.12	75/691	Bu Gia Map|Bu Ya Map|Bu-Jamap|Diamap|Djamap|Don Djamap|Poste de Djamap
+Bo	20.67	105.54	25/153
+Ấp Bình Châu	10.55	107.55	79/751	Binh Chau
+Ea T’ling	12.59	107.90	68/662	Ea T'ling
+Bà Nà	15.98	107.98	48/497
+Phú Lộc	9.43	105.74	92/949	Huyen Thanh Tri|Thanh Tr
+Bình Long	11.65	106.61	75/690	An Loc|Hon Quan
+Dương Đông	10.22	103.96	91/911	Duong GJong|Duong Dong|Duong-Dong|Xom Duong Dong
+Quỳnh Lôi	20.98	105.87	01/008	Quinh Loi
+Hiệp Đức	15.58	108.11	48/512	Hiep GJuc|Dong An|Doug An|Hiep Duc|Tan An
+Yên Viên	21.08	105.92	01/018
+Ông Yến	9.48	105.35	96/956	Ap Ong Yen|Ninh Thanh Loi
+Thị Trấn Na Sầm	22.06	106.62	20/182	Na Cha|Na Cham|Na Sam
+Thổ Tăng	21.26	105.49	25/252
+Khe Sanh	16.63	106.74	44/465	Huong Hoa
+Mường Chà	21.76	103.10	11/097	Thi Tran Muong Cha
+Thụy Phương	21.08	105.78	01/021
+Thạch Hà	18.37	105.86	42/445
+Ngọc Hồi	20.92	105.85	01/020
+Thị Trấn Bình Liêu	21.52	107.40	22/198	Binh Lieu
+Rạch Gốc	8.61	105.01	96/973	Xom Rach Goc
+Ba Chúc	10.49	104.91	91/891	Ap Ba Chuc
+Côn Đảo	8.70	106.65	79/755	Con GJao
+Thị Trấn Ba Hàng	21.42	105.87	19/172	Ba Hang
+Hồ Xá	17.07	107.01	44/464	Vinh Linh
+Tây Đằng	21.20	105.42	01/271	Tay GJang|Huyen Ba Vi|Tay Dang
+Lao Bảo	16.61	106.60	44/465
+Cẩm Xuyên	18.25	106.00	42/446
+Ea Na	12.54	107.99	66/655	Buon Ea Ana|Buon Ea Na|Ea Ana
+Chợ Mới	10.55	105.40	91/893
+Ea Kar	12.81	108.45	66/651
+Nhà Bàng	10.62	105.00	91/890	Nh Bang|Nha Ban
+Thị Trấn Yên Bình	21.73	104.96	15/141	Yen Binh
+Ea Hiao	13.21	108.32	66/645	Ban Hiao|Buon Hiao
+Ấp Phú Hòa	10.90	105.13	91/886	Phu Hoa|Phu Huu
+Phú Túc	13.20	108.69	52/637	Ban Ba M'La|Ban Ba M’La
+Triều Khúc	20.98	105.80	01/020
+Suối Nghệ	10.59	107.22	79/750
+Cửa Lô	18.82	105.72	40/413	Cau Lo
+Trại Khoai	21.13	105.34	01/271	Xom Trai Khoai|Xom Trai Khoang
+Kép	21.40	106.27	24/217
+Đức Thọ	18.54	105.58	42/440	GJuc Tho|Duc Tho
+Mường Nhé	22.19	102.46	11/096	Muong Nhie
+Ea Pô	12.70	107.88	68/662	Buon Ea Po
+Xuân Trùng	21.06	105.28	25/239
+Hàng Trạm	20.39	105.62	25/158
+Phụng Nghia	20.95	105.72	01/277	Phuong Nghia
+Ea H'Leo	13.20	108.19	66/645
+Thị Trấn Na Hang	22.35	105.38	08/072	Na Hang
+Lăng Cô	16.24	108.08	46/482
+Đại Nghĩa	15.88	108.09	48/506	GJai Nghia
+Hương Khê	18.18	105.70	42/444	Thuong Thach
+An Hòa	10.30	105.74	82/867
+Đại Quang	15.87	108.05	48/506	GJai Quang|Dai Phuoc An|Nong Lam
+Đại Đồng	15.87	108.02	48/506	GJai GJong|An Dinh|Phuoc Loc
+Sa Pa	22.34	103.84	15/088	Chapa|Sapa
+Lộc Ninh	11.84	106.59	75/692	Loc Nin'|Loc Nin’|Lok Nin
+Mường Pồn	21.54	103.01	11/100	Muong Poun|Muong Poung
+Thạnh Phú	9.95	106.52	86/837	Huong Thanh Phu|Phu
+Khánh Vĩnh Yên	18.46	105.71	42/443	Khan Vin Jen|Khan Vin' En|Yen Vin|Yen Vinh|an yong en|goyong-yasu|hkaannbeeyaann|khan h win h yen|khanh fynh yn|qing yong an
+Nguyễn Du	21.02	105.85	01/007
+Tra Que Vegetable Village	15.90	108.34	48/503
+Ấp Bình Chánh	10.55	105.26	91/889	Ap Bin Chanh|Binh Chanh
+Lim	21.14	106.02	24/260
+Xuyên Mộc	10.57	107.42	79/751
+Xã Bình Giả	10.65	107.27	79/750	Binh Gia
+Thị Trấn Mường Khương	22.76	104.12	15/083	Muong Khuong
+Vụ Bản	20.46	105.44	25/157	Vi Ban
+Lộc Bình	21.76	106.92	20/188	Loc Rinh|Lok-binh
+Ông Do	8.82	105.01	96/971	Hang Vinh|Xom Ong Do|Xóm Ông Đồ
+Ấp Xuân Sơn	10.65	107.35	79/750	Xuan Son
+Thị Trấn Đông Khê	22.43	106.43	04/053	Thi Tran GJong Khe|Dong Khe|Ðông Khê
+Thị Trấn Bình Minh	19.99	106.06	37/376
+Sa Rài	10.87	105.47	82/869
+Liên Quan	21.06	105.58	01/276
+Ấp Tân Mỹ	10.62	105.52	82/874
+Thị Trấn Đồng Đăng	21.95	106.70	20/183	Thi Tran GJong GJang|Don Dang|Dong Dang|Đông Đăng
+Kim Song Trường	18.46	105.69	42/443
+Ấp Tân Ngãi	10.23	106.28	86/838	Thanh Ngai
+Thị Trấn Phố Ràng	22.23	104.48	15/087	Bao Yen|Lang Pho Rang
+Vượng Lộc	18.48	105.73	42/443
+Thị Trấn Tân Yên	22.07	105.03	08/074	Tan Yen
+Trường Sơn	18.38	105.73	42/443
+U Minh	9.41	104.97	96/966
+Thị Trấn Cao Lộc	21.87	106.77	20/183
+Tuần Giáo	21.58	103.42	11/099
+Phố Châu	18.51	105.42	42/439	Cho Pho
+Nhã Nam	21.45	106.10	24/216	Nha-Nham
+Đại Cường	15.85	108.08	48/506	GJai Cuong|Phu Binh|Phu Thuan
+Tùng Lộc	18.46	105.81	42/443
+Đường Lâm	21.15	105.47	01/269	GJuong Lam
+Vân Tùng	22.43	106.00	19/062	Ngan Son
+An Hà	15.58	108.48	48/502
+Bản Sam Moun	21.27	103.02	11/100	Ban Sam Mun|Sam Mun
+Thị Trấn Yên Minh	23.12	105.14	08/028	Yen Minh
+Tân Ninh	10.33	106.44	82/822
+Thuần Thiện	18.47	105.79	42/443	Truong Tien
+Thị Trấn Đồng Văn	23.28	105.36	08/026	Thi Tran GJong Van|Dong Van|Dong Vang
+Phúc Sơn	18.97	105.05	40/424
+Ich Hau	18.45	105.85	42/448
+Tú Trưng	21.20	105.53	25/252	Vinh Trung
+Buôn Tur	12.50	108.02	66/655	Bad Tld|Ban Tla|Ban Tlo|Ban Tour|Ban Tur|Buon Tie|Tram de Buon Tur
+Ea Súp	13.07	107.89	66/646
+Xuân Lộc	18.42	105.76	42/443
+Phong Châu	21.24	105.43	01/271
+Chi Lăng	21.57	106.50	20/187	Thi Tran Chi Lang
+Thị Trấn Thanh Hà	20.59	105.68	25/159
+Mỹ Lộc	18.37	105.75	42/443
+Gio Linh	16.92	107.08	44/466	Gio Lin
+Bát Xát	22.54	103.89	15/082	Thi Tran Bat Xat
+Măng Đen	14.60	108.29	51/613	Mang GJen
+Thị Trấn Mèo Vạc	23.16	105.41	08/027	Meo Vac|Mieu Vac|Mieu Yac
+Côn Sơn	8.69	106.61	79/755	Con GJao|Con Son City|Côn Đảo|Kon-Shon|Phu Hai City|Poulo Condore|Pulo Condore|Thi-xa Con-son
+Cô Tô	20.97	107.77	22/207
+Bùi Xá	18.39	105.83	42/445
+Bắc Lũng	21.27	106.38	24/218
+Thị Trấn Khánh Yên	22.09	104.25	15/089	Khanh Yen|Khanh Yen Thuong|Muong Xac
+Thị Trấn Nguyên Bình	22.65	105.96	04/052	Nguyen Binh
+Thị Trấn Cái Rồng	21.07	107.42	22/203	Cai Rong
+Thiên Lộc	18.50	105.77	42/443
+Trà My	15.34	108.22	48/515	Hau Duc|Hậu Đúc|Tien Tra|Tra Mi
+Na Lay	22.04	103.15	11/095
+Bích Chu	21.21	105.48	25/252	Bich Chau
+Khu Vực Chín	10.06	105.76	92/918	Khu Vuc 9
+Gôi	20.33	106.08	37/359
+Nà Tấu	21.51	103.12	11/100	Ban Natau
+Thanh Nguyên	20.41	105.93	37/351	Nguyen
+Sơn Lộc	18.37	105.78	42/443
+Cao Thượng	21.39	106.13	24/216
+Si Pa Phìn	21.80	102.96	11/103
+Quang Lộc	18.40	105.77	42/443
+Đồng Lộc	18.38	105.72	42/443	GJong Loc|Dong Loc
+Vĩnh Tường	21.22	105.51	25/252
+Đại Tân	15.83	108.05	48/506	GJai Tan
+Thị Trấn Tĩnh Túc	22.65	105.88	04/052	Thien Toc|Tin Tuc|Tinh Tuc
+Gia Hanh	18.42	105.69	42/443
+Xuân Sơn	17.62	106.32	44/455
+Xã An Ngãi	10.48	107.23	79/752	An Ngai
+Si Ma Cai	22.70	104.28	15/084	Ngam Pang|Si Ma Kai|Sin Ma Kai|Sin Ma Kay
+Thị Trấn Sìn Hồ	22.37	103.23	12/108	Sin Ho|Sinh Ho|Tsin Ho|Tsinh Ho
+Thị Trấn Vĩnh Tuy	22.27	104.89	08/034	Vinh Tuy
+Phúc Trạch	18.13	105.77	42/444
+Than Uyên	21.96	103.88	12/110	Muong Than|Than Huyen|Than Uven
+Liên Sơn	12.41	108.18	66/656	Don Lac|Lac Thien|Lak|Poste du Lac|Toa Quan Truong Lac Thien
+Phú Lộc	18.44	105.67	42/443
+Lay Nưa	22.02	103.12	11/095
+Xóm Bến Củi	11.27	106.35	80/707	Ben Cui
+Nông Trường Trần Phú	21.48	104.73	15/140	Tran Phu
+Quán Hành	18.78	105.65	40/429	Nghi Loc
+Nghĩa Đàn	19.30	105.43	40/414	Nghia GJan|Nghia Dan|Nghia Hun|Nghia Hung|Phu Qui|Phu Quy|Thai Hoa
+A Lưới	16.27	107.23	46/481
+Thượng Lộc	18.39	105.70	42/443
+Lũng Cú	23.36	105.32	08/026
+Huyền Tụng	20.95	106.55	31/292
+Thường Nga	18.45	105.67	42/443
+Pác Miầu	22.83	105.49	04/042
+Thị Trấn Bảo Lạc	22.95	105.68	04/043
+Thiên Cầm	18.28	106.08	42/446
+Trương Xá Nội	19.92	105.92	38/400
+Krông Klang	16.69	106.89	44/467
+Thanh Lộc	18.48	105.71	42/443
+Ba	15.96	107.91	48/505
+Lâm Đớt	16.08	107.36	46/481	Lam GJot
+Thị Trấn Xuân Hoà	22.90	106.08	04/045
+Quảng Nhâm	16.23	107.18	46/481
+Vạn Thạnh	12.67	109.40	56/571
+Khu Vực Hai	10.10	105.71	92/918
+Trung Lộc	18.42	105.73	42/443
+Na Mèo	20.29	104.65	38/387
+Nằm Vi	22.22	102.52	11/096
+Prao	15.92	107.65	48/505
+Nong Hạ	21.95	105.80	19/065
+Phù Ninh	21.08	105.95	01/018
+Thôn La Vang Chinh	16.72	107.23	44/470
+Khánh Lộc	18.44	105.74	42/443
+Yên Lộc	18.46	105.71	42/443
+Thị Trấn Đình Cả	21.75	106.08	19/170	Thi Tran GJinh Ca
+Phổng Lăng	21.46	103.67	14/119
+Xuân Lạc	19.00	105.28	40/427
+Bộc Bố	22.61	105.67	19/060
+Tiến Lộc	18.43	105.80	42/443
+Song Lộc	18.48	105.68	42/443
+Phương Linh	21.47	105.10	25/232
+Chợ Rã	22.45	105.70	19/061
+Hòa Hợp	18.31	105.91	42/436
+Kim Lộc	18.49	105.68	42/443
+Pú Hồng	21.07	103.24	11/101
+An Bá	14.98	108.85	51/532
+Trung Sơn	16.32	107.16	46/481
+Ấp Long Thọ	10.13	106.03	86/860
+Vĩnh Lộc	18.45	105.72	42/443
+Thị Trấn Trạm Tấu	21.47	104.38	15/139
+Giáo Liêm	16.85	107.15	44/469
+Xóm Mười Lăm	19.22	105.66	40/421
+Thị Trấn Phố Bảng	23.25	105.18	08/026
+Cao Ký	21.98	105.85	19/065
+Hạ Hiệu	22.43	105.85	19/061
+Long Cốc	21.12	105.06	25/240
+Nghi Xuân	18.66	105.75	42/442
+A Tiêng	15.91	107.49	48/504
+Trường Lộc	18.47	105.69	42/443
+Vũ Quang	18.38	105.51	42/441
+Sơn Thủy	16.25	107.27	46/481
+A Ngo	16.26	107.24	46/481
+Chợ Mới	21.88	105.77	19/065
+Lao Chải	22.31	103.87	15/088
+Bha Lê	15.97	107.51	48/504
+Sà Phìn	23.27	105.25	08/026
+Ấp Ngã Cây	9.62	105.48	92/936
+A Ting	15.99	107.83	48/505
+Sông Kôn	15.99	107.77	48/505
+Mà Cooi	15.84	107.69	48/505
+Hồng Vân	16.36	107.12	46/481
+Jơ Ngây	15.93	107.77	48/505
+Tân Hiệp	15.95	108.50	29
+A Roàng Hai	16.11	107.40	46/481
+An Thới	10.02	104.01	91/911
+Lăng	15.83	107.46	48/504
+Lương Bằng	21.65	105.03	25/230
+Thổ Châu	9.30	103.48	
+A Xan	15.81	107.32	48/504
+A Vương	15.97	107.55	48/504
+Hồng Thượng	16.19	107.26	46/481
+Ka Dăng	15.88	107.81	48/505
+Dang	15.83	107.58	48/504
+Hồng Bắc	16.28	107.18	46/481
+Ấp Hòa Thanh	11.03	108.17	68/597
+Hồng Kim	16.34	107.24	46/481
+Hoàng Sa	16.67	112.73	48/498
+Ch’ Ơm	15.80	107.27	48/504	Ch' Om
+Ga Ri	15.75	107.27	48/504
+Tư	16.02	107.91	48/505
+Kon Pang	11.73	108.08	68/676
+Yên Thượng	18.88	105.28	40/428
+Hồng Hạ	16.30	107.31	46/481
+A Rooi	15.88	107.63	48/505
+Đông Sơn	16.11	107.32	46/481	GJong Son
+Tr'Hy	15.80	107.37	48/504
+Hồng Thái	16.18	107.21	46/481
+Za Hung	15.89	107.68	48/505
+Cát Cát	22.33	103.82	15/088
+Hương Nguyên	16.24	107.44	46/481
+Phú Vinh	16.23	107.30	46/481
+Tà Lu	15.97	107.69	48/505
+Tân Tiến	18.43	105.80	42/443
+A Nông	15.97	107.47	48/504
+Tam Đảo	21.39	105.61	25/248	Tam GJao
+Bạch Long Vĩ	20.13	107.73	31/318
+An Biên	9.82	105.06	91/908
+An Châu	10.45	105.39	91/892
+An Châu	21.33	106.85	24/220
+An Dương	20.86	106.61	31/312
+An Lão	14.61	108.89	52/542
+An Lão	20.82	106.56	31/313
+An Phú	10.82	105.09	91/886
+Anh Son	18.97	105.08	40/424
+Ba Tri	10.04	106.59	86/836
+Ba Tơ	14.76	108.73	51/535
+Bác Ái	11.84	108.90	56/584
+Bình Gia	21.96	106.36	20/181
+Bình Mỹ	20.49	106.01	37/352
+Bình Sơn	15.30	108.76	51/524
+Bình Đại	10.19	106.69	86/835	Binh GJai
+Bích Động	21.27	106.10	24/222	Bich GJong
+Bù Đốp	11.95	106.80	75/693	Bu GJop
+Bút Sơn	19.86	105.85	38/399
+Bẩn Yên Nhân	20.94	106.06	33/328
+Bắc Hà	22.54	104.29	15/085
+Bắc Sơn	21.90	106.32	20/185
+Bắc Yên	21.25	104.43	14/121
+Bằng Lũng	22.16	105.60	19/064
+Bến Cầu	11.11	106.18	80/711
+Bến Sung	19.63	105.58	38/403
+Bồng Sơn	14.43	109.02	52/543
+Cam Lâm	12.05	109.16	56/570
+Cao Phong	20.70	105.32	25/154
+Chi Nê	20.49	105.78	25/159
+Châu Thành	10.30	106.36	86/831
+Châu Thành	11.31	106.03	80/708
+Châu Thành	9.70	105.90	92/942
+Châu Thành	9.87	106.35	86/847
+Chí Thạnh	13.31	109.22	66/559
+Chùa Hang	21.62	105.84	19/169
+Chúc Sơn	20.92	105.70	01/277
+Chư Prông	13.76	107.89	52/632
+Chư Sê	13.69	108.08	52/633
+Chư Ty	13.81	107.70	52/631
+Chờ	21.19	105.95	24/258
+Chợ Chu	21.91	105.64	19/167
+Chợ Gạo	10.35	106.46	82/822
+Chợ Lách	10.26	106.12	86/832
+Chợ Lầu	11.22	108.51	68/596
+Con Cuông	19.05	104.88	40/422
+Cành Nàng	20.35	105.23	38/386
+Cái Dầu	10.57	105.23	91/889
+Cái Nhum	10.17	106.11	86/858
+Cái Nước	8.94	105.01	96/969
+Cái Tàu Hạ	10.26	105.87	82/877
+Cù Lao Dung	9.59	106.21	92/945
+Cầu Giát	19.15	105.63	40/421
+Cầu Gồ	21.48	106.13	24/215
+Cầu Kè	9.87	106.05	86/845
+Cẩm Thủy	20.21	105.47	38/390
+Cổ Lễ	20.32	106.27	37/363
+Cổ Phúc	21.76	104.83	15/138
+Củng Sơn	13.05	108.98	66/560
+Di Linh	11.58	108.08	68/679
+Diêm Điền	20.56	106.57	33/341	Diem GJien
+Diên Khánh	12.25	109.09	56/574
+Duy Xuyên	15.83	108.26	48/508
+Dầu Tiếng	11.27	106.36	79/720
+Gia Bình	21.06	106.17	24/263
+Gia Lộc	20.87	106.30	31/297
+Gia Ray	10.93	107.40	75/741
+Giồng Riềng	9.91	105.31	91/906
+Giồng Trôm	10.15	106.51	86/834
+Gò Dầu	11.09	106.26	80/710
+Gò Quao	9.73	105.27	91/907
+Hai Riêng	12.98	108.90	66/561
+Hanoi	20.33	106.01	01/005
+Hoài Ân	14.36	108.96	52/544
+Hoàng Sa	16.84	112.34	48
+Huyện Bảo Lâm	11.70	107.76	68/680
+Huỳnh Hữu Nghĩa	9.64	105.81	92/944
+Hà Lam	15.74	108.35	48/513
+Hà Trung	20.01	105.85	38/392
+Hát Lót	21.20	104.11	14/125
+Hòa Bình	19.26	104.47	40/418
+Hòa Mạc	20.64	105.99	37/349
+Hòa Vang	15.99	108.14	48/497
+Hòn Đất	10.18	104.93	91/903	Hon GJat
+Hóc Môn	10.89	106.60	79/784
+Hưng Hà	20.59	106.22	33/339
+Hưng Hóa	21.25	105.30	25/236
+Hưng Nguyên	18.67	105.63	40/431
+Hương Canh	21.28	105.65	25/249
+Hương Sơn	21.46	105.98	19/173
+Hạ Hòa	21.56	105.01	25/231
+Hải Lăng	16.69	107.25	44/470
+Hậu Lộc	19.91	105.89	38/400
+Hậu Nghĩa	10.89	106.40	80/802
+Hồ	21.06	106.09	24/262
+Hợp Hòa	21.38	105.54	25/247
+Hữu Lũng	21.51	106.34	20/186
+Ia Kha	13.96	107.84	52/628
+Ia Pa	13.53	108.46	52/635
+K Bang	14.14	108.60	52/625
+Khe Tre	16.17	107.72	46/483
+Khoái Châu	20.84	105.98	33/330
+Khánh Vĩnh	12.28	108.90	56/573
+Khâm Đức	15.45	107.79	48/511	Kham GJuc
+Kim Bài	20.85	105.77	01/278
+Kim Sơn	19.60	104.92	40/415
+Kim Tân	20.13	105.67	38/391
+Kinh Môn	20.99	106.56	31/292
+Kiên Lương	10.29	104.65	91/902
+Kiến Giang	17.22	106.79	44/457
+Kon Dơng	14.04	108.25	52/629
+Krông Kmar	12.50	108.33	66/653
+Krông Năng	12.95	108.34	66/650
+Kông Chro	13.78	108.53	52/630
+Kẻ Sặt	20.91	106.15	31/296
+Kế Sách	9.77	105.99	92/943
+Kỳ Sơn	20.89	105.35	25/151
+Lai Cách	20.93	106.25	31/295
+Lang Chánh	20.16	105.24	38/388
+Liên Chiểu	16.07	108.16	48/490
+Liên Hương	11.23	108.72	68/595
+Liễu Đề	20.22	106.19	37/361	Lieu GJe
+Long Hồ	10.19	106.01	86/857
+Long Phú	9.61	106.12	92/946
+Lái Thiêu	10.91	106.70	79/725
+Lâm Thao	21.32	105.29	25/237
+Lũng Hồ	22.98	105.24	08/028
+Lương Sơn	20.87	105.53	25/152
+Lạc Dương	12.00	108.42	68/675
+Lấp Vò	10.36	105.52	82/875
+Lập Thạch	21.42	105.46	25/246
+Lộc Thắng	11.63	107.84	68/680
+Ma Lâm	11.07	108.13	68/597
+Ma Đa Gui	11.39	107.54	68/681	Ma GJa Gui
+Me	20.35	105.84	37/373
+Minh Long	14.93	108.70	51/531
+Minh Lương	9.90	105.16	91/905
+Mê Linh	21.16	105.74	01/250
+Mù Cang Chải	21.85	104.09	15/137
+Mường Chiên	21.84	103.57	14/118
+Mường Khến	20.61	105.28	25/155
+Mường Lát	20.53	104.60	38/384
+Mường Xén	19.40	104.15	40/417
+Mường Ảng	21.52	103.22	11/102
+Mỏ Cày	10.13	106.34	86/833
+Mộ Đức	14.96	108.89	51/533	Mo GJuc
+Mộc Châu	20.85	104.62	14/123
+Một Ngàn	9.92	105.63	92/932
+Mỹ Lộc	20.44	106.10	37/358
+Mỹ Phước	10.48	106.19	82/818
+Mỹ Thọ	10.44	105.70	82/873
+Mỹ Xuyên	9.56	105.99	92/947
+M’Đrăk	12.75	108.74	66/652	M'GJrak
+Nam Giang	20.33	106.18	37/362
+Nam Sách	20.99	106.34	31/291
+Nam Đàn	18.73	105.50	40/430	Nam GJan
+Neo	21.20	106.25	24/221
+Nghĩa Hành	15.05	108.78	51/532
+Ngã Sáu	9.92	105.81	92/933
+Ngô Đồng	20.28	106.44	37/365	Ngo GJong
+Ngũ Hành Sơn	16.02	108.25	48/494
+Ngọc Hiển	8.66	105.06	96/973
+Ngọc Lặc	20.09	105.37	38/389
+Nho Quan	20.32	105.75	37/372
+Nhơn Trạch	10.72	106.88	75/742
+Như Quỳnh	20.98	105.98	33/325
+Ninh Giang	20.73	106.40	31/299
+Nàng Mau	9.75	105.53	92/935
+Nông Cống	19.62	105.65	38/404
+Núi Đèo	20.92	106.67	31/311	Nui GJeo
+Núi Đối	20.75	106.67	31/314	Nui GJoi
+Phong Châu	21.41	105.31	25/233
+Phong Thổ	22.54	103.30	12/109
+Phát Diệm	20.09	106.08	37/376
+Phù Cát	14.00	109.06	52/548
+Phù Mỹ	14.17	109.05	52/545
+Phù Yên	21.26	104.64	14/122
+Phùng	21.09	105.66	01/273
+Phú Hòa	14.10	107.97	52/627
+Phú Mỹ	10.59	105.36	91/888
+Phú Ninh	15.55	108.41	48/518
+Phú Phong	13.91	108.92	52/547
+Phú Thái	20.96	106.51	31/293
+Phú Vang	16.44	107.71	46/478
+Phú Xuyên	20.75	105.91	01/280
+Phúc Thọ	21.10	105.55	01/272
+Phước Dân	11.53	108.93	56/587
+Phụng Hiệp	9.78	105.73	92/934
+Phủ Thông	22.27	105.88	19/063
+Plei Kần	14.70	107.69	51/611
+Quan Hóa	20.38	105.10	38/385
+Quan Sơn	20.26	104.95	38/387
+Quy Đạt	17.80	105.97	44/452	Quy GJat
+Quán Lào	19.97	105.65	38/394
+Quảng Hà	21.45	107.76	22/201
+Quảng Xương	19.73	105.78	38/406
+Quảng Yên	20.94	106.80	22/206
+Quận Bình Thạnh	10.80	106.70	79/765
+Quận Bảy	10.71	106.74	79/778
+Quận Chín	10.84	106.77	79/763
+Quận Hai	10.79	106.75	79/769
+Quận Lấp Vò	10.36	105.58	82/875
+Quận Một	10.78	106.70	79/760
+Quận Phú Nhuận	10.79	106.68	79/768
+Quận Tân Phú	10.78	106.64	79/767
+Quế	20.58	105.87	37/350
+Quốc Oai	20.99	105.64	01/275
+Quỳ Châu	19.55	105.09	40/416
+Quỳ Hợp	19.33	105.18	40/420
+Quỳnh Côi	20.66	106.33	33/338
+Rừng Thông	19.82	105.73	38/405
+Sa Thầy	14.41	107.79	51/616
+Sông Mã	21.05	103.75	14/126
+Sông Thao	21.42	105.13	25/235
+Sơn Dương	21.70	105.40	08/076
+Sơn Hà	15.04	108.47	51/529
+Sơn Thịnh	21.56	104.59	15/140
+Sơn Tịnh	15.16	108.80	51/527
+Sịa	16.57	107.51	46/477
+Tam Bình	10.05	106.00	86/860
+Tam Điệp	20.16	105.92	37/370	Tam GJiep
+Tam Đường	22.32	103.63	12/106	Tam GJuong
+Thanh Ba	21.50	105.14	25/232
+Thanh Bình	10.56	105.48	82/874
+Thanh Chương	18.78	105.33	40/428
+Thanh Hà	20.90	106.43	31/294
+Thanh Lưu	20.47	105.95	37/351
+Thanh Miện	20.79	106.25	31/300
+Thanh Nê	20.39	106.44	33/343
+Thanh Sơn	21.20	105.18	25/238
+Thanh Thủy	21.18	105.28	25/239
+Thiên Tồn	20.30	105.95	37/374
+Thuận Nam	10.85	107.88	68/598
+Thôn Phúc Hưng	11.77	108.19	68/676
+Thôn Phúc Thanh	11.79	108.17	68/676
+Thôn Phúc Tân	11.79	108.16	68/676
+Thường Tín	20.87	105.86	01/279
+Thường Xuân	19.90	105.35	38/396
+Thạnh Hóa	10.66	106.18	80/800
+Thạnh Mỹ	11.76	108.49	68/677
+Thạnh Mỹ	15.75	107.84	48/510
+Thắng	21.36	105.98	24/223
+Thị Trấn Giá Rai	9.24	105.46	96/959
+Thị Trấn Gành Hào	9.03	105.42	96/960
+Thị Trấn Hòa Bình	9.28	105.63	96/961
+Thị Trấn Hùng Quốc	22.83	106.32	04/046
+Thị Trấn Long Điền	10.49	107.21	79/752	Thi Tran Long GJien
+Thị Trấn Mường Tè	22.38	102.82	12/107
+Thị Trấn Ngan Dừa	9.57	105.45	96/956
+Thị Trấn Phú Mỹ	10.60	107.05	79/754
+Thị Trấn Phước Long	9.44	105.46	96/957
+Thị Trấn Quảng Uyên	22.69	106.44	04/049
+Thị Trấn Tam Sơn	23.07	104.99	08/029
+Thị Trấn Thanh Nhật	22.69	106.67	04/048
+Thị Trấn Thông Nông	22.78	105.98	04/044
+Thị Trấn Tuần Giáo	21.59	103.42	11/099
+Thị Trấn Tà Lùng	22.50	106.57	04/050
+Thị Trấn Tủa Chùa	21.86	103.34	11/098
+Thị Trấn Vinh Quang	22.74	104.68	08/032
+Thị Trấn Việt Lâm	22.62	104.96	08/030
+Thị Trấn Vĩnh Lộc	22.14	105.27	08/073
+Thị Trấn Vị Xuyên	22.67	104.98	08/030
+Thị Trấn Yên Thế	22.11	104.77	15/135
+Thị Trấn Điện Biên	21.26	103.03	11/100	Thi Tran GJien Bien
+Thọ Xuân	19.93	105.52	38/395
+Thống Nhất	10.95	107.15	75/738
+Thủ Thừa	10.60	106.40	80/804
+Thứ Mười Một	9.61	104.95	91/909
+Thứa	21.02	106.20	24/264
+Tiên Lãng	20.72	106.55	31/315
+Tiên Phước	15.49	108.31	48/514
+Tiền Hải	20.41	106.50	33/342
+Tiểu Cần	9.81	106.19	86/846
+Tri Tôn	10.42	105.00	91/891
+Triệu Sơn	19.82	105.60	38/397
+Trà Bồng	15.26	108.52	51/525
+Trà Cú	9.70	106.26	86/849
+Trà Ôn	9.96	105.92	86/862
+Trôi	21.07	105.71	01/274
+Trần Cao	20.73	106.18	33/333
+Trới	21.03	106.99	22/204
+Tuy Phước	13.83	109.17	52/550
+Tánh Linh	11.08	107.68	68/599
+Tân Biên	11.54	106.01	80/705
+Tân Châu	11.55	106.17	80/706
+Tân Hiệp	10.12	105.29	91/904
+Tân Hiệp	10.45	106.34	82/821
+Tân Hòa	10.32	106.71	82/824
+Tân Hưng	10.83	105.66	80/796
+Tân Kỳ	19.05	105.27	40/423
+Tân Phú	11.27	107.44	75/734
+Tân Phú	11.45	106.87	75/695
+Tân Sơn	11.78	108.78	56/585
+Tân Thạnh	10.61	106.05	80/799
+Tân Trụ	10.51	106.51	80/805
+Tân Túc	10.70	106.59	79/785
+Tân Việt	22.86	105.46	04/042
+Tây Trà	15.17	108.36	51/526
+Tô Hạp	12.01	108.95	56/575
+Tĩnh Gia	19.45	105.78	38/407
+Tư Nghĩa	15.08	108.83	51/528
+Tầm Vu	10.44	106.47	80/808
+Tứ Kỳ	20.82	106.41	31/298
+Vân Canh	13.62	109.00	52/551
+Vân Đình	20.74	105.77	01/281	Van GJinh
+Võ Xu	11.19	107.56	68/600
+Văn Giang	20.94	105.93	33/326
+Văn Quan	21.87	106.54	20/184
+Văn Điển	20.95	105.84	01/020	Van GJien
+Vĩnh An	11.09	107.04	75/735
+Vĩnh Bình	10.34	106.58	82/823
+Vĩnh Hưng	10.89	105.78	80/797
+Vĩnh Lộc	20.05	105.62	38/393
+Vĩnh Thuận	9.51	105.26	91/910
+Vĩnh Thạnh	14.11	108.78	52/546
+Vĩnh Trụ	20.56	106.03	37/353
+Vũ Thư	20.44	106.29	33/344
+Vũng Liêm	10.10	106.19	86/859
+Vương	20.70	106.12	33/332
+Vạn Giã	12.69	109.22	56/571
+Vạn Hà	19.89	105.68	38/398
+Xuân Trường	20.29	106.33	37/364
+Xã Hoài Đức	11.74	108.15	68/676	Xa Hoai GJuc
+Xã Phúc Thọ	11.81	108.13	68/676
+Xã Tân Hà	11.73	108.20	68/676
+Xã Tân Thanh	11.75	108.07	68/676
+Xã Tân Văn	11.78	108.22	68/676
+Xã Đạ K'Nàng	11.89	108.13	68/676	Xa GJa K'Nang
+Yên Bình	22.41	104.58	08/035
+Yên Châu	21.05	104.30	14/124
+Yên Cát	19.66	105.43	38/402
+Yên Lạc	21.24	105.57	25/251
+Yên Lập	21.35	105.06	25/234
+Yên Mỹ	20.89	106.04	33/327
+Yên Ninh	20.18	106.06	37/375
+Yên Phú	22.73	105.37	08/031
+Yên Thành	19.00	105.47	40/426
+Yên Thịnh	20.16	106.01	37/377
+Yên Định	20.20	106.30	37/366	Yen GJinh
+Yến Lạc	22.24	106.18	19/066
+Ái Tử	16.77	107.17	44/469
+Ân Thi	20.82	106.09	33/329
+Điện Biên Đông	21.30	103.22	11/101	GJien Bien GJong
+Đoan Hùng	21.62	105.18	25/230	GJoan Hung
+Đu	21.74	105.70	19/168	GJu
+Đà Bắc	20.88	105.25	25/150	GJa Bac
+Đình Lập	21.55	107.10	20/189	GJinh Lap
+Đông Anh	21.14	105.85	01/017	GJong Anh
+Đông Hưng	20.56	106.36	33/340	GJong Hung
+Đông Thành	10.89	106.31	80/801	GJong Thanh
+Đăk Đoa	14.00	108.11	52/626	GJak GJoa
+Đạ Tẻh	11.51	107.49	68/682	GJa Teh
+Đại Nghĩa	20.69	105.74	01/282	GJai Nghia
+Đầm Dơi	8.99	105.20	96/970	GJam Doi
+Đắk Glei	15.09	107.74	51/610	GJak Glei
+Đắk Hà	14.51	107.92	51/615	GJak Ha
+Đắk Mil	12.45	107.62	68/663	GJak Mil
+Đắk Mâm	12.46	107.86	68/664	GJak Mam
+Đắk Rve	14.51	108.25	51/614	GJak Rve
+Đắk Song	12.26	107.61	68/665	GJak Song
+Đắk Tô	14.66	107.84	51/612	GJak To
+Đồi Ngô	21.31	106.39	24/218	GJoi Ngo
+Đồng Lê	17.88	106.03	44/453	GJong Le
+Đồng Mỏ	21.66	106.58	20/187	GJong Mo
+Đồng Nai	11.58	107.37	68/683	GJong Nai
+Đồng Xuân	13.38	109.11	66/558	GJong Xuan
+Đức Phong	11.81	107.24	75/696	GJuc Phong

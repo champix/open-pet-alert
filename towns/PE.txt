@@ -1,0 +1,2517 @@
+=01	Amazonas
+=01/0101	Provincia de Chachapoyas
+=01/0102	Provincia de Bagua
+=01/0103	Provincia de Bongará
+=01/0104	Condorcanqui
+=01/0105	Provincia de Luya
+=01/0106	Provincia de Rodríguez de Mendoza
+=01/0107	Utcubamba
+=02	Ancash
+=02/0201	Provincia de Huaraz
+=02/0202	Provincia de Aija
+=02/0203	Provincia de Antonio Raymondi
+=02/0204	Asuncion
+=02/0205	Provincia de Bolognesi
+=02/0206	Provincia de Carhuaz
+=02/0207	Carlos Fermin Fitzcarrald
+=02/0208	Provincia de Casma
+=02/0209	Provincia de Corongo
+=02/0210	Provincia de Huari
+=02/0211	Provincia de Huarmey
+=02/0212	Provincia de Huaylas
+=02/0213	Provincia de Mariscal Luzuriaga
+=02/0214	Ocros
+=02/0215	Provincia de Pallasca
+=02/0216	Provincia de Pomabamba
+=02/0217	Provincia de Recuay
+=02/0218	Provincia de Santa
+=02/0219	Provincia de Sihuas
+=02/0220	Provincia de Yungay
+=03	Apurímac Department
+=03/0301	Provincia de Abancay
+=03/0302	Provincia de Andahuaylas
+=03/0303	Provincia de Antabamba
+=03/0304	Provincia de Aymaraes
+=03/0305	Provincia de Cotabambas
+=03/0306	Chincheros
+=03/0307	Provincia de Grau
+=04	Arequipa
+=04/0401	Provincia de Arequipa
+=04/0402	Provincia de Camaná
+=04/0403	Provincia de Caravelí
+=04/0404	Provincia de Castilla
+=04/0405	Provincia de Caylloma
+=04/0406	Provincia de Condesuyos
+=04/0407	Provincia de Islay
+=04/0408	Provincia de La Unión
+=05	Ayacucho
+=05/0501	Provincia de Huamanga
+=05/0502	Provincia de Cangallo
+=05/0503	Provincia de Huanca Sancos
+=05/0504	Provincia de Huanta
+=05/0505	Provincia de La Mar
+=05/0506	Provincia de Lucanas
+=05/0507	Provincia de Parinacochas
+=05/0508	Paucar Del Sara Sara
+=05/0509	Provincia de Sucre
+=05/0510	Provincia de Víctor Fajardo
+=05/0511	Provincia de Vilcas Huamán
+=06	Cajamarca Department
+=06/0601	Provincia de Cajamarca
+=06/0602	Provincia de Cajabamba
+=06/0603	Provincia de Celendín
+=06/0604	Provincia de Chota
+=06/0605	Provincia de Contumazá
+=06/0606	Provincia de Cutervo
+=06/0607	Provincia de Hualgayoc
+=06/0608	Provincia de Jaén
+=06/0609	Provincia de San Ignacio
+=06/0610	San Marcos
+=06/0611	Provincia de San Miguel
+=06/0612	San Pablo
+=06/0613	Provincia de Santa Cruz
+=07	Callao
+=07/0701	Callao
+=08	Cuzco Department
+=08/0801	Provincia de Cusco
+=08/0802	Provincia de Acomayo
+=08/0803	Provincia de Anta
+=08/0804	Provincia de Calca
+=08/0805	Provincia de Canas
+=08/0806	Provincia de Canchis
+=08/0807	Provincia de Chumbivilcas
+=08/0808	Provincia de Espinar
+=08/0809	Provincia de La Convención
+=08/0810	Provincia de Paruro
+=08/0811	Provincia de Paucartambo
+=08/0812	Provincia de Quispicanchi
+=08/0813	Provincia de Urubamba
+=09	Huancavelica
+=09/0901	Provincia de Huancavelica
+=09/0902	Provincia de Acobamba
+=09/0903	Provincia de Angaraes
+=09/0904	Provincia de Castrovirreyna
+=09/0905	Provincia de Churcampa
+=09/0906	Huaytara
+=09/0907	Provincia de Tayacaja
+=10	Huánuco Department
+=10/1001	Provincia de Huánuco
+=10/1002	Provincia de Ambo
+=10/1003	Provincia de Dos de Mayo
+=10/1004	Huacaybamba
+=10/1005	Provincia de Huamalíes
+=10/1006	Provincia de Leoncio Prado
+=10/1007	Provincia de Marañón
+=10/1008	Provincia de Pachitea
+=10/1009	Puerto Inca
+=10/1010	Lauricocha
+=10/1011	Yarowilca
+=11	Ica
+=11/1101	Provincia de Ica
+=11/1102	Provincia de Chincha
+=11/1103	Nasca
+=11/1104	Provincia de Palpa
+=11/1105	Provincia de Pisco
+=12	Junin
+=12/1201	Provincia de Huancayo
+=12/1202	Provincia de Concepción
+=12/1203	Chanchamayo
+=12/1204	Provincia de Jauja
+=12/1205	Provincia de Junín
+=12/1206	Provincia de Satipo
+=12/1207	Provincia de Tarma
+=12/1208	Provincia de Yauli
+=12/1209	Provincia de Chupaca
+=13	La Libertad
+=13/1301	Provincia de Trujillo
+=13/1302	Ascope
+=13/1303	Provincia de Bolívar
+=13/1304	Chepen
+=13/1305	Julcan
+=13/1306	Provincia de Otuzco
+=13/1307	Provincia de Pacasmayo
+=13/1308	Provincia de Pataz
+=13/1309	Sanchez Carrion
+=13/1310	Provincia de Santiago de Chuco
+=13/1311	Gran Chimu
+=13/1312	Viru
+=14	Lambayeque
+=14/1401	Provincia de Chiclayo
+=14/1402	Provincia de Ferreñafe
+=14/1403	Provincia de Lambayeque
+=15	Lima region
+=15/1501	Lima
+=15/1502	Barranca
+=15/1503	Provincia de Cajatambo
+=15/1504	Provincia de Canta
+=15/1505	Provincia de Cañete
+=15/1506	Provincia de Huaral
+=15/1507	Provincia de Huarochirí
+=15/1508	Huaura
+=15/1509	Oyon
+=15/1510	Provincia de Yauyos
+=16	Loreto
+=16/1601	Provincia de Maynas
+=16/1602	Provincia de Alto Amazonas
+=16/1603	Provincia de Loreto
+=16/1604	Mariscal Ramon Castilla
+=16/1605	Provincia de Requena
+=16/1606	Provincia de Ucayali
+=16/1607	Datem del Marañón
+=16/1608	Putumayo
+=17	Madre de Dios
+=17/1701	Provincia de Tambopata
+=17/1702	Provincia de Manu
+=17/1703	Tahuamanu
+=18	Moquegua Department
+=18/1801	Provincia de Mariscal Nieto
+=18/1802	Provincia de General Sánchez Cerro
+=18/1803	Provincia de Ilo
+=19	Pasco
+=19/1901	Provincia de Pasco
+=19/1902	Daniel Alcides Carrión
+=19/1903	Provincia de Oxapampa
+=20	Piura
+=20/2001	Provincia de Piura
+=20/2002	Provincia de Ayabaca
+=20/2003	Provincia de Huancabamba
+=20/2004	Provincia de Morropón
+=20/2005	Provincia de Paita
+=20/2006	Provincia de Sullana
+=20/2007	Provincia de Talara
+=20/2008	Sechura
+=21	Puno
+=21/2101	Provincia de Puno
+=21/2102	Provincia de Azángaro
+=21/2103	Provincia de Carabaya
+=21/2104	Provincia de Chucuito
+=21/2105	El Collao
+=21/2106	Provincia de Huancané
+=21/2107	Provincia de Lampa
+=21/2108	Provincia de Melgar
+=21/2109	Moho
+=21/2110	San Antonio De Putina
+=21/2111	Provincia de San Román
+=21/2112	Provincia de Sandia
+=21/2113	Yunguyo
+=22	San Martín Department
+=22/2201	Provincia de Moyobamba
+=22/2202	Bellavista
+=22/2203	El Dorado
+=22/2204	Provincia de Huallaga
+=22/2205	Provincia de Lamas
+=22/2206	Provincia de Mariscal Cáceres
+=22/2207	Picota
+=22/2208	Provincia de Rioja
+=22/2209	Provincia de San Martín
+=22/2210	Tocache
+=23	Tacna
+=23/2301	Provincia de Tacna
+=23/2302	Candarave
+=23/2303	Jorge Basadre
+=23/2304	Provincia de Tarata
+=24	Tumbes
+=24/2401	Provincia de Tumbes
+=24/2402	Provincia de Contralmirante Villar
+=24/2403	Provincia de Zarumilla
+=25	Ucayali
+=25/2501	Provincia de Coronel Portillo
+=25/2502	Atalaya
+=25/2503	Padre Abad
+=LMA	Lima Province
+Lima	-12.04	-77.03	LMA	Lim|Limae|Limaq|Lime|Limma|Limo|Lioma|Lungsod ng Lima|li ma|lyma|lymh|rima
+Callao	-12.05	-77.13	07/0701	El Callao|Kajao|Kal'jaa|Kal'jao|Kalao|Kaljao|Kallao|Kallaw|Kalyao|Regio de Callao|ka ya e|kala'o|kalaw|kalawo|kalla'o|kayao|kayaw|kayayw|klaw|kyala'o
+Arequipa	-16.40	-71.54	04/0401	Arecipa|Arehkipa|Arekip|Arekipa|Arekipo|Arikipa|Ariqipa|a lei ji pa|alekipa|arekkippa|arekvipa|arkypa|arykyba|arykypa|xareki pa
+Trujillo	-8.12	-79.03	13/1301	Troxillo|Truchiljas|Truhillu|Trukhijo|Trukhil'jo|Trukhil'o|Trukhiljo|Trukhillo|Turgalium|te lu xi e|teuluhiyo|tiruhiyo|toruhiryo|trujilo|trwhyw|trwkhyw|trwkhyw  byrw
+Piura	-5.18	-80.66	20/2001	P'jura|Piwra|Pjura|Pjuro|bywra|pi wu la|pi'ura|piula|piw ra|pywra|pywrh
+Chiclayo	-6.77	-79.85	14/1401	Chiclaium|Chiklajo|Chiklayu|Chyklaja|Ciklajus|chikeullayo|chikurayo|chklayw|chyklayw|cikalayo|cikilayo|ciklayo|qi ke la yue|tshyklayw
+Huancayo	-12.07	-75.21	12/1201	Guankajo|Huancaya|Huankajus|Uankajo|Vancaium|Wankayu|awankayw|hu'anka'o|hu'ankayo|huyankayo|hwankayw|uangkayo|wan ka yue|wankashw|wankayo|wankayw|x wng kiy xo
+Cusco	-13.53	-71.97	08/0801	Ciudad del Cuzco|Cosco|Cuschum|Cuscu|Cuzco|Kousko|Kuska|Kuskas|Kusko|Qusqu|kosko|kskw|ku s ko|ku si ke|kucukko|kusako|kuseuko|kusikwe|kusuko|kuzko|kwzkw|qwsqw
+Iquitos	-3.75	-73.25	16/1601	Ikitas|Ikitos|Ikitosas|Ikitus|Iquitum|akytws|aykytws|ikitosa|ikitoseu|ikitosu|xiki tos|yi ji tuo si
+Pucallpa	-8.38	-74.55	25/2501	Callaria|Pucalpa|Pukal'pa|Pukal'pae|Pukallpa|Pukalpa|Pulcalla|bwkalba|pu ka er pa|pu ki pa|pu lan er pa|pukaipa|pukalapa|pukaruba|pwkaaypa|pwkalpa|pwkaypa
+Chimbote	-9.08	-78.59	02/0218	Chimputi|Cimbote|Cimboto|chinbote|chymbwth|qin bo te
+Tacna	-18.01	-70.25	23/2301	Takna|Takno|Taqna|ta ke na|tak na|takana|takeuna|takina|takuna|tyakana
+Ica	-14.08	-75.73	11/1101	Ika|aka  pyrw|ayka|ayka  prw|yi ka
+Santiago de Surco	-12.14	-77.01	15/1501	Santiago De Surko|Surco
+Juliaca	-15.50	-70.13	21/2111	Hullaqa|Khul'jaka|Khulijaka|furiaka|hu li ya ka|hulliaka|khwlyaka
+Cajamarca	-7.16	-78.50	06/0601	Caxamarca|Kachamarka|Kajamarka|Kakhamarka|Kasamarko|Kashamarka|Qajamarka|Qashamarka|ka ha ma ka|ka ha mar ka|kahamaleuka|kahamaruka|kajamaraka|kajamarika|kakhamrka
+Huánuco	-9.93	-76.24	10/1001	Huanukas|Uanuko|Vanucum|Wanuku|awanwkw|hu'anuko|huyanuko|hwanwkw|wa nu ke|wanuko|wanwkw
+Miraflores	-12.11	-77.03	15/1501	san borja
+Santa Anita - Los Ficus	-12.05	-76.97	15/1501	Santa Anita-Los Fikus
+Sullana	-4.90	-80.69	20/2006	Sul'jana|Sulana|su ya na|suliana|swyana
+Chincha Alta	-13.41	-76.13	11/1102	Chincha|Chincha-Al'ta|Cinca Alta|Hanan Chincha|chyncha alta|shang qin cha
+Ayacucho	-13.16	-74.22	05/0501	Ajakucas|Ajakucha|Ajakucho|Ajakuco|Ayakuco|Ayaquchu|Vamanga|Wamanqa|a ya ku qiao|aya kwchw|ayakucho|ayakwchw|ayakwtshw
+San Martin	-5.19	-80.67	20/2001
+Puno	-15.84	-70.02	21/2101	Pouno|Puna|Punas|Punjo|Punu|Punum|San Carlos de Puno|bwnw|pu no|pu nuo|pwnw
+Huaraz	-9.53	-77.53	02/0201	Guaras|Huaras|Huarasas|Uaras|Uaraz|Varas|Waras|awaraz|hu'araza|huraza|huyaraja|hwraz|ualaseu|uarasi|wa la si|warasu
+San Francisco De Borja	-12.09	-77.00	15/1501	San Frankisko De Borkha
+Talara	-4.58	-81.27	20/2007	Puerto Talara|ta la la|tallala|tarara
+Tumbes	-3.56	-80.44	24/2401	Tumbesas|Tumbez|Tumpis|Tumpiurbo|tong bei si|tounbesu|tumabesa|tumbesa|tumbeseu|twmbs|twmbys  pyrw
+Chosica	-11.94	-76.71	15/1501	Nueva Chosica
+Puerto Maldonado	-12.59	-69.20	17/1701	Maldonado|Portus Maldonatus|Puehrta-Mal'danada|Puehrto-Mal'donado|Puerto Maldonadas|Puerto-Mal'donado|bwyrtw maldwnadw|ma er duo na duo gang|pu'erato maladonado|pueleutomaldonado|puyerto maladonado|pwrytw maldwnadw
+Breña	-12.06	-77.05	15/1501
+San Juan	-3.78	-73.28	16/1601	San Juan de Miraflores
+Ciudad Satelite	-16.43	-71.53	04/0401
+Chilca	-12.09	-75.21	12/1201
+Selva Alegre	-16.37	-71.53	04/0401
+Abancay	-13.63	-72.88	03/0301	Abancai|Abancaius|Abankaj|Abankajus|Abankay|Avan'kai|Awankay|a ban kai|abanaka'i|abangkai|abanka'i|abankai
+Moquegua	-17.20	-70.94	18/1801	Makegua|Moceva|Mokegua|Mokegva|Mukiwa|Muqiwa|mo ke gua|mokegu'a|mokeguya|mokegwa|moqegwa|mwkgwa
+Chulucanas	-5.09	-80.16	20/2004	Chulucana|Chulukanasa
+San Isidro	-12.10	-77.04	15/1501
+San Fernando	-8.40	-74.54	25/2501
+Jesus Maria	-12.07	-77.04	15/1501
+Santiago	-13.53	-71.98	08/0801
+Huaral	-11.49	-77.21	15/1506	Uaral'|Waral|awaral|wa la er
+Pisco	-13.71	-76.21	11/1105	Byen Pisco|Piskas|Pisko|Pisqu llaqta|pi si ke
+Villa Poeta José Gálvez Barrenechea	-12.21	-76.91	15/1501	Jose Galvez|Jose Galvez Barrenechea
+San Miguel	-15.48	-70.12	21/2111
+Wanchaq	-13.52	-71.97	08/0801
+Cerro de Pasco	-10.67	-76.25	19/1901	Collis Pasca|Pasqu qullu|Pasqu urqu|Sero de Paskas|Serro de Pasko|Serro-de-Pasko|krw dh paskw|sai luo de pa si ke|selodepaseuko|sero de pasko|sero di pasako|sero di pasko
+Belen	-3.76	-73.25	16/1601	Puerto de Belen
+Catacaos	-5.27	-80.68	20/2001
+Paita	-5.09	-81.11	20/2005	Pajta|Payta|pai ta
+Huacho	-11.12	-77.61	15/1508	Uacho|Wachu llaqta|awachw|hu'aco|huyaco|hwachw|hwatshw|wa qiao|wacho|wachw
+Ilo	-17.63	-71.34	18/1803	Ilas|Ilu|New Ilo|Pacocha|yi luo
+Tingo María	-9.30	-76.00	10/1006	Aguytia|Tinku Mariya|ting ge ma li ya|tyngw marya
+Jaén	-5.71	-78.81	06/0608	Khaehn
+Tarma	-11.42	-75.69	12/1207	ta er ma
+Moyobamba	-6.03	-76.97	22/2201	Majabamba|Moiobamba|Mojobamba|Muyupampa|mo yue ban ba|moyobaba|moyobanba|mwjwbamba|mwywbamba|mwywbmba
+Huancavelica	-12.79	-74.97	09/0901	Huankavelika|Uankavelika|Wankawillka|awankawlyka|hu'anakavelika|hu'ankavelika|huyanakabhelika|hwankafylyka|hwankawylyka|uangkabellika|wan ka wei li ka|wankaberika
+Centenario	-9.52	-77.53	02/0201
+Cono Norte	-16.32	-71.58	04/0401
+Barranca	-10.75	-77.77	15/1502
+Jacobo Hunter	-16.44	-71.55	04/0401	Hunter|Urbanizacion Hunter
+Lambayeque	-6.70	-79.91	14/1403	Lambajeke|Lampalliqi|lambaykh  prw|lan ba ye ke
+Picsi	-6.72	-79.77	14/1401	Piksi|Pisci|Pixi
+Chepén	-7.22	-79.42	13/1304	Chipin|qie peng
+Carmen De La Legua Reynoso	-12.05	-77.10	07/0701
+Yurimaguas	-5.90	-76.12	16/1602	Jurimaguas|Yurimahuas
+Saña	-6.92	-79.58	14/1401	Zana
+Tambopata	-12.67	-69.36	17/1701
+Juanjuí	-7.18	-76.73	22/2206	Chuanchui|Huwanhuy|Khuankhui|fuanfui|hu an hui|khwankhwy
+Barranco	-12.14	-77.02	15/1501
+La Unión	-5.40	-80.74	20/2001
+Ferreñafe	-6.64	-79.79	14/1402	Terrenafe
+Sicuani	-14.27	-71.23	08/0806
+La Oroya	-11.52	-75.90	12/1208	La Oroja|La-Oroja|Oroya|Uruya|Uruya llaqta|la ao luo ya
+Chocope	-7.79	-79.22	13/1302
+Imperial	-13.06	-76.35	15/1505
+Nuevo Imperial	-13.08	-76.32	15/1505
+Chachapoyas	-6.23	-77.87	01/0101	Cacapojasas|Chachapoias|Chachapojas|Chachapuyas|cacapoyasa|cha cha bo ya si|chachapoyaseu|chachapoyasu|chachapwyas|chachapwyas  pyrw|tshatshabwya
+Tambo Grande	-4.93	-80.34	20/2001
+La Rinconada	-14.63	-69.45	21/2110
+Pacasmayo	-7.40	-79.57	13/1307	Puerto de Pacasmayo
+Tocache	-8.19	-76.52	22/2210	San Juan de Tocache
+Mollendo	-17.02	-72.01	04/0407	Mol'endo|Moljendas|Mullintu|mo yan duo
+Chaupimarca	-10.41	-76.46	19/1902
+Paramonga	-10.67	-77.83	15/1502	Hacienda Paramonga|Paramonga Hacienda|Parmonga
+La Peca	-5.61	-78.44	01/0102	La Peca Nueva
+Chancay	-11.57	-77.27	15/1506
+Hualmay	-11.10	-77.61	15/1508
+Monsefú	-6.87	-79.87	14/1401	meng sai fu
+Marcavelica	-4.88	-80.71	20/2006	Marcavelica Hacienda
+San Vicente de Cañete	-13.08	-76.39	15/1505	Canete|Pueblo Nuevo
+Querecotillo	-4.84	-80.65	20/2006
+Guadalupe	-7.25	-79.48	13/1307
+Quillabamba	-12.86	-72.69	08/0809
+Requena	-5.06	-73.85	16/1605
+Santa Ana	-12.87	-72.72	08/0809
+Rioja	-6.06	-77.17	22/2208
+La Banda	-6.49	-76.34	22/2209	La Banda de Shilcayo
+Laredo	-8.09	-78.96	13/1301	Laredo Hacienda
+Yanacancha	-10.67	-76.26	19/1901
+Yauri	-14.79	-71.41	08/0808	Espinar
+Nazca	-14.83	-74.94	11/1103	Nasca|Naska|Placa de Nazca|Plaskowyz Nazca|Provincia de Nazca|Płaskowyż Nazca|na si ka
+Yanacancha	-10.24	-76.65	10/1010	Yanacocha
+Sechura	-5.56	-80.82	20/2008
+Moche	-8.17	-79.01	13/1301
+Ayaviri	-14.89	-70.59	21/2108
+Ilave	-16.08	-69.67	21/2105	Ylave
+Santiago de Cao	-7.96	-79.24	13/1302	sheng de ya ge-de kao
+Huamachuco	-7.80	-78.07	13/1309
+Paiján	-7.73	-79.30	13/1302	baykhan
+Jauja	-11.78	-75.50	12/1204	Khaukha
+Contamana	-7.33	-75.02	16/1606	Contamena
+Virú	-8.42	-78.75	13/1312	Wiru llaqta|bi lu
+Huaura	-11.07	-77.60	15/1508
+Bagua Grande	-5.76	-78.44	01/0107
+El Pedregal	-16.36	-72.19	04/0405
+Huanta	-12.93	-74.25	05/0504	Wanta|awanta|wan ta
+Aguaytía	-9.04	-75.51	25/2503	Puente Aguaytia
+Santa Rosa	-10.92	-74.88	12/1203
+Uchiza	-8.46	-76.46	22/2210	Uchisa
+La Breita	-4.26	-80.89	20/2006	La Brea
+Andahuaylas	-13.66	-73.39	03/0302	Andahuailas|Andahuailasas|Andahuavlas|Andauajlas|Antawaylla|an da wei la si|andahwaylas|andauailasi
+Mala	-12.66	-76.63	15/1505
+Zarumilla	-3.50	-80.27	24/2403
+Atalaya	-10.73	-73.76	25/2502	Teniente Mejie
+Camaná	-16.62	-72.71	04/0402
+San Martín de Pangoa	-11.43	-74.49	12/1206
+San Pedro de Lloc	-7.43	-79.50	13/1307	San Pedro|San Pedro De Jok|San Pedro Lluq|sheng pei de luo de yue ke
+Huarmey	-10.07	-78.15	02/0211	Huarmei|Puerto de Huarmey
+Chongoyape	-6.64	-79.39	14/1401
+San Clemente	-13.67	-76.15	11/1105
+San Antonio	-17.22	-70.93	18/1801
+Pimentel	-6.84	-79.93	14/1401
+Satipo	-11.25	-74.64	12/1206	San Francisco de Satipo
+Minas de Marcona	-15.21	-75.11	11/1103	Marcona|Mina Marcona
+Junín	-11.16	-75.99	12/1205
+Pátapo	-6.73	-79.64	14/1401	Hacienda Patapo|Patapa|Patape
+Bellavista	-7.06	-76.59	22/2202
+Coishco	-9.02	-78.62	02/0218	Coisco|Coshco
+Chicama	-7.84	-79.15	13/1302
+Saposoa	-6.93	-76.77	22/2204
+Santa María	-12.01	-76.89	15/1501
+Tabalosos	-6.35	-76.68	22/2205
+San Ramón	-11.12	-75.36	12/1203	San Roman
+Celendín	-6.87	-78.15	06/0603	sai lun ding|slndyn
+Nauta	-4.51	-73.58	16/1603
+Cono Norte	-16.30	-71.62	04/0401
+Las Nazarenas	-13.15	-74.22	05/0501
+Chota	-6.55	-78.65	06/0604
+Salinera Colán	-5.03	-81.07	20/2005
+Puerto Santa	-8.99	-78.65	02/0218
+Ascope	-7.71	-79.11	13/1302
+Supe	-10.80	-77.71	15/1502
+Eten	-6.91	-79.86	14/1401	Villa Eten
+Lamas	-6.42	-76.53	22/2205
+Motupe	-6.15	-79.71	14/1403
+Pativilca	-10.70	-77.78	15/1502
+Cajabamba	-7.62	-78.05	06/0602
+Bambamarca	-6.68	-78.53	06/0607
+Pilcomayo	-9.05	-77.81	02/0212
+Azángaro	-14.91	-70.20	21/2102	Asangaro|Asankaru|Aswan Q'hari|a sang jia luo
+Vice	-5.42	-80.78	20/2008
+Chilca	-12.52	-76.74	15/1505	Salinas
+San Juan	-15.37	-75.16	11/1103	Puerto San Juan|San Juan de Marcona
+Atuncolla	-15.69	-70.14	21/2101
+Pueblo Nuevo	-5.72	-79.88	14/1403
+Castillo Grande	-9.28	-76.01	10/1006
+Morropón	-5.19	-79.97	20/2004
+Zorritos	-3.68	-80.68	24/2402	Puerto Villar
+La Rinconada Ana Maria (La Rinconada)	-14.63	-69.45	21/2110
+Oxapampa	-10.58	-75.40	19/1903
+Yunguyo	-16.25	-69.08	21/2113
+Supe Puerto	-10.80	-77.74	15/1502	Puerto Supe
+Concepción	-11.92	-75.31	12/1202	Konseps'on|Konsepsjonas|Kunsipsyun|kang sai pu xi weng|kanspshn
+Santa Rosa de Sacco	-11.55	-75.94	12/1208
+Macusani	-14.08	-70.43	21/2103
+Tupac Amaru	-13.71	-76.15	11/1105	Villa Tupac Amaru
+Caballococha	-3.91	-70.52	16/1604	Cabalo Cocha
+Caraz	-9.05	-77.81	02/0212	Caras|Cavas|Karas|Karasas|Qaras|ka la si|kairaza|kalajeu|karasu|karaz|karaz  byrw
+Soritor	-6.14	-77.10	22/2201
+Putina	-14.92	-69.87	21/2110
+Pichari	-12.50	-73.82	08/0809
+Santa Rosa	-6.76	-79.83	14/1401	Santa Rosa Hacienda
+San Lorenzo	-4.82	-76.60	16/1607
+Puquio	-14.70	-74.13	05/0506	Puqure
+Santiago	-14.18	-75.71	11/1101
+Otuzco	-7.90	-78.58	13/1306
+La Pradera	-6.78	-79.89	14/1401
+Salaverry	-8.22	-78.98	13/1301	Puerto de Salaverry
+Chupaca	-12.07	-75.28	12/1209
+San Lucas ( Pueblo Nuevo de Colan)	-4.91	-81.06	20/2005	San Lucas (Pueblo Nuevo De Colan)
+Reque	-6.87	-79.82	14/1401	Tranca de Reque
+Olmos	-5.98	-79.75	14/1403
+Miramar	-8.18	-78.99	13/1301
+Ilabaya	-17.42	-70.51	23/2303
+Sisa	-6.61	-76.69	22/2203	San Jose de Sisa
+Las Lomas	-4.65	-80.25	20/2001
+El Alto	-4.27	-81.22	20/2007
+Quiruvilca	-7.97	-78.20	13/1310	Ouiruvilca
+Lagunas	-5.23	-75.68	16/1602	La Laguna|San Antonio de la Laguna
+Calca	-13.33	-71.95	08/0804	Colca
+Carhuamayo	-10.92	-76.03	12/1205
+Aguas Verdes	-3.48	-80.25	24/2403
+Máncora	-4.11	-81.05	20/2007	Hacienda Mancora|Mancora Hacienda|man ke la
+Subtanjalla	-14.02	-75.76	11/1101
+Yauya	-8.99	-77.29	02/0207
+Ascencion	-12.78	-74.98	09/0901
+Puente Viru	-8.43	-78.78	13/1312
+Campo Verde	-8.48	-74.81	25/2501	Campoverde
+San Luis	-12.08	-76.99	15/1501
+Cocachacra	-17.09	-71.76	04/0407	Cocahacra
+San Jeronimo De Tunan	-11.96	-75.28	12/1201	San Geronimo|San Jeronimo
+Pacanga	-7.17	-79.50	13/1304	Pacahoa
+Juli	-16.22	-69.45	21/2104	Juliaca
+Huancabamba	-5.24	-79.45	20/2003
+La Huaca	-4.91	-80.96	20/2005	Lattuaca
+San Miguel	-13.01	-73.98	05/0505
+Victor Raul	-8.40	-78.82	13/1312
+Horacio Zeballos Gamez	-16.49	-71.51	04/0401
+Pilcomayo	-12.05	-75.25	12/1201	Pilcomay
+Putina	-15.48	-69.43	21/2109	Huata
+Chazuta	-6.57	-76.14	22/2209	Chasuta
+San Antonio del Estrecho	-2.45	-72.67	16/1608	Estrecho
+Buenos Aires	-5.27	-79.97	20/2004	Buenos Aires Hacienda
+San Ignacio	-5.15	-79.00	06/0609
+Morococha	-11.59	-76.06	12/1208
+Los Aquijes	-14.10	-75.69	11/1101
+Hacienda Huancane	-15.82	-70.89	21/2107	Huancane|Huancane Hacienda
+Pacocha	-17.65	-71.34	18/1803	Pacoch
+La Legua - San Jacinto	-5.24	-80.66	20/2001	La Legua|La Legua Hacienda|La Legua-San Jacinto
+Huancané	-15.20	-69.76	21/2106	Huankjane|Uankane|Wankani|Wankani llaqta|wan ka nei
+Urubamba	-13.30	-72.12	08/0813
+Mochumí	-6.54	-79.86	14/1403	Muchumi
+Villa Rica	-10.74	-75.27	19/1903
+San José	-6.74	-79.83	14/1401
+Coracora	-15.03	-73.78	05/0507
+Crucero	-14.36	-70.02	21/2103
+Talavera	-13.65	-73.43	03/0302
+Huanchaquito Alto	-8.09	-79.10	13/1301
+Tabaloslos	-6.39	-76.63	22/2205
+Cajaruro	-5.74	-78.43	01/0107	Cajarura
+Jepelacio	-6.12	-76.95	22/2201	Jepelecio
+Torata	-17.08	-70.84	18/1801
+Túcume	-6.51	-79.86	14/1403	Tucumo
+San Juan Bautista	-14.01	-75.74	11/1101	Juan Bautista|San Juan
+Ambo	-10.13	-76.20	10/1002
+Perené	-10.95	-75.23	12/1203	Hacienda Perene
+Sicaya	-12.02	-75.28	12/1201
+Mazamari	-11.33	-74.53	12/1206	Mazamani
+Acolla	-11.73	-75.55	12/1204
+Santiago de Chuco	-8.14	-78.17	13/1310
+Huicungo	-7.32	-76.78	22/2206
+Picota	-6.92	-76.33	22/2207
+Mórrope	-6.54	-80.01	14/1403
+Fonavi	-14.03	-75.74	11/1101	Fonavi  ( La Angostura)
+Pangoa	-12.12	-73.00	08/0809	Pangos|Pongos-Casa
+San Jose De Sisa	-6.61	-76.69	22/2203
+Quilmaná	-12.95	-76.38	15/1505	Quillmana
+Segunda Jerusalén - Azunguillo	-5.99	-77.28	22/2208
+El Triunfo ( El Cruce)	-16.49	-71.85	04/0401
+Punta de Bombón	-17.17	-71.79	04/0407	Bombon|La Punta
+Oyotún	-6.84	-79.30	14/1401	Oyontun
+Bellavista	-5.67	-78.68	06/0608
+Paragsha- San Andres - Jose Carlos Mariategui	-10.67	-76.27	19/1901	Paragsha
+Hacienda Pucala	-6.78	-79.60	14/1401	Pucala
+Oyón	-10.67	-76.77	15/1509
+Végueta	-11.02	-77.64	15/1508
+Sayán	-11.13	-77.19	15/1508	San Jeronimo de Sayan
+Jayanca	-6.39	-79.82	14/1403
+Monte Israel	-3.88	-71.44	16/1604	Alto Monte de Israel|Monte de Israel
+Lluta	-16.01	-72.01	04/0405
+San Agustin	-11.99	-75.24	12/1201	San Agustin de Cajas
+Yanahuanca	-10.52	-76.50	19/1902
+Bernal	-5.45	-80.75	20/2008
+Palpa	-14.53	-75.19	11/1104
+Anta	-13.47	-72.15	08/0803
+La Matanza	-5.21	-80.09	20/2004
+Huayucachi	-12.14	-75.22	12/1201
+Asentamiento Humano Nicolas de Pierola	-11.94	-76.71	15/1501
+Barranca	-4.83	-76.68	16/1607
+Pueblo Nuevo	-7.19	-79.52	13/1304	Pueblo Nuevo de Ildefonso|Pueblo Nuevo de San Ildefonso
+San Pedro de Cajas	-11.25	-75.86	12/1207	Cajas|San Pedro de Cacas
+San Bartolo	-12.38	-76.78	15/1501
+Yura	-16.25	-71.68	04/0401	Balneario de Yura
+Orcopampa	-15.27	-72.34	04/0404
+San Jerónimo	-13.65	-73.36	03/0302	San Geronimo
+Pedro Ruiz Gallo	-5.95	-77.98	01/0103
+Pampas	-12.40	-74.87	09/0907	Pampasas|pan pa si
+Caleta de Carquín	-11.09	-77.63	15/1508	Carquin
+Ramón Castilla	-4.26	-69.96	16/1604
+Nuevo Sullana	-4.92	-80.73	20/2006	Nuevo  Sullana
+Papayal	-4.08	-80.74	24/2402
+Urcos	-13.69	-71.62	08/0812
+Salitral	-4.86	-80.68	20/2006
+Desaguadero	-16.57	-69.04	21/2104
+San Miguel de Cauri	-10.14	-76.62	10/1010
+Ayabaca	-4.64	-79.71	20/2002
+Yungay	-9.14	-77.74	02/0220
+Pampa de Tate	-14.15	-75.69	11/1101	Pachacute
+Huasahuasi	-11.27	-75.65	12/1207
+Tinyahuarco	-10.77	-76.28	19/1901	Fundicion de Tinyahuarco|La Fundicion|Smelter|Tinllahuarco
+Carhuaz	-9.28	-77.64	02/0206
+Tambo	-14.80	-73.92	05/0506
+Alto Salaverry	-8.19	-78.99	13/1301
+Urb. Santo Domingo	-11.88	-77.03	15/1501
+Ricardo Palma	-11.92	-76.66	15/1507
+Islay (Matarani)	-17.00	-72.10	04/0407
+La Unión	-9.83	-76.80	10/1003
+Lampa	-15.35	-70.37	21/2107
+Llongasora	-15.64	-71.30	04/0405
+Santa Rosa	-12.69	-73.74	05/0505
+Río Grande	-14.52	-75.20	11/1104
+Santa Cruz De Succhabamba	-6.63	-78.95	06/0613
+Huarancante	-15.77	-71.46	04/0405
+Ayna	-12.65	-73.92	05/0504
+Llata	-9.42	-76.78	10/1005
+Chivay	-15.64	-71.60	04/0405
+Matucana	-11.85	-76.40	15/1507
+Pomabamba	-8.83	-77.47	02/0216
+Mosoc Cancha	-14.29	-71.09	08/0806
+Machupicchu	-13.16	-72.52	08/0813
+Acarí	-15.42	-74.61	04/0403
+Huarichancara	-15.64	-71.06	04/0405
+Paucartambo	-10.77	-75.81	19/1901
+Vizcachane	-15.81	-71.20	04/0405
+Huari	-9.35	-77.17	02/0210
+Iberia	-11.41	-69.49	17/1703
+Kimbiri	-12.62	-73.79	05/0505
+Saquena	-4.67	-73.52	16/1605
+Jatun Orcochiri	-15.75	-71.35	04/0405
+Pucara	-15.98	-71.46	04/0401
+Santa Lucía	-15.70	-70.61	21/2107
+Tablazo Norte	-5.38	-80.76	20/2001
+Cascas	-7.48	-78.82	13/1311
+Huayna Alcalde	-14.27	-71.10	08/0806
+Nuñoa	-14.48	-70.64	21/2108
+Jayune	-15.56	-71.30	04/0405
+Chuquitira	-17.29	-70.04	23/2304
+Orcotuna	-11.97	-75.31	12/1202
+Santo Tomas	-14.45	-72.08	08/0807
+Pujocucho	-17.15	-70.36	23/2302
+Ccaquiracunca	-14.28	-71.45	08/0805
+Huepetuhe	-12.99	-70.53	17/1702
+Palianñuñas	-12.04	-75.19	12/1201
+Callanca	-14.18	-71.14	08/0806
+Oropesa	-13.59	-71.76	08/0812
+Huamancaca Chico	-12.08	-75.25	12/1209
+Santa Rita de Siguas	-16.50	-72.09	04/0401
+Independencia	-11.99	-77.05	15/1501
+Layo	-14.49	-71.16	08/0805
+Conchopata	-14.47	-71.20	08/0805
+Langui	-14.43	-71.27	08/0805
+Cahuanuyo	-14.34	-71.46	08/0805
+Yanaoca	-14.22	-71.43	08/0805
+Chignayhua	-14.25	-71.44	08/0805
+Ccolo	-15.51	-71.49	04/0405
+Pampamarca	-14.15	-71.46	08/0805
+Checca	-14.47	-71.39	08/0805
+Mosoc Llacta	-14.12	-71.47	08/0802
+Tungasuca	-14.16	-71.48	08/0805
+Limoncarro	-7.30	-79.42	13/1307
+Huangala	-4.84	-80.60	20/2006
+Maranganí	-14.36	-71.17	08/0806
+Sandia	-14.32	-69.47	21/2112
+Puerto Rosario de Laberinto	-12.72	-69.59	17/1701
+Cerro Verde	-16.45	-71.62	04/0401
+San Alejandro	-8.83	-75.21	25/2503
+Cullcuyre	-14.09	-71.33	08/0806
+Jayobamba	-14.09	-71.34	08/0806
+Mazuko	-13.10	-70.37	17/1701
+Florida ( Pomacochas)	-5.83	-77.97	01/0103
+Lima Pampa	-14.09	-71.34	08/0806
+Ccuntuma	-14.13	-71.41	08/0806
+Queromarca	-14.18	-71.38	08/0806
+San Pablo	-14.20	-71.32	08/0806
+Qquea	-14.18	-71.36	08/0806
+Combapata	-14.10	-71.43	08/0806
+Tinta	-14.14	-71.41	08/0806
+Checacupe	-14.03	-71.45	08/0806
+Candarave	-17.27	-70.25	23/2302
+Quilahuani	-17.32	-70.26	23/2302
+Tarata	-17.47	-70.03	23/2304
+Ayapata	-13.78	-70.32	21/2103
+Huancullani	-16.63	-69.32	21/2104
+Ollantaytambo	-13.26	-72.26	08/0813
+Pisac	-13.42	-71.85	08/0804
+Taquile	-15.77	-69.68	21/2101
+Totorales	-17.41	-70.37	23/2302
+San José	-8.34	-74.60	25/2501
+Chipispaya	-17.50	-70.22	23/2304
+Taraco	-15.30	-69.98	21/2106
+San Juan de la Virgen	-3.63	-80.43	24/2401
+San Juan	-8.32	-74.60	25/2501
+Cojata	-15.02	-69.37	21/2106
+Huatasani	-15.06	-69.80	21/2106
+Papaplaya	-6.21	-75.78	22/2209
+San Francisco	-8.28	-74.64	25/2501
+Ticlacayán	-10.53	-76.16	19/1901
+Paracas	-13.87	-76.27	11/1105
+San Pablo de Pillao	-9.79	-76.00	10/1001
+Pinto Recodo	-6.38	-76.60	22/2205
+Ite	-17.86	-70.97	23/2303
+San Juan de Iris	-11.68	-76.52	15/1507
+Calderones	-14.16	-75.70	11/1101
+Cultambo	-7.33	-79.43	13/1307
+La Soledad	-8.03	-77.47	13/1308
+Locumba	-17.61	-70.76	23/2303
+Alto de la Cruz	-5.35	-80.77	20/2001
+El Carmen	-13.97	-75.73	11/1101
+Vilcabamba	-14.08	-72.63	03/0307
+Vilavila	-15.19	-70.66	21/2107
+Buena Vista	-11.55	-77.25	15/1506
+Sondor	-5.32	-79.41	20/2003
+Alerta	-11.66	-69.24	17/1703
+Challas	-8.44	-77.32	13/1308
+Suyo	-4.51	-80.00	20/2002
+Santa Isabel	-6.48	-79.96	14/1403
+San Pablo	-6.81	-76.57	22/2202
+Cancha Cancha	-13.61	-74.31	05/0502
+Mavila	-11.93	-69.12	17/1701
+Chavin de Pariarca	-9.42	-76.77	10/1005
+Corcona	-11.91	-76.58	15/1507
+Sacsamarca	-13.94	-74.31	05/0503
+Cayna	-10.27	-76.39	10/1002
+Colasay	-5.98	-79.07	06/0608
+El Ñuro	-4.22	-81.17	20/2007
+Yamango	-5.18	-79.75	20/2004
+Buena Vista	-8.48	-78.63	13/1312
+Sausal	-5.08	-80.21	20/2004
+Palca	-15.24	-70.60	21/2107
+Surco	-11.88	-76.44	15/1507
+Llama	-6.51	-79.12	06/0604
+San Vicente de Paúl	-7.00	-77.92	13/1303
+Comas	-11.72	-75.08	12/1202
+Llusco	-14.34	-72.11	08/0807
+Jambur	-4.61	-79.94	20/2002
+Collazos	-14.00	-75.77	11/1101
+Ingenio	-11.89	-75.27	12/1201
+Huaquirca	-14.34	-72.89	03/0303
+Capachica	-15.64	-69.83	21/2101
+Poroy	-13.50	-72.04	08/0801
+Usquil	-7.82	-78.42	13/1306
+Iñapari	-10.95	-69.58	17/1703
+Longar	-6.39	-77.55	01/0106
+El Papayo	-5.00	-80.32	20/2001
+Yacango	-17.09	-70.86	18/1801
+La Pareja	-5.31	-79.74	20/2004
+Caleta Vidal	-10.86	-77.70	15/1502
+Livitaca	-14.31	-71.69	08/0807
+Ocoto Alto	-4.95	-80.39	20/2001
+San Luis de Shuaro	-10.89	-75.29	12/1203
+Chaca	-12.78	-74.21	05/0504
+San José de Saramuro	-4.72	-74.92	16/1603
+Chinchaypujio	-13.63	-72.23	08/0803
+Shilla	-9.23	-77.63	02/0206
+Las Palmas	-6.53	-76.34	22/2209
+Arahuante	-5.31	-75.72	16/1602
+Andabamba	-12.70	-74.62	09/0905
+Asunción	-7.32	-78.52	06/0601
+El Tambo	-4.89	-81.00	20/2005
+Punta Arena	-4.97	-80.54	20/2001
+Ranrahirca	-9.17	-77.72	02/0220
+Utao	-9.76	-76.21	10/1001
+Maco	-11.49	-75.55	12/1207
+Pacayhua	-9.99	-76.53	10/1001
+Huanca	-16.03	-71.88	04/0405
+Maldonadillo	-10.74	-73.72	25/2502
+Mariscal Benavides	-6.39	-77.50	01/0106
+Carampa	-13.65	-74.24	05/0510
+Francisco de Orellana	-3.41	-72.77	16/1601
+Quequeña	-16.56	-71.45	04/0401
+Carumas	-16.81	-70.69	18/1801
+Otoca	-14.49	-74.69	05/0506
+Cochabamba	-9.79	-76.16	10/1001
+Ledoy	-7.13	-76.65	22/2202
+Atacocha	-10.57	-76.21	19/1901
+Huaja	-6.60	-76.74	22/2203
+Cayara	-13.80	-73.99	05/0510
+Pacarán	-12.87	-76.05	15/1505
+Yarusyacán	-10.49	-76.20	19/1901
+Mocán	-7.66	-79.24	13/1302
+Puerto Ocopa	-11.14	-74.31	12/1206
+Yanas	-9.16	-76.80	02/0210
+Vilcabamba	-9.78	-76.18	10/1001
+Pajarillo	-7.18	-76.69	22/2206
+Huanipaca	-13.49	-72.93	03/0301
+Puquina	-16.62	-71.18	18/1802
+Pusi	-15.44	-69.93	21/2106
+Maca	-15.64	-71.77	04/0405
+San Juan	-7.29	-78.50	06/0601
+San Miguel de Eneñas	-10.75	-75.22	19/1903
+Arapa	-15.14	-70.11	21/2102
+Parcoy	-8.04	-77.48	13/1308
+Tournavista	-8.93	-74.71	10/1009
+Acostambo	-12.37	-75.05	09/0901
+Querocotillo	-6.27	-79.04	06/0606
+Apongo	-14.01	-73.93	05/0510
+Yanamuclo	-11.87	-75.38	12/1202
+San Bartolomé	-11.91	-76.53	15/1507
+Cabanilla	-15.62	-70.35	21/2107
+Oventeni	-10.75	-74.22	25/2502
+Sallique	-5.66	-79.32	06/0608
+San Jacinto	-16.59	-72.71	04/0402
+San Pedro de Coris	-12.58	-74.41	09/0905
+Yanas	-9.71	-76.75	10/1003
+Chijichaya	-16.17	-69.69	21/2105
+Huachocolpa	-13.03	-74.95	09/0901
+Pacllón	-10.23	-77.07	02/0205
+Tulin	-14.64	-75.07	11/1103
+Huacapampa	-6.93	-78.13	06/0603
+Tumpa	-9.17	-77.67	02/0220
+Asia	-12.78	-76.56	15/1505
+Casa Blanqueada	-3.74	-80.45	24/2401
+Huaccana	-13.39	-73.69	03/0306
+Salamanca	-7.82	-79.27	13/1302
+San Genaro	-13.19	-75.14	09/0904
+Rosario	-12.62	-73.85	05/0505
+La Quebrada	-4.96	-80.58	20/2001
+San Cristobal	-16.74	-70.71	18/1801
+Pachachupan	-9.79	-76.10	10/1001
+Iguara	-14.37	-69.50	21/2112
+Calana	-17.94	-70.19	23/2301
+Challabamba	-13.21	-71.65	08/0811
+Ondores	-11.08	-76.15	12/1205
+Canchaque	-5.38	-79.61	20/2003
+Codo del Pozuzo	-9.67	-75.46	10/1009
+Cabuyal	-3.72	-80.44	24/2401
+Paucas	-9.15	-76.90	02/0210
+La Raya	-6.52	-79.84	14/1403
+Sitabamba	-8.02	-77.73	13/1310
+Acopampa	-9.29	-77.63	02/0206
+Queropalca	-10.18	-76.80	10/1010
+Andabamba	-10.01	-76.24	10/1001
+Ccapi	-13.85	-72.08	08/0810
+Dos Palmas	-13.72	-75.96	11/1105
+Santa Cruz	-6.61	-76.73	22/2203
+Puente de Los Serranos	-4.78	-80.61	20/2006
+San Regis	-4.51	-73.90	16/1603
+Huántar	-9.45	-77.18	02/0210
+Miraflores	-5.17	-80.61	20/2001
+Kishuara	-13.69	-73.12	03/0302
+La Pampa	-8.66	-77.90	02/0209
+Quishuar	-12.24	-74.78	09/0907
+Huanca Huanca	-12.92	-74.61	09/0903
+Yumbatos	-6.32	-76.30	22/2205
+Mariscal Castilla	-7.30	-79.41	13/1304
+Muruhuay	-11.35	-75.65	12/1207
+Shelby	-10.81	-76.22	19/1901
+Huaynacotas	-15.13	-72.81	04/0408
+Julcan	-11.76	-75.44	12/1204
+San Cristóbal	-11.73	-76.06	12/1208
+Aija	-9.78	-77.61	02/0202
+Yauli	-11.71	-75.47	12/1204
+Bambamarca	-7.44	-77.69	13/1303
+Zúngaro Cocha	-3.83	-73.36	16/1601
+Chuquis	-9.68	-76.71	10/1003
+Ocros	-10.40	-77.40	02/0214
+La Horca	-4.78	-80.59	20/2006
+Las Canteras	-6.72	-79.60	14/1401
+Uco	-9.19	-76.93	02/0210
+La Quinua	-10.62	-76.18	19/1901
+Huacachi	-9.32	-76.94	02/0210
+Mazo Cruz	-16.74	-69.72	21/2105
+Carhuacallanga	-12.35	-75.20	12/1201
+Chongos Alto	-12.31	-75.29	12/1201
+Río Chari Alto	-11.09	-74.65	12/1206
+Sama Grande	-17.79	-70.50	23/2301
+Cabana	-15.65	-70.32	21/2111
+Santa Cruz	-8.55	-76.28	22/2210
+Huata	-15.62	-69.97	21/2101
+Ocuviri	-15.11	-70.91	21/2107
+Casacancha	-12.79	-74.63	09/0902
+Cerrillo	-7.13	-78.49	06/0601
+Compañia	-13.07	-74.25	05/0501
+Sapillica	-4.78	-79.98	20/2002
+Cambrune	-16.82	-70.68	18/1801
+Ispacas	-15.76	-72.92	04/0406
+Huaytará	-13.60	-75.35	09/0906
+San Damián	-12.02	-76.39	15/1507
+Varillal	-3.88	-73.34	16/1601
+Villa El Milagro	-6.90	-79.84	14/1401
+Julcamarca	-13.01	-74.44	09/0903
+Santa Elena	-5.32	-80.78	20/2001
+Sunchubamba	-7.48	-78.40	06/0601
+Cumbibirá	-5.29	-80.73	20/2001
+Puerto Huarmey	-10.10	-78.17	02/0211
+Aquia	-10.07	-77.14	02/0205
+Quinches	-12.31	-76.14	15/1510
+Sallacconi	-14.14	-69.99	21/2103
+Cachora	-13.51	-72.81	03/0301
+Paccha	-12.00	-75.21	12/1201
+Roaboya	-7.76	-74.93	16/1606
+San Rafael	-4.99	-80.60	20/2001
+Simbal	-7.98	-78.81	13/1301
+Urpay	-7.80	-78.08	13/1309
+Conima	-15.46	-69.44	21/2109
+El Sol	-11.04	-77.59	15/1508
+Huancas	-6.17	-77.86	01/0101
+Yauyucán	-6.68	-78.82	06/0613
+Rapayan	-9.21	-76.76	02/0210
+Manchaybamba	-13.59	-73.33	03/0302
+Progreso Bajo	-4.96	-80.52	20/2001
+Capachique	-7.87	-78.31	13/1306
+Laramarca	-13.95	-75.04	09/0906
+Ahuaycha	-12.41	-74.89	09/0907
+Mariátegui	-6.71	-79.86	14/1403
+Angasmarca	-10.24	-76.23	10/1002
+Cochas	-10.03	-76.50	10/1001
+Garbanzal	-3.61	-80.44	24/2401
+Pueblo Libre	-4.94	-80.26	20/2001
+Dos de Mayo	-7.18	-77.06	22/2206
+Alto Perú	-8.95	-78.58	02/0218
+Honoria	-8.77	-74.71	10/1009
+Huaribamba	-12.28	-74.94	09/0907
+Paucarbamba	-12.55	-74.53	09/0905
+Pueblo Nuevo	-5.24	-79.99	20/2004
+Masma	-11.79	-75.43	12/1204
+Santa Elena	-6.03	-74.09	16/1605
+Esperanza Baja	-11.44	-77.22	15/1506
+Ucrania	-5.95	-77.28	22/2208
+Caracoto	-15.57	-70.10	21/2111
+Buenos Aires	-6.79	-76.33	22/2207
+Umachiri	-14.85	-70.75	21/2108
+Las Pirias	-5.63	-78.85	06/0608
+Chalamarca	-6.50	-78.48	06/0604
+Incuyo	-15.25	-73.57	05/0507
+Pucayacu	-8.75	-76.12	10/1006
+Pólvora	-7.91	-76.67	22/2210
+Malingas	-4.95	-80.25	20/2001
+Mosca	-10.34	-76.29	10/1002
+Alto Perú	-6.30	-77.10	22/2201
+Calca	-11.30	-75.71	12/1207
+Nuevo Reque	-6.88	-79.82	14/1401
+Cucho	-9.90	-76.02	10/1008
+Ocobamba	-13.48	-73.56	03/0306
+Masanca	-7.38	-79.48	13/1307
+Trita	-6.15	-78.01	01/0105
+Pedregal Chico	-5.30	-80.70	20/2001
+Paca	-11.71	-75.52	12/1204
+Pilcuyo	-16.11	-69.55	21/2105
+Angaiza	-5.82	-77.39	22/2208
+Juzgara	-5.29	-79.47	20/2003
+La Florida	-5.95	-77.34	22/2208
+La Traposa	-6.42	-79.57	14/1402
+Lachaqui	-11.55	-76.63	15/1504
+San António	-3.81	-71.57	16/1604
+Zapatero	-6.53	-76.49	22/2205
+Sayapullo	-7.60	-78.47	13/1311
+Cocachacra	-11.91	-76.54	15/1507
+Coronado	-5.47	-80.73	20/2008
+Matará	-7.25	-78.26	06/0601
+Totoroma	-16.76	-69.36	21/2104
+Mariscal Cáceres	-12.53	-74.93	09/0901
+Pativilca	-6.46	-79.67	14/1402
+Unión Capiri	-11.09	-74.70	12/1206
+Acos	-13.95	-71.74	08/0802
+Huaracayo	-11.35	-75.63	12/1207
+Socos	-13.21	-74.29	05/0501
+Huanta	-3.49	-72.05	16/1604
+Huasimal	-5.15	-80.17	20/2004
+Huachos	-13.22	-75.53	09/0904
+Molinos	-11.74	-75.45	12/1204
+Poroto	-8.01	-78.77	13/1301
+Dos de Mayo	-6.72	-77.80	01/0101
+Huanuara	-17.31	-70.32	23/2302
+Linderos	-5.69	-78.80	06/0608
+Sion	-7.67	-76.79	22/2206
+Chipe	-4.81	-78.30	01/0102
+Inguer	-6.25	-79.07	06/0606
+San Juan de La Libertad	-11.25	-75.69	12/1207
+Tuti	-15.53	-71.55	04/0405
+Canchayllo	-11.80	-75.72	12/1204
+Boza	-11.58	-77.20	15/1506
+El Cardo	-16.60	-72.73	04/0402
+Aucayo	-3.86	-73.15	16/1601
+Jecuán	-11.47	-77.27	15/1506
+Nuevo Celedin	-6.59	-76.54	22/2205
+Ticaco	-17.45	-70.05	23/2304
+Nueva Vida	-5.55	-76.69	16/1602
+Tintay	-13.96	-73.19	03/0304
+Turpo	-13.79	-73.47	03/0302
+Viscas	-9.14	-76.84	02/0210
+Yuyapichis	-9.63	-74.97	10/1009
+Chosgón	-5.93	-78.01	01/0103
+Pampa Elera Alta	-4.71	-80.12	20/2001
+Sabaino	-14.31	-72.95	03/0303
+Sancor	-4.99	-80.16	20/2004
+Puerta Pulache	-4.74	-80.16	20/2001
+Villa Capiri	-11.13	-74.67	12/1206
+Vischongo	-13.59	-74.00	05/0511
+Arirahua	-15.66	-72.94	04/0406
+Huasicaj	-6.22	-79.29	14/1402
+Ricrán	-11.54	-75.52	12/1204
+San Roque de Cumbaza	-6.39	-76.44	22/2205
+Aricapampa	-7.81	-77.72	13/1309
+Huachis	-9.41	-77.10	02/0210
+Paccaritambo	-13.76	-71.96	08/0810
+Quispe	-6.21	-78.29	01/0105
+Cayumba	-9.48	-75.95	10/1006
+Huabal	-5.61	-78.90	06/0608
+Llapa	-6.98	-78.81	06/0611
+Vilque	-15.77	-70.26	21/2101
+Amashca	-9.24	-77.65	02/0206
+Maranura	-12.96	-72.66	08/0809
+Santa Ana de Huaycahuacho	-14.23	-73.96	05/0506
+Singo	-5.28	-79.48	20/2003
+Umamarca	-14.05	-73.57	03/0302
+Chingas	-9.12	-76.99	02/0203
+Mantaro	-12.32	-73.94	08/0809
+Pallar Alto	-7.76	-77.91	13/1309
+Tolón	-7.30	-79.30	06/0605
+Chimbán	-6.25	-78.48	06/0604
+Chojata	-16.39	-70.73	18/1802
+Sarín	-7.91	-77.90	13/1309
+Cruz Blanca	-3.67	-80.42	24/2401
+Quiñota	-14.31	-72.14	08/0807
+La Viña	-5.05	-80.16	20/2004
+Llacllin	-10.07	-77.62	02/0217
+Pachaconas	-14.22	-73.02	03/0303
+La Viña	-6.37	-79.76	14/1403
+Pacherrez	-6.78	-79.53	14/1401
+Cacachaqui	-11.83	-76.38	15/1507
+La Colorada	-6.49	-80.00	14/1403
+Quio	-10.22	-76.37	10/1002
+Catache	-6.67	-79.03	06/0613
+Salala	-5.11	-79.47	20/2003
+Colca	-13.71	-74.03	05/0510
+Caracucho	-6.48	-79.95	14/1403
+Santa Bárbara	-13.07	-76.45	15/1505
+Sorochuco	-6.91	-78.26	06/0603
+Ayamarca	-14.00	-75.05	09/0906
+San Juan	-14.66	-74.20	05/0506
+Mayocc	-12.81	-74.39	09/0905
+Vilcabamba	-11.36	-75.63	12/1207
+Ichupampa	-15.65	-71.69	04/0405
+Acco	-12.93	-74.03	05/0505
+Huandoval	-8.33	-77.97	02/0215
+La Portada de la Sierra	-7.34	-79.38	13/1307
+Rondos	-9.98	-76.69	10/1010
+Salpo	-8.01	-78.61	13/1306
+Alegría	-12.12	-69.12	17/1701
+Mache	-8.03	-78.54	13/1306
+Miricharo	-11.01	-75.01	12/1203
+Progreso	-14.07	-72.48	03/0307
+Vista Alegre	-7.36	-78.55	06/0601
+Totorabamba	-13.54	-73.66	03/0306
+Leoncio Prado	-6.98	-76.26	22/2207
+Pancan	-11.75	-75.49	12/1204
+Paucar	-10.37	-76.45	19/1902
+San Lorenzo	-5.54	-78.82	06/0608
+Nueva Esperanza	-3.64	-80.61	24/2402
+Los Angeles	-5.94	-77.01	22/2201
+Santa Rosa Alta	-13.10	-76.39	15/1505
+La Pampa	-16.49	-71.52	04/0401
+Hatumplaya	-5.85	-77.24	22/2201
+Huanchuy	-9.36	-78.15	02/0208
+Huaypira	-4.64	-80.54	20/2006
+Iscos	-12.10	-75.29	12/1209
+Sobraya	-17.99	-70.20	23/2301
+Circamarca	-13.73	-74.12	05/0510
+Magdalena	-6.37	-77.90	01/0101
+Aramachay	-11.92	-75.41	12/1204
+Cachinche	-6.52	-79.81	14/1402
+Chaccrampa	-13.96	-73.61	03/0302
+Cullashpampa	-9.01	-77.81	02/0212
+Moya	-12.42	-75.15	09/0901
+Santa Dominguita	-14.27	-75.67	11/1101
+Tranca Sasape	-6.49	-79.94	14/1403
+Huasicancha	-12.33	-75.28	12/1201
+Pampa Elera Baja	-4.70	-80.15	20/2001
+Pomacocha	-14.08	-73.59	03/0302
+Tirapata	-14.95	-70.40	21/2102
+Madrigal	-15.61	-71.81	04/0405
+Pampachiri	-14.19	-73.54	03/0302
+Betania	-11.05	-73.75	12/1206
+Chamaca	-14.30	-71.85	08/0807
+Junín Pablo	-8.85	-74.20	25/2501
+Nueva Luz	-11.47	-73.03	08/0809
+Yupán	-8.61	-77.97	02/0209
+Chambara	-12.03	-75.37	12/1202
+Espindola	-4.64	-79.49	20/2002
+Arin	-13.31	-72.01	08/0804
+La Huaca	-11.53	-77.20	15/1506
+Zapotal	-5.40	-78.70	06/0609
+Acobamba	-9.14	-77.74	02/0220
+Pampas del Carmen	-9.58	-76.80	10/1005
+Barraza	-8.11	-78.97	13/1301
+Chinchán	-10.47	-76.15	19/1901
+Cuchumbaya	-16.75	-70.69	18/1801
+Mejía	-17.10	-71.91	04/0407
+Huasta	-10.12	-77.15	02/0205
+Huertas	-11.76	-75.47	12/1204
+Menocucho	-8.02	-78.84	13/1301
+Huambo	-6.43	-77.54	01/0106
+Marcas	-12.89	-74.40	09/0902
+Nauta	-6.66	-76.73	22/2203
+Cupisa	-13.68	-73.28	03/0302
+Huayllapampa	-10.06	-77.54	02/0217
+Llapo	-8.51	-78.04	02/0215
+Macuaco	-6.80	-79.24	14/1401
+Sacsamarca	-11.41	-75.72	12/1207
+San José de Andaychagua	-11.75	-76.01	12/1208
+Puerto América	-4.73	-77.06	16/1607
+Insculas	-5.76	-79.86	14/1403
+Puyca	-15.06	-72.69	04/0408
+Congalla	-12.96	-74.49	09/0902
+Tingo de Saposoa	-7.09	-76.64	22/2204
+Surpampa	-4.43	-79.93	20/2002
+Pilpichaca	-13.33	-74.98	09/0906
+Vinchos	-13.24	-74.35	05/0501
+Ciudad De Dios	-7.30	-79.48	13/1307
+San Cristobal de Jacas Chico	-9.89	-76.50	10/1011
+Macabí Alto	-7.72	-79.37	13/1302
+Naranjitos	-5.82	-78.28	01/0107
+Cospán	-7.43	-78.54	06/0601
+Paccha	-11.85	-75.51	12/1204
+Santo Domingo	-8.10	-78.91	13/1301
+Chapaya	-5.19	-79.43	20/2003
+Palo	-13.13	-76.30	15/1505
+Anta	-12.27	-74.96	09/0907
+Concacha	-13.55	-72.80	03/0301
+Mamara	-14.23	-72.59	03/0307
+Canis	-10.34	-77.17	02/0205
+Humay	-13.72	-75.89	11/1105
+Quilcata	-15.25	-73.45	05/0508
+Ochonga	-11.32	-75.76	12/1207
+Quichuas	-12.47	-74.77	09/0907
+Yambrasbamba	-5.74	-77.92	01/0103
+Mito	-11.94	-75.34	12/1202
+Otuto	-7.52	-78.07	06/0602
+Chuco	-7.32	-78.09	06/0610
+San Antonio de Cheni	-11.27	-73.69	12/1206
+Canelos	-7.06	-75.11	16/1606
+Puerto Enrique	-5.92	-74.84	16/1605
+Sacuaya	-16.76	-70.71	18/1801
+Pona Alta	-5.90	-78.36	01/0107
+Annape	-6.52	-80.00	14/1403
+Bellavista	-11.27	-74.66	12/1206
+Colaya	-6.08	-79.51	14/1403
+Mirgas	-9.08	-77.09	02/0203
+Quichas	-10.58	-76.77	15/1509
+Costa Rica	-7.27	-76.67	22/2206
+La Morada	-8.79	-76.25	10/1007
+Callanmarca	-12.87	-74.62	09/0903
+Lucma	-7.64	-78.55	13/1311
+Solecape	-6.59	-79.93	14/1403
+Tiruntán	-7.94	-74.84	16/1606
+Calango	-12.53	-76.54	15/1505
+Monte Hermoso	-6.47	-79.96	14/1403
+Lambrama	-13.87	-72.77	03/0301
+Tutumberos	-5.34	-78.45	01/0102
+Huarán	-13.31	-72.03	08/0804
+Llacanora	-7.19	-78.43	06/0601
+Yanaca	-14.23	-73.16	03/0304
+Ayahuasi	-15.15	-72.74	04/0408
+La Merced	-12.79	-74.36	09/0905
+Piedra Blanca	-17.97	-70.18	23/2301
+Santa Barbara de Carhuacayan	-11.20	-76.29	12/1208
+Chavin	-9.43	-77.53	02/0201
+Miraflores	-5.91	-77.37	22/2208
+Monte Bello	-6.17	-75.17	16/1606
+Oidor	-3.72	-80.46	24/2401
+Poyentimari	-12.33	-72.89	08/0809
+Yavirironi	-11.08	-74.72	12/1206
+Huanchar	-11.87	-75.32	12/1202
+Incahuasi	-6.24	-79.32	14/1402
+La Victoria	-7.14	-76.74	22/2206
+Soledad	-5.66	-76.57	16/1602
+Buena Vista	-13.69	-73.48	03/0302
+Llocllapampa	-11.82	-75.62	12/1204
+Mayas	-8.27	-77.66	02/0215
+Santa Cruz	-13.08	-76.44	15/1505
+Esquena	-13.93	-69.95	21/2103
+San Pedro	-5.09	-80.03	20/2004
+Los Medanos	-16.49	-71.82	04/0401
+Choccecancha	-13.68	-73.26	03/0302
+Oxahuay	-4.56	-79.78	20/2002
+Palo Blanco	-5.40	-79.81	20/2004
+Accomarca	-13.80	-73.90	05/0511
+Cruz Pampa	-9.71	-76.77	10/1003
+Huantashiri	-11.21	-74.52	12/1206
+Casa Blanca	-13.03	-76.46	15/1505
+Niepos	-6.93	-79.13	06/0611
+Paras	-13.55	-74.63	05/0502
+Cauday	-7.57	-78.07	06/0602
+Puno	-14.15	-75.71	11/1101
+Cajacay	-10.16	-77.44	02/0205
+Herbay Bajo	-13.13	-76.40	15/1505
+Marca	-10.09	-77.47	02/0217
+Maya	-9.29	-77.68	02/0206
+Chiara	-14.09	-71.40	08/0806
+La Peña	-3.67	-80.45	24/2401
+Quillupampa	-8.19	-78.05	13/1310
+Tamboya	-5.17	-79.78	20/2004
+Curimarca	-11.58	-75.33	12/1204
+Dos Unidos	-7.18	-76.51	22/2202
+Ambato	-12.75	-74.82	09/0901
+Miraflores	-4.84	-80.69	20/2006
+Caraybamba	-14.38	-73.16	03/0304
+San Pedrillo	-4.90	-80.29	20/2001
+Balcones de Talandracas	-5.09	-80.08	20/2004
+Hualcán	-9.26	-77.61	02/0206
+Huancaya	-12.20	-75.80	15/1510
+Atahualpa	-4.85	-77.48	16/1607
+Caral	-10.89	-77.50	15/1502
+Collonce	-6.28	-78.21	01/0105
+Parrapos	-7.78	-78.77	13/1306
+Callejones	-5.03	-80.28	20/2001
+Llipa	-10.38	-77.21	02/0214
+Pampaconga	-13.44	-72.39	08/0803
+Picoy	-11.33	-75.69	12/1207
+Quiches	-8.40	-77.49	02/0219
+Querobal	-7.84	-77.93	13/1309
+Shirac	-7.35	-78.05	06/0610
+Sucre	-8.96	-77.84	02/0212
+Huarango Mocho	-14.19	-75.70	11/1101
+Las Flores de Mamonaquihua	-6.66	-76.47	22/2205
+Puca Cruz	-12.75	-74.63	09/0902
+San José de Secce	-12.77	-74.25	05/0504
+Capacmarca	-14.01	-72.00	08/0807
+Jacocha	-5.19	-79.53	20/2003
+Nuevo Andoas	-2.81	-76.45	16/1607
+Ancobamba	-14.04	-73.10	03/0304
+Chupaca	-12.52	-74.83	09/0901
+Chuquibamba	-6.93	-77.85	01/0101
+Vicos	-9.33	-77.55	02/0206
+Huarapa	-9.77	-76.21	10/1001
+Oyolo	-15.18	-73.19	05/0508
+Andajes	-10.79	-76.91	15/1509
+San Isidro	-3.86	-71.35	16/1604
+Santiago de Lucanamarca	-13.84	-74.37	05/0503
+Congona	-6.84	-78.22	06/0603
+Montevideo	-6.62	-77.82	01/0101
+Santa Cruz	-13.83	-76.14	11/1105
+Santa Maria de Chicmo	-13.66	-73.49	03/0302
+Tongos	-12.28	-74.98	09/0907
+Chalhuanca	-15.72	-71.32	04/0405
+Alayo	-11.89	-75.30	12/1202
+Ichocán	-7.37	-78.13	06/0610
+Paucarcolla	-15.74	-70.06	21/2101
+Pulluri	-13.55	-73.28	03/0302
+Pundin	-5.22	-79.50	20/2003
+Anta	-9.36	-77.60	02/0206
+Farías	-7.81	-79.22	13/1302
+La Noria	-4.80	-80.75	20/2006
+Ticllos	-10.25	-77.19	02/0205
+Pichiupata	-13.68	-73.08	03/0302
+Culqui	-4.63	-80.00	20/2002
+Vaquería	-7.76	-77.97	13/1309
+Congas	-10.34	-77.44	02/0214
+Gallito	-3.83	-73.15	16/1601
+Manacamiri	-3.72	-73.28	16/1601
+Panti	-12.04	-74.77	12/1201
+Quipran	-9.50	-76.77	10/1005
+Bello Horizonte	-6.53	-76.30	22/2209
+Cairani	-17.29	-70.36	23/2302
+Omia	-6.47	-77.40	01/0106
+La Colpa	-7.83	-78.06	13/1309
+Turpay	-14.23	-72.62	03/0307
+Tanguche	-8.75	-78.52	13/1312
+Sartimbamba	-7.70	-77.74	13/1309
+Choquecancha	-13.03	-72.03	08/0804
+Coletas	-4.85	-80.00	20/2002
+Sinchi Roca	-4.88	-80.44	20/2001
+Chicchicay	-12.72	-75.95	15/1510
+Huaylillas	-8.19	-77.34	13/1308
+Vicso	-11.97	-75.35	12/1202
+Corpanqui	-10.29	-77.20	02/0205
+Patay	-11.31	-75.57	12/1207
+Pumachuco	-13.33	-73.74	03/0306
+San Joaquín de Omaguas	-4.27	-73.41	16/1603
+Viñas	-12.42	-74.86	09/0907
+Moyobamba	-14.38	-73.89	05/0506
+Quillo	-9.33	-78.04	02/0220
+Samito	-3.86	-73.58	16/1601
+Arena Baja	-13.15	-76.38	15/1505
+Chingora	-15.38	-70.17	21/2111
+Huamantanga	-11.50	-76.75	15/1504
+Maucallacta	-13.56	-73.49	03/0306
+Yungar	-9.38	-77.59	02/0206
+Huancacarpa Alto	-5.13	-79.52	20/2003
+San Juan de Chacña	-13.92	-73.18	03/0304
+La Florida	-6.87	-79.12	06/0611
+Ocros	-13.39	-73.92	05/0501
+La Esmeralda	-5.01	-81.07	20/2005
+San Agustin de Huayopampa	-11.35	-76.82	15/1506
+San Juan de Cacazú	-10.66	-75.12	19/1903
+Tamarindo	-7.31	-79.44	13/1307
+Vaquería	-3.71	-80.45	24/2401
+Charupa	-5.01	-75.86	16/1607
+Cochabamba	-9.09	-76.84	10/1004
+Quemazon	-6.52	-79.97	14/1403
+Callancas	-7.77	-78.48	13/1306
+Pillpinto	-13.95	-71.76	08/0810
+La Otra Banda	-6.94	-79.58	14/1401
+Pachascucho	-11.76	-75.53	12/1204
+San Francisco	-13.48	-76.08	11/1102
+Yanacancha	-12.20	-75.39	12/1209
+Yuracmayo	-11.47	-75.53	12/1207
+Las Yaras	-17.86	-70.56	23/2301
+Acopalca	-11.99	-75.10	12/1201
+Huayo	-10.49	-76.37	19/1902
+Charcani Chico	-16.31	-71.50	04/0401
+San Juan de Huirpacancha	-13.96	-75.24	09/0906
+Caimito	-8.85	-74.31	25/2501
+Huayllahuara	-12.41	-75.18	09/0901
+Lishinas	-6.04	-79.14	06/0608
+Agallpampa	-7.99	-78.55	13/1306
+Collud	-6.79	-79.77	14/1401
+Izcuchaca	-12.50	-75.00	09/0901
+Pinchollo	-15.62	-71.84	04/0405
+Buenos Aires	-5.92	-77.08	22/2201
+Ullusca	-11.82	-75.51	12/1204
+San Pedro de Chonta	-8.66	-76.88	10/1007
+Huaylas	-8.87	-77.89	02/0212
+Samán	-6.14	-75.04	16/1606
+Chumpón	-7.72	-79.32	13/1302
+Huancaraylla	-13.72	-74.10	05/0510
+Pampa Yanamayo	-14.00	-69.28	21/2112
+Alfonso Ugarte	-7.82	-74.83	16/1606
+Ocaña	-14.40	-74.82	05/0506
+Onza de Oro	-5.49	-80.75	20/2008
+Bolívar	-6.98	-79.18	06/0611
+Checcapucara	-14.18	-71.69	08/0810
+Potrerillo	-4.70	-80.10	20/2001
+Tauribamba	-12.04	-74.58	09/0907
+Chalaco	-5.41	-80.76	20/2001
+El Hornito	-7.42	-79.55	13/1307
+Shunqui	-9.73	-76.78	10/1003
+Tunal	-5.21	-79.68	20/2003
+Yangas	-11.70	-76.85	15/1504
+Macacará	-4.92	-80.86	20/2005
+Pullo	-15.21	-73.83	05/0507
+Ancomarca	-9.99	-76.06	10/1008
+Chiara	-13.87	-73.67	03/0302
+El Verde	-6.44	-79.74	14/1403
+Huaca Rajada	-6.80	-79.60	14/1401
+Sondondo	-14.30	-73.94	05/0506
+Huambo	-13.68	-74.19	05/0510
+Mirave	-17.48	-70.55	23/2303
+Pantoja	-0.96	-75.18	16/1601
+San Pedro de Chuparo	-13.52	-73.68	03/0306
+Acpitán	-13.84	-72.42	03/0305
+Chachas	-15.50	-72.27	04/0404
+Paratushiali	-11.29	-74.70	12/1206
+Huangashanga	-6.86	-78.29	06/0603
+La Nueva Esperanza	-11.83	-75.33	12/1204
+Pariacolca	-9.32	-77.99	02/0220
+Trapiche	-11.72	-76.96	15/1501
+Carapo	-13.84	-74.32	05/0503
+Coyona	-5.30	-79.62	20/2003
+Mollebamba	-14.43	-72.91	03/0303
+Tinco	-9.27	-77.68	02/0206
+Colquepata	-13.36	-71.67	08/0811
+Cullhuas	-12.22	-75.17	12/1201
+Huancas	-13.48	-73.37	03/0302
+Pampachacra	-12.80	-74.92	09/0901
+Pedregal	-5.24	-79.99	20/2004
+Shumba Alto	-5.57	-78.81	06/0608
+San Pedro de Chunan	-11.73	-75.49	12/1204
+Cerro Libre	-13.09	-76.32	15/1505
+Compín	-7.70	-78.63	13/1311
+Huacho	-9.31	-77.95	02/0220
+Huamanguilla	-14.07	-75.69	11/1101
+San José de Huarcaya	-13.83	-74.39	05/0503
+Siempre Viva	-5.75	-78.67	01/0107
+Mamonaquihua	-6.66	-76.44	22/2205
+Santo Tomás de Pata	-13.11	-74.42	09/0903
+Yanama	-9.02	-77.47	02/0220
+Antaparco	-13.08	-74.41	09/0903
+Nuevo Horizonte	-5.84	-78.53	01/0107
+Urpay	-8.35	-77.39	13/1308
+Viduque	-5.25	-80.66	20/2001
+Alto Perillo	-7.08	-75.14	16/1606
+Platería	-15.95	-69.83	21/2101
+Samne	-7.99	-78.68	13/1306
+Yanaquihua	-15.78	-72.88	04/0406
+Chacos	-10.36	-76.17	10/1002
+Las Huacas	-13.49	-76.11	11/1102
+Llacta	-9.03	-77.83	02/0212
+Paric	-6.28	-79.13	06/0606
+Puerto Alegría	-4.12	-70.05	16/1604
+San Pedro de Larcay	-14.17	-73.57	05/0509
+Yanacocha	-10.47	-76.50	19/1902
+Chungui	-13.22	-73.62	05/0505
+Monterrico	-12.82	-73.59	08/0809
+Tintay	-14.08	-73.86	05/0509
+Tucsipampa	-13.00	-74.79	09/0903
+Sañayca	-14.20	-73.35	03/0304
+Toraya	-14.05	-73.29	03/0304
+Tororumi	-12.78	-74.59	09/0902
+Urpish	-9.28	-76.73	10/1005
+Fátima	-5.07	-80.11	20/2004
+Huantán	-12.46	-75.81	15/1510
+Huiyán	-9.85	-76.00	10/1008
+Pacopampa	-6.34	-79.02	06/0604
+San Juan de Chito	-13.64	-73.93	05/0511
+Siracat	-7.41	-78.58	06/0601
+Alto Mayo	-5.70	-77.47	22/2208
+Cerezal	-5.06	-80.63	20/2001
+Langa	-12.13	-76.42	15/1507
+Longar	-14.01	-75.75	11/1101
+Pongobamba	-13.42	-72.04	08/0813
+Santa Paula	-4.96	-80.53	20/2001
+Tiambra	-11.24	-75.69	12/1207
+Huanchán	-9.94	-76.49	10/1001
+Salamanca	-15.50	-72.83	04/0406
+Vista Alegre	-5.83	-77.39	22/2208
+Pomachaca	-11.38	-75.69	12/1207
+Riecito	-4.72	-80.51	20/2006
+San Benito	-7.42	-78.93	06/0605
+La Joya	-12.62	-69.23	17/1701
+Mishqui	-9.26	-77.66	02/0206
+Cosos	-16.06	-72.49	04/0404
+Jorobamba	-5.85	-78.61	01/0107
+Pampamarca	-9.71	-76.70	10/1011
+Pías	-7.87	-77.55	13/1308
+San Cristóbal	-5.41	-79.59	20/2003
+Vinchos	-10.44	-76.28	19/1901
+Acocro	-13.22	-74.04	05/0501
+Las Mónicas	-4.93	-80.28	20/2001
+Parobamba	-8.70	-77.43	02/0216
+Puerto Amargura	-12.41	-73.91	05/0504
+Santa Lucía	-9.12	-76.02	10/1006
+San José	-6.29	-78.48	06/0604
+Caritamaya	-16.01	-69.76	21/2101
+Cotaruse	-14.42	-73.21	03/0304
+Huayana	-14.05	-73.61	03/0302
+Pariahuanca	-9.37	-77.58	02/0206
+Vilcacoto	-12.02	-75.18	12/1201
+Cachaquito	-4.43	-79.97	20/2002
+Ccatca	-13.61	-71.56	08/0812
+Chalán	-6.65	-78.23	06/0603
+Cochabamba	-9.80	-76.82	10/1003
+Río Seco	-10.91	-75.29	12/1203
+San José de Tomate	-14.34	-74.78	05/0506
+Suitucancha	-11.79	-75.94	12/1208
+Talandracas	-5.11	-80.06	20/2004
+Toma	-9.27	-77.67	02/0206
+Ayrihuanca	-14.12	-72.61	03/0307
+Caldera	-11.09	-77.46	15/1508
+Ocoto Bajo	-4.93	-80.41	20/2001
+Raura	-10.45	-76.75	10/1010
+Soplín Vargas	-0.37	-74.68	16/1608
+La Grama	-7.46	-78.13	06/0610
+Parco	-11.80	-75.54	12/1204
+Pay Pay	-7.25	-79.23	06/0605
+Piura La Vieja	-5.15	-80.07	20/2004
+Upaca	-10.67	-77.74	15/1502
+Cóndor Cerro	-8.41	-77.49	02/0219
+Huaylla	-10.15	-76.19	10/1002
+Tambo Real	-13.48	-72.24	08/0803
+Huancayoc	-9.50	-77.00	02/0210
+Santiago de Tuna	-11.98	-76.53	15/1507
+Algamarca	-7.61	-78.25	06/0602
+Canchabamba	-8.88	-77.12	10/1004
+Colcabamba	-14.01	-73.25	03/0304
+Talanquera	-5.17	-80.07	20/2004
+Rosario de Yauca	-14.14	-75.57	11/1101
+Chiquintirca	-13.06	-73.71	05/0505
+Huambo	-15.73	-72.11	04/0405
+Laraos	-12.35	-75.79	15/1510
+Mariscal La Mar	-7.27	-79.41	13/1304
+Cayco	-14.34	-71.16	08/0806
+Cocharcas	-13.61	-73.74	03/0306
+Andas	-11.63	-75.11	12/1202
+Cuyuchugo	-7.83	-78.39	13/1306
+Santa Rosa	-6.22	-79.08	06/0606
+Casacancha	-11.91	-75.26	12/1201
+Cayrán	-9.98	-76.28	10/1001
+Chafán Grande	-7.32	-79.38	13/1307
+San Pedro	-5.60	-78.57	01/0107
+Sibayo	-15.49	-71.46	04/0405
+Sancos	-15.06	-73.95	05/0506
+Shimbillo	-6.83	-76.34	22/2207
+Callayuc	-6.18	-78.91	06/0606
+Ticaraya	-16.31	-69.21	21/2113
+Barranquita	-6.72	-76.60	22/2203
+Huayllapampa	-7.22	-78.53	06/0601
+Quinistaquillas	-16.75	-70.88	18/1802
+Rondobamba	-9.02	-76.98	10/1004
+Sapame	-6.48	-79.83	14/1403
+San Antonio	-14.28	-75.65	11/1101
+Socospata	-13.78	-73.46	03/0302
+Borja	-4.47	-77.54	16/1607
+Huacoy	-11.86	-77.01	15/1501
+Lares	-13.10	-72.04	08/0804
+Mallay	-10.72	-76.87	15/1509
+Ulpamache	-5.32	-79.51	20/2003
+Las Salinas	-12.54	-76.72	15/1505
+Pacapausa	-14.95	-73.37	05/0507
+Pampamarca	-14.43	-73.21	03/0304
+Huamanquiquia	-13.73	-74.27	05/0510
+La Floresta	-5.57	-78.81	06/0608
+Pariamarca	-11.49	-76.63	15/1504
+Alto San Ildefonso	-7.14	-79.58	13/1304
+Anta	-12.81	-74.64	09/0902
+Maravillas	-6.54	-79.89	14/1403
+Mitupampa	-5.33	-79.48	20/2003
+Pachin Bajo	-7.89	-78.63	13/1306
+Palo Seco	-11.91	-75.33	12/1202
+San Pedro	-14.77	-74.10	05/0506
+Tacarpo	-5.40	-79.40	20/2003
+La Planchada	-16.40	-73.22	04/0402
+Pallar Bajo	-7.76	-77.90	13/1309
+Ccarancalla	-13.65	-73.40	03/0302
+Huayllati	-13.93	-72.48	03/0307
+Vicas	-11.71	-76.60	15/1507
+Cruz Blanca	-6.50	-79.87	14/1403
+Copa Chico	-9.28	-77.57	02/0206
+Penachi	-6.17	-79.48	14/1403
+Santa Rosa	-12.34	-73.97	05/0504
+Alamor	-4.48	-80.40	20/2006
+Anchayaque	-14.62	-72.07	08/0807
+Morcolla	-14.11	-73.87	05/0509
+Vilque Chico	-15.21	-69.69	21/2106
+Chimbo	-16.28	-69.20	21/2113
+Chullune	-15.82	-69.99	21/2101
+Fala	-6.67	-79.79	14/1402
+Mariposa	-11.41	-74.75	12/1206
+Pira	-9.58	-77.71	02/0201
+Quilcate	-6.82	-78.72	06/0611
+Vinto Bajo	-10.69	-77.70	15/1502
+Belen	-5.03	-80.16	20/2004
+Paranshique	-7.83	-78.02	13/1309
+Acos	-11.27	-76.82	15/1506
+Lives	-7.08	-79.04	06/0611
+Llique	-14.53	-72.14	08/0807
+Pucuto	-12.59	-74.90	09/0901
+Santa María de Ojeal	-3.60	-73.17	16/1601
+Santiago de Chocorvos	-13.83	-75.26	09/0906
+Belén	-13.81	-73.76	05/0509
+Chusis	-5.52	-80.81	20/2008
+Dos Palos	-6.58	-80.03	14/1403
+La Pared	-6.56	-79.81	14/1402
+Samaniato	-12.66	-73.70	08/0809
+Sapuena	-4.77	-73.62	16/1605
+Sihuayro	-16.26	-69.38	21/2104
+Tarucuyo	-14.89	-71.55	08/0808
+Antapallpa	-14.13	-71.72	08/0810
+Querco	-13.98	-74.98	09/0906
+Carhuacatac	-11.45	-75.69	12/1207
+Santa Clemencia	-9.00	-78.54	02/0218
+Sillapata	-9.76	-76.77	10/1003
+Valle Nuevo	-6.58	-79.92	14/1403
+Ichic Huaylas	-9.04	-77.81	02/0212
+Vitis	-12.22	-75.81	15/1510
+Chavín	-13.08	-75.91	11/1102
+Puerto Alegría	-4.32	-77.21	16/1607
+Ayacancha	-12.29	-74.91	09/0907
+Kana	-13.81	-70.32	21/2103
+Mariscal Castilla	-6.90	-76.26	22/2207
+Nueva Santa Cruz	-5.87	-77.42	22/2208
+Palo Blanco	-5.05	-80.09	20/2004
+Carhuanca	-13.74	-73.79	05/0511
+Gorgorillo	-10.34	-77.13	02/0205
+Navarro	-6.33	-75.75	22/2209
+Olto	-6.10	-77.96	01/0105
+Ubinas	-16.40	-70.87	18/1802
+Laria	-12.56	-75.04	09/0901
+Cusca	-8.51	-77.86	02/0209
+Aurahuá	-13.03	-75.57	09/0904
+Yaurisque	-13.66	-71.92	08/0810
+Copa	-10.37	-77.49	02/0214
+Pirca	-11.23	-76.66	15/1506
+Taray	-13.43	-71.87	08/0804
+Cochas	-11.66	-75.10	12/1202
+Llaclla	-10.30	-77.15	02/0205
+Sapalache	-5.15	-79.43	20/2003
+Pilluana	-6.78	-76.29	22/2207
+Huacchis	-9.20	-76.79	02/0210
+Levanto	-6.31	-77.90	01/0101
+Alca	-15.13	-72.76	04/0408
+Copa	-10.39	-77.08	15/1503
+Jacas Grande	-9.54	-76.74	10/1005
+Rosaspata	-15.23	-69.53	21/2106
+Maino	-6.34	-77.88	01/0101
+Paico	-14.04	-73.64	05/0509
+Alianza Cristiana	-3.48	-76.43	16/1607
+Pión	-6.16	-78.48	06/0604
+Bolognesi	-8.35	-78.05	02/0215
+Cochabamba	-9.49	-77.86	02/0201
+Agua Blanca	-7.05	-79.06	06/0611
+Lloque	-16.33	-70.73	18/1802
+Macachacra	-12.98	-74.20	05/0504
+Pacaycasa	-13.06	-74.21	05/0501
+Aczo	-9.15	-76.99	02/0203
+Chiguata	-16.40	-71.39	04/0401
+Ambar	-10.73	-77.27	15/1508
+Coata	-15.57	-69.95	21/2101
+Cayarani	-14.67	-72.02	04/0406
+Patambuco	-14.36	-69.62	21/2112
+Mangas	-10.37	-77.10	02/0205
+Coris	-9.83	-77.75	02/0202
+Sitajara	-17.38	-70.13	23/2304
+Acas	-10.46	-77.33	02/0214
+Oxamarca	-7.04	-78.07	06/0603
+Raján	-10.39	-77.22	02/0214
+Tanta	-12.12	-76.01	15/1510
+Marcabal	-7.70	-78.03	13/1309
+Tabaconas	-5.31	-79.28	06/0609
+Utcurarca	-6.66	-76.29	22/2209
+Marcabamba	-15.15	-73.34	05/0508
+Sumbilca	-11.41	-76.82	15/1506
+Chinchihuasi	-12.52	-74.55	09/0905
+Pomabamba	-13.60	-74.24	05/0502
+Huambalpa	-13.75	-73.93	05/0511
+Nicasio	-15.24	-70.26	21/2107
+Santa Cruz de Andamarca	-11.19	-76.63	15/1506
+Huayán	-9.88	-77.71	02/0211
+Andarapa	-13.53	-73.37	03/0302
+El Ingenio	-14.65	-75.06	11/1103
+Ihuari	-11.19	-76.95	15/1506
+Mollebaya	-16.49	-71.47	04/0401
+Chadín	-6.47	-78.42	06/0604
+Cochamarca	-10.86	-77.13	15/1508
+Curpahuasi	-14.06	-72.67	03/0307
+Palpacachi	-13.87	-72.51	03/0307
+Santa Catalina	-6.11	-78.06	01/0105
+Cuenca	-12.43	-75.04	09/0901
+Cajamarquilla	-10.35	-77.20	02/0214
+Tingo de Ponasa	-6.93	-76.25	22/2207
+Potoni	-14.39	-70.11	21/2102
+San Buenaventura	-8.77	-77.19	10/1007
+Susapaya	-17.35	-70.13	23/2304
+Conchán	-6.44	-78.66	06/0604
+Aco	-10.50	-77.24	02/0214
+Querocoto	-6.36	-79.03	06/0604
+Anra	-9.23	-76.93	02/0210
+Tarucachi	-17.53	-70.03	23/2304
+Pilchaca	-12.40	-75.08	09/0901
+Caujul	-10.81	-76.98	15/1509
+Pampas	-9.67	-77.83	02/0201
+Pamparomas	-9.07	-77.98	02/0212
+Inguilpata	-6.24	-77.96	01/0105
+Huancaray	-13.76	-73.53	03/0302
+Pomacocha	-12.87	-74.53	09/0902
+Samán	-15.29	-70.02	21/2102
+Tantara	-13.07	-75.64	09/0904
+Chetilla	-7.15	-78.67	06/0601
+Jivia	-10.02	-76.68	10/1010
+Pacaraos	-11.19	-76.65	15/1506
+Chiguirip	-6.43	-78.72	06/0604
+Estique Pampa	-17.54	-70.03	23/2304
+Huallanca	-8.82	-77.86	02/0212
+Huanchay	-9.73	-77.83	02/0201
+Omacha	-14.07	-71.74	08/0810
+Andamarca	-11.73	-74.80	12/1202
+Cotaparaco	-9.99	-77.59	02/0217
+Huacaña	-14.17	-73.89	05/0509
+Lucma	-13.05	-72.94	08/0809
+Arancay	-9.17	-76.75	10/1005
+Paccho	-10.96	-76.93	15/1508
+Tate de La Capilla	-14.15	-75.72	11/1101
+Vilcanchos	-13.61	-74.53	05/0510
+Catahuasi	-12.80	-75.89	15/1510
+Milpuc	-6.49	-77.44	01/0106
+Puerto Casma	-9.46	-78.38	02/0208
+Lahuaytambo	-12.10	-76.40	15/1507
+San José de Quero	-12.09	-75.54	12/1202
+San Felipe	-5.77	-79.31	06/0608
+Pachía	-17.90	-70.15	23/2301
+Santa Rosa	-8.53	-78.07	02/0215
+Córdova	-14.04	-75.18	09/0906
+Cheto	-6.26	-77.70	01/0101
+Lacabamba	-8.26	-77.90	02/0215
+Salcahuasi	-12.10	-74.75	09/0907
+Chacapalpa	-11.73	-75.76	12/1208
+Calapuja	-15.31	-70.22	21/2107
+Carac	-11.19	-76.78	15/1506
+Pacobamba	-13.62	-73.09	03/0302
+Succha	-9.82	-77.65	02/0202
+Hongos	-12.81	-75.77	15/1510
+Machaguay	-15.65	-72.51	04/0404
+Quiaca	-14.42	-69.34	21/2112
+Charcana	-15.24	-73.07	04/0408
+Choros	-5.90	-78.69	06/0606
+Pararín	-10.05	-77.65	02/0217
+Coalaque	-16.65	-71.02	18/1802
+Concepción	-13.53	-73.87	05/0511
+Mucllo	-11.62	-75.09	12/1202
+Paclas	-6.06	-77.98	01/0105
+Calamarca	-8.17	-78.41	13/1305
+Cuispes	-5.92	-77.93	01/0103
+Toro	-15.26	-72.93	04/0408
+Coayllo	-12.73	-76.47	15/1505
+Sina	-14.50	-69.28	21/2110
+Iquipi	-15.94	-73.13	04/0406
+Malvas	-9.93	-77.66	02/0211
+Manta	-12.62	-75.21	09/0901
+Naván	-10.84	-77.01	15/1509
+Colpas	-10.27	-76.41	10/1002
+Colcabamba	-9.59	-77.81	02/0201
+Conchamarca	-10.04	-76.22	10/1002
+Marcapomacocha	-11.41	-76.34	12/1208
+Tomas	-12.24	-75.75	15/1510
+Tomepampa	-15.17	-72.83	04/0408
+Arahuay	-11.62	-76.67	15/1504
+Cachachi	-7.45	-78.27	06/0602
+Huancano	-13.60	-75.62	11/1105
+Ingata	-14.26	-71.90	08/0807
+San Salvador de Quije	-13.97	-73.73	05/0509
+Masma Chicche	-11.79	-75.38	12/1204
+Lampa	-15.18	-73.35	05/0508
+Achanizo	-15.81	-73.97	04/0403
+Andaray	-15.80	-72.86	04/0406
+Cañaveral	-3.94	-80.65	24/2402
+Jilili	-4.58	-79.80	20/2002
+Santiago de Chilcas	-10.44	-77.37	02/0214
+Matalaque	-16.48	-70.83	18/1802
+Lonya Chico	-6.23	-77.96	01/0105
+Monobamba	-11.36	-75.33	12/1204
+Chapimarca	-13.97	-73.06	03/0304
+Matapalo	-3.68	-80.20	24/2403
+Ayahuay	-14.21	-73.06	03/0303
+Huaros	-11.41	-76.58	15/1504
+Cajamarquilla	-9.63	-77.74	02/0201
+Corani	-13.87	-70.60	21/2103
+Anguía	-6.34	-78.61	06/0604
+Ayrampuni	-15.06	-69.88	21/2110
+Tambo Quemado	-14.73	-74.67	05/0506
+Llipata	-14.56	-75.21	11/1104
+Caicay	-13.60	-71.70	08/0811
+Huacllán	-9.80	-77.68	02/0202
+Pocohuanca	-14.22	-73.09	03/0304
+Raquía	-10.16	-77.47	02/0205
+Huaripampa	-8.95	-77.81	02/0212
+Santa Rosa	-14.14	-72.66	03/0307
+Salvación	-12.84	-71.36	17/1702
+Lampian	-11.24	-76.84	15/1506
+Chiara	-13.27	-74.21	05/0501
+Chocos	-12.91	-75.86	15/1510
+Sinsicap	-7.85	-78.76	13/1306
+Saurama	-13.70	-73.76	05/0511
+Colta	-15.16	-73.29	05/0508
+Cañaris	-6.04	-79.26	14/1402
+Churubamba	-9.83	-76.13	10/1001
+Yarabamba	-16.55	-71.48	04/0401
+Aco	-9.37	-77.56	02/0206
+Miraflores	-12.27	-75.85	15/1510
+Macate	-8.76	-78.06	02/0218
+Choropampa	-6.37	-78.41	06/0604
+San Juan de Tantaranche	-12.11	-76.18	15/1507
+Tantamayo	-9.39	-76.72	10/1005
+Cupi	-14.91	-70.87	21/2108
+Catán	-7.30	-78.93	06/0605
+San Antonio	-14.17	-72.62	03/0307
+Quicacha	-15.63	-73.80	04/0403
+Tapacocha	-10.01	-77.57	02/0217
+El Rosario	-11.79	-75.67	12/1204
+Sondorillo	-5.34	-79.43	20/2003
+Yanac	-8.62	-77.86	02/0209
+Chílcayoc	-13.88	-73.73	05/0509
+Huangascar	-12.90	-75.83	15/1510
+La Merced	-9.74	-77.62	02/0202
+Río Blanco	-13.43	-73.82	03/0306
+Andaymarca	-12.32	-74.64	09/0907
+Iray	-15.85	-72.63	04/0406
+Chacapampa	-12.34	-75.25	12/1201
+Corculla	-15.26	-73.20	05/0508
+Umbe	-8.62	-77.54	02/0219
+Huaso	-8.22	-78.41	13/1305
+Paltashaco	-5.10	-79.89	20/2004
+Tupe	-12.74	-75.81	15/1510
+Soloco	-6.26	-77.74	01/0101
+Tarucani	-16.18	-71.06	04/0401
+San Carlos	-5.97	-77.93	01/0103
+Vilca	-12.48	-75.18	09/0901
+Vista Alegre	-6.15	-77.30	01/0106
+Rondocán	-13.78	-71.78	08/0802
+Aco	-8.52	-77.88	02/0209
+Arma	-13.13	-75.54	09/0904
+Ayauca	-12.59	-76.04	15/1510
+Jircan	-9.25	-76.72	10/1005
+Anchonga	-12.91	-74.69	09/0903
+Sexi	-6.56	-79.05	06/0613
+Tapairihua	-14.14	-73.14	03/0304
+Capaya	-14.12	-73.32	03/0304
+Carhuac	-9.26	-77.69	02/0206
+Santiago de Paucaray	-14.05	-73.64	05/0509
+Camilaca	-17.27	-70.38	23/2302
+Chupamarca	-13.04	-75.61	09/0904
+Santa Mercedes	-1.79	-73.41	16/1608
+Mariatana	-12.25	-76.33	15/1507
+Inchupalla	-15.01	-69.68	21/2106
+Llauta	-14.24	-74.92	05/0506
+Pichigua	-14.68	-71.42	08/0808
+Viñac	-12.93	-75.78	15/1510
+Coporaque	-14.80	-71.53	08/0808
+Providencia	-6.30	-78.24	01/0105
+Nanchoc	-6.96	-79.24	06/0611
+San Lorenzo	-11.45	-69.32	17/1703
+Uñón	-15.73	-72.43	04/0404
+Ayo	-15.68	-72.27	04/0404
+Cochas	-12.30	-76.16	15/1510
+Estique	-17.54	-70.02	23/2304
+Chucatamani	-17.48	-70.12	23/2304
+Tiquillaca	-15.80	-70.19	21/2101
+San Joaquín	-12.28	-76.15	15/1510
+Balsas	-6.83	-78.02	01/0101
+El Prado	-7.03	-79.01	06/0611
+Huayllacayán	-10.24	-77.44	02/0205
+Madean	-12.94	-75.78	15/1510
+Ullulluco	-8.46	-77.43	02/0219
+Quehue	-14.38	-71.45	08/0805
+Cochapetí	-9.99	-77.65	02/0211
+Chalcos	-13.85	-73.75	05/0509
+Cahuacho	-15.51	-73.48	04/0403
+Chilcas	-13.17	-73.91	05/0505
+Chicche	-12.30	-75.30	12/1201
+Huayacundo Arma	-13.53	-75.31	09/0906
+Duraznopampa	-6.59	-77.81	01/0101
+Omas	-12.52	-76.28	15/1510
+Churuja	-6.01	-77.95	01/0103
+Pampas Chico	-10.12	-77.40	02/0217
+Accocunca	-14.78	-71.25	08/0808
+Changuillo	-14.66	-75.22	11/1103
+Taurisma	-15.18	-72.85	04/0408
+Lagunas	-4.79	-79.84	20/2002
+Circa	-13.87	-72.87	03/0301
+Pataypampa	-14.18	-72.67	03/0307
+San Pedro	-12.13	-76.22	15/1507
+Huacaschuque	-8.31	-78.00	02/0215
+Huampara	-12.35	-76.18	15/1510
+Maray	-10.94	-76.83	15/1508
+Chacabamba	-9.90	-76.61	10/1011
+Chumuch	-6.60	-78.20	06/0603
+Jucul	-10.95	-76.75	15/1508
+Chugur	-6.67	-78.74	06/0607
+Carania	-12.34	-75.87	15/1510
+Trinidad	-7.35	-79.03	06/0605
+Ongoy	-13.40	-73.67	03/0306
+Huata	-9.02	-77.86	02/0212
+Quinocay	-12.37	-76.23	15/1510
+Urasqui	-16.03	-73.17	04/0402
+Guzmango	-7.38	-78.90	06/0605
+Choco	-15.58	-72.13	04/0404
+Mungui	-15.18	-72.91	04/0408
+Santo Domingo de Capillas	-13.74	-75.24	09/0906
+Tocmoche	-6.41	-79.36	06/0604
+Matacoto	-9.18	-77.75	02/0220
+Huasmín	-6.84	-78.25	06/0603
+La Capilla	-16.76	-71.18	18/1802
+Lucmapampa	-6.94	-78.09	06/0603
+Casca	-8.86	-77.40	02/0213
+Ocoyo	-14.01	-75.02	09/0906
+Santiago de Pupuja	-15.05	-70.28	21/2102
+Salcabamba	-12.20	-74.78	09/0907
+Quilca	-16.72	-72.43	04/0402
+Pocsi	-16.52	-71.39	04/0401
+Uticyacu	-6.61	-78.79	06/0613
+Santa Lucía	-14.98	-74.52	05/0506
+Atico	-16.21	-73.62	04/0403
+Tisco	-15.35	-71.45	04/0405
+Alis	-12.28	-75.79	15/1510
+Lincha	-12.80	-75.67	15/1510
+Longuita	-6.41	-77.97	01/0105
+Aniso	-14.81	-73.28	05/0507
+Azángaro	-13.00	-75.84	15/1510
+Colcha	-13.85	-71.80	08/0810
+Licupis	-6.42	-79.24	06/0604
+Tambillo	-13.19	-74.11	05/0501
+Upahuacho	-14.91	-73.40	05/0507
+Colonia	-12.63	-75.89	15/1510
+Charat	-7.83	-78.45	13/1306
+Palca	-17.78	-69.96	23/2301
+San Gregorio	-7.06	-79.10	06/0611
+Santa Cruz	-11.06	-76.93	15/1508
+Chichas	-15.55	-72.92	04/0406
+Ciudad Constitución	-9.87	-75.01	19/1903
+Tauria	-15.35	-73.23	04/0408
+San Juan de Salinas	-14.99	-70.11	21/2102
+Miracosta	-6.40	-79.28	06/0604
+Cacra	-12.81	-75.78	15/1510
+La Esperanza	-6.59	-78.90	06/0613
+Mollepata	-8.19	-77.96	13/1310
+San Bernardino	-7.17	-78.83	06/0612
+Asquipata	-14.05	-73.91	05/0510
+Huayllo	-14.13	-73.27	03/0304
+Tibillo	-14.09	-75.17	11/1104
+Coviriali	-11.29	-74.63	12/1206
+Llama	-8.92	-77.30	02/0213
+Huamatambo	-13.09	-75.68	09/0904
+San Antonio de Ocopa	-11.84	-75.29	12/1202
+San Francisco de Ravacayco	-15.00	-73.35	05/0507
+Shupluy	-9.22	-77.69	02/0220
+Ticllas	-13.13	-74.33	05/0501
+Ocobamba	-12.87	-72.45	08/0809
+Tingo	-6.37	-77.91	01/0105
+Bambas	-8.60	-78.00	02/0209
+Cascapara	-9.23	-77.72	02/0220
+Cocas	-13.28	-75.37	09/0904
+Ocoruro	-15.05	-71.13	08/0808
+Titili	-15.51	-69.35	21/2109
+Tipán	-15.72	-72.50	04/0404
+Soraya	-14.16	-73.31	03/0304
+Lucma	-8.92	-77.41	02/0213
+San Juan	-13.20	-75.63	09/0904
+Granada	-6.10	-77.63	01/0101
+Quinjalca	-6.09	-77.68	01/0101
+Mollepampa	-13.30	-75.40	09/0904
+San Pedro de Cachi	-13.09	-74.39	05/0501
+Atiquipa	-15.80	-74.36	04/0403
+Curibaya	-17.38	-70.33	23/2302
+San Buenaventura	-11.49	-76.66	15/1504
+Totora	-6.49	-77.47	01/0106
+Pichirhua	-13.86	-73.07	03/0301
+Pampas	-13.23	-73.89	05/0505
+San José de Ushua	-15.22	-73.23	05/0508
+Tapay	-15.58	-71.94	04/0405
+Pampahuasi	-14.10	-75.48	11/1101
+Lucre	-13.95	-73.23	03/0304
+Achaya	-15.29	-70.16	21/2102
+San Juan de Lanca	-11.88	-76.54	15/1507
+Caminaca	-15.32	-70.07	21/2102
+Cochamal	-6.41	-77.58	01/0106
+Olleros	-6.05	-77.65	01/0101
+Janjaillo	-11.76	-75.61	12/1204
+Santo Domingo de Los Olleros	-12.21	-76.51	15/1507
+Tocota	-15.66	-74.09	04/0403
+Chincho	-12.97	-74.37	09/0903
+San Javier de Alpabamba	-15.06	-73.32	05/0508
+Utco	-6.90	-78.06	06/0603
+Santa Ana	-13.07	-75.14	09/0904
+La Cuesta	-7.92	-78.70	13/1306
+Huanchay	-10.53	-77.42	02/0214
+Pomacancha	-11.74	-75.62	12/1204
+Velinga	-15.27	-73.02	04/0408
+Paccha Huallhua	-13.85	-73.88	05/0511
+Daguas	-6.23	-77.74	01/0101
+Santa Cruz	-14.48	-75.25	11/1104
+El Algarrobal	-17.62	-71.27	18/1803
+San Antonio de Esquilache	-16.10	-70.29	21/2101
+Accha	-13.97	-71.83	08/0810
+Achoma	-15.66	-71.70	04/0405
+Aco	-11.96	-75.37	12/1202
+Acobamba	-11.35	-75.66	12/1207
+Acobamba	-12.87	-74.57	09/0902
+Acobamba	-8.33	-77.58	02/0219
+Acobambilla	-12.66	-75.32	09/0901
+Acochaca	-9.11	-77.37	02/0204
+Acomayo	-13.92	-71.68	08/0802
+Acomayo	-9.80	-76.07	10/1001
+Acopía	-14.06	-71.49	08/0802
+Acora	-15.97	-69.80	21/2101
+Acoria	-12.64	-74.86	09/0901
+Acosvinchos	-13.11	-74.10	05/0501
+Acraquia	-12.41	-74.90	09/0907
+Agua Blanca	-6.72	-76.70	22/2203
+Ahuac	-12.09	-75.32	12/1209
+Ajoyani	-14.23	-70.22	21/2103
+Alcamenca	-13.66	-74.15	05/0510
+Alexander von Humboldt	-8.83	-75.05	25/2503
+Alto Larán	-13.44	-76.09	11/1102
+Amantaní	-15.66	-69.72	21/2101
+Amaybamba	-13.29	-73.27	08/0809
+Amotape	-4.88	-81.02	20/2005
+Ananea	-14.68	-69.54	21/2110
+Anapia	-16.31	-68.85	21/2113
+Ancahuasi	-13.46	-72.30	08/0803
+Anchihuay	-12.86	-73.58	05/0505
+Andabamba	-6.66	-78.82	06/0613
+Andahua	-15.50	-72.36	04/0404
+Andahuaylillas	-13.67	-71.68	08/0812
+Andamarca	-14.39	-73.96	05/0506
+Angasmarca	-8.13	-78.07	13/1310
+Antabamba	-14.36	-72.88	03/0303
+Antauta	-14.30	-70.29	21/2108
+Apata	-11.85	-75.35	12/1204
+Aplao	-16.08	-72.49	04/0404
+Aramango	-5.42	-78.44	01/0102
+Arenal	-4.88	-81.03	20/2005
+Asillo	-14.79	-70.35	21/2102
+Ataura	-11.80	-75.44	12/1204
+Aucallama	-11.56	-77.18	15/1506
+Aucara	-14.28	-73.98	05/0506
+Aucayacu	-8.93	-76.11	10/1006
+Ayavarí	-12.38	-76.14	15/1510
+Ayaviri	-13.70	-75.35	09/0906
+Bagua	-5.63	-78.53	01/0102
+Bajo Naranjillo	-5.82	-77.38	22/2208
+Bajo Pichanaqui	-10.93	-74.87	12/1203
+Balsapuerto	-5.83	-76.56	16/1602
+Barranquita	-6.27	-76.02	22/2205
+Baños	-10.08	-76.74	10/1010
+Bella Unión	-15.45	-74.66	04/0403
+Bellavista	-4.89	-80.68	20/2006
+Bolognesi	-10.06	-74.00	25/2502
+Bolívar	-7.15	-77.70	13/1303
+Boquerón	-9.06	-75.64	25/2503
+Bretaña	-5.27	-74.28	16/1605
+Breu	-9.48	-72.72	25/2502
+Buena Vista Alta	-9.43	-78.21	02/0208
+Buenos Aires	-8.14	-79.04	13/1301
+Buenos Aires	-9.12	-78.50	02/0218
+Cabana	-14.29	-73.97	05/0506
+Cabana	-8.40	-78.03	02/0215
+Cabanaconde	-15.62	-71.98	04/0405
+Cacatachi	-6.46	-76.45	22/2205
+Cachimayo	-13.48	-72.07	08/0803
+Cahuac	-9.85	-76.63	10/1011
+Caja	-12.92	-74.47	09/0902
+Cajay	-9.33	-77.16	02/0210
+Calacoa	-16.75	-70.70	18/1801
+Caleta Cruz	-3.64	-80.59	24/2401
+Callahuanca	-11.83	-76.62	15/1507
+Callalli	-15.51	-71.45	04/0405
+Calquis	-6.98	-78.85	06/0611
+Calzada	-6.03	-77.07	22/2201
+Camisea	-11.72	-72.95	08/0809
+Campanilla	-7.48	-76.65	22/2206
+Canaria	-13.92	-73.91	05/0510
+Canayre	-12.28	-74.03	05/0504
+Cancas	-3.95	-80.94	24/2402
+Cangallo	-13.63	-74.14	05/0502
+Canta	-11.47	-76.62	15/1504
+Capaso	-17.18	-69.74	21/2105
+Capillas	-13.29	-75.54	09/0904
+Carabamba	-8.12	-78.62	13/1305
+Carabayllo	-11.85	-77.04	15/1501
+Carampoma	-11.66	-76.51	15/1507
+Carmen Alto	-13.18	-74.22	05/0501
+Casa Grande	-7.74	-79.19	13/1302
+Cashapampa	-8.56	-77.65	02/0219
+Casma	-9.47	-78.30	02/0208
+Caspisapa	-6.96	-76.42	22/2207
+Castrovirreyna	-13.27	-75.32	09/0904
+Catac	-9.80	-77.43	02/0217
+Catilluc	-6.80	-78.78	06/0611
+Cauri	-10.14	-76.62	10/1010
+Cayhuayna	-9.96	-76.25	10/1001
+Caylloma	-15.19	-71.77	04/0405
+Cayma	-16.38	-71.55	04/0401
+Ccarhuayo	-13.60	-71.40	08/0812
+Ccochaccasa	-12.93	-74.77	09/0903
+Ccorca	-13.59	-72.06	08/0801
+Chacas	-9.16	-77.37	02/0204
+Chaccho	-9.06	-77.06	02/0203
+Chaclacayo	-11.98	-76.77	15/1501
+Chaclla	-11.74	-76.65	15/1507
+Chacoche	-13.94	-72.99	03/0301
+Chaglla	-9.84	-75.90	10/1008
+Chala	-15.87	-74.25	04/0403
+Chalaco	-5.04	-79.80	20/2004
+Chalhuanca	-14.30	-73.23	03/0304
+Challhuahuacho	-14.12	-72.25	03/0305
+Chancay	-7.39	-78.12	06/0610
+Chaná	-9.40	-77.01	02/0210
+Chao	-8.54	-78.68	13/1312
+Characato	-16.47	-71.48	04/0401
+Chasquitambo	-10.31	-77.62	02/0205
+Chaulán	-10.06	-76.49	10/1001
+Chavinillo	-9.86	-76.61	10/1011
+Chaviña	-14.98	-73.83	05/0506
+Chicla	-11.71	-76.27	15/1507
+Chilcaymarca	-15.29	-72.38	04/0404
+Chilete	-7.22	-78.84	06/0605
+Chillia	-8.12	-77.51	13/1308
+Chimuch	-6.51	-78.33	06/0603
+Chincha Baja	-13.46	-76.16	11/1102
+Chinchero	-13.39	-72.05	08/0813
+Chincheros	-13.52	-73.72	03/0306
+Chingalpa	-8.34	-77.60	02/0219
+Chipao	-14.37	-73.88	05/0506
+Chiriaco	-5.16	-78.29	01/0102
+Chirinos	-5.30	-78.90	06/0609
+Chisquilla	-5.88	-77.73	01/0103
+Chongos Bajo	-12.13	-75.27	12/1209
+Chontabamba	-10.58	-75.48	19/1903
+Chontalí	-5.65	-79.09	06/0608
+Choras	-9.91	-76.61	10/1011
+Chucuito	-15.89	-69.89	21/2101
+Chugay	-7.78	-77.87	13/1309
+Chullin	-8.65	-77.58	02/0219
+Chumpi	-15.09	-73.75	05/0507
+Chupa	-15.11	-69.99	21/2102
+Chupuro	-12.16	-75.25	12/1201
+Chupán	-9.75	-76.65	10/1011
+Chuquibamba	-15.84	-72.65	04/0406
+Chuquibambilla	-14.10	-72.71	03/0307
+Churcampa	-12.70	-74.40	09/0905
+Chuschi	-13.59	-74.35	05/0502
+Cieneguilla	-12.13	-76.82	15/1501
+Coasa	-13.99	-70.02	21/2103
+Cocabamba	-6.60	-78.02	01/0105
+Cochabamba	-6.47	-78.89	06/0604
+Colca	-12.32	-75.22	12/1201
+Colcabamba	-12.41	-74.68	09/0907
+Colcamar	-6.30	-77.97	01/0105
+Colquemarca	-14.28	-72.04	08/0807
+Conayca	-12.52	-75.01	09/0901
+Concho	-11.73	-75.57	12/1204
+Conchucos	-8.27	-77.85	02/0215
+Concordia	-4.57	-74.78	16/1603
+Condoroma	-15.30	-71.14	08/0808
+Conduriri	-16.62	-69.71	21/2105
+Contumazá	-7.37	-78.81	06/0605
+Copani	-16.40	-69.04	21/2113
+Coporaque	-15.63	-71.65	04/0405
+Corire	-16.22	-72.47	04/0404
+Corongo	-8.58	-77.92	02/0209
+Cotabambas	-13.75	-72.36	03/0305
+Cotahuasi	-15.21	-72.89	04/0408
+Coya	-13.39	-71.90	08/0804
+Coyllurqui	-13.84	-72.43	03/0305
+Cruz Blanca	-11.10	-77.59	15/1508
+Cujillo	-6.12	-78.53	06/0606
+Cumba	-5.93	-78.66	01/0107
+Curahuasi	-13.55	-72.70	03/0301
+Curasco	-14.06	-72.57	03/0307
+Curgos	-7.86	-77.94	13/1309
+Curimaná	-8.43	-75.15	25/2503
+Cusco	-7.26	-76.48	22/2202
+Cusipata	-13.91	-71.50	08/0812
+Cutervo	-6.37	-78.85	06/0606
+Cuyocuyo	-14.47	-69.54	21/2112
+Cuñumbuqui	-6.51	-76.48	22/2205
+Deustua	-15.64	-70.35	21/2111
+Dos Pueblos	-5.45	-80.77	20/2008
+Echarate	-12.74	-72.62	08/0809
+El Carmen	-13.50	-76.06	11/1102
+El Descanso	-14.53	-71.31	08/0805
+El Mantaro	-11.82	-75.39	12/1204
+El Parco District	-5.62	-78.48	01/0102
+El Porvenir	-8.08	-79.00	13/1301
+El Tambo	-12.07	-75.22	12/1201
+Encañada	-7.08	-78.34	06/0601
+Estación de Pucará	-15.03	-70.34	21/2102
+Frias	-4.93	-79.95	20/2002
+Genaro Herrera	-4.91	-73.67	16/1605
+Gorgor	-10.58	-77.03	15/1503
+Goyllarisquizga	-10.47	-76.41	19/1902
+Guadalupe	-13.99	-75.77	11/1101
+Guadalupito	-8.95	-78.62	13/1312
+Habana	-6.08	-77.09	22/2201
+Haquira	-14.21	-72.19	03/0305
+Huac Huas	-14.13	-74.94	05/0506
+Huacar	-10.16	-76.24	10/1002
+Huacaybamba	-9.04	-76.95	10/1004
+Huachac	-12.02	-75.34	12/1209
+Huachocolpa	-12.05	-74.59	09/0907
+Huachón	-10.64	-75.95	19/1901
+Huacrachuco	-8.65	-77.08	10/1007
+Huacrapuquio	-12.17	-75.22	12/1201
+Hualgayoc	-6.76	-78.61	06/0607
+Hualhuas	-11.97	-75.25	12/1201
+Huallanca	-9.90	-76.94	02/0205
+Huallhua	-12.42	-74.49	05/0504
+Huamali	-11.81	-75.42	12/1204
+Huamanguilla	-13.01	-74.17	05/0504
+Huambos	-6.45	-78.96	06/0604
+Huancabamba	-10.35	-75.53	19/1903
+Huancabamba	-13.73	-73.35	03/0302
+Huancaní	-11.86	-75.41	12/1204
+Huancapallac	-9.89	-76.41	10/1001
+Huancapi	-13.76	-74.07	05/0510
+Huancarama	-13.65	-73.09	03/0302
+Huancarane	-13.50	-71.65	08/0811
+Huancarqui	-16.10	-72.47	04/0404
+Huancaspata	-8.46	-77.30	13/1308
+Huanchaco	-8.08	-79.12	13/1301
+Huancán	-12.11	-75.22	12/1201
+Huando	-12.56	-74.95	09/0907
+Huanoquite	-13.68	-72.02	08/0810
+Huanza	-11.66	-76.50	15/1507
+Huaranchal	-7.68	-78.45	13/1306
+Huarango	-5.27	-78.78	06/0609
+Huariaca	-10.44	-76.19	19/1901
+Huaricolca	-11.51	-75.65	12/1207
+Huaripampa	-11.81	-75.47	12/1204
+Huarmaca	-5.57	-79.52	20/2003
+Huaro	-13.69	-71.64	08/0812
+Huarocondo	-13.41	-72.21	08/0803
+Huayhuay	-11.72	-75.91	12/1208
+Huayllabamba	-13.34	-72.07	08/0813
+Huayllabamba	-8.54	-77.57	02/0219
+Huayllay	-11.00	-76.36	19/1901
+Huayllay Grande	-12.94	-74.70	09/0903
+Huayllán	-8.86	-77.44	02/0216
+Huayrapata	-15.32	-69.34	21/2109
+Huipoca	-8.98	-75.45	25/2503
+Huyro	-13.01	-72.55	08/0809
+Iberia	-5.67	-74.15	16/1605
+Ichuña	-16.14	-70.54	18/1802
+Inahuaya	-7.15	-75.28	16/1606
+Independencia	-13.70	-76.03	11/1105
+Indiana	-3.50	-73.05	16/1601
+Iparia	-9.31	-74.44	25/2501
+Iscozacín	-10.19	-75.15	19/1903
+Islandia	-4.35	-70.04	16/1604
+Jamalca	-5.87	-78.26	01/0107
+Jangas	-9.40	-77.58	02/0201
+Jaquí	-15.48	-74.44	04/0403
+Jardin	-13.16	-74.21	05/0501
+Jarpa	-12.13	-75.44	12/1209
+Jeberos	-5.28	-76.28	16/1602
+Jesús	-7.25	-78.38	06/0601
+Jimbe	-9.01	-78.14	02/0218
+José Leonardo Ortiz	-6.74	-79.85	14/1401
+Juan Guerra	-6.58	-76.33	22/2209
+Kelluyo	-16.73	-69.25	21/2104
+La Arena	-5.35	-80.71	20/2001
+La Caleta Culebras	-9.95	-78.23	02/0211
+La Coipa	-5.39	-78.91	06/0609
+La Curva	-17.14	-71.82	04/0407
+La Esmeralda	-12.68	-74.59	09/0905
+La Esperanza	-17.99	-70.25	23/2301
+La Esperanza	-8.08	-79.04	13/1301
+La Jalca	-6.49	-77.82	01/0101
+La Joya	-16.42	-71.82	04/0401
+La Libertad	-16.38	-71.57	04/0401
+La Libertad de Pallán	-6.72	-78.28	06/0603
+La Merced	-11.06	-75.34	12/1203
+La Molina	-12.08	-76.95	15/1501
+La Pampa	-16.61	-72.70	04/0402
+La Ramada	-6.25	-78.58	06/0606
+La Sacilia	-6.01	-78.70	06/0606
+La Tinguiña	-14.04	-75.70	11/1101
+Lajas	-6.56	-78.73	06/0604
+Lamay	-13.36	-71.92	08/0804
+Lamud	-6.14	-77.95	01/0105
+Lanlacuni Bajo	-13.44	-70.40	21/2103
+Laramate	-14.29	-74.84	05/0506
+Laraos	-11.66	-76.54	15/1507
+Laraqueri	-16.13	-70.05	21/2101
+Lari	-15.62	-71.77	04/0405
+Las Palmas	-9.38	-76.01	10/1006
+Laylla	-11.38	-74.59	12/1206
+Leticia	-11.38	-75.75	12/1207
+Limatambo	-13.48	-72.44	08/0803
+Limbani	-14.15	-69.69	21/2112
+Lircay	-13.00	-74.72	09/0903
+Llalli	-14.93	-70.88	21/2108
+Llata	-9.55	-76.82	10/1005
+Llochegua	-12.41	-73.91	05/0504
+Lluchubamba	-7.52	-77.97	06/0602
+Lobitos	-4.46	-81.28	20/2007
+Locroja	-12.74	-74.44	09/0905
+Longotea	-7.07	-77.92	13/1303
+Lonya Grande	-6.09	-78.42	01/0107
+Los Baños del Inca	-7.16	-78.46	06/0601
+Los Organos	-4.18	-81.12	20/2007
+Los Palos	-18.29	-70.44	23/2301
+Lucanas	-14.62	-74.23	05/0506
+Lucre	-13.64	-71.74	08/0812
+Luricocha	-12.90	-74.27	05/0504
+Luya	-6.16	-77.95	01/0105
+Macari	-14.77	-70.90	21/2108
+Magdalena	-7.25	-78.66	06/0601
+Mancos	-9.19	-77.71	02/0220
+Manuel Antonio Mesones Muro	-6.64	-79.74	14/1402
+Mara	-14.09	-72.10	03/0305
+Maras	-13.34	-72.16	08/0813
+Marcaja	-16.23	-68.97	21/2113
+Marcapata	-13.59	-70.97	08/0812
+Marcará	-9.32	-77.60	02/0206
+Marco	-11.74	-75.56	12/1204
+Margos	-10.01	-76.52	10/1001
+Mariano Melgar	-16.40	-71.50	04/0401
+Marias	-9.61	-76.71	10/1003
+Mariscal Cáceres	-12.39	-74.86	09/0907
+Masin	-9.37	-77.10	02/0210
+Masisea	-8.61	-74.30	25/2501
+Massiapo	-14.09	-69.24	21/2112
+Matahuasi	-11.89	-75.34	12/1202
+Mañazo	-15.80	-70.33	21/2101
+Mendoza	-6.39	-77.48	01/0106
+Miraflores	-16.40	-71.52	04/0401
+Miraflores	-9.49	-76.82	10/1005
+Mocupe	-6.99	-79.62	14/1401
+Moho	-15.35	-69.50	21/2109
+Molino	-9.91	-76.02	10/1008
+Mollepata	-13.51	-72.53	08/0803
+Montero	-4.63	-79.83	20/2002
+Morales	-6.48	-76.38	22/2205
+Moro	-9.14	-78.18	02/0218
+Muqui	-11.83	-75.43	12/1204
+Muquiyauyo	-11.81	-75.45	12/1204
+Musga	-8.91	-77.34	02/0213
+Muñani	-14.77	-69.95	21/2102
+Namballe	-5.00	-79.09	06/0609
+Namora	-7.20	-78.33	06/0601
+Naranjillo	-9.25	-75.99	10/1006
+Naranjos	-5.74	-77.50	22/2208
+Negritos	-4.65	-81.30	20/2007
+Nepeña	-9.17	-78.36	02/0218
+Ninabamba	-6.65	-78.79	06/0613
+Ninacaca	-10.85	-76.12	19/1901
+Nueva Arica	-6.87	-79.34	14/1401
+Nueva Cajamarca	-5.94	-77.31	22/2208
+Nueva Requena	-8.31	-74.86	25/2501
+Nuevo Lima	-7.10	-76.47	22/2202
+Nuevo Occoro	-12.59	-75.02	09/0901
+Nuevo Progreso	-8.45	-76.32	10/1007
+Obas	-9.80	-76.67	10/1011
+Ocongate	-13.63	-71.39	08/0812
+Ocoña	-16.43	-73.11	04/0402
+Ocucaje	-14.35	-75.67	11/1101
+Ollachea	-13.79	-70.47	21/2103
+Olleros	-9.67	-77.47	02/0201
+Omate	-16.68	-70.98	18/1802
+Orellana	-6.90	-75.17	16/1606
+Oronccoy	-13.38	-73.44	05/0505
+Oropesa	-14.26	-72.56	03/0303
+Orurillo	-14.73	-70.51	21/2108
+Pacaipampa	-5.00	-79.67	20/2002
+Paccha	-11.47	-75.96	12/1208
+Paccha	-6.50	-78.42	06/0604
+Pachamarca	-12.52	-74.53	09/0905
+Pachas	-9.71	-76.77	10/1003
+Pachiza	-7.30	-76.77	22/2206
+Pacora	-6.43	-79.84	14/1403
+Pacucha	-13.61	-73.34	03/0302
+Paimas	-4.63	-79.94	20/2002
+Palca	-11.35	-75.57	12/1207
+Palcamayo	-11.29	-75.77	12/1207
+Palco	-14.41	-74.65	05/0506
+Pallanchacra	-10.42	-76.24	19/1901
+Pallasca	-8.25	-78.00	02/0215
+Pallca	-12.66	-74.98	09/0901
+Palmapampa	-12.77	-73.66	05/0505
+Pampa Cangallo	-13.56	-74.20	05/0502
+Pampa Hermosa	-7.20	-75.30	16/1606
+Pampachacra	-8.90	-77.25	02/0213
+Pampacolca	-15.71	-72.57	04/0404
+Pampas	-8.20	-77.90	02/0215
+Pampas Grande	-9.66	-77.83	02/0201
+Panao	-9.90	-75.99	10/1008
+Papayal	-3.57	-80.23	24/2403
+Pararca	-15.22	-73.46	05/0508
+Paratia	-15.45	-70.60	21/2107
+Parcona	-14.04	-75.70	11/1101
+Pariacoto	-9.56	-77.89	02/0201
+Parinari	-4.57	-74.43	16/1603
+Paruro	-13.76	-71.85	08/0810
+Pasaraya	-6.77	-76.81	22/2204
+Paucamarca	-7.27	-78.16	06/0610
+Paucarbamba	-9.94	-76.22	10/1001
+Paucarbambilla	-12.73	-74.48	09/0905
+Paucarpata	-16.43	-71.50	04/0401
+Paucartambo	-13.32	-71.59	08/0811
+Pausa	-15.28	-73.35	05/0508
+Pazos	-12.26	-75.07	09/0907
+Pebas	-3.33	-71.86	16/1604
+Pelejo	-6.22	-75.82	22/2209
+Phara	-14.15	-69.67	21/2112
+Pichihua	-14.15	-73.17	03/0304
+Pichos	-12.24	-74.94	09/0907
+Pillcopata	-13.07	-71.17	08/0811
+Pimpingos	-6.06	-78.76	06/0606
+Pinra	-8.92	-77.02	10/1004
+Piscoyacu	-6.98	-76.77	22/2204
+Pitumarca	-13.98	-71.42	08/0806
+Pizacoma	-16.91	-69.37	21/2104
+Pocollay	-18.00	-70.22	23/2301
+Polobaya	-16.57	-71.37	04/0401
+Pomacanchi	-14.03	-71.57	08/0802
+Pomahuaca	-5.93	-79.23	06/0608
+Pomalca	-6.77	-79.78	14/1401
+Pomata	-16.27	-69.29	21/2104
+Pongo de Caynarachi	-6.33	-76.28	22/2205
+Ponto	-9.33	-77.00	02/0210
+Posic	-6.01	-77.16	22/2208
+Pozuzo	-10.07	-75.53	19/1903
+Pucacaca	-6.85	-76.34	22/2207
+Pucará	-12.17	-75.15	12/1201
+Pucará	-15.04	-70.37	21/2107
+Pucará	-6.04	-79.13	06/0608
+Pucusana	-12.48	-76.80	15/1501
+Pucyura	-13.48	-72.11	08/0803
+Pueblo Libre	-9.11	-77.80	02/0212
+Pueblo Nuevo	-14.13	-75.71	11/1101
+Pueblo Nuevo	-17.61	-71.34	18/1803
+Pueblo Nuevo	-9.08	-76.06	10/1006
+Puerto Callao	-8.36	-74.57	25/2501
+Puerto Galilea	-4.02	-77.76	01/0104
+Puerto Inca	-9.38	-74.97	10/1009
+Puerto Rico	-6.99	-76.42	22/2207
+Puerto San Antonio	-12.22	-74.49	09/0907
+Puerto de Lomas	-15.57	-74.85	04/0403
+Pumahuasi	-9.18	-75.95	10/1006
+Punchao	-9.46	-76.82	10/1005
+Punta Hermosa	-12.33	-76.82	15/1501
+Putina Punco	-14.11	-69.05	21/2112
+Puños	-9.50	-76.88	10/1005
+Quebrada Honda	-12.68	-72.28	08/0804
+Quellouno	-12.64	-72.56	08/0809
+Querobamba	-14.01	-73.84	05/0509
+Quichuay	-11.89	-75.29	12/1201
+Quilcapuncu	-14.89	-69.73	21/2110
+Quilcas	-11.94	-75.26	12/1201
+Quince Mil	-13.23	-70.75	08/0812
+Quinua	-13.05	-74.14	05/0501
+Quinuabamba	-8.70	-77.40	02/0216
+Quiquijana	-13.82	-71.54	08/0812
+Quito-Arma	-13.53	-75.33	09/0906
+Quivilla	-9.60	-76.72	10/1003
+Ragash	-8.53	-77.67	02/0219
+Rahuapampa	-9.36	-77.08	02/0210
+Ranracancha	-13.53	-73.61	03/0306
+Recuay	-9.72	-77.46	02/0217
+Remanso	-2.41	-71.18	16/1608
+Rocchacc	-13.44	-73.60	03/0306
+Roque	-6.40	-76.80	22/2205
+Rosario	-12.72	-74.58	09/0902
+Rumisapa	-6.45	-76.47	22/2205
+Río Negro	-11.21	-74.66	12/1206
+Sabandia	-16.47	-71.50	04/0401
+Sacanche	-7.07	-76.71	22/2204
+Sachaca	-16.43	-71.57	04/0401
+Salas	-6.27	-79.60	14/1403
+Samanco	-9.26	-78.50	02/0218
+Samegua	-17.18	-70.90	18/1801
+San Andrés	-13.73	-76.22	11/1105
+San Andrés de Cutervo	-6.24	-78.71	06/0606
+San Antonio	-6.37	-76.35	22/2209
+San Antonio de Cusicancha	-13.50	-75.29	09/0906
+San Antonio de Rancas	-10.69	-76.25	19/1901
+San Cristóbal	-14.74	-74.22	05/0506
+San Fernano	-5.90	-77.27	22/2208
+San Francisco	-12.62	-73.79	05/0505
+San Francisco de Sangayaico	-13.80	-75.25	09/0906
+San Gregorio	-16.57	-72.72	04/0402
+San Jacinto	-3.64	-80.45	24/2401
+San Jacinto	-4.84	-80.88	20/2006
+San José	-14.68	-70.16	21/2102
+San José	-16.62	-72.74	04/0402
+San José de Lourdes	-5.11	-78.91	06/0609
+San José del Alto	-5.47	-79.02	06/0608
+San Juan	-3.88	-73.57	16/1601
+San Juan Bautista	-13.16	-74.22	05/0501
+San Juan de Cutervo	-6.16	-78.60	06/0606
+San Juan de Cuturapi	-16.27	-69.18	21/2113
+San Juan de Rontoy	-9.18	-77.00	02/0203
+San Juan de Virundo	-14.25	-72.68	03/0307
+San Juan del Oro	-14.22	-69.15	21/2112
+San Lorenzo	-11.85	-75.38	12/1204
+San Lorenzo de Huachupama	-11.72	-76.59	15/1507
+San Lorenzo de Quinti	-12.15	-76.21	15/1507
+San Luis	-9.08	-77.35	02/0207
+San Luis Grande	-7.16	-78.87	06/0612
+San Luis de Lucma	-6.29	-78.60	06/0606
+San Marcos	-7.33	-78.18	06/0610
+San Marcos	-9.52	-77.16	02/0210
+San Marcos de Rocchac	-12.09	-74.86	09/0907
+San Martín	-6.51	-76.74	22/2203
+San Mateo	-11.76	-76.30	15/1507
+San Miguel	-12.02	-75.35	12/1202
+San Miguel de Ollaraya	-16.22	-68.99	21/2113
+San Miguel de Pallaques	-7.00	-78.85	06/0611
+San Nicolás	-8.98	-77.19	02/0207
+San Pablo	-7.12	-78.83	06/0612
+San Pedro	-13.05	-75.65	11/1102
+San Pedro	-13.40	-76.16	11/1102
+San Pedro	-14.19	-71.34	08/0806
+San Pedro De Cachora	-13.63	-72.88	03/0301
+San Pedro Huamburque	-13.40	-73.59	03/0306
+San Pedro de Pillao	-10.44	-76.50	19/1902
+San Rafael	-10.34	-76.18	10/1002
+San Rafael	-7.03	-76.47	22/2202
+San Salvador	-13.49	-71.78	08/0804
+San Sebastián	-13.53	-71.93	08/0801
+San Silvestre de Cochán	-6.98	-78.77	06/0611
+Sanachgan	-8.81	-77.28	02/0213
+Sangallaya	-12.17	-76.27	15/1507
+Sangarará	-13.95	-71.60	08/0802
+Santa	-8.99	-78.61	02/0218
+Santa Ana de Tusi	-10.47	-76.36	19/1902
+Santa Catalina de Pulán	-6.74	-78.92	06/0613
+Santa Clara de Cosme	-12.57	-74.66	09/0905
+Santa Cruz	-5.55	-75.80	16/1602
+Santa Cruz	-6.10	-78.85	06/0606
+Santa Eulalia	-11.90	-76.66	15/1507
+Santa Isabel	-5.77	-74.52	16/1605
+Santa Isabel de Sihuas	-16.32	-72.10	04/0401
+Santa María del Valle	-9.86	-76.17	10/1001
+Santa Rosa	-11.80	-77.17	15/1501
+Santa Rosa	-14.61	-70.79	21/2108
+Santa Rosa	-5.43	-78.57	06/0608
+Santa Rosa	-6.45	-77.45	01/0106
+Santa Rosa	-6.68	-76.62	22/2203
+Santa Rosa	-6.88	-79.92	14/1401
+Santa Rosa de Alto Yanajanca	-8.65	-76.32	10/1007
+Santa Rosa de Ocopa	-11.88	-75.30	12/1202
+Santa Rosa de Tambo	-13.69	-75.28	09/0906
+Santa Teresa	-13.13	-72.59	08/0809
+Santiago	-12.10	-76.23	15/1507
+Santiago de Quirehuara	-14.06	-74.98	09/0906
+Santiago de Tucuma	-12.31	-74.89	09/0907
+Santo Domingo	-5.03	-79.88	20/2004
+Santo Domingo de Capilla	-6.24	-78.86	06/0606
+Santo Domingo del Prado	-11.90	-75.32	12/1202
+Santo Tomás	-6.15	-78.68	06/0606
+Santo Toribio	-8.86	-77.91	02/0212
+Sapallanga	-12.14	-75.16	12/1201
+Saramiriza	-4.57	-77.42	16/1607
+Sarhua	-13.67	-74.32	05/0510
+Sauce	-6.69	-76.21	22/2209
+Saucepampa	-6.69	-78.92	06/0613
+Sausa	-11.79	-75.48	12/1204
+Sayla	-15.32	-73.22	04/0408
+Saylla	-13.57	-71.83	08/0801
+Saysa	-14.94	-74.42	05/0506
+Saño	-11.96	-75.26	12/1201
+Sepahua	-11.15	-73.04	25/2502
+Shamboyacu	-7.02	-76.13	22/2207
+Shanao	-6.41	-76.59	22/2205
+Shapaja	-6.58	-76.26	22/2209
+Shatoja	-6.53	-76.72	22/2203
+Shucushuyacu	-6.02	-75.85	16/1602
+Sihuas	-8.57	-77.62	02/0219
+Sinchao	-5.42	-80.67	20/2001
+Sincos	-11.89	-75.39	12/1204
+Singa	-9.39	-76.81	10/1005
+Sivia	-12.51	-73.86	05/0504
+Socabaya	-16.47	-71.53	04/0401
+Socota	-6.32	-78.70	06/0606
+Sojo	-4.90	-80.82	20/2006
+Soras	-14.12	-73.60	05/0509
+Sucre	-6.94	-78.14	06/0603
+Sunampe	-13.43	-76.16	11/1102
+Surcubamba	-12.12	-74.63	09/0907
+Tacabamba	-6.39	-78.61	06/0604
+Tamanco	-5.85	-74.32	16/1605
+Tamarindo	-4.88	-80.97	20/2005
+Tambillo	-9.87	-76.04	10/1008
+Tambo	-12.95	-74.02	05/0505
+Tambobamba	-13.95	-72.17	03/0305
+Tamburco	-13.62	-72.87	03/0301
+Tapo	-11.39	-75.56	12/1207
+Tarapoto	-6.50	-76.37	22/2209
+Tarica	-9.39	-77.57	02/0201
+Tauca	-8.47	-78.04	02/0215
+Taurija	-8.31	-77.42	13/1308
+Tauripampa	-12.58	-76.12	15/1510
+Tayabamba	-8.28	-77.30	13/1308
+Tembladera	-7.25	-79.13	06/0605
+Tiabaya	-16.45	-71.59	04/0401
+Ticapampa	-9.76	-77.45	02/0217
+Ticrapo	-13.38	-75.43	09/0904
+Tinicachi	-16.20	-68.96	21/2113
+Tintay	-12.15	-74.54	09/0907
+Tomay Kichwa	-10.08	-76.21	10/1002
+Tongod	-6.76	-78.82	06/0611
+Totos	-13.57	-74.52	05/0502
+Tres Unidos	-6.81	-76.23	22/2207
+Tres de Diciembre	-12.11	-75.25	12/1209
+Trompeteros	-3.81	-75.06	16/1603
+Tumbadén	-7.02	-78.74	06/0612
+Tupicocha	-12.00	-76.47	15/1507
+Tápuc	-10.45	-76.46	19/1902
+Uchumarca	-7.05	-77.81	13/1303
+Uchumayo	-16.43	-71.67	04/0401
+Ucuncha	-7.13	-77.88	13/1303
+Ulcumayo	-10.97	-75.88	12/1205
+Ullpayacu	-4.65	-76.59	16/1607
+Uranmarca	-13.67	-73.67	03/0306
+Uripa	-13.53	-73.68	03/0306
+Usicayos	-14.12	-69.97	21/2103
+Velille	-14.51	-71.89	08/0807
+Venecia	-7.25	-78.04	06/0610
+Ventanilla	-11.88	-77.12	07/0701
+Vicco	-10.84	-76.24	19/1901
+Vilcabamba	-10.48	-76.45	19/1902
+Villa Alto Camilaca	-17.24	-70.39	23/2302
+Villa Kintiarina	-12.92	-73.53	08/0809
+Villa Virgen	-13.00	-73.51	08/0809
+Viques	-12.16	-75.23	12/1201
+Viraco	-15.66	-72.53	04/0404
+Viracochan	-12.59	-74.33	05/0504
+Virginniyoc	-15.01	-71.64	08/0808
+Vitarte	-12.03	-76.93	15/1501
+Vítor	-16.47	-71.94	04/0401
+Yacus	-9.98	-76.51	10/1001
+Yanac	-13.21	-75.78	11/1102
+Yanahuanca	-10.49	-76.52	19/1902
+Yanahuara	-16.39	-71.54	04/0401
+Yanahuaya	-14.26	-69.17	21/2112
+Yanque	-15.65	-71.66	04/0405
+Yantaló	-5.97	-77.02	22/2201
+Yarumayo	-10.00	-76.47	10/1001
+Yauca	-15.66	-74.53	04/0403
+Yauli	-11.67	-76.09	12/1208
+Yauli	-12.77	-74.85	09/0901
+Yaután	-9.51	-78.00	02/0208
+Yauyos	-11.78	-75.50	12/1204
+Yauyos	-12.46	-75.92	15/1510
+Yorongos	-6.14	-77.14	22/2208
+Yucay	-13.32	-72.08	08/0813
+Yunga	-16.20	-70.68	18/1802
+Yuracmarca	-8.74	-77.90	02/0212
+Yuracyacu	-5.93	-77.23	22/2208
+Zepita	-16.50	-69.10	21/2104
+Zurite	-13.45	-72.26	08/0803
+Ñahuimpuquio	-12.33	-75.07	09/0907

@@ -1,0 +1,111 @@
+=21	Khomas Region
+=28	Zambezi Region
+=29	Erongo Region
+=29/7931907	Swakopmund Constituency
+=30	Hardap Region
+=31	Karas Region
+=31/7931912	Oranjemund Constituency
+=32	Kunene Region
+=32/7931901	Epupa Constituency
+=33	Ohangwena Region
+=35	Omaheke Region
+=36	Omusati Region
+=36/11979320	Okahao
+=37	Oshana Region
+=38	Oshikoto Region
+=39	Otjozondjupa Region
+=40	Kavango East
+=41	Kavango West
+Windhoek	-22.56	17.08	21	Gouintchouk|Vindguk|Vindhuk|Vindhuka|Vindhukas|Vindhuko|Vindkhuk|Vinduque|Vindxuk|Vintchouk|Windhuk|Windoek|Wynhoeke|binteuhukeu|uintofukku|vatahuka|vindahoka|vintok|wen de he ke|wen he ke|win dhuk|wwynthwq|wyndhwk|wyndhwq
+Rundu	-17.92	19.77	40	Runtu|long du|lundu|rndw|rudu|rundou|runidu|rwndu|rwndw
+Walvis Bay	-22.96	14.51	29	Uolfish Bej|Uolfish-Bej|Uolvis-Behj|Valvis Bej|Volfis-Bej|Volvis Bejus|Walfisch-Bucht-Niederland|Walfischbucht|Walvisbaai|jing wan gang|uorubisubei|wlfs by
+Swakopmund	-22.68	14.53	29/7931907	Svakopmund|Svakopmundas|savakopamunda|seubakopeumunteu|si wa ke pu meng de|sokapamunda|suwakopumunto|svakopamunda|swakwbmwnd|swakwpmnd|swakwpmwnd|swwqwpmwnd
+Oshakati	-17.79	15.70	37	Okatana|Osakatis|ao sha ka di|awshakaty|osakati
+Rehoboth	-23.32	17.09	30	Rehkhobat|Rekhobot|Rikhobot|li huo bo si|rehobosu|rhwbwt|ryhwbwth
+Katima Mulilo	-17.50	24.28	28	Katima Molilo|Katima Mulilas|Katima-Mulilo|ka di ma mu li luo|katimamullillo|katyma mwlilw|katyma mwlylw
+Otjiwarongo	-20.46	16.65	39	Ochivarongo|Ocivarongas|Ot'ivarongo|Otiwarongo|Otzhivarongo|ao qi wa long ge|awtjywarwnghw|awtjywarwngw|ochiwarongo|otaji'oyarongo|otajivarongo|otjivarongo
+Ondangwa	-17.91	15.98	37	Ondangua|Ondangva|Ondonga|weng dan gua
+Okahandja	-21.98	16.90	39	Okahanja|Okakhandzha|ao ka han gu
+Grootfontein	-19.57	18.10	39	Groutfontein|Grutfontejn|Khrutfontejn|geuluteupontein|gurutofontein|he lu te fang dan
+Ongwediva	-17.77	15.77	37	Onguedira|Onguediva|Onguehdiva|weng gui di wa
+Keetmanshoop	-26.58	18.13	31	Ketmanshopas|Ketmanskhop|Kitmanskhup|ji te man si hu pu|keiteumanseuhopeu|ketomansufupu|kitamanasupa|kitamyanasupa|kytmanshwb|kytmanshwp|kytmnshwp|qytmnshwp
+Helao Nafidi	-17.39	15.89	33
+Tsumeb	-19.25	17.71	38	Cumeb|Cumebo|Tsoumeb|chu mei bu|chumebeu|tsumebu
+Gobabis	-22.45	18.97	35	ge ba bi si|ghwbabys|gobabisa|gobabisi|gobabisu|gwabys|gwbabs|gwbabys
+Katutura	-22.52	17.06	21
+Ndiyona	-18.04	20.70	40
+Lüderitz	-26.65	15.15	31	Lideric|Ljudehryc|Ljuderic|Lounteritz|Luderitzort|Luederitz|lu de li ci|luderitsi|lwdrytz|lwidelicheu|lydryz|ryuderittsu
+Mariental	-24.63	17.96	30	Mar'ental'|Mariental'|Marientalis|ma lin ta er|maliental|mari'atala|mari'entala|marientaru|mariyentala|maryantal|maryyntal
+Khorixas	-20.38	14.96	32	Khoriksas|Kkhorikhas|Wallwitch|Wellwitsch|Welwitsch|Welwitschia|huo li ke sa si
+Omaruru	-21.42	15.95	29
+Bethanie	-26.50	17.16	31	Bethanien|Bethany
+Outjo	-20.11	16.15	32
+Usakos	-22.00	15.59	29
+Opuwo	-18.06	13.84	32	Ohopoho|Ohopuho|Opuvo|Opuwa|apwww|awbww|awpwww|opu'o'o|opuuo
+Oranjemund	-28.55	16.43	31	Orange Mouth|Orangemund|Oranjemond
+Otjimbingwe	-22.36	16.13	29	Ochimbingve|Otjimbingue|ao qin bin gui
+Outapi	-17.50	14.98	36	Autapi|Ombalantu|Uutapi|a'utapi|awtaby|awtapy
+Okahao	-17.89	15.07	36/11979320	Okahau
+Karibib	-21.94	15.86	29
+Warmbad	-28.45	18.74	31	Varmbad|wamubaddo
+Eenhana	-17.49	16.33	33	Eenana|Ehehnkhana|Enana|aynhana|aynnhana|enahana|enhana|inahana
+Rosh Pinah	-27.97	16.76	31/7931912
+Otavi	-19.64	17.34	39	Otawi
+Arandis	-22.42	14.97	29	Arandys|arandisu
+Karasburg	-28.02	18.75	31	Kalkfontein|Kalkfontein South|ka la si bao|karasubagu|karazbwrgh|karazbwrj
+Osire	-21.07	17.37	39
+Ondangwa East	-17.93	16.02	38
+Henties Bay	-22.12	14.28	29	HentiesBay|Hentiesbaai
+Okakarara	-20.59	17.46	39
+Aussenkehr	-28.36	17.41	31
+Omuthiya	-18.36	16.58	38	Omuthiya Gwiipundi|Omutija|amwtya|awmwthya|omuthi'a|omutia
+Oniipa	-17.92	16.03	38
+Aranos	-24.14	19.12	30
+Tsintsabis	-18.77	17.96	38
+Ruacana	-17.43	14.42	32
+Groot Aub	-22.94	17.20	21
+Oshikuku	-17.64	15.48	36
+Gibeon	-25.12	17.77	30
+Hoachanas	-23.92	18.05	30
+Maltahöhe	-24.84	16.99	30	Maltahoehe
+Ongandjera	-17.88	15.07	36
+Oshikango	-17.40	15.89	33
+Ekongo	-17.57	17.22	33
+Otjinene	-21.14	18.78	35
+Noordoewer	-28.72	17.62	31
+Stampriet	-24.34	18.40	30
+Oshivelo	-18.62	17.17	38
+Kamanjab	-19.63	14.85	32
+Witvlei	-22.41	18.49	35
+Bagani	-18.11	21.62	28
+Tses	-25.88	18.12	31
+Aroab	-26.80	19.65	31
+Koës	-25.93	19.13	31
+Uis	-21.22	14.87	29
+Tsumkwe	-19.59	20.50	39
+Kalkfeld	-20.89	16.19	39
+Kalkrand	-24.07	17.59	30
+Leonardville	-23.50	18.79	35
+Okondjatu	-20.98	18.22	39
+Gochas	-24.86	18.80	30
+Okalongo	-17.44	15.33	36
+Okombahe	-21.36	15.38	29
+Aus	-26.67	16.26	31
+Schlip	-24.05	17.13	30
+Sesfontein	-19.12	13.62	32
+Linyanti	-18.07	24.02	28
+Tsandi	-17.74	14.89	36
+Berseba	-26.00	17.77	31
+Omungwelume	-17.51	15.63	33
+Divundu	-18.10	21.55	40
+Okanguati	-17.44	13.27	32/7931901
+Omitara	-22.29	18.01	35
+Ariamsvlei	-28.12	19.84	31
+Nkurenkuru	-17.64	18.62	41
+Bukalo	-17.72	24.53	28
+Omawewozonyanda	-21.60	19.42	35
+Fransfontein	-20.21	15.01	32
+Otjituuo	-19.64	18.59	39
+Ogongo	-17.68	15.30	36
+Ongenga	-17.44	15.67	33
+Grünau	-27.73	18.38	31	Gruenau

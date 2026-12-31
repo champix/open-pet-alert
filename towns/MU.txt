@@ -1,0 +1,128 @@
+=12	Black River
+=13	Flacq
+=14	Grand Port
+=15	Moka
+=16	Pamplemousses
+=17	Plaines Wilhems
+=18	Port Louis
+=19	Rivière du Rempart
+=20	Savanne
+=21	Agalega Islands
+=22	Cargados Carajos
+=23	Rodrigues
+Port Louis	-20.16	57.50	18	Bort Lois|Po-Loui|Por Loui|Por-Loui|Port Lois|Port Louis Town|Port Lui|Port Luis|Port Luisas|Port Luiz|Port-Louis|Port-Lui|Port-Luiso|Portlui|Portus Ludovici|Puerto Louis|bwr lwys|lu yi gang|phxrt hluys|porata lu'i|port luyis|porta lu'i|porta lu'isa|poteulu-iseu|potoruisu
+Vacoas	-20.30	57.48	17	Phoenix|Vacoa|Vacoas-Phoenix|Vakoas
+Beau Bassin-Rose Hill	-20.23	57.47	17	Beau Bassin|Bo Bassen-Roz Khill|Bo Bassin-Roze Kholmi|Villes sœurs|bo basina-roza hila|bo besina-roja hila|bo besina-roza hila|bobassan-rozuhiru|bw basyn - rwz hyl|bw basyn-rz hyl
+Curepipe	-20.32	57.53	17	K'jurpajp|Kiurpipas|Kjurpajp|Kjurpip|ju er pi pu|kulepipe|kur pip|kwrybyb|kyurupippu
+Quatre Bornes	-20.26	57.48	17
+Triolet	-20.06	57.55	16
+Goodlands	-20.04	57.65	19	Godlands|gu de lan ci|guddoranzu|gwdlnds
+Bel Air Rivière Sèche	-20.26	57.75	13	Bel Air|bei lai er
+Bambous	-20.26	57.41	12	baimbosa|bambws|ban bu si|banbusu|bang bu
+Centre de Flacq	-20.19	57.71	13	Centr de Flak|Centre of Flacq|Flacq|Sent-de Flack|Sentr de Flacq|mrkz dy flak|saintara de phlaika|sentara de phlaika|sentre de phlyaka|sntr d flak
+Mahébourg	-20.41	57.70	14	Majeburas|Makheborg|ma ai bao|ma ke bang|ma xi bu|maeburu
+Saint Pierre	-20.22	57.53	15	Saint Pierre Village
+Le Hochet	-20.14	57.53	16
+Baie du Tombeau	-20.12	57.49	16
+Trou aux Biches	-20.03	57.55	16
+Rose Belle	-20.40	57.60	14	Roz Bell'|Roz-Bel'|Roze Bell|roja bela|roza bela|rozuberu|rwz bl|rwz byl
+Chemin Grenier	-20.49	57.47	20	Shmen-Gren'e|she man ge lei nie
+Grand Baie	-20.02	57.58	19	Grand-Baie|Grand-Be|Grande Baie|ge lang de bei|ghrand bay
+Lallmatie	-20.02	57.58	
+Terre Rouge	-20.13	57.53	16
+New Grove	-20.41	57.61	14	New Grove Station
+Rivière du Rempart	-20.10	57.68	19	Riv'er-dju-Rempar|ribhiyara du remaparta|ribierudeyuranparu|rivi'ara du raimaparata|rivi'ere du remaparta|ryfyyr dw rmbar|rywyr dw rmpar
+Plaine Magnien	-20.43	57.67	14	Plaines Magnien
+Rouge Terre	-20.04	57.57	16	Terre Rouge
+Lalmatie	-20.19	57.66	13
+Pailles	-20.19	57.49	15	Pailles Village|mauvilac
+Surinam	-20.51	57.51	20	shurinamu|srynam|su li nan cun
+Rivière des Anguilles	-20.49	57.56	20	River des Anguilles|River-dez-Angij
+Pamplemousses	-20.10	57.57	16	Pamplemousses Village|Pamplemuss|bamblmws|paimpalamausesa|paimpalimusasa|pam plymwsz|pampalama'usesa|pamplmws|panpurumusu
+Montagne Blanche	-20.29	57.66	00	Blanche Mont|Mont Blanche
+Petit Raffray	-20.02	57.62	19
+Moka	-20.22	57.51	15	Moka Village
+Richelieu	-20.19	57.46	12
+Poste de Flacq	-20.16	57.73	13	Post of Flacq
+Port Mathurin	-19.68	63.42	23	Por Matjuren|bwrt mathwryn|porata mathurina|porta mathurina|porta myathurina|pwrt matwryn
+Plaine des Papayes	-20.07	57.57	16	Plaines des Papayes
+L’Escalier	-20.47	57.61	14	L'Escalier|Escalier
+Grand Bois	-20.42	57.54	20	Gran-Bua
+Long Mountain	-20.15	57.57	16	Mont Longue
+Grand Gaube	-20.01	57.66	19	Grande Gaube
+Brisée Verdière	-20.16	57.65	13
+Belle Vue Harel	-20.07	57.59	16	Belle-Vue
+Belle Vue Maurel	-20.12	57.66	19	Belle Vue
+Pointe aux Piments	-20.06	57.52	16
+Dagotière	-20.24	57.56	15	La Dagotiere
+Nouvelle France	-20.37	57.56	14
+Beau Vallon	-20.42	57.70	14	Beau-Vallon
+Bon Accueil	-20.18	57.67	13
+Quartier Militaire	-20.25	57.60	15	Kvartier Militaire|Kvat'e Militer|koyartiyara militeyara|ku'arati'ara milite'ara|kvartiyara militeyara|kwaritiyeri militeri|kwartyh nzamy|kwartyr mylytyr
+Calodyne	-20.00	57.64	19
+Laventure	-20.15	57.68	13
+Morcellement Saint André	-20.07	57.57	16	Morcellemont Saint Andre|Saint-Andre
+Anse La Raye	-19.99	57.63	
+Ecroignard	-20.23	57.74	13
+Piton	-20.09	57.63	19	Mont Piton
+Fond du Sac	-20.05	57.58	16	feng di sa ke
+Sebastopol	-20.29	57.69	13
+Roches Noire	-20.11	57.71	19	Roche Noire|Roche Noires|Roches Noires
+Quatre Cocos	-20.20	57.77	13
+Petite Rivière	-20.20	57.45	12	Ptit-Riv'er
+Camp Diable	-20.46	57.58	20
+Péreybère	-20.00	57.59	19
+Chamouny	-20.49	57.47	20
+Cap Malheureux	-19.98	57.61	19
+Calebasses	-20.11	57.55	16
+Midlands	-20.34	57.57	17
+Belle Vue Pilot	-20.05	57.58	16
+Souillac	-20.52	57.52	20
+Camp Ithier	-20.22	57.75	13
+Tamarin	-20.33	57.37	12
+Plaines des Roches	-20.12	57.70	19
+Saint Hubert	-20.36	57.64	14
+Olivia	-20.29	57.73	13
+Notre Dame	-20.14	57.56	16
+The Vale	-20.03	57.60	19
+Cottage	-20.06	57.64	19
+Quatre Soeurs	-20.30	57.77	13
+Gros Cailloux	-20.21	57.43	12
+Albion	-20.21	57.41	12
+Roche Terre	-20.02	57.64	19
+Saint Julien	-20.21	57.68	13
+Providence	-20.24	57.61	15
+Crève Coeur	-20.19	57.56	16
+Queen Victoria	-20.22	57.71	13
+Amaury	-20.13	57.67	19
+Dubreuil	-20.30	57.60	15
+Camp de Masque	-20.24	57.68	13
+Cascavelle	-20.29	57.41	12
+Arsenal	-20.11	57.54	16
+Baie aux Huîtres	-19.69	63.41	23
+Grande Rivière Sud Est	-20.29	57.78	13
+Bel Ombre	-20.50	57.41	20
+Poudre d’Or	-20.06	57.68	19	Poudre d'Or
+Grande Rivière Noire	-20.36	57.37	12
+Espérance Trébuchet	-20.07	57.64	19
+Camp Thorel	-20.21	57.62	15
+Grand Sable	-20.31	57.76	14
+Verdun	-20.23	57.55	15
+Rivière du Poste	-20.42	57.57	20
+Mare La Chaux	-20.20	57.75	13
+Flic en Flac	-20.28	57.37	12
+Melrose	-20.27	57.63	15
+Bois des Amourettes	-20.36	57.73	14
+Congomah	-20.15	57.59	16
+Clémencia	-20.26	57.71	13
+Saint Aubin	-20.50	57.55	20
+Cluny	-20.37	57.60	14
+Bambous Virieux	-20.34	57.76	14
+Petite Case Noyale	-20.40	57.37	12
+Mapou	-20.08	57.60	19
+Ebene	-20.24	57.49	17
+Petit Bel Air	-20.40	57.70	14
+Chamarel	-20.43	57.39	12
+Bananes	-20.35	57.59	14
+Vingt Cinq	-10.39	56.62	21
+Cargados Carajos	-16.60	59.66	22

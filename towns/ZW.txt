@@ -1,0 +1,80 @@
+=01	Manicaland
+=02	Midlands Province
+=03	Mashonaland Central
+=04	Mashonaland East Province
+=05	Mashonaland West
+=06	Matabeleland North
+=06/889941	Hwange District
+=07	Matabeleland South Province
+=08	Masvingo Province
+=09	Bulawayo
+=10	Harare
+Harare	-17.83	31.05	10	Arare|Charare|Hararensis Urbs|Harareo|Kharare|Kharareh|Salisbury|ha la lei|halale|harary|hrarh|hrary
+Bulawayo	-20.15	28.58	09	Bulavajas|Bulavajo|Bulavejo|blawyw|bu la wa yue|bula'oyayo|bulava'i'o|bulavayo|bullawayo|burawayo|bwlawayw|bwlawyw
+Chitungwiza	-18.01	31.08	10	Chitungviza|Chytungviza|Citungviza|chytwngwyza
+Mutare	-18.97	32.67	01	Mutareh|Nyautare|Umtali|mu ta lei|mutale|mwtarh|mwtary
+Epworth	-17.89	31.15	10	Ehpuehrt
+Gweru	-19.45	29.82	02	Gveru|Gvru|Gwelo|gaveru|gberu|guueruu|gwyrw|jwyrw
+Kwekwe	-18.93	29.81	02	Hwe Hwe|Kvekve|Que Que|kui kui shi|kwykwy|kwyykwyy
+Kadoma	-18.33	29.92	05	Gatooma|Kadome|Katoma|ka duo ma
+Ruwa	-17.89	31.24	04	Ruva|lu wa|rwwa
+Chinhoyi	-17.37	30.20	05	Chinkhoi|Chinkhoji|Chinoyi|Cinhojis|Sinoia|chinhoi|chynhwy|chynhwyy|cinahayi|cinaho'i|cinahoyi|cinihoyi
+Masvingo	-20.06	30.83	08	Fort Victoria|Mashvingo|Nyanda|masabhingo|masavigo|masfynjw|masivinigo|masubingo|maswyngw
+Norton	-17.88	30.70	05
+Marondera	-18.19	31.55	04	Marandellas|maronidera|marwndyra
+Chegutu	-18.13	30.14	05	Cheguto|Hartley|New Hartley
+Zvishavane	-20.33	30.07	08	Shabani|Shavani
+Beitbridge	-22.22	30.00	07	Bajtbridz|Bajtbridzh|Beitbridzas|Beitbrug|bei te qiao|beitoburijji|bytbrydj
+Bindura	-17.30	31.33	03	Bindura Town|Kimberley Reefs|bidura|bindoura|binidura|bndwra|byndwra
+Redcliff	-19.03	29.78	02	Redcliffe|Redklif|Redkliff|Rehdkliff|reddokurifu
+Chiredzi	-21.05	31.67	08
+Hwange	-18.36	26.50	06/889941	Hvange|Khvange|Wange|Wankie|hwang-ge|hwanj|wan ji
+Rusape	-18.53	32.13	01	Rusapi
+Karoi	-16.81	29.69	05	Karoyi|ka lai yi|karwy
+Victoria Falls	-17.93	25.83	06/889941	Chutes Victoria|Viktoria Akvofalo
+Chipinge	-20.19	32.62	01	Chipinga
+Gokwe	-18.20	28.93	02
+Mount Hampden	-17.74	30.94	04	Mount Hampden Junction|Mount Hampton|Musitkwe
+Kariba	-16.52	28.80	05	ka li ba|kaliba|karyba
+Gwanda	-20.94	29.01	07	Gvanda|Jawunda|gavanda|gbanda|guan da|guwanda|gwandaa|gwandh|jwnda
+Shurugwi	-19.67	30.01	02	Churugwi|Salukwe|Selukwe
+Mvurwi	-17.03	30.85	03	Dawsons|Umvukwes|n'vurui
+Harare Western Suburbs	-17.84	30.88	05
+Plumtree	-20.48	27.82	07
+Mashava	-20.04	30.48	08	Mashaba
+Chivhu	-19.02	30.89	04	Enkeldoorn
+Mutoko	-17.40	32.23	04	Mtoko
+Murewa	-17.64	31.78	04	Mrewa|Murehwa|mwrywa
+Shamva	-17.31	31.58	03	Tsambvi|Tsamvi
+Mazowe	-17.50	30.97	03
+Banket	-17.38	30.40	05	Banket Junction
+Glendale	-17.36	31.07	03
+Inyati	-19.68	28.85	06
+Penhalonga	-18.89	32.70	01
+Mhangura	-16.89	30.17	05	Mangula
+Chakari	-18.06	29.89	05	Shagari
+Mount Darwin	-16.77	31.58	03	Darwin|Fura|Mount Fura
+Concession	-17.38	30.95	03
+Nyanga	-18.22	32.75	01
+Mvuma	-19.28	30.53	02
+Binga	-17.62	27.34	06
+Shangani	-19.78	29.37	02
+Macheke	-18.14	31.85	04
+Odzi	-18.96	32.41	01
+Centenary	-16.72	31.11	03
+Dete	-18.62	26.87	06
+Mhangura Mine	-16.89	30.16	05
+Chimanimani	-19.80	32.87	01
+Insiza	-19.78	29.20	07
+Esigodini	-20.29	28.92	07
+Lupane	-18.93	27.81	06
+Nyazura	-18.71	32.17	01
+Raffingora	-17.03	30.43	05
+Chirundu	-16.03	28.85	05
+Filabusi	-20.53	29.29	07
+Headlands	-18.28	32.05	01
+Dorowa Mining Lease	-19.07	31.75	01
+Beatrice	-18.25	30.85	04
+Kamativi Mine	-18.32	27.06	06
+Lalapanzi	-19.33	30.18	02
+Madziwa	-16.92	31.53	03

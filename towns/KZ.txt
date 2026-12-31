@@ -1,0 +1,393 @@
+=01	Almaty Region
+=02	Almaty
+=03	Aqmola
+=03/1519241	Burabay
+=03/1526033	Atbasar
+=03/1526056	Astrakhan
+=03/1526436	Akkol
+=03/1537265	Stepnogorsk Gorodskaya Administratsiya
+=04	Aktobe
+=04/828331	Aktobe Gorodskaya Administratsiya
+=05	Astana
+=06	Atyrau Oblisi
+=06/608723	Īsatay Aūdany
+=07	West Kazakhstan
+=07/608022	Terekti Aūdany
+=08	Baikonur
+=09	Mangystau
+=10	Turkistan
+=10/1517878	Tyul’kubasskiy Rayon
+=10/1519675	Saryagachskiy Rayon
+=10/1521378	Tolebiyskiy Rayon
+=11	Pavlodar Region
+=12	Karaganda
+=12/1520952	Abayskiy Rayon
+=12/1537266	Karaganda Gorodskaya Administratsiya
+=12510143	Abai Region
+=12510143/1526967	Abayskiy Rayon
+=12510144	Zhetysu Region
+=12510145	Ulytau Region
+=13	Kostanay
+=13/1520378	Denisovskiy Rayon
+=13/1524278	Fëdorovskiy Rayon
+=13/1537246	Kostanay Gorodskaya Administratsiya
+=14	Kyzylorda
+=15	East Kazakhstan
+=1537272	Shymkent
+=16	North Kazakhstan
+=16/1521352	Esil District
+=17	Zhambyl
+Almaty	43.25	76.91	02	Alma-Ata|Almaato|Almata|Almati|Almato|Almatı|Ałmaty|Vernyj|Vernyy|Virnij|Werny|a la mu tu|alamati|almaaty|arumatoi|xal mati
+Astana	51.18	71.45	05	Ak-Mola|Akmola|Akmolins'k|Akmolinsk|Aqmola|Astano|Asztana|Bozok|Cilinograd|Noer-Soeltan|Nour-Soultan|Nur-Soltan|Nur-Sultan|Nur-Sultano|Ostona|Qaraotkel|Tselinograd|a si ta na|aseutana|astanh|astant|asutana|nwr sltan|nwrsltan|nwrswltan|yastana
+Shymkent	42.31	69.60	1537272	Chimkent|Chymken|Chymkent|Cimkent|Schymkent|Shimkent|Shımkent|Simkent|Simkenta|Simkento|Sjimkent|Sjymkent|Somkent|Symkent|Symkentas|Szymkent|Tsjimkent|Ximkent|Xymkent|chymknd|qi mu ken te|shimkenti|shimukento|shmknt|shmkynt|shymknt|simakata|simakenta|swimkenteu|symqnt|Şımkent
+Aktobe	50.28	57.21	04/828331	Aktioube|Aktiube|Aktiubinsk|Aktjubinsk|Aktoebe|Aktubinsk|Aktyubinsk|Aqtobe|Aqtoebe|Ukhtiubinskii|a ke tuo bi|agtoebe|akatobe|aktwby|akutobe
+Karagandy	49.80	73.10	12/1537266	Karaganda|Karagandi|Karganda|Qaraganda|Qaragandi|Qaraghandy|Qarağandı|karagadi|karaganidi|qraghnda|qraghndt
+Taraz	42.90	71.37	17	Aulie-Ata|Auliye-Ata|Dzhambul|Jambul|Talas|Taras|Taraza|Tarazas|Toraz|Zhambyl|ta la ci|talajeu|taraja|tarazu|traz
+Qyzylorda	44.85	65.51	14	Ak-Mechet|Ak-Mechet'|Fort Perovskij|Fort Perovsky|Khizilorda|Kizilorda|Kizilornta|Kozolorda|Kuzulorda|Kyzylarda|Kyzylorda|Kyzyłorda|Kzyl-Orda|Kızılorda|Perovsk|Qizilo'rda|Qizilorda|Qysylorda|Qızılorda|ke zi lei ao er da|khuy si lxx r da|kijilloleuda|kijilorada|kijilorda|kuzuroruda|kyzylwrda|qyzyl arda|qyzylwrda|qzl awrda
+Oral	51.25	51.43	07	O'ral|Orala|Oralas|Oural|Ural's'k|Ural'sk|Uralsk|Ural’sk|awral|awral  kazakhstan|awral  qazqstan|awral  qzaqstan|olal|oraru|wu la er
+Pavlodar	52.28	76.97	11	Kereku|Pauladar|Pavlodara|Pavlodaras|Pavlontar|Pawlodar|Pawłodar|ba fu luo da er|baflwdar|pabeullodaleu|pabhalodara|paf lod ar|pavalodara|pavurodaru|pawlwdar|pawlwdar  qzaqstan|pawlwdr|pblwdr
+Öskemen	49.97	82.61	15	OEskemen|Ust'-Kamenogorsk|Ust-Kamenogorsk|Ust-Kamienogorsk|awst-kamnwgwrsk|awst-kamynwghwrsk|oeseukemen|usata-kamenogorasaka|usta-kamenogorska
+Semey	50.42	80.25	12510143	Alash-kala|Semei|Semej|Semeja|Semejus|Semipalatinsk|Semipalatynsk|Shemej|sai mi yi|seme|smy|smyy|symay|symy
+Atyrau	47.10	51.88	06	Aterau|Atirau|Atirav|Atiraw|Atorau|Aturau|Atyraou|Atyraw|Atyroo|Atırau|Atırav|Atıraw|Chapayev|Gur'yev|Gurev|Guriev|Gur’yev|a te lao|atilau|atira'u|atyara'u|atyrayw  qzaqstan|yatraw
+Turkistan	43.29	68.26	10	Tuerkistan|Turkestan|Turkiston|Turquistao|torukesutan|trkstan|turakesatana|turikisitani|turkestana
+Kostanay	53.21	63.62	13/1537246	Kostanai|Kostanaj|Kostanajus|Kustanai|Kustanaisk|Kustanaj|Kustanay|Nikolayevsk|Qo'stanay|Qostanai|Qostanaj|Qostanay|kosatana'e|koseutanai|kostanaya|kosutanai|ku s ta ni|ku si ta nai|kwesitanayi|kwstnay|qstnayy|qwstanay|qwstanay  qzaqstan|qwstanayy
+Petropavl	54.87	69.15	16	Kazakh|Kizilyar|Kızılyar|Petropavel|Petropavla|Petropavlas|Petropavlovs'k|Petropavlovsk|Petropawl|Petropawlowsk|Petropawł|Pietropawlowsk|Pietropawłowsk|Qizilzhar|Qyzyljar|bi de luo ba fu er|btrwbafl|petaropavala|peteulopabeul|petoropaburu|petropabhala|petropavala|ptrwpawl  qzaqstan|pytrwpawl
+Temirtau	50.05	72.95	12	Samarand|Samarka|Samarkand|Samarkandskoye|Temirtaou|Temirtaw|Temyrtau|temileutau|tie mi er tao|tmyrtaw
+Kokshetau	53.28	69.39	03	Keksetau|Ko'kshetau|Kochetayev|Koekschetau|Koeksetaw|Koeksjetau|Kokcetau|Kokchetaou|Kokchetar|Kokchetau|Kokchetav|Kokczetaw|Koksetau|Koksjetau|Kokxetau|Koshetau|Kökschetau|Kökşetaw|ke ke she tao|kogsyetau|kokaseta'u|kokseta'u|kokushetau|kwkshytaw|kwkshytw
+Aktau	43.66	51.17	09	Akhtau|Aktaou|Aktauskiy|Aktav|Aqtau|Aqtaw|Shevchenko|a ke tao|agtau|akata'u|akta'u|aktaw|akutau|aqata'u|yaqtaw
+Rudnyy	52.97	63.11	13	Rudnyj
+Ekibastuz	51.72	75.32	11	Ehkibastuz|Ekibastouz|Ekibastus|Ekibastuza|Ekibastuzas|Ekibastuzugol'|Ekibastuzugol’|Energograd|Jekibastuz|Jekybastuz|ai ji ba si tu zi|akybastwz|akybastwz  qzaqstan|ekibaseutujeu|ekibasutosu|xe khi bas tus
+Taldykorgan	45.02	78.37	12510144	Gavrilovka|Gavrilovskoye|Taldi Kurgan|Taldikorgan|Taldiqo'rg'an|Taldiqorgan|Taldokorgan|Taldukorgan|Taldy-Korgon|Taldy-Kurgan|Taldykargan|Taldykorganas|Taldykourgan|Taldyqorghan|Taldıqorğan|Talto-Kurgan|Tałdykorgan|ta er di ku er gan|taladikoragana|taldikoleugan|taldikorgana|taldykwrghan|taldyqwrghan|taldyqwrghan  qzaqstan|tarudikorugan|tldykwrghan
+Zhezqazghan	47.79	67.71	12510145	Bol'shoy Dzhezkazgan|Bol’shoy Dzhezkazgan|Dzhezkazgan|Jez-Kazgan|Jezgazgan|Jezkazgan|Jezqazg'on|Jezqazgan|Schesqasghan|Zhezkazgan|jejakajagana|jezukazugan|jhezakazagana|jhezakazaghana|jyz qazghan|jyzqazghan
+Zhanaozen	43.34	52.86	09	Novyj Uzen'|Novyy Uzen’|Schangaoesen|Schangaösen|Zhangaoezen|Zhangaozen
+Balqash	46.85	74.98	12	Balkhash|Pribalkhash|Pribalkhashstroy
+Sarqant	45.41	79.92	12510144	Sarkand|Sarkanskaya|Sarqan
+Baikonur	45.62	63.32	08	Baikonour|Bajkonur|Baykonur|Bayqomir|Leninsk|Leninskiy|Tyuratam|Zarya|Zvezdograd|ba'ikonura|bai ke nu|baikonuleu
+Shubarsu	42.49	69.41	10	Chubarsu
+Satpayev	47.90	67.54	12510145	Nikol'skij|Nikol'skiy|Nikol’skiy|Satbaev|Satbayev|Satpaeu|Satpaev
+Kentau	43.52	68.50	10	Kentaou|Kentaw|ken tao|kntaw
+Ridder	50.35	83.52	15	Leninogor|Leninogorsk|Ridderskiy|Rideras|li de|rydr|rydr  qazqstan|rydr  qzaqstan
+Qulsary	46.95	54.02	06	Kol'sary|Kul'sari|Kul'sary
+Shchuchinsk	52.94	70.19	03/1519241	Shchuch'ye|Shchuch’ye|Shhuchinsk
+Stepnogorsk	52.35	71.88	03/1537265	Stepnogor|Stepnogors'k|Stepnogorskas|Stiepnogorsk|astpnwgwrsk|astpnwgwrsk  qzaqstan|si jie pu nuo ge er si ke|stybnwghwrsk
+Altay	49.74	84.25	15	Altaj|Ziryanovsk|Zyranovsk|Zyranovskoye|Zyrjan|Zyrjanovsk|Zyryan|Zyryanovsk|Zyryanovskoye
+Aksu	52.04	76.93	11	Aqsu|Ermak|Yermak
+Zhitikara	52.19	61.20	13	Dzhetygara|Dzhetygora|Dzhetygorinskiy Sovkhoz|Jetygara|Zhetikara|Zhetiqara|Zhitiqara
+Saran	49.80	72.83	12	Saran'|Saran’|Soran|Sorang
+Talghar	43.30	77.24	01	Talgar
+Konayev	43.87	77.06	01	Ili|Iliisk|Ilijek|Iliysk|Iliyskoye|Kapchagaj|Kapchagay|Kapshagaj|Konaev|Qonayev|kona'eva|konaefu
+Arkalyk	50.25	66.90	13	Arkalik|Arkalykas|Arkałyk|Arqalyk|Arqalyq|Orqaliq|a er ka lei ke|aleukallikeu|arqalyq  qzaqstan|arukaruiku|yarqalq
+Shakhtinsk	49.71	72.59	12	Tentek
+Lisakovsk	52.54	62.50	13	Lisakov|Lisakovka
+Shu	43.61	73.76	17	Chu
+Karatau	43.18	70.46	17	Chulak-Tau|Qaratau
+Zhetysay	40.78	68.33	10	Dzhetysaj|Dzhetysay|Jetisoy|Zhetisaj|Zhetisay|Zhetysaj
+Arys	42.43	68.81	10	Aris|Aris'|Arys'|Arysas|Arys’|Arıs|Oris|a lei xi|arusu
+Novokazalinsk	45.85	62.15	14	AEiteke Bi|AEjteke Bi|Aiteke Bi|Ajtehke-Bi|Ajteke Bi|Ajteke-Bi|Ayteke Bi|Eitekebija|Zhangaqazaly|aytkh by
+Abay	49.64	72.87	12/1520952	Abaj|Churbay-Nura|Churubay-Nura
+Aqsay	51.17	53.00	07	Aksaj|Aksay
+Atbasar	51.81	68.36	03	Atbasa|Atbasaras|Atbassar|Otbosar|a te ba sa er
+Zharkent	44.17	80.01	12510144	Djarkent|Dzharkent|Jarkent|Panfilov|Scharkent
+Zhangatas	43.56	69.73	17	Dzhanatas|Dzhanytas|Zhanatas
+Ayagoz	47.96	80.43	12510143	Ajagoz|Ajaguz|Ayaguz|Ayakoz|Sergiopol'|Sergiopol’
+Aral	46.80	61.66	14	Aral Sea|Aral's'k|Aral'sk|Aral'skoe More|Aral'skoye More|Aralas|Aralsk|Aral’sk|Aral’skoye More|a la er|alal|araru
+Esik	43.36	77.45	01	Iessik|Ishek|Isik|Issok|Issyk|Isık|Jesik|Jesikas|Jessik|Jesyk|Yesik|asyk
+Mangistau	43.69	51.32	09	Mangghyshlaq|Mangghystau|Manghyshlaq|Mangyshlak
+Shiyeli	44.17	66.73	14	Chiili|Shieli
+Shelek	43.60	78.26	01	Chilik|Chiliksk|Schelek|Selek|shlk
+Kandyagash	49.47	57.42	04	Kandagach|Kandagash|Kandyagach|Oktjabr'sk|Oktyabr'|Oktyabr'sk|Oktyabr’|Oktyabr’sk|Qandyaghash
+Shalqar	47.83	59.62	04	Chelkar|Shalkar
+Shalkar	48.03	48.90	06	Chalkhar
+Tekeli	44.87	78.73	12510144	Tekely
+Aksu	42.42	69.83	10	Aqsu|Belye Vody|Belyye Vody
+Shardara	41.26	67.97	10	Chardara|Syrdar'inskiy|Syrdar’inskiy
+Saryaghash	41.46	69.17	10	Saryagach|Saryagash|Ssary-Agatsch
+Abay	41.35	68.95	10	Abaj|Abay-Bazar
+Khromtau	50.25	58.44	04	Hromtau|Khrom-Tai
+Kalbatau	49.33	81.57	12510143	Georgievka|Georgievskaya|Georgiyevka|Qalbatau
+Zhangaqorghan	43.91	67.25	14	Janykurgan|Yani-Kurgan|Yany-Kurian|Yanykurgan|Zhanakorgan
+Lenger	42.18	69.89	10/1521378	Kopi-Lenger|Lenger-Ugol'|Lenger-Ugol’|Lengeras|Lengerskaya|Lengerskij|Lengerskiy|Lengir|lnjr
+Burunday	43.36	76.85	01	Baranday|Boraldaj|Boralday|Burundaj
+Ushtobe	45.25	77.98	12510144	Ush-Tyube
+Shemonaikha	50.63	81.91	15
+Zhosaly	45.49	64.08	14	Dzhusaly|Jusaly|Karmakchi|Zhusaly
+Karabulak	44.91	78.49	12510144	Kara-Bulakskiy|Karov|Kerbulaq|Kirov|Qarabulaq
+Balykshi	47.07	51.87	06	Balykchy|Balyqshy|Belykshi|Boliqchi
+Otegen Batyra	43.42	77.02	01	Ehnergeticheskij|Energeticheskiy|Otegen Batyr
+Embi	48.83	58.15	04	Amba|Ehmba|Emba|Jembi|Jemby|amby  qzaqstan|enba
+Maqanshy	46.78	82.02	12510143	Makanchi|Makanshi
+Turar Ryskulov	42.53	70.35	10	Turar Rysqulov|Turara Ryskulova|Vannovka|Vannovskoye
+Makinsk	52.63	70.42	03
+Zaysan	47.47	84.87	15	Saissan|Zaisan|Zaisanas|Zaissan|Zajsan|zhai sang
+Akkol’	53.30	69.60	03/1526436	Akkol'|Akkol|Alexeyevka|Aqkol
+Tasbuget	44.77	65.55	14	Tasboget
+Merke	42.87	73.20	17	Merki
+Sarykemer	43.01	71.51	17	Mikhajlovka|Mikhaylovka|Sarykamar
+Urzhar	47.09	81.63	15	Urdjar|Urdzhar|Urdzharsk|Urdzharskaya|Urdzharskoye|Urjar|Uryzhar
+Kazygurt	41.76	69.38	10	Kazyghurt|Kazykurt|Lenin|Leninskoe|Leninskoye|Qazyghurt|Qazyqurt
+Beyneu	45.32	55.20	09	Bejneu|Beyneu 1
+Zhalagash	45.08	64.68	14	Dzhalagash|Zhalaghash
+Yereymentau	51.62	73.10	03	Erejmentau|Ereymentau|Ermentau|Yermentau
+Maqat	47.65	53.34	06	Makat|Makat Severnyy
+Saryozek	44.36	77.97	12510144	Saro-Ozak|Sary-Uzek|Sary-Uzekskiy
+Derzhavinsk	51.10	66.32	03	Derzhavin|Derzhavinskiy
+Qarazhal	48.01	70.80	12510145	Kara-Dzhal|Karazhal
+Jıbek joly	43.37	76.62	01	Jibek joly|Chemolgan|Shamalgan|Ushkonyr|Zhibek Zholy
+Esil	51.95	66.41	03	Esil'|Yesil'|Yesil’
+Priozersk	46.03	73.70	12	Priosersk|Priozers'k|Priozerska|Prioziorsk|Prioziorskas|Priozjor|Priozjorsk|Pryazjorsk|pu li ao jiao er si ke|puriozerusuku
+Shakhan	49.82	72.65	12	Shakan|Shakanskiye Vyselki|Shaqan
+Inderbor	48.55	51.78	06	Inder|Inderborskij|Inderborskiy|Inderborstroy|Indero|Inderskoye
+Zhangaarqa	48.69	71.64	12510145	Atasu|Atasuskiy|Stantsiya Atasu|Zhanaarka
+Taiynsha	53.85	69.77	16	Krasnoarmejsk|Krasnoarmeysk|Taincha|Taiynsa|Tajynsha|Tayncha
+Kulan	42.91	72.72	17	Lugovaya|Lugovoe|Lugovoy|Lugovoye|Qulan
+Turgen	43.40	77.59	01	Turgen'|Turgen’
+Atakent	40.85	68.51	10	Il'ich|Ilyich|Il’ich
+Temirlanovka	42.60	69.26	10	Tamerlanovka|Temirlan
+Kuryk	43.18	51.68	09	Eraliev|Quryq|Yeraliyev|Yeraliyevo|Yeraly
+Shetpe	44.14	52.15	09
+Balpyk Bi	44.90	78.23	12510144	Balpyk-Bi|Balpyq Bi|Kirovskij|Kirovskiy
+Shubarkuduk	49.14	56.48	04	Chubar Kuduk|Shuba Kuduk|Shubarqudyq
+Zhetybay	43.59	52.10	09	Zhetibaj|Zhetibay|Zhetybaj
+Asyqata	40.89	68.36	10	Asykata|Kirov|Kirovskij|Kirovskiy|Kirovskoye
+Glubokoye	50.14	82.31	15	Glubokoe
+Moyynkum	44.28	72.94	17	Furmanovka|Mojun-Kum|Mojynkum|Moyynqum
+Sholakkorgan	43.76	69.18	10	Chalak-Kurgan|Chulakkurgan|Sholaqqkorghan|Sholaqqorghan|Tschulak-Kurgan
+Tyul’kubas	42.49	70.30	10	Tyul'kubas|Tjul'kubas|Tulkibas
+Kurchatov	50.76	78.54	12510143	Konechnaya|Kurchatov-21|Maldar|Moldar|Moldary|Semipalatinsk-21
+Lugovoy	42.94	72.76	17	Lugovka|Lugovoe|Lugovoj|Lugovoye|Lugowaja
+Qashar	53.37	62.87	13	Kachar
+Kantagi	43.53	68.58	10	Khantaghy|Khantagy|Kontagi|Tastak
+Kegen	43.01	79.23	01
+Aktau	48.03	72.83	12
+Belousovka	50.13	82.52	15	Belousovskoye|Belusovka|Rud Bylousovskiy
+Aktas	49.78	72.96	12	Aqtas
+Bulayevo	54.91	70.44	16	Bulaev|Bulaevo
+Qarabalyq	53.75	62.06	13	Karabalyk|Komsomolec|Komsomolets
+Korday	43.04	74.71	17	Georgievka|Georgiyevka|Kordaj
+Oytal	42.91	73.27	17	Ojtal
+Myrzakent	40.66	68.55	10	Mirzakent|Slavjanka|Slavyanka|Slavyanski|Slavyanskiy|Slavyanskoye
+Aqadyr	48.26	72.86	12	Agadyr'|Agadyr’
+Terenozek	45.05	64.98	14	Teren'-Uzyak|Terengozek|Terenuzek|Teren’-Uzyak
+Borovskoy	53.79	64.18	13	Borovo|Borovoye|Borovskoj|Borovskoye
+Tyuratam	45.65	63.31	08	Toeretam|Toretam
+Shayan	43.03	69.38	10	Chajan|Chayan|Shajan
+Dossor	47.53	52.97	06	Bos-Sor
+Aktau	50.23	73.07	12	Aqtau
+Saksaul’skiy	47.08	61.15	14	Saksaul'skiy|Saksaul'skij|Saksaul'skoye|Saksaulskaya|Saksauly|Saksaul’skoye|Sekseuil
+Irtyshsk	53.33	75.46	11	Ertis|Irtysch|Irtysh|Irtyshskoye
+Shar	49.59	81.05	12510143	Charsk|Charskiy
+Terengköl	53.07	76.10	11	Kachirski|Kachirskiy|Kachiry|Kashir|Qashyr|Terenkol'|Terenkol’
+Karaton	46.44	53.49	06	Karatan|Qaraton
+Makhambet	47.67	51.59	06	Yamanka|Yamankhalinka|Yamankhalinski|Yamankhalinskiy
+Zhezkent	50.93	81.36	12510143
+Sergeyevka	53.88	67.41	16	Sergeev|Sergeevka
+Kurchum	48.57	83.66	15	Kumashenkino|Kumashkino|Kurshim
+Shubarshi	48.58	57.18	04
+Leninskiy	52.25	76.78	11	Atameken|Aul Sed'moy|Aul Sed’moy|Bayer|Leninskij|Sed'moy Aul|Sed’moy Aul
+Aksu	52.44	71.96	03	Aqsu|Karasuk|Stalinskiy
+Akkistau	47.22	51.01	06	Akkstau|Akkystau|Aqqystau
+Maloye Ganyushkino	46.60	49.27	06	Qurmangazy
+Fyodorov	53.64	62.70	13/1524278	Fedorov|Fedorovka|Fedorovskiy|Fjodorovka|Fyodorovka
+Zhanibek	49.42	46.85	07	Djanibek|Djanybek|Djiembet|Dzhanibek|Dzhanybek|Janybek|Zhaenibek
+Qarqaraly	49.41	75.47	12	Karkaralinsk
+Qusmuryn	52.45	64.62	13	Kushmura|Kushmurun
+Pervomayka	43.37	76.94	02	Imeni Pervaya Maya|Kolkhoz Imeni Pervaya Maya|Pervomajka|Pervomajskij|Pervomajskoe|Pervomayskiy
+Martuk	50.75	56.51	04	Martok|Martu|Mortyq
+Narynkol	42.73	80.17	01	Naron Kol|Narynqol
+Mayqayyng	51.46	75.80	11	Majkajn|Maykain|Maykainskiy|Maykayn
+Kazalinsk	45.76	62.10	14	Kasalinsk|Qazaly
+Bayganin	48.69	55.88	04	Bajganin|Bayghanin|Karaulkel'dy|Karaulkel’dy
+Zhibek Zholy	41.48	69.36	10/1519675	Chernjaevka|Chernyayevka|Poltoratskoye|Zhibek Zholi
+Osakarovka	50.56	72.57	12	Oskarovka
+Bestobe	52.50	73.10	03	Bestoebe|Bestyube
+Tobol	52.69	62.59	13	Tobyl
+Nura	50.26	71.55	12	Kievka|Kiewskaja|Kiyevka|Kiyevskoye
+Shortandy	51.70	70.99	03	Shartandy|Shortandinskiy
+Tasqala	51.11	50.29	07	Kamenka|Kamennyy|Taskala
+Bakanas	44.81	76.27	01	Baqanas
+Zholymbet	51.74	71.71	03	Dzhalambet|Dzholonbet|Dzhoronbet
+Zhumysker	49.33	49.40	00
+Sastobe	42.55	70.00	10	Sas-Tyube|Sastyvbe
+Kishkenekol’	53.64	72.34	16	Kishkenekol'|KZYLTU|Kishkenekol|Kyzl Tau|Kzyltuu|Qyzyltu
+Aksuat	48.72	83.70	00
+Tughyl	47.72	84.21	15	Priozernyj|Priozernyy|Tarbagatay|Togyl|Tug'il|Tugil|Tugyl|tu gu er|twghyl
+Būrabay	53.08	70.31	03/1519241	Borovoe|Borovoye|Burabaj|Kurort Borovoye
+Oyyl	49.07	54.66	04	Ojyl|Uil|Uilskoe
+Astrakhanka	51.53	69.80	03/1526056	Astrakhan|Astrakhanskiy|Astrakhanskoye
+Qabilanbek	41.49	69.28	10/1519675	Qabılanbek|Qaplanbek
+Zhympity	50.26	52.60	07	Dzhambeita|Dzhambejty|Dzhambeyta|Dzhambeytinskaya Stavka|Dzhambeyty
+Shyngyrlau	51.10	54.08	07	Chingarlau|Chingirlau|Shyngghyrlau
+Miyaly	48.89	53.79	06	Mijaly|Miyala
+Balkashino	52.52	68.75	03	Balkashinskoye
+Ūst’-Talovka	50.55	81.85	15	Ust'-Talovka
+Novoishimskiy	53.20	66.77	16	Novoishimskij
+Zavodskoy	52.47	72.02	03	Zavodskoj
+Novaya Bukhtarma	49.63	83.52	15	Novaja Bukhtarma|Zhanga Buqtyrma
+Chapayev	50.19	51.17	07	Chapaev|Chapayevo|Lbishchensk|Lbishchenski|Lbishchenskoye
+Zhangaqala	49.22	50.29	07	Dzhangala|Kisik-Kamishen|Kisyk-Kamysh|Kisyk-Kamyshskiy|Kisykkamys|Kysykkamys|Kyysykkamys|Zhangala
+Borodulikha	50.72	80.93	12510143
+Smirnovo	54.51	69.43	16	Smiirnovo|Smirnovskiy
+Bayanaul	50.79	75.70	11	Bajanaul|Bajanauyl|Bayan-Aul'skoye|Bayan-Aulskaya|Bayan-Aul’skoye|Bayanauyl
+Badamsha	50.56	58.28	04	Badamshy|Batamshinskij|Batamshinskiy
+Asubulak	49.54	82.99	15	Asubulaq
+Ashchysay	43.55	68.90	10	Achi-Sai|Achisaj|Achisay|Achisayskiy|Ashhisaj|Ashhysaj|Atschissa
+Shantobe	52.45	68.17	03	Shangtobe|Shantyube
+Bishkul	54.78	69.10	16	Beskol|Bishkul'
+Kalkaman	51.95	76.03	11	Kalkamak|Kol'-Koman|Kol’-Koman|Qalqaman
+Terekti	51.22	51.96	07/608022	Fedorovka|Fjodorovka|Fyodorovka|Terekty
+Torghay	49.63	63.49	13	Torgaj|Torgay|Turgai|Turgaj|Turgay
+Karaaul	48.95	79.26	12510143/1526967	Abay|Karaul|Qaraauyl|Qarauyl
+Ulken Naryn	49.21	84.51	15	Bol'shenarym|Bol'shenarymskoe|Bol'shenarymskoye|Bol'shoy Narymskoye|Bol'shoye Narymskoye|Bol’shenarym|Bol’shenarymskoe|Bol’shenarymskoye|Bol’shoy Narymskoye|Bol’shoye Narymskoye|UElkennaryn|Ulkennaryn
+Zhelezinka	53.54	75.31	11	Zhelezinskaya|Zheleznenka
+Fort-Shevchenko	44.51	50.26	09	Fort Aleksandrovsk|Fort Aleksandrovskiy|Fort Uritskogo|Fort-Schewtschenko
+Novodolinskiy	49.71	72.71	12	Novodolinskij
+Kokpekty	48.75	82.40	00	Koekpekti|Kökpektı
+Atameken	44.21	80.21	12510144	Paenzhim|Pedzhim|Pendzhim|Penjim|Pidzhim|Pänzhīm|Verkhniy Penzhim
+Zhaksy	51.91	67.32	03	Dzhaksy|Zhaqsy
+Aqtoghay	46.95	79.68	12510143
+Yavlenka	54.35	68.46	16/1521352
+Stepnyak	52.83	70.79	03
+Denisovka	52.45	61.75	13/1520378
+Aqshataū	47.99	74.06	12
+Kaztalovka	49.77	48.69	07
+Saykhin	48.86	46.83	07
+Ul’ba	50.27	83.38	15	Ul'ba
+Aksu-Ayuly	48.77	73.67	12
+Yrghyz	48.62	61.26	04
+Aksuat	47.76	82.81	12510143
+Dolinka	49.68	72.68	12
+Sayaq	47.00	77.27	12
+Zhalghyztobe	49.21	81.22	15
+Saryshaghan	46.12	73.61	12
+Besqaraghay	50.89	79.48	12510143
+Akkol’	48.77	53.18	06	Akkol'
+Auezov	49.71	81.58	12510143
+Timiryazevo	53.75	66.49	16
+Matay	45.90	78.72	12510144
+Tokarevka	50.12	73.16	12
+Munayshy	43.50	52.10	09
+Sarykamys	47.78	78.72	00
+Peremetnoe	51.20	50.85	07
+Kushoky	50.23	73.40	12
+Shalqīya	44.01	67.41	14
+Egindiköl	51.05	69.48	03
+Aktogay	48.17	75.30	12
+Ülken	45.21	73.95	01
+Kokpekty	48.76	82.39	12510143
+Krasnogorskiy	52.25	66.52	03
+Koktobe	51.53	77.47	11
+Burlin	51.43	52.71	07
+Ozernyy	46.81	75.04	12
+Prigorodnoye	49.69	75.58	12
+Xamït Erğalïyev awılı	47.35	51.20	06/608723	Xamit Ergaliyev awili
+Bautino	44.54	50.25	09
+Ayatskiy	52.86	61.53	13
+Karasu	52.66	65.48	13
+Ayat	52.84	62.52	13
+Talshik	53.64	71.87	16
+Kazakhstan	43.52	77.78	01
+Zhana-Omir	51.06	51.57	07
+Krugloozërnoye	51.08	51.29	07
+Troyebratskiy	54.44	66.08	13
+Zharyk	48.86	72.84	12
+Druzhba	45.25	82.48	12510144
+Dzerzhinskoye	45.82	81.08	12510144
+Altayskiy	50.25	82.36	15
+Maleyevsk	49.81	84.29	15
+Karabas	46.53	76.20	00
+Akkuly	51.47	77.78	11
+Akkol	51.99	70.95	03/1526436
+Taūshyq	44.35	51.35	09
+Pervorossiyskoye	49.72	83.85	15
+Temir	49.14	57.13	04
+Chiganak	44.83	70.00	17
+Kengir	47.84	67.61	12510145
+Bayzhansay	43.17	69.91	10
+Kokterek	42.49	70.25	10
+Qogham	42.83	68.28	10
+Saumalkol’	53.29	68.11	16	Saumalkol'
+Ulytau	48.66	67.01	12510145
+Moyynty	47.22	73.35	12
+Granitogorsk	42.74	73.47	17
+Zhabagly	42.44	70.48	10/1517878
+Umirzak	43.60	51.24	09
+Baychunas	47.24	52.94	06
+Zaporozhye	51.61	67.42	03
+Akbakay	45.13	72.67	17
+Ognyovka	49.68	83.02	15
+Lugansk	52.64	77.33	11
+Qarsaqbay	47.84	66.73	12510145
+Say-Otes	44.33	53.53	09
+Belogorskiy	49.48	83.14	15
+Kyzylzhar	49.98	72.61	12
+Belköl	44.81	65.59	14	Belkoel
+Khantau	44.23	73.79	17
+Koktal	49.65	73.52	12
+Birlestik	53.58	68.35	16
+Dzhambul	47.21	71.39	12
+Mynaral	45.44	73.65	17
+Shubarköl	48.88	68.81	12
+Suykbulak	49.71	81.05	12510143
+Tasty	50.46	65.97	13
+Verkhniye Kayrakty	48.68	73.28	12
+Khorgos	44.22	80.39	12510144
+Boko	49.06	81.64	12510143
+Altynemel	44.34	78.45	12510144
+Volodarskoye	52.66	66.60	16
+Lepsi	46.23	78.94	12510144
+Gülshat	46.63	74.36	12
+Sevastopol’	53.13	65.79	13	Sevastopol'
+Biikzhal	46.79	54.72	06
+Zhanama	48.82	51.86	07
+Mulaly	45.45	78.31	12510144
+Tasty-Taldy	50.73	66.62	03
+Andreyevka	54.52	68.28	16
+Aktogay	48.32	74.98	12
+Algha	49.90	57.33	04
+Amangeldi	50.18	65.19	13
+Aqmol	51.07	70.98	03
+Aqtoghay	53.01	75.98	11
+Arshaly	50.83	72.18	03
+Arykbalyk	52.96	68.20	16
+Asa	43.04	71.15	17
+Atbasar	51.80	68.33	03/1526033
+Bauyrzhan Momyshuly	42.61	70.77	17
+Botaqara	50.06	73.72	12
+Chernak	43.40	68.02	10
+Chundzha	43.54	79.47	01
+Karatobe	49.69	53.51	07
+Koshi	50.97	71.35	03
+Leningradskoye	53.53	71.54	16
+Mamlyutka	54.94	68.54	16
+Marqaköl	48.43	85.73	15
+Novaya Shūl’ba	50.54	81.33	12510143	Novaya Shul'ba
+Novoishimskoye	53.20	66.81	16
+Obaghan	53.08	64.30	13
+Oktyabr’skoye	52.11	65.68	13	Oktyabr'skoye
+Presnovka	54.67	67.15	16
+Qamysty	51.96	61.79	13
+Qaramengdi	51.66	64.23	13
+Qasym Qaysenov	49.87	82.49	15
+Qobda	50.15	55.67	04
+Qorghalzhyn	50.58	70.02	03
+Samarskoye	49.02	83.37	15
+Saryköl	53.32	65.54	13
+Saykhin	48.81	46.77	07
+Sayram	42.30	69.76	10
+Selo Temirbeka Zhurgenova	50.43	60.50	04
+Serebryansk	49.68	83.30	15
+Sharbaqty	52.49	78.16	11
+Shaul’der	42.79	68.37	10	Shaul'der
+Tayynsha	53.85	69.76	16
+Tekeli	44.86	78.77	12510144
+Tobyl	53.21	63.70	13
+Usharal	46.17	80.94	12510144
+Uspenka	52.91	77.42	11
+Uzunagach	43.22	76.32	01
+Uzynköl	54.04	65.34	13
+Vozvyshenka	54.44	70.94	16
+Yul’yevka	52.12	64.28	13	Yul'yevka
+Zerenda	52.91	69.16	03
+Zhana Kiima	51.60	67.59	03
+Zhansugurov	45.40	79.50	12510144
+Äūlīeköl	52.36	64.13	13

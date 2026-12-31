@@ -1,0 +1,80 @@
+=09	Bubanza
+=09/7670587	Bubanza
+=09/9072887	Commune of Mpanda
+=09/9171822	Rugazi
+=10	Bururi
+=10/9157454	Commune of Matana
+=10/9171804	Bururi
+=10/9171811	Vyanda
+=11	Cankuzo
+=11/7670593	Cendajuru
+=11/9072894	Commune of Cankuzo
+=12	Cibitoke
+=12/7670613	Commune of Rugombo
+=12/8334579	Commune of Buganda
+=13	Gitega
+=13/7670597	Gitega
+=13/7670601	Kayokwe
+=13/7670611	Nyabikere
+=13/9171879	Buhiga
+=15	Kayanza
+=15/7670600	Kayanza
+=16	Kirundo
+=16/9072886	Commune of Kirundo
+=16/9072890	Commune of Bwambarangwe
+=17	Makamba
+=17/7670603	Mabanda
+=17/9072891	Commune of Makamba
+=18	Muyinga
+=18/7670598	Giteranyi
+=18/7670609	Muyinga
+=19	Ngozi
+=19/7670822	Ngozi
+=20	Rutana
+=20/9072892	Commune of Rutana
+=21	Ruyigi
+=21/7670616	Ruyigi
+=22	Muramvya
+=24	Bujumbura Mairie
+=24/12237757	Mukaza
+=25	Bujumbura Rural
+=25/7670608	Commune of Mutimbuzi
+=25/9171805	Kanyosha1
+=25/9171808	Mutambu
+=25/9171815	Mugongomanga
+=25/9171821	Isale
+=26	Rumonge
+=26/9158023	Commune of Rumonge
+Bujumbura	-3.38	29.36	24/12237757	Boujoumboura|Budzumbura|Bujumburo|Buj·umbura|Buyumbura|Buzhumbura|Buzumbura|Mpouzoumpoura|Usumbura|bajmbwra|bu cum bur a|bu qiong bu la|bu song bu la|bujubura|bujumabura|bujumbula|bujunbura|bwgwmbwrh|bwjmbwra|bwjwmbra|bwjwmbwra|pucumpura
+Gitega	-3.43	29.92	13/7670597	Gitege|Kitega
+Ngozi	-2.91	29.83	19/7670822	N'nkozi|Ngozis|en ge qi|enagoji|nagoji|nagozi|ngoji|ngwzy|ngwzy  bwrwndy|nigozi|nqwzy
+Mpanda	-3.17	29.40	09/9072887
+Rumonge	-3.97	29.44	26/9158023	Rumonzhe|rumaunge|rumonige|rumonje|rwmwnjy|rwmwnzh
+Cibitoke	-2.89	29.12	12/7670613	Sibitok|shibitoke|sibitoke|sybytwkh|sybytwky
+Kayanza	-2.92	29.63	15/7670600	Kajanza|ka'enja|ka'i'anza|kayaniza|kayanja
+Cendajuru	-3.29	30.60	11/7670593
+Bubanza	-3.08	29.39	09/7670587	bbanza|bu ban zha|bubanaja|bubaniza|bubanja|bwbanza|bwbwnza|bwdanza  bwrwndy
+Vyanda	-4.10	29.61	10/9171811	Vjanda
+Zanandore	-3.25	30.11	13/7670611
+Gatumba	-3.33	29.25	25/7670608
+Karusi	-3.10	30.16	13/9171879	Karuzi
+Kirundo	-2.58	30.10	16/9072886	Kirundu|kirudo|kirunido|kyrndw|kyrwndw|kyrwndw  bwrwndy
+Muyinga	-2.85	30.34	18/7670609	Muhinga|Mujinga|Mushinga|Muuinga|muingu|muyiga|muyiniga|mwynqa|mwyynga
+Makamba	-4.13	29.80	17/9072891	Makampa|makamba  bwrwndy|makanba
+Ruyigi	-3.48	30.25	21/7670616	Rouginki|Rujigi|Rujigis|Rushigi|lu yi ji|ruigi|rwyjy|rwyygy|rwyygy  bwrwndy
+Rutana	-3.93	29.99	20/9072892	Routana|Rutenga|lu ta na|rwtana|rwtana  bwrwndy
+Muramvya	-3.27	29.62	13
+Isale	-3.35	29.48	25/9171821	Isale-Mugaruro|Isare|aysaly|isela
+Bururi	-3.95	29.62	10/9171804	Bourouri|Buriri|Bururis|Mont Bururi|bu lu li|bwrwry|bwrwry  bwrwndy
+Kanyosha	-3.41	29.41	25/9171805
+Bwambarangwe	-2.58	30.33	16/9072890
+Cankuzo	-3.22	30.55	11/9072894	Chankuzo|Kankuzo|cakuzo|cankujo|chankwzw|jankwzw|kanikuzo|kankwzw|kankwzw  bwrwndy
+Kayogoro	-4.23	29.77	17/7670603
+Mabanda	-4.27	29.77	17/7670603
+Mwaro	-3.51	29.70	13/7670601
+Giteranyi	-2.48	30.46	18/7670598
+Mugongomanga	-3.47	29.55	25/9171815
+Matana	-3.77	29.68	10/9157454
+Manga	-3.51	29.47	25/9171808
+Buganda	-2.97	29.19	12/8334579
+Muzinda	-3.26	29.42	09/9171822

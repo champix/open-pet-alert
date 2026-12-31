@@ -1,0 +1,76 @@
+=01	Belait
+=02	Brunei-Muara District
+=02/11821300	Gadong A
+=02/11821301	Gadong B
+=02/11821303	Berakas B
+=02/11821304	Serasa
+=02/11821306	Kota Batu
+=02/11821309	Sengkurong
+=02/11821310	Pengkalan Batu
+=03	Temburong
+=04	Tutong
+=04/10630196	Kiudang
+=04/13606570	Mukim Keriam
+Bandar Seri Begawan	4.89	114.94	02	Banda Seri|Bandar Seri Begauan|Bandar Seri Begavan|Bandar Seri Begavanas|Bandar Sery Begawan|Bandar-Seri-Begavan|Bandar-Seri-Begavano|Bandar-Sery-Begavan|Bandarseribegavana|Brunei|Brunei Town|Bruni
+Sengkurong	4.88	114.83	02/11821309	Kampong Sengkurong|Sangkurong
+Mentiri	4.97	115.02	02	Kampong Mentiri|Kampung Mentiri
+Kuala Belait	4.58	114.23	01	Belait|Kuala-Belait|Kuala-Belajt|Kvala Belaitas|Kwala Belait|ku'ala belaita|kuallabeullais|kuaraburaito|kuwala belayiti|kuyala bela'ita|kwala blayt|kwala bylayt
+Tutong	4.80	114.65	04	Pekan Tutong|touton|tutam|tutonga|twtwng|twtwnj
+Serasa	5.02	115.06	02	Kampong Serasa|Kampung Serasa
+Liang	4.68	114.50	01	Kampong Sungai Liang|Kampung Sungai Liang
+Perumahan Negara Panchor	4.97	115.02	00	Kampong Panchor|Kampong Panchuran
+Telamba	4.73	114.57	04	Kampong Telamba|Kampung Telamba
+Telisai	4.74	114.56	04	Kampong Telisai|Kampung Telisai
+Kota Batu	4.88	114.95	00
+Kampung Tanah Jambu	4.99	115.00	02	Kampong Tanah Jambu|Kampong Tunah Jambu
+Pengkalan Batu	4.78	114.83	00	Kampong Pagalan|Kampong Pegalayan|Kampong Pengkalan Batu
+Kampung Panaga	4.61	114.30	01	Kampong Panaga|Panaga
+Kampong Ayer	4.88	114.94	02	Ayer
+Kampong Meragang	4.93	114.92	00
+Keriam	4.82	114.69	04
+Lumapas	4.85	114.92	00
+Kampong Lambak A	4.97	114.94	02	Kampong Lambak|Lambak
+Kampung Mata-Mata	4.90	114.90	02	Kampong Mata Mata|Kampong Mata-Mata
+Kampung Beribi	4.88	114.89	02	Kampong Beribi
+Sungai Hanching	4.97	114.98	02/11821303	Kampong Sungai Hanching|Kampung Sungai Hanching
+Kampong Mulaut	4.87	114.83	00	Kampong Mulut
+Kampung Lugu	4.87	114.80	02	Kampong Lagu|Kampong Lugu|Lugu
+Kampung Rimba	4.94	114.91	02/11821300	Kampong Rimba|Rimba
+Kiudang	4.75	114.73	04	Kampong Kiudang|Kampong Kuidang|Kampong Kwidong
+Kampong Kiajong	4.89	114.92	02/11821301
+Kampung Peninjau	4.94	114.84	02
+Bangar	4.71	115.07	03
+Kampung Tanjong Nangka	4.88	114.83	02
+Kampung Jerudong	4.93	114.83	02
+Lamunin	4.68	114.72	04
+Kampung Pangkalan Gadong	4.91	114.91	02
+Kampung Selayun	4.90	114.85	02
+Kapok	5.02	115.05	02
+Subok	4.89	114.97	02/11821306
+Seria	4.61	114.32	01
+Muara	5.03	115.07	02/11821304
+Katok	4.92	114.89	02/11821300
+Sinarubai	4.84	114.87	02
+Junjongan	4.81	114.85	02/11821310
+Kulapis	4.85	114.82	02
+Penanjong	4.84	114.68	04
+Kupang	4.84	114.79	04/13606570
+Sengkarai	4.80	114.65	04
+Salambigar	4.98	114.99	02/11821303
+Kampung Sungai Teraban	4.58	114.18	01
+Kampong Bintauran	4.88	114.74	00
+Rambai	4.64	114.65	04
+Bukit Bendera	4.81	114.66	04
+Kampong Birau	4.78	114.75	04
+Kampong Sinaut	4.82	114.75	00
+Batu Marang	4.98	115.04	00
+Madewa	4.86	114.90	00
+Kampong Luagan Dudok	4.82	114.73	04
+Kampung Sungai Kelugos	4.81	114.76	02
+Bukit Panggal	4.83	114.73	04
+Pad Nunok	4.72	114.73	04/10630196
+Kampong Kebia	4.77	114.75	04
+Kampung Labi	4.39	114.46	01
+Kampung Batang Mitus	4.75	114.76	02
+Kampong Pangkalan Mau	4.76	114.74	04
+Kampong Burong Pingai Berakas	4.93	114.93	02

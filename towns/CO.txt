@@ -1,0 +1,2276 @@
+=01	Amazonas Department
+=01/91001	Leticia
+=01/91405	La Chorrera
+=01/91407	La Pedrera
+=01/91430	La Victoria
+=01/91540	Puerto Nariño
+=01/91798	Tarapacá
+=02	Antioquia
+=02/05001	Medellín
+=02/05002	Abejorral
+=02/05004	Abriaquí
+=02/05021	Alejandría
+=02/05030	Amagá
+=02/05031	Amalfi
+=02/05034	Andes
+=02/05036	Angelópolis
+=02/05038	Angostura
+=02/05040	Anorí
+=02/05042	Santafé de Antioquia
+=02/05044	Anza
+=02/05045	Apartadó
+=02/05051	Arboletes
+=02/05055	Argelia
+=02/05059	Armenia
+=02/05079	Barbosa
+=02/05086	Belmira
+=02/05088	Bello
+=02/05091	Betania
+=02/05093	Betulia
+=02/05101	Ciudad Bolívar
+=02/05107	Briceño
+=02/05113	Buriticá
+=02/05120	Cáceres
+=02/05125	Caicedo
+=02/05129	Caldas
+=02/05134	Campamento
+=02/05138	Cañasgordas
+=02/05142	Caracolí
+=02/05145	Caramanta
+=02/05147	Carepa
+=02/05148	El Carmen de Viboral
+=02/05150	Carolina
+=02/05154	Caucasia
+=02/05172	Chigorodó
+=02/05190	Cisneros
+=02/05197	Cocorná
+=02/05206	Concepción
+=02/05209	Concordia
+=02/05212	Copacabana
+=02/05234	Dabeiba
+=02/05237	Don Matías
+=02/05240	Ebéjico
+=02/05250	El Bagre
+=02/05264	Entrerrios
+=02/05266	Envigado
+=02/05282	Fredonia
+=02/05284	Frontino
+=02/05306	Giraldo
+=02/05308	Girardota
+=02/05310	Gómez Plata
+=02/05313	Granada
+=02/05315	Guadalupe
+=02/05318	Guarne
+=02/05321	Guatapé
+=02/05347	Heliconia
+=02/05353	Hispania
+=02/05360	Itagui
+=02/05361	Ituango
+=02/05364	Jardín
+=02/05368	Jericó
+=02/05376	La Ceja
+=02/05380	La Estrella
+=02/05390	La Pintada
+=02/05400	La Unión
+=02/05411	Liborina
+=02/05425	Maceo
+=02/05440	Marinilla
+=02/05467	Montebello
+=02/05475	Murindó
+=02/05480	Mutatá
+=02/05483	Nariño
+=02/05490	Necoclí
+=02/05495	Nechí
+=02/05501	Olaya
+=02/05543	Peque
+=02/05576	Pueblorrico
+=02/05579	Puerto Berrío
+=02/05591	Puerto Triunfo
+=02/05604	Remedios
+=02/05607	Retiro
+=02/05615	Rionegro
+=02/05628	Sabanalarga
+=02/05631	Sabaneta
+=02/05642	Salgar
+=02/05647	San Andrés de Cuerquía
+=02/05649	San Carlos
+=02/05652	San Francisco
+=02/05656	San Jerónimo
+=02/05658	San José de La Montaña
+=02/05659	San Juan de Urabá
+=02/05660	San Luis
+=02/05664	Municipio de San Pedro de los Milagros
+=02/05665	San Pedro de Uraba
+=02/05667	San Rafael
+=02/05670	San Roque
+=02/05674	San Vicente Ferrer
+=02/05679	Santa Bárbara
+=02/05686	Santa Rosa de Osos
+=02/05690	Santo Domingo
+=02/05697	El Santuario
+=02/05736	Segovia
+=02/05756	Sonson
+=02/05789	Támesis
+=02/05790	Tarazá
+=02/05792	Tarso
+=02/05809	Titiribí
+=02/05819	Toledo
+=02/05837	Turbo
+=02/05842	Uramita
+=02/05847	Urrao
+=02/05854	Valdivia
+=02/05856	Valparaíso
+=02/05861	Venecia
+=02/05873	Vigía del Fuerte
+=02/05885	Yalí
+=02/05887	Yarumal
+=02/05890	Yolombó
+=02/05893	Yondó
+=02/05895	Zaragoza
+=03	Arauca Department
+=03/81001	Arauca
+=03/81065	Arauquita
+=03/81220	Cravo Norte
+=03/81300	Fortul
+=03/81591	Puerto Rondón
+=03/81736	Saravena
+=03/81794	Tame
+=04	Atlántico
+=04/08001	Barranquilla
+=04/08078	Baranoa
+=04/08137	Campo de La Cruz
+=04/08141	Candelaria
+=04/08296	Galapa
+=04/08372	Juan de Acosta
+=04/08421	Luruaco
+=04/08433	Malambo
+=04/08436	Manatí
+=04/08520	Palmar de Varela
+=04/08549	Piojó
+=04/08558	Polonuevo
+=04/08560	Ponedera
+=04/08573	Puerto Colombia
+=04/08606	Repelón
+=04/08634	Sabanagrande
+=04/08638	Sabanalarga
+=04/08675	Santa Lucía
+=04/08685	Santo Tomás
+=04/08758	Soledad
+=04/08770	Suan
+=04/08832	Tubará
+=04/08849	Usiacurí
+=08	Caquetá
+=08/18001	Florencia
+=08/18029	Albania
+=08/18094	Belén de Los Andaquies
+=08/18150	Cartagena del Chairá
+=08/18205	Curillo
+=08/18247	El Doncello
+=08/18256	El Paujil
+=08/18410	La Montañita
+=08/18460	Milán
+=08/18479	Morelia
+=08/18592	Puerto Rico
+=08/18610	San José del Fragua
+=08/18753	San Vicente del Caguán
+=08/18756	Solano
+=08/18785	Solita
+=08/18860	Valparaíso
+=09	Cauca Department
+=09/19001	Popayán
+=09/19022	Almaguer
+=09/19050	Argelia
+=09/19075	Balboa
+=09/19100	Bolívar
+=09/19110	Buenos Aires
+=09/19130	Cajibío
+=09/19137	Caldono
+=09/19142	Caloto
+=09/19212	Corinto
+=09/19256	El Tambo
+=09/19290	Florencia
+=09/19300	Guachene
+=09/19318	Guapi
+=09/19355	Inzá
+=09/19364	Jambaló
+=09/19392	La Sierra
+=09/19397	La Vega
+=09/19418	Municipio de López de Micay
+=09/19450	Mercaderes
+=09/19455	Miranda
+=09/19473	Morales
+=09/19513	Padilla
+=09/19517	Paez
+=09/19532	Patía
+=09/19533	Piamonte
+=09/19548	Piendamó
+=09/19573	Puerto Tejada
+=09/19585	Puracé
+=09/19622	Rosas
+=09/19693	San Sebastián
+=09/19698	Santander de Quilichao
+=09/19701	Santa Rosa
+=09/19743	Silvia
+=09/19760	Sotara
+=09/19780	Suárez
+=09/19785	Sucre
+=09/19807	Timbío
+=09/19809	Timbiquí
+=09/19821	Toribio
+=09/19824	Totoró
+=09/19845	Villa Rica
+=10	Cesar Department
+=10/20001	Valledupar
+=10/20011	Aguachica
+=10/20013	Agustín Codazzi
+=10/20032	Astrea
+=10/20045	Becerril
+=10/20060	Bosconia
+=10/20175	Chimichagua
+=10/20178	Chiriguaná
+=10/20228	Curumaní
+=10/20238	El Copey
+=10/20250	El Paso
+=10/20295	Gamarra
+=10/20310	González
+=10/20383	La Gloria
+=10/20400	La Jagua de Ibirico
+=10/20443	Manaure
+=10/20517	Pailitas
+=10/20550	Pelaya
+=10/20570	Pueblo Bello
+=10/20614	Río de Oro
+=10/20621	La Paz
+=10/20710	San Alberto
+=10/20750	San Diego
+=10/20770	San Martín
+=10/20787	Tamalameque
+=11	Chocó
+=11/27001	Quibdó
+=11/27006	Acandí
+=11/27025	Alto Baudo
+=11/27050	Atrato
+=11/27073	Bagadó
+=11/27075	Bahía Solano
+=11/27077	Bajo Baudó
+=11/27099	Bojaya
+=11/27135	El Cantón del San Pablo
+=11/27150	Carmen del Darien
+=11/27160	Cértegui
+=11/27205	Condoto
+=11/27250	El Litoral del San Juan
+=11/27361	Istmina
+=11/27372	Juradó
+=11/27413	Lloró
+=11/27425	Medio Atrato
+=11/27430	Medio Baudó
+=11/27491	Nóvita
+=11/27580	Río Iro
+=11/27600	Río Quito
+=11/27615	Riosucio
+=11/27745	Sipí
+=11/27787	Tadó
+=11/27800	Unguía
+=11/27810	Unión Panamericana
+=12	Córdoba
+=12/23001	Montería
+=12/23068	Ayapel
+=12/23079	Buenavista
+=12/23090	Canalete
+=12/23162	Cereté
+=12/23168	Chimá
+=12/23182	Chinú
+=12/23189	Ciénaga de Oro
+=12/23300	Cotorra
+=12/23417	Lorica
+=12/23419	Los Córdobas
+=12/23464	Momil
+=12/23466	Montelíbano
+=12/23500	Moñitos
+=12/23555	Planeta Rica
+=12/23570	Pueblo Nuevo
+=12/23574	Puerto Escondido
+=12/23586	Purísima
+=12/23660	Sahagún
+=12/23670	San Andrés Sotavento
+=12/23672	San Antero
+=12/23675	San Bernardo del Viento
+=12/23678	San Carlos
+=12/23682	San Jose De Ure
+=12/23686	San Pelayo
+=12/23807	Tierralta
+=12/23815	Tuchin
+=12/23855	Valencia
+=14	Guaviare Department
+=14/95001	San José del Guaviare
+=14/95015	Calamar
+=14/95025	El Retorno
+=14/95200	Miraflores
+=15	Guainía Department
+=15/94001	Inírida
+=15/94883	San Felipe
+=16	Huila Department
+=16/41001	Neiva
+=16/41013	Agrado
+=16/41016	Aipe
+=16/41020	Algeciras
+=16/41026	Altamira
+=16/41078	Baraya
+=16/41132	Campoalegre
+=16/41206	Colombia
+=16/41244	Elías
+=16/41298	Garzón
+=16/41306	Gigante
+=16/41319	Guadalupe
+=16/41349	Hobo
+=16/41357	Municipio de Íquira
+=16/41359	Isnos
+=16/41378	La Argentina
+=16/41396	La Plata
+=16/41483	Nátaga
+=16/41503	Oporapa
+=16/41518	Paicol
+=16/41524	Palermo
+=16/41530	Palestina
+=16/41548	Pital
+=16/41551	Pitalito
+=16/41615	Rivera
+=16/41660	Saladoblanco
+=16/41668	San Agustín
+=16/41676	Santa María
+=16/41770	Suaza
+=16/41791	Tarqui
+=16/41797	Tesalia
+=16/41799	Tello
+=16/41801	Teruel
+=16/41807	Timaná
+=16/41872	Villavieja
+=16/41885	Yaguará
+=17	La Guajira Department
+=17/44001	Riohacha
+=17/44035	Albania
+=17/44078	Barrancas
+=17/44090	Dibulla
+=17/44098	Distracción
+=17/44110	El Molino
+=17/44279	Fonseca
+=17/44378	Hatonuevo
+=17/44420	La Jagua del Pilar
+=17/44430	Maicao
+=17/44560	Manaure
+=17/44650	San Juan del Cesar
+=17/44847	Uribia
+=17/44855	Urumita
+=17/44874	Villanueva
+=19	Meta Department
+=19/50001	Villavicencio
+=19/50006	Acacías
+=19/50110	Barranca de Upía
+=19/50124	Cabuyaro
+=19/50150	Castilla la Nueva
+=19/50223	Cubarral
+=19/50226	Cumaral
+=19/50245	El Calvario
+=19/50251	El Castillo
+=19/50270	El Dorado
+=19/50287	Fuente de Oro
+=19/50313	Granada
+=19/50318	Guamal
+=19/50325	Mapiripán
+=19/50330	Mesetas
+=19/50350	La Macarena
+=19/50370	Uribe
+=19/50400	Lejanías
+=19/50450	Puerto Concordia
+=19/50568	Puerto Gaitán
+=19/50573	Puerto López
+=19/50577	Puerto Lleras
+=19/50590	Puerto Rico
+=19/50606	Restrepo
+=19/50680	San Carlos de Guaroa
+=19/50683	San Juan de Arama
+=19/50686	San Juanito
+=19/50689	San Martín
+=19/50711	Vistahermosa
+=20	Nariño
+=20/52001	Pasto
+=20/52019	Albán
+=20/52022	Aldana
+=20/52036	Ancuyá
+=20/52051	Arboleda
+=20/52079	Barbacoas
+=20/52110	Buesaco
+=20/52203	Colón
+=20/52207	Consaca
+=20/52210	Contadero
+=20/52215	Córdoba
+=20/52224	Cuaspud
+=20/52227	Cumbal
+=20/52233	Cumbitara
+=20/52240	Chachagüí
+=20/52250	El Charco
+=20/52254	El Peñol
+=20/52256	El Rosario
+=20/52258	El Tablón de Gómez
+=20/52260	El Tambo
+=20/52287	Funes
+=20/52317	Guachucal
+=20/52320	Guaitarilla
+=20/52323	Gualmatán
+=20/52352	Iles
+=20/52354	Imués
+=20/52356	Ipiales
+=20/52378	La Cruz
+=20/52381	La Florida
+=20/52385	La Llanada
+=20/52399	La Unión
+=20/52405	Leiva
+=20/52411	Linares
+=20/52418	Los Andes
+=20/52427	Magüi
+=20/52435	Mallama
+=20/52473	Mosquera
+=20/52480	Nariño
+=20/52490	Olaya Herrera
+=20/52506	Ospina
+=20/52540	Policarpa
+=20/52560	Potosí
+=20/52565	Providencia
+=20/52573	Puerres
+=20/52585	Pupiales
+=20/52612	Ricaurte
+=20/52621	Roberto Payán
+=20/52678	Samaniego
+=20/52683	Sandoná
+=20/52685	San Bernardo
+=20/52687	San Lorenzo
+=20/52693	San Pablo
+=20/52696	Santa Bárbara
+=20/52699	Santacruz
+=20/52720	Sapuyes
+=20/52786	Taminango
+=20/52788	Tangua
+=20/52835	San Andres de Tumaco
+=20/52838	Túquerres
+=20/52885	Yacuanquer
+=21	Norte de Santander Department
+=21/54001	Cúcuta
+=21/54003	Abrego
+=21/54051	Arboledas
+=21/54099	Bochalema
+=21/54109	Bucarasica
+=21/54125	Cácota
+=21/54128	Cachirá
+=21/54172	Chinácota
+=21/54174	Chitagá
+=21/54223	Cucutilla
+=21/54239	Durania
+=21/54245	El Carmen
+=21/54250	El Tarra
+=21/54261	El Zulia
+=21/54313	Gramalote
+=21/54344	Hacarí
+=21/54347	Herrán
+=21/54377	Labateca
+=21/54385	La Esperanza
+=21/54398	La Playa
+=21/54405	Los Patios
+=21/54418	Lourdes
+=21/54480	Mutiscua
+=21/54498	Ocaña
+=21/54518	Pamplona
+=21/54520	Pamplonita
+=21/54553	Puerto Santander
+=21/54599	Ragonvalia
+=21/54670	San Calixto
+=21/54673	San Cayetano
+=21/54680	Santiago
+=21/54720	Sardinata
+=21/54743	Silos
+=21/54810	Tibú
+=21/54820	Toledo
+=21/54871	Villa Caro
+=21/54874	Villa del Rosario
+=22	Putumayo Department
+=22/86001	Mocoa
+=22/86219	Colón
+=22/86320	Orito
+=22/86568	Puerto Asís
+=22/86569	Puerto Caicedo
+=22/86571	Puerto Guzmán
+=22/86573	Leguízamo
+=22/86749	Sibundoy
+=22/86755	San Francisco
+=22/86757	San Miguel
+=22/86760	Santiago
+=22/86865	Valle del Guamuez
+=22/86885	Villagarzón
+=23	Quindío Department
+=23/63001	Armenia
+=23/63111	Buenavista
+=23/63130	Calarca
+=23/63190	Circasia
+=23/63212	Córdoba
+=23/63272	Filandia
+=23/63302	Génova
+=23/63401	La Tebaida
+=23/63470	Montenegro
+=23/63548	Pijao
+=23/63594	Quimbaya
+=23/63690	Salento
+=24	Risaralda Department
+=24/66001	Pereira
+=24/66045	Apía
+=24/66075	Balboa
+=24/66088	Belén de Umbría
+=24/66170	Dosquebradas
+=24/66318	Guática
+=24/66400	La Virginia
+=24/66440	Marsella
+=24/66456	Mistrató
+=24/66572	Pueblo Rico
+=24/66594	Quinchía
+=24/66682	Santa Rosa de Cabal
+=24/66687	Santuario
+=25	San Andres y Providencia
+=25/88001	Saint Andrew
+=25/88564	Providencia
+=26	Santander Department
+=26/68001	Bucaramanga
+=26/68013	Aguada
+=26/68020	Albania
+=26/68051	Aratoca
+=26/68077	Barbosa
+=26/68079	Barichara
+=26/68081	Barrancabermeja
+=26/68092	Betulia
+=26/68101	Bolívar
+=26/68121	Cabrera
+=26/68132	California
+=26/68147	Capitanejo
+=26/68152	Carcasí
+=26/68160	Cepitá
+=26/68162	Cerrito
+=26/68167	Charalá
+=26/68169	Charta
+=26/68176	Chima
+=26/68179	Chipatá
+=26/68190	Cimitarra
+=26/68207	Concepción
+=26/68209	Confines
+=26/68211	Contratación
+=26/68217	Coromoro
+=26/68229	Curití
+=26/68235	El Carmen de Chucurí
+=26/68245	El Guacamayo
+=26/68250	El Peñón
+=26/68255	El Playón
+=26/68264	Encino
+=26/68266	Enciso
+=26/68271	Florián
+=26/68276	Floridablanca
+=26/68296	Galán
+=26/68298	Gambita
+=26/68307	Girón
+=26/68318	Guaca
+=26/68320	Guadalupe
+=26/68322	Guapotá
+=26/68324	Guavatá
+=26/68327	Güepsa
+=26/68344	Hato
+=26/68368	Jesús María
+=26/68370	Jordán
+=26/68377	La Belleza
+=26/68385	Landázuri
+=26/68397	La Paz
+=26/68406	Lebríja
+=26/68418	Los Santos
+=26/68425	Macaravita
+=26/68432	Málaga
+=26/68444	Matanza
+=26/68464	Mogotes
+=26/68468	Molagavita
+=26/68498	Ocamonte
+=26/68500	Oiba
+=26/68502	Onzaga
+=26/68522	Palmar
+=26/68524	Palmas del Socorro
+=26/68533	Páramo
+=26/68547	Piedecuesta
+=26/68549	Pinchote
+=26/68572	Puente Nacional
+=26/68573	Puerto Parra
+=26/68575	Puerto Wilches
+=26/68615	Rionegro
+=26/68655	Sabana de Torres
+=26/68669	San Andrés
+=26/68673	San Benito
+=26/68679	San Gil
+=26/68682	San Joaquín
+=26/68684	San José de Miranda
+=26/68686	San Miguel
+=26/68689	San Vicente de Chucurí
+=26/68705	Santa Bárbara
+=26/68720	Santa Helena del Opón
+=26/68745	Simacota
+=26/68755	Socorro
+=26/68770	Suaita
+=26/68773	Sucre
+=26/68780	Suratá
+=26/68820	Tona
+=26/68855	Valle de San José
+=26/68861	Vélez
+=26/68867	Vetas
+=26/68872	Villanueva
+=26/68895	Zapatoca
+=27	Sucre Department
+=27/70001	Sincelejo
+=27/70110	Buenavista
+=27/70204	Coloso
+=27/70215	Corozal
+=27/70221	Coveñas
+=27/70230	Chalán
+=27/70233	El Roble
+=27/70235	Galeras
+=27/70265	Guaranda
+=27/70400	La Unión
+=27/70418	Los Palmitos
+=27/70429	Majagual
+=27/70473	Morroa
+=27/70508	Ovejas
+=27/70523	Palmito
+=27/70670	Sampués
+=27/70678	San Benito Abad
+=27/70702	San Juan de Betulia
+=27/70708	San Marcos
+=27/70713	San Onofre
+=27/70717	San Pedro
+=27/70742	San Luis de Sincé
+=27/70771	Sucre
+=27/70820	Santiago de Tolú
+=27/70823	Tolú Viejo
+=28	Tolima Department
+=28/73001	Ibagué
+=28/73024	Alpujarra
+=28/73026	Alvarado
+=28/73030	Ambalema
+=28/73043	Anzoátegui
+=28/73055	Armero
+=28/73067	Ataco
+=28/73124	Cajamarca
+=28/73148	Carmen de Apicalá
+=28/73152	Casabianca
+=28/73168	Chaparral
+=28/73200	Coello
+=28/73217	Coyaima
+=28/73226	Cunday
+=28/73236	Dolores
+=28/73268	Espinal
+=28/73270	Falan
+=28/73275	Flandes
+=28/73283	Fresno
+=28/73319	Guamo
+=28/73347	Herveo
+=28/73349	Honda
+=28/73352	Icononzo
+=28/73408	Lérida
+=28/73411	Líbano
+=28/73443	Municipio de San Sebastián de Mariquita
+=28/73449	Melgar
+=28/73461	Murillo
+=28/73483	Natagaima
+=28/73504	Ortega
+=28/73520	Palocabildo
+=28/73547	Piedras
+=28/73555	Planadas
+=28/73563	Prado
+=28/73585	Purificación
+=28/73616	Rioblanco
+=28/73622	Roncesvalles
+=28/73624	Rovira
+=28/73671	Saldaña
+=28/73675	San Antonio
+=28/73678	San Luis
+=28/73686	Santa Isabel
+=28/73770	Suárez
+=28/73854	Valle de San Juan
+=28/73861	Venadillo
+=28/73870	Villahermosa
+=28/73873	Villarrica
+=29	Valle del Cauca Department
+=29/76001	Cali
+=29/76020	Alcalá
+=29/76036	Andalucía
+=29/76041	Ansermanuevo
+=29/76054	Argelia
+=29/76100	Bolívar
+=29/76109	Buenaventura
+=29/76111	Guadalajara de Buga
+=29/76113	Bugalagrande
+=29/76122	Caicedonia
+=29/76126	Calima
+=29/76130	Candelaria
+=29/76147	Cartago
+=29/76233	Dagua
+=29/76243	El Águila
+=29/76246	El Cairo
+=29/76248	El Cerrito
+=29/76250	El Dovio
+=29/76275	Florida
+=29/76306	Ginebra
+=29/76318	Guacarí
+=29/76364	Jamundí
+=29/76377	La Cumbre
+=29/76400	La Unión
+=29/76403	La Victoria
+=29/76497	Obando
+=29/76520	Palmira
+=29/76563	Pradera
+=29/76606	Restrepo
+=29/76616	Riofrío
+=29/76622	Roldanillo
+=29/76670	San Pedro
+=29/76736	Sevilla
+=29/76823	Toro
+=29/76828	Trujillo
+=29/76834	Tuluá
+=29/76845	Ulloa
+=29/76863	Versalles
+=29/76869	Vijes
+=29/76890	Yotoco
+=29/76892	Yumbo
+=29/76895	Zarzal
+=30	Vaupés
+=30/97001	Mitú
+=30/97161	Caruru
+=31	Vichada Department
+=31/99001	Puerto Carreño
+=31/99524	La Primavera
+=31/99624	Santa Rosalía
+=31/99773	Cumaribo
+=32	Casanare Department
+=32/85001	Yopal
+=32/85010	Aguazul
+=32/85015	Chameza
+=32/85125	Hato Corozal
+=32/85136	La Salina
+=32/85139	Maní
+=32/85162	Monterrey
+=32/85225	Nunchía
+=32/85230	Orocué
+=32/85250	Paz de Ariporo
+=32/85263	Pore
+=32/85279	Recetor
+=32/85300	Sabanalarga
+=32/85315	Sácama
+=32/85325	San Luis de Palenque
+=32/85400	Támara
+=32/85410	Tauramena
+=32/85430	Trinidad
+=32/85440	Villanueva
+=33	Cundinamarca
+=33/25001	Agua de Dios
+=33/25019	Albán
+=33/25035	Anapoima
+=33/25040	Anolaima
+=33/25053	Arbeláez
+=33/25086	Beltrán
+=33/25095	Bituima
+=33/25099	Bojacá
+=33/25120	Cabrera
+=33/25126	Cajicá
+=33/25148	Caparrapí
+=33/25151	Caqueza
+=33/25154	Carmen de Carupa
+=33/25168	Chaguaní
+=33/25175	Chía
+=33/25178	Chipaque
+=33/25181	Choachí
+=33/25183	Chocontá
+=33/25200	Cogua
+=33/25214	Cota
+=33/25224	Cucunubá
+=33/25258	El Peñón
+=33/25260	El Rosal
+=33/25269	Facatativá
+=33/25279	Fomeque
+=33/25281	Fosca
+=33/25286	Funza
+=33/25288	Fúquene
+=33/25290	Fusagasugá
+=33/25293	Gachala
+=33/25295	Gachancipá
+=33/25297	Gachetá
+=33/25299	Gama
+=33/25307	Girardot
+=33/25312	Granada
+=33/25317	Guachetá
+=33/25320	Guaduas
+=33/25322	Guasca
+=33/25324	Guataquí
+=33/25326	Guatavita
+=33/25328	Guayabal de Siquima
+=33/25335	Guayabetal
+=33/25339	Gutiérrez
+=33/25368	Jerusalén
+=33/25372	Junín
+=33/25377	La Calera
+=33/25394	La Palma
+=33/25398	La Peña
+=33/25402	La Vega
+=33/25407	Lenguazaque
+=33/25426	Macheta
+=33/25430	Madrid
+=33/25436	Manta
+=33/25438	Medina
+=33/25473	Mosquera
+=33/25483	Nariño
+=33/25486	Nemocón
+=33/25488	Nilo
+=33/25489	Nimaima
+=33/25491	Nocaima
+=33/25506	Venecia
+=33/25513	Pacho
+=33/25518	Paime
+=33/25524	Pandi
+=33/25530	Paratebueno
+=33/25535	Pasca
+=33/25572	Puerto Salgar
+=33/25580	Pulí
+=33/25592	Quebradanegra
+=33/25594	Quetame
+=33/25596	Quipile
+=33/25599	Apulo
+=33/25612	Ricaurte
+=33/25645	San Antonio del Tequendama
+=33/25649	San Bernardo
+=33/25653	San Cayetano
+=33/25658	San Francisco
+=33/25718	Sasaima
+=33/25736	Sesquilé
+=33/25740	Sibaté
+=33/25743	Silvania
+=33/25745	Simijaca
+=33/25754	Soacha
+=33/25758	Sopó
+=33/25769	Subachoque
+=33/25772	Suesca
+=33/25777	Supatá
+=33/25779	Susa
+=33/25781	Sutatausa
+=33/25785	Tabio
+=33/25793	Tausa
+=33/25797	Tena
+=33/25799	Tenjo
+=33/25805	Tibacuy
+=33/25807	Tibirita
+=33/25815	Tocaima
+=33/25817	Tocancipá
+=33/25823	Topaipí
+=33/25841	Ubaque
+=33/25843	Villa de San Diego de Ubate
+=33/25845	Une
+=33/25851	Útica
+=33/25862	Vergara
+=33/25867	Vianí
+=33/25871	Villagómez
+=33/25873	Villapinzón
+=33/25875	Villeta
+=33/25878	Viotá
+=33/25885	Yacopí
+=33/25898	Zipacón
+=33/25899	Zipaquirá
+=34	Bogota D.C.
+=34/11001	Bogotá  D.C.
+=35	Bolívar
+=35/13001	Cartagena de Indias
+=35/13006	Achí
+=35/13030	Altos del Rosario
+=35/13042	Arenal
+=35/13052	Arjona
+=35/13062	Arroyohondo
+=35/13074	Barranco de Loba
+=35/13160	Cantagallo
+=35/13188	Cicuco
+=35/13212	Córdoba
+=35/13222	Clemencia
+=35/13244	El Carmen de Bolívar
+=35/13248	El Guamo
+=35/13300	Hatillo de Loba
+=35/13430	Magangué
+=35/13433	Mahates
+=35/13440	Margarita
+=35/13442	Municipio de María la Baja
+=35/13458	Montecristo
+=35/13468	Mompós
+=35/13473	Morales
+=35/13490	Norosi
+=35/13549	Pinillos
+=35/13580	Regidor
+=35/13600	Río Viejo
+=35/13647	San Estanislao
+=35/13654	San Jacinto
+=35/13655	San Jacinto del Cauca
+=35/13657	San Juan Nepomuceno
+=35/13670	San Pablo
+=35/13673	Santa Catalina
+=35/13683	Santa Rosa
+=35/13688	Santa Rosa del Sur
+=35/13744	Simití
+=35/13780	Talaigua Nuevo
+=35/13810	Tiquisio
+=35/13836	Turbaco
+=35/13838	Turbaná
+=35/13873	Villanueva
+=35/13894	Zambrano
+=36	Boyacá
+=36/15001	Tunja
+=36/15022	Almeida
+=36/15047	Aquitania
+=36/15051	Arcabuco
+=36/15087	Belén
+=36/15090	Berbeo
+=36/15092	Betéitiva
+=36/15097	Boavita
+=36/15104	Boyacá
+=36/15106	Briceño
+=36/15109	Buenavista
+=36/15114	Busbanzá
+=36/15131	Caldas
+=36/15135	Campohermoso
+=36/15162	Cerinza
+=36/15172	Chinavita
+=36/15176	Chiquinquirá
+=36/15180	Chiscas
+=36/15183	Chita
+=36/15187	Chivatá
+=36/15189	Ciénega
+=36/15204	Cómbita
+=36/15212	Coper
+=36/15215	Corrales
+=36/15218	Covarachía
+=36/15223	Cubará
+=36/15224	Cucaita
+=36/15226	Cuítiva
+=36/15232	Chíquiza
+=36/15236	Chivor
+=36/15238	Duitama
+=36/15244	El Cocuy
+=36/15248	El Espino
+=36/15272	Firavitoba
+=36/15276	Floresta
+=36/15293	Gachantivá
+=36/15296	Gameza
+=36/15299	Garagoa
+=36/15317	Guacamayas
+=36/15322	Guateque
+=36/15325	Guayatá
+=36/15332	Güicán
+=36/15362	Iza
+=36/15367	Jenesano
+=36/15368	Jericó
+=36/15377	Labranzagrande
+=36/15401	La Victoria
+=36/15403	La Uvita
+=36/15407	Villa de Leyva
+=36/15425	Macanal
+=36/15442	Maripí
+=36/15455	Miraflores
+=36/15464	Mongua
+=36/15466	Monguí
+=36/15469	Moniquirá
+=36/15476	Motavita
+=36/15480	Muzo
+=36/15491	Nobsa
+=36/15494	Nuevo Colón
+=36/15500	Oicatá
+=36/15507	Otanche
+=36/15514	Páez
+=36/15516	Paipa
+=36/15522	Panqueba
+=36/15531	Pauna
+=36/15533	Paya
+=36/15537	Paz de Río
+=36/15542	Pesca
+=36/15550	Pisba
+=36/15572	Puerto Boyacá
+=36/15580	Quípama
+=36/15599	Ramiriquí
+=36/15600	Ráquira
+=36/15621	Rondón
+=36/15632	Saboyá
+=36/15638	Sáchica
+=36/15646	Samacá
+=36/15660	San Eduardo
+=36/15664	San José de Pare
+=36/15667	San Luis de Gaceno
+=36/15673	San Mateo
+=36/15676	San Miguel de Sema
+=36/15681	San Pablo de Borbur
+=36/15686	Santana
+=36/15690	Santa María
+=36/15693	Santa Rosa de Viterbo
+=36/15696	Santa Sofía
+=36/15720	Sativanorte
+=36/15723	Sativasur
+=36/15740	Siachoque
+=36/15753	Soatá
+=36/15755	Socotá
+=36/15757	Socha
+=36/15759	Sogamoso
+=36/15761	Somondoco
+=36/15762	Sora
+=36/15763	Sotaquirá
+=36/15764	Soracá
+=36/15774	Susacón
+=36/15776	Sutamarchán
+=36/15790	Tasco
+=36/15804	Tibaná
+=36/15806	Tibasosa
+=36/15808	Tinjacá
+=36/15810	Tipacoque
+=36/15814	Toca
+=36/15820	Tópaga
+=36/15822	Tota
+=36/15832	Tununguá
+=36/15835	Turmequé
+=36/15837	Tuta
+=36/15839	Tutazá
+=36/15861	Ventaquemada
+=36/15879	Viracachá
+=36/15897	Zetaquira
+=37	Caldas Department
+=37/17001	Manizales
+=37/17013	Aguadas
+=37/17050	Aranzazu
+=37/17088	Belalcázar
+=37/17174	Chinchiná
+=37/17272	Filadelfia
+=37/17380	La Dorada
+=37/17442	Marmato
+=37/17444	Marquetalia
+=37/17446	Marulanda
+=37/17486	Neira
+=37/17495	Norcasia
+=37/17513	Pácora
+=37/17524	Palestina
+=37/17541	Pensilvania
+=37/17614	Riosucio
+=37/17616	Risaralda
+=37/17653	Salamina
+=37/17662	Samaná
+=37/17665	San José
+=37/17777	Supía
+=37/17867	Victoria
+=37/17873	Villamaría
+=37/17877	Viterbo
+=38	Magdalena Department
+=38/47001	Santa Marta
+=38/47030	Algarrobo
+=38/47053	Aracataca
+=38/47058	Ariguaní
+=38/47161	Cerro San Antonio
+=38/47170	Chibolo
+=38/47189	Ciénaga
+=38/47205	Concordia
+=38/47245	El Banco
+=38/47258	El Piñon
+=38/47268	El Retén
+=38/47288	Fundación
+=38/47318	Guamal
+=38/47460	Nueva Granada
+=38/47541	Pedraza
+=38/47545	Pijiño del Carmen
+=38/47551	Pivijay
+=38/47555	Plato
+=38/47570	Puebloviejo
+=38/47605	Remolino
+=38/47660	Sabanas de San Angel
+=38/47675	Salamina
+=38/47692	San Sebastián de Buenavista
+=38/47703	San Zenón
+=38/47707	Santa Ana
+=38/47720	Santa Bárbara de Pinto
+=38/47798	Tenerife
+=38/47960	Zapayán
+=38/47980	Zona Bananera
+Bogotá	4.61	-74.08	34/11001	Bagata|Bogot|Bogoto|Boqota|Buoguota|Mponkota|Santa-Fe-de-Bogota|Santafe de Bogota|Wukuta|beageatta|bo ge da|bokota|bwghwta|bwgwta|bwgwth|bwjwta|pokotta
+Cali	3.43	-76.52	29/76001	Calium|Kali|Kalio|Kalis|Santiago de Cali|ka li|kalli|kaly
+Medellín	6.25	-75.57	02/05001	Medegin|Medehl'in|Medel'in|Medelim|Medelin|Medeljina|Medeljinas|Medeljino|mai de lin|mdlyn|mdyyn|me de yin|medein|medejin|medelini|medellina|medeyina|meteyin|mydyllyn|mydylyn
+Barranquilla	10.97	-74.78	04/08001	Barankil'ja|Barankila|Barankilija|Barankilijo|Barankilja|Barran'kigia|Barrancas de San Nicolas|Barrankil'ja|Barrankilya|Barranquilha|Killa|La Arenosa|Quilla|ba lan ji ya|ba leng ji ye|balangkiya|bar rang ki ya|barakwyla|baranakiya|baranaku'ila|baranikila|barankija|barankwla|barankwyla|beranakila|brnqyyh|byarenkvila
+Kennedy	4.62	-74.15	34/11001	Kennedij
+Cartagena	10.40	-75.49	35/13001	Caratagena de Indias|Cartagena das Indias|Cartagena de Indias|Cartaxena de Indias|Carthagene|Carthagene des Indes|Kartachena|Kartageno|Kartakhena|Kartakhena de Indijas|ka ta he na|kaleutahena|karatajena|karitahena|kartagyna|kartahena|kartajena|kartajyna|kartakhna|karutahena|qrtajnt  kwlwmbya|qrthnh
+Cúcuta	7.91	-72.50	21/54001	Kukuta|San Jose de Cucuta|San Jose de Guacimal|ku ku ta|kwkwta|swswta
+Soacha	4.58	-74.22	33/25754	Soachu
+Bucaramanga	7.12	-73.12	26/68001	Bucaramango|Bukaramanga|bu ka la man jia|bukalamang-ga|bukaramaniga|bwkaramanga|bwkaramnga|bwkaramyanja
+Ibagué	4.44	-75.20	28/73001	Ibage|Ibageh|abajy|aybagwyh|ibagu|ibagu'e|ibagve|yi wa ge
+Santa Marta	11.24	-74.19	38/47001	Santa-Marta|sanita marita|santa marata|santamaruta|snth mrth
+Montería	8.75	-75.88	12/23001	Monterija|San Jeronimo de Buenavista|manteriya|monateri'a|moniteriya|monteriya|mwntrya|mwntyrya
+Valledupar	10.47	-73.25	10/20001	Val'edupar|Valedupar|Valjeduparas|ba ye du pa er|bajedouparu|bhyaledupara|twrbw|valledupara|veledupara|waldwpar|wylydwpar|yedupaleu
+Pereira	4.81	-75.69	24/66001	Antigua Cartago|Cartago Viejo|Perejra|Villa de Robledo|byryra|pere'ira|perera|perira|pryra|pyryra
+Manizales	5.07	-75.51	37/17001	Manisales|Manisalesas|ma ni sa lai si|manijalesa|manisalesi|manisalleseu|manisaresu|manizalesa|manizalesi|manizelsa|manysals|manyzalys|manzylys|mnyzals
+Buenaventura	3.58	-77.00	29/76109
+Bello	6.34	-75.56	02/05088	Begio|Bejo|Bel'o|Beljas|Bella|bei yue|belio|byyw|byyw  antywkya
+Pasto	1.21	-77.28	20/52001	Pastas|San Juan de Pasto|bastw|pasato|pastw|pasuto
+Neiva	2.93	-75.28	16/41001	Nejva|ne'ibha|ne'iva|neiba|neyiva|nyfa|nywa
+Soledad	10.92	-74.76	04/08758
+Villavicencio	4.13	-73.63	19/50001	Cantarrana|Caserio Villavicencio|Vijavisensio|Vil'javisensio|Viljavisensijas|Viljavisensio|bhillabhisenasi'o|bi ya wei sen xi ao|biryabisenshio|biyabisensio|fyllafysynsyw|vilavisenasi'o|vilavisenisiyo|viliavisensio|villavisensiyo|wlawyknsyw|wylawysnsyw|wylawysynsyw
+Popayán	2.44	-76.61	09/19001	Popajan|Popajanas|bo pa yang|bwbayan|papayana|popayana|pwpayan
+Palmira	3.53	-76.30	29/76520
+Armenia	4.54	-75.67	23/63001	Armenija|Armeniya|Arminia|Ermenistan|aramini'a|armnstan|armynya|arumenia
+Itagüí	6.18	-75.60	02/05360	Itaguei|Itagoui|atagwy|aytagwyy|yi ta gui
+Sincelejo	9.30	-75.39	27/70001	Cincelejo|Sinselechas|Sinselekho|shinsereho|sinaselejo|siniselejo|sinselleho|snsylkhw|snsylyjw|snsylyw|synslkhw|synsylykhw|xin sai lai huo
+Floridablanca	7.06	-73.09	26/68276	Florida|Floridablanka
+Buenaventura	3.88	-77.03	29/76109	Buehnaventura|bu ai na wen tu la|bwynawntwra
+Tuluá	4.08	-76.20	29/76834	tu lu a|twlwa
+Dosquebradas	4.84	-75.67	24/66170	Dos Quebradas|Doskebradas
+Barrancabermeja	7.07	-73.85	26/68081	Barankabermecha|Barracana Bermeja|Barrankabermekha|ba lan ka wei mei ha|barankaberumeha
+Riohacha	11.54	-72.91	17/44001	Rio de la Hacha|Rioacha|Riochacha|ri'ohaca|riohatcha|riyohaca|rywhacha|rywhachh|rywhatsha
+Tunja	5.54	-73.36	36/15001	Toun'cha|Tun'kha|Tuncha|Tunkha|tnja|tong ha|tounha|tunaja|tunha|tunija|twnja|twnkha
+Yopal	5.34	-72.39	32/85001	El Yopal|Jopal'|Jopalis|Juopales|Marroquin|i'upala|yopala|yoparu|yue pa er|ywbal|ywpal
+Florencia	1.62	-75.60	08/18001	Florensija|falorenasi'a|flwransya|flwrnshya|flwrnsya|furorenshia|phlorenasiya|phlorensiya
+Maicao	11.38	-72.24	17/44430	Maikao
+Piedecuesta	6.99	-73.05	26/68547	Piedekuesta
+Envigado	6.18	-75.59	02/05266	Ehnvigado|Envigadas|anwygadw|aymbygadw|en wei jia duo
+Facatativá	4.81	-74.35	33/25269	Fakatativa|fa ka ta di wa|fakatatywa
+Pitalito	1.85	-76.05	16/41551	Pitalitas|pi ta li tuo
+Madrid	4.73	-74.26	33/25430	Serrezuela
+Cartago	4.75	-75.91	29/76147	Kartago
+Zipaquirá	5.02	-74.00	33/25899	Sipakira|sipakila|sypagyra|xi pa ji la
+Quibdó	5.69	-76.66	11/27001	Kibdo|Kimpdo|ji bu duo|kib do|kibeudo|kibudo|ku'ibado|kubido|kvibdo|kwbdw|kwybdw|kybdw|qybdw
+Malambo	10.86	-74.77	04/08433
+Rionegro	6.16	-75.37	02/05615	li ao nei ge luo|lionegeulo|rywngrw
+Mosquera	4.71	-74.23	33/25473	Moskera
+Chía	4.86	-74.06	33/25175
+Magangué	9.24	-74.75	35/13430	Magange|Manague|Mangue|ma gan ge
+Funza	4.72	-74.21	33/25286
+Guadalajara de Buga	3.90	-76.30	29/76111	Buga|bu jia|bwga
+Sogamoso	5.71	-72.93	36/15759	Sogamosas|suo jia mo suo
+Girón	7.07	-73.17	26/68307	Khiron
+Girardot City	4.30	-74.81	33/25307	Girardot|Zhirardo
+Sabanalarga	10.63	-74.92	04/08638	Sabanalargo
+Ocaña	8.24	-73.36	21/54498	Okan'ja|Okanja|ao ka ni ya|awkanya
+Santander de Quilichao	3.01	-76.48	09/19698	Quilichao|Santander
+Aguachica	8.31	-73.62	10/20011	Aguachika|Aquachia
+Cereté	8.88	-75.79	12/23162
+Duitama	5.82	-73.03	36/15238	Douitama|du yi ta ma
+Montelíbano	7.98	-75.42	12/23466
+Fusagasugá	4.34	-74.36	33/25290
+Ciénaga	11.01	-74.25	38/47189	San Juan de Cienaga|Sienaga
+Tumaco	1.79	-78.79	20/52835	San Andres de Tumaco|Tucano|Tumakas|Tumako|tu ma ke
+Apartadó	7.88	-76.63	02/05045
+Chigorodó	7.67	-76.68	02/05172
+Arauca	7.08	-70.76	03/81001	Arauka|Arauko|Arausa|a lao ka|alauka|ara'uka|arawka|arawka  arawka|araywka
+Sabaneta	6.15	-75.62	02/05631	Sabanetas
+Caldas	6.09	-75.64	02/05129	Kal'das|Kaldas|ka er da si
+La Dorada	5.45	-74.66	37/17380	Dorada|La-Dorada
+Calarcá	4.53	-75.64	23/63130
+Ipiales	0.83	-77.64	20/52356	Ip'jales|Ipijales|Ipjalesas|yi pi ya lai si
+Yumbo	3.58	-76.49	29/76892
+Planeta Rica	8.41	-75.59	12/23555	Planeta-Riki
+Granada	3.55	-73.71	19/50313	Boca de Monte|Grenada
+Chinchiná	4.98	-75.60	37/17174	Chinchiny
+Baranoa	10.79	-74.92	04/08078
+Villa del Rosario	7.83	-72.47	21/54874	Rosario|Vil'ja-del'-Rosario|Villa Rosario
+San Marcos	8.66	-75.13	27/70708
+Sahagún	8.95	-75.44	12/23660
+Fundación	10.52	-74.19	38/47288
+Los Patios	7.84	-72.50	21/54405
+San Andrés	12.58	-81.70	25/88001	Saint Andrews|San-Andres|saina aindarisa|saina endresa|san andrys|san'andoresu|sana andresa
+Caucasia	7.99	-75.19	02/05154	Canafistola|Kaukasija|Kavkaz|kao ka xi ya|kawkasya
+Santa Rosa de Cabal	4.87	-75.62	24/66682	Santa Rosa|Santa Rosa Cabal|Santa-Rosa-de-Kabal'
+Orito	0.67	-76.87	22/86320
+Marinilla	6.17	-75.34	02/05440
+Mocoa	1.15	-76.65	22/86001	Mokoa|mo ke a|moko'a|mokoya|mokweya|mwkwa
+Espinal	4.15	-74.88	28/73268	Ehspinal'|El Espinal
+Turbaco	10.33	-75.41	35/13836
+Ayapel	8.31	-75.14	12/23068
+El Banco	9.00	-73.98	38/47245	Banco|Ehl'-Banka
+Cajicá	4.92	-74.03	33/25126
+Barbosa	6.44	-75.33	02/05079	Barboza|ba er bo sa|babwsa
+Pamplona	7.38	-72.65	21/54518
+San José del Guaviare	2.57	-72.64	14/95001	San Xose del Quavyare|San-Khose-del'-Guaviare|saina josa dela gu'avi'ere|saina jose dela gu'avi'are|san khwsyh dyl gwafyar|san khwsyh dyl jwafyar|san khwzh dl gwwyar|sana hose dela guyabhiyara
+Agustín Codazzi	10.04	-73.24	10/20013	Agustin-Kodassi|Codazzi|agstn kwdazy|agwstyn kwdazy|ke da qi
+El Bagre	7.60	-74.81	02/05250	Ehl'-Bagre|ai er ba ge lai|al bagrh|el-bagre
+Puerto Berrío	6.49	-74.40	02/05579
+Cimitarra	6.31	-73.95	26/68190
+Chinú	9.11	-75.40	12/23182
+Turbo	8.09	-76.73	02/05837
+Arjona	10.25	-75.34	35/13052
+Carmen de Viboral	6.08	-75.34	02/05148	Carmen Viboral|Ehl'-Karmen-de-Viboral'|El Carmen de Viboral|al karmn dh wywwral|ka men de bi bo la er
+La Estrella	6.16	-75.64	02/05380	Estrella|La-Ehstrel'ja
+Copacabana	6.35	-75.51	02/05212	Kopakabana|Municipio de Copacabana
+Samaniego	1.34	-77.60	20/52678
+Plato	9.79	-74.78	38/47555
+Leticia	-4.21	-69.94	01/91001	Leticija|Letisi|Letisia|Letisija|lai di xi ya|laitisi'a|letishiya|letisiya|ltysya|ltysyh|lytykya|lytyshya
+El Carmen de Bolívar	9.72	-75.12	35/13244	Carmen|El Carmen|Karmen-de-Bolivar
+Florida	3.32	-76.23	29/76275	La Florida|Perodias
+Puerto Tejada	3.23	-76.42	09/19573
+San Gil	6.56	-73.14	26/68679	San Chilis|san khyl|san-khili|sheng xi er
+Chiquinquirá	5.62	-73.82	36/15176
+Jamundí	3.26	-76.54	29/76364	El Rosario|Khamundi
+Pradera	3.42	-76.24	29/76563
+Piendamo	2.64	-76.53	09/19548
+Sevilla	4.27	-75.93	29/76736
+Miranda	3.25	-76.23	09/19455
+Montenegro	4.57	-75.75	23/63470
+Aracataca	10.59	-74.19	38/47053	Arakataka|a la ka ta ka|yarkataka
+Guaduas	5.07	-74.59	33/25320
+La Unión	4.53	-76.10	29/76400	La Unicion|Lemos
+Acacías	3.99	-73.76	19/50006
+Lorica	9.24	-75.81	12/23417
+Bosconia	9.97	-73.89	10/20060
+San Juan del Cesar	10.77	-73.00	17/44650	San Juan de Cesar
+Túquerres	1.09	-77.62	20/52838
+Segovia	7.08	-74.70	02/05736
+Corozal	9.32	-75.29	27/70215	Korosal'
+Líbano	4.92	-75.06	28/73411
+El Cerrito	3.69	-76.31	29/76248	Cerrito
+Barrancas	10.96	-72.79	17/44078
+Santa Rosa de Osos	6.65	-75.46	02/05686	Santa Rosa|Santa-Rosa-de-Osos|santa rwsa dh rwsws|sheng luo sha de ao suo si
+Patía	2.07	-77.05	09/19532
+Bosconia	4.86	-73.98	33/25758
+Payandé	4.30	-75.10	28/73678	Corregimiento de Payande|Payanda
+San Pablo	10.05	-75.27	35/13442	Corregimiento San Pablo
+Belalcázar	2.65	-75.97	09/19517	Belalcazer|Paez
+La Ceja	6.03	-75.43	02/05376
+Gigante	2.39	-75.55	16/41306
+Quimbaya	4.62	-75.76	23/63594
+Villamaría	5.05	-75.51	37/17873
+Sabanagrande	10.79	-74.76	04/08634
+Zarzal	4.40	-76.07	29/76895
+Curumaní	9.20	-73.54	10/20228	Corregimiento Curumani|Kurumani
+Paz de Ariporo	5.88	-71.89	32/85250	Moreno|Municipio Paz de Ariporo
+San Antero	9.37	-75.76	12/23672
+San Juan Nepomuceno	9.95	-75.08	35/13657	San Juan
+Quinchía	5.34	-75.73	24/66594	Nazaret
+Corinto	3.17	-76.26	09/19212
+Puerto Rico	1.91	-75.16	08/18592
+Puebloviejo	10.99	-74.28	38/47570	Pueblo Viejo
+Sonsón	5.71	-75.31	02/05756
+Sitionuevo	10.78	-74.72	38
+San Sebastián de Mariquita	5.20	-74.89	28/73443	Mariquita
+Anserma	5.33	-75.79	24/66318
+Pivijay	10.46	-74.62	38/47551
+San Onofre	9.74	-75.53	27/70713
+Caicedonia	4.33	-75.83	29/76122
+Fonseca	10.89	-72.85	17/44279
+Villanueva	5.28	-71.97	32/85325
+Puerto Wilches	7.35	-73.90	26/68575
+Mompós	9.24	-74.43	35/13468	Caserio Jaime|Mompox|Santa Cruz de Mompos|Santa Cruz de Mompox
+San Luis de Sincé	9.24	-75.15	27/70742	Since
+San Pedro de Urabá	8.28	-76.38	02/05665
+Guamo	4.03	-74.97	28/73319
+Chimichagua	9.26	-73.81	10/20175	Chimicragua
+Socorro	6.47	-73.26	26/68755
+Mitú	1.26	-70.24	30/97001	mitou|mytw
+Puerto Asís	0.51	-76.50	22/86568	Puehrto-Asis
+Morales	2.75	-76.63	09/19473
+Purificación	3.86	-74.93	28/73585
+Garzón	2.20	-75.63	16/41298
+Flandes	4.29	-74.82	28/73275
+Tame	6.46	-71.74	03/81794	Tam|ta mei|tamh
+Santo Tomás	10.76	-74.75	04/08685
+El Charco	2.48	-78.11	20/52250	Charco
+El Copey	10.15	-73.96	10/20238	Copei|Corregimiento El Copey
+Honda	5.21	-74.74	28/73349
+Sabana de Torres	7.39	-73.50	26/68655
+Luruaco	10.62	-75.15	04/08421
+Roldanillo	4.41	-76.15	29/76622
+Santiago de Tolú	9.52	-75.58	27/70820	Tol|Tolu|tuo lu|twlw
+Puerto Boyacá	5.98	-74.59	36/15572
+Circasia	4.62	-75.64	23/63190	Circacia
+La Tebaida	4.45	-75.79	23/63401	Tebaida
+Palmar de Varela	10.74	-74.75	04/08520	Palma de Varela|Palmar|Palmer
+Chiriguaná	9.36	-73.60	10/20178
+Albania	11.16	-72.59	17/44035	Albanio
+La Mesa	5.27	-73.92	33/25154
+Supía	5.45	-75.65	37/17777
+Ariguaní	10.25	-74.00	10/20238
+Tierralta	8.17	-76.06	12/23807	Los Bongos|T'erral'ta|Tierra Alta
+Puerto Colombia	10.99	-74.95	04/08573
+Mahates	10.23	-75.19	35/13433	Mahales
+El Zulia	7.93	-72.60	21/54261	Villa Zulia|Zulia
+Melgar	4.20	-74.64	28/73449	Mel'gar
+La Virginia	4.90	-75.88	24/66400
+Anaime	4.40	-75.44	28/73124
+Repelón	10.50	-75.12	04/08606
+Guamal	9.14	-74.22	38/47318
+Hatonuevo	11.07	-72.77	17/44378
+Isnos	1.94	-76.24	16/41359
+Zaragoza	7.49	-74.87	02/05895
+Nechí	8.09	-74.78	02/05495
+Cumaribo	4.45	-69.80	31/99773
+Candelaria	3.41	-76.35	29/76130
+Ituango	7.17	-75.76	02/05361
+San Jacinto	9.83	-75.12	35/13654
+San Carlos	8.80	-75.70	12/23678
+Ponedera	10.64	-74.75	04/08560	Ponederas|Ponedero
+María la Baja	9.98	-75.30	35/13442
+Ciudad Bolívar	5.85	-76.03	02/05101
+Pinillos	8.92	-74.47	35/13549
+Santa Fe de Antioquia	6.56	-75.83	02/05042	Antioquia
+Sucre	8.81	-74.72	27/70771	Boca de Granada|Sukre
+Sibaté	4.49	-74.26	33/25740
+Rivera	2.78	-75.26	16/41615	San Mateo
+Campo de la Cruz	10.38	-74.88	04/08137	Kampo-de-la-Krus|Puerto Real de la Cruz
+Dabeiba	7.00	-76.27	02/05234	Dabelba
+Campoalegre	2.68	-75.32	16/41132	Kampoalegre|Sevilla
+Natagaima	3.62	-75.09	28/73483	Matagaima
+Yarumal	6.96	-75.42	02/05887
+San Martín	3.70	-73.70	19/50689
+Tauramena	5.02	-72.75	32/85410
+Timbiquí	2.77	-77.67	09/19809	Santa Barbara
+Planadas	3.20	-75.65	28/73555
+Belén de Umbría	5.20	-75.87	24/66088	Belen|Mocatan
+La Jagua de Ibirico	9.56	-73.33	10/20400	Jagua|La Jagua
+Sampués	9.18	-75.38	27/70670
+Puerto Carreño	6.19	-67.48	31/99001	Puehrto-Karren'o|Puehrto-Karreno|bwyrtw karyynw|pu'erato kairino|puerutokarenyo|puyerto kyareno|pvarto kaireno|pwrtw karyynw|pwyrtw karyynw
+Moniquirá	5.88	-73.57	36/15469
+La Unión	5.97	-75.36	02/05400
+Aguadas	5.61	-75.46	37/17013
+Retiro	6.06	-75.50	02/05607	El Retiro
+Villeta	5.01	-74.47	33/25875
+Carepa	7.76	-76.65	02/05147
+Silvania	4.40	-74.39	33/25743
+Neira	5.17	-75.52	37/17486
+Villa de San Diego de Ubaté	5.31	-73.82	33/25843	Ubate
+Becerril	9.70	-73.28	10/20045
+Cota	4.81	-74.10	33/25214
+Rovira	4.24	-75.24	28/73624
+San Martín	8.00	-73.51	10/20770
+Barbosa	5.93	-73.62	26/68077	Barboza
+Galeras	9.16	-75.05	27/70235	Corregimiento Nueva Granada|Nueva Granada
+Frontino	6.77	-76.13	02/05284
+Puerto Leguízamo	-0.19	-74.78	22/86573	Caucaya|Leguizamo|Puehrto Legisamo
+Tolú Viejo	9.45	-75.44	27/70823	Toluviejo
+San Juan de Urabá	8.76	-76.53	02/05659	Coco|San Juan
+Chaparral	3.72	-75.48	28/73168
+Buesaco	1.38	-77.16	20/52110	Bueysaco
+Málaga	6.70	-72.73	26/68432
+Galapa	10.90	-74.89	04/08296
+Suárez	2.95	-76.70	09/19780
+Guacarí	3.76	-76.33	29/76318	Concordia
+Polonuevo	10.78	-74.85	04/08558	Pueblonuevo
+Vélez	6.01	-73.67	26/68861
+El Retén	10.61	-74.27	38/47268	Corregimiento El Reten|Reten
+Padua	5.13	-75.14	28/73347
+La Plata	2.39	-75.89	16/41396
+Manatí	10.45	-74.96	04/08436
+Rioblanco	3.53	-75.65	28/73616
+Riosucio	5.42	-75.70	37/17614	Ruiosucio
+Balboa	2.04	-77.22	09/19075
+Urrao	6.32	-76.13	02/05847
+Juan de Acosta	10.83	-75.03	04/08372
+Fredonia	5.93	-75.67	02/05282
+Villa Rica	2.51	-76.85	09/19256
+Villanueva	10.61	-72.98	17/44874
+Morales	8.28	-73.87	35/13473	Corregimiento Morales
+Pizarro	4.95	-77.36	11/27077	Bajo Baudo|Baudo|Puerto Pizarro
+San Diego	10.33	-73.18	10/20750	Corregimiento San Diego
+Astrea	9.50	-73.98	10/20032	Corregimiento Astrea
+Santa Rosa	10.44	-75.37	35/13683	El Uvero
+Chivolo	10.03	-74.62	38/47170	Chibolo|Chivoto|Corregimiento Chivolo
+San Benito Abad	8.93	-75.03	27/70678	San Benito Abab|Tocasman
+Andalucía	4.17	-76.17	29/76036
+Salamina	5.41	-75.49	37/17653
+San Vicente	6.29	-75.33	02/05674
+Tiquisio	8.56	-74.26	35/13810
+El Doncello	1.68	-75.28	08/18247
+Santuario	6.14	-75.26	02/05697
+Fresno	5.15	-75.04	28/73283
+El Carmen de Chucurí	6.70	-73.51	26/68235	Carmen|El Carmen
+Ciénaga de Oro	8.87	-75.62	12/23189
+Restrepo	4.26	-73.56	19/50606
+Abejorral	5.79	-75.43	02/05002
+Yondó	7.01	-73.91	02/05893	Casabe
+Nueva Granada	9.80	-74.39	38/47460	Corregimiento Nueva Granada|Granada
+Puerto Triunfo	5.87	-74.64	02/05591
+Lérida	4.86	-74.91	28/73408
+Tadó	5.26	-76.56	11/27787
+Pailitas	8.96	-73.62	10/20517
+Pacho	5.13	-74.16	33/25513
+Puerto López	4.10	-72.96	19/50573
+San Lorenzo	1.50	-77.22	20/52687
+Manzanares	5.25	-75.15	37/17541
+San Estanislao	10.40	-75.15	35/13647	Arenal
+Pupiales	0.87	-77.64	20/52585
+Andes	5.66	-75.88	02/05034	Los Andes
+Puerto Santander	8.36	-72.41	21/54553	Santander
+Momil	9.24	-75.67	12/23464	Corregimiento Momil
+Cotorra	9.04	-75.79	12/23300	Corregimiento Cotorra
+Tarqui	2.11	-75.82	16/41791	Tanqui
+Concordia	6.05	-75.91	02/05209	Konkordija|kong ke er di ya|kwnkwrdya
+Guadalupe	2.02	-75.76	16/41319
+Salgar	5.97	-75.97	02/05642
+Darien	3.93	-76.48	29/76126	El Darien
+Santa Lucía	10.32	-74.96	04/08675	Corregimiento Santa Lucia
+Aguazul	5.17	-72.55	32/85010	Agua Azul|a gua su er|aguasuli|agwazwl
+Candelaria	10.46	-74.88	04/08141
+Marsella	4.94	-75.74	24/66440	Segovia
+Tocancipá	4.97	-73.91	33/25817	tuo kan xi pa|twkansypa
+Simití	7.96	-73.94	35/13744
+Betulia	6.11	-75.98	02/05093
+La Unión	1.60	-77.13	20/52399
+Puerto Salgar	5.46	-74.65	33/25572	Salgar
+La Gloria	8.62	-73.80	10/20383
+Canalete	8.68	-76.20	12/23090
+Monterrey	4.88	-72.90	32/85162	meng te lei
+Mercaderes	1.80	-77.17	09/19450
+Cocorná	6.06	-75.19	02/05197
+Purísima de la Concepción	9.24	-75.72	12/23586	Purisima
+Chicoral	4.22	-74.98	28/73268
+San Carlos	7.79	-74.77	02/05250
+Pueblo Rico	5.22	-76.03	24/66572	Pueblorrico
+Río de Oro	8.29	-73.38	10/20614
+Los Palmitos	9.38	-75.27	27/70418	Corregimiento Los Palmitos|Palmitos
+Guarne	6.28	-75.44	02/05318
+Donmatías	6.49	-75.39	02/05237	Don Matias
+Santa Catalina	10.60	-75.29	35/13673
+Santa Ana	9.32	-74.57	38/47707
+Guamal	3.88	-73.77	19/50318
+Guapí	2.57	-77.89	09/19318
+Clemencia	10.57	-75.32	35/13222
+Istmina	5.16	-76.69	11/27361	Istmia|Istmino|Itsmina
+Toro	4.61	-76.08	29/76823
+Tocaima	4.46	-74.63	33/25815
+Cañasgordas	6.75	-76.03	02/05138
+Tibú	8.64	-72.74	21/54810
+Palestina	5.02	-75.62	37/17524
+Paipa	5.78	-73.12	36/15516
+Chimá	9.15	-75.63	12/23168
+Ataco	3.59	-75.38	28/73067
+Montecristo	8.30	-74.47	35/13458	Corregimiento Montecristo
+Maní	4.82	-72.28	32/85139
+Ovejas	9.53	-75.23	27/70508
+La Paz	10.38	-73.17	10/20621
+Pácora	5.53	-75.46	37/17513
+San Jerónimo	6.44	-75.73	02/05656
+El Playón	7.47	-73.20	26/68255
+Villanueva	10.44	-75.27	35/13873	San Juan de Tumuhuaco|Vil'januehva
+Santa Bárbara	5.87	-75.57	02/05679	Santa-Barbara|sheng ba ba la
+Mutatá	7.24	-76.44	02/05480
+Viotá	4.44	-74.52	33/25878
+Puente Nacional	5.88	-73.68	26/68572
+San Rafael	6.29	-75.03	02/05667
+El Tambo	1.41	-77.39	20/52260	Tambo
+Gamarra	8.32	-73.74	10/20295
+Viterbo	5.06	-75.87	37/17877
+Bugalagrande	4.21	-76.16	29/76113
+Santo Domingo	6.47	-75.17	02/05690
+Ansermanuevo	4.80	-75.99	29/76041	Ansermanueva|Santa Ana de los Caballeros
+Dagua	3.66	-76.69	29/76233	Papagalleros
+Pital	2.27	-75.80	16/41548
+Anolaima	4.76	-74.46	33/25040	a nuo lai ma
+Unguía	8.04	-77.09	11/27800	Arquia|Ungia
+Amagá	6.04	-75.70	02/05030
+Marquetalia	5.30	-75.05	37/17444	Nunez
+El Bordo	2.12	-76.98	09/19532	Patia
+El Carmen	8.51	-73.45	21/54245	Carmen
+Distracción	10.90	-72.89	17/44098
+Santuario	5.07	-75.96	24/66687
+Trinidad	5.41	-71.66	32/85430	La Parroquia|Municipio Trinidad
+Armero-Guyabal	4.97	-74.90	28/73055
+Curití	6.61	-73.07	26/68229	Curuti
+San Carlos de Guaroa	3.71	-73.24	19/50680	San Carlos de Guarda
+Valdivia	7.29	-75.39	02/05854
+San Pedro	9.40	-75.06	27/70717
+Municipio Hato Corozal	6.16	-71.76	32/85125	Corozal|Hato de Corozal|Hato del Corozal
+El Retorno	2.33	-72.63	14/95025
+Santa Rosa de Viterbo	5.87	-72.98	36/15693	Santa Rosa
+Venadillo	4.72	-74.93	28/73861
+Pelaya	8.69	-73.66	10/20550	Caserio Pelaya
+San Vicente de Chucurí	6.88	-73.41	26/68689	San Vicente
+Cumaral	4.27	-73.49	19/50226
+Gachancipá	4.99	-73.87	33/25295	Gachacipa
+Junín	4.78	-75.02	28/73861
+Majagual	8.54	-74.63	27/70429	Majagul
+Oporapa	2.02	-76.00	16/41503
+Garagoa	5.08	-73.36	36/15299	jia la ge a
+Pijiño del Carmen	9.33	-74.45	38/47545	Corregimiento Pijino|Piginio|Pijinio|Pijino
+La Victoria	4.52	-76.04	29/76403	Victoria
+Gaitania	3.15	-75.82	28/73555	Colonia
+Obando	4.57	-75.97	29/76497
+Soatá	6.33	-72.68	36/15753
+Yacopí	5.46	-74.34	33/25885
+Necoclí	8.43	-76.79	02/05490	Nicocli
+Abrego	8.08	-73.22	21/54003	La Cruz
+Icononzo	4.18	-74.53	28/73352
+Algeciras	2.52	-75.32	16/41020	San Juanito
+Ricaurte	4.28	-74.76	33/25612	Ricaute
+Agua de Dios	4.38	-74.67	33/25001	Aqua de Dios|a gua de di ao si|agua-de-diosi|agwa d dayws|agwa dw daywz
+Valencia	8.26	-76.15	12/23855
+San Alberto	7.76	-73.39	10/20710
+Yacuanquer	1.12	-77.40	20/52885	Yacauquer|Yaquanquer
+Lejanías	3.53	-74.02	19/50400
+Nilo	4.31	-74.62	33/25488
+Palestina	1.72	-76.13	16/41530
+Sandoná	1.29	-77.47	20/52683
+Suan	10.33	-74.88	04/08770
+Ebéjico	6.33	-75.77	02/05240
+Solano	0.70	-75.25	08/18756	Puerto Solano
+Caparrapí	5.35	-74.49	33/25148	Caparappi
+Venecia	5.96	-75.74	02/05861
+Tello	3.07	-75.14	16/41799
+Turbaná	10.27	-75.44	35/13838
+Mosquera	2.51	-78.45	20/52473
+Potosí	0.81	-77.57	20/52560
+La Calera	4.72	-73.97	33/25377
+Mogotes	6.48	-72.97	26/68464
+Saladoblanco	1.99	-76.04	16/41660
+Algarrobo	10.19	-74.58	38/47170	Hacienda Algarrobo
+Valle del Guamuez	0.45	-76.92	22/86865	La Hormiga
+Arauquita	7.03	-71.43	03/81065	Municipio de Arauquita
+La Sierra	2.18	-76.76	09/19392
+Condoto	5.09	-76.65	11/27205
+Palermo	2.89	-75.43	16/41524	Santa Rosalia de Guagua
+Coello	4.40	-75.29	28/73001
+Aranzazu	5.27	-75.49	37/17050
+Olaya Herrera	1.25	-77.49	20/52207	Hatillo
+Sasaima	4.97	-74.44	33/25718
+Mesetas	3.38	-74.04	19/50330
+Hacarí	8.32	-73.15	21/54344	La Palma
+Amalfi	6.91	-75.08	02/05031
+Margarita	9.16	-74.27	35/13440
+Manaure	11.78	-72.44	17/44560	Manare
+Belalcázar	4.99	-75.81	37/17088
+La Primavera	5.49	-70.41	31/99524
+Chinácota	7.61	-72.60	21/54172
+Filadelfia	5.30	-75.56	37/17272
+Vegachí	6.76	-74.79	02/05885
+Bolívar	5.99	-73.77	26/68101
+Zambrano	9.75	-74.82	35/13894
+Restrepo	3.82	-76.52	29/76606	Conto
+Cunday	4.06	-74.69	28/73226	Parroquia Vieja
+Usiacurí	10.74	-74.98	04/08849
+Curillo	1.03	-75.92	08/18205	El Curillo
+San Agustín	1.88	-76.27	16/41668
+Sibundoy	1.20	-76.92	22/86749
+Bahía Solano	6.23	-77.40	11/27075	Ciudad Mutis|Ciudad de Mutis|Mutis|Puerto Mutis
+Rosas	2.26	-76.74	09/19622	Dolores
+Manaure Balcón del Cesar	10.39	-73.03	10/20443
+Cajamarca	4.44	-75.43	28/73124	San Miguel|San Miguel de Perdomo
+Landázuri	6.22	-73.81	26/68385
+Saldaña	3.93	-75.02	28/73671
+Riofrío	4.16	-76.29	29/76616	Huasano|Palomino
+Falan	5.12	-74.95	28/73270	Santa Ana|Santana|Santana de Lajas
+Granada	6.14	-75.19	02/05313	Grenada
+Calamar	10.25	-74.92	35
+Alcalá	4.67	-75.78	29/76020	Acala|La Balsa|San Sebastian de la Balsa
+Palocabildo	5.12	-75.02	28/73520
+San Juan de Betulia	9.27	-75.24	27/70702	Betulia
+Pueblo Nuevo	8.24	-74.96	12/23068	Caserio Pueblonuevo
+Íquira	2.65	-75.63	16/41357
+Linares	1.35	-77.52	20/52411
+San Bernardo del Viento	9.35	-75.95	12/23675	San Bernardo
+Lebrija	7.11	-73.22	26/68406
+Santa Rosa del Sur	7.96	-74.05	35/13688
+Entrerríos	6.57	-75.52	02/05264
+San Pedro	6.46	-75.56	02/05664
+Alvarado	4.57	-74.95	28/73026
+La Cruz	1.60	-76.97	20/52378
+Sotomayor	1.49	-77.52	20/52418	Los Andes
+Urumita	10.56	-73.01	17/44855	Orumito|Uramita
+San Antonio	9.93	-74.69	38/47798	Caserio San Antonio|Tenerife
+Achí	8.57	-74.56	35/13006
+Sopó	4.91	-73.94	33/25758
+Arboletes	8.85	-76.43	02/05051	Arboletas
+Yotoco	3.86	-76.38	29/76890	Yataco
+Titiribí	6.06	-75.79	02/05809
+Remolino	10.70	-74.72	38/47605	Jaguey
+Miraflores	5.20	-73.15	36/15455
+Gómez Plata	6.68	-75.22	02/05310
+Cisneros	6.54	-75.09	02/05190
+Timaná	1.97	-75.93	16/41807
+Leiva	1.93	-77.31	20/52405
+Tubará	10.88	-74.98	04/08832
+Pensilvania	5.38	-75.16	37/17541
+Policarpa	1.63	-77.46	20/52540
+Río Viejo	8.59	-73.84	35/13600	Corregimiento Rio Viejo|Rioviejo
+Puerto Concordia	2.62	-72.76	19/50450	Concordia|La Concordia|Puerto La Concordia
+Soplaviento	10.39	-75.14	35/13647
+Muzo	5.54	-74.11	36/15480
+Aipe	3.22	-75.24	16/41016
+Cáqueza	4.41	-73.95	33/25151
+El Dovio	4.51	-76.24	29/76250
+Liborina	6.68	-75.81	02/05411
+Herveo	5.08	-75.18	28/73347	Herbeo
+Sardinata	8.08	-72.80	21/54720
+Jericó	5.79	-75.79	02/05368
+Jardín	5.60	-75.82	02/05364
+San Carlos	6.19	-74.99	02/05649
+Cicuco	9.28	-74.64	35/13188	Caserio Sicuco
+Barbacoas	1.67	-78.14	20/52079
+El Paujíl	1.57	-75.33	08/18256	Pajuil
+Prado	3.75	-74.93	28/73563
+Chocontá	5.14	-73.69	33/25183
+Cartagena del Chairá	1.33	-74.84	08/18150
+Cumbal	0.91	-77.79	20/52227
+Uribia	11.72	-72.27	17/44847
+Milán	1.29	-75.51	08/18460
+El Piñón	10.40	-74.82	38/47258	Pinon
+Silvia	2.62	-76.38	09/19743
+Salahonda	2.04	-78.66	20	Francisco Pizarro|Pizarro
+El Águila	4.91	-76.04	29/76243
+Inírida	3.87	-67.92	15/94001	Obando|Puerto Inirida|anyryda|aynyrda|aynyryda|aynyryda  gwaynya|inlida|yi ni li da
+Medina	4.51	-73.35	33/25438
+El Peñón	8.99	-73.95	35
+La Dorada	0.34	-76.91	22/86757	Nuevo San Miguel|San Miguel|San Miguel Nuevo
+Riosucio	7.44	-77.12	11/27615
+Peque	7.02	-75.91	02/05543
+Génova	4.32	-75.77	23/63548
+La Chamba	4.03	-74.87	28/73319	Chamba|Puerto de Chamba
+Guateque	5.01	-73.47	36/15322
+Cerro de San Antonio	10.33	-74.87	38/47161	Cerro San Antonio|El Cerro
+Colombia	3.38	-74.80	16/41206
+Villagarzón	1.04	-76.63	22/86885
+Otanche	5.66	-74.18	36/15507
+Apía	5.11	-75.94	24/66045
+Cantagallo	7.38	-73.92	35/13160	Caserio Cantagallo
+Ortega	3.93	-75.22	28/73504
+Filandia	4.67	-75.66	23/63272	Finlandia
+Santiago	1.15	-77.00	22/86760	El Valle
+Ambalema	4.78	-74.76	28/73030
+Casabianca	5.08	-75.12	28/73152	Casablanca
+Concordia	9.84	-74.46	38/47460	Hacienda Concordia
+Córdoba	9.59	-74.83	35/13212	Cordova|Teton
+San Pablo	1.67	-77.01	20/52693
+San Zenón	9.24	-74.50	38/47703	San Cenon|San Sebastian
+El Rosario	1.74	-77.33	20/52256	Rosario
+Caloto	3.04	-76.41	09/19142
+Remedios	7.03	-74.69	02/05604	lei mei di ao si|remediosi|rmdyws
+Támesis	5.66	-75.71	02/05789
+Santa Isabel	3.35	-74.98	28/73024
+El Paso	9.66	-73.75	10/20250	Corregimiento El Paso
+El Tambo	2.45	-76.81	09/19256	Tambo
+Pauna	5.66	-73.98	36/15531
+Roncesvalles	4.01	-75.60	28/73622
+Guaitarilla	1.13	-77.55	20/52320	Guaitarrilla
+Mistrató	5.30	-75.88	24/66456
+Talaigua Viejo	9.31	-74.59	35/13780
+Salamina	10.49	-74.79	38/47675
+Ginebra	3.73	-76.27	29/76306
+Aldana	0.88	-77.70	20/52022	Dana
+Valparaíso	1.19	-75.71	08/18860
+Zapatoca	6.82	-73.27	26/68895
+Mapiripán	2.89	-72.13	19/50325
+Yolombó	6.60	-75.01	02/05890
+Norcasia	5.58	-74.89	37/17495	Norcacia
+Barranco de Loba	8.95	-74.11	35/13074	Barranco
+Puerto Gaitán	4.31	-72.08	19/50568
+Toledo	7.31	-72.48	21/54820
+Trujillo	4.21	-76.32	29/76828
+Villapinzón	5.22	-73.59	33/25873
+Ancuya	1.26	-77.51	20/52036
+La Tola	2.40	-78.19	20/52490
+San Pablo de Borbur	5.65	-74.07	36/15681	Barbur|Borbur
+Yaguará	2.66	-75.52	16/41885
+Aquitania	5.52	-72.88	36/15047	Guaquira|Puebloviejo
+La Vega	5.00	-74.34	33/25402	Vega
+Pijao	4.33	-75.70	23/63548
+Piedras	4.54	-74.88	28/73547	Pedregal
+Carmen de Apicalá	4.15	-74.72	28/73148	Apicala|Carmen|Carmen Apicala
+San Pelayo	8.96	-75.84	12/23686
+González	8.39	-73.38	10/20310	Gonzales
+Vigía del Fuerte	6.59	-76.90	02/05873	Guayabal
+San Roque	6.49	-75.02	02/05670
+El Rosal	4.85	-74.26	33/25260
+San Pedro	3.99	-76.23	29/76670
+Nemocón	5.07	-73.88	33/25486
+Risaralda	5.16	-75.77	37/17616	Risaral'da|Rizaralda
+Belén	5.99	-72.91	36/15087	Belen de Cerinza
+Fómeque	4.49	-73.90	33/25279
+Guatapé	6.23	-75.16	02/05321
+Moñitos	8.25	-76.05	12/23807	Monito
+Playarrica	4.06	-75.41	28/73675	Playa Rica
+Arenal	8.46	-73.94	35/13042	Corregimiento Arenal
+Palmito	9.33	-75.54	27/70523	Palmitos
+La Pintada	5.75	-75.61	02/05390	La-Pintada|la ping ta da
+Guayabal	5.03	-74.89	28/73055	Armero
+Regidor	8.67	-73.82	35/13580	Corregimiento Regidor
+Pueblorrico	5.79	-75.84	02/05576	Pueblorico
+El Molino	10.65	-72.92	17/44110	Molino
+Arbeláez	4.27	-74.42	33/25053
+Altos del Rosario	8.79	-74.17	35/13030
+San Antonio	3.91	-75.48	28/73675
+Pesca	5.55	-73.05	36/15542
+Villa de Leyva	5.63	-73.52	36/15407	Leiva|Villa de Leiva
+Cumbitara	1.65	-77.58	20/52233	San Pedro
+Puerto Lleras	3.02	-73.40	19/50577	Puerto Chinatas|Puerto Saiz
+Buenavista	9.05	-76.00	12/23417
+Ramiriquí	5.40	-73.34	36/15599
+Puerto Yuca	2.94	-73.21	19/50590	Puerto Rico
+Miraflores	1.34	-71.95	14/95200
+Cáceres	7.58	-75.35	02/05120
+Tamalameque	8.85	-73.81	10/20787
+Anapoima	4.55	-74.54	33/25035
+Morroa	9.33	-75.31	27/70473
+La Celia	5.00	-76.00	24/66687
+Santa Isabel	13.38	-81.37	25/88564
+Chachagüí	1.36	-77.28	20/52240	Chachaguei
+Suesca	5.10	-73.80	33/25772
+Iscuandé	2.45	-77.98	20/52696
+Acandí	8.51	-77.28	11/27006
+Prado-Sevilla	10.76	-74.14	38/47980
+La Argentina	2.20	-75.98	16/41378
+Cravo Norte	6.30	-70.20	03/81220
+Simijaca	5.50	-73.85	33/25745
+Cruces de Anorí	7.18	-75.07	02/05040
+Cogua	5.06	-73.98	33/25200
+San Cristóbal	9.88	-75.25	35/13654
+El Guamo	10.03	-74.98	35/13248
+Victoria	5.32	-74.91	37/17867
+Fortul	6.79	-71.78	03/81300
+Bagadó	5.41	-76.42	11/27073
+Agrado	2.26	-75.77	16/41013
+Padilla	3.22	-76.31	09/19513
+Acevedo	1.80	-75.89	16/41770
+Hobo	2.58	-75.45	16/41349
+La Unión	8.85	-75.28	27/70400
+Baraya	3.15	-75.05	16/41078
+Dibulla	11.27	-73.31	17/44090
+Bojacá	4.73	-74.34	33/25099
+Guática	5.32	-75.80	24/66318
+San Francisco	1.18	-76.88	22/86755
+Buenavista	9.21	-74.31	38/47692
+Vistahermosa	3.12	-73.75	19/50711
+Choachí	4.53	-73.92	33/25181
+Argelia	2.26	-77.25	09/19050
+Cachipay	5.27	-74.57	33/25148
+Guachetá	5.38	-73.69	33/25317
+San Luis	4.13	-75.09	28/73678
+Tabio	4.92	-74.09	33/25785
+Bolívar	4.34	-76.18	29/76100
+Albania	1.33	-75.88	08/18029
+Villahermosa	5.03	-75.12	28/73870
+Barichara	6.64	-73.22	26/68079
+Salento	4.64	-75.57	23/63690
+Pore	5.73	-71.99	32/85263
+Puerto Guzmán	0.97	-76.59	22/86885
+Gachetá	4.82	-73.64	33/25297
+Subachoque	4.93	-74.17	33/25769
+Apulo	4.52	-74.59	33/25599
+Vijes	3.70	-76.44	29/76869
+Córdoba	4.39	-75.69	23/63212
+Guachucal	0.96	-77.73	20/52317
+Tesalia	2.49	-75.73	16/41797
+Oiba	6.26	-73.30	26/68500
+Toca	5.56	-73.18	36/15814
+Belén de los Andaquíes	1.42	-75.88	08/18094
+Teruel	2.74	-75.57	16/41801
+Toribío	2.95	-76.27	09/19821
+Yalí	6.67	-74.83	02/05885
+Coyaima	3.80	-75.19	28/73217
+Chitagá	7.14	-72.66	21/54174
+Tenjo	4.87	-74.14	33/25799
+La Merced	5.40	-75.88	24/66456
+Puerres	1.19	-77.27	20/52001
+Betania	5.75	-75.98	02/05091
+Capitanejo	6.53	-72.70	26/68147
+Córdoba	0.85	-77.52	20/52215
+Boavita	6.33	-72.59	36/15097
+Colosó	9.49	-75.35	27/70204
+Calamar	1.96	-72.65	14/95015
+Puerto Rondón	6.28	-71.10	03/81591
+Villanueva	6.67	-73.17	26/68872
+López	2.43	-76.80	09/19256
+Samacá	5.49	-73.49	36/15646
+Pedraza	10.19	-74.92	38/47541
+Angostura	6.89	-75.33	02/05038
+Hatillo de Loba	8.96	-74.08	35/13300
+Valparaíso	5.62	-75.62	02/05856
+Arroyohondo	10.25	-75.02	35/13062
+Fuente de Oro	3.46	-73.62	19/50287
+Gramalote	7.89	-72.80	21/54313
+Quípama	5.52	-74.18	36/15580
+Ragonvalia	7.58	-72.48	21/54599
+Versalles	4.57	-76.20	29/76863
+Guasca	4.87	-73.88	33/25322
+Tibasosa	5.75	-73.00	36/15806
+Caldono	2.80	-76.48	09/19137
+Contratación	6.29	-73.47	26/68211
+Argelia	5.73	-75.14	02/05055
+Durania	7.71	-72.66	21/54239
+La Vega	2.00	-76.78	09/19397
+La Macarena	2.18	-73.79	19/50350
+San Carlos	8.74	-75.71	12/23678
+Argelia	4.73	-76.12	29/76054
+Piojó	10.75	-75.11	04/08549
+Cajibío	2.62	-76.57	09/19130
+Nobsa	5.77	-72.94	36/15491
+Socha Viejo	5.98	-72.72	36/15757
+Tangua	1.09	-77.39	20/52788
+El Tarra	8.58	-73.10	21/54250
+Providencia	1.57	-77.46	20/52418
+El Roble	9.10	-75.20	27/70233
+La Montañita	1.48	-75.44	08/18410
+El Cantón de San Pablo	5.34	-76.73	11/27135
+Colón	1.19	-76.97	22/86219
+El Cairo	4.76	-76.22	29/76246
+Pie de Pató	5.52	-76.97	11/27025
+Une	4.40	-74.03	33/25845
+Nariño	5.61	-75.18	02/05483
+Pasca	4.31	-74.30	33/25535
+Carolina	6.72	-75.28	02/05150
+San Andrés	6.90	-75.68	02/05647
+Belén	1.59	-77.05	20/52203
+Almaguer	1.91	-76.85	09/19022
+Caracolí	6.41	-74.76	02/05142
+Santiago Pérez	3.40	-75.61	28/73067
+Maceo	6.55	-74.79	02/05425
+Tarapacá	-2.89	-69.74	01/91798
+Villarrica	3.94	-74.60	28/73873
+Caramanta	5.55	-75.64	02/05145
+San Andrés	6.81	-72.85	26/68669
+Puerto Escondido	9.02	-76.26	12/23574
+San Bernardo	1.52	-77.05	20/52685
+Inzá	2.55	-76.07	09/19355
+Útica	5.19	-74.48	33/25851
+Nariño	1.29	-77.36	20/52480
+Caimito	8.79	-75.12	27
+Taminango	1.57	-77.28	20/52786
+Chita	6.19	-72.48	36/15183
+Turmequé	5.32	-73.49	36/15835
+Chalán	9.55	-75.31	27/70230
+Payán	1.77	-78.18	20/52427
+La Florida	1.30	-77.41	20/52381
+Guayatá	4.96	-73.49	36/15325
+Cértegui	5.37	-76.60	11/27160
+Orocué	4.79	-71.34	32/85230
+San José de la Montaña	6.85	-75.68	02/05658
+Doima	4.43	-74.98	28/73547
+San Francisco	4.98	-74.29	33/25658
+San Francisco	6.12	-75.98	02/05093
+Santa María	2.95	-75.65	16/41676
+La Llanada	1.47	-77.58	20/52385
+Ospina	1.06	-77.57	20/52506
+Nuquí	5.71	-77.27	11
+Villavieja	3.22	-75.22	16/41872
+La Esperanza	8.21	-72.46	21/54001
+Chipaque	4.44	-74.04	33/25178
+El Cocuy	6.41	-72.45	36/15244
+Arboledas	7.64	-72.80	21/54051
+Tarso	5.86	-75.82	02/05792
+Suaita	6.10	-73.44	26/68770
+Lloró	5.50	-76.55	11/27413
+San Juan de Arama	3.37	-73.87	19/50683
+Sapuyes	1.04	-77.62	20/52720
+Ulloa	4.70	-75.74	29/76845
+Ricaurte	1.21	-78.00	20/52612
+El Castillo	3.56	-73.79	19/50251
+San Luis de Gaceno	4.82	-73.17	36/15667
+Lenguazaque	5.31	-73.71	33/25407
+Sucre	2.04	-76.92	09/19785
+Valle de San José	6.45	-73.14	26/68855
+Concepción	6.77	-72.69	26/68207
+Sabanalarga	6.85	-75.82	02/05628
+Bochalema	7.61	-72.65	21/54099
+Gualmatán	0.92	-77.57	20/52323
+Funes	1.00	-77.45	20/52287
+Suaza	1.98	-75.79	16/41770
+Nocaima	5.07	-74.38	33/25491
+Güepsa	6.03	-73.57	26/68327	Gueepsa
+Santacruz	1.52	-77.26	20/52687
+Hispania	5.80	-75.91	02/05353
+Cerrito	6.84	-72.69	26/68162
+La Cumbre	3.72	-76.02	29/76248
+The Mountain	13.37	-81.36	25/88564
+Heliconia	6.21	-75.74	02/05347
+San José del Palmar	4.90	-76.23	11/27491
+Buriticá	6.72	-75.91	02/05113
+El Tablón	1.43	-77.10	20/52258
+Murindó	6.98	-76.82	02/05475
+Juradó	7.10	-77.76	11/27372
+Mongua	5.75	-72.80	36/15464
+Balboa	4.95	-75.96	24/66075
+Monguí	5.72	-72.85	36/15466
+El Peñol	1.45	-77.44	20/52254
+Uramita	6.90	-76.17	02/05842
+Cubarral	3.80	-73.84	19/50223
+Vergara	5.12	-74.35	33/25862
+El Carmen	5.89	-75.16	11
+Morelia	1.49	-75.73	08/18479
+Consacá	1.21	-77.47	20/52207
+Santa María	4.86	-73.26	36/15690
+Nátaga	2.54	-75.81	16/41483
+Anzoátegui	4.63	-75.09	28/73043
+Briceño	7.11	-75.55	02/05107
+Socotá	6.04	-72.64	36/15755
+Guadalupe	6.25	-73.42	26/68320
+Simacota	6.44	-73.34	26/68745
+Buenos Aires	3.01	-76.65	09/19110
+Firavitoba	5.67	-72.99	36/15272
+Altamira	2.06	-75.79	16/41026
+Ráquira	5.54	-73.63	36/15600
+Puerto Nariño	-3.79	-70.36	01/91540
+Aratoca	6.69	-73.02	26/68051
+Güicán	6.47	-72.42	36/15332	Gueican
+Cáchira	7.74	-73.05	21/54128
+Santana	6.06	-73.48	36/15686
+Buenavista	4.36	-75.74	23/63111
+San Calixto	8.40	-73.21	21/54670
+Armenia	6.16	-75.79	02/05059
+San Luis de Palenque	5.42	-71.73	32/85325
+Paratebueno	4.38	-73.22	33/25530
+Guayabetal	4.21	-73.82	33/25335
+Carlosama	0.86	-77.73	20/52224
+Los Córdobas	8.89	-76.35	12/23419
+Montebello	5.95	-75.53	02/05467
+Támara	5.83	-72.16	32/85400
+Barrio San Luis	4.67	-74.02	34/11001
+Jambaló	2.78	-76.32	09/19364
+Cucutilla	7.54	-72.77	21/54223
+Carmen de Carupa	5.35	-73.90	33/25154
+Guatavita	4.94	-73.83	33/25326
+Angelópolis	6.11	-75.71	02/05036
+Laureles	4.26	-75.32	28/73624
+Supatá	5.06	-74.24	33/25777
+Nóvita	4.96	-76.61	11/27491
+Quipile	4.75	-74.53	33/25596
+Totoró	2.51	-76.40	09/19824
+Ubalá	4.75	-72.54	33
+Iles	0.97	-77.52	20/52352
+Sesquilé	5.04	-73.80	33/25736
+Campamento	6.98	-75.30	02/05134
+Murillo	4.87	-75.17	28/73461
+Tasco	5.91	-72.78	36/15790
+Tibaná	5.32	-73.40	36/15804
+Piedrancha	1.14	-77.86	20/52435
+Capurganá	8.64	-77.35	11/27006
+Sáchica	5.58	-73.54	36/15638
+San José	1.70	-78.24	20/52621
+Machetá	5.08	-73.61	33/25426
+Arboleda	1.50	-77.14	20/52051
+Imués	1.06	-77.50	20/52354
+Guadalupe	6.81	-75.24	02/05315
+San José	5.08	-75.79	37/17665
+Betulia	6.90	-73.28	26/68092
+La Uvita	6.32	-72.56	36/15403
+Cucunubá	5.25	-73.77	33/25224
+Gámeza	5.80	-72.81	36/15296
+Albán	4.88	-74.44	33/25019
+Paicol	2.45	-75.78	16/41518
+Ventaquemada	5.37	-73.52	36/15861
+Matanza	7.32	-73.02	26/68444
+La Peña	5.20	-74.39	33/25398
+Gachalá	4.69	-73.52	33/25293
+La Belleza	5.86	-73.96	26/68377
+Herrán	7.51	-72.48	21/54347
+Tuta	5.69	-73.23	36/15837
+Guaca	6.88	-72.86	26/68318
+San Mateo	6.40	-72.55	36/15673
+Chivor	4.89	-73.37	36/15236
+Caicedo	6.41	-75.98	02/05125
+San Fernando	9.28	-74.53	35
+Susa	5.45	-73.81	33/25779
+Contadero	0.91	-77.55	20/52210
+Vianí	4.87	-74.56	33/25867
+Arcabuco	5.75	-73.44	36/15051
+Corrales	5.83	-72.84	36/15215
+Castilla La Nueva	3.83	-73.69	19/50150
+Cartago	1.55	-77.12	20
+Concepción	6.39	-75.26	02/05206
+Lourdes	7.94	-72.83	21/54418
+Cerinza	5.96	-72.95	36/15162
+Junín	4.79	-73.66	33/25372
+Valle de San Juan	4.20	-75.12	28/73854
+Zipacón	4.76	-74.38	33/25898
+Florencia	1.68	-77.07	09/19290
+Cubará	7.01	-72.11	36/15223
+Giraldo	6.68	-75.95	02/05306
+Marmato	5.48	-75.60	37/17442
+Fosca	4.34	-73.94	33/25281
+Puerto Parra	6.65	-74.06	26/68573
+Santa Genoveva de Docordó	4.26	-77.36	11/27250
+Sutamarchán	5.62	-73.62	36/15776
+San Cayetano	7.88	-72.62	21/54673
+Sabanalarga	4.85	-73.04	32/85300
+Cucaita	5.54	-73.45	36/15224
+Cácota	7.27	-72.64	21/54125
+Manta	5.01	-73.54	33/25436
+Cabrera	3.99	-74.48	33/25120
+Bellavista	6.56	-76.88	11/27099
+Onzaga	6.34	-72.82	26/68502
+Paispamba	2.25	-76.61	09/19760
+Belmira	6.61	-75.67	02/05086
+La Capilla	5.70	-73.48	36/15407
+Saboyá	5.70	-73.77	36/15632
+Siachoque	5.51	-73.24	36/15740
+Quetame	4.33	-73.86	33/25594
+Santa Rosalia	5.13	-70.86	31/99624
+Chiscas	6.56	-72.50	36/15180
+Sotaquirá	5.76	-73.25	36/15763
+Génova	1.64	-77.02	20
+Pandi	4.19	-74.49	33/25524
+Sutatausa	5.25	-73.85	33/25781
+El Espino	6.48	-72.50	36/15248
+Tenza	5.08	-73.42	36
+Los Santos	7.17	-73.09	26/68001
+Venecia	4.09	-74.48	33/25506
+Silos	7.21	-72.76	21/54743
+Úmbita	5.22	-73.46	36
+Nunchía	5.64	-72.20	32/85225
+Abriaquí	6.63	-76.06	02/05004
+Pajarito	5.29	-72.70	36
+Marulanda	5.28	-75.26	37/17446
+Santa Cruz del Islote	9.79	-75.86	35/13001
+Suárez	4.05	-74.83	28/73770
+Florián	5.80	-73.97	26/68271
+Páez	5.10	-73.05	36/15514
+Frías	5.03	-75.01	28/73270
+La Playa	8.21	-73.24	21/54398
+Nariño	4.40	-74.83	33/25483
+Vetas	7.31	-72.87	26/68867
+Susacón	6.23	-72.69	36/15774
+Molagavita	6.67	-72.81	26/68468
+Jenesano	5.39	-73.36	36/15367
+Puerto Bogotá	5.20	-74.73	33
+Tres Esquinas	3.87	-74.71	28/73226
+Barranca de Upía	4.57	-72.97	19/50110
+Ciénega	5.41	-73.30	36/15189
+Albania	5.77	-73.23	36/15763
+Maripí	5.55	-74.01	36/15442
+Cabuyaro	4.28	-72.79	19/50124
+Guataquí	4.52	-74.79	33/25324
+La Paz	6.18	-73.59	26/68397
+Floresta	5.86	-72.92	36/15276
+Galán	6.64	-73.29	26/68296
+Elías	2.01	-75.94	16/41244
+Chinavita	5.17	-73.37	36/15172
+Chaguaní	4.95	-74.59	33/25168
+Granada	5.07	-74.57	33/25320
+Topaipí	5.33	-74.30	33/25823
+San José de Miranda	6.66	-72.73	26/68684
+Sucre	5.92	-73.79	26/68773
+Santa Sofía	5.71	-73.60	36/15696
+Campo Alegre	3.19	-75.70	28/73555
+Guayabal de Síquima	4.88	-74.47	33/25328
+Zetaquira	5.28	-73.17	36/15897
+Tipacoque	6.42	-72.69	36/15810
+Combita	5.63	-73.32	36/15204
+Santiago	7.86	-72.72	21/54680
+Somondoco	4.98	-73.43	36/15761
+Tibacuy	4.35	-72.46	33
+San Antonio del Tequendama	4.62	-74.35	33/25645
+Tópaga	5.76	-72.83	36/15820
+El Dorado	2.77	-72.87	19/50590
+Coromoro	6.29	-73.04	26/68217
+Ubaque	4.49	-73.94	33/25841
+San Felipe	1.91	-67.07	15/94883
+Pachavita	5.14	-73.40	36
+Chámeza	5.21	-72.87	32/85015
+Guavatá	5.96	-73.70	26/68324
+Pamplonita	7.44	-72.64	21/54520
+San José de Pare	6.02	-73.55	36/15664
+San Sebastián	1.84	-76.77	09/19693
+Tibirita	5.05	-73.50	33/25807
+Mutiscua	7.30	-72.75	21/54480
+La Pedrera	-1.32	-69.57	01/91407
+Labranzagrande	5.56	-72.57	36/15377
+Tausa	5.20	-73.89	33/25793
+La Jagua del Pilar	10.51	-73.07	17/44420
+Ocamonte	6.34	-73.12	26/68498
+Chipatá	6.06	-73.64	26/68179
+Jericó	6.15	-72.57	36/15368
+Santa Helena	6.30	-73.58	26/68245
+Nuevo Colón	5.35	-73.46	36/15494
+Carcasí	6.63	-72.63	26/68152
+San Joaquín	6.43	-72.87	26/68682
+Páramo	6.42	-73.17	26/68533
+El Peñón	6.55	-72.83	26/68682
+Togüí	5.93	-73.51	36/15861	Toguei
+Soracá	5.50	-73.33	36/15764
+Sutatenza	5.02	-73.45	36
+Jesús María	5.88	-73.78	26/68368
+Coper	5.48	-74.04	36/15212
+Albania	5.76	-73.91	26/68020
+Suratá	7.37	-72.98	26/68780
+Paime	5.37	-74.15	33/25518
+Sativanorte	6.13	-72.71	36/15720
+Chima	6.34	-73.37	26/68176
+Bucarasica	8.04	-72.87	21/54109
+Villagómez	5.27	-74.20	33/25871
+Tota	5.56	-72.99	36/15822
+Guacamayas	6.46	-72.50	36/15317
+Gutiérrez	4.25	-74.00	33/25339
+Coello	4.29	-74.90	28/73200
+Almeida	4.97	-73.38	36/15022
+Quebradanegra	5.12	-74.48	33/25592
+Iza	5.61	-72.98	36/15362
+Sácama	6.10	-72.25	32/85315
+Gámbita	5.95	-73.34	26/68298
+Macanal	4.97	-73.32	36/15425
+Boyacá	5.45	-73.36	36/15104
+Chíquiza	5.60	-73.49	36/15232
+El Peñón	5.25	-74.29	33/25258
+Olaya	6.63	-75.81	02/05501
+San Cayetano	5.30	-74.07	33/25653
+Enciso	6.67	-72.70	26/68266
+Jerusalén	4.56	-74.70	33/25368
+Tena	4.66	-74.39	33/25797
+Campohermoso	5.03	-73.10	36/15135
+Pinchote	6.53	-73.17	26/68549
+Panqueba	6.45	-72.46	36/15522
+Chivatá	5.56	-73.28	36/15187
+Palmas del Socorro	6.41	-73.29	26/68524
+Charta	7.28	-72.97	26/68169
+San Miguel de Sema	5.52	-73.72	36/15676
+Briceño	5.69	-73.92	36/15106
+Tona	7.20	-72.97	26/68820
+San Miguel	6.58	-72.65	26/68686
+Nimaima	5.13	-74.38	33/25489
+Hato	6.54	-73.31	26/68344
+Pulí	4.68	-74.71	33/25580
+La Chorrera	-1.44	-72.79	01/91405
+Covarachía	6.51	-72.73	36/15218
+Gama	4.76	-73.61	33/25299
+Sativasur	6.09	-72.71	36/15723
+California	7.35	-72.95	26/68132
+Guapotá	6.31	-73.32	26/68322
+Fúquene	5.40	-73.80	33/25288
+El Calvario	4.35	-73.71	19/50245
+Pacoa	0.06	-71.22	01/91430
+Viracachá	5.44	-73.30	36/15879
+Macaravita	6.51	-72.59	26/68425
+Gachantivá	5.76	-73.54	36/15293
+San Eduardo	5.22	-73.08	36/15660
+Sora	5.57	-73.45	36/15762
+Rondón	5.36	-73.21	36/15621
+Caldas	5.55	-73.87	36/15131
+Bituima	4.87	-74.54	33/25095
+Confines	6.36	-73.24	26/68209
+El Guacamayo	6.25	-73.50	26/68245
+Encino	6.14	-73.10	26/68264
+Tinjacá	5.58	-73.64	36/15808
+Motavita	5.58	-73.37	36/15476
+Cepitá	6.75	-72.97	26/68160
+Betéitiva	5.91	-72.81	36/15092
+Cabrera	6.59	-73.25	26/68121
+Palmar	6.54	-73.29	26/68522
+Paya	5.62	-72.42	36/15533
+Sipí	4.65	-76.64	11/27745
+Oicatá	5.60	-73.31	36/15500
+Pisba	5.72	-72.49	36/15550
+Beltrán	4.80	-74.74	33/25086
+Tutazá	6.03	-72.86	36/15839
+Santa Bárbara	6.99	-72.91	26/68705
+Berbeo	5.23	-73.13	36/15090
+Cuítiva	5.58	-72.97	36/15226
+Recetor	5.23	-72.76	32/85279
+Tununguá	5.73	-73.94	36/15832
+Busbanzá	5.83	-72.88	36/15114
+Jordán	6.73	-73.10	26/68370
+Aguada	6.16	-73.52	26/68013
+Alejandría	6.38	-75.14	02/05021
+Algarrobo	10.19	-74.06	38/47030
+Alpujarra	3.39	-74.93	28/73024
+Anorí	7.07	-75.15	02/05040
+Anserma	5.23	-75.79	37
+Anzá	6.30	-75.85	02/05044
+Beté	5.99	-76.78	11/27425
+Bocas de Satinga	2.35	-78.33	20/52490
+Bolívar	1.84	-76.97	09/19100
+Buenavista	5.51	-73.95	36/15109
+Buenavista	8.22	-75.48	12/23079
+Buenavista	9.32	-74.97	27/70110
+Cachipay	4.73	-74.44	33/25797
+Calimita	3.92	-76.50	29/76126
+Canalete	8.79	-76.24	12/23090
+Carurú	1.01	-71.30	30/97161
+Charalá	6.29	-73.15	26/68167
+Chitaraque	6.03	-73.45	36
+Coconuco	2.34	-76.50	09/19585
+Concordia	10.26	-74.83	38/47205
+Convención	8.47	-73.34	21/54498
+Coveñas	9.40	-75.68	27/70221
+Curbaradó	7.16	-76.97	11/27150
+Cómbita	5.63	-73.32	36/15204
+Dolores	3.54	-74.90	28/73236
+El Carmen de Atrato	5.90	-76.14	11
+El Colegio	4.58	-74.44	33
+El Difícil	9.85	-74.24	38/47058
+El Dorado	3.74	-73.83	19/50270
+El Peñón	6.05	-73.82	26/68250
+Girardota	6.38	-75.45	02/05308
+Granada	4.52	-74.35	33/25312
+Guachavés	1.22	-77.68	20/52699
+Guachené	3.13	-76.39	09/19300
+Guaranda	8.47	-74.54	27/70265
+Génova	4.21	-75.79	23/63302
+Isnos	1.93	-76.21	16/41359
+La Apartada	8.05	-75.34	12
+La Capilla	5.10	-73.44	36
+La Cumbre	3.65	-76.57	29/76377
+La Esperanza	7.64	-73.33	21/54385
+La Florida village	6.34	-74.96	02/05667
+La Hormiga	0.43	-76.91	22/86865
+La Merced	5.40	-75.55	37
+La Palma	5.36	-74.39	33/25394
+La Salina	6.13	-72.34	32/85136
+La Victoria	5.53	-74.24	36/15401
+Labateca	7.30	-72.49	21/54377
+Los Santos	6.75	-73.10	26/68418
+López	2.85	-77.25	09/19418
+Managrú	5.34	-76.73	11/27135
+Moñitos	9.25	-76.13	12/23500
+Norosí	8.53	-74.04	35/13490
+Paimandó	5.48	-76.74	11/27600
+Paz de Río	5.98	-72.75	36/15537
+Piamonte	1.12	-76.32	09/19533
+Providencia	1.24	-77.60	20/52565
+Pueblo Bello	10.42	-73.58	10/20570
+Pueblo Nuevo	8.50	-75.51	12/23570
+Puerres	0.88	-77.50	20/52573
+Puerto Caicedo	0.68	-76.60	22/86569
+Puerto Guzmán	0.96	-76.41	22/86571
+Puerto Libertador	7.89	-75.67	12
+Puerto Lleras	3.27	-73.38	19/50577
+Puerto Meluk	5.19	-76.95	11/27430
+Punta de Piedras	10.17	-74.72	38/47960
+Rionegro	7.26	-73.15	26/68615
+Samaná	5.41	-74.99	37/17662
+San Andrés de Sotavento	9.14	-75.51	12/23670
+San Benito	6.13	-73.49	26/68673
+San Bernardo	4.18	-74.42	33/25649
+San Cayetano	5.34	-74.03	33
+San Cristóbal	10.40	-75.07	35
+San Fernando	9.21	-74.32	35
+San Francisco	5.96	-75.10	02/05652
+San Jacinto del Cauca	8.25	-74.72	35/13655
+San José	1.47	-77.08	20/52019
+San José de Uré	7.79	-75.53	12/23682
+San José del Fragua	1.33	-75.97	08/18610
+San Juan de Rioseco	4.85	-74.62	33/25799
+San Juanito	4.46	-73.68	19/50686
+San Luis	6.04	-74.99	02/05660
+San Martín de Loba	8.94	-74.04	35
+San Pablo	7.48	-73.92	35/13670
+San Sebastián de Buenavista	9.24	-74.35	38/47692
+San Vicente del Caguán	2.12	-74.77	08/18753
+San Ángel	10.03	-74.21	38/47660
+Santa Bárbara de Pinto	9.43	-74.70	38/47720
+Santa Helena del Opón	6.34	-73.62	26/68720
+Santa Isabel	4.71	-75.10	28/73686
+Santa María	2.94	-75.59	16/41676
+Santa Rita	5.19	-76.47	11/27580
+Santa Rosa	1.70	-76.57	09/19701
+Saravena	6.96	-71.88	03/81736
+Socha	6.00	-72.69	36
+Solita	0.88	-75.62	08/18785
+Sopetrán	6.50	-75.74	02
+Talaigua Nuevo	9.30	-74.56	35/13780
+Tarazá	7.58	-75.40	02/05790
+Tenerife	9.90	-74.86	38/47798
+Teorama	8.44	-73.29	21
+Tibacuy	4.35	-74.45	33/25805
+Timbío	2.35	-76.68	09/19807
+Toledo	7.01	-75.70	02/05819
+Tuchín	9.19	-75.55	12/23815
+Ubalá	4.74	-73.53	33
+Uribe	3.24	-74.35	19/50370
+Valdivia	7.16	-75.44	02
+Villa Caro	7.91	-72.97	21/54871
+Villa Rica	3.17	-76.46	09/19845
+Villanueva	4.61	-72.93	32/85440
+Yuto	5.53	-76.64	11/27050
+Ánimas	5.28	-76.63	11/27810

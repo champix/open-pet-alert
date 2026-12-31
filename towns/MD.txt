@@ -1,0 +1,317 @@
+=51	Gagauzia
+=57	Chișinău Municipality
+=58	Transnistria
+=59	Anenii Noi
+=60	Bălţi
+=61	Basarabeasca
+=62	Bender Municipality
+=63	Briceni
+=64	Cahul
+=65	Cantemir
+=66	Călăraşi
+=67	Căuşeni
+=68	Cimişlia
+=69	Criuleni
+=70	Donduşeni
+=71	Drochia
+=72	Dubăsari District
+=73	Raionul Edineţ
+=74	Fălești
+=75	Floreşti
+=76	Glodeni
+=77	Hînceşti
+=78	Ialoveni
+=79	Leova
+=80	Nisporeni
+=81	Raionul Ocniţa
+=82	Orhei
+=83	Rezina
+=84	Rîşcani
+=85	Sîngerei
+=86	Şoldăneşti
+=87	Soroca District
+=88	Stefan-Voda
+=89	Strășeni
+=90	Taraclia
+=91	Teleneşti
+=92	Ungheni
+Chisinau	47.01	28.86	57	Kischinew|Kiscinev|Kishinef|Kishinehu|Kishinev|Kishiniv|Kishinjov|Kisinaou|Kisinev|Kisineva|Kisinevo|Kisiniovas|Kisinjev|Kisinov|Kisinyov|Kisyneu|Kiszyniow|cisina'u|cisinau|ji xi ne wu|kishinau|kisineou|kyshynaw|qysynb
+Sectorul Botanica	46.99	28.86	57	Botanika|Pretura Botanica
+Tiraspol	46.84	29.63	58	Ciraspal'|Tiraspol'|Tiraspole|Tiraspoli|Tiraspolis|Tiraspolo|Tiraspol’|Tyraspol|di la si bo er|ti ras pxl|tilaseupol|tirasapala|tirasapola|tiraspola|tirasupori|tyrasbwl|tyraspwl|tyrspwl
+Rîşcani	47.05	28.86	57	Pretura Riscani|Ryshkanovka|Ryshkany
+Bălţi	47.76	27.93	60	Baltsy|Bel'cy|Bel'tsy|Belcai|Belci|Beltsi|Bel’tsy|Bielce|Byelcy|Municipalite de Balti|balati|balty|baruti|blzy
+Ciocana	47.03	28.90	57	Chekany (sektor Kishinjova)|Chokany Noua|Novyye Chekany|Pretura Ciocana
+Buiucani	47.03	28.80	57	Bojukany|Boyukany|Buicani|Pretura Buiucani
+Bender	46.83	29.48	62	Bendary|Bendehr|Bendera|Benderai|Benderi|Bendery|Tighina|Tigina|baindara|bendara|bendeleu|benderu|benideri|bin jie li|bndr|byndr|byndr  maldwwa|tygynh
+Centru	47.01	28.84	57	Centr (sektor Kishinjova)|Pretura Centru
+Rîbniţa	47.77	29.01	58	Rabnita|Ribnica|Ribnicja|Ribnitsa|Rubnica|Rybnica|Rybnicae|Rybnitsa|Rybniza|Rympnitsa|Rıbnitsa|Rıbniţa
+Cahul	45.90	28.20	64	Kagul|Kaguł|Kahul|Kahulis|Kakhul|Kaxul|ka hu er|kafuru|kahula|kahwl
+Ungheni	47.21	27.80	92	Ukgeni Tyrg|Ungen|Ungen'|Ungen' Tyrg|Ungeni|Ungenis|Ungeny|Ungen’ Tyrg|Ungheni Targ|Unginijon|anghny|awnghyny
+Soroca	48.16	28.28	87	Soroka|Soroki|Soroky|swrwka
+Durleşti	47.02	28.76	57	Dudesti|Durlesht'|Durleshty|Durlesht’
+Orhei	47.39	28.83	82	Orgeev|Orgeyev|Orgiejow|Orgiiv|Orheiu|Orhejus|Orhely|Orkhej|Orkhey|Orxey|Varhely|ao er hai yi
+Dubăsari	47.27	29.17	58	Dubasar|Dubehsar|Dubehsar'|Dubesaris|Dubosari|Dubosary|Dubossari|Dubossary|Dubossarı|Dubusari|Ntoumposari|doubesari
+Comrat	46.29	28.66	51	Kamrat|Komrad|Komrat|Komratas|Qimli|kamarata|ke mu la ci|khxm rat|kmrat|komarata|komlateu|komurato
+Edineţ	48.17	27.30	73	Edincy|Edinec|Edinita|Edinita-Targ|Ediniti|Edintsy|Ehdinec|Yedintsy-Tyrg|adynts|aidineta|edinecheu|edineta
+Ceadîr-Lunga	46.06	28.83	51	Ceadar-Lunga|Chadyr-Lunga
+Căuşeni	46.64	29.41	67	Causani-Novi|Causanii-Noui|Kauseni|Kaushani|Kaushani-Noui|Kaushany|Keusenis|Noui Causanii|Novo Kaushani|Novyye Kaushany|Novyye Keushani|ka'useni
+Strășeni	47.14	28.61	89	Strasheni|Strasheny|astrashny|satraseni|sitirasheni|strashny|strashyny|sutorasheni
+Codru	46.98	28.82	57	Arkhiyereyskiy|Kodru|Schinoasa|Skinosa
+Hînceşti	46.83	28.59	77	Ganchesty|Gynchesht'|Gynchesht’|Hancesti|Hincheshti|Khencheshti|Khynchesht'|Khyncheshty|Khynchesht’|Kotovsk|Kotovskoye|Raionul Hincesti
+Floreşti	47.89	28.29	75	Floresht|Floresht'|Floreshti|Floreshty|Floresht’|faloresati|flwrshty|flwryshty|furoreshuti|phloresti
+Drochia	48.04	27.81	71	Drokija|Drokiya|Drokiya Sat|dirokiya|dorokia|drkya|drociya|droki'a|drwkya
+Bilicenii Vechi	47.66	28.05	85	Belichany|Biliceni|Bilichen'|Bilicheni|Bilichen’|Bliceni|Gilicheny|Starye Bilicheny|Staryye Bilicheny
+Slobozia	46.73	29.70	58	Moldavanskaya-Slobodzaya|Slabadzeja|Slabodzeja|Slobodzeja|Slobodzeya|Slobodzeya Moldavanskaya|si luo bo qi ya
+Ialoveni	46.94	28.78	78	Jaloveny|Kutuzov|Ploreny|Ploveny|Yaloven'|Yaloveni|Yaloveny|Yaloven’|Yalovyany|iarovueni|iyalobheni|yalloveni
+Sîngerei	47.64	28.14	85	Lazovsk|Sangerei|Senzherey|Syndzherey|Synzherej|Synzhereja|Synzhereya|Synzheria|shingerei|sigare'i|singere'i|sinigereyi
+Fălești	47.58	27.71	74	Falesht|Faleshti|Faleshty|falesati|falshty|falyshty|fareshuti|phalesti
+Leova	46.48	28.25	79	Leovo|Levo|le'obha|le'ova|lywa|lywfa|lywwa|reovua
+Călăraşi	47.26	28.31	66	Calarasi-Targ|Kalarash|Kalarashi|Kalarasi|Kelerashi-Tyrg|kalarashy|kararashi
+Taraclia	45.90	28.67	90	Taraklija|Tarakliya|Taraklja|Taraqli|Taraqliya|Taraqlı|tarakali'a|tarakiliya|tarakurya|taraqlya|tarasliya
+Rîşcani	47.95	27.57	84	Rascani|Rascani Targ|Rashkan' Tyrg|Rashkani-Tyrg|Rashkan’ Tyrg|Rishkan|Ryshkan'|Ryshkanovka|Ryshkany|risakani|rishukani|risikani
+Cimişlia	46.53	28.76	68	Chimishlija|Chimishliya|chimishuria|chmyshlya|chymyshlya|cimisali'a|cimisaliya|cimishiliya|cimisliya|tshymyshlya
+Nisporeni	47.08	28.17	80	Nisiporeni|Nisporeny|Nisporyany|nisaporeni|nisuporeni|nspwrny|nspwryny|nysbwryny|nyspwrny
+Camenca	48.03	28.70	58	Kam'janka|Kamenka|Kamenka-Moldavskaya|Kamionka|ka men ka|kamynka
+Basarabeasca	46.33	28.96	61	Basarabiaska|Basarabjaska|Basarabyaska|Besarabka|Bessarabka|Bessarabskaya|Bessarabskiy|Romaneshti|Romanesti|Romanovka|Romanovo|Romynesht'
+Vulcăneşti	45.68	28.41	51	Valkaneshty|Volkaneshty|Volkenesht'|Volkenesht’|Volkoneshty|Vulkanesht|Vulkaneshty|Vulkeneshti
+Stăuceni	47.10	28.87	57	Stavcheny
+Dnestrovsc	46.62	29.91	58	Dnestrovsk|Dnestrovskas|Dnestrowsk|Dnistrovs'k|Dnjastrousk|de nie si te luo fu si ke|donesutorofusuku
+Glodeni	47.77	27.52	76	Gloden'|Gloden’|Glodjany|Glodyany|Malyye Glodyany|galodeni|glwdny|glwdyny|gurodeni|jlwdny
+Dancu	46.76	28.21	77	Dan'ka|Danku|Dan’ka
+Briceni	48.36	27.08	63	Briceni-Targ|Brichani|Brichany|Brichen'|Brichen' Sat|Bricheni|Bricheni Sat|Bricheny|Brichen’ Sat|Bryczany|bariceni|biriceni
+Rezina	47.75	28.97	83	Rezina Targ|Rezina-Tirg|rejina|ryzyna|rzyna
+Cricova	47.14	28.86	57	Krikova|Krikovo|Krykava|krikobha|krykwwa
+Hryhoriopol	47.15	29.30	58	Grigoriopol|Grigoriopol'|Grigoriopolis|Grigoriopol’|Grigoriupolis|Grigorupolis|Grygaryjopal'|ge li ge li ao bo er|geuligoliopol|gurigorioporu
+Donduşeni	48.24	27.61	70	Dondusani|Dondushen'|Dondusheny|Dondushen’|Dondyushany|dndwshny|donaduseni|dondousheni|donidusheni|dwndwshny|dwndwshyny
+Băcioi	46.91	28.90	57	Bachoj|Bachoy|Bachoyu|Bacioiu|Bechioyu
+Ocniţa	48.38	27.44	81	Oknica|Oknisa|Oknitsa|aknita|aknyta|awknyta|okanita|oknita|okunitsua
+Mîndreşti	47.51	28.28	91	Mandresti|Myndresht'|Myndreshti|Myndreshty|Myndresht’
+Chiţcani	46.78	29.62	67	Kickany|Kitskan'|Kitskani|Kitskany
+Anenii Noi	46.88	29.24	59	Aneni Nouy|Anenii Noui|Anenskij Noj|Novo-Aneny|Novye Aneny|Novyye Aneny|aneni'i no'i|anyny nwy|anyny nwyy|anynya nwy|eneni'i no'i
+Bubuieci	46.99	28.94	57	Bubuech'|Bubueci|Bubuyech'|Bubuyechi|Bubuyech’
+Otaci	48.44	27.79	81	Ataki|Otach-Tyrg
+Sîngera	46.92	28.97	57	Sangera|Sindzera|Sindzhera|Sundzhera|Syndzhehra|Synzhera
+Congaz	46.11	28.59	51	Kangaz|Kongaz
+Ştefan Vodă	46.51	29.66	88	Shtefan-Voda|Shtefan-Vode|Shtefan-Vodeh|Suvorovo|astfan wda|satiphana voda|stephana bhoda|stiphana voda|styfan fwda
+Truşeni	47.07	28.68	57	Trushen'|Trusheny|Trushen’
+Pervomaisc	46.73	29.96	58	Pervomajsk|Pervomaysk|Pervomayskoye
+Blijnii Hutor	46.89	29.65	58	Blizhnij Khutor|Blizhniy Khutor|Klotova Balka
+Criuleni	47.21	29.16	69	Kriulen'|Kriuleni|Kriulen’|Kriuljany|Kriulyany|Krivleny|Kriyleni|Krjuleny|Kryulyany|kri'uleni|krywlny|krywlyny
+Teleneşti	47.50	28.36	91	Telenesht|Telenesht'-Tyrg|Teleneshty|Telenesht’-Tyrg|Telenesti Targ|Tseleneshti-Tyrg|telenesati|telinesti|tereneshuti|tlnshty|tylynyshty
+Copceac	45.85	28.69	51	Kopchak|Tatar Copceac|Tatar Copcezc|Tatar-Copceag|Tatar-Kopchak
+Şoldăneşti	47.82	28.80	86	Chernenko|Sholdanesht|Sholdanesht'|Sholdaneshti|Sholdaneshty|Sholdanesht’|Sholdenesht'|Sholdenesht’|Soldaneshti|Soldaneshty|Soltanesti|soladanesati
+Peresecina	47.26	28.77	82	Peresechika|Peresechina|Peresechino
+Ciorescu	47.13	28.89	57	Choresku|Krikova-Noue|Krikova-Noueh
+Tvardița	46.15	28.96	90	Tvardica|Tvarditsa
+Iargara	46.43	28.43	65	Iagara|Jargara|Poselok Yargora|Yargara|Yargora|ya er jia la
+Grătieşti	47.10	28.82	57	Gratieshty|Gratiyeshty|Gratsiyesht'|Gratsiyesht’
+Ghidighici	47.09	28.77	57	Gidigich|Gidigish|Gidignitsy
+Chirsova	46.23	28.65	51
+Nezavertailovca	46.60	29.94	58
+Biruinţa	47.81	28.07	85
+Ţarigrad	48.05	27.76	71
+Corjeuţi	48.22	27.05	63
+Cazaclia	46.01	28.66	51
+Budeşti	47.07	29.00	57
+Vadul lui Vodă	47.09	29.08	57
+Mihăileni	48.04	27.62	84
+Crasnoe	46.64	29.82	58
+Cocieri	47.30	29.12	72
+Varniţa	46.87	29.47	59
+Coloniţa	47.04	28.96	57
+Baurci	46.10	28.68	51
+Cantemir	46.28	28.20	65
+Rașcov	47.96	28.82	58
+Crihana Veche	45.85	28.19	64
+Bulboaca	46.88	29.31	59
+Dezghingea	46.42	28.62	51
+Slobozia Mare	45.58	28.17	64
+Lipcani	48.26	26.81	63
+Selemet	46.58	28.93	68
+Gura Bîcului	46.93	29.46	59
+Vatra	47.07	28.74	57
+Ustia	47.26	29.12	72
+Dumbrava	47.04	28.74	89
+Lunga	47.24	29.19	58
+Proteagailovca	46.83	29.44	62
+Tabani	48.31	27.10	63
+Butor	47.04	29.41	58
+Giurgiuleşti	45.48	28.20	64
+Tohatin	47.06	28.94	57
+Colibaşi	45.72	28.18	64
+Cişmichioi	45.55	28.38	51
+Tomai	46.19	28.77	51
+Larga	48.37	26.84	63
+Dobrogea	46.88	28.99	57
+Vadul lui Isac	45.76	28.17	64
+Abaclia	46.36	28.94	
+Grimăncăuţi	48.39	27.09	63
+Ulmu	47.02	28.55	78
+Susleni	47.41	28.99	82
+Caracuşenii Vechi	48.27	27.07	63
+Elizaveta	47.78	28.02	60
+Gaidar	46.11	28.77	51
+Hrustoveni	48.10	28.73	58
+Ursoaia	46.71	29.45	67
+Beșalma	46.17	28.65	51
+Tuzara	47.24	28.30	66
+Avdarma	46.25	28.84	51
+Geamănă	46.82	29.14	59
+Sadaclia	46.45	28.88	61
+Şirăuţi	48.24	26.84	63
+Mărculeşti	47.87	28.24	75
+Saharna	47.69	28.97	83
+Bîc	46.97	28.94	57
+Roșu	45.96	28.20	64
+Beleavinți	48.29	26.95	63
+Cioc-Maidan	46.37	28.82	51
+Cotiujeni	48.35	26.94	63
+Tiraspolul Nou	46.83	29.56	58
+Tătăreşti	46.02	28.35	64
+Ghindești	47.85	28.38	75
+Trebisăuţi	48.35	27.19	63
+Palanca	46.41	30.10	88
+Văleni	45.63	28.18	64
+Beşghioz	46.12	28.87	51
+Satul-Nou	46.62	28.91	68
+Zîrnești	46.01	28.16	64
+Manta	45.81	28.18	64
+Moscovei	45.93	28.36	64
+Mitoc	47.39	28.78	82
+Vişniovca	46.33	28.45	65
+Hulboaca	47.12	28.80	57
+Podoimiţa	48.00	28.76	58
+Tudora	46.44	30.04	88
+Alexandru Ioan Cuza	45.60	28.45	51
+Teţcani	48.18	26.98	63
+Colicăuţi	48.31	27.15	63
+Chetrosu	46.92	29.04	59
+Cruzeşti	47.08	28.97	57
+Bucovăţ	47.19	28.46	89
+Caterinovca	47.93	28.87	58
+Brăneşti	47.31	28.93	82
+Ucrainca	46.43	29.28	67
+Merenii Noi	46.93	29.06	59
+Maiac	47.24	29.38	58
+Popeştii de Sus	48.09	28.03	71
+Pogăneşti	46.69	28.23	77
+Andruşul de Jos	45.98	28.22	64
+Etulia	45.54	28.44	51
+Pelivan	47.40	28.78	82
+Chiperceni	47.52	28.84	82
+Brînza	45.68	28.17	64
+Step-Soci	47.45	28.79	82
+Selişte	47.34	28.78	82
+Pohrebeni	47.56	28.91	82
+Brăviceni	47.43	28.66	82
+Todireşti	46.91	29.08	59
+Piatra	47.36	28.90	82
+Pelinei	45.83	28.32	64
+Coteala	48.33	26.86	63
+Ciocîlteni	47.49	28.61	82
+Cotihana	45.94	28.24	64
+Drepcăuţi	48.27	26.73	63
+Başcalia	46.31	28.79	61
+Pervomaisc	46.70	29.09	67
+Hrușca	48.11	28.57	58
+Ivancea	47.29	28.86	82
+Baurci-Moldoveni	46.03	28.23	64
+Plopi	47.96	29.16	58
+Ursoaia	45.85	28.31	64
+Chiriet-Lunga	46.21	28.95	51
+Balasineşti	48.24	26.96	63
+Lucăşeuca	47.34	28.76	82
+Burlăceni	45.76	28.51	64
+Congazcicul de Sus	46.33	28.56	51
+Dolna	47.12	28.27	89
+Bugeac	46.37	28.66	51
+Cucuruzeni	47.49	28.73	82
+Joltai	46.18	28.87	51
+Slobozia-Şirăuţi	48.24	26.88	63
+Revaca	46.91	28.94	57
+Isacova	47.37	28.72	82
+Cremenciug	46.71	29.67	58
+Burlacu	46.05	28.41	64
+Calfa	46.90	29.38	59
+Andruşul de Sus	46.01	28.25	64
+Bulăieşti	47.48	28.98	82
+Comisarovca Nouă	47.33	29.35	58
+Hlina	48.29	26.87	63
+Cuzmin	48.10	28.63	75
+Svetlîi	46.02	28.57	51
+Borceag	46.05	28.52	90
+Jora de Jos	47.47	29.11	72
+Teleşeu	47.27	28.70	82
+Bolohan	47.43	28.87	82
+Gura Camencii	47.89	28.35	75
+Sadovoe	47.78	27.80	76
+Carabetovca	46.41	28.92	61
+Brăila	46.91	28.84	78
+Cişmea	47.42	28.75	82
+Taraclia de Salcie	46.01	28.42	64
+Tartaul	46.21	28.32	65
+Pereriţa	48.21	26.92	63
+Plop	48.25	27.70	70
+Criva	48.27	26.67	63
+Ghetlova	47.38	28.53	82
+Cheltuitori	47.07	28.92	57
+Trebujeni	47.31	28.97	82
+Vîşcăuţi	47.43	29.08	72
+Berezlogi	47.44	28.93	82
+Medveja	48.36	26.79	63
+Frumuşica	46.08	28.47	90
+Zahoreni	47.58	28.73	83
+Pohorniceni	47.37	28.88	82
+Mărcăuţi	48.31	27.22	63
+Alexanderfeld	45.81	28.43	64
+Morozeni	47.38	28.64	82
+Doina	46.11	28.33	65
+Neculăieuca	47.36	28.69	82
+Ocniţa	48.13	28.64	58
+Cîşliţa-Prut	45.54	28.17	64
+Găvănoasa	45.76	28.38	64
+Slobozia-Raşcov	47.95	28.95	58
+Botnăreşti	46.93	29.16	59
+Berlinţi	48.31	26.94	63
+Badicul Moldovenesc	46.10	28.26	64
+Furceni	47.34	28.93	82
+Larga Nouă	46.07	28.22	64
+Rotunda	48.24	27.31	73
+Severinovca	48.06	28.72	58
+Gvozdova	47.90	28.35	75
+Cucoara	46.05	28.17	64
+Mălăieşti	47.46	28.67	82
+Bieşti	47.52	28.86	82
+Străisteni	46.91	28.86	57
+Halahora de Sus	48.26	27.18	63
+Paşcani	45.82	28.18	64
+Mihăileni	48.25	27.25	63
+Clişova	47.47	28.58	91
+Cotovscoe	46.16	28.51	51
+Tabăra	47.33	28.56	66
+Briceni	48.36	27.70	70
+Camencea	47.28	28.69	82
+Frumuşica	46.90	28.90	57
+Huluboaia	46.07	28.33	64
+Podgoreni	47.56	28.78	83
+Sămănanca	47.27	28.73	82
+Ferapontievca	46.23	28.77	51
+Goianul Nou	47.12	28.90	57
+Vatici	47.34	28.62	82
+Cihoreni	47.51	28.86	82
+Rotari	48.10	28.81	58
+Lebedenco	45.86	28.29	64
+Tartaul de Salcie	45.97	28.41	64
+Zolotievca	46.74	29.19	59
+Condriţa	47.06	28.57	89
+Zorile	47.46	28.74	82
+Caracuşenii Noi	48.32	27.03	63
+Jora de Mijloc	47.48	29.09	82
+Chioselia Mare	46.10	28.49	65
+Puţintei	47.37	28.58	82
+Donici	47.29	28.67	82
+Marcăuţi	47.35	29.06	72
+Bulboaca	48.37	27.20	63
+Octombrie Roșu	48.01	28.55	58
+Iserlia	46.48	28.95	61
+Paicu	46.04	28.16	64

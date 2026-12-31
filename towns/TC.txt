@@ -1,0 +1,11 @@
+Providenciales	21.78	-72.25		Provo
+Cockburn Town	21.46	-71.14	00
+Five Cays Settlement	21.76	-72.27	00
+Wheeland	21.81	-72.28	00
+The Bight Settlements	21.78	-72.20	00
+Kew	21.91	-71.99	00
+Blue Hills Settlements	21.81	-72.28	00
+Cockburn Harbour	21.49	-71.53	00
+Palm Grove	21.45	-71.14	00
+Bottle Creek Settlements	21.88	-71.92	00
+Whitby	21.95	-71.97	00

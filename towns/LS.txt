@@ -1,0 +1,59 @@
+=10	Berea
+=10/7670811	Mapoteng
+=11	Butha-Buthe
+=12	Leribe
+=13	Mafeteng District
+=14	Maseru District
+=15	Mohale's Hoek District
+=16	Mokhotlong District
+=17	Qacha's Nek District
+=18	Quthing
+=19	Thaba-Tseka
+Maseru	-29.32	27.48	14	Maserou|Maseruo|Mazerou|ma sai lu|ma se ru|ma xie lu|maceru|maselu|masrw|masyrw|msrw
+Maputsoe	-28.89	27.90	12
+Mohale's Hoek	-30.15	27.48	15	Mohale’s Hoek|Mokhales-Khuk|mhaly hwk|mohale'sa huka|moharesufukku|mohelasa huka|mohelsa huka|mwhals hwk
+Mafeteng	-29.82	27.24	13	mafetengu|maftng|mafytynj|maphetem|maphetenga
+Hlotse	-28.87	28.05	12	Khlotse|Leribe|hilotise|hlotase|hlwtsh|hlwtsy|rotsue
+Butha-Buthe	-28.77	28.25	11	Buta-Bute|Buta-Buteh|bwta bwth|bwtha bwthy
+Mabote	-29.28	27.52	10
+Quthing	-30.40	27.70	18	Cguting|Kuting|Moyeni|kushingu|kuthiga|kuthim|kuthinga|qwtyng|qwtynj
+Teyateyaneng	-29.15	27.75	10	Tejatejaneng|teyateyanaeng|teyateyanengu|tyatyaneng|tyaytyaneng
+Qacha’s Nek	-30.12	28.69	17	Qacha's Nek|Qacha's Neck|Qacha's Nek Residency|Qachas Nek Camp|Qachasnek Camp|Qacha’s Neck|Qacha’s Nek Residency
+Thaba-Tseka	-29.52	28.61	19	Taba-Ceka|taba tska|thaba tsyka|thaba-seka|thaba-taseka
+Mokhotlong	-29.29	29.07	16	Mokkhotlong|mokhotalam|mokhotalaunga|mokhotalonga|mokotorongu|mwkhwtlwng|mwkhwtlwnj
+Roma	-29.45	27.71	14	luo ma|rwmh
+Mapoteng	-29.11	27.97	10/7670811
+Nako	-29.62	27.77	14	Makhalaneng|Naku
+Mazenod	-29.42	27.57	14
+Mantsebo	-29.48	27.52	00
+Semonkong	-29.84	28.05	14
+Phamong	-30.25	27.80	15	Griffiths
+Mamathes	-29.13	27.83	00	Mamathe|Mamati|Masupha
+Mount Moorosi	-30.27	27.87	18	Masiribani|Mount Moroosi
+Pitseng	-29.01	28.21	12
+Thabana Morena	-29.96	27.42	00
+Mantsonyane	-29.53	28.27	19
+Peka	-28.97	27.76	12	Matsohani
+Kolo	-29.69	27.69	14	Motsekuoa
+Morija	-29.63	27.51	14	mo li ya|mwryh|mwryja
+Sefikeng	-29.28	27.81	10
+Rothe	-29.57	27.46	14
+Morunyaneng	-29.83	27.53	00
+Matsieng	-29.62	27.57	00
+Kolonyama	-29.07	27.73	00
+Mapholaneng	-29.20	28.87	16
+Katse	-29.34	28.48	19
+Tsa Kholo	-29.67	27.15	00
+Makhakhe	-29.76	27.54	13
+Sekake	-30.00	28.35	00
+Sehonghong	-29.78	28.80	19
+Mpharane	-30.02	27.55	00
+Lejone	-29.11	28.49	00
+Nazareth	-29.40	27.80	14
+Sehlabathebe	-29.88	29.05	00
+Mphaki	-30.19	28.13	18
+Ramabanta	-29.67	27.79	14
+Mohale	-29.48	28.06	19
+Ketane	-30.07	27.86	15
+Seshote	-29.27	28.55	12
+Marakabeis	-29.54	28.14	19

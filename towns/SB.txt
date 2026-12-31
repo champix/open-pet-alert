@@ -1,0 +1,51 @@
+=03	Malaita Province
+=03/0701	Auki
+=06	Guadalcanal Province
+=06/0601	Tandai
+=06/0620	Malango
+=07	Isabel Province
+=07/0305	Buala
+=08	Makira-Ulawa Province
+=08/0810	Bauro Central
+=09	Temotu Province
+=09/0908	Luva Station
+=10	Central Province
+=10/0404	Tulagi
+=11	Western Province
+=11/0211	Gizo
+=11/0215	Munda
+=11/0225	Noro
+=12	Choiseul Province
+=12/0107	Batava
+=13	Rennell and Bellona Province
+=14	Honiara
+=14/1002	Mbumburu
+=14/1003	Rove - Lengakiki
+=14/1005	Vavaea
+=14/1006	Vuhokesa
+=14/1007	Mataniko
+=14/1008	Kola'A
+=14/1009	Kukum
+=14/1011	Vura
+Honiara	-9.43	159.95	14	Honiaro|Khoniara|Oniara|ho ni xa ra|honiala|huo ni ya la|hwnyara
+Nggosi	-9.43	159.92	06
+Tandai	-9.45	159.95	06/0601
+Kola'a	-9.44	159.97	14/1008	Cola'a|Kola|Kolaa|Koloale
+Vura	-9.44	159.99	14/1011	Ura|Wura
+Malango	-9.42	160.05	06/0620
+Vavaea	-9.44	159.96	14/1005
+Malango	-9.70	159.72	06/0620
+Noro	-8.22	157.20	11/0225
+Gizo	-8.10	156.84	11/0211	Ghizo|Gizo Government Station|gijo|gyzw|jyzw
+Auki	-8.77	160.70	03/0701	Auke|Rarasu|a'uki|aauki|aky|awky
+Mbumburu	-9.43	159.93	14/1002
+Mataniko	-9.44	159.96	14/1007	Chinatown|Matanikao|Matanikau
+Rove - Lengakiki	-9.43	159.94	14/1003
+Munda	-8.33	157.27	11/0215
+Buala	-8.14	159.59	07/0305
+Kukum	-9.43	159.98	14/1009
+Kirakira	-10.45	161.92	08/0810
+Tulagi	-9.10	160.15	10/0404
+Vuhokesa	-9.44	159.96	14/1006
+Taro	-6.71	156.40	12/0107
+Lata	-10.72	165.80	09/0908

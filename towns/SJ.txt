@@ -1,0 +1,6 @@
+=21	Svalbard
+=21/2111	Spitsbergen
+=22	Jan Mayen
+=22/2211	Jan Mayen
+Longyearbyen	78.22	15.65	21/2111
+Olonkinbyen	70.92	-8.72	22/2211

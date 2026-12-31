@@ -1,0 +1,83 @@
+=97601	Acoua
+=97602	Bandraboua
+=97603	Bandrele
+=97604	Bouéni
+=97605	Chiconi
+=97606	Chirongui
+=97607	Dembeni
+=97608	Dzaoudzi
+=97609	Kani-Kéli
+=97610	Koungou
+=97611	Mamoudzou
+=97612	Mtsamboro
+=97613	M'Tsangamouji
+=97614	Ouangani
+=97615	Pamandzi
+=97616	Sada
+=97617	Tsingoni
+Mamoudzou	-12.78	45.23	97611	Mambutzou|Mamoutzou|Mamudzu|Mamutzu|mamuju
+Koungou	-12.73	45.20	97610	Kongo|Kungu|kaungu|kongu|kwenigu|kwnghw|kwngw
+Labattoir	-12.78	45.28	97608
+Kaouéni	-12.77	45.22	97611
+Mtsapéré	-12.79	45.22	97611
+Dzaoudzi	-12.78	45.26	97608	Dzaoudzi-Labattoir|Dzaudzi|Zaudzi|daja'udaji|daza'udazi|dja'udaji|dzawdzy|zao de ji|zauji
+Majikavo Koropa	-12.75	45.22	97610	Majikavo 2
+Pamandzi	-12.80	45.28	97615	bamandzy|pamandaji|pamandazi|pamanji
+Dembeni	-12.84	45.18	97607	Debenay|Debeney|demabeni|denbeni|dmbny|dymbyny
+Sada	-12.85	45.10	97616
+Kavani	-12.78	45.22	97611
+Passamainty	-12.80	45.21	97611	Passamainti
+Bandraboua	-12.70	45.12	97602	Bandrabua|M'Gombani|badrabo'a|bandoraboa|bandrabo'a|bandraboya|bandrabwa|banidirabowa|bndrabwa
+Mtsamboro	-12.70	45.07	97612	M'Zamboro|Mcamboro|M’Zamboro|matasamboro|matsamaboro|mtsambwrw|mutosamuboro
+Tsingoni	-12.79	45.10	97617	Cingoni|shingoni|singoni|sinigoni|tsigoni|tsynghwny|tsyngwny
+Ouangani	-12.85	45.14	97614	Uangani|aungani|o'ungani|oyangani|wangany|wanjany
+Chiconi	-12.83	45.11	97605	Chikoni|chykwny|cikoni|cikweni|tshykwny
+Combani	-12.80	45.17	97611
+Bandrele	-12.91	45.19	97603	badrele|bandorere|bandryl|banidirele|bndrlh|bndryl
+Chirongui	-12.93	45.15	97606	chyrwngy|cirongu'i|cironigi|tshyrwnghy
+Dzumogne	-12.72	45.12	97602	Dzoumogne
+Vahibé	-12.79	45.18	97611	Vahibeni
+Tsoundzou 1	-12.81	45.20	97611	Trotrondjeou
+Bouéni	-12.90	45.08	97604	Buehni|bo'eni|boeni|boweni|boyeni|bu'eni|bwyny
+M'Tsangamouji	-12.76	45.08	97613	M'Cangamuddzhi|Mtsamgamouji|aima'tsangamoji|aym'tsanjamwjy|ema'sangamuji|emutsuangamoji|m'tsangamwjy|m'tsanjamwjy|ma'tsangamauji
+Kani-Kéli	-12.95	45.10	97609
+Tsararano	-12.84	45.17	97607
+Acoua	-12.72	45.06	97601
+Trévani	-12.73	45.20	97610
+Longoni	-12.73	45.16	97610
+Miréréni	-12.79	45.14	97617
+Barakani	-12.84	45.13	97614
+Kahani	-12.82	45.13	97614
+Iloni	-12.85	45.19	97607
+Tsoundzou 2	-12.82	45.20	97611
+Mtsahara	-12.68	45.08	97612
+Poroani	-12.89	45.14	97606
+Hajangoua	-12.87	45.20	97607
+Ongojou	-12.84	45.16	97607
+Majikavo Lamir	-12.76	45.23	97611
+Bouyouni	-12.73	45.14	97602
+Mtsamoudou	-12.96	45.17	97603
+Hamjago	-12.69	45.07	97612
+Handréma	-12.68	45.10	97602
+Nyambadao	-12.89	45.20	97603
+Mangajou	-12.84	45.12	97616
+Sohoa	-12.82	45.11	97605
+Mtsangadoua	-12.71	45.05	97601
+Chembényoumba	-12.76	45.08	97613
+Mramadoudou	-12.93	45.15	97606
+Tsimkoura	-12.94	45.14	97606
+Miréréni	-12.91	45.15	97606
+Mtsangamboua	-12.69	45.11	97602
+Mzouazia	-12.93	45.10	97604
+Mouanatrindri	-12.90	45.10	97604
+Hamouro	-12.88	45.21	97603
+Kangani	-12.73	45.19	97610
+Kani Bé	-12.96	45.11	97609
+Hanyoundrou	-12.90	45.10	97604
+Mrowalé	-12.79	45.13	97617
+Dapani	-12.97	45.16	97603
+Malamani	-12.92	45.16	97606
+Choungui	-12.96	45.13	97609
+Bambo Est	-12.93	45.18	97603
+Mronabéja	-12.98	45.12	97609
+Mbouini	-12.99	45.14	97609

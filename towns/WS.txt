@@ -1,0 +1,86 @@
+=01	A'ana
+=02	Aiga-i-le-Tai
+=03	Atua
+=04	Fa'asaleleaga
+=05	Gaga'emauga
+=06	Va'a-o-Fonoti
+=07	Gaga'ifomauga
+=08	Palauli
+=09	Satupa'itea
+=10	Tuamasaga
+=10/7669207	Sagaga Le Usoga
+=11	Vaisigano
+Apia	-13.83	-171.77	10	Apiae|Apija|Apio|Apiya|a pi ya|abya|api'a|appiya|apya|xa pi xa
+Palauli	-13.76	-172.30	00
+Vaitele	-13.83	-171.81	00	Vaitele Plantation
+Asau	-13.52	-172.64	11	asa'u|asaw
+Mulifanua	-13.83	-172.04	02
+Sale’imoa	-13.80	-171.89	00	Sale'imoa
+Vaiusu	-13.83	-171.79	10
+Siusega	-13.84	-171.81	10
+Faleula	-13.79	-171.83	00
+Vaimoso	-13.84	-171.78	10
+Malie	-13.80	-171.85	10
+Lauli’i	-13.86	-171.70	00	Lauli'i
+Fasito‘outa	-13.81	-171.94	01	Fasito`outa
+Nofoali‘i	-13.82	-171.96	01	Nofoali'i
+Satapuala	-13.84	-171.98	01
+Afega	-13.80	-171.85	10
+Solosolo	-13.88	-171.64	03
+Falefa	-13.89	-171.59	03
+Leulumoega	-13.82	-171.96	01
+Moata‘a	-13.84	-171.75	00	Moata'a
+Tuana‘i	-13.80	-171.86	10/7669207	Tuana'i
+Matavai	-14.03	-171.65	07
+Sapulu	-13.80	-171.92	00
+Safotu	-13.45	-172.40	07
+Si’umu	-14.01	-171.78	10	Si'umu
+Gataivai	-13.77	-172.39	08
+Lotofagā	-13.98	-171.86	03
+Lufilufi	-13.87	-171.60	03
+Le'auva'a	-13.80	-171.85	
+Levī	-13.91	-172.01	00
+Vaiala	-13.83	-171.75	00
+Samatau	-13.90	-172.06	01
+Tufulele	-13.80	-171.92	00
+Sala’ilua	-13.72	-172.60	00	Sala'ilua
+Sapapali’i	-13.69	-172.19	04	Sapapali'i
+Sili	-13.76	-172.38	08
+Matautu	-14.04	-171.68	03
+Faleatiu	-13.83	-171.98	01
+Luatuanu‘u	-13.86	-171.68	00	Luatuanu'u
+Tanugamanono	-13.85	-171.76	10
+Samalaeulu	-13.50	-172.30	05
+Toamua	-13.81	-171.81	00
+Sagone	-13.69	-172.62	09
+Salepou‘a‘e	-13.80	-171.89	00	Salepou`a`e
+Sataua	-13.52	-172.69	11
+Vailima	-13.86	-171.76	10
+Vailoa	-13.76	-172.31	08
+Fusi	-13.89	-171.62	00
+Vaigaga	-13.82	-171.79	00
+Lepea	-13.84	-171.79	10
+Saipipi	-13.63	-172.20	04
+Lalomanu	-14.04	-171.44	03
+Lano	-13.62	-172.20	00
+Samusu	-14.00	-171.43	00
+Taga	-13.79	-172.51	08
+Siutu	-13.72	-172.60	00
+Lotofaga	-14.04	-171.57	03
+Saleilua	-14.03	-171.70	00
+Vaisala	-13.51	-172.68	11
+Patamea	-13.52	-172.31	05
+Sale’aula	-13.45	-172.34	09	Sale'aula
+Faleapuna	-13.88	-171.59	03
+Vaovai	-14.04	-171.68	00
+Auala	-13.52	-172.65	11
+Sasina	-13.47	-172.45	07
+Falevao	-13.92	-171.59	00
+Sale’a’aumua	-14.01	-171.43	00	Sale'a'aumua
+Letogo	-13.85	-171.72	10
+Salani	-14.00	-171.57	03
+Satitoa	-14.03	-171.43	03
+Sa’asa’ai	-13.64	-172.19	04	Sa'asa'ai
+Samamea	-13.93	-171.53	06
+Safotulafai	-13.67	-172.18	04
+Satupa‘itea	-13.77	-172.33	09	Satupa`itea

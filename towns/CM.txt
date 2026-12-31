@@ -1,0 +1,159 @@
+=04	East
+=05	Littoral
+=05/2222269	Sanaga-Maritime
+=07	North-West
+=07/9224959	Boyo
+=08	West
+=09	South-West
+=10	Adamaoua
+=11	Centre
+=11/2229546	Département de la Lékié
+=12	Far North
+=13	North
+=14	South
+=14/2229760	Département de l'Océan
+Douala	4.05	9.70	05	Doula|Dual|Duala|Dualao|Ntouala|dau'ala|douara|du a la|du xa la|du'ala|dualla|duwala|duyala|dwala
+Yaoundé	3.87	11.52	11	Giaounte|Jande|Jaunde|Jaundeh|Jaundeo|Yaunde|Yawunde|iaunde|ya wen de|ya'unde|yavunte|yawndy|yaxunde|yaywndh|ye wen de
+Bamenda	5.96	10.15	07	Bamendy|ba men da|bamenida|bamnda|bamynda
+Bafoussam	5.48	10.42	08	Bafousam|Bafusam|Bafusama|Bafusamas|Bafussam|Bafussama|Befoussam|ba fu sa mu|bafusamu|bafwsam|baphausama|baphusama|bapusam
+Maroua	10.59	14.32	12	Marua|Marva|ma lu a|malua|maro'a|maroya|maru'a|maruwa|marwa|marwwa
+Ngaoundéré	7.33	13.58	10	Ngaundere|en gang dai lei|eung-gaundele|naga'undere|ngawndrh|nqawndry|nugaundere
+Kumba	4.64	9.45	09	Kumboj
+Nkongsamba	4.95	9.94	05	Nkongsomba
+Buea	4.15	9.24	09	Bueha|Bueja|bu ai ya|bu'a|buya|bwya|bwyya
+Kousséri	12.08	15.03	12	Fort Fureau|Fort-Foureau|Kusseri|fwr fwrw|kwsyry|qswr
+Bertoua	4.58	13.68	04	Bertua|Bertva|Gamane|baratu'a|bartu'a|bartuya|bei er tu a|beleutua|berituwa|berutoua|brtwa|byrtwa|bytwa
+Limbe	4.02	9.21	09	Victoria|lin bei|rinbe
+Foumban	5.73	10.90	08	Foumbam|Fumban|feng ban
+Kumbo	6.20	10.67	07
+Edéa	3.80	10.13	05	Edeja|Ehdea|adya|ai dai a
+Ébolowa	2.90	11.15	14	Ebolova|Ehbolova|abwlwa|abwlwwa|ebolo'a|eboloya|eborowa
+Dschang	5.44	10.05	08	Chang|Dchang|Djang|Dzhang|Tchang|jan|jangu|jiang zhen
+Tiko	4.08	9.36	09
+Kribi	2.94	9.91	14/2229760
+Mbalmayo	3.52	11.50	11	Mbal'majo|Mbalmajo
+Guider	9.93	13.95	13	Gider|Guidder
+Sangmélima	2.93	11.98	14	Sangmelina
+Melong	5.12	9.96	05
+Foumbot	5.51	10.63	08	Foumbat
+Bafia	4.75	11.23	11	Bafia Ngitakuba
+Mbouda	5.63	10.25	08
+Mutengene	4.09	9.31	09
+Mora	11.05	14.14	12	More
+Meïganga	6.52	14.30	10	Meiganda|Mejgange
+Yagoua	10.34	15.23	12	Jagua|Yagua
+Loum	4.72	9.74	05	Lum
+Bafang	5.16	10.18	08
+Mokolo	10.74	13.80	12
+Batouri	4.43	14.37	04	Baturi
+Banyo	6.75	11.82	10	Banjo
+Garoua Boulaï	5.88	14.55	04
+Obala	4.17	11.53	11
+Oku	6.25	10.43	07
+Mbanga	4.50	9.57	05	M'Bange|M’Bangé
+Muyuka	4.29	9.41	09	Mouyouka
+Bangangté	5.14	10.53	08	Bangante
+Fundong	6.28	10.28	07/9224959
+Fontem	5.47	9.88	09
+Wum	6.38	10.07	07
+Manjo	4.84	9.82	05
+Ngaoundal	6.50	13.27	10
+Ndop	5.99	10.44	07	Bamunka|Ramunka
+Tibati	6.47	12.63	10
+Tchéboa	9.03	13.18	13	Cheboa|Tscheboa
+Garoua	9.30	13.40	13	Garua|Garva|galua|garo'a|garoya|garu'a|garuwa|garwa|gharwa|jia lu a
+Pitoa	9.38	13.50	13	Piloa|Pitowa
+Lagdo	9.06	13.67	13
+Yokadouma	3.52	15.05	04	Youkadouma
+Kaélé	10.11	14.45	12
+Bogo	10.73	14.61	12
+Bandjoun	5.38	10.41	08	ban zu en
+Figuil	9.76	13.96	13	Figil
+Magba	5.95	11.22	08
+Akonolinga	3.77	12.25	11	Akomolinga
+Mbandjok	4.45	11.90	11	Mbandjock
+Makak	3.55	11.03	11	Maka|Mom-Nug's|Mom-Nug’s
+Touboro	7.77	15.36	13
+Nanga Eboko	4.68	12.37	11
+Eséka	3.65	10.77	11
+Nkoteng	4.52	12.03	11
+Bali	5.89	10.01	07
+Blangwa	12.78	14.55	12	Blangoua
+Njombé	4.58	9.66	05	Njombo|Nyombe
+Kekem	5.16	10.02	08
+Nkambe	6.63	10.67	07
+Bafut	6.08	10.10	07
+Ambam	2.38	11.28	14
+Souza Gare	4.23	9.62	05	Souza
+Bamusso	4.46	8.90	09	Bamuso
+Guidiguis	10.13	14.71	12	Gidigig|Gidigis
+Maga	10.84	14.94	12
+Abong Mbang	3.98	13.18	04
+Tombel	4.75	9.67	09
+Bélabo	4.93	13.30	04
+Okoa	3.98	11.60	11	Scho|Soa
+Ekondo Titi	4.60	9.04	09	Ekoundon Titi|Ekundu-Titi
+Tcholliré	8.40	14.17	13	Cholire|Chollire|Djolere|Jolere|Tcholere|Tcholire|Tscholere
+Lolodorf	3.23	10.73	14	Lelodorf|Lolodrof
+Penja	4.64	9.68	05
+Mamfe	5.75	9.31	09
+Dizangué	3.77	9.98	05	Dizanque
+Tonga	4.97	10.70	08	Lagosdorf|Tonga's|Tonga’s
+Bazou	5.06	10.47	08
+Mundemba	4.95	8.87	09	Mundenba|Ndian
+Bétaré Oya	5.60	14.08	04	Betare|Betaye-Oya
+Rey Bouba	8.67	14.18	13	Rei Buba|Rei-Bouba
+Oshie	6.13	9.87	07
+Mindif	10.40	14.44	12	Mendif
+Babanki	6.12	10.25	07	Big Babanki
+Mbengwi	6.02	10.00	07
+Akom II	2.78	10.57	14	Akom
+Batibo	5.84	9.86	07
+Belo	6.17	10.35	07/9224959	Bello
+Olamzé	2.22	11.08	14
+Dimako	4.38	13.57	04
+Ndikiniméki	4.77	10.83	11	Ndikinemeki
+Njinikom	6.23	10.28	07	Njnikom
+Bonabéri	4.07	9.68	05	Bonabeerie|Boniberi|Bouaberi
+Kontcha	7.97	12.23	10	Koncha|Kontscha
+Bansoa	5.45	10.31	08
+Ngou	5.20	10.39	08	Bangou|Banjou
+Yabassi	4.46	9.97	05	Jabassi|Yabasi|Yabazi
+Bekondo	4.68	9.32	09	Boa Bekondo
+Makary	12.58	14.45	12	Mafate|Mafete|Makari
+Bélel	7.05	14.43	10
+Bamendjou	5.39	10.33	08
+Ngambé	4.23	10.62	05/2222269	Babimbi|Nganbe
+Ntui	4.45	11.63	11	N'Dui|Ntwi|N’Dui
+Mme-Bafumen	6.33	10.23	07	Mme
+Bana	5.15	10.28	08
+Bankim	6.08	11.49	10	Bamkim|Bamkin|Bankin|Kimi|Nga's
+Poli	8.48	13.24	13
+Saa	4.37	11.45	11
+Doumé	4.23	13.45	04	Dume|Dume-Station
+Ndom	4.50	9.56	05
+Nguti	5.33	9.42	09
+Okola	4.02	11.38	11
+Jakiri	6.10	10.65	07
+Yoko	5.53	12.32	11	Joko
+Ndelele	4.04	14.93	04	Alte Fakt Delele|Delele|Vieux-Delele
+Minta	4.58	12.80	11
+Djohong	6.83	14.70	10
+Dibombari	4.18	9.66	05
+Tignère	7.37	12.65	10
+Ngomedzap	3.25	11.20	11
+Akono	3.50	11.33	11
+Essé	4.10	11.90	11
+Koza	10.87	13.88	12
+Mbankomo	3.78	11.38	11
+Ngoro	4.95	11.38	11
+Diang	4.25	10.02	05
+Somié	6.46	11.43	10
+Mvangué	2.97	11.52	14
+Ombésa	4.60	11.25	11
+Mouanko	3.64	9.78	05
+Évodoula	4.09	11.20	11/2229546
+Mbang	4.58	13.33	04
+Mofako Balue	4.85	9.25	09
+Maan	2.35	10.62	14
+Abong Doum	3.98	13.15	04

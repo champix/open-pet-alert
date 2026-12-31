@@ -1,0 +1,246 @@
+=02	Équateur
+=02/01	Mbandaka
+=02/03	Lukolela
+=02/07	Basankusu
+=04	East Kasai
+=04/01	Mbuji-Mayi City
+=04/05	Miabi
+=04/07	Kabeya-Kamwanga
+=06	Kinshasa
+=06/00	Kinshasa
+=08	Bas-Congo
+=08/01	Matadi
+=08/02	Boma (city)
+=08/03	Moanda
+=08/07	Tshela
+=08/09	Seke-Banza
+=08/11	Songololo
+=08/12	Bangu
+=08/13	Mbanza-Ngungu
+=08/15	Kasangulu
+=10	Maniema
+=10/01	Kindu
+=10/07	Pangi
+=10/11	Kasongo
+=11	North Kivu
+=11/01	Goma
+=11/03	Masisi Territory
+=11/05	Lubero
+=11/07	Oicha
+=11/09	Beni
+=11/10	Butembo
+=11/11	Rutshuru Territory
+=12	South Kivu
+=12/01	Bukavu
+=12/02	Kabare
+=12/08	Uvira
+=13	Bas-Uele
+=13/02	Buta
+=13/04	Aketi
+=13/06	Bondo
+=14	Haut-Katanga
+=14/01	Lubumbashi (city)
+=14/02	Kipushi Ville
+=14/04	Sakania
+=14/05	Kambove Ville
+=14/06	Likasi
+=14/09	Pweto
+=15	Haut-Lomami
+=15/02	Kamina
+=15/03	Kaniama
+=15/05	Malemba-Nkulu
+=15/06	Bukama
+=16	Haut-Uele
+=16/01	Isiro
+=16/05	Dungu
+=16/09	Watsa
+=16/11	Wamba
+=17	Ituri
+=17/01	Bunia
+=17/05	Djugu
+=17/09	Aru
+=18	Kasai
+=18/01	Tshikapa City
+=18/04	Luebo
+=18/05	Ilebo
+=18/07	Mweka
+=19	Kwango
+=19/03	Feshi
+=19/07	Kasongo-Lunda
+=20	Kwilu
+=20/01	Bandundu
+=20/03	Kikwit
+=20/04	Bulungu
+=20/06	Idiofa
+=20/09	Dibaya-Lubwe
+=20/12	Masi-Manimba
+=21	Lomami
+=21/02	Kabinda
+=21/03	Mwene-Ditu
+=21/04	Luilu
+=21/06	Ngandajika
+=21/08	Lubao
+=22	Lualaba
+=22/01	Kolwezi
+=22/02	Mutshatsha
+=22/03	Lubudi
+=22/05	Dilolo
+=22/06	Sandoa
+=23	Kasai-Central
+=23/01	Kananga City
+=23/06	Demba
+=24	Mai-Ndombe
+=24/02	Inongo
+=24/05	Nioki
+=24/06	Kutu
+=24/08	Bolobo
+=24/11	Mushie
+=25	Mongala
+=25/02	Lisala
+=25/04	Bumba
+=25/05	Bongandanga
+=26	Nord-Ubangi
+=26/01	Gbadolite
+=26/05	Businga
+=26/06	Bosobolo
+=27	Sankuru
+=27/02	Lusambo
+=27/03	Lodja
+=28	Sud-Ubangi
+=28/02	Gemena
+=28/05	Libenge
+=28/06	Ville de Zongo
+=29	Tanganyika
+=29/02	Kalemie Ville
+=29/04	Moba
+=29/06	Manono
+=29/07	Kabalo
+=29/09	Kongolo Ville
+=29/10	Nyunzu
+=30	Tshopo
+=30/01	Ville de Kisangani
+=30/05	Isangi
+=30/09	Basoko
+=30/11	Bafwasende
+=31	Tshuapa
+=31/02	Boende
+Kinshasa	-4.33	15.31	06/00	Kincasa|Kinchasa|Kinchassa|Kinsas|Kinsasa|Kinsaso|Kinshase|Kinsjasa|Kinszasa|Kinxasa|Leopoldstad|Leopoldville|Quinxassa|jin sha sa|jin xia sha|kin cha sa|kinasasa|kinsaca|kinsyasa|knshasa|kynshasa|lei bao cheng
+Lubumbashi	-11.66	27.48	14/01	E'ville|Elisabethville|Elizabethstad|Elizabethville|E’ville|Lubumbashi shaary|Lubumbashy|Lubumbasi|Lubumbasis|Lumumbashi|lu ben ba xi|lubumabasi|lubumbasi si|lwbmbashy|lwbwmbashy|rubunbashi
+Mbuji-Mayi	-6.14	23.59	04/01	Bakwanga|Boutzi-Magi|Mbudzi Maji|Mbuzhi-Mai|Mbuzhi-Maji|Mbuzhy-Mai|emabuji-mayi|mabuji-ma'i|mbwjy may|mbwjy mayy|mbwjy myy|mu bu ji ma yi|mubujimai
+Kisangani	0.52	25.19	30/01	Kisan'nkani|Kisanganis|Singitini|Stanleystad|Stanleyville|ji sang jia ni|kisang-gani|kisanigani|ksngany|kysangany|kysanjany
+Kananga	-5.90	22.42	23/01	Kanaga|Kanange|Lulua|Luluabourg|Luluaburg|ka nan jia|kanang-ga|kanangha|kananiga|knanga|knanja
+Bukavu	-2.49	28.84	12/01	Costermansstad|Costermansville|bukabhu|bwkafw|bwkaww
+Kolwezi	-10.71	25.47	22/01	Kolvezi
+Likasi	-10.98	26.74	14/06	Jadotstad|Jadotsville|Jadotville|Likasis|laikasi|li ka xi|li kha chi|likaci|lykasy|rikashi
+Tshikapa	-6.42	20.80	18/01	Chikapa|qi ka pa|tshykaba|tsuikapa
+Kikwit	-5.04	18.82	20/03	Kikgouit|Kikvit|Kikvita|Kikvitas|Kikvite|Kitwit|ji kui te|khikh with|kikavita|kikbita|kikivit|kikuuito|kikwiteu|kykwyt|qyqbyt
+Masina	-4.38	15.39	06/00
+Mbandaka	0.05	18.26	02/01	Bandaka|Cocquilhatville|Coquilhalville|Coquilhatstad|Coquilhatville|Wangata|emabandaka|eumbandaka|mabandaka|mbandka|mu ban da ka|mubandaka
+Matadi	-5.84	13.46	08/01	Matadis|Matady|Matidi|ma ta di
+Uvira	-3.40	29.14	12/08	Uvinza
+Bunia	1.56	30.25	17/01	Bunija|Bunya|bu ni ya|buni'a|buniya|bwnya
+Boma	-5.85	13.05	08/02	Mboma|bo ma|bolobo|bwma|bwmh|poma
+Mwene	-9.82	22.87	22/06	Mvene
+Butembo	0.14	29.29	11/10
+Isiro	2.77	27.62	16/01	Isirio|Iziro|Paulis|ayzyrw|azyrw|ishiro
+Kindu	-2.94	25.92	10/01	Kindo|Kindu-Port-Empain|Port de Kindu|Port-Empain|jin du|kidu|kindou|kinidu|kndw|kyndw
+Kabinda	-6.14	24.48	21/02	ka bin da|kabynda
+Gandajika	-6.75	23.95	21/06	Gandazhika
+Bandundu Province	-3.32	17.38	20/01	Bandundu|Bandundu Boelgesi|Bandundu Bölgesi|Bandundu Lardin|Bandundu oblusu|Bandundu oblysy|Bandundu tartomany|Bandundu viloyati|Banningville|Gobolka Bandundu|Mkoa wa Bandundu|Pravincyja Bandundu|Provincia de Bandundu|Provincia di Bandundu|Provinco Bandundu|Provinsi Bandundu|Provinz Bandundu|Vilojati Bandundu|Wilayah Bandundu|astan bandwnw|ban dun du sheng|bandandw|bandoundou zhou|bandundu ju|bandundu pradesa|bandundu pranta|bandundu suba|walyt bndwndyw
+Kamina	-8.74	25.00	15/02	Kaminy|kamyna
+Gemena	3.26	19.77	28/02	Gemene|jmna|jmyna|jymyna
+Mwene-Ditu	-7.01	23.45	21/03	Mvene-Ditu
+Kipushi	-11.76	27.25	14/02	Kipusis|ji pu xi|kybwshy
+Kalemie	-5.95	29.19	29/02	Albertstad|Albertville|Kalemi|Kalemije|ka lai mi|kallemi|karemi
+Bumba	2.19	22.47	25/04	Boumpa|bamba|ben ba|bunba|bwmba|pumpa
+Mbanza-Ngungu	-5.26	14.86	08/13	Thystad|Thysville
+Beni	0.49	29.47	11/09	New Beni|Nouveau Beni
+Moanda	-5.93	12.37	08/03	Muanda
+Lisala	2.15	21.52	25/02	Lisale|Lizala
+Ilebo	-4.33	20.59	18/05	Franqui|Port-Francqui
+Tshilenge	-10.97	22.90	22/05
+Inkisi	-5.13	15.05	08/13
+Bukama	-9.20	25.85	15/06
+Bakwa	4.13	27.40	16/05	Babwa|Bakva
+Kambove	-10.87	26.60	14/05
+Binga	2.37	20.50	25/02
+Lodja	-3.52	23.60	27/03	Lodzh|Loja
+Katwa	0.09	29.31	11/10
+Mulongo	-7.83	27.00	15/05	Mulombo
+Idiofa	-4.97	19.59	20/06	Idiofo
+Kongolo	-5.39	27.00	29/09	Kangolo
+Rutshuru	-1.19	29.45	11/11	Ruchuru|lu qiu lu
+Manono	-7.30	27.40	29/06
+Babamba	0.18	27.48	30/11
+Kasongo	-4.43	26.67	10/11	Kazongo|Piani Kasongo|Saint Charles|St Charles|Tongoni|Tongoni Kapaya
+Bulungu	-4.54	18.60	20/04
+Mweka	-4.85	21.56	18/07	Mueka|Mveka
+Kabalo	-6.05	26.91	29/07
+Baudhuinville	-7.08	29.74	29/04	Baudouinville|Moba|Virungu
+Buta	2.79	24.73	13/02	But|bwta
+Kanyama	-7.52	24.17	15/03	Kamiama|Kaniama
+Miabi	-6.22	23.39	04/05
+Bolenge	0.00	18.22	02/01	Bolongi
+Kimpese	-5.56	14.43	08/12	Kimpesse
+Goma	-1.67	29.23	11/01	Ngoma|Nkoma|ge ma|ghwma|gwma
+Basoko	1.24	23.62	30/09
+Hyosha	0.70	29.52	11/07	Oicha|Oisha
+Gbadolite	4.28	21.00	26/01	Bado|Badolite|gabadola'ita|gabadorite|gbadolita|gbadwlyt|jbadwlyt
+Kalima	-5.49	28.22	29/10
+Inongo	-1.93	18.29	24/02	anwngw|aynwngw|aynwnjw|ina xnggo
+Kituku	-7.58	30.21	29/04
+Tshela	-5.00	12.95	08/07
+Mangai	-4.02	19.53	20/06
+Kenge	-5.77	13.66	08/11
+Nyunzu	-5.96	28.02	29/10
+Nioki	-2.72	17.69	24/05	niuki
+Yangambi	0.77	24.44	30/05	yang gan bi|yanganbi|yanghamby|yanjamby|yngamby
+Aketi	2.74	23.78	13/04	Port Chaltin|a kai di|akty|akyty
+Mushie	-3.02	16.92	24/11	mu xi|mwshy|myushi
+Kutu	-2.72	18.15	24/06
+Dibaya-Lubwe	-4.16	19.86	20/09	Dibaya|Dibaya Lubue|Diyaba|Diyaba-Lubue|Lubue
+Mangina	0.60	29.31	11/07
+Luputa	-7.16	23.70	21/04
+Kirumba	-1.09	29.29	11/11
+Kayna	-0.61	29.17	11/05	Kaina
+Boende	-0.28	20.88	31/02	Boehnde|bo'ainde|bo'ende|bowenide|boyende|bwyndy
+Fungurume	-10.62	26.32	22/03	Mokandame|Paka Milolo|Pakamilolo
+Lusambo	-4.98	23.44	27/02	Luzambo|lwsambw|rusanbo
+Zongo	4.34	18.59	28/06
+Businga	3.34	20.89	26/05
+Watsa	3.04	29.54	16/09
+Bolobo	-2.16	16.23	24/08
+Lukula	-3.87	23.88	27/03	Lukule
+Kipamba	-8.21	26.42	15/06	Kikondja
+Masi-Manimba	-4.78	17.89	20/12
+Aru	2.86	30.84	17/09
+Luebo	-5.35	21.42	18/04
+Kasangulu	-4.58	15.17	08/15
+Mangbwalu	1.94	30.04	17/05	Mongbwala|Mongbwalu
+Kanyobagonga	-0.70	29.17	11/11	Kanyabayonga|Kanyabayongo|Kanyabayungu|ka ni ya ba yong jia
+Kabeya-Kamwanga	-6.00	23.25	04/07	Kabeya|Kenankuna
+Malemba	-10.38	24.55	22/02	Mulemba
+Katanda	-0.83	29.36	11/11	Katenda
+Lubero	-0.16	29.24	11/05	Luofu
+Djugu	1.92	30.50	17/05
+Basankusu	1.22	19.80	02/07	Basan'kousou|Basankusa|Basankusas|Basankuzu|ba san khu su|ba sang ku su|basan kwsw|basanakusu|basnkwsw|basoankusu|besankusu|pacankucu
+Dungu	-3.62	18.85	24/06	Dunge
+Pweto	-8.47	28.90	14/09
+Lubao	-5.39	25.75	21/08	Senteri|Sentery|Sentiry
+Libenge	3.65	18.64	28/05	Libange|Libenzh|Limpentze|jie chi|labenjha|li ben gai|li ben ke|libenja|libenji|lijhenja|lipenke|lybnghy
+Kabare	-2.50	28.79	12/02
+Kampene	-3.60	26.67	10/07
+Mokambo	-12.43	28.35	14/04
+Malemba-Nkulu	-8.04	26.80	15/05	Malemba
+Pepa	-7.70	29.78	29/04	Pepa Lufuko
+Demba	-5.50	22.27	23/06
+Kasongo-Lunda	-6.48	16.82	19/07
+Matari (Kwango)	-6.16	17.64	19/03
+Bondo	3.81	23.69	13/06	Djabir
+Wamba	2.15	27.99	16/11
+Sake	-1.57	29.04	11/03	sa kai
+Lukolela	-1.06	17.18	02/03
+Bosobolo	4.19	19.88	26/06
+Isamba	-4.03	21.98	18/07
+Seke-Banza	-5.34	13.28	08/09	Seke Banga
+Bongandanga	1.51	21.07	25/05

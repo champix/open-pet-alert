@@ -1,0 +1,1744 @@
+=01	Buenos Aires
+=01/06007	Partido de Adolfo Alsina
+=01/06014	Partido de Adolfo González Chaves
+=01/06021	Partido de Alberti
+=01/06028	Partido de Almirante Brown
+=01/06035	Partido de Avellaneda
+=01/06042	Partido de Ayacucho
+=01/06049	Partido de Azul
+=01/06056	Partido de Bahía Blanca
+=01/06063	Partido de Balcarce
+=01/06070	Partido de Baradero
+=01/06077	Partido de Arrecifes
+=01/06084	Partido de Benito Juárez
+=01/06091	Partido de Berazategui
+=01/06098	Partido de Berisso
+=01/06105	Partido de Bolívar
+=01/06112	Partido de Bragado
+=01/06119	Partido de Brandsen
+=01/06126	Partido de Campana
+=01/06134	Partido de Canuelas
+=01/06140	Partido de Capitán Sarmiento
+=01/06147	Partido de Carlos Casares
+=01/06154	Partido de Carlos Tejedor
+=01/06161	Partido de Carmen de Areco
+=01/06168	Partido de Castelli
+=01/06175	Partido de Colón
+=01/06182	Partido de Coronel Rosales
+=01/06189	Partido de Coronel Dorrego
+=01/06196	Partido de Coronel Pringles
+=01/06203	Partido de Coronel Suárez
+=01/06210	Partido de Chacabuco
+=01/06218	Partido de Chascomús
+=01/06224	Partido de Chivilcoy
+=01/06231	Partido de Daireaux
+=01/06238	Partido de Dolores
+=01/06245	Partido de Ensenada
+=01/06252	Partido de Escobar
+=01/06266	Partido de Exaltación de la Cruz
+=01/06270	Partido de Ezeiza
+=01/06274	Partido de Florencio Varela
+=01/06277	Partido de Florentino Ameghino
+=01/06280	Partido de General Alvarado
+=01/06287	Partido de General Alvear
+=01/06294	Partido de General Arenales
+=01/06301	Partido de General Belgrano
+=01/06308	Partido de General Guido
+=01/06315	Partido de General Madariaga
+=01/06322	Partido de General La Madrid
+=01/06329	Partido de General Las Heras
+=01/06336	Partido de General Lavalle
+=01/06343	Partido de General Paz
+=01/06351	Partido de General Pinto
+=01/06357	Partido de General Pueyrredón
+=01/06364	Partido de General Rodríguez
+=01/06371	Partido de General San Martín
+=01/06385	Partido de General Viamonte
+=01/06392	Partido de General Villegas
+=01/06399	Partido de Guaminí
+=01/06406	Partido de Hipólito Yrigoyen
+=01/06408	Partido de Hurlingham
+=01/06410	Partido de Ituzaingó
+=01/06412	Partido de José C. Paz
+=01/06413	Partido de Junín
+=01/06420	Partido de La Costa
+=01/06427	Partido de La Matanza
+=01/06434	Partido de Lanús
+=01/06441	Partido de La Plata
+=01/06448	Partido de Laprida
+=01/06455	Partido de Las Flores
+=01/06462	Partido de Leandro N. Alem
+=01/06466	Partido de Lezama
+=01/06469	Partido de Lincoln
+=01/06476	Partido de Lobería
+=01/06483	Partido de Lobos
+=01/06490	Partido de Lomas de Zamora
+=01/06497	Partido de Luján
+=01/06505	Partido de Magdalena
+=01/06511	Partido de Maipú
+=01/06515	Partido de Malvinas Argentinas
+=01/06518	Partido de Mar Chiquita
+=01/06525	Partido de Marcos Paz
+=01/06532	Partido de Mercedes
+=01/06539	Partido de Merlo
+=01/06547	Partido de Monte
+=01/06553	Partido de Monte Hermoso
+=01/06560	Partido de Moreno
+=01/06568	Partido de Morón
+=01/06574	Partido de Navarro
+=01/06581	Partido de Necochea
+=01/06588	Partido de Nueve de Julio
+=01/06595	Partido de Olavarría
+=01/06602	Partido de Patagones
+=01/06609	Partido de Pehuajó
+=01/06616	Partido de Pellegrini
+=01/06623	Partido de Pergamino
+=01/06630	Partido de Pila
+=01/06638	Partido de Pilar
+=01/06644	Partido de Pinamar
+=01/06648	Partido de Presidente Perón
+=01/06651	Partido de Puan
+=01/06655	Partido de Punta Indio
+=01/06658	Partido de Quilmes
+=01/06665	Partido de Ramallo
+=01/06672	Partido de Rauch
+=01/06679	Partido de Rivadavia
+=01/06686	Partido de Rojas
+=01/06693	Partido de Roque Pérez
+=01/06700	Partido de Saavedra
+=01/06707	Partido de Saladillo
+=01/06714	Partido de Salto
+=01/06721	Partido de Salliqueló
+=01/06728	Partido de San Andrés de Giles
+=01/06735	San Antonio de Areco
+=01/06742	Partido de San Cayetano
+=01/06756	Partido de San Isidro
+=01/06760	Partido de San Miguel
+=01/06763	Partido de San Nicolás
+=01/06770	Partido de San Pedro
+=01/06778	Partido de San Vicente
+=01/06784	Partido de Suipacha
+=01/06791	Partido de Tandil
+=01/06798	Partido de Tapalqué
+=01/06805	Partido de Tigre
+=01/06812	Partido de Tordillo
+=01/06819	Partido de Tornquist
+=01/06826	Partido de Trenque Lauquen
+=01/06833	Partido de Tres Arroyos
+=01/06840	Partido de Tres de Febrero
+=01/06847	Partido de Tres Lomas
+=01/06854	Partido de Veinticinco de Mayo
+=01/06861	Partido de Vicente López
+=01/06868	Partido de Villa Gesell
+=01/06875	Partido de Villarino
+=01/06882	Partido de Zárate
+=02	Catamarca
+=02/10007	Departamento de Ambato
+=02/10014	Departamento de Ancasti
+=02/10021	Departamento de Andalgalá
+=02/10028	Departamento de Antofagasta de la Sierra
+=02/10035	Departamento de Belén
+=02/10042	Departamento de Capayán
+=02/10049	Departamento de Capital
+=02/10056	Departamento de El Alto
+=02/10063	Departamento de Fray Mamerto Esquiú
+=02/10070	Departamento de La Paz
+=02/10077	Departamento de Paclín
+=02/10084	Departamento de Pomán
+=02/10091	Departamento de Santa María
+=02/10098	Departamento de Santa Rosa
+=02/10105	Departamento de Tinogasta
+=02/10112	Departamento de Valle Viejo
+=03	Chaco
+=03/22007	Departamento de Almirante Brown
+=03/22014	Departamento de Bermejo
+=03/22021	Departamento de Comandante Fernández
+=03/22028	Chacabuco
+=03/22036	Departamento de Doce de Octubre
+=03/22039	Departamento de Dos de Abril
+=03/22043	Fray Justo Santa María de Oro
+=03/22049	Departamento de General Belgrano
+=03/22056	Departamento de General Donovan
+=03/22063	Departamento de General Güemes
+=03/22070	Departamento de Independencia
+=03/22077	Departamento de Libertad
+=03/22084	Departamento de Libertador General San Martín
+=03/22091	Departamento de Maipú
+=03/22098	Departamento de Mayor Luis J. Fontana
+=03/22105	Departamento de Nueve de Julio
+=03/22112	Departamento de O’Higgins
+=03/22119	Departamento de Presidencia de la Plaza
+=03/22126	Departamento del Primero de Mayo
+=03/22133	Departamento de Quitilipi
+=03/22140	Departamento de San Fernando
+=03/22147	Departamento de San Lorenzo
+=03/22154	Departamento de Sargento Cabral
+=03/22161	Departamento de Tapenagá
+=03/22168	Veinticinco de Mayo
+=04	Chubut
+=04/26007	Departamento de Biedma
+=04/26014	Departamento de Cushamen
+=04/26021	Departamento de Escalante
+=04/26028	Departamento de Florentino Ameghino
+=04/26035	Departamento de Futaleufú
+=04/26042	Departamento de Gaimán
+=04/26049	Departamento de Gastre
+=04/26056	Departamento de Languiñeo
+=04/26063	Departamento de Mártires
+=04/26070	Departamento de Paso de Indios
+=04/26077	Departamento de Rawson
+=04/26084	Departamento de Río Senguerr
+=04/26091	Departamento de Sarmiento
+=04/26098	Departamento de Tehuelches
+=04/26105	Departamento de Telsen
+=05	Cordoba
+=05/14007	Departamento de Calamuchita
+=05/14014	Departamento de Capital
+=05/14021	Departamento de Colón
+=05/14028	Departamento de Cruz del Eje
+=05/14035	Departamento de General Roca
+=05/14042	Departamento de General San Martín
+=05/14049	Departamento de Ischilín
+=05/14056	Departamento de Juárez Celman
+=05/14063	Departamento de Marcos Juárez
+=05/14070	Departamento de Minas
+=05/14077	Departamento de Pocho
+=05/14084	Departamento de Presidente Roque Sáenz Peña
+=05/14091	Departamento de Punilla
+=05/14098	Departamento de Río Cuarto
+=05/14105	Departamento de Río Primero
+=05/14112	Departamento de Río Seco
+=05/14119	Departamento de Río Segundo
+=05/14126	Departamento de San Alberto
+=05/14133	Departamento de San Javier
+=05/14140	Departamento de San Justo
+=05/14147	Departamento de Santa María
+=05/14154	Departamento de Sobremonte
+=05/14161	Departamento de Tercero Arriba
+=05/14168	Departamento de Totoral
+=05/14175	Departamento de Tulumba
+=05/14182	Departamento de Unión
+=06	Corrientes
+=06/18007	Departamento de Bella Vista
+=06/18014	Departamento de Berón de Astrada
+=06/18021	Departamento de Capital
+=06/18028	Departamento de Concepción
+=06/18035	Departamento de Curuzú Cuatiá
+=06/18042	Departamento de Empedrado
+=06/18049	Departamento de Esquina
+=06/18056	Departamento de General Alvear
+=06/18063	Departamento de General Paz
+=06/18070	Departamento de Goya
+=06/18077	Departamento de Itatí
+=06/18084	Departamento de Ituzaingó
+=06/18091	Departamento de Lavalle
+=06/18098	Departamento de Mburucuyá
+=06/18105	Departamento de Mercedes
+=06/18112	Departamento de Monte Caseros
+=06/18119	Departamento de Paso de los Libres
+=06/18126	Departamento de Saladas
+=06/18133	Departamento de San Cosme
+=06/18140	Departamento de San Luis del Palmar
+=06/18147	Departamento de San Martín
+=06/18154	Departamento de San Miguel
+=06/18161	Departamento de San Roque
+=06/18168	Departamento de Santo Tomé
+=06/18175	Departamento de Sauce
+=07	Buenos Aires F.D.
+=07/02001	Comuna 1
+=07/02003	Comuna 3
+=07/02004	Comuna 4
+=07/02005	Comuna 5
+=07/02008	Comuna 8
+=07/02011	Comuna 11
+=07/02013	Comuna 13
+=07/02014	Comuna 14
+=07/02015	Comuna 15
+=08	Entre Rios
+=08/30008	Departamento de Colón
+=08/30015	Departamento de Concordia
+=08/30021	Departamento de Diamante
+=08/30028	Departamento de Federación
+=08/30035	Departamento de Federal
+=08/30042	Departamento de Feliciano
+=08/30049	Departamento de Gualeguay
+=08/30056	Departamento de Gualeguaychú
+=08/30063	Departamento de Islas del Ibicuy
+=08/30070	Departamento de La Paz
+=08/30077	Departamento de Nogoyá
+=08/30084	Departamento de Paraná
+=08/30088	Departamento de San Salvador
+=08/30091	Departamento de Tala
+=08/30098	Departamento de Uruguay
+=08/30105	Departamento de Victoria
+=08/30113	Departamento de Villaguay
+=09	Formosa
+=09/34007	Departamento de Bermejo
+=09/34014	Departamento de Formosa
+=09/34021	Departamento de Laishí
+=09/34028	Departamento de Matacos
+=09/34035	Departamento de Patiño
+=09/34042	Departamento de Pilagás
+=09/34049	Departamento de Pilcomayo
+=09/34056	Departamento de Pirané
+=09/34063	Departamento de Ramón Lista
+=10	Jujuy
+=10/38007	Departamento de Cochinoca
+=10/38014	Departamento de El Carmen
+=10/38021	Departamento de Doctor Manuel Belgrano
+=10/38028	Departamento de Humahuaca
+=10/38035	Departamento de Ledesma
+=10/38042	Departamento de Palpalá
+=10/38049	Departamento de Rinconada
+=10/38056	Departamento de San Antonio
+=10/38063	Departamento de San Pedro
+=10/38070	Departamento de Santa Bárbara
+=10/38077	Departamento de Santa Catalina
+=10/38084	Departamento de Susques
+=10/38094	Departamento de Tilcara
+=10/38098	Departamento de Tumbaya
+=10/38105	Departamento de Valle Grande
+=10/38112	Departamento de Yaví
+=11	La Pampa
+=11/42007	Departamento de Atreucó
+=11/42014	Departamento de Caleu-Caleu
+=11/42021	Departamento de Capital
+=11/42028	Departamento de Catriló
+=11/42035	Departamento de Conhelo
+=11/42042	Departamento de Curacó
+=11/42049	Departamento de Chalileo
+=11/42056	Departamento de Chapaleufú
+=11/42063	Departamento de Chical-Có
+=11/42070	Departamento de Guatraché
+=11/42077	Departamento de Hucal
+=11/42084	Departamento de Lihuel-Calel
+=11/42091	Departamento de Limay Mahuida
+=11/42098	Departamento de Loventué
+=11/42105	Departamento de Maracó
+=11/42112	Departamento de Puelén
+=11/42119	Departamento de Quemú Quemú
+=11/42126	Departamento de Rancul
+=11/42133	Departamento de Realicó
+=11/42140	Departamento de Toay
+=11/42147	Departamento de Trenel
+=11/42154	Departamento de Utracán
+=12	La Rioja
+=12/46007	Departamento de Arauco
+=12/46014	Departamento de Capital
+=12/46021	Departamento de Castro Barros
+=12/46028	Departamento de Coronel Felipe Varela
+=12/46035	Departamento de Chamical
+=12/46042	Departamento de Chilecito
+=12/46049	Departamento de Famatina
+=12/46056	Departamento de General Angel Peñaloza
+=12/46063	Departamento de General Belgrano
+=12/46070	Departamento de General Juan F. Quiroga
+=12/46077	Departamento de General Lamadrid
+=12/46084	Departamento de General Ocampo
+=12/46091	Departamento de General San Martín
+=12/46098	Departamento de Vinchina
+=12/46105	Departamento de Independencia
+=12/46112	Departamento de Rosario Vera Peñaloza
+=12/46119	Departamento de San Blas de los Sauces
+=12/46126	Departamento de Sanagasta
+=13	Mendoza
+=13/50014	Departamento de General Alvear
+=13/50021	Departamento de Godoy Cruz
+=13/50028	Departamento de Guaymallén
+=13/50035	Departamento de Junín
+=13/50042	Departamento de La Paz
+=13/50049	Departamento de Las Heras
+=13/50056	Departamento de Lavalle
+=13/50063	Departamento de Luján
+=13/50070	Departamento de Maipú
+=13/50077	Departamento de Malargüe
+=13/50084	Departamento de Rivadavia
+=13/50091	Departamento de San Carlos
+=13/50098	Departamento de San Martín
+=13/50105	Departamento de San Rafael
+=13/50112	Departamento de Santa Rosa
+=13/50119	Departamento de Tunuyán
+=13/50126	Departamento de Tupungato
+=14	Misiones
+=14/54007	Departamento de Apóstoles
+=14/54014	Departamento de Cainguás
+=14/54021	Departamento de Candelaria
+=14/54028	Departamento de Capital
+=14/54035	Departamento de Concepción de la Sierra
+=14/54042	Departamento de Eldorado
+=14/54049	Departamento de General Manuel Belgrano
+=14/54056	Departamento de Guaraní
+=14/54063	Departamento de Iguazú
+=14/54070	Departamento de Leandro N. Alem
+=14/54077	Departamento de Libertador General San Martín
+=14/54084	Departamento de Montecarlo
+=14/54091	Departamento de Oberá
+=14/54098	Departamento de San Ignacio
+=14/54105	Departamento de San Javier
+=14/54112	Departamento de San Pedro
+=14/54119	Departamento de Veinticinco de Mayo
+=15	Neuquen
+=15/58007	Departamento de Aluminé
+=15/58014	Departamento de Añelo
+=15/58021	Departamento de Catán-Lil
+=15/58028	Departamento de Collón-Curá
+=15/58035	Departamento de Confluencia
+=15/58042	Departamento de Chos-Malal
+=15/58049	Departamento de Huiliches
+=15/58056	Departamento de Lácar
+=15/58063	Departamento de Loncopué
+=15/58070	Departamento de Los Lagos
+=15/58077	Departamento de Minas
+=15/58084	Departamento de Ñorquín
+=15/58091	Departamento de Pehuenches
+=15/58098	Departamento de Picún Leufú
+=15/58105	Departamento de Picunches
+=15/58112	Departamento de Zapala
+=16	Rio Negro
+=16/62007	Departamento de Adolfo Alsina
+=16/62014	Departamento de Avellaneda
+=16/62021	Departamento de Bariloche
+=16/62028	Departamento de Conesa
+=16/62035	Departamento de El Cuy
+=16/62042	Departamento de General Roca
+=16/62049	Departamento de Nueve de Julio
+=16/62056	Departamento de Ñorquincó
+=16/62063	Departamento de Pichi Mahuida
+=16/62070	Departamento de Pilcaniyeu
+=16/62077	Departamento de San Antonio
+=16/62084	Departamento de Valcheta
+=16/62091	Departamento de Veinticinco de Mayo
+=17	Salta
+=17/66007	Departamento de Anta
+=17/66014	Departamento de Cachí
+=17/66021	Cafayate
+=17/66028	Departamento Capital
+=17/66035	Departamento de Cerrillos
+=17/66042	Departamento de Chicoana
+=17/66049	Departamento de General Güemes
+=17/66056	Departamento de General José de San Martín
+=17/66063	Departamento de Guachipas
+=17/66070	Departamento de Iruya
+=17/66077	La Caldera
+=17/66084	La Candelaria
+=17/66091	Departamento de La Poma
+=17/66098	Departamento de La Viña
+=17/66105	Departamento de Los Andes
+=17/66112	Departamento de Metán
+=17/66119	Departamento de Molinos
+=17/66126	Departamento de Orán
+=17/66133	Departamento de Rivadavia
+=17/66140	Departamento de Rosario de la Frontera
+=17/66147	Departamento de Rosario de Lerma
+=17/66154	Departamento de San Carlos
+=17/66161	Departamento de Santa Victoria
+=18	San Juan
+=18/70007	Departamento de Albardón
+=18/70014	Departamento de Angaco
+=18/70021	Departamento de Calingasta
+=18/70028	Departamento de Capital
+=18/70035	Departamento de Caucete
+=18/70042	Departamento de Chimbas
+=18/70049	Departamento de Iglesia
+=18/70056	Departamento de Jáchal
+=18/70063	Departamento de Nueve de Julio
+=18/70070	Departamento de Pocito
+=18/70077	Departamento de Rawson
+=18/70084	Departamento de Rivadavia
+=18/70091	Departamento de San Martín
+=18/70098	Departamento de Santa Lucía
+=18/70105	Departamento de Sarmiento
+=18/70119	Departamento de Valle Fértil
+=18/70126	Departamento de Veinticinco de Mayo
+=18/70133	Departamento de Zonda
+=19	San Luis
+=19/74007	Departamento de Ayacucho
+=19/74014	Departamento de Belgrano
+=19/74021	Coronel Pringles
+=19/74028	Departamento de Chacabuco
+=19/74035	Departamento de General Pedernera
+=19/74042	Departamento de Gobernador Vicente Dupuy
+=19/74049	Departamento de Junín
+=19/74056	Juan Martín de Pueyrredón
+=19/74063	Departamento de Libertador General San Martín
+=20	Santa Cruz
+=20/78007	Departamento de Corpen Aike
+=20/78014	Departamento de Deseado
+=20/78021	Departamento de Güer Aike
+=20/78028	Departamento de Lago Argentino
+=20/78035	Departamento de Lago Buenos Aires
+=20/78042	Departamento de Magallanes
+=20/78049	Departamento de Río Chico
+=21	Santa Fe
+=21/82007	Departamento de Belgrano
+=21/82014	Departamento de Caseros
+=21/82021	Departamento de Castellanos
+=21/82028	Departamento de Constitución
+=21/82035	Garay Department
+=21/82042	General López Department
+=21/82049	General Obligado Department
+=21/82056	Iriondo Department
+=21/82063	Departamento de La Capital
+=21/82070	Las Colonias Department
+=21/82077	Departamento de Nueve de Julio
+=21/82084	Rosario Department
+=21/82091	Departamento de San Cristóbal
+=21/82098	Departamento de San Javier
+=21/82105	San Jerónimo Department
+=21/82112	Departamento de San Justo
+=21/82119	Departamento de San Lorenzo
+=21/82126	Departamento de San Martín
+=21/82133	Departamento de Vera
+=22	Santiago del Estero
+=22/86007	Departamento de Aguirre
+=22/86014	Departamento de Alberdi
+=22/86021	Departamento de Atamisqui
+=22/86028	Departamento de Avellaneda
+=22/86035	Departamento de Banda
+=22/86042	Departamento de Belgrano
+=22/86049	Departamento de Capital
+=22/86056	Departamento de Copo
+=22/86063	Departamento de Choya
+=22/86070	Departamento de Figueroa
+=22/86077	Departamento de General Taboada
+=22/86084	Departamento de Guasayán
+=22/86091	Departamento de Jiménez
+=22/86098	Departamento de Juan F. Ibarra
+=22/86112	Departamento de Mitre
+=22/86119	Departamento de Moreno
+=22/86126	Departamento de Ojo de Agua
+=22/86133	Departamento de Pellegrini
+=22/86140	Departamento de Quebrachos
+=22/86147	Departamento de Río Hondo
+=22/86154	Departamento de Rivadavia
+=22/86161	Departamento de Robles
+=22/86168	Departamento de Salavina
+=22/86175	Departamento de San Martín
+=22/86182	Departamento de Sarmiento
+=22/86189	Departamento de Silípica
+=23	Tierra del Fuego
+=23/94007	Departamento de Río Grande
+=23/94011	Tolhuin
+=23/94014	Departamento de Ushuaia
+=24	Tucuman
+=24/90007	Departamento de Burruyacú
+=24/90014	Departamento de Cruz Alta
+=24/90021	Departamento de Chicligasta
+=24/90028	Departamento de Famaillá
+=24/90035	Departamento de Graneros
+=24/90049	Departamento de La Cocha
+=24/90056	Departamento de Leales
+=24/90063	Departamento de Lules
+=24/90070	Departamento de Monteros
+=24/90077	Departamento de Río Chico
+=24/90084	Departamento de Capital
+=24/90091	Departamento de Simoca
+=24/90098	Departamento de Tafí del Valle
+=24/90105	Departamento de Tafí Viejo
+=24/90112	Departamento de Trancas
+=24/90119	Departamento de Yerba Buena
+Buenos Aires	-34.61	-58.38	07	Baires|Bonaero|Bonaeropolis|Bos Aires|Bouenos Aires|Bouonezar|Buehnas-Ajrehs|Buehnos Ajres|Buehnos-Ajres|Buehnos-Ajres osh|Buenos Ajres|Buenos Ares|Buenos Ayres|Buenos-Aires|Buenos-Ajres|Buenos-Ayres|Buenosairesa|Bwenoze|Ciudad Autonoma de Buenos Aires|Ciudad de La Santisima Trinidad y Puerto de Santa Maria del Buen Ayre|Lungsod ng Buenos Aires|Santa Maria del Buen Ayre|bawnosxires|bu yi nuo si ai li si|bu'enosa a'iresa|buenos-airesi|buenosaires|buenoseuaileseu|buenosuairesu|buraenosa a'iresa|buyenosa a'iresa|bwyns ayrs|bwynws ayrs|bwynws ayrys|byu'enosa erisa|byunas airis|byunas ayels|bywns ayrs|puvenas airis
+Córdoba	-31.41	-64.19	05/14014	Ciudad de Cordoba|Cordoba i Argentina|Cordova|Corduba|Kordava|Kordoba|Kordobo|Kordov|Kordova|Kordova khot|Kordovae|Kuorduoba|Vila de Cordoba|kardoba|kardwba|ke er duo wa|koleudoba|koradoba|korudoba|kweridoba|kwrdwba|kwrdwba  arzhantyn|kxr do ba|qwrdwbh
+Rosario	-32.95	-60.64	21/82084	Rasarya|Rosarijas|Rozariyo|Urbs Rosariensis|losalio|luo sa li ao|luo sha li ao|ro sa ri xo|rojhariyo|rosari'o|rosariyo|rwsaryw|rwsaryw  santa fh
+Mar del Plata	-38.00	-57.56	01/06357	Mar Del Plat|Mar de Plata|Mar del' Plata|Mar ntel Plata|Mar-dehl'-Plata|Mar-del'-Plata|Mar-del'-Platae|Mar-del-Plata|ma de pu la ta|maleudelpeullata|mar del pla ta|mar dl plata|mara dela palata|mara dela plata|maryh dyl blata
+San Miguel de Tucumán	-26.82	-65.21	24/90084	San Migel De Tukuman|San Minkel nte Toukouman|San-Migel'-de-Tukuman|San-Migel'-deh-Tukuman|Sanctus Michael Tucumanensis|Tucuman|Tukuman|Tukumanas|saina migi'u'ela de tukumana|saina migu'ela di tukumana|san mi kelde tu ku man|san myghyl dy twkwman|san mygwyyl dy twkwman|sana miguyela di tukumana|sanmigeldetukuman|santyagw dwtwkwman|sheng mi ge er-de tu ku man
+Salta	-24.81	-65.42	17/66028	Ciudad de Salta|Sal'ta|Salta llaqta|Saltaurbo|sa er ta|salata|saruta|slth
+Santa Fe	-31.65	-60.71	21/82063	Ciudad de Santa Fe|Santa Fe de la Vera Cruz|Santa-Fe|santa fyh|santa phe|santaf|santafe
+Avellaneda	-34.66	-58.37	01/06035	Avel'janeda|Avelaneda|Aveljaneda|a wei ya nei da|abejaneda|abeyaneda|afyanyda|avelianeda|awyanda|awylanyda|ebhelaneda|evelaneda
+Corrientes	-27.47	-58.83	06/18021	Ciudad de Corrientes|Karyentehs|Korientes|Korijentes|Korjentesas|Korrientes|Taragui|ke lian te si|kolienteseu|kori'aintasa|korientesu|koriyentesa|kweriyenitesi|kwrynts|kwryynts|qwryynts
+Posadas	-27.39	-55.92	14/54028	Posadasa|Posadasas|bo sa da si|bwsadas  mysywnys|pasadas  mysywns|pasadasa|posadaseu|posadasu|pwsadas|pwsads
+Bahía Blanca	-38.72	-62.27	01/06056	Bahija Blanka|Baija Blanka|Baija-Blanka|Baija-Blankae|Bajja-Blanka|bahi'a balanka|bahiya bilanika|bahiya blanka|bahya blanka|baiabeullangka|baiaburanka|bayya blanka|bu lan ka gang
+Resistencia	-27.46	-58.99	03/22140	Ciudad de Resistencia|Resistancia|Resistenseje|Resistensia|Resistensija|Resistentia|lei xi si teng xi ya|lesiseutensia|raizisatainsi'a|re si s ten seiy|rejistenasiya|rejistensiya|reshisutenshia|resisitenisiya|rsystnsyh|rysystyna|rysystynsya|rzystnsya|rzystnsya  chakw
+Merlo	-34.67	-58.73	01/06539	marlo|mei luo|meleullo|meralo|merilo|meruro|mrlw|myrlw|myrlw  bwyns ayrs
+Quilmes	-34.72	-58.25	01/06658	Kil'mes|Kilmes|Kilmesas|ji er mei si|kilamesa|kilmeseu|kirumesu|ku'ilamesa|kwylms|kwylmys|kylms|qilamesa|qylms
+San Salvador de Jujuy	-24.19	-65.29	10/38021	Jujuy|Khukhuj|San Sal'vador de Khukhuj|San Sal'vador de Zhuzhuj|San Salvador de Chuchujus|San Salvador de Khukhuj|San Salvador de Xuxuy|San-Sal'vador-de-Zhuzhuj|San-Sal'vador-deh-Zhuzhuj|Sanctus Salvator Soteriae|saina salavadora de juji'o|saina salvadora di jujuya|san salwadwr dh khwkhwyy|san salwadwr dl khwkhwyy|san slfadwr dy khwkhwy|san-salvador-de-khukhui|sana salabhedora di jujuye|sansalbadoleudehuhu-i|sheng sa er wa duo-de hu hu yi|sn slbdwr dh hwhwy
+Santiago del Estero	-27.80	-64.26	22/86049	Ciudad de Santiago del Estero|Provincia de Santiago del Estero|Sanctus Iacobus ad Uligines|Sant'jago-del'-Ehstero|Sant'jago-del'-Estero|Santijago del Estero|Santjaga-dehl'-Ehstehra|Santjago del Esteras|Santjago del Estero|sainti'ago dela atero|saintiyago dela estro|san teiy ko del xe s te ro|san tyagw dyl astyrw|santiagodel-eseutelo|santiyago dela estero|santyaghw dyl astyrw|santyagw dl astrw|santyagw dyl astyrw|sheng de ya ge-de er ai si te luo
+Palermo	-34.59	-58.43	07/02014	Palermas|ba lei mo|palleleumo dong|parerumo
+Laferrere	-34.75	-58.58	01/06427	Gregorio de Laferrere
+Paraná	-31.73	-60.53	08/30084	Cittae de Parana|ba la na|barana  antry ryws|palana|prnh|Çittæ de Paraná
+Neuquén	-38.95	-68.06	15/58035	Ciuda de Neuquen|Ciudad de Neuquen|Nequen|Neuken|Neukenas|Neyken|Vila de Neuquen|n'yukvina|nayuku'ena|ne-uken|nei wu ken|ni'ukuyena|nywkn|nywkwyn
+José C. Paz	-34.52	-58.77	01/06412	Khose K. Pas|jose si. paja|jose si. paza|khwsh sy paz|khwsyh sy baz
+Formosa	-26.18	-58.17	09/34014	Ciudad de Formosa|Formoza|farmwsa|forumosa|fu mo sa|fwrmwza|pharamosa|phormosa|poleumosa|pormosa|pwrmwsh
+Lanús	-34.71	-58.39	01/06434	Lanusas|la nu si|lanusa|lanuseu|lanusi|lanws|ranusu
+La Plata	-34.92	-57.95	01/06441	Eva Peron|La Plat|La-Plata|La-Plata shaary|La-Platae|Laplata|Urbs Platensis|la palata|la pu la ta|lablata|lap lata|lapeullata|rapurata
+Ciudad de Las Heras	-32.85	-68.84	13	Kiudad De Las Kheras
+Berazategui	-34.77	-58.21	01/06091	Berasategi|Berasategija|Berasategis|Berasategs|Berazategi|Berazatekoui|barajhategu'i|barmojategu'i|be ras teki|bei la sa te ji|belasategi|berajategi|berajategyu'i|berajatuyi|brasatyy|byrazatyghy|byrazatyjwy|perasttekuy
+La Rioja	-29.41	-66.86	12/46014	A Rioxa|Ciudad de La Rioja|La Riocha|La Rioja llaqta|La Riokha|La Rioxa|La-Riokha|La-Ryjokha|Larjoha|Rioja|Riokha|la li ao ha|la ri'oja|la riyoha|la riyoja|la rywja|la rywkha|la rywkha  arzhantyn|lalioha|lh rywhh
+San Luis	-33.29	-66.32	19/74056	Ciudad de San Luis|San Luisas|San-Luis|Sanctus Ludovicus|saina lu'isa|san lwys|san lwyys|san-luisi|sana lu'isa|sani luwisi|sanlu-iseu|sheng lu yi si
+San Miguel	-34.54	-58.71	01/06760	San Migel|san myghyl  bwyns ayrs|san mygwyl|sheng mi ge er
+Ituzaingó	-27.59	-56.69	06/18084	Itusaingo|aytwzaynghw|aytwzayngw|itouzaingu|ituja'ingo
+Catamarca	-28.47	-65.79	02/10049	Katamarka|San Fernando del Vale de Katamarka|San Fernando del Valle de Catamarca|San Fernando del Valye de Katamarka|San-Fernando-del'-Vaje-de-Katamarka|San-Fernando-del'-Val'e-de-Katamarka|San-Fernando-del'-Valle-de-Katamarkae|ka ta ma ka|katamaraka|katamarika|kyatamarka|qtmrqh|san frnandw dyl faly dy katamarka|san frnandw dyl wyla dy katamarka|san frnandwdl wlh dkatamarka|sanpeleunandodelbayedekatamaleuka
+Río Cuarto	-33.13	-64.35	05/14098	Ciudad de Rio Cuarto|Rio Kuartas|Rio Kuarto|Rio Kvarto|Rio-Kuarto|Rio-Kvarto|li ao kua er tuo|liokualeuto|ri'o koyarto|ri'o ku'arato|riyo kuwarito|riyo kvarto|ryw kwartw|ryw kwartw  qrtbt
+Balvanera	-34.61	-58.40	07/02003
+Moreno	-34.63	-58.79	01/06560	mo lei nuo|mwrnw|mwrynw
+Concordia	-31.39	-58.02	08/30015	Konkordia|Konkordija|Konkordiya|kanakardiya|kang ke di ya|knkwrdya|konakoradi'a|konakordiya|kongkoleudia|konkorudia|kwenikweridiya|kwnkwrdya|kwnkwrdya  antry ryws|qwnqwrdyh
+Comodoro Rivadavia	-45.86	-67.49	04/26021	Comodoro|Kommodoro Rivadavija|Komodoro Rivadavija|Komodoro Rivadaviya|Komodoro-Rivadavija|Komorodo Rivadavia|komodololibadabia|komodoro ribhadabhiya|komodoro rivadavi'a|kwemodoro rivadaviya|kwmwdwrw ryfadafya|kwmwdwrw rywadawya|li wa da wei ya hai jun zhun jiang cheng|qwmwdwrw rybdbyh
+Belgrano	-34.56	-58.46	07/02013	Barrio Belgrano|Belgranas|belgeulano dong|berugurano
+San Nicolás de los Arroyos	-33.33	-60.21	01/06763	San Nicolas|San Nikolas de los Arojos|San Nikolas de los Arojosas|San Nikolas de los Aroyos|San-Nikolas-de-los-Arrojos|saina nikolasa de losa aroyosa|saina nikolasa di losa aroyosa|san ni ko lasdelo sxar ro yos|san nykwlas dh lws arwys|san nykwlas dy lws arwwyws|san nykwlas dy lws arwyws|san'nikorasuderosuaroyosu|sheng ni gu la si
+Isidro Casanova	-34.70	-58.59	01/06427	Isidro Kazanova|Isidro-Kasanova|Isidrokasanova|Isıdro Casanova|aysydrw kasanwfa|aysydrw kasanwwa|isideulo kasanoba|isidra kasanobha|isidro kasanova|isidro kesanovha|isidro kyasanova|isitra kasanova|xisi dor ka sa nowa|yi xi de luo ka sa nuo wa
+Rawson	-31.58	-68.54	18/70070	Ravson
+San Rafael	-34.62	-68.33	13/50105	San Rafaelis|San-Rafaehl'|San-Rafael'|saina raiphela|saina raphela|san rafayl|san rafayyl  mndwza|san rafyl|san-rapaeli|sana raphayela|sanrafaeru|sheng la fei er
+Tandil	-37.33	-59.14	01/06791	Tandil'|Tandilis|tan di er|tandila|tandiru|tandyl|tndyl
+Ezeiza	-34.85	-58.52	01/06270	Ehseisa|Jose Maria Ezeiza|Ministro Pistarini|ai sai sa|asysa|ayzyza|eje'ija|eseisa|eze'iza|izi'a
+Mendoza	-32.89	-68.85	13/50028	Capital megye|Ciuda de Mendoza|Ciudad de Mendoza|Mendos|Mendosa|Mendosae|Mentosa|Vila de Mendoza|men do sa|men duo sa|mendoja|menidoza|mndwsh|mndwza|myndwza
+Villa Lugano	-34.68	-58.47	07/02008	Vilja Luganas
+Lomas de Zamora	-34.76	-58.40	01/06490	L. de Zamora|lomasa de jamora|lomasa de zamora|lomasi de zamora|lwmas dy zamwra|lwmas dy zamwraa|romasudesamora
+San Juan	-31.54	-68.53	18/70028	Ciudad de San Juan|Lalawigan ng San Juan|San Chuanas|San Juan de la Frontera|San Khuan|San Xuan|San-Khuan|Sanctus Ioannes a Cuio|saina ju'ana|san jwan|san khwan|san khwan  alarjntyn|san khwan  arzhantyn|san-khuani|sana juyana|sanfuan|sanhuan|sani wani|sheng hu an
+Castelar	-34.65	-58.64	01/06568	Kastehlar|Kastelar|Kastelara|Kastelaras|ka si te la er|kaseutela|kastellar|kastlar|kastylar|kasuteraru|kyastalar|kyastela
+San Justo	-34.68	-58.56	01/06427	San-Khusto|saim jasato|saina justo|san khwstw|sana justo|sanfusuto|sn khwstw
+Santa Rosa	-36.62	-64.29	11/42021	Ciudad de Santa Rosa|Sancta Rosa|Santa Rosa de Toaj|Santa Rosa de Toay|Santa-Rosa|sanita roza|santa roja|santa roza|santa rwsa|santa rwsa  la pampa|santa rwza|santa rwza  la bamba|santalosa|santarosa|sheng luo sha|snth rwsh
+Morón	-34.65	-58.62	01/06568	6 de Septiembre|Seis de Septiembre|mo long|molon|morona|moroni|mwrwn|mwrwn  bwyns ayrs
+Zárate	-34.10	-59.02	01/06882	General J.F. Uriburu|General Jose F. Uriburu|General Uriburu|Sarate|jarate|sa la te|srath|zaraty  bwyns ayrs
+Burzaco	-34.83	-58.40	01/06028	bu er sa ke|bwrsakw|bywrzakw
+Trelew	-43.25	-65.31	04/26077	Trelju|te lei li wu|teulelle-u|torereu|trlyw|trylyw
+Luján	-34.57	-59.11	01/06497	Lukhan|Luxan|lu han|lujana|lukhani|lukxwani|lwjan|lwkhan|ruhan
+Villa Mercedes	-33.68	-65.46	19/74035	Vila Mersedes|Vilja Mersedesas|biyameleusedeseu|fyla mrsyds  san lwys|mei sai de si zhen|vilia-mersedesi|wyya mrsds|wyzh mrsds
+Río Gallegos	-51.63	-69.25	20/78021	Gallegos|Puerto Gallegos|Puerto Rio Gallegos|Rio Galegos|Rio Galjegosas|Rio Galyegos|Rio-Gal'egos|li ao jia ye ge si|liogayegoseu|ri'o galegosa|ri'o gyalegosa|rio-galiegosi
+Cipolletti	-38.93	-67.99	16/62042	Chipolletti|Cipoletis|Cipoletti|Cipolleti|kybwlyty|sypwyty|xi bo lie di|zypwlty
+San Carlos de Bariloche	-41.15	-71.31	16/62021	Bariloce|Bariloche|San Karlos de Bariloce|San Karlos de Bariloche|San-Karlos-de-Bariloche|barylwchh|barylwtshy|sankaleulloseudebalilloche|sheng ka luo si-de ba li luo qie
+Villa María	-32.41	-63.24	05/14042	Vilja Marija|Villa-Marija|bhila mariya|biramaria|fyla marya|ma li ya zhen|vila mari'a|vila mariya|vilia-maria|wyla marya|wyya marya|wyzh mryh
+Pergamino	-33.89	-60.57	01/06623	byrghamynw|peragamino|perugamino|prgamynw
+Reconquista	-29.15	-59.65	21/82049	Rekonkista|rekonkisuta|rikanakoyesta|rikaunakavisata|rikonkista|rikwenikiwisita|rkwnkwyysta
+San Vicente	-35.02	-58.42	01/06778	San-Visente|saim visainte|saina visente|san fysynty|sana bhisente|sanbisente|sani visenite|sn wysnth
+Olavarría	-36.89	-60.32	01/06595	Olavarija|Olavarrija|ao la wa li ya|awlafarya|awlawarya|olabharriya|olavari'a|olavaria|olavarriya|orabaria|xo la bar ri xa
+Rafaela	-31.25	-61.49	21/82021	Rafaehla|la fei la|ra fa xela|rafaera|rafayla|rafayyla|rafyla|rapaela|raphela
+Berisso	-34.87	-57.88	01/06098	Berisas|Beriso|Berissoo|brysw|byrysw
+Junín	-34.59	-60.95	01/06413	Chuninas|Khunin|funin|hu ning|junina|jwnyn|khunini|khwnyn
+San Ramón de la Nueva Orán	-23.14	-64.32	17/66126	Oran|San Ramon de la Nueva Oranas|San-Ramon-de-la-Nuehva-Oran|ao lan|san ramwn dh la nwywa awran|san-ramon-de-la-nueva-orani|sanlamondelanuebaolan|whran  salta
+Campana	-34.16	-58.96	01/06126	Kampana|kaimpana|kambana|kanpana|kyampana|kympana
+Monte Chingolo	-34.73	-58.35	01/06434	Monte-Chingolo|meng te qin ge luo|mwnth chyngwlw|mwnth chynqwlw|mwnty shynghwlw|mwnty shynjwlw
+Mar del Tuyú	-36.57	-56.69	01/06420	Mar del' Tuju|mar dl twyw|mar dyl twyw|mara dela tu'i'u|mara dela tuyu|maruderutouyu
+San Martín	-33.08	-68.47	13/50098	General San Martin|San-Martin|saina maratina|saina martina|san martyn|sana martina|sani maritini|sanmarutin|sheng ma ding|sn mrtyn
+Presidencia Roque Sáenz Peña	-26.79	-60.44	03/22021	Presidensija Roke Saens Penja|Presidente Roque Saenz Pena|Prezidensija Rok'e Saehns Penja|Roque Saenz Pena|brysdns rwky saynz bynya|luo ke sa en si pei ni ya zong tong cheng|praisidainsi'a roke sa'enaza pena|presidenasiya roka sa'inaja pena|presidensiya roka sa'enza pena|pureshidenshiarokesaensupenya|rwkh saynz pnya
+Remedios de Escalada de San Martín	-34.73	-58.40	01/06434	R. de Escalada|Remedios de Escalada
+Pilar	-34.46	-58.91	01/06638	bylar|pilara|piraru|plar|pylar
+Bella Vista	-34.57	-58.69	01/06760	B. Vista|Buena Vista
+Gualeguaychú	-33.01	-58.52	08/30056	Gualeguaicu|Gualeguajchu|gavelegava'icu|gu'elegu'ayacu|gua lai gua yi qiu|gualeguaichu|guareguaichu|guyaleguya'icu|gwalegwayicu|gwalgwaychw|gwalygwayychw|jywlyjyashw  antry ryws
+Barracas	-34.65	-58.38	07/02004	Barakas|barakasu
+Gobernador Gálvez	-33.03	-60.64	21/82084	Galvez|Villa Gobernador Galvez
+Chimbas	-31.49	-68.53	18/70042	Cimbas|chinbasu|chmbs|chymbas|cimabasa|cimbasa|tshymbas
+Necochea	-38.55	-58.74	01/06581	Nekoceja|Nekochea|naikoce'a|nei ke qie a|nekoceya|nkwchya|nykwchya|nykwtshya
+General Roca	-39.03	-67.58	16/62042	Cheneral Roka|Ciudad de General Roca|Fuerte General Roca|Kheneral'|hnrl rwqh|jnral rwka  ryw nyghrw|khnral rwka|luo ka jiang jun shi
+Venado Tuerto	-33.75	-61.97	21/82042	Neuken|Venado Touerto|Venado Tuertas|bei na duo tu ai tuo|fynadw tywrtw|wanadw twrtw
+Don Torcuato	-34.49	-58.63	01/06805	Don Torkuato|dwn twrkwatw|tang tuo er kua tuo
+Goya	-29.14	-59.26	06/18070	Goja|Gojja|gaya|go'a|gwya|jwya
+Villa Carlos Paz	-31.42	-64.49	05/14091	Karlos-Paz|Vil'ja-Karlos-Pas|Vilja Karlos Pasas|Vilya Karlos Pas|fyla karlws baz|ka luo si pa si zhen|wyya karlws pas
+Concepción del Uruguay	-32.48	-58.23	08/30098	Konseps'jon-del'-Urugvaj|Konseps'on-del'-Urugvaj|Konsepsi del Uruguay|Konsepsion del Urugvajus|Konsepsyon del Uruguay|Konsepsyon del Uruguway|Konsepsyon del Urugvay|Konsepsyon del Urugway|Konsepsyon del Uruqvay|kanasepasana dela uruguye|knspsywn dl awrwgway|konasepasi'ona dela urugave
+General Pico	-35.66	-63.76	11/42105	Cheneral Pikas|General Piko|Generali Piko|Pico|hnrl pyqw|janarala piko|jenarela piko|jnral pykw|jnrl pykw|jynral bykw|khnral pykw|pi ke jiang jun zhen
+Chivilcoy	-34.90	-60.02	01/06224	Chivilkoj|Chivilkoy|Civilkoy|chibirukoi|chywlkwy|chywylkwy|cibhilakaya|civilaka'i|civilakoya|qi wei er ke yi|tshyfylkwy
+Azul	-36.78	-59.86	01/06049	Asul'|Asulis|a su er|ajula|asuru|aswl|azula|azwl
+Puerto Madryn	-42.77	-65.04	04/26007	Madryn|Madrynhyd|Madrynhȳð|Porth Madryn|Pouerto Madrin|Puehrto-Madrin|Puerto Madrinas|Pureto Madrin|bwyrtw madryn|ma de lin gang|pi'urato madarina|puerutomadorin
+Punta Alta	-38.88	-62.08	01/06182	Punta-Al'ta|bwnta alta|peng ta a er ta|puntaalta|puntaaruta|puta alata|pwnta alta
+Ensenada	-34.86	-57.91	01/06245	Ehnsenada|ainasenada|ansnada|ansynada|enasenada
+Mercedes	-34.65	-59.43	01/06532	Mercedo|Mersedes|Mersedesas|marasidiza|marsidija|mei sai de si|merisedesi|merusedesu|mrsds  bwynws ayrs
+Santa Lucía	-31.54	-68.50	18/70098	Santa Lusiya|Santa-Ljusija|sanita lusiya|santa lusi'a|santa lwsya|santarushia
+Banfield	-34.75	-58.39	01/06490	Banfild|ban fei er de|banfierudo|banfyld|banfyld  bwyns ayrs|banpildeu
+Tartagal	-22.52	-63.81	17/66056	Tartagalis|ta ta jia er|taratagala|tartagala|tartghal|tarutagaru|trtgl
+Sarandí	-34.68	-58.35	01/06035
+Hurlingham	-34.59	-58.63	01/06408	28 de Septiembre|Khurlingem|haralighama|haringamu|harlingahaima|harlinhyama|hrlyngham|hwrlynghham
+Santo Tomé	-31.66	-60.77	21/82063
+San Francisco	-31.42	-62.08	05/14140	San Fransiskas|San Fransisko|San-Francisko|saina phransisako|saina phransisko|san fransskw|san fransyskw|san fransyskw  qrtbt|sana phransisako|sanfuranshisuko|sheng fu lang xi si ke|sn prnsysqw
+El Palomar	-34.62	-58.60	01/06760
+San Pedro de Jujuy	-24.23	-64.87	10/38063	San-Pedro-de-Zhuzhuj|saina pedro de jujuya|saina pedro di juju'e|san bydrw dy jwjwy|san pdrw d jwjwy|san pydrw dy jwjwy|sana pedro de juju'i|sanpedorodefufui
+Colón	-32.22	-58.14	08/30008	Kolon|kalana|kolana|kolona|koron|kweloni|kwlwn
+Colegiales	-34.57	-58.45	07/02013
+Ushuaia	-54.81	-68.32	23/94014	Ousouaia|Owsuaya|Ushuaja|Usuaja|Usuaya|Usvaja|ashwya|awshwaya|awshwayya|awswaya|usu'a'i'a|usu'aya
+Oberá	-27.49	-55.12	14/54091	Yerbal Viejo|ao wei la|awbra|awbyra
+Caleta Olivia	-46.45	-67.52	20/78014	Kaleta Olivia|Kaleta Olivija|Kaleta-Olivija|ka lai ta ao li wei ya|kalta awlywya
+Eldorado	-26.40	-54.62	14/54042	Ehl'dorado|ailadorado|aldwradw|eladorado|erudorado
+Río Tercero	-32.18	-64.11	05/14161
+Los Polvorines	-34.50	-58.71	01/06515	Los Palverines|Polvorines
+Río Grande	-53.79	-67.71	23/94007	Rio Grande pa Eldlandet|Rio-Grande|li ao ge lan de|liogeulande|ri'o grande|riyo grande|ryw ghrandy  tyyra dyl fwyghw|ryw grandh  tyra dl fwygw
+Plottier	-38.97	-68.23	15/58035
+Tres Arroyos	-38.38	-60.28	01/06833	Tres Arojosas|Tres Arrojos|te lei si a luo yue si|tresa aro'osa|tresa eroyosa|trs arwyws|trys arwyws
+Barranqueras	-27.48	-58.94	03/22140	ba lan ke la si|barankywras
+Yerba Buena	-26.81	-65.30	24/90119	Jerba-Buehna|iyaraba buyena|yaraba bu'ena|yeraba bu'ena|yeriba buwana|yrba bwyna|yrba bwyyna|yrbawnh
+Libertador General San Martín	-23.81	-64.79	10/38035	General San Martin|Ledesma|Libertador-Kheneral'-San-Martin|lbrtadwr jnrl san martyn|libaratadora janarala saina maratina|libartadara jenarala sana martina|libartadora janarala saina martina|lybrtadwr jnral san martyn
+Viedma	-40.82	-63.00	16/62007	V'edma|V'edmae|Vedma|Vjedma|beiyd ma|bhiyedama|bie de ma|biedeuma|biedoma|fydma|vi'edama|viyedima
+Tafí Viejo	-26.73	-65.26	24/90105	Tafi|Tafi-V'ekho|tafy fyykhw|tafy wyjw|tafy wykhw|taphi bhiyejo|taphi vi'ejo
+Boedo	-34.63	-58.42	07/02005	Boedas
+Palpalá	-24.26	-65.21	10/38042	balbala|palapala|parupara
+Centenario	-38.83	-68.13	15/58035	Colonia Centenario
+San Lorenzo	-28.13	-58.77	06/18126
+San Pedro	-33.68	-59.67	01/06770	San-Pedro|saim pedaro|saina pedro|san bydrw|sana pedro|sanpedoro|sn pdrw
+Cutral-Có	-38.93	-69.23	15/58035	Cutrai-Co|Eva Peron
+Chacabuco	-34.64	-60.47	01/06210	Cakabuko|Chakabuko|cakabukwe|chakabwkw|tshakabwkw
+San Isidro	-34.47	-58.52	01/06756	San-Isidro|saim isidro|saina isidro|san aysydrw|san'ishidoro|sana isidro|sheng yi xi de luo
+Balcarce	-37.85	-58.26	01/06063	Bal'karse|Balkarbe|ba er ka sai|balakarase|balakarsa|balkarsh|balkarsy|barukaruse
+Villa Constitución	-33.23	-60.33	21/82028	Vil'ja Konstitus'on|Villa Constituicao|Villa Konstituciondagy|Villa Konstituciondigi|Villai Konstitusjon|bhila kanastiti'usiyana|fyla dy kwnstytwsywn|kong si di tu xi weng zhen|vila hhigewethi|vila sanvidhana|vila savidhana|wyya kwnstytwsywn
+Paso de los Libres	-29.71	-57.09	06/18119	basw dy lws lybrys|paso de losa libresa|paso di lasa libresa|pasw d lws lybrys
+Villa Ángela	-27.58	-60.71	03/22098	Vil'ja Anzhela|Vilja Anchela|Villa Anzhela|Villai Anzhela|an ji la zhen|bhila enjela|fyla anjyla|vila ainjela|vila enjela|wyla anjyla|wyya ankhla
+Villa de Mayo	-34.50	-58.68	01/06515	C. de Mayo
+General Pacheco	-34.45	-58.64	01/06805	Kheneral'-Pacheko|jnral batshykw|khnral pachykw|pa qie ke jiang jun zhen
+Nogoyá	-32.39	-59.79	08/30077	Nogoja|nuo ge ya|nwgwya|nwjwya
+Chilecito	-29.16	-67.50	12/46042	Chilesito|Cilesitas|Cilesito|chireshito|chylsytw|chylysytw|qi lai xi tuo|tshylysytw|zylsytw
+Nueve de Julio	-35.44	-60.88	01/06588	9 de Julio|Nev-de-Khulio|Nuehve de Khulio|nu'eve de juli'o|nu'eve de juliyo|nuyebhe de juli'o|nwh d zhwlyw|nwyfy dy khwlyw
+Cañuelas	-35.05	-58.76	01/06134	Kanjuehlas|Kanuelas|kainu'elasa|kanu'elasa|kanuerasu|kanuwelasi|kanwylas|kyanuyelasa
+Tortuguitas	-34.48	-58.75	01/06515	Tortugitas|tuo er tu ji ta si|twrtwgytas|twrtwqytas|twrtywghywtas
+Valentín Alsina	-34.67	-58.41	01/06434	Alsina|V. Alsina|Valentin-Al'sina|Valentyn-Al'sina|Villa Alsina|ba lun ting a er xi na|falntyn alsyna|walntyn alsyna  bwynws ayrs
+Pocito	-31.68	-68.58	18/70070
+Alta Gracia	-31.65	-64.43	05/14147	Al'ta-Gracija|Al'ta-Grasija|Alta Grasija|alata gresi'a|alta ghrasya|alta grasya|alta gresiya|shang ge la xi ya
+Trenque Lauquen	-35.97	-62.73	01/06826	T. Lauquen|Trenke Lauken|te lun ke lao ken|trenake la'ukuyena|trenaki'u la'uki'una|trenakyu la'ukena|trnkh laywkn|trynkh lawkwn|trynkyw laykywn
+Chascomús	-35.58	-58.01	01/06218	Chaskomus|casakomasa|casikwemusi|caskomasa|chaskwmas|chaskwmws|chasukomusu|cyaskomasa|tshaskwmws
+Pinamar	-37.11	-56.87	01/06644	Balneario Pinamar|bynamar|pinamara|pinamaru|pynamawr|pynamaz
+Bragado	-35.12	-60.49	01/06112	biragado|bragadw|braghdw|bu la jia duo|buragado
+Retiro	-34.58	-58.38	07/02001	Retiras|lei di luo
+Ingeniero Pablo Nogués	-34.48	-58.71	01/06515
+Alderetes	-26.82	-65.14	24/90014
+Tunuyán	-33.58	-69.02	13/50119	Tunujan|tnwyan|tounuyan|tunuyam|tunuyana|tunuyani|twnwyan|twynwyan
+San Vicente	-26.62	-54.13	14/54112
+General Güemes	-24.67	-65.05	17/66049	General Gueemes|General Gemes|General Martin M. de Guemes|General Martin Miguel de Guemes|Generali Gemes|Guemes|janarala gu'emesa|jenarela guyemesa|jnral ghwyms|jnrl gwymz|zhnral gwymz
+San José de los Cerrillos	-24.90	-65.48	17/66035	Cerrillos|Serillos|Serril'os|Serrillos|serijosu|serilosa|serilosi|srylws|syrylws
+Haedo	-34.64	-58.59	01/06568	M.J. Haedo|Mariano J. Haedo
+San Antonio de Padua	-34.66	-58.70	01/06539	San-Antonia-deh-Padua|San-Antonio-de-Padua|san antwnyw dh padwa|san antwnyw dy badwa|sheng an dong ni ao de pa du wa
+Santos Lugares	-34.60	-58.54	01/06840	S. Lugares|santws lwgars|sheng lu jia lei si
+Juan José Castelli	-25.95	-60.62	03/22063	Castelli|Colonia Castelli|Huan Hose Kastelli|J.J. Castelli|Khuan Khose Kastelli|ju'ana hose kasteli|ju'ana jose kasateli|juyana jose kasteli|khwan khwsh kastly|khwan khwsyh kastyly
+Pehuajó	-35.81	-61.90	01/06609	Peouacho|Peuakho|byhwakhw|pehu'ajo|pehuyajo|pei wa huo|peuaho|phwakhw|pyhwajw
+Curuzú Cuatiá	-29.79	-58.05	06/18035	Kurusu Kuatia|Kurusu Kvatija|Kuruzu Kwatiya|karuju ku'etiya|ku lu su kua di ya|kuruju kuyatiya|kuruzu ku'ati'a|kuruzu kuwatiya|kuruzukuatia|kwrwsw kwatya|kwrwzw kwatya
+Jesús María	-30.98	-64.09	05/14021	Jesus-Maria|Khesus-Marija|jesasa mariya|jisasa mari'a|jisasa mariya
+Cañada de Gómez	-32.82	-61.40	21/82056	Ciudad Evita|Ciudad de Gomez|Kanada de Gomes|Kanada de Gomez|Kanada-de-Gomes|kanada d gwmz|kanada de gameja|kanada de gomeza|kanyda dy jwmyz
+Esperanza	-31.45	-60.93	21/82070	Ehsperansa|Esperanca|asbyranza|aspranza|ayspyranza|esaperanaja|esaperanza|esperanja|esuperansa
+Lobos	-35.19	-59.10	01/06483	lobosa|lobosi|lwbws|robosu
+General Alvear	-34.98	-67.70	13/50014	Colonia de General Alvear|General Al'vear|Generali Al'vear|janarala alavi'ara|janarala alviyara|jenarela alabhiyara|jnral alfyr|jnral alwyr|jnrl alwyyr|zhnral alwyar
+Baradero	-33.81	-59.50	01/06070	baradrw|baradyrw
+Bell Ville	-32.63	-62.69	05/14182	Bell-Vil'|bei er wei er|bela bhila|bela vila|bl wyl|byl fyl|byl wyl
+Rivadavia	-33.19	-68.46	13/50084	Rivadavija|ribadabia|ribhadabhiya|rivadavi'a|rivadaviya|ryfadafya|rywadwya
+San José de Metán	-25.50	-64.97	17/66112	Estacion Metan|Metan|San-Khose-de-Metan|saim hose de metana|saina josa de metana|san khwsh d mtan|san khwsyh dy mytan|sana hose de metana|sani hose de metani
+Miramar	-38.27	-57.84	01/06280	miramara|miramari|miramaru|myramar|myramawr
+Salto	-34.29	-60.25	01/06714	M. Ugarte|Marcelino Ugarte|salato|saltw|saruto
+Villa Santa Rita	-34.61	-58.48	07/02011
+Pontevedra	-34.75	-58.70	01/06539	bwntyfydra|peng te wei de la
+Gualeguay	-33.14	-59.31	08/30049	Gualegaj|Gualeguajus|gavelega'i|gu'elegaya|gua lai gua yi|guaregai|guyalega'i|gwalgway|jwaljway
+Lincoln	-34.87	-61.53	01/06469	Linkol'n|Linkoln|linakana|linikeni|linkana|lnkn|lynkln|lynkwln|rinkan
+Coronel Suárez	-37.46	-61.93	01/06203	Koronel Suarez|Koronel'-Suarez|Polkovnik Suares|Polkovnik Suarez|karanala su'areza|karnala su'areza|karnela suyareja|krnl swarz|kwrwnyl swryz
+Aguilares	-27.43	-65.61	24/90077	Agilares|agiraresu|agu'ilaresa|agylarys|ajwylarys|aygylarys|egu'ilaresa
+Caucete	-31.65	-68.28	18/70035	Kausete|Villa Colon|kao sai te|kasete|kawsth|kawsyty
+Granadero Baigorria	-32.86	-60.72	21/82084	Granadero Baigorrio|Paganini
+Quitilipi	-26.87	-60.22	03/22133	Kutilipi|kitilipi|kitiripi|ku'itilipi|kvitilipi|kwytylyby|kwyytylypy
+Puerto Iguazú	-25.60	-54.57	14/54063	Eva Peron|Iguassu|Iguazu|Puehrto-Iguasu|Puerto Aguirre|Puerto Iguasu|Puerto Igvasu|Puerto-Iguasu|bwyrtw jwasyw|pueleutoigwasu|pwrtw ywasw|yi gua su gang
+Villaguay	-31.87	-59.03	08/30113	Vil'jaguaj|bhilaguye|bijaguai|fylajway|vilagu'e|vilagwayi|wylagwyy
+Casilda	-33.04	-61.16	21/82014	Kasil'da|Kasilda|kashiruda|kasilada|kasylda
+San Isidro	-28.46	-65.72	02/10112	San-Isidro|saina isidro|san asydrw|san ayzydrw|san'ishidoro|sana isidro
+General José de San Martín	-26.54	-59.34	03/22084	Cheneral Chose de San Martinas|Colonia Zapallar|El Zapallar|General Khose de San Martin|General San Martin|General Xose de San Martin|Jeneraal Jose de San Martin|Jenerali Jose de San Martin|Zapallar|aljnral khwsyh dy san martyn|janarala jose de saina maratina|janarala jose de saina martina
+San Carlos de Bolívar	-36.23	-61.12	01/06105	Bolivar|San Karlos de Bolivar|San-Karlos-de-Bolivar|saina karalosa di bolivara|saina karlosa de bolivara|san karlws d bwlywar|san karlws dy bwlyfar|san karlws dy bwlywr|sana karlosa de balibhara|sani karilosi de bolivari|sankarurosudeboribaru
+San Lorenzo	-24.74	-65.49	17/66028	Villa San Lorenzo
+Zapala	-38.90	-70.07	15/58112	Sapala|japala|sa pa la|sapara|zabala|zpala
+Villa Regina	-39.10	-67.08	16/62042
+Tigre	-34.43	-58.58	01/06805	Las Conchas
+Famaillá	-27.05	-65.40	24/90028	Famail'ja|famaija|famayla|famayyla|famyla|phama'ila|phamaila
+Chajarí	-30.75	-57.98	08/30028
+Mercedes	-29.18	-58.08	06/18105	Mersedes|Mersedesas|marasidiza|marsidija|mei er sai de si|merisedesi|merusedesu|mrsds|mrsyds
+Arrecifes	-34.06	-60.10	01/06077	Arresifes|Bartolome Mitre|areshifesu|aresiphasa|aresiphesa|arsyfs|arysyfs|arysyfys
+Saladillo	-35.64	-59.78	01/06707	Saladil'o|saladilo|saladylw|saradiryo|sladylw
+Dolores	-36.32	-57.68	01/06238	dolorasa|doloresa|doloresi|dororesu|dwlwrs|dwlwrys
+Apóstoles	-27.91	-55.75	14/54007
+Ramallo	-33.49	-60.01	01/06665	Ramalo|ramallw|ramalw|ramaro
+Villa General San Martín	-31.44	-68.52	18/70091	San Martin|Villa Kheneral' San-Martin|bhila jenarela sana martina|birahenerarusanmarutin|fyla jnral san martyn|vila janarala saina maratina|vila janarala saina martina|wyla jnral san martyn|wyla jnrl san martyn
+Rosario de la Frontera	-25.80	-64.97	17/66140	rosari'o de la phrantera|rosari'o de la phronatera|rosariyo de la phrontera|rwsaryw dy la frwntyra|rwzaryw dl frwntyra
+San Vicente	-27.00	-54.48	14/54056
+Garupá	-27.48	-55.83	14/54028
+Gobernador Virasora	-28.05	-56.03	06/18168	Gobernador Ingeniero Valentin Virasoro|Gobernador Virasoro|Vuelta del Ombu
+Esquel	-42.91	-71.32	04/26035	Ehskel'|Eskelis|ai si ke er|ayskywl
+Adrogué	-34.80	-58.38	01/06028	Adroge|adrwghy|adrwgw|adrwjy|bu yi nuo si ai li si
+Cruz del Eje	-30.73	-64.80	05/14028	Krus del' Ehkhe|kruja dela eja|kruza dela eje|kruza dela eza|krwz dl akhh|krwz dyl aykhy
+Machagai	-26.93	-60.05	03/22168	Macagai|Machagaj|macaga'i|macagayi|machagay|machagayy|matshajay
+Pichanal	-23.32	-64.22	17/66126
+Villa Dolores	-31.95	-65.19	05/14133	Dolores|duo luo lei si zhen|fyla dwlwrys
+Termas de Río Hondo	-27.49	-64.86	22/86147	Banos|Las Termas|Las Termas de Rio Hondo|Termas del Rio Hondo|Termas-de-Rio-Ondo|taramasa de ri'o hondo|tarmasa de riyo hondo|teramasa de ri'o hando|terimasi de riyo honido|trmas d ryw hndw|tyrmas dy ryw hndw
+Charata	-27.22	-61.19	03/22028	Carata|Charatas|cha la ta|sharata
+Tristán Suárez	-34.89	-58.57	01/06270	T. Suarez
+Allen	-38.98	-67.83	16/62042	alyn  ryw ngrw
+Malargüe	-35.48	-69.59	13/50077	Malarguee|Malargoue|Malargueh|Malarguje|Villa Malargue|ma la gui|malaragu'e|malaraguye|malaragve|malarghwyh|malargwyh|malarige
+Leandro N. Alem	-27.60	-55.32	14/54070	L.H. Alem Leandro|li'aindro aina. alema|li'endro ena. elema|liyendro ena. alema|lyandrw ayn. alm|lyandrw n. alm|lyandrww n. alm|reandoroNaremu
+Capitán Bermúdez	-32.82	-60.72	21/82119	Juan Ortiz|Villa Cassini
+Las Breñas	-27.09	-61.08	03/22105	Las-Bren'jas|las brynas|lasa barenasa|lasa brenasa|lasi birenasi
+Muñiz	-34.56	-58.71	01/06760
+Fontana	-27.42	-59.04	03/22140
+Cinco Saltos	-38.82	-68.06	16/62042
+Esquina	-30.01	-59.53	06/18049	Ehskina|Eskina|askwyna|askyna|esaku'ina|eskvina|esukina|isaka'ina
+Rawson	-43.30	-65.11	04/26077	Rausonopolis|Roson|Rosona|Rosonas|Rouson|Ruosuons|lauson|luo sen|ra'usana|rasana|rauson|ravsoni
+Rosario de Lerma	-24.99	-65.58	17/66147	rosari'o de larma|rosari'o de lerama|rosariyo de larma|rosariyo de lerima|rwsaryw dy lyrma|rwzaryw dl lrma
+Colón	-33.90	-61.10	01/06175	Kolon|kolona|koron|kweloni|kwlwn
+Carmen de Patagones	-40.80	-62.98	01/06602	Karmen de Patagones|Karmen-de-Patagones|Patagones|karamena de paitagonasa|karmena de paitagonesa|karmena de pyatagonesa|karmn d patagwns|karmn dy bataghwnys|qrmn dh ptgwns
+Villa Nueva	-32.43	-63.25	05/14042
+Luján de Cuyo	-33.04	-68.88	13/50063	Lujan|Lujan de Kuyo|Lukhan-de-Kujo|luhani de kuyo|lujana de kuyo|luzana de kuyo|lwhan dy kwyw
+Mar de Ajó	-36.73	-56.68	01/06420	Balneario Mar de Ajo
+Profesor Salvador Mazza	-22.05	-63.69	17/66056	Pocitos|Salvador Maza|Salvador Mazza
+Pico Truncado	-46.80	-67.96	20/78014	Pico Troncado|Piko Trunkadas|Piko Trunkado|pyqw trwnqdw
+Victoria	-32.62	-60.15	08/30105	Viktorija|wei duo li ya
+Las Flores	-36.01	-59.10	01/06455	las flwrs|las flwrys|lasa phaloresa|lasa phloresa|rasufuroresu
+Jardín América	-27.04	-55.23	14/54098	Chardin Amerika|jrdyn amyrka
+La Calera	-31.35	-64.34	05/14021
+Tres Isletas	-26.34	-60.43	03/22091	Tres Isdeta|tresa a'isaletasa|tresa isaletasa|tresa isletasa|trys asltas|trys aslytas
+Las Heras	-46.54	-68.93	20/78014	Colonia Las Heras
+La Paz	-30.74	-59.65	08/30070	La-Paz|la paja|la paza|labaz|lapaz|rapasu
+Monte Caseros	-30.25	-57.64	06/18112	Monte Kaseros|Monte Kaserosas|mante kaserosa|meng te ka sai luo si|monite kaserosi|monte kaiserosa|monte kaserosa|mwnth kasrws|mwnty kasyrws
+Coronel Brandsen	-35.17	-58.24	01/06119	Brandsen|Colonel Brandsen|Kolonel Brandsen|Kolosel Brandsen|Kornel Brandsen|Kornel' Brandsen|Korosel Brandsen|Oberst Brandsen|Polkovnik Brandsen|karanala brandasena|karnala brandasena|karnela bryandasena
+Pérez	-33.00	-60.77	21/82084
+La Unión	-34.88	-58.54	01/06270	Union Ferroviaria
+Marcos Juárez	-32.70	-62.11	05/14063	Markos Khuares|marakosa ju'areza|markosa ju'areza|markosa juyareja|markws jwarz|markws khwars|markws khwarz
+Colonia Caroya	-31.02	-64.06	05/14021	Caroya
+Embarcación	-23.21	-64.10	17/66056
+Veinticinco de Mayo	-35.43	-60.17	01/06854	25 de Mayo|Vejntisinko de Majo|bhe'intisinko di mayo|fyntysynkw dy mayw|ve'intisiko di mayo|ve'intisinko de mayo|veyinitisinikwe de mayo|wyntysynkw dy mayw|wyyntysynkw dy mayw
+Monteros	-27.17	-65.50	24/90070	manterosa|moniterosi|monterosa|monterosu|mwntrws|mwntyrws
+San Pedro	-26.62	-54.11	14/54112	San-Pedro|saim pedaro|saina pedro|san bydrw|sana pedro|sanpedoro|sn pdrw
+San Martín de los Andes	-40.16	-71.35	15/58056	Andu San Martinas|San-Martin-De-Los-Andes|sheng ma ding de luo si an di si
+Avellaneda	-29.12	-59.66	21	Avel'janeda|Estacion Ewald
+Villa Gesell	-37.26	-56.97	01/06868	Vil'ja-Khesel'
+San Antonio de Areco	-34.25	-59.47	01/06735	San A. de Areco|San-Antonio-de-Areso|saim atoni'o de areko|saina entoniyo de areko|san antwnyw dy arykw|san'antoniodeareko|sana antoni'o de areko|sn antwnyw dy arykw
+El Calafate	-50.34	-72.28	20/78028	Calafate|Caserio de Calafates|Ehl' Kalafate|El Kalafate|El'-Kalafate|Lago Argentino|Pueblo Calafate|ai er ka la fa te|alkalafat|elkallapate|karafate
+Santo Tomé	-28.55	-56.04	06/18168	Santo-Tome|sainto tome|sanito tome|santotome|santw twmh|santw twmy|sento tome
+Villa Ortúzar	-34.58	-58.47	07/02015
+General Villegas	-35.03	-63.01	01/06392	General-Vil'egas|Kheneral Vilegas|janarala vilegasa|jenarela bhilegasa|jnral fylyghas|jnrl wlygas|zhnral wylygas
+Montecarlo	-26.57	-54.76	14/54084	Montekarlo|Puerto Montecarlo|mantekarlo|monitekarilo|montekaralo|montekaruro|mwnt karlw|mwnth karlw
+Río Segundo	-31.65	-63.91	05/14119
+Rojas	-34.20	-60.73	01/06686	Rokhas|rohasi|rohasu|rojasa|rwjas|rwkhas
+San Justo	-30.79	-60.59	21/82112	San-Khusto|saina jusato|saina justo|san jwstw|san khwstw|sana justo|sanfusuto
+San Miguel del Monte	-35.44	-58.81	01/06547	San M. del Monte|San Miguel de Monte|San-Migel'-del'-Monte|saim migu'ela daila maunte|saina migu'ela dela monte|san myghyl dyl mwnty|sana miguyela dela mante|sanmigeruderumonte|sn mygwyl dl mwnth
+Villa Allende	-31.29	-64.30	05/14021
+Coronel Pringles	-37.99	-61.35	01/06196	Polkovnik Pringles|Pringles|karanala prigalesa|karnala pringalesa|karnela pringalesa|krnl prnglz|krnl prynglz|kwrwnyl brynjlys
+General Juan Madariaga	-37.00	-57.14	01/06315	General J. Madariaga|General Khuan Madariaga|General Madariaga|henerarufuanmadariaga|janarala ju'ana madari'aga|janarala ju'ana madariyaga|jenarela juyana madariyaga|jnral khwan madaryaja|jnral khwan madryaga|jnrl khwan madryaga
+El Bolsón	-41.96	-71.53	16/62021	El Bolsonas|ai er bo er song
+Arroyo Seco	-33.15	-60.51	21/82084	Aguirre|Arrojo-Seko|Posta de San Martin
+Morteros	-30.71	-62.01	05/14140
+Albardón	-31.44	-68.53	18/70007
+Añatuya	-28.46	-62.83	22/86077	Anatuja|Unatuya|ana twya|anatouya|anatwya|enatuya
+Deán Funes	-30.42	-64.35	05/14049	Din Funes|dina fi'unasa|dina phi'unesa|dina phyunsa|dyan fwnys|dyn fwns
+Laboulaye	-34.13	-63.39	05/14084	Labule|labula'e|labula'i|labulaye|labwlay|raburei
+General Mosconi	-22.60	-63.81	17/66056	Ciro Echesortu|General Enrique Mosconi|Vespucio
+Vera	-29.46	-60.21	21/82133	Jobson|bera|bhera|fyra|wra|wyra
+Arroyito	-31.42	-63.05	05/14140
+El Soberbio	-27.30	-54.20	14/54056	Ehl' Soberbio|aila sobarabi'o|al swbrbyw|al swbyrbyw|ayl swbrbyw|ela sobarabi'o|ela sobarbiyo|erusoberubio
+Diamante	-32.07	-60.64	08/30021	da'i'amante|dayamante|diyamanite|diyamante|dyamanty|dyamath
+Carlos Casares	-35.62	-61.37	01/06147	Antonio Maya|C. Casares|Karlos Kasares|karalosa kasaresa|karilosi kasaresi|karlosa kasaresa|karlws kasars|karlws kasarz
+Perdriel	-33.07	-68.89	13/50063
+Joaquín V. González	-25.11	-64.13	17/66112	J.V. Gonzalez
+Pirané	-25.73	-59.11	09/34056	byran|pyranh
+Villa Ocampo	-28.49	-59.35	21/82049	Ocampo
+Villa Paula de Sarmiento	-31.49	-68.54	18/70042	Paula A. de Sarmiento
+Cosquín	-31.25	-64.47	05/14091	Koskinas|Koskvin|kasaku'ina|ke si jin|kosaki'una|koskvina|kosukin|kwesikuyini|kwskwyn|kwskywn
+General Belgrano	-35.77	-58.49	01/06301	General Bel'grano|General Belqrano|Jeneraal Belgurano|Jenerali Belgrano|berugurano jiang jun|janarala belagrano|jenarela belagrano|jnral bljranw|jnrl bylgranw|zhnral blgranw
+Ayacucho	-37.15	-58.49	01/06042	Ajakucho|Ayakucho|ayakuco|ayakwchw|ayakwtshw
+Sunchales	-30.94	-61.56	21/82021
+Las Varillas	-31.87	-62.72	05/14140
+Rodeo del Medio	-32.99	-68.69	13/50070
+Pilar	-31.68	-63.88	05/14119
+Santa Elena	-30.94	-59.79	08/30070
+Gálvez	-32.03	-61.22	21/82105
+Rufino	-34.26	-62.71	21/82042
+Saladas	-28.26	-58.62	06/18126	Saljadas|saladasa|saladasi|salads|saradasu|sladas
+Crespo	-32.03	-60.31	08/30084
+Firmat	-33.46	-61.48	21/82042
+Santa Rosa	-23.39	-64.43	17/66126	Colonia Santa Rosa|Santa-Rosa
+Los Toldos	-35.00	-61.04	01/06385	General Viamonte|Los-Tol'dos|lasa toldosa|lausa toladosa|losa toldosa|lws twldws|lws twlydws
+Villa del Rosario	-31.55	-63.54	05/14119	Vil'ja del' Rosario|Villa de Rosario|Villai del Rosario|bhila dela rosari'o|fyla dyl rwzaryw|luo sa li ao zhen|vila daila rosari'o|vila dela rosariyo|wyla dl rwzaryw
+Puerto Rico	-26.81	-55.02	14/54077	Libertador General San Martin|Porto Rico|Porto Riko|Puehrto-Riko|Puerto Libertador General San Martin|Puerto Riko|Puerto San Alberto|bwyrtw rykw|pu'erato riko|puerutoriko|puyerto riko|pverto riko
+Villa Sarmiento	-34.63	-58.57	01/06568
+Toay	-36.67	-64.38	11/42140	Toaj|to'a'e|to'a'i|to'aya|toai|tway|twy
+Coronda	-31.97	-60.92	21/82105	Cordona|Koronda|kweronida|kwrnda
+San Antonio Oeste	-40.73	-64.95	16/62077	Puerto San Antonio Oeste|San-Antonio-Oehste|saina anatoni'o o'esate|saina antoniyo o'este|san antwnyw awysth|san antwnyw awysty|san'antoniooesute|sana antoni'o oyeste|xi sheng an dong ni ao
+Tupungato	-33.37	-69.15	13/50126	Tupungata|Villa Tupungato|toupungato|tupugato|twbwnghatw|twpwngatw
+San Jorge	-31.90	-61.86	21/82126
+Cafayate	-26.07	-65.98	17/66021	Cafayete|Kafajat|Kafajate|ka fa ya te|kafayath
+Puerto Deseado	-47.75	-65.90	20/78014	Deseado|Puehrto-Deseado|Puerto Deseadas|bwyrtw dysyadw|de sai a duo gang|pi'urato dese'ado|puerutodeseado|puyerto dese'ado|pwrtw dsyadw|pyurto dese'ado
+Navarro	-35.01	-59.28	01/06574	nabaro|nabharo|nafarw|navaro|nawarw
+Río Ceballos	-31.17	-64.32	05/14021	Rio Zeballos
+Santa Clara del Mar	-37.83	-57.51	01/06518
+Aimogasta	-28.56	-66.81	12/46007	Ajmogasta|a'imogasta|aimogasata|aimogasuta|aymwgasta|aymwghasta
+Santa María	-26.69	-66.05	02/10091	Santa Mariya|Santa-Marija|sanita mariya|santa mari'a|santa marya
+Tostado	-29.23	-61.77	21/82077	tosatado|tositado|tosutado|twstadw
+Federal	-30.96	-58.78	08/30035	Federal'|Villa Federal|fdral|federaru|fydral|phaidarala|phedarala|phedarela
+Río Colorado	-38.99	-64.10	16/62063	Pichi-Mauida|Rio-Kolorado|li ao ke luo la duo|ri'o kolorado|riokororado|riyo kolorado|riyo kwelorado|ryw kwlwradw|rywklradw
+Pigüé	-37.60	-62.41	01/06700	Piguee|Pigueh|byghwy|pigu'i|pygwy|pygwyy
+Carmen de Areco	-34.38	-59.82	01/06161	C. de Areco|Karmen de Arekho|Karmen de Areko|karamena de areko|karmena de areko|karmn d arykw|karmn dy arykw|karumendeareko
+Embalse	-32.21	-64.40	05/14007
+Benito Juárez	-37.67	-59.81	01/06084	Benito Khuares|Benito Xwares|Juarez|benito ju'areza|benito juyareja|bnytw khwarz|bynytw khwarys|bynytw khwarz
+General Pinedo	-27.33	-61.28	03/22036	Generali Pinedo|janarala pinedo|jenarela pinedo|jnral bynydw|pi nei duo jiang jun zhen|zhnral pynydw
+Carcarañá	-32.86	-61.15	21/82119
+San Javier	-30.58	-59.93	21/82098	San-Khar'er|saim jevi'ara|saina jeviyara|san jwyr|san jywyyr|san khabyyr|sana jebhiyara|sanhabieru|sani haveyeri|sn khawyr
+Puerto Esperanza	-26.02	-54.61	14/54063	Esperanza|Puehrto Ehsperansa|bwyrtw asbyranza|pu'erato aisaperanza|puyerto esaperanaja|pverto esperanza|pwrtw amydwary
+Colonia Wanda	-25.97	-54.56	14/54063	Wanda
+Unquillo	-31.24	-64.31	05/14021
+San Luis del Palmar	-27.51	-58.56	06/18140	San-Luis-del'-Pal'mar|saim lu'isa daila palamara|saina lu'isa dela palmara|san lwys dyl balmar|sana lu'isa dela palamara|sanruisuderuparumaru|sn lwys dl palmar
+Magdalena	-35.08	-57.51	01/06505	Madalena|magudarena|maigadalina|maigdelina|mgdalna|mjdlyna|myagadalena
+Santa Teresita	-36.54	-56.69	01/06420	Balneario Santa Teresa
+Belén	-27.65	-67.03	02/10035	Belem|Belenas|bei lun|belana|belena|beleni|beren|bln|byln|bylyn
+Catriel	-37.88	-67.79	16/62042
+Bella Vista	-27.03	-65.30	24/90056	Bella-Vista|bela bhista|bela visata|bela visita|bela vista|bla wysta|byla fysta
+La Falda	-31.09	-64.48	05/14091	La-Fal'da
+General Acha	-37.38	-64.60	11/42154	Generali Acha|janarala aca|jenarela aca|jnral acha|jnral atsha|zhnral acha
+Clorinda	-25.29	-57.72	09/34049	Klorinda|kalorida|kilorinida|klwrnda|klwrynda|klwryndh|kurorinda
+La Punta	-33.18	-66.31	19/74056
+Capitán Sarmiento	-34.17	-59.79	01/06140	Capitaine Sarmiento|Capitao Sarmiento|Kapitaen Sarmiento|Kapitan Sarm'ento|Kapitan Sarmiento|Kapitan Sarmiyentoo|Kapitan Sarmyento|kabytan sarmyyntw|kaipitana sarami'ainto|kaipitana sarami'ento|kapytan sarmyntw|kptn sarmyntw
+Rauch	-36.77	-59.09	01/06672	Raukh|ra'uca|raca|rauca|rauchi|rawch|rawtsh
+La Quiaca	-22.10	-65.60	10/38112	La Kiaka|La-K'jaka|La-Kiaka|la ji ya ka|la ki'aka|la ku'iyaka|la kuyaka|la kvi'eka|la kwyaka|la kyaka
+Funes	-32.92	-60.81	21/82084
+General Fernández Oro	-38.95	-67.92	16/62042
+Aristóbulo del Valle	-27.10	-54.89	14/54014
+Oncativo	-31.91	-63.68	05/14119
+Dos de Mayo	-27.02	-54.68	14/54014	2 de Mayo
+Fray Luis A. Beltrán	-32.79	-60.73	21/82119	Borghi|Fray Luis Beltran
+Canning	-34.86	-58.50	01/06270
+Andalgalá	-27.58	-66.32	02/10021	Andal'gala|adalagala|andalghala|andarugara|endalagala
+San Cristóbal	-30.31	-61.23	21/82091	San Kristobal|San-Kristobal'|saina krisatobala|saina kristobala|san krystwbal|sana kristobala|sankurisutobaru
+Máximo Paz	-34.94	-58.62	01/06134
+Lobería	-38.16	-58.78	01/06476	Lobarija|loberi'a|loberiya|lwbrya|lwbyrya|roberia
+Recreo	-29.28	-65.06	02/10070	Recreio|Rekreo|lei ke lei ao|lekeule-o|rekireyo|rekri'o|rekureo|rikri'o|rkryw|rykryw
+Andresito	-25.67	-54.05	14/54049	Comandante Andresito
+Santa Lucía	-28.99	-59.10	06/18091	Sainte-Lucie|Santa-Ljusija|sainta lusi'a|sanita lusiya|santa lusiya|santa lwsya|santaruchia
+San José del Rincón	-31.60	-60.57	21/82063
+San Andrés de Giles	-34.45	-59.44	01/06728	San A. de Giles|San-Andres-de-Khiles|saim aindarisa de gilaza|saina endresa de ga'ilasa|san andrys dy khylys|san'andoresudehiresu|sana andresa de gilesa|sn andrys dy jylz
+Daireaux	-36.60	-61.75	01/06231	Caseros|Dajro|daire|dayare'uksa|dayirikisi|dayrw|derauksa|dero
+Lima	-34.04	-59.20	01/06882
+San José de Jáchal	-30.24	-68.75	18/70056	Jachal|San Chose de Chacalis|San Xose de Jachal|San-Khose-de-Chachal'|saina hose de jacala|saina hose di jacala|san khwsh d jachal|san khwsyh dy jachal|sana jose de jacala|sanhosedejacharu|sheng he sai de ha cha er
+Rosario del Tala	-32.30	-59.14	08/30091	Rosario Tala|Rosario de Tala|Rosario del' Tala|Tala|luo sa li ao de er ta la|rosari'o dela tala|rosariyo dela tala|rwzaryw dl tala|rwzaryw dyl tala
+Federación	-30.99	-57.92	08/30028	Federacao|Federas'on|Federashun|Federasi|Federasyon|Federation|Federesheni|Foederationen|Föderationen|fdrasywn|federashion|fydrasywn
+Arauco	-28.58	-66.79	12/46007	Arauca
+Fraile Pintado	-23.94	-64.80	10/38035
+San Carlos	-33.77	-69.04	13/50091	Villa San Carlos
+América	-35.50	-62.97	01/06679
+Tinogasta	-28.07	-67.56	02/10105	di nuo jia si ta|tinogasata|tinogasita|tinogasuta|tynwgasta|tynwghasta
+Montecristo	-31.34	-63.95	05/14021	Monte Cristo
+Bermejo	-32.87	-68.78	13/50028	El Bermejo
+Chamical	-30.36	-66.31	12/46035	Camikal|Chamikal|Chamikal'|Gobernador Gordillo|camikala|chamikaru|chamykal|chamykl|tshamykal
+Campo Quijano	-24.91	-65.64	17/66147	Quijana|Quijano
+Las Lajitas	-24.73	-64.19	17/66007
+El Carril	-25.07	-65.49	17/66042	Carril
+Ceres	-29.88	-61.95	21/82091
+Choele Choel	-39.29	-65.66	16/62014	C. Choel|Choehle-Choehl'|Coele Coel|chwyl chwyl|chwylh chwyl|co'ele co'ela|coyele coyela|tshwyly tshwyl
+Oliva	-32.04	-63.57	05/14161	Olivia|alywa|awlyfa|awlywa|olibha|oriba
+San Javier	-27.87	-55.13	14/54105	San-Khar'er|saim jevi'ara|saina jeviyara|san jwyr|san jywyyr|san khabyyr|sana jebhiyara|sanhabieru|sani haveyeri|sn khawyr
+Recreo	-31.49	-60.73	21/82063
+Las Rosas	-32.48	-61.58	21/82007	Las-Rosas|Los Rosas|las rwzas|lasa rosasa|lasi rosasi
+El Colorado	-26.31	-59.37	09/34056
+San José	-28.39	-65.70	02/10063	Piedra Blanca|San Jose de Fray Mamerto Esquiu|San Xose|San-Khose|saina hose|san khwsh|san khwsyh|sana jose|sanhose|sani hose
+Roldán	-32.90	-60.91	21/82119
+Villa Tulumaya	-32.72	-68.60	13/50056	General Lavalle|Lavalle|Tulumaya|Villa Tulumajja|bhilla tulumaya|fyla twlymaya|vila tulumaya|wla twlwma ya|wyla twlwmaya|wyla twlwmayya
+Plaza Huincul	-38.93	-69.21	15/58035
+Roque Pérez	-35.40	-59.33	01/06693	R. Perez|Roke Peres|roke pereja|roke pereza|rwkh pryz|rwky byryz
+Laguna Paiva	-31.31	-60.66	21/82063	Reynaldo Cullen
+Presidencia de la Plaza	-27.00	-59.84	03/22119	Presidencia da Praca|Presidente de la Plaza|Prezidensija de la Plaza|Puerto de la Plaza|praizidainsi'a de la palaza|presidensiya de la plaja|presidensiya de la plaza|ryast alsaht
+Hipólito Yrigoyen	-23.25	-64.28	17/66126
+Villa Berthet	-27.29	-60.42	03/22147	Vil'ja Bertet|Villa Berte|Villai Berte|bhila bartheta|fyla byrtyt|vila baratheta|vila barteta|vila beriteti|wyla brtt
+Aguaray	-22.24	-63.74	17/66056
+Coronel Dorrego	-38.72	-61.29	01/06189	Dorrego|Polkovnik Dorrego|karanala dorego|karnala dorego|karnela dorego|krnl dwrygw|kwrwnyl dwryghw
+Las Toscas	-28.35	-59.26	21/82049	Las Tocas
+Chos Malal	-37.38	-70.27	15/58042	Chos-Malal|Chos-Malal'|Cos Malal|Cos Malalis|chws malal|cosa malala|qiao si ma la er|tshws malal
+Puente de Hierro	-32.87	-68.67	13/50028
+San Salvador	-31.62	-58.51	08/30088	San-Sal'vador|saim salavadora|saina salvadora|san slfadwr|sana salabhedara|sansarubadoru|sheng sa er wa duo|sn salwadwr
+Pampa del Indio	-26.05	-59.94	03/22084
+Río Primero	-31.33	-63.62	05/14105
+La Carlota	-33.42	-63.30	05/14056	La Karlota|La-Karlota|la ka er luo ta|la karalota|la karilota|la karlwta
+San Ignacio	-27.26	-55.54	14/54098	San-Ignasio|saim iganasi'o|saina ignasiyo|san agnasyw|san ajnathyw|san'igunashio|sana iganasi'o|sn aygnasyw
+Humahuaca	-23.21	-65.35	10/38028	Umauaka|fumawaka|humahu'aka|humahuyaka|hwmahwaka
+Las Parejas	-32.68	-61.52	21/82007
+La Colonia	-33.10	-68.48	13	La Kolonija|la koloni'a|la koloniya|la kweloniya|la kwlwnya
+Brinkmann	-30.87	-62.04	05/14140	Brinkman
+Capilla del Señor	-34.29	-59.10	01/06266	Capela do Senhor|Capilla|Chapelle du Seigneur|Kapelle des Herrn|Kapil'ja-del'-Sen'or|Kapilla del Senor|kabyla dyl synywr|kapila daila seni'ara|kapila dela seniyara|kapila dela senora|kapyla dl snywr
+Villa Media Agua	-31.98	-68.42	18/70105	Media Agua|Villa-Media-Agva|bhila midiya aguya|biramediaagua|fyla mydya aghwa|vila midi'a agu'a|vila midiya agu'a|wyla mdya agwa
+Armstrong	-32.78	-61.60	21/82007
+San Clemente del Tuyú	-36.35	-56.73	01/06420	Balneario San Clemente|Balneario San Clemente del Tuyu|San-Klemente-del'-Tuju
+Merlo	-32.34	-65.01	19/74049	Ciudad Villa de Merlo|Merlas|Villa de Merlo
+San José de Feliciano	-30.39	-58.75	08/30042	San-Khose-de-Felisiano|saim jose de phelisi'ano|saina jose de phelisi'ano|san khwsyh dy fylythyanw|sana jose de phelisi'ano|sanhosedeferishiano|sn khwsh dy flysyanw
+Pedro Luro	-39.50	-62.68	01/06875
+Villa Nueva	-32.90	-68.79	13/50028	Guaymallen|Villa Nueva de Guaymallen
+San Bernardo	-27.29	-60.71	03/22112	San-Bernardo|saina baranarado|saina barnardo|san brnardw|sana barnardo|sanberunarudo|sani berinarido
+Candelaria	-27.46	-55.74	14/54021
+Quimilí	-27.65	-62.42	22/86119	Kimili|kimiri|ku'imili|kumili|kvimili|kymyly|kywmyly
+Bernardo de Irigoyen	-26.26	-53.65	14/54049	Barracon|Bernardo d'Irigoyen|Bernardo-de-Irigojen|baranarado de irigo'ena|barnardo de irigoyana|barnardo di irigoyena|brnardw d ayrygwyyn|brnardw dy aryghwyyn
+El Trébol	-32.20	-61.70	21/82126
+Campo Largo	-26.80	-60.84	03/22070	Kampo-Largo|kaimpo larago|kaimpo largo|kambw larghw|kampw largw|kyampo largo|kympw largw
+La Merced	-24.97	-65.49	17/66035	La Merced del Encon
+Basavilbaso	-32.37	-58.88	08/30098
+Junín de los Andes	-39.95	-71.08	15/58049	Andu Chuninas|Khunin-de-los-Andes|hu ning de luo si an di si|junina de lasa andesa|junina de losa aindesa|junina de losa endesa|khwnyn dy lws ands
+Almafuerte	-32.19	-64.26	05/14161
+Hernando	-32.43	-63.73	05/14161
+Corzuela	-26.95	-60.97	03/22049	Korsuehla|Korzuehla|Korzuela|korajuyela|korazu'ela|korusuera|kwerizuwela|kwrzwyla
+San Carlos Centro	-31.73	-61.09	21/82070
+Junín	-33.15	-68.49	13/50035	Khunin|Villa Junin|funin|junina|jwnyn|khwnyn
+Ingeniero Guillermo N. Juárez	-23.90	-61.86	09/34028	Guillermo N. Juarez|Ingeniero G.N. Juarez|Ingeniero Guillermo Juarez|Ingeniero Juarez|Inzhenero Gil'ermo N. Khuares|anjnyrw gylrmw an jwarz|anjynyrw jylyrmw n. khwarth|aynjnyrw gylrmw an. khwarz|inajini'aro gu'ilaramo aina. ju'areza|injiniyaro gu'ilermo ena. ju'areja|injiniyero gu'ilarmo ena. juyareja
+Las Lomitas	-24.71	-60.59	09/34035
+General Cabrera	-32.81	-63.87	05/14056	Cabrera
+El Quebrachal	-25.28	-64.07	17/66007
+Calchaquí	-29.89	-60.28	21/82133	Luis d'Abreu|Luis d’Abreu
+Veinticinco de Mayo	-37.77	-67.71	11/42112	25 de Mayo|Colonia Los Viejos|Colonia Veinticinco de Mayo|Vejntisinko de Majo|bhe'intisinko di mayo|fyntysynkw dy mayw|ve'intisiko di mayo|ve'intisinko de mayo|veyinitisinikwe de mayo|wyntysynkw dy mayw|wyyntysynkw dy mayw
+San Roque	-33.03	-68.60	13/50070
+Maipú	-32.98	-68.79	13/50070	Majpu|ma'ipu|maybw|maypw|mypw
+Eduardo Castex	-35.92	-64.30	11/42035	Castex|E. Castex|Ehduardo Kasteks|adward kastks|adwardw kastks|edu'arado kasatekasa|edu'ardo kasteksa|eduyardo kasteksa
+Campo Ramón	-27.45	-55.02	14/54091
+La Leonesa	-27.04	-58.70	03/22014	la li'onesa|la liyonesa|la lywnsa|la lywnysa|lalywnysa|rareonesa
+Leones	-32.66	-62.30	05/14063	Peron
+Corral de Bustos	-33.28	-62.19	05/14063
+Henderson	-36.30	-61.72	01/06406	Khenderson|haindarasana|hendarasana|hendarsana|hendason|hhenideriseni|hndrsn|hndrswn
+Puerto Tirol	-27.37	-59.09	03/22077	Puehrto Tirol|bwyrtw tyrwl|pu'erato tirola|puyerto tirola|pverto tayarola|pwrtw tyrwl
+Justo Daract	-33.86	-65.18	19/74035	Justo Daraet
+Suipacha	-34.77	-59.69	01/06784	Sujpacha|su'ipaca|su'ipacha|swybatsha|swypacha
+Vedia	-34.50	-61.54	01/06462	bedia|bhediya|fydya|vedi'a|vediya|wdya
+Totoras	-32.58	-61.17	21/82056	Santa Teresa
+La Consulta	-33.73	-69.12	13/50091	La Consulata|La-Konsul'ta|la kanasalata|la kanasulta|la konsulta|la kwnswlta
+La Paz	-33.46	-67.55	13/50042	La-Pas|la paja|la paza|labaz|lapaz
+Senillosa	-39.01	-68.43	15/58035
+Santa Rosa de Calamuchita	-32.06	-64.54	05/14007	Santa Rosa|Santa Rosa de Calamuchito
+Apolinario Saravia	-24.43	-64.00	17/66007
+Abra Pampa	-22.72	-65.70	10/38007	abara pampa|abra bamba
+Tapalqué	-36.36	-60.03	01/06798	Tapal'kjo|Tapalke|Tapalquen|tabalky|tapalake|tapalaku|tapalky|taparuke
+General La Madrid	-37.25	-61.26	01/06322	Generali La Madrid|janarala la maidrida|jenarela la myadrida|jnral la mdryd|zhnral la madryd
+Malagueño	-31.47	-64.36	05/14147
+Villa Elisa	-32.16	-58.40	08/30008
+Villa Cañás	-34.00	-61.61	21/82042
+Laprida	-37.54	-60.80	01/06448	labryda|lapryda|rapurida
+Lamarque	-39.43	-65.70	16/62014
+Comandante Luis Piedrabuena	-49.99	-68.92	20/78007	Casa de Piedra|Comandante L. Piedrabuena|Comandante Luis Piedra Buena|El Paso|Piedra Buena
+Alberti	-35.03	-60.28	01/06021	Al'berti|alabarati|alabarti|albarti|albrty|albyrty|aruberuti
+Campo Grande	-27.21	-54.98	14/54014	Kampo-Grande|kaimpo grande|kambw ghrandy|kampw grandh|kanpogurande|kyampo gryande
+Campo Viera	-27.33	-55.06	14/54091
+General Alvear	-36.02	-60.01	01/06287	General Al'vear|Generali Al'vear|janarala alavi'ara|janarala alviyara|jenarela alabhiyara|jnral alfyr|jnral alwyr|jnrl alwyyr|zhnral alwyar
+Coronel Du Graty	-27.68	-60.90	03/22098
+Florentino Ameghino	-34.84	-62.47	01/06277	Florentino-Amegino|flwrntynw amhynw|flwrntynw amyghynw|phalorainatino amegino|phlorentino ameghino|phlorentino amegino
+Capilla del Monte	-30.86	-64.53	05/14091	Kapilja del Monte|ka pi ya de er meng te
+Clodomira	-27.58	-64.13	22/86035
+Santa Sylvina	-27.83	-61.14	03/22043	Santa Silvina|Santa-Sil'vina|santa silabhina|santa silavina|santa slwyna|santa sylfyna|santa sylwyna
+Mburucuyá	-28.05	-58.23	06/18098	Mburukueja|mburuku'a|mburukuya|mbwrwkwya|muburukuya
+Vicuña Mackenna	-33.92	-64.39	05/14098	Mackenna
+Viale	-31.87	-60.01	08/30084
+Colonia Segovia	-32.85	-68.71	13/50028
+San Guillermo	-30.36	-61.92	21/82091
+Ibarreta	-25.21	-59.86	09/34035
+Huinca Renancó	-34.84	-64.37	05/14035
+Malvinas Argentinas	-31.38	-64.06	05/14014
+General Ramírez	-32.18	-60.20	08/30021	Ramirez|Villa General Ramirez|Villa Ramirez
+La Cruz	-29.18	-56.64	06/18147	La Kruz|la kruja|la kruza|la krwz|lakrwz|rakurusu
+Puerto Piray	-26.47	-54.71	14/54084
+Taco Pozo	-25.62	-63.27	03/22007
+Salliqueló	-36.75	-62.96	01/06721	Sall'kello|Sallakelo|Sallikelo|salikavelo|salikoyelo|salikuwelo|salikvelo|salykwylw|sarikero
+Puerto Vilelas	-27.51	-58.94	03/22140
+El Quebachal	-25.33	-64.02	17/66007
+Colonia Aurora	-27.47	-54.52	14/54119
+Tres Lomas	-36.46	-62.86	01/06847	Jose M. Blanco|Jose Maria Blanco|Tres Loma|tiresi lomasi|tresa lomasa|trys lwmas
+El Galpón	-25.38	-64.65	17/66112
+Canals	-33.56	-62.89	05/14182
+Santa Rosa	-28.27	-58.12	06/18028	Colonia Santa Rosa|Colonia Tabay|Santa-Rosa
+Intendente Alvear	-35.23	-63.59	11/42056	Intendentte Al'vear|antndnth alwyr|antndynty alfyar|ayntndnth alwyyr|inataindainte alavi'ara|intendente alabhiyara|intendente alaviyara
+Sarmiento	-45.59	-69.07	04/26091	Colonia Sarmiento|Sarm'ento|Sarmjentas|Sarmyento|sa er mi en tuo|sarami'ento|sarimiyenito|sarmi'ento|sarmiyento|sarmyndw|sarmyntw|sarumiento
+Garuhapé	-26.82	-54.96	14/54077	Garuape
+Pampa del Infierno	-26.50	-61.18	03/22007	Pampa del' Infierno|bamba dyl anfyrnw|pamapa dela inaphi'erano|pampa dela inaphi'erno|pampa dela inaphiyarno|pampa dl aynfyrnw
+Realicó	-35.04	-64.25	11/42133	Realiko|reariko|reliko|riyeliko|ryalykw|rylykw
+Coronel Moldes	-33.62	-64.60	05/14098	Moldes
+Ingeniero Jacobacci	-41.33	-69.55	16/62091	Hakobasi|Inchenjero Chakobacis
+Urdinarrain	-32.69	-58.89	08/30056
+Bovril	-31.34	-59.45	08/30070
+Simoca	-27.26	-65.36	24/90091	Simoka|shimoka|smwka|symwka
+Castelli	-36.09	-57.81	01/06168	Kastelli|kasateli|kasiteli|kasteli|kastlly|kastylly|kasuteruri|kyasteli
+Alvear	-29.10	-56.55	06/18056	Al'vear|alabhiyara|alave'ara|alaviyara|alfyar|alwyar|alwyr|arubearu
+Itatí	-27.27	-58.24	06/18077	aytaty
+Laguna Larga	-31.78	-63.80	05/14119
+Monte Hermoso	-38.98	-61.29	01/06553	Balneario Monte Hermoso|Monte Ehrmoso|monte haramoso|monte harmoso|mwnth hrmwsw|mwnty armwsw
+Fray Luis Beltrán	-33.01	-68.66	13/50070	Fray L. Beltran
+Perito Moreno	-46.59	-70.93	20/78035	Lago Buenos Aires|Rio Fenix|byrytw mwrynw|prytw mwrnw|pyrytw mwrnw
+Yuto	-23.64	-64.47	10/38035
+General Daniel Cerri	-38.72	-62.40	01/06056	Cuatreros|General Cerri|General D. Cerri|Port Cuatreros
+Freyre	-31.16	-62.10	05/14140	Freire
+Coronel Vidal	-37.45	-57.73	01/06518	Colonel Vidal|Karneli Vidal|Kolonel Vidal|Oberst Vidal|Polkovnik Vidal|Polkovnik Vidal'|karanala vidala|karnala vidala|karnela bhidala|koronerubidaru|kwlwnyl fydal|srwan wyd
+Nuestra Señora del Rosario de Caá Catí	-27.75	-57.62	06/18063	Caa Cati|General Paz|Nossa Senhora do Rosario de Caa Cati|Nuehstra Sen'ora del' Rosario de Kaa Kati|khanm ma az rzaryw kaa katy|n'yu'estra senora dela rosariyo di kaa katih|nu'esatra seni'ora dela rosari'o de ka'a kati|nuyestra senora dela rosari'o de ka'a kati|sydtna rwzaryw kaa katy
+Villa La Angostura	-40.76	-71.65	15/58070	Vilja La Angostura|la an ge si tu la zhen
+Tornquist	-38.10	-62.22	01/06819	Tornkvist|Tornkvit|tarnaku'ista|toranaku'isata|torinikuwisiti|tornakvista|torunkisuto|tuo en ji si te|twrnkwyst
+Hermoso Campo	-27.61	-61.34	03/22039	Ehrmoso-Kampo|ayrmwsw kambw|haramoso kaimpo|haramoso kyampo|harmoso kaimpo|hrmwsw kampw|hrmwsw kympw
+Justiniano Posse	-32.88	-62.68	05/14182	J. Posse
+San Miguel	-28.00	-57.59	06/18154	San-Migel'|saim migu'ela|saina migu'ela|san myghyl|san mygwyl|sana miguyela|sanmigeru|sn mygwyl
+Vaqueros	-24.70	-65.41	17/66077
+Villa de Soto	-30.86	-64.98	05/14028	Soto
+Sampacho	-33.38	-64.72	05/14098
+La Cumbre	-30.98	-64.49	05/14091
+El Bordo	-24.66	-65.11	17/66049
+Suardi	-30.53	-61.96	21/82091
+Santa Ana	-27.37	-55.58	14/54021	Sainte-Anne|Sant' Ana|Santa-Ana|Sant’ Ana|sainta ana|santaana
+Villa del Totoral	-30.82	-63.72	05/14168	Totoral|Vil'ja del' Totoral|Villai del Totoral|bhila dela totorala|fyla dyl twtwral|vila daila totorala|vila dela totorala|wyla dl twtwral
+María Grande	-31.67	-59.90	08/30084	Villa Maria Grande
+La Cocha	-27.77	-65.59	24/90049	La-Kocha|la koca|la kwcha|la kweca|la kwtsha
+Luque	-31.65	-63.35	05/14119
+Malabrigo	-29.35	-59.97	21/82049	Colonia Ella
+Comandante Nicanor Otamendi	-38.11	-57.84	01/06280	Dionisia
+Sierra Grande	-41.61	-65.36	16/62077
+San Bernardo del Tuyú	-36.70	-56.68	01/06420
+Concepción de la Sierra	-27.98	-55.52	14/54035	Konseps'on-de-la-S'erra|Konsepsi de la Sierra|Konsepsyon de la Sierra|Konsepsyon de la Syerra|kanasepasana de la siyera|knspsywn d la syra|konasepasi'ona de la si'era|konsepsiyana de la si'era|kwnsybsywn dy la syra
+Arias	-33.64	-62.40	05/14063
+Los Corralitos	-32.90	-68.70	13/50028	Corralitos
+Monte Maíz	-33.20	-62.60	05/14182	Monte Maize
+Costa del Este	-36.61	-56.69	01/06420
+Cruz Alta	-33.01	-61.81	05/14063
+Mina Clavero	-31.73	-65.01	05/14126
+Villa Borjas	-31.81	-68.33	18
+Avia Terai	-26.69	-60.73	03/22070
+Santa Rosa de Río Primero	-31.15	-63.40	05/14105	Santa Rosa|Santa Rosa de Rio 1|Santa-Roza-de-Rio-Primero|Villa Santa Rosa|santa roja de ri'o pra'imero|santa roja de riyo primero|santa roza de ri'o pra'imero|santa rwza d ryw prymrw|santa rwza dy ryw brymrw
+San Benito	-31.78	-60.44	08/30084
+Balnearia	-31.01	-62.67	05/14140
+Monte Vera	-31.52	-60.68	21/82063
+Carlos Tejedor	-35.39	-62.42	01/06154	C. Tejedor|Karlos Tejedor|Karlos Tekhedor|Tejedor|karalosa tejedora|karilosi tekhdori|karlosa tejedara|karlosa tejedora|karlws tkhdwr|karlws tykhydwr
+La Toma	-33.05	-65.62	19/74021	Cuatro de Junio|La-Toma|la twma
+Trancas	-26.23	-65.28	24/90112	Trankas|Trankkas|tiranikasi|torankasu|tranakasa|trankasa
+Alba Posse	-27.57	-54.68	14/54119	Al'ba-Pose|alaba pose|alba bwsyh|alba pase|alba pose|alba psh|arubaposse
+Río Turbio	-51.54	-72.34	20/78021	Yacimientos Rio Turbio
+Yacimientos Río Turbio	-51.54	-72.34	20/78021	Rio Turbio|Yacimiento Rio Turbio|Yacimientos de Rio Turbio
+Los Frentones	-26.41	-61.41	03/22007	Los Frontones
+Victorica	-36.22	-65.44	11/42098	Viktorika|bhiktorika|bikutorika|fyktwryka|vikatorika|vikitorika|wyktwryka
+Los Barriales	-33.10	-68.57	13
+Ingeniero Luis A. Huergo	-39.07	-67.24	16/62042	Ingeniero Huergo|Ingeniero L.A. Huergo
+San José	-27.77	-55.78	14/54007
+Berrotarán	-32.45	-64.39	05/14098
+Adelia María	-33.63	-64.02	05/14098
+General Conesa	-40.10	-64.46	16/62028	Barrio Conesa|Conesa|General Konesa|Generali Konesa|janarala konesa|jenarela konesa|jnral kwnsa|jnral kwnysa|jnrl kwnysa|zhnral kwnsa
+Salsipuedes	-31.14	-64.29	05/14021
+Trevelin	-43.09	-71.46	04/26035	Trevelina|Trevelinas
+Capayán	-28.77	-66.05	02/10042
+Villa Santa Rosa	-31.74	-68.31	18/70126	Villa-Santa-Rosa|bhila santa rosa|birasantarosa|fyla santa rwza|vila sanita roza|vila santa roja|vila santa roza|wyla santa rwza
+Gobernador Roca	-27.19	-55.47	14/54098	Colonia Corpus
+Fray Luis Beltrán	-39.31	-65.76	16/62014	Fray L. Beltran|Luis Beltran
+Añelo	-38.35	-68.79	15/58014	anero|anlw|anylw
+Franck	-31.59	-60.94	21/82070
+Darregueira	-37.69	-63.16	01/06651	Darragueira
+Pellegrini	-36.27	-63.17	01/06616	Carlos Pellegrini|bylyghryny|pelalegrini|peregurini|plygryny|pylygryny
+Rada Tilly	-45.92	-67.55	04/26021	Rada Tili|Rada Tilli
+Larroque	-33.04	-59.00	08/30056	Larrogue|Villa Larroque
+Mayor Buratovich	-39.26	-62.62	01/06875
+Puerto Libertad	-25.92	-54.58	14/54063
+Puerto San Julián	-49.31	-67.73	20/78042	Puehrto-San-Khulian|San Julian|bwyrtw san khwlyan|pi'urato sana juli'ana|puerutosanfurian|puyerto sana juliyana|pwrtw san jwlyan|pyurto saina juliyana
+Villa El Salvador	-31.45	-68.40	18/70014	Vil'ja Ehl' Sal'vador|Villa Ehl' Sal'vador|Villa del Salvador|Villai Ehl Sal'vador|bhila ela salabhedara|fyla al slfadwr|vila aila salavadora|vila ela salvadora|wyla al salwadwr
+Mocoretá	-30.62	-57.97	06/18112
+Suncho Corral	-27.93	-63.43	22/86098	Suncha Corral|Suncho-Korral|snchw kwral|suco korala|sunaco korala|sunco korala|swnchw kwral|swntshw kwral
+Villa de María	-29.91	-63.72	05/14112	Rio Seco|Vil'ja de Marija|Villa de Marija|Villai de Marija|bhila di mariya|fyla dy marya|vila de mariya|vila di mari'a|vila di mariya|wyla dy marya
+Villa Minetti	-28.62	-61.63	21/82077
+Bowen	-35.00	-67.51	13/50014
+Médanos	-38.83	-62.69	01/06875	Medinos|mdanws|medanosa|medanosi|medanosu|mydanws
+Villalonga	-39.92	-62.62	01/06602
+Panambí	-27.72	-54.91	14/54091	Puerto Panambi
+Villa General Belgrano	-31.98	-64.56	05/14007
+Coronel Juan Solá	-23.47	-62.88	17/66133	Coronel Juan Sola Morillo|Juan Sola|Morillo|Morrillo
+Capioví	-26.93	-55.06	14/54077
+Villa Ojo de Agua	-29.50	-63.69	22/86126	Ojo de Agua|Villa-Okho-de-Agva|bhila ojo di aguya|biraohodeagua|fyla awkhw dy aghwa|vila ojo de agu'a|vila okho de agu'a|wyla awkhw d agwa
+Concepción del Bermejo	-26.60	-60.95	03/22007
+Paso de la Patria	-27.32	-58.57	06/18133
+Maciá	-32.17	-59.40	08/30091
+Gaiman	-43.29	-65.50	04/26042	Gajman|ga'imyana|gaimana|gayimani|gyman|jayman
+San José de la Dormida	-30.36	-63.95	05/14175
+Santa Rosa de Calchines	-31.42	-60.33	21/82035	Calchines|Santa Rosa|Santa-Rosa
+Perugorría	-29.34	-58.61	06/18035	Perrugorria|Perugurria
+Villa San Agustín	-30.63	-67.47	18/70119	San Agustin|San Agustin de Valle Fertil|Villa San-Agustin|bhila sana agustina|birasan'agusutin|fyla san aghstyn|vila saina agasatina|vila saina agastina|wila san agstyn|wyla san agwstyn
+Los Berros	-31.95	-68.65	18/70105	Berros
+Comandante Fontana	-25.34	-59.68	09/34035	Commandant Fontana|Komandan Fontana|Komandant Fontana|Komandi Fontana|Kommandant Fontana|Komutan Fontana|Mkuu Fontana|frmandh fwntana|kamandanta phantana|kamandanta phontana|kamandenta phontana|komandantefontana
+Despeñaderos	-31.81	-64.29	05/14147
+Tilcara	-23.58	-65.40	10/38094	Tilkara|tilakara|tirukara|tylkara
+Chañar Ladeado	-33.33	-62.04	21/82014	Chanar Ladeador|Villa Chanar Ladeado
+Huerta Grande	-31.08	-64.49	05/14091
+Los Altos	-28.05	-65.50	02/10098	Altos
+Chumbicha	-28.85	-66.24	02/10042	Cumbica|chmbycha|chumubicha|chwmbycha|cumabica|tshwmbytsha
+Devoto	-31.40	-62.31	05/14140
+Margarita Belén	-27.26	-58.97	03/22126	M. Belen|Margarita BeTen|Margarita Belem|maragarita belena|margarita belena|margryta bylyn|marigarita beleni|marjryta bylyn|marugaritaberen
+Sastre	-31.77	-61.83	21/82126	sasatre|sasitere|sastra|sasutore|sstrt
+Manuel J. Cobo	-35.87	-57.90	01/06466	Lezama
+Fiambalá	-27.67	-67.62	02/10105
+Monte Buey	-32.92	-62.46	05/14063
+Macachín	-37.14	-63.67	11/42007	Makakin|makachin|makachn|makachyn|makacina|makacini|makatshyn
+General Levalle	-34.01	-63.92	05/14084
+Laborde	-33.15	-62.86	05/14182	Las Liebres
+Dina Huapi	-41.07	-71.16	16/62070
+Valle Hermoso	-31.11	-64.48	05/14091
+Tilisarao	-32.73	-65.29	19/74028
+Veinticinco de Mayo	-27.38	-54.75	14/54119	25 de Mayo
+Campo Gallo	-26.58	-62.85	22/86014	Kampo-Gal'o|kaimpo gailo|kambw jalw|kampw galw|kyampo galo|kympw galw
+Santo Pipó	-27.14	-55.41	14/54098	Colonia Santo Pipo|San Pipo
+Nueve de Julio	-31.67	-68.39	18/70063	9 de Julio|Nuehve de Khulio|nu'eve de juli'o|nu'eve de juliyo|nuyebhe de juli'o|nwh d zhwlyw|nwyfy dy khwlyw
+Pozo del Molle	-32.02	-62.92	05/14119
+Chicoana	-25.11	-65.53	17/66042	Chikoana|Cikoana|chykwana|ciko'ana|cikoyana|tshykwana
+Caimancito	-23.74	-64.59	10/38035
+Puerto Santa Cruz	-50.02	-68.52	20/78007	Puehrto-Santa-Krus|Puerto Santa Krusas|Santa Cruz|bwyrtw santa krwz|pi'urato santa karuza|puerutosantakurusu|puyerto santa kruja|pwrtw santakrwz|pyurto santa kruza|sheng ke lu si gang
+Puán	-37.55	-62.77	01/06651	bwan|pu'ana|puyana|pwan
+Umberto I	-30.87	-61.35	21/82021	Humberio I|Humberto I|Humberto Primo|Umberto Primo
+Villa Hernandarias	-31.23	-59.98	08/30084	Hernandarias
+Gobernador Gregores	-48.75	-70.25	20/78049	Canadon Leon|Gobernador-Gregores|gobaranadara gregaresa|gobaranadora gregoresa|gobarnadora gregoresa|gwbrnadwr grygwrs|jwbrnadwr jryjwrys
+Palo Santo	-25.56	-59.34	09/34056
+Cerro Azul	-27.63	-55.50	14/54070
+Beltrán	-27.83	-64.06	22/86161
+Palma Sola	-23.98	-64.30	10/38070	Palma Sota
+Costa de Araujo	-32.76	-68.40	13/50056	Costa del Araujo
+Las Higueras	-33.09	-64.29	05/14098
+Guatraché	-37.67	-63.54	11/42070	gu'atarace|gu'atrace|guatorache|guwatirace|guyatrace|gwatrachh|jwatratshyh
+Graneros	-27.65	-65.44	24/90035	granerosa|granrws|granyrws|grenerosa|guranerosu|jranyrws
+Estación Camet	-37.89	-57.61	01/06357	Camet
+Norberto de la Riestra	-35.27	-59.78	01/06854	N. de la Riestra
+Tancacha	-32.24	-63.98	05/14161
+Coronel Moldes	-25.28	-65.48	17/66098
+Calilegua	-23.77	-64.77	10/38035
+Cervantes	-39.05	-67.39	16/62042
+Villa Huidobro	-34.84	-64.59	05/14035	Canada Verde|Vil'ja Uidobro|Villa Khuidobro|Villa Uidobro|Villai Khuidobro|bhila hu'idobro|fyla hwydwbrw|vila hu'idobaro|vila hu'idobro|wyla hwydwbrw
+Pérez Millán	-33.77	-60.09	01/06665	P. Millan
+Barreal	-31.65	-69.47	18/70021	Barriales
+Open Door	-34.49	-59.08	01/06497
+La Esperanza	-24.22	-64.84	10/38063	Ingenio La Esperanza
+Villa Berna	-31.91	-64.73	05/14007
+Makallé	-27.21	-59.29	03/22056
+Presidencia Roca	-26.14	-59.60	03/22084
+Camilo Aldao	-33.13	-62.09	05/14063
+Santa Clara	-24.31	-64.66	10/38070
+Domselaar	-35.07	-58.29	01/06778
+Sumampa	-29.38	-63.48	22/86140
+Concepción	-28.39	-57.89	06/18028
+Ucacha	-33.03	-63.51	05/14056
+Alejandro Roca	-33.35	-63.72	05/14056
+Villa Cura Brochero	-31.71	-65.02	05/14126
+28 de Noviembre	-51.58	-72.21	20/78021
+Villa Giardino	-31.05	-64.50	05/14091
+Las Lajas	-38.52	-70.37	15/58105
+Ingeniero Luiggi	-35.39	-64.47	11/42133
+Los Antiguos	-46.55	-71.63	20/78035
+Porteña	-31.01	-62.06	05/14140
+Las Perdices	-32.70	-63.70	05/14161
+Colonia Elisa	-26.93	-59.52	03/22154
+James Craik	-32.16	-63.47	05/14161
+Quilino	-30.21	-64.50	05/14049
+Concarán	-32.56	-65.24	19/74028
+Guaraní	-27.52	-55.16	14/54091
+Noetinger	-32.37	-62.31	05/14063
+La Tigra	-27.11	-60.59	03/22112
+Salto de las Rosas	-34.72	-68.23	13/50105
+Santa Rosa del Conlara	-32.34	-65.21	19/74049
+Puerto Ibicuy	-33.75	-59.18	08/30063
+Lucas González	-32.38	-59.53	08/30077
+Salto Encantado	-27.09	-54.83	14
+San Cosme	-27.37	-58.51	06/18133
+Hasenkamp	-31.51	-59.84	08/30084
+Pampa de los Guanacos	-26.23	-61.84	22/86056
+San Francisco de Laishi	-26.24	-58.63	09/34021
+Azara	-28.06	-55.68	14/54007
+Loncopué	-38.07	-70.61	15/58063
+Castro Barros	-30.58	-65.73	12/46063
+San Antonio	-28.01	-65.71	02/10077
+Arroyo Leyes	-31.57	-60.53	21/82063
+Isla Verde	-33.24	-62.40	05/14063
+Las Garcitas	-26.62	-59.80	03/22154
+Los Menucos	-40.84	-68.09	16/62091
+Hilario Ascasubi	-39.38	-62.65	01/06875
+Mendiolaza	-31.26	-64.31	05/14021
+Las Perlas	-38.99	-68.14	16/62035
+General Galarza	-32.72	-59.40	08/30049
+Itá Ibaté	-27.43	-57.34	06/18063
+Colonias Unidas	-26.70	-59.63	03/22154
+Quemú Quemú	-36.05	-63.57	11/42119
+Chichinales	-39.11	-66.94	16/62042
+Jovita	-34.52	-63.94	05/14035
+Estanislao del Campo	-25.05	-60.09	09/34035
+Lago Puelo	-42.07	-71.60	04/26014
+Villa Basilio Nievas	-31.55	-68.73	18/70133
+Tafí del Valle	-26.85	-65.71	24/90098
+Real del Padre	-34.84	-67.76	13/50105
+San Antonio de los Cobres	-24.22	-66.32	17/66105
+Villa General Guemes	-24.76	-59.49	09/34035
+Villa Paranacito	-33.71	-58.66	08/30063
+Pueblo Libertador	-30.22	-59.39	06/18049
+Rodeo	-30.21	-69.13	18/70049
+La Escondida	-27.11	-59.45	03/22056
+Pozo del Tigre	-24.90	-60.32	09/34035
+San José	-26.80	-66.07	02/10091
+Chimpay	-39.17	-66.15	16/62014
+General Pizarro	-24.23	-63.99	17/66007
+Cacharí	-36.38	-59.50	01/06049
+Tintina	-27.03	-62.71	22/86119
+General Enrique Godoy	-39.08	-67.16	16/62042
+La Eduvigis	-26.84	-59.06	03/22084
+La Mendieta	-24.31	-64.97	10/38063
+Etruria	-32.94	-63.25	05/14042
+El Maitén	-42.05	-71.17	04/26014
+Inriville	-32.94	-62.23	05/14063
+María Teresa	-34.01	-61.91	21/82042
+Catriló	-36.41	-63.42	11/42028
+Gancedo	-27.49	-61.68	03/22036
+Aluminé	-39.24	-70.92	15/58007
+San Antonio	-26.06	-53.74	14/54049
+Rancul	-35.07	-64.68	11/42126
+Parera	-35.15	-64.50	11/42126
+Riachuelo	-27.58	-58.74	06/18042
+Barrio Chacra Monte	-39.05	-67.64	16
+El Aguilar	-23.22	-65.68	10/38028
+Basail	-27.89	-59.28	03/22140
+Seguí	-31.96	-60.13	08/30084
+La Clotilde	-27.18	-60.63	03/22112
+Monte Comán	-34.59	-67.88	13/50105
+Los Helechos	-27.56	-55.08	14/54091
+Villa General Mitre	-29.14	-62.65	22/86007
+Valcheta	-40.68	-66.16	16/62084
+Pila	-36.00	-58.14	01/06630
+Urundel	-23.56	-64.40	17/66126
+Colonia Benítez	-27.33	-58.95	03/22126
+La Caldera	-24.60	-65.38	17/66077
+Villa Don Bosco	-31.55	-68.34	18
+Riacho He-He	-25.36	-58.28	09/34049
+Las Toninas	-36.49	-56.70	01/06420
+Pozo Azul	-26.35	-54.15	14
+La Dormida	-33.35	-67.92	13/50112
+Villa Atuel	-34.83	-67.92	13/50105
+Gobernador Juan E. Martínez	-28.91	-58.94	06/18091
+General Vedia	-26.93	-58.66	03/22014
+La Francia	-31.41	-62.63	05/14140
+Juan Bautista Alberdi	-34.44	-61.81	01/06462
+Villa del Rosario	-30.80	-57.91	08/30028
+Chillar	-37.31	-59.99	01/06049
+Trenel	-35.70	-64.13	11/42147
+Los Charrúas	-31.17	-58.19	08/30015
+Ruiz de Montoya	-26.97	-55.05	14/54077
+Piedra del Águila	-40.05	-70.08	15/58028
+Aguas Blancas	-22.74	-64.35	17/66126
+San Marcos Sierra	-30.78	-64.64	05/14028
+San Carlos	-27.75	-55.90	06/18084
+Colonia Barón	-36.15	-63.86	11/42119
+Alejo Ledesma	-33.61	-62.62	05/14063
+Alicia	-31.94	-62.46	05/14140
+San Francisco del Monte de Oro	-32.60	-66.13	19/74007
+Caraguatay	-26.61	-54.78	14/54084
+El Alcázar	-26.71	-54.81	14/54077
+Morrison	-32.59	-62.83	05/14182
+Icaño	-28.92	-65.33	02/10070
+Picún Leufú	-39.52	-69.29	15/58098
+Los Juríes	-28.46	-62.11	22/86077
+María Magdalena	-26.24	-54.60	14/54042
+Cuesta Blanca	-31.49	-64.57	05/14091
+Pomán	-28.40	-66.22	02/10084
+Naschel	-32.92	-65.38	19/74028
+Del Campillo	-34.38	-64.50	05/14035
+Santa Victoria Este	-22.27	-62.71	17/66133
+Ancasti	-28.81	-65.50	02/10014
+Dos Arroyos	-27.70	-55.25	14/54070
+Tacuarendí	-28.41	-59.26	21/82049
+Napenay	-26.73	-60.62	03/22070
+San Carlos	-25.89	-65.93	17/66154
+Toledo	-31.55	-64.01	05/14147
+La Para	-30.89	-63.00	05/14105
+Londres	-27.71	-67.14	02/10035
+Guaminí	-37.01	-62.42	01/06399
+Hersilia	-30.00	-61.84	21/82091
+Tolhuin	-54.51	-67.20	23/94011
+La Verde	-27.13	-59.38	03/22056
+Tres Algarrobos	-35.20	-62.77	01/06154
+General Campos	-31.52	-58.41	08/30088
+Saujil	-28.17	-66.22	02/10084
+Villa Trinidad	-30.22	-61.88	21/82091
+Río Mayo	-45.69	-70.26	04/26084
+Dolavón	-43.31	-65.71	04/26042
+Maquinchao	-41.25	-68.70	16/62091
+Winifreda	-36.23	-64.23	11/42035
+Sauce de Luna	-31.24	-59.22	08/30035
+Dos Hermanas	-26.29	-53.76	14
+San Basilio	-33.50	-64.31	05/14098
+San Agustín	-31.98	-64.37	05/14007
+Vista Alegre Norte	-38.73	-68.17	15/58035
+Loreto	-27.77	-57.28	06/18154
+General San Martín	-37.98	-63.60	11/42077
+Vinchina	-28.76	-68.21	12/46098
+Huillapima	-28.73	-65.98	02/10042
+Villa del Dique	-32.18	-64.46	05/14007
+Estación Apóstoles	-27.91	-55.81	14/54007
+Elena	-32.57	-64.39	05/14098
+Los Surgentes	-32.98	-62.02	05/14063
+Colonia Nueva Coneta	-28.58	-65.84	02
+Sacanta	-31.66	-63.05	05/14140
+Villa Mugueta	-33.31	-61.06	21/82119
+Contralmirante Cordero	-38.76	-68.10	16/62042
+Sachayoj	-26.68	-61.81	22/86014
+Jacinto Aráuz	-38.09	-63.43	11/42077
+La Puerta	-30.89	-63.25	05/14105
+Laguna Yema	-24.26	-61.24	09/34007
+Arroyo Cabral	-32.49	-63.40	05/14042
+Calingasta	-31.33	-69.42	18/70021
+Los Cóndores	-32.32	-64.28	05/14161
+Puerto Pinares	-26.43	-54.68	14/54042
+Villa Atamisqui	-28.50	-63.82	22/86021
+Nueve de Julio	-28.84	-58.83	06/18091
+Serrano	-34.47	-63.54	05/14084
+Mainqué	-39.06	-67.31	16/62042
+Andacollo	-37.18	-70.67	15/58077
+General Roca	-32.73	-61.92	05/14063
+Guachipas	-25.52	-65.51	17/66063
+Pascanas	-33.12	-63.04	05/14182
+Oro Verde	-31.82	-60.52	08/30084
+Charadai	-27.66	-59.86	03/22161
+Villa de las Rosas	-31.95	-65.05	05/14133
+Buena Esperanza	-34.76	-65.25	19/74042
+Villa Valeria	-34.34	-64.92	05/14035
+Guatimozín	-33.46	-62.44	05/14063
+El Hoyo	-42.06	-71.52	04/26014
+Santa Isabel	-36.23	-66.94	11/42049
+Maimará	-23.62	-65.41	10/38094
+General Lavalle	-36.41	-56.94	01/06336
+Claromecó	-38.86	-60.07	01/06833
+La Merced	-22.23	-62.68	17
+Nono	-31.80	-65.00	05/14126
+Colonia Dora	-28.60	-62.95	22/86028
+La Granja	-31.01	-64.27	05/14021
+La Adela	-38.98	-64.08	11/42014
+Miguel Riglos	-36.85	-63.69	11/42007
+Tío Pujio	-32.29	-63.35	05/14042
+La Playosa	-32.10	-63.03	05/14042
+Santiago Temple	-31.39	-63.42	05/14119
+Unión	-35.15	-65.95	19/74042
+Chavarría	-28.96	-58.57	06/18161
+Ubajay	-31.80	-58.32	08/30008
+Herradura	-26.49	-58.31	09/34021
+Nueve de Julio Kilómetro 20	-26.41	-54.50	14
+Dragones	-23.25	-63.34	17/66056
+Ordoñez	-32.84	-62.87	05/14182
+Saturnino María Laspiur	-31.70	-62.48	05/14140
+Serrezuela	-30.64	-65.39	05/14028
+Santa Rita	-27.52	-54.73	14/54119
+Candelaria	-32.06	-65.82	19/74007
+Gobernador Mansilla	-32.55	-59.36	08/30091
+Alto de la Sierra	-22.74	-62.50	17/66133
+Gobernador López	-27.67	-55.21	14/54070
+Mojón Grande	-27.71	-55.16	14/54105
+Mariano Moreno	-38.76	-70.04	15/58112
+Samuhú	-27.52	-60.39	03/22147
+Buta Ranquil	-37.05	-69.88	15/58091
+Colonia Victoria	-26.33	-54.62	14
+Arrufo	-30.23	-61.73	21/82091
+General Conesa	-36.52	-57.32	01/06812
+Cachi	-25.12	-66.16	17/66014
+Gobernador Costa	-44.05	-70.60	04/26098
+Caleufú	-35.59	-64.56	11/42126
+Santa Eufemia	-33.18	-63.28	05/14056
+Achiras	-33.18	-64.99	05/14098
+Bonpland	-27.48	-55.48	14/54021
+La Viña	-25.47	-65.57	17/66098
+Gaona	-25.24	-64.04	17/66007
+Villa Bustos	-29.29	-67.02	12/46126
+El Hoyo	-27.02	-63.23	22/86119
+Villa Manzano	-38.68	-68.22	16
+Arroyo del Medio	-27.70	-55.40	14/54070
+Alpachiri	-37.38	-63.77	11/42070
+La Primavera	-32.92	-68.67	13/50070
+General Baldissera	-33.12	-62.30	05/14063
+Yapeyú	-29.47	-56.82	06/18119
+Capitán Solari	-26.80	-59.56	03/22154
+Stroeder	-40.19	-62.62	01/06602
+Las Acequias	-33.28	-63.98	05/14098
+Laguna Naick-Neck	-25.22	-58.12	09/34049
+Yatayti Calle	-29.03	-58.91	06/18091
+Caseros	-32.47	-58.48	08/30098
+Anguil	-36.53	-64.01	11/42021
+Saldán	-31.32	-64.31	05/14021
+La Merced	-28.15	-65.66	02/10077
+Veinticinco de Mayo	-34.58	-68.54	13/50105
+Villa Ascasubi	-32.16	-63.89	05/14161
+San Francisco del Chañar	-29.79	-63.94	05/14154
+Santa Ana	-30.90	-57.93	08/30028
+Pedro R. Fernández	-28.75	-58.65	06/18161
+Sebastián Elcano	-30.16	-63.59	05/14112
+Villa Burruyacú	-26.50	-64.74	24/90007
+Altos de Chipión	-30.96	-62.34	05/14140
+Los Telares	-28.99	-63.45	22/86168
+Mariano I. Loza	-29.38	-58.19	06/18035
+Juan Cousté	-38.89	-63.14	01/06875
+Iruya	-22.79	-65.22	17/66070
+Santa Rosa de Tastil	-24.45	-65.95	17/66147
+Florentino Ameghino	-27.63	-55.08	14/54091
+Miramar	-30.92	-62.68	05/14140
+Chañar Punco	-26.72	-66.07	02
+Vista Alegre Sur	-38.77	-68.14	15
+Felipe Yofré	-29.10	-58.34	06/18105
+Villa Independencia	-31.62	-68.31	18/70035
+Villa Domínguez	-31.99	-58.96	08/30113
+Villa Rumipal	-32.19	-64.48	05/14007
+Obispo Trejo	-30.78	-63.41	05/14105
+Los Varela	-27.93	-65.87	02/10007
+Río Piedras	-25.31	-64.91	17/66112
+Barrio La Rotonda	-25.08	-65.54	17
+Luján	-32.37	-65.94	19/74007
+Ticino	-32.69	-63.44	05/14042
+Ferri	-38.89	-68.01	16/62042
+Corralito	-32.02	-64.19	05/14161
+El Chaltén	-49.33	-72.89	20/78028
+Doblas	-37.15	-64.01	11/42007
+Alfredo Demarchi	-35.29	-61.41	01/06588
+La Criolla	-31.27	-58.11	08/30015
+Coronel Belisle	-39.19	-65.95	16/62014
+Puerto Bermejo	-26.93	-58.51	03/22014
+Villa Iris	-38.17	-63.24	01/06651
+Sierra de la Ventana	-38.14	-61.80	01/06819
+Hernández	-32.34	-60.03	08/30077
+Bernasconi	-37.90	-63.74	11/42077
+Chapanay	-32.98	-68.47	13/50098
+Cruz de los Milagros	-28.84	-59.01	06/18091
+Marull	-30.99	-62.83	05/14140
+Miraflores	-28.60	-65.90	02/10042
+Hipólito Bouchard	-34.72	-63.51	05/14035
+Pampa Almirón	-26.70	-59.12	03/22084
+Rodríguez Peña	-33.12	-68.60	13/50035
+Capitán Montoya	-34.58	-68.46	13/50105
+San Pedro de Guasayán	-27.95	-65.17	22/86084
+Mattaldi	-34.48	-64.17	05/14035
+Piedras Blancas	-31.19	-59.95	08/30084
+Alto Río Senguer	-45.04	-70.82	04/26084
+Sierra Colorada	-40.59	-67.76	16/62049
+Santa María	-27.93	-55.41	14/54035
+Lonquimay	-36.47	-63.62	11/42028
+Palmar Grande	-27.94	-57.90	06/18063
+Uribelarrea	-35.12	-58.89	01/06134
+Cote Lai	-27.53	-59.57	03/22161
+General Guido	-36.64	-57.79	01/06308
+Jocolí	-32.58	-68.67	13/50049
+Hipólito Yrigoyen	-27.09	-55.29	14/54098
+Pavón	-36.71	-56.75	01/06336
+Comallo	-41.03	-70.27	16/62070
+Barda del Medio	-38.73	-68.15	16/62042
+Animaná	-25.97	-65.95	17/66154
+Colonia Elía	-32.67	-58.33	08/30098
+Bernardo Larroudé	-35.03	-63.58	11/42056
+Santa Catalina - Dique Lujan	-34.38	-58.71	01/06805
+Viamonte	-33.75	-63.10	05/14182
+Ángel Gallardo	-31.56	-60.68	21/82063
+Laguna Limpia	-26.50	-59.68	03/22084
+Herrera	-32.43	-58.63	08/30098
+Villa Concepción del Tío	-31.32	-62.81	05/14140
+Aranguren	-32.24	-60.16	08/30105
+Villa Mercedes	-30.11	-68.70	18/70056
+Carnerillo	-32.91	-64.02	05/14056
+Idiazabal	-32.81	-63.03	05/14182
+Villa Urquiza	-31.65	-60.38	08/30084
+Gregoria Pérez de Denis	-28.23	-61.53	21/82077
+Germania	-34.58	-62.05	01/06351
+Agua de Oro	-31.06	-64.30	05/14021
+Cariló	-37.17	-56.89	01/06644
+Telén	-36.26	-65.51	11/42098
+Wenceslao Escalante	-33.17	-62.77	05/14182
+Isla de Cañas	-22.90	-64.67	17
+Las Junturas	-31.83	-63.45	05/14119
+Puerto Yeruá	-31.53	-58.02	08/30015
+Villa Mantero	-32.40	-58.75	08/30098
+Carrilobo	-31.87	-63.12	05/14119
+Los Laureles	-29.37	-59.74	21/82049
+Tupelí	-31.84	-68.36	18
+El Tío	-31.39	-62.83	05/14140
+Juan Pujol	-30.42	-57.86	06/18112
+Iglesia	-30.41	-69.22	18/70049
+Alta Italia	-35.33	-64.12	11/42133
+Santa María	-22.15	-62.81	17/66133
+Villa San Justo	-32.45	-58.44	08/30098
+Pilcaniyeu	-41.12	-70.72	16/62070
+Villa Reducción	-33.20	-63.86	05/14056
+Conscripto Bernardi	-31.05	-59.08	08/30035
+Mechita	-35.07	-60.41	01/06112
+José de San Martín	-44.05	-70.47	04/26098
+Lapachito	-27.16	-59.39	03/22056
+Chorotis	-27.92	-61.40	03/22043
+Colonia Libertad	-30.04	-57.82	06/18112
+Alijilán	-28.18	-65.50	02/10098
+General Alvear	-27.43	-55.17	14/54091
+Banderaló	-35.01	-63.38	01/06392
+Lomas de Vallejos	-27.74	-57.92	06/18063
+Gato Colorado	-28.02	-61.19	21/82077
+Misión Chaqueña	-23.26	-63.74	17/66056
+Nuestra Señora de Talavera	-25.46	-63.78	17/66007
+Ceibas	-33.50	-58.80	08/30056
+El Huecú	-37.64	-70.58	15/58084
+El Arañado	-31.74	-62.89	05/14140
+La Maruja	-35.67	-64.94	11/42126
+Fortín Olavarría	-35.70	-63.02	01/06679
+Río Pico	-44.18	-71.37	04/26098
+Los Blancos	-23.61	-62.60	17/66133
+Tres de Mayo	-32.68	-68.64	13/50056
+Dalmacio Vélez	-32.61	-63.58	05/14161
+Coronel Baigorria	-32.85	-64.36	05/14098
+Tabossi	-31.80	-59.94	08/30084
+El Nihuil	-35.03	-68.67	13/50105
+Las Ovejas	-36.99	-70.75	15/58077
+Carmensa	-35.15	-67.65	13/50014
+San Gustavo	-30.69	-59.40	08/30070
+Pronunciamiento	-32.34	-58.44	08/30098
+Bañado de Ovanta	-28.11	-65.32	02/10098
+Embajador Martini	-35.39	-64.28	11/42133
+Puerto Leoni	-26.99	-55.17	14/54077
+Costasacate	-31.65	-63.76	05/14119
+Santa Victoria	-22.25	-64.97	17/66161
+Ingeniero Giagnoni	-33.12	-68.41	13/50035
+General Mosconi	-23.18	-62.31	09/34063
+Quirós	-28.79	-65.11	02/10070
+Molinos	-25.44	-66.29	17/66119
+Villa Escolar	-26.62	-58.67	09/34021
+Las Mojarras	-26.67	-66.06	02/10091
+Santa Anita	-32.17	-58.79	08/30098
+Las Flores	-30.32	-69.20	18/70049
+Siján	-28.26	-66.22	02/10084
+San Antonio de Litín	-32.21	-62.63	05/14182
+Barrio Sadop	-31.53	-68.40	18
+Tres Capones	-28.00	-55.61	14/54007
+Coronel Mollinedo	-24.54	-64.10	17/66007
+Puerto Delicia	-26.19	-54.59	14/54042
+San Carlos Minas	-31.18	-65.10	05/14070
+Los Conquistadores	-30.59	-58.47	08/30028
+Salsacate	-31.32	-65.09	05/14077
+Arata	-35.64	-64.36	11/42147
+Loreto	-27.33	-55.52	14/54021
+Uriburu	-36.51	-63.86	11/42028
+Antofagasta de la Sierra	-26.06	-67.41	02/10028
+Villa Las Pirquitas	-28.28	-65.73	02
+Piquillín	-31.30	-63.76	05/14105
+Herlitzka	-27.57	-58.26	06/18140
+Villa Tulumba	-30.40	-64.12	05/14175
+Puerta de Corral Quemado	-27.23	-66.93	02/10035
+Cerro Corá	-27.51	-55.61	14/54021
+Garruchos	-28.17	-55.65	06/18168
+Cavanagh	-33.48	-62.34	05/14063
+Nazareno	-22.51	-65.10	17/66161
+Barrio Costa Oeste	-39.03	-67.84	16
+La Cesira	-33.95	-62.98	05/14084
+Susques	-23.40	-66.37	10/38084
+Italó	-34.79	-63.78	05/14035
+La Tordilla	-31.24	-63.06	05/14140
+Mártires	-27.42	-55.38	14/54021
+Aldea San Antonio	-32.62	-58.71	08/30056
+Mutquin	-28.32	-66.15	02/10084
+Hickmann	-23.21	-63.57	17/66056
+Colonia San Bartolomé	-31.53	-62.72	05/14140
+Ministro Ramos Mexía	-40.51	-67.26	16/62049
+Bella Italia	-31.28	-61.41	21/82021
+Barrancas	-36.82	-69.92	15/58091
+Los Toldos	-22.28	-64.70	17/66161
+Hualfín	-27.23	-66.83	02/10035
+Paso de Indios	-43.86	-69.05	04/26070
+El Rodeo	-28.21	-65.88	02/10007
+Camarones	-44.80	-65.71	04/26028
+Palo Blanco	-27.33	-67.75	02/10105
+Puerta de San José	-27.55	-67.01	02/10035
+Pasco	-32.75	-63.34	05/14042
+Colonia Alberdi	-27.36	-55.23	14/54091
+Villa Roulet	-26.44	-54.64	14
+Bonpland	-29.82	-57.43	06/18119
+Ciervo Petiso	-26.58	-59.63	03/22084
+Cañada de Luque	-30.74	-63.72	05/14168
+Cintra	-32.31	-62.65	05/14182
+Darwin	-39.20	-65.74	16/62014
+Juan A. Pradere	-39.60	-62.65	01/06602
+Los Cocos	-30.93	-64.50	05
+Almafuerte	-27.51	-55.40	14/54070
+Alto Alegre	-32.34	-62.88	05/14182
+Los Amores	-28.10	-59.98	21/82133
+Huanchillas	-33.67	-63.64	05/14056
+Medanitos	-27.53	-67.59	02/10105
+Candioti	-31.40	-60.75	21/82063
+Las Varas	-31.80	-62.62	05/14140
+General Manuel J. Campos	-37.46	-63.59	11/42070
+Chazón	-33.08	-63.28	05/14042
+Charras	-33.02	-64.05	05/14056
+Arroyo de Los Patos	-31.76	-65.00	05/14126
+Mar de las Pampas	-37.33	-57.02	01/06868
+Primero de Mayo	-32.27	-68.42	13/50056
+Santa Margarita	-28.31	-61.55	21/82077
+La Humada	-36.35	-68.01	11/42063
+Ataliva Roca	-37.03	-64.28	11/42154
+Cañadón Seco	-46.56	-67.61	20/78014
+Gilbert	-32.54	-58.93	08/30056
+Barrio María Elvira	-38.99	-67.96	16
+Colonia Carlos Pellegrini	-28.54	-57.17	06/18105
+Ramada Paso	-27.36	-58.30	06/18077
+La Cumbrecita	-31.90	-64.77	05/14007
+Copacabana	-28.18	-67.49	02/10105
+Paraje Arroyón	-38.73	-68.04	16
+Colpes	-28.06	-66.20	02/10084
+El Pingo	-31.58	-59.89	08/30084
+Speluzzi	-35.55	-63.82	11/42105
+Guardia Mitre	-40.43	-63.67	16/62007
+Pilcaniyeu Viejo	-41.02	-70.62	16/62070
+Tapebicuá	-29.51	-56.97	06/18119
+Lago Posadas	-47.51	-71.77	20/78049
+Guaviraví	-29.37	-56.83	06/18119
+Piray Kilómetro 18	-26.52	-54.59	14/54084
+Paso Córdova	-39.11	-67.63	16
+Colonia La Brava	-30.45	-60.14	21/82098
+Puerto Pirámides	-42.57	-64.28	04/26007
+Ñorquincó	-41.85	-70.90	16/62056
+El Cuy	-39.93	-68.34	16/62035
+Algarrobo del Águila	-36.40	-67.14	11/42063
+Villa General Roca	-32.67	-66.45	19/74014
+Adolfo Gonzáles Chaves	-38.03	-60.10	01/06014
+Aminga	-28.85	-66.93	12/46021
+Banda del Río Salí	-26.84	-65.16	24/90014
+Bandera	-28.89	-62.27	22/86042
+Bella Vista	-28.51	-59.04	06/18007
+Belén de Escobar	-34.35	-58.79	01/06252
+Berón de Astrada	-27.55	-57.53	06/18014
+Brea Pozo	-28.24	-63.95	22/86175
+Carhué	-37.18	-62.76	01/06007
+Caseros	-34.61	-58.56	01/06840
+Chepes	-31.34	-66.59	12/46112
+Ciudad del Libertador General San Martín	-34.58	-58.54	01/06371
+Concepción	-27.34	-65.60	24/90021
+Cuchillo Có	-38.33	-64.64	11/42084
+El Alto	-28.31	-65.36	02/10056
+El Carmen	-24.39	-65.26	10/38014
+El Espinillo	-24.98	-58.55	09/34042
+El Simbolar	-27.97	-64.90	22/86084
+Empedrado	-27.95	-58.81	06/18042
+Famatina	-28.92	-67.52	12/46049
+Fernández	-27.93	-63.89	22/86161
+Frías	-28.64	-65.13	22/86063
+Garza	-28.15	-63.54	22/86182
+Gastre	-42.26	-69.22	04/26049
+General Arenales	-34.30	-61.31	01/06294
+General Las Heras	-34.93	-58.95	01/06329
+General Pinto	-34.76	-61.89	01/06351
+General Rodríguez	-34.61	-58.95	01/06364
+Godoy Cruz	-32.93	-68.84	13/50021
+Guernica	-34.92	-58.38	01/06648
+Helvecia	-31.10	-60.09	21/82035
+Herrera	-28.48	-63.07	22/86028
+Ituzaingó	-34.66	-58.67	01/06410
+La Banda	-27.73	-64.24	22/86035
+La Candelaria	-26.13	-65.05	17/66084
+La Cañada	-27.71	-63.77	22/86070
+La Poma	-24.72	-66.20	17/66091
+La Puerta	-28.16	-65.79	02/10007
+Las Coloradas	-39.56	-70.59	15/58021
+Las Heras	-32.85	-68.84	13/50049
+Las Plumas	-43.72	-67.28	04/26063
+Leleque	-42.41	-71.07	04/26014
+Limay Mahuida	-37.16	-66.67	11/42091
+Lules	-26.93	-65.34	24/90063
+Maipú	-36.86	-57.88	01/06511
+Malanzán	-30.80	-66.60	12/46070
+Marcos Paz	-34.78	-58.84	01/06525
+Melincué	-33.66	-61.46	21/82042
+Milagro	-31.01	-65.99	12/46084
+Monte Quemado	-25.80	-62.83	22/86056
+Nueva Esperanza	-26.20	-64.24	22/86133
+Olivos	-34.51	-58.48	01/06861
+Olta	-30.63	-66.27	12/46063
+Patquía	-30.05	-66.88	12/46105
+Pozo Hondo	-27.17	-64.49	22/86091
+Puelches	-38.15	-65.91	11/42042
+Ranchos	-35.52	-58.32	01/06343
+Rinconada	-22.44	-66.17	10/38049
+Rincón de Los Sauces	-37.40	-68.93	15/58091
+Rivadavia	-24.19	-62.89	17/66133
+Rivadavia	-31.53	-68.60	18/70084
+San Antonio	-24.37	-65.33	10/38056
+San Blas	-28.41	-67.09	12/46119
+San Cayetano	-38.35	-59.61	01/06742
+San Juan Bautista	-34.81	-58.28	01/06274
+San Lorenzo	-32.74	-60.74	21/82119
+San Martín	-32.41	-65.68	19/74063
+San Roque	-28.57	-58.71	06/18161
+Santa Catalina	-21.95	-66.05	10/38077
+Santa Rosa	-33.25	-68.15	13/50112
+Sauce	-30.09	-58.79	06/18175
+Sañogasta	-29.10	-67.12	12/46126
+Selva	-29.77	-62.05	22/86154
+Tama	-30.51	-66.53	12/46056
+Tamberías	-31.46	-69.42	18/70021
+Tecka	-43.49	-70.81	04/26056
+Telsen	-42.44	-66.94	04/26105
+Tumbaya	-23.86	-65.47	10/38098
+Ulapes	-31.57	-66.24	12/46091
+Valle Grande	-23.48	-64.95	10/38105
+Verónica	-35.39	-57.34	01/06655
+Villa Aberastain	-31.66	-68.58	18/70070
+Villa Castelli	-29.01	-68.22	12/46077
+Villa Krause	-31.57	-68.53	18/70077
+Villa Unión	-29.32	-68.23	12/46028
+Villa Unión	-29.41	-62.79	22/86112
+Árraga	-28.05	-64.22	22/86189

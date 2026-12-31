@@ -1,0 +1,47 @@
+=AH	Agana Heights
+=AN	Hagatna
+=AS	Asan
+=AT	Agat
+=BA	Barrigada
+=CP	Chalan Pago-Ordot
+=DD	Dededo
+=IN	Inarajan
+=MA	Mangilao
+=ME	Merizo
+=MT	Mongmong-Toto-Maite
+=PI	Piti
+=SJ	Sinajana
+=SR	Santa Rita
+=TF	Talofofo
+=TM	Tamuning
+=UM	Umatac
+=YG	Yigo
+=YN	Yona
+Dededo Village	13.52	144.84	DD	Dedidu
+Yigo Village	13.54	144.89	YG	Yigu
+Tamuning	13.49	144.78	TM	Maria Christina|Tamuneng|ta mu ning|tamunin|tamwnyng|tamwnyng  gwam
+Tamuning-Tumon-Harmon Village	13.49	144.78	TM	Maria Christina|Timoneng
+Mangilao Village	13.45	144.80	MA	Mangilao|Manguilao|Manguuao
+Barrigada Village	13.47	144.80	BA	Barigada|Barrigada
+Santa Rita Village	13.39	144.67	SR	Santa Rita
+Mongmong-Toto-Maite Village	13.47	144.78	MT
+Chalan Pago-Ordot Village	13.45	144.76	CP	Chalan Pagu|Chalan Pagu-Otdot
+Yona Village	13.41	144.78	YN	Yo' na|Yo`na|Yo’ ña
+Apotgan	13.49	144.78	TM	Apurguan
+Agana Heights Village	13.47	144.75	AH
+Adacao	13.49	144.84	MA
+Agat Village	13.38	144.66	AT
+Talofofo Village	13.36	144.76	TF
+Inarajan Village	13.27	144.75	IN
+Apra Harbor	13.43	144.65	SR
+Sinajana Village	13.46	144.75	SJ
+Chaguian	13.57	144.88	YG
+Anao	13.53	144.92	YG
+Merizo Village	13.27	144.67	ME
+Asan-Maina Village	13.47	144.72	AS
+Piti Village	13.46	144.69	PI
+Hagåtña	13.48	144.75	AN
+Hagåtña Village	13.47	144.76	AN
+Umatac Village	13.30	144.66	UM
+Ipan	13.35	144.77	TF
+Asan	13.47	144.72	AS

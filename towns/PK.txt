@@ -1,0 +1,742 @@
+=02	Balochistan
+=02/1162104	Zhob District
+=02/1163052	Kech District
+=02/1164895	Sibi District
+=02/1167527	Quetta District
+=02/1167820	Pishin District
+=02/1168444	Panjgur District
+=02/1169249	Nasirabad
+=02/1171867	Loralai District
+=02/1172115	Lasbela District
+=02/1173463	Kohlu District
+=02/1173663	Khuzdār District
+=02/1174059	Khārān District
+=02/11744842	Sohbatpur District
+=02/1175293	Kalat
+=02/1175527	Kachhi District
+=02/1177445	Gwadar
+=02/1181950	Chāgai District
+=02/13631695	Usta Muhammad District
+=02/6641896	Awārān District
+=02/6641912	Barkhan District
+=02/6641919	Dera Bugti District
+=02/6641922	Jāfarābād District
+=02/6641923	Jhal Magsi District
+=02/6641952	Mastung District
+=02/6641955	Musa Khel District
+=02/6641960	Nushki District
+=02/6641961	Qila Abdullah District
+=02/6641963	Qila Saifullah
+=02/6641965	Wāshuk District
+=02/6641972	Ziārat District
+=02/8309758	Harnai
+=03	Khyber Pakhtunkhwa
+=03/1164211	Swat
+=03/1164536	South Waziristan Agency
+=03/1168195	Peshawar District
+=03/1168875	North Wazīristān District
+=03/1170875	Mardan
+=03/1170950	Mānsehra District
+=03/1171388	Malakand Protected Area
+=03/1172574	Kurram District
+=03/1173489	Kohat
+=03/1173641	Khyber Agency
+=03/1179754	Upper Dir District
+=03/1180282	Dera Ismail Khan
+=03/1181064	Chitrāl District
+=03/1182146	Buner District
+=03/1183459	Bannu District
+=03/1183781	Bājaur Agency
+=03/1185055	Abbottābād District
+=03/12105028	Lower Kohistan District
+=03/12105031	Upper Kohistan District
+=03/7419039	Lakki Marwat District
+=03/7419040	Tank
+=03/7419047	Karak District
+=03/7419048	Hangu District
+=03/7419051	Chārsadda District
+=03/7419052	Nowshera District
+=03/7419053	Shāngla District
+=03/7419054	Harīpur District
+=03/7419055	Swābi District
+=03/7419056	Lower Dīr District
+=03/8224052	Battagram District
+=04	Punjab
+=04/10344547	Vehari District
+=04/1164908	Sialkot
+=04/1165218	Shekhupura District
+=04/1165999	Sargodha District
+=04/1166545	Sahiwal District
+=04/1166991	Rawalpindi District
+=04/1167458	Rahimyar Khan
+=04/1169603	Muzaffargarh District
+=04/1169821	Multān District
+=04/1170424	Mianwali
+=04/1172449	Lahore District
+=04/1174623	Kasur
+=04/1175862	Jhelum District
+=04/1175906	Jhang District
+=04/1177651	Gujrāt District
+=04/1177658	Gujrānwāla District
+=04/1179399	Faisalābād District
+=04/1180287	Dera Ghāzi Khān District
+=04/1183876	Bahāwalpur District
+=04/1183882	Bahāwalnagar District
+=04/1184248	Attock District
+=04/11886901	Chiniot
+=04/7331706	Toba Tek Singh District
+=04/7418846	Lodhrān District
+=04/7418850	Pākpattan District
+=04/7418888	Okāra District
+=04/7418890	Khānewāl District
+=04/7418962	Hāfizābād District
+=04/7418963	Mandi Bahāuddīn District
+=04/7418964	Chakwal District
+=04/7418965	Khushab
+=04/7418966	Bhakkar District
+=04/7418967	Layyah District
+=04/7418968	Nārowāl District
+=04/7419159	Nankāna Sāhib District
+=04/8309731	Rājanpur
+=05	Sindh
+=05/10300608	Sujawal District
+=05/1163570	Thatta District
+=05/1163602	Thar Parkar District
+=05/1164407	Sukkur District
+=05/1165106	Shikarpur District
+=05/1166162	Sanghar
+=05/1169115	Nawabshah District
+=05/1172127	Larkana
+=05/1174349	Khairpur District
+=05/11744832	Karachi East District
+=05/11744833	Karachi South District
+=05/1176514	Jacobabad District
+=05/1176733	Hyderabad District
+=05/1180802	Dadu
+=05/1184051	Badīn District
+=05/12105033	District of West Karachi
+=05/1376894	Mirpur Khas District
+=05/7352189	Naushahro Firoz
+=05/7418822	Ghotki District
+=05/7419156	Jāmshoro District
+=05/7419157	Matiāri District
+=05/9034783	Qamber Shahdadkot District
+=05/9035095	Kashmore District
+=05/9072726	Umerkot District
+=05/9625763	Tando Allahyar District
+=05/9625902	Tando Mohammad Khan District
+=06	Azad Kashmir
+=06/1167717	Poonch District
+=06/1169606	Muzaffarabad District
+=06/1170297	Mirpur District
+=06/1173037	Kotli District
+=06/7536187	Bhimbar District
+=06/7536188	Bagh
+=06/8199376	Neelum District
+=06/8309755	Hatian
+=06/8986039	Sudhanoti District
+=07	Gilgit-Baltistan
+=07/11594770	Ghizer District
+=07/1176775	Hunza-Nagar District
+=07/1183615	Skardu
+=07/7419077	Ghanche District
+=07/8309748	Astor
+=07/8358419	Gilgit
+=07/8358421	Diamīr
+=08	Islamabad
+Lahore	31.56	74.35	04/1172449	Lachori|Lahaur|Lahor|Lahora|Lahoras|Lahorium|Lahoro|Lakhor|Lohur|la h xr|la he er|lahaura|laholeu|lahori|lahwr|lakur|rahoru
+Karachi	24.86	67.01	05	Carachi|Karaaji|Karaces|Karachy|Karaci|Karacio|Karacis|Karacsi|Karaczi|Karanchi|Karasi|Karatschi|Karatsi|Karatsji|Karatxi|Karochi|Keraci|Kurrachee|Kurrachi|ka la qi|ka ra ci|kalachi|karaaci|karacci|karatshy|ke la chi|krachy|kratshy|pechs
+Peshawar	34.01	71.58	03/1168195	Pesabar|Pesavar|Pesavara|Pesavaras|Pesavaro|Pesaver|Peschawar|Peshavar|Peshovar|Pesjawar|Peszawar|Pexauar|bai sha wa|byshawr|pecavar|pes war|pesa'oyara|peshawaru|pesyawaleu|pshawr|pyshawr
+Faisalabad	31.42	73.09	04/1179399	Faisalabada|Faisalabado|Fajsalabad|Feisalabadas|Fejsalabad|Lyallpur|Shah Faisalabad|faisarabado|fysl abad
+Rawalpindi	33.60	73.05	04/1166991	Ralalpindi|Ravalpindi|Ravalpindis|Ravalpindo|Ravalpindzi|Ravalpinti|iravalpinti|la wa er pin di|lawalpindi|ra'oyalapindi|ravalapidi|ravalapindi|ravalpyndy|rawa lpin di|rawarupindi|rawlbndy|rawlpndy
+Gujranwala	32.16	74.19	04/1177658	Gajranvala|Gudzhranvala|Gudzranvala|Gudzranwala|Gujranvala|Qucranvala|gu jie lan wa la|gujaranvala
+Multan	30.20	71.48	04/1169821	Moultan|Multanas|Multano|mu er tan|multana|murutan
+Hyderabad	25.40	68.38	05/1176733	Chainterampant|Haidarabad|Haidarabadas|Hajdarabad|Hajderabad|Hajderabado|Haydarabad|Haydarobod|Hiderabad|Hyderabad City|Hyderabad i Pakistan|Khajdarabad|Khajderabad|aitarapat|hai de la ba|haidarabada|haidarabadi|haidelabadeu|haiderabado|hydr abad|hydrabad
+Quetta	30.18	67.00	02/1167527	Ketta|Kotah|Kueta|Kveta|Kveto|Kvetta|Kwatah|Kweta|Shal|Shalkot|khewt ta|ko'ita|koyeta|kuetta|kui da|kuvetta|kuweta|kverra|kwyth
+Bannu	32.99	70.60	03/1183459	Banu|ban'nu
+Sargodha	32.09	72.67	04/1165999	Sargoda|Sargodkha|sa ge da|saleugoda|saragodha|sarugoda|srgwdha
+Sialkot	32.49	74.53	04/1164908	Sialkotas|Sialkote|Sijalkot|Sijalkoto|ciyalkot|shiarukoto|si'alakota|sialkoteu|siyalakota|syalkwt  pakstan|xi ya er ke te
+Bahawalpur	29.40	71.68	04/1183876	Bakhavalpura
+Arifwala	30.29	73.07	04/7418850	Arifvala
+Dera Ismail Khan	31.83	70.90	03/1180282	Dera-Ismail-Khan
+Muzaffarābād	34.37	73.47	06/1169606	Musaffarabad|Muzafarabad|Muzaffarobod|mujaphapharabada|mujhaphpharabada|muzafarabada|muzaffarabada|muzaffarabado|mzfr abad|mzfrabad
+Battagram	34.68	73.02	03/8224052	Batagram|Batgram|Batgran|Battagram City
+Chunian	30.97	73.98	04/1174623	Kkhunian|chnyan|chwnyan
+Jhang Sadr	31.27	72.32	04/1175906	Dzchang Sadaras|Dzhang-Sadar|Dzhang-Sadara|Dzhkhang-Sadr|Jhang|Jhang Marghiana|Jhang Sadar|Jhang-Maghiana|Maghiana|Zan'nk Santar|cang sa dar|j'han catar|jam sadara|jang sadar|jang seda|jangh sdr|jhanga sadara|zhang sa de er
+Islamabad	33.72	73.04	08	Islamabada|Islamabadas|Islamabade|Islamabadi|Islamabado|Islamahbad|Islamampant|Iszlamabad|aslam abad|isalamabada|iseullamabadeu|islamapat|isuramabado|xislamabad|yi si lan bao|yyslamabad|yyslamyabad
+Shekhupura	31.71	73.99	04/1165218	Qila Sheikhupura|Sekhupura|Sheikhu Pura|Sheikhupura|Sheikkhupura|Shekkhupura|ceykkuppura|shykhwpwra|shykhwpwrh|shykhwpwrh  pakstan|xie hu bu er
+Gujrat	32.57	74.08	04/1177651	Gudzharat|Gudzhrat|Gudzrat|gjrat|gujarata  pakistana
+Sukkur	27.70	68.86	05/1164407	Sukur|Sukuras|Szukkur|sakhkhara|sakkaru|skr|skr  pakstan|su ku er|sukuleu
+Sahiwal	30.67	73.10	04/1166545	Montgomery|Sahivalas|Sakhival|sa xi wa er|sahivala|sahywal|sahywal  pakstan
+Okara	30.81	73.45	04/7418888
+Rahim Yar Khan	28.42	70.30	04/1167458	Bahim Yar Khan|Ragim Jar Khan|Rahim Jar Han|Rahimjar Khan|Rahimjarhan|Rahimyar Khan|Rakhijar Khan|Rakhimujarkhan|la xi mu ya er han|rahima yara khana|rhym yar khan
+Kasur	31.12	74.45	04/1174623	Kansur
+Jalalpur Pirwala	29.51	71.22	04/1169821	Dzalalpur Pirwala|Dzhalalpur Piruala|Jalalpur|jalalapura piravala|jlalpwr pyrwala
+Dera Ghazi Khan	30.05	70.64	04/1180287	Dera Gazi Chanas|Dera Gazi Hano|Dera Gazi Khan|Dera Ghoz Khan|Dera-Gazi-Khan|Deri-Ghazi Khan|de la jia qi han|de ra ka si khan|dera gazi khana
+Pindi Bhattian	31.90	73.27	04/7418962	Pindi Battian|Pindi Bhatian|Pindi Bkhattian|pidi bhati'am|pndy bhtyan
+Tando Bago	24.79	68.97	05/1184051
+Tando Allahyar	25.46	68.72	05/9625763	Tando Alahyar|Tando-Allakhujar
+Wah Cantt	33.77	72.75	04/1166991	Uakh Kantt|Wah|Wah Cantonment
+Chak Jhumra	31.57	73.18	04/1179399	Chak Jumra|Jhumra|Kkhak Dzhkhumra
+Bhawana	31.57	72.65	04/11886901	Banava|Bawana|Bchavana|Bhanawa|Bhavana|Bhowana|Bkhavana|ba wa na|ba'oyana|bahwaa|bhawna|bhwanh|pavana
+Larkana	27.56	68.21	05/1172127	Larkane
+Nawabshah	26.24	68.40	05/1169115	Navabshakh
+Burewala	30.17	72.65	04/10344547	Bur'juala
+Mingora	34.78	72.36	03/1164211	Min'nkaora|Mingaora|Minqora|migora|min ko ra|minangora|ming ge la|ming jiao la|ming-gola|minkora|mngwra|myngwra|myngwrh|mynjwra
+Sinjhoro	26.03	68.81	05/1166162	Sinijkhoro|Sinjihoro
+Hafizabad	32.07	73.69	04/7418962	Khafizabad
+Chiniot	31.72	72.98	04/11886901	Chaniot|Chinot|chnywt  pakstan|ji ni ao de
+Mardan	34.20	72.05	03/1170875	Mardanas|ma er dan|mrdan
+Malir Cantonment	24.94	67.21	05	Malir Kantonment
+Kamoke	31.98	74.22	04/1177658	Kamoki
+Abbottabad	34.15	73.21	03/1185055	Abbotabad
+Saddiqabad	28.31	70.13	04/1167458	Sadikabad|Sadiqabad
+Mirpur Khas	25.53	69.01	05/1376894	Mirpur-Khas|mi er bu er ha si|myr pwr khas|myrpwr khas|myrpwr khas  pakstan
+Skardu	35.30	75.63	07/1183615	si ka du|skrdw
+Muridke	31.80	74.26	04/1165218	Muridike|mrydky|mu li de gai|muridake|muridouke cun|mwrydk|mwrydky
+Shahkot	31.57	73.49	04/7419159	Shah kot|Shakhkot
+Bahawalnagar	30.00	73.25	04/1183882	Bahawalpur|Bahawatnagar|Bakhavalnagar
+Bahawalnagar	30.55	73.39	04/7418888	Bakhaualnagar
+Kunri	25.18	69.57	05/9072726
+Sahiwal	31.97	72.33	04/1165999	Sakhivale|Sohiwal
+Muzaffargarh	30.07	71.19	04/1169603	Muzafargarkh|Muzafargaro|Muzaffargar|Muzaffargarkh|Muzaffargharh|mu zha fa er ge er xian|muzaffaragarha|mzfr grh  pakstan
+Digri	25.16	69.11	05/1376894
+Jacobabad	28.28	68.44	05/1176514	Dzhejkobabad|Jacobadad|Khangarh|jakobabada|jykb abad|ya ge bu a ba de
+Khuzdar	27.81	66.61	02/1173663	Khozdar|khddar
+Gilgit	35.92	74.31	07/8358419	Nkilnkit|gilagita|girugitto|glgt|glyt|gylgyt|ji er ji te|klkt
+Gojra	31.15	72.68	04/7331706	Godzhra|Godzra|Gogra|Goira|Gorja|Nkotzra|gajara|ge ji la|ge jie la|ghwjra|gojara|gojila|gojura|gwjra|gwjrh|gwjrh  pakstan|jwjra|kujra|kx cra
+Shikarpur	27.96	68.64	05/1165106
+Dadu	26.73	67.78	05/1180802
+Talhar	24.88	68.81	05/9625902	Talkhar
+Dajal	29.56	70.38	04/8309731
+Qadirpur Ran	30.29	71.67	04/1169821	Kadirpur Ran
+Ahmadpur East	29.14	71.26	04/1183876	Ahmadpur|Ahmedpur East|Ahmedpur East Municipality|Ahmedpur Sarki|Ahmedpur Sharqia|Akhmadpur Ist|Amidper-Ist|Orienta Ahmedpur|Timur Ahmedpur|ahmd pwr|ahmdpwr|ahmdpwr shrqy|shrq ahmdbwr|thsyl ahmdpwr shrqy  pakstan
+Hub	25.03	66.89	02/1172115	Khub
+Dhirkot	34.04	73.58	06/7536188	Dkhirkot
+Garhi Khairo	28.06	67.98	05/1176514	Garkhi Khairo
+Khairpur Mir’s	27.53	68.76	05/1174349	Khairpur Mir's|Khaipur|Khairpur|Khairpur Mirs|Khajrpura
+Jhelum	32.93	73.73	04/1175862	Alessandria Bucefala|Dzelam|Dzelamas|Dzhelam|Jhelam|jehalama|jellum|jhelama sahara|jhlm|jie he lei mu
+Tando Adam	25.77	68.66	05/1166162	Tando-Adam
+Hasilpur	29.69	72.55	04/1183876	Chasilmpour|Hasilpura|Hasipur|Khasilpur|ha si li pu|ha si phxr thach sil|hacilppur tehasil|haseupilleo tesil|hashipuru|hasilapora tesila|hasilapura tahasila|hasilapura tahesila|hasilpur tahasil|hasilpur tehsil|hasl pwr|hasylbwr
+Kamalia	30.73	72.65	04/7331706	Kamalija|kamali'a|kamaliya|kmalya|kmalyh  pakstan
+Arif Wala	26.32	66.30	02/1172115	Arif Uala
+Jampur	29.64	70.60	04/8309731	Dzhampur
+Wazirabad	32.44	74.12	04/1177658	Ouazirampant|Vazirabad|Vazirabadas|vacirapat|vazirabada|wajilabadeu|wazuirabado|wo ji la ba de|wzyr abad|wzyrabad|wzyrabad  pakstan
+Kohat	33.58	71.45	03/1173489	Kokhat
+Layyah	30.96	70.94	04/7418967	Leiah|Lejakh
+Shujaabad	29.88	71.29	04/1169821	Shujabad
+Eminabad	32.04	74.26	04/1177658
+Jaranwala	31.33	73.42	04/1179399	Dzaranvala|Dzharanvala|Garanvala|Jaranvala|Jarnawala|Tzaran'gouala|ca ran wa la|caranvala|gu lan wa la|jalan-walla|jarana'oyala|jaranavala|jaranwara|jarhamvala|jarhanvala|jie lan wa la|jranwala|jranwalh  pakstan
+Tordher	33.99	72.29	03/7419055	Tordkher|twrdhr
+Chishtian	29.80	72.86	04/1183882	Chishtian Mandi|Chishtian-Mandi|Chishtijan|Chistian|Cistian|chshtya|chshtyan|chshtyan  pakstan|shshtyan shryf
+Harunabad	29.61	73.14	04/1183882	Badruwala Mandi|Haroonabad Municipality|Haru Zbad|Kharunabad
+Jalalpur Jattan	32.64	74.21	04/1177651	Dzhalalpur|Jalalpur
+Umarkot	25.36	69.74	05/9072726	Amarkot|Umerkot
+Lodhran	29.53	71.63	04/7418846	Lodkhran
+Moro	26.66	68.00	05/7352189
+Khanpur	28.65	70.66	04/1167458
+Attock City	33.77	72.36	04/1184248	Attock|Attok|Campbellpore|Campbellpur
+Manjhand	25.91	68.24	05/7419156	Manijkhand
+Mian Channun	30.44	72.36	04/7418890	Mian Channu|Mian-Channu
+Kabal	34.79	72.28	03/1164211
+Bhakkar	31.63	71.06	04/7418966	Bkhakkar
+Narowal	32.10	74.87	04/7418968	Naroval
+Chaman	30.92	66.45	02/6641961	Caman|Camanas|camana|chmn
+Nankana Sahib	31.45	73.71	04/7419159	Nan'kana Sachib|Nanakana Sahib|Nankana Municipality|Nankana Sachibas|Nankana Sahiba|Nankana-Sakhib|nalangka syabib|nan ka na sa xi bu|nan ka na sha xi bu|nan kha na sa hib|nanakana sahaba|nanakana sahiba|nanakana sahiba jilla|nankana cakip|nankana sahb|nnkanh sahb
+Mandi Bahauddin	32.59	73.49	04/7418963	Bahauddin|Mandi-Bakhauddin
+Mianwali	32.58	71.53	04/1170424	Mianvali
+Daur	26.46	68.32	05/1169115
+Daska	32.32	74.35	04/1164908	Daska Kalan
+Shakargarh	32.26	75.16	04/7418968	Shakargarkh|Shakargarr
+Pakpattan	30.34	73.39	04/7418850
+Mailsi	29.80	72.17	04/10344547	mylsy|tsyl mylsy
+Dokri	27.37	68.10	05/1172127	Dakri|dkry|dokari
+New Mirpur City	33.15	73.75	06/1170297	Mirpur|mi er bu er|mirapura|myrpwr
+Toba Tek Singh	30.97	72.48	04/7331706	Toba-Tek-Singkh
+Haveli Lakha	30.45	73.69	04/7418888	Haveli|Khaveli Lakha
+Shahdad Kot	27.85	67.91	05/9034783	Shahdadkot|Shahdadpur|Shakhdadkot
+Charsadda	34.15	71.74	03/7419051
+Ghotki	28.00	69.32	05/7418822	Gotki
+Sambrial	32.48	74.35	04/1164908	sa mu bo li a er|sabari'ala|smbryal
+Badin	24.66	68.84	05/1184051
+Taunsa	30.70	70.65	04/1180287
+Phool Nagar	31.20	73.95	04/1174623	Bhai Pheru|Bhar Pheru|Ful Nagar|Mian-ki-Maur|Mianke Mor|Mianwala
+Tando Muhammad Khan	25.12	68.54	05/9625902	Tando Mohammad Khan|Tando-Mukhammad-Khan
+Pattoki	31.02	73.85	04/1174623	Mandi Pattoki|Patoki|ptwky
+Shahdadpur	25.93	68.62	05/1166162	Shakhdadpur|sha he da de bu er|shhdadbwr|shhdadpwr
+Jauharabad	32.29	72.28	04/7418965	Dzhaukharabad|Joharabad
+Vihari	30.04	72.36	04/10344547	Vehari|Vikhari
+Chichawatni	30.53	72.69	04/1166545	Chichavatni
+Kuchlagh	30.35	66.94	02/1167527	Kuchlak
+Pishin	30.58	66.99	02/1167820	pshy
+Dera Murad Jamali	28.55	68.22	02/1169249	Dera-Murad-Dzhamali|Temple Dera
+Kotri	25.37	68.31	05/7419156	Koti
+Kot Addu	30.47	70.97	04/1169603	Kot-Addu|Kot-Adu
+Sangla Hill	31.72	73.38	04/7419159	Sangla Khill
+Kharian	32.82	73.89	04/1177651	Kkharijan
+Khushāb	32.30	72.35	04/7418965	Khushah
+Pasrur	32.26	74.66	04/1164908	Pasur|pasarura|pasururu|psrwr
+Pano Aqil	27.86	69.11	05/1164407	Pano Akil
+Shabqadar	34.22	71.55	03/7419051	Shabgadar Fort|Shabkadar|Shapqadar
+Kot Radha Kishan	31.17	74.10	04/1174623	Kot Radkha Kishan|kwt radha kshn
+Chakwal	32.93	72.85	04/7418964	Chakval
+Renala Khurd	30.88	73.60	04/7418888	Renala|Renala Hurda|Renala Kchurdas|Renala Kournt|Renala-Khurd|Renala-Kkherd|lei na la hu de|leunalla kudeu|re na la kheithd|renala khud|renala khurda|renala kurt|rynala khrd|rynala khwrd|rynalh khwrd
+Model Town	31.48	74.33	04/1172449	Model|Walton
+Raja Jang	31.22	74.25	04/1174623	Baja Jang|Raja Dzhang|raja jaga|raja jng|rajh jng
+Dipalpur	30.67	73.65	04/7418888	Depalpur|dypal pwr|dypalpwr|tipalpur
+Qubo Saeed Khan	27.87	67.71	05/9034783	Qubo Saeed Khan Tehsil
+Kandhkot	28.25	69.18	05/9035095
+Swabi	34.12	72.47	03/7419055
+Dijkot	31.22	73.00	04/1179399	dajakota
+Khurarianwala	31.50	73.27	04/1179399	Chak Two Hundred Sixty-six Rakh Branch|Khurianwala|Khurrianwala|Kurrianwala
+Gambat	27.35	68.52	05/1174349	Gampat|Gumbad|gmbt
+Rohri	27.69	68.90	05/1164407	Lohri|Roree|rohari
+Kabirwala	30.40	71.86	04/7418890	kbyr wala
+Kunjah	32.53	73.97	04/1177651	Kundzha|knjah|kujaha
+Daharki	28.05	69.70	05/7418822
+Dinga	32.64	73.72	04/1177651	dynga
+Thul	28.24	68.78	05/1176514	Thul Sind|Tkhul|thwl
+Nowshera Kalan	34.02	71.97	03/7419052
+Fort Abbas	29.19	72.86	04/1183882	Abbas|Mandi
+Ratodero	27.80	68.29	05/1172127	Dero|Rato|Ratoderas|Ratontero|latudelo|ra tho de ro|rataudero|ratotero|ratudero|ri duo de er|rotodoro|rtwdyrw
+Fatehjang	33.56	72.64	04/1184248	Fatahjang
+Gandakha	28.01	67.85	02/13631695	Gandaka|Gandakna
+Alahabad	30.88	74.06	04/1174623	Elah Abad|Thing Mor
+Khewra	32.65	73.01	04/1175862
+Talagang	32.93	72.42	04/7418964
+Talagang	33.07	71.93	04	Awan Mahal|talajanj
+Kahna Nau	31.37	74.37	04/1172449	Kahna|Khana|kahana na'o
+Kambar	27.59	68.00	05/9034783	Qambar|qmbr
+Zahir Pir	28.81	70.52	04/1167458
+Hujra Shah Muqim	30.74	73.82	04/7418888	Hujra
+Paharpur	32.11	70.97	03/1180282
+Turbat	26.00	63.05	02/1163052	trbt|tu er ba te|turbt
+Topi	34.07	72.62	03/7419055
+Bhalwal	32.27	72.90	04/1165999	Balvalas|Bchalval|Bgalval|Bhalval|Bhalvala|Bhalwai|Bkhalval|b ha wal|ba ha wa|bahawal|balval|balwal
+Mirpur Mathelo	28.02	69.55	05/7418822	Mirpur
+Sarai Alamgir	32.90	73.76	04/1177651
+Bat Khela	34.62	71.97	03/1171388	Batkhel
+Sakrand	26.14	68.27	05/1169115	Sakrano
+Tando Jam	25.43	68.53	05/1176733	Tando-Dzham|tndw jam
+Hala	25.81	68.42	05/7419157	Halu|Khala|hala  snd|xin de sheng ha la cheng xiang
+Gwadar	25.12	62.33	02/1177445	Gvadar|Gvadaras|Gwadur|gua da er|guwadaru|gvadara|gwadaleu|gwadr|jwadr
+Rabwah	31.76	72.91	04/11886901	Chenab Nagar
+Kahror Pakka	29.62	71.91	04/7418846	Kahror|Kehror Pakka Town|Kharor|Kohror Pakka
+Gujar Khan	33.25	73.30	04/1166991	Gudzar Khan|Gudzhar Khan|gujara khana|gwjr khan|gwjrkhan
+Kot Malik Barkhurdar	30.20	66.99	02/1167527	Kot Malik
+Chuhar Kana	31.75	73.80	04/1165218	Chuchar-kana Mandi|Chuhar Kand
+Darya Khan	31.78	71.10	04/7418966	Darva Khan|Darya Khan Daggar|daraya khana|drya khan|dryakhan
+Shorkot	31.91	70.88	03/1180282	Shorko
+Minchinabad	30.16	73.57	04/1183882	Manchinabad|Minchianabad
+Mansehra	34.33	73.20	03/1170950	Mansekhra
+Basirpur	30.58	73.84	04/7418888
+Lala Musa	32.70	73.96	04/1177651	Lalamusa|lalh mwsy
+Usta Muhammad	28.18	68.04	02/13631695	Ushda|Usta
+Sibi	29.54	67.88	02/1164895	Ibis|Sibis|sby
+Pindi Gheb	33.24	72.26	04/1184248
+Phalia	32.43	73.58	04/7418963
+Sanghar	26.05	68.95	05/1166162	Sangar
+Faqirwali	29.47	73.03	04/1183882	Fagirwali|Faqirwala|fqyrwaly
+Yazman	29.12	71.74	04/1183876	yzman|yzman  pakstan
+Faruka	31.89	72.41	04/1165999	Farooka
+Kurkali Sindh Pakistan	25.94	68.82	05/1166162	Kurkali
+Chitral	35.85	71.79	03/1181064	Chetrar|Citral|Czitral|chiteulal|chitoraru|chtral|chytral|ci tra l|citrala
+Jahangira	33.96	72.22	03/7419055	Dzehangira|Dzhakhangira|Jehangira|jhangyra
+Haripur	34.00	72.93	03/7419054	Kharipur
+Jamrud	34.00	71.38	03/1173641	Dzamrud|Dzhamrud|Jamrud Fort|jamarauda|jamaruda|jamurudo|jmrwd
+Sharifabad	33.43	73.36	04/1166991	Hajian ki Dhok
+Dullewala	31.83	71.44	04/7418966	Dull-wali|Dullewali|Dulliwala|dlywala
+Pir Jo Goth	27.59	68.62	05/1174349	Kingri|Pir Goth
+Pabbi	34.01	71.79	03/7419052
+Lalian	31.82	72.80	04/11886901	lalyan
+Qabula	30.18	73.07	04/7418850	Qabala
+Pir Mahal	30.77	72.43	04/7331706
+Mithi	24.74	69.80	05/1163602	Mitti
+Kot Mumin	32.19	73.03	04/1165999	Kot Mamin|Kot-Moman
+Ubauro	28.16	69.73	05/7418822	abawrw|wu ba luo|ywbawrw
+Rajanpur	29.10	70.33	04/8309731
+Zhob	31.34	69.45	02/1162104	Apozai|Fort Sandeman|Fort Sanderman
+Matli	25.04	68.66	05/1184051	matly
+Jahanian	30.04	71.82	04/7418890	Jahania
+Buni	36.27	72.26	03/1181064	buniy
+Rawalakot	33.86	73.76	06/1167717	Ravalakot|la wo la guo de|ravalakota
+Hadali	32.64	74.57	04/1164908
+Sillanwali	31.83	72.54	04/1165999	Silanvali|slanwaly
+Tump	26.10	62.37	02/1163052
+Nushki	29.55	66.02	02/6641960
+Jatoi Shimali	29.52	70.84	04/1169603	Jatoi Shumali
+Kotli	33.52	73.90	06/1173037	kotali
+Mustafabad	30.89	73.50	04/7418888
+Kamra	33.85	72.39	04/1184248
+Chak Thirty-one -Eleven Left	30.42	72.70	04/1166545	Hasan Abdal|Hasanabad
+Kanganpur	30.76	74.12	04/1174623
+Mach	29.86	67.33	02/1175527
+Kandiaro	27.06	68.21	05/7352189
+Thatta	24.75	67.92	05/1163570	Tata|Tatta|te da shi
+Fatehpur	31.18	71.20	04/7418967	Chak Two Hundred Forty-Nine TDA|Chak Two Hundred Forty-nine Thal Development Authority|Fateh Pur
+Kamra	33.75	73.51	04/1166991	Kamara
+Pasni	25.26	63.47	02/1177445	Pansi|bo si ni|pasani|paseuni|pasuni|psny
+Kundian	32.46	71.48	04/1170424	Kundian Pacca|kndyan  pakstan|kundiyana|kwndyan
+Sukheke Mandi	31.87	73.51	04/7418962
+Amangarh	34.01	71.93	03/7419052	Aman Garh
+Dunyapur	29.80	71.74	04/7418846
+Sehwan	26.42	67.86	05/7419156	Sehwan Sharif|Sevan-Sharif|sai he wan de qu|se:van sarif te:sil|sehavana|sehvan sariph tehsil|syhwn shryf|sywstan
+Washuk	27.73	64.81	02/6641965
+Karachi University Employees Co-operative Housing Society	24.96	67.12	05/11744832
+Naushahra Virkan	31.96	73.97	04/1177658	Naushahra Virkhan|Naushehra Werkan|Naushera Virkhan
+Khairpur	28.06	69.70	05/7418822	Khairpur Daherki|Khajrpura
+Chak	27.86	68.83	05/1165106	Tjak
+Choa Saidan Shah	32.72	72.99	04/7418964	Choa Saidanshah|Saidan Shah|Saiyidan Shah|chwasydn shah
+Ladhewala Waraich	32.16	74.12	04/1177658
+Kamar Mushani	32.84	71.36	04/1170424	kamara musani|kmr mshany|kmrmshany
+New Badah	27.34	68.03	05/1172127
+Tank	32.22	70.38	03/7419040
+Tandlianwala	31.03	73.13	04/1179399	tandlyanwala|tandlyanwalh
+Chak Azam Sahu	30.75	73.03	04/1166545	Chak Azam Saffo|Chak Azam Saho
+Loralai	30.37	68.60	02/1171867	Loraiar
+Havelian	34.05	73.16	03/1185055	Gavelian|Khavelian|ha wei lian|havuerian|hwylyan
+Lakki	32.61	70.91	03/7419039	Laki-Marwat|Lakki Marwat
+Hangu	33.53	71.06	03/7419048
+Risalpur Cantonment	34.06	71.99	03/7419052	Risalpur
+Tangi	34.30	71.65	03/7419051
+Malakwal City	32.55	73.21	04/7418963
+Khangah Dogran	31.83	73.62	04/7419159	Khanga Dogran|Khangah-Dogra|Khangan Dogran|Khanqah Dogran
+Narang Mandi	31.90	74.52	04/1165218	Narang|narng|narng  pakstan
+Malakwal	32.55	73.21	04/7418963	mlkwal
+Ranipur	27.29	68.51	05/1174349	Raripur|la ni bu er|ranipura|ranypwr
+Utmanzai	34.19	71.76	03/7419051	Uttamanza|Uttmanzai
+Zaida	34.06	72.47	03/7419055
+Kashmor	28.43	69.58	05/9035095	Kashmore
+Alipur	29.38	70.91	04/1169603
+Bāgh	33.98	73.78	06/7536188
+Naudero	27.67	68.36	05/1172127	Naundero
+Setharja Old	27.21	68.47	05/1174349
+Mamu Kanjan	30.83	72.80	04/1179399	Mamu Kandzan|mamw kanjn
+Sharqpur Sharif	31.46	74.10	04/1165218	Sharakpur|Shargpur|Sharqpur
+Bhera	32.48	72.91	04/1165999	Bkhera|Bwera|bhyrh|bhyrt|thsyl bhyrh
+Dursh Khela	35.00	72.45	03/1164211	Bar Durshkhela|Bara Drush Khel|Durshkhela|Durushkhela|Kuz Durshkela|Kuza Drushkela
+Raiwind	31.25	74.22	04/1174623	ra'evida|rayavinda
+Khairpur Tamewah	29.58	72.24	04/1183876	Khairpur
+Kharan	28.58	65.42	02/1174059	Kharan Kalat|Kharon Kalat
+Chak Five Hundred Seventy-five	31.55	73.83	04/7419159	Uorberton|Warburton
+Nok Kundi	28.83	62.75	02/1181950	Kondi|Kundi|Nag Kundi|Nok Kondi|Norkundi
+Nowshera Cantonment	34.00	72.00	03/7419052
+Mehar	27.18	67.82	05/1180802
+Khairpur Nathan Shah	27.09	67.73	05/1180802	Khairpur|Khairpur Nathoshah
+Zahir Peer Mamay Wala	29.18	71.35	04/1183876	Zahir Pir
+Pind Dadan Khan	32.59	73.04	04/1175862	Pindi Dadan Khan
+Upper Dir	35.21	71.88	03/1179754	Dir
+Ghauspur	28.14	69.08	05/9035095	Ghouspur
+Akora Khattak	34.00	72.13	03/7419052	Akora
+Kalur Kot	32.16	71.27	04/7418966	Kallur Kot Town
+Bela	26.23	66.31	02/1172115	Armabel|Armail|Armel|Beila|Kambakia|Karabel|Las Bela
+Thal	35.48	72.24	03/1179754	Tal|Tal'
+Garh Maharaja	30.83	71.90	04/1175906
+Jahanian Shah	31.81	72.28	04/1165999
+Mastung	29.80	66.85	02/6641952
+Manhala	31.53	74.55	04/1172449	Manhala Kalan|Manhiala Kalan
+Hajira	33.77	73.89	06/1167717	hjyrh|hjyrt
+Mananwala	31.59	73.69	04/1165218
+Fazilpur	32.18	75.07	04/7418968	Fazalpur
+Talamba	30.53	72.24	04/7418890	Tolamba|Tulamba Town
+Jhawarian	32.36	72.62	04/1165999
+Nasirabad	27.38	67.92	05/9034783
+Samungli	30.24	66.92	02/1167527	Smungli
+Bhimber	32.97	74.08	06/7536187	Bhimbar
+Sita Road	27.03	67.85	05/1180802
+Jaglot	35.69	74.62	07/8358419
+Chawinda	32.34	74.71	04/1164908
+Kalat	29.03	66.59	02/1175293	Kelat|Khelat
+Daud Khel	32.88	71.57	04/1170424
+Mitha Tiwana	32.25	72.11	04/7418965
+Hazro City	33.91	72.49	04/1184248	Hazro|hazaro|hdrw|hdrw  pnjab
+Dunga Bunga	29.75	73.24	04/1183882	dwngh bwngh
+Karor	31.22	70.95	04/7418967	Haror|Karor Lal Isa
+Kot Diji	27.34	68.71	05/1174349	Diji
+Jiwani	25.05	61.75	02/1177445	Jinwri|Jiunri|Jiyuni
+Murree	33.91	73.39	04/1166991	Murri|mry|mu li
+Nohsar	30.24	66.89	02/1167527
+Mian Sahib	28.15	68.64	05/1165106
+Ahmadpur Sial	30.68	71.74	04/1175906
+Nurar	32.90	70.53	03/1183459
+Kulachi	31.93	70.46	03/1180282
+Chak One Hundred Twenty Nine Left	30.43	73.05	04/1166545	Kamir
+Harappa	30.63	72.87	04/1166545	Harapa|Harapo|Kharapa|Kharappa|Xarappa|arappa|ha la pa|hadappa|halapa|haraba
+Sakran	25.06	66.96	02/1172115	Goth Bachu Khan
+Pishukan	25.12	62.07	02/1177445	Pishkan
+Pallandri	33.72	73.68	06/8986039	Palandri
+Zafarwal	32.34	74.90	04/7418968	Zaffarwal|zapharavala|zfrwal
+Kot Samaba	28.55	70.47	04/1167458
+Kahuta	33.59	73.39	04/1166991	Kachouta|Kachuta|Kaguta|Kakhuta|Kakhute|ka hu ta|kafuta|kahata|kahwta|khah ta|khwth
+Khanpur Mahar	27.84	69.41	05/7418822	Khanpoor|Khanpur
+Hingorja	27.21	68.42	05/1174349
+Naukot	24.86	69.40	05/1376894	Naokot|Nawakot
+Kuri Dulal	33.38	73.26	04/1166991	Kuri Dolal
+Bhaun	32.86	72.76	04/7418964
+Chaksawari	33.26	73.79	06/1170297
+Kotli Loharan	32.59	74.49	04/1164908
+Shahpur Chakar	26.15	68.65	05/1166162	Shahpur Chaka|Shahpur Chaker
+Chhor	25.51	69.78	05/9072726	Chhor Purano|Chor
+Oghi	34.50	73.01	03/1170950
+Pad Idan	26.77	68.30	05/7352189
+Kot Ghulam Muhammad	32.33	74.55	04/1164908
+Lawa	32.70	71.93	04/7418964
+Sook Kalan	32.60	74.15	04/1177651	Dhera Virkan|Sukh Kaian
+Surkhpur	32.72	74.45	04/1177651	Surakhpur
+Dhoro Naro	25.50	69.57	05/9072726
+Dhaunkal	32.41	74.14	04/1177658	Dhaonkal|dhwnkl
+Khangarh	29.91	71.16	04/1169603
+Sarai Naurang	32.83	70.78	03/7419039	Naurang Sarai
+Gharo	24.74	67.59	05/1163570	Garho
+Pakistan Employees Cooperative Housing Society	24.87	67.06	05/11744833	Pakistan Employees Cooperative Housing Society Block A
+Jhol	25.96	68.89	05/1166162
+Baddomalhi	31.99	74.66	04/7418968	baddomal'hi|badomali|bdw mlhy|bdwmlhy
+Bhit Shah	25.81	68.49	05/7419157
+Khai Gala	33.85	73.83	06/1167717	kayy ghla
+Matiari	25.60	68.45	05/7419157	Matari
+Warah	27.45	67.80	05/9034783
+Chuhar Jamali	24.39	67.99	05/10300608
+Haji Shah	33.88	72.33	04/1184248	Haji Shah Nahia
+Lachi	33.38	71.34	03/1173489
+Taftan	28.95	61.59	02/1181950
+Jand	33.43	72.02	04/1184248	Jand Ja
+Dera Bugti	29.04	69.16	02/6641919	Dera Bagti
+Musa Banda/Musa khan kallay	34.03	72.48	03/7419055	Musa Banda
+Tharu Shah	26.94	68.12	05/7352189
+Naushahro Firoz	26.84	68.12	05/7352189	Naushahro|Naushahro Feroze|Naushahro Piroz
+Alipur	33.65	73.18	08
+Baffa	34.44	73.22	03/1170950
+Gadani	25.12	66.73	02/1172115
+Bhopalwala	32.43	74.36	04/1164908
+Dadhar	29.47	67.65	02/1175527	Dhadar
+Bhan	26.56	67.72	05/7419156
+Jattial	33.88	72.44	04/1184248	Jalial|Jatial|jtyal
+Goth Radhan	27.20	67.95	05/1172127	Radhan
+Islamgarh	33.19	73.84	06/1170297	Akalgarh
+Bagh	31.19	72.35	04/1175906
+Uthal	25.81	66.62	02/1172115	Utal
+Kaleke Mandi	31.98	73.60	04/7418962	Mandi Kaleke
+Kot Khaira	31.19	72.25	04/1175906	Kot Khera
+Johi	26.69	67.61	05/1180802	Dzhokhi
+Mangla	31.89	72.38	04/1165999
+Shahr Sultan	29.58	71.02	04/1169603
+Katir	30.34	66.92	02/1167527	Kati|Kili Katir
+Karimabad	36.33	74.66	07/1176775	Baltit|Hunza|Khunza|krym abad
+Sodhri	32.46	74.18	04/1177658	Sodhra|Sodlira|Sohdra Town|swdhra
+Kalabagh	32.96	71.55	04/1170424	kala baga|kala bagh|kalabagha
+Kallar Kahar	32.78	72.70	04/7418964	Kalar Kahar
+Dureji	25.88	67.30	02/1172115	Dareji
+Dhanot	29.58	71.75	04/7418846	Dhanote
+Harnoli	32.28	71.55	04/1170424	Haranoli
+Sarai Sidhu	30.59	71.97	04/7418890
+Saidpur	33.74	73.07	08	Saiyidpur
+Daira Din Panah	30.57	70.94	04/1169603	Daira Din Pannah Mustaqil
+Garhiyasin	27.91	68.51	05/1165106	Garhi Yasin|Gari Yasin|Gharhi Yasin
+Madeji	27.75	68.45	05/1165106
+Kotlai	34.79	72.24	03/1164211
+Sobhodero	27.30	68.40	05/1174349	Sobbodero|Sobhadero|Sobho Dero
+Dalbandin	28.89	64.41	02/1181950
+Daulatpur	26.50	67.97	05/1169115	Doulatpur
+Bhag	29.04	67.82	02/1164895
+Rojhan	28.69	69.95	04/8309731
+Rasulnagar	32.33	73.78	04/1177658	Ramnagar|Rasulnager
+Bhiria	26.91	68.19	05/7352189	Bkhiria
+Harnai	30.10	67.94	02/8309758	Harnai Bazar
+Mankera	31.39	71.44	04/7418966	Mankora
+Shahpur	32.27	72.47	04/1165999
+Muhammad Pur	30.71	73.02	04/1166545
+Karak	33.12	71.09	03/7419047	Kark|Kharak
+Lakhi	27.85	68.70	05/1165106
+Surab	28.49	66.26	02/1175293	Soorab|Sorab
+Chak One Hundred Thirty-eight Nine Left	30.56	72.97	04/1166545	Chak One Hundred Thirty-eight-Nine L
+Ormara	25.21	64.64	02/1177445	Ormara Tehsil|Ormara Tesilas|Tahsil|ao er ma la|awrmara|awrmarh|oleumala|omara tesila|oramara tahasila|ormara tehasil|ormara tehcil|orumara
+Chamber	25.29	68.81	05/9625763	Chakkar|Chambar
+Kalaswala	32.20	74.65	04/1164908
+Islamkot	24.70	70.18	05/1163602
+Liliani	32.20	72.95	04/1165999	Laliani|Lalliani
+Mirwah Gorchani	25.31	69.05	05/1376894	Mirwah
+Abdul Khel	32.40	70.91	03/7419039
+Bhagowal	32.44	74.67	04/1164908	Pagowal
+Hattiān Bāla	34.17	73.73	06/8309755	Hatian
+Daultala	33.19	73.14	04/1166991
+Diplo	24.47	69.58	05/1163602
+Kohlu	29.90	69.23	02/1173463
+Jandiala Sher Khan	31.82	73.92	04/1165218
+Daromehar	24.79	68.18	05/10300608	Daro|Daro Mehar|Durro
+Sanjwal	33.76	72.43	04/1184248
+Miro Khan	27.76	68.09	05/9034783	Mirokhan
+Sehnsa	33.51	73.75	06/1173037	Sensa
+Allah Abad	28.93	70.97	04/1167458
+Jamgah	33.90	72.29	04/1184248
+Gahkuch	36.18	73.76	07/11594770	Gakuch
+Inzari	34.67	71.39	03/1183781
+Khar	34.74	71.53	03/1183781
+Kot Sultan	30.77	70.93	04/7418967
+Khadro	26.15	68.72	05/1166162
+Berani	25.78	68.81	05/1166162
+Mirdad Muafi	30.68	72.93	04/1166545	Mirdad Maafi|Mirdad Mafi
+Tibbi Jay Singh	30.88	73.22	04/1166545	Tibbi Jaye Singh|Tibi Jay Singh
+Chak Ninety-eight -Nine Left	30.59	73.11	04/1166545	Lakanwala
+Chak One Hundred Twelve -Nine Left	30.54	73.14	04/1166545	Halla
+Chak Sixty-five A Gugera Distributary	30.82	73.23	04/1166545	Chak Sixty-five A GD|Sharqi
+Begowala	32.44	74.27	04/1164908	Begawala
+Tangwani	28.28	69.00	05/9035095	Tangwan
+Bozdar Wada	27.18	68.64	05/1174349	Bozdar
+Jati	24.35	68.27	05/10300608	Mughal Bhim|Mughalbhin
+Rustam	27.97	68.80	05/1165106	Rustam jo Goth|Rustom
+Darya Khan Marri	26.68	68.29	05/7352189	Darya Khan Mari
+Sohbatpur	28.52	68.54	02/11744842	shbt pwr|shbtpwr
+Doaba	33.42	70.74	03/7419048
+Mirpur Bhtoro	24.73	68.26	05/10300608	Mirpur Bathoro|Mirpur Batoro
+Sann	26.04	68.14	05/7419156
+Samaro	25.28	69.40	05/9072726	Samara
+Barkhan	29.90	69.53	02/6641912
+Malazai	30.32	66.92	02/1167527	Mallazai
+Arbora	34.46	73.06	03/1170950
+Bandhi	26.59	68.30	05/1169115
+Karaundi	26.90	68.41	05/1174349	Karoondi|Karundi
+Kaure Shah Zerin	30.84	73.11	04/1179399	Koray Shah|Koray Shah Zaireen|Koray Shah Zerin|Koraysha Zarin
+Mirpur Sakro	24.55	67.63	05/1163570	Mipur Sakro|Mirpur Sukro
+Chak One Hundred Ninety Nine A Left	30.63	72.92	04/1166545	Asianiwala
+Adilpur	27.94	69.32	05/7418822	Adalpur|Adulpoor|Us'mar Ruk Malpur|Us’mar Ruk Malpur
+Khuiratta	33.36	74.03	06/1173037	khu'irata|khwyyrata
+Chak Ninety-nine -Nine Left	30.62	73.12	04/1166545
+Bagarji	27.75	68.76	05/1164407	Bagerji
+Athhmuqam	34.59	73.91	06/8199376	Athmakam|Athmuqam
+Chak One Hundred Eighty-six Nine Left	30.59	72.95	04/1166545	Premsar
+Garhi Dupatta	34.23	73.62	06/1169606
+Goth Phulji	26.88	67.68	05/1180802	Phulji
+Chak One Hundred Eighty-five A Nine Left	30.56	72.93	04/1166545	Araianwala|Chak One Hundred Eighty-five Nine Left
+Rajo Khanani	24.98	68.85	05/1184051
+Alik Ghund	30.49	67.52	02/6641972
+Charhoi	33.30	73.95	06/1173037	Barala
+Dinan Bashnoian Wala	29.77	73.27	04/1183882	Dinan Wala
+Bannu Cantonment	33.00	70.60	03/1183459
+Thamewali	32.78	71.78	04/1170424	Thammewali
+Chak One Hundred Eighty-seven Nine Left	30.61	72.96	04/1166545	Chak Hundred Eighty-seven Nine Left|Dayalpura
+Chak One Hundred Twenty-nine -Nine Left	30.57	73.01	04/1166545	Waddi
+Jām Sāhib	26.30	68.63	05/1169115
+Kandiari	26.92	68.52	05/1174349
+Kadhan	24.48	68.99	05/1184051
+Goth Garelo	27.44	68.08	05/1172127	Garelo
+Nazir Town	33.31	73.48	04/1180287
+Chak One Hundred Eight -Nine Left	30.56	73.09	04/1166545	Budhawala
+Khadan Khak	30.75	67.71	02/6641963	Khadar Khak
+Chak One Hundred Three Seven Right	30.62	72.84	04/1166545	Bambewala
+Chak One Hundred Forty-two Nine Left	30.55	72.95	04/1166545	Satpar|Satpur
+Pithoro	25.51	69.38	05/9072726
+Duki	30.15	68.57	02/1171867
+Chak One Hundred Thirty-nine Nine Left	30.53	72.99	04/1166545	Gurdialpur
+Chak One Hundred Eighteen Nine Left	30.48	73.06	04/1166545	Khawaja Arif|Khuwaja Arif
+Nabisar	25.07	69.64	05/9072726	Nabisarpat
+Chak One Hundred Twenty -Fifteen Left	30.37	72.40	04/7418890	Chak No 120/15-L
+Fatehpur	33.49	74.11	06/1173037
+Chak One Hundred -Nine Left	30.59	73.09	04/1166545
+Yougu	35.18	76.16	07/7419077	Yugo|Yugu
+Narwanwala	31.39	73.58	04/1179399	Chak Five Hundred Sixty-one|Narwan
+Chak One Hundred Ten -Nine Left	30.56	73.14	04/1166545
+Kario Ghanwar	24.81	68.60	05/1184051	Kario
+Chak One Hundred Forty Nine Left	30.50	72.99	04/1166545	Harigarh
+Chak Three Ten Left	30.58	72.88	04/1166545	Dinpur|Jalal-ud-din
+Chak Sixty-eight-Four Right	30.75	73.20	04/1166545	Gurgejan
+Chak Fifty-six -Four Right	30.74	73.09	04/1166545	Chak Fifty-Six GD
+Chak Hundred One	30.64	72.93	04/1166545	Chak One Hundred One-Six AR|Kolewala
+Chak One Hundred Four -Nine Left	30.60	73.03	04/1166545
+Chak One Hundred Twenty-one Nine Left	30.43	73.01	04/1166545
+Chak One Hundred Fifty-three -Nine Left	30.45	72.99	04/1166545	Islampur|Tilok Chandwala
+Chak Eighty-eight -Six Right	30.72	73.08	04/1166545	Naiki|Neki Ramwala|Nekiwala
+Batwar Salarzai	34.93	71.51	03/1183781	Batwar
+Chak One Hundred Seventeen Nine Left	30.50	73.08	04/1166545	Kagniwala|Kangniwala
+Chak One Hundred Forty-three Nine Left	30.53	72.94	04/1166545	Naiwala
+Chak One Hundred Thirty-two -Nine Left	30.62	73.01	04/1166545
+Chak One Hundred Eighty-eight Nine A Left	30.62	72.96	04/1166545	Lal Isam|Lal Isan
+Ali Pur	28.52	70.12	04/1167458	Alipur
+Chak One Hundred Forty-one Nine Left	30.52	72.96	04/1166545	Rupnagar
+Chak Ninety-nine -Six Right	30.64	73.00	04/1166545
+Chak One Hundred Six -Nine Left	30.57	73.05	04/1166545
+Goth Shams Pir	24.84	66.92	05/12105033	Shams Pir
+Chak Pindi	32.60	73.97	04/1177651
+Goth Faridabad	27.46	68.23	05/1172127	Farid Abad|Faridabad
+Mehmand Chak	32.79	73.82	04/1177651
+Mughalabad	33.90	73.43	04/1166991
+Nao Mian Sahib	28.15	68.64	05/1165106
+Bulri	24.87	68.33	05/9625902
+Chak One Hundred Four Seven Right	30.62	72.82	04/1166545
+Adam Sohaba	28.36	70.19	04/1167458
+Bhata	33.42	73.30	04/1166991
+Miran Shah	33.00	70.07	03/1168875
+Shingli Bala	34.68	72.98	03/8224052
+Phulra	34.34	73.06	03/1170950
+Alizai	33.54	70.35	03/1172574
+Amirabad	34.19	73.09	03/1185055
+Kakad Wari Dir Upper	35.00	72.07	03/1179754
+Lollianwala	32.66	73.56	04/7418963
+Cherat Cantonement	33.82	71.89	03/7419052
+Keti Bandar	24.14	67.45	05/1163570
+Tando Mitha Khan	26.00	69.20	05/1166162
+Dittewal	32.60	73.99	04/1177651
+Landi Kotal	34.10	71.14	03/1173641
+Wana	32.30	69.57	03/1164536
+Shooli Bazar	25.57	62.14	02/1163052
+Chak Eighty Three Twelve L	30.28	72.50	04/1166545
+Chak Seventy-five - Five Right	30.73	73.25	04/1166545
+Barishal	36.32	74.70	07/1176775
+Bakhri Ahmad Khan	30.74	70.84	04/7418967
+Banian	32.62	73.99	04/1177651
+Basti Dosa	30.79	70.87	04/7418967
+Basti Imam Din Nagar	30.41	71.99	04/7418890
+Chowki Jamali	28.02	67.92	02/13631695
+Dandot RS	32.64	72.97	04/1175862
+Karak	30.33	66.90	02/1167527
+Goth Lashkar Khan Lashari	27.32	67.71	05/9034783
+Kot Rajkour	32.41	74.63	04/1164908
+Keshupur	32.26	72.50	04/1165999
+Muhammad Moryal Sahito Jo Goth	27.17	68.40	05/1174349
+Sarni	34.32	73.05	03/1170950
+Dil Sher Brohi	28.05	68.07	05/1176514
+Ashanagro Koto	34.11	72.25	03/7419055
+Khandowa	32.74	72.73	04/7418964
+Moza Shahwala	30.81	70.85	04/7418967
+Shinpokh	34.33	71.18	03/1173641
+Noorabad	27.85	69.54	05/7418822
+Noorabad	34.25	71.97	03/1170875
+Dregun	34.60	73.59	03/1170950
+Datta Khel	32.91	69.74	03/1168875
+Basra	32.37	72.70	04/1165999
+Abdullah Khaskheli	25.28	69.33	05/1376894
+Basti Aukharvand	30.77	70.86	04/7418967
+Dajjal wala	30.78	70.89	04/7418967
+Nooriabad	25.18	67.80	05/7419156
+Jalaugir	30.42	66.93	02/1167527
+Ziarat	30.38	67.73	02/6641972
+Dhok Awan	32.84	72.52	04/7418964
+Maimola	34.64	71.61	03/1183781
+Aliabad	36.31	74.62	07/1176775
+Alpurai	34.92	72.63	03/7419053
+Athmuqam	34.57	73.90	06/8199376
+Awaran	26.46	65.23	02/6641896
+Chilas	35.41	74.10	07/8358421
+Daggar	34.51	72.48	03/1182146
+Dambudas	35.60	75.22	07/1183615
+Dasu	35.29	73.29	03/12105031
+Dera Allahyar	28.37	68.35	02/6641922
+Eidghah	35.35	74.86	07/8309748
+Gandava	28.61	67.49	02/6641923
+Hattian Bala	34.17	73.74	06/8309755
+Jamshoro	25.44	68.28	05/7419156
+Jhang City	31.31	72.33	04/1175906
+Khanewal	30.30	71.93	04/7418890
+Khaplu	35.16	76.33	07/7419077
+Malakand	34.57	71.93	03/1171388
+Musa Khel Bazar	30.86	69.82	02/6641955
+Nagir	36.28	74.72	07/1176775
+Nowshera	34.02	71.98	03/7419052
+Panjgur	26.97	64.09	02/1168444
+Parachinar	33.90	70.10	03/1172574
+Patan	35.11	73.01	03/12105028
+Qila Abdullah	30.73	66.66	02/6641961
+Qila Saifullah	30.70	68.36	02/6641963
+Saidu Sharif	34.75	72.36	03/1164211
+Shigar	35.42	75.74	07/1183615
+Timargara	34.83	71.84	03/7419056
+Tolti	35.03	76.09	07/1183615
