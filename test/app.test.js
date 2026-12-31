@@ -489,10 +489,10 @@ test('sharing: nothing about the pet leaves, and only people nearby receive it',
 });
 
 test('relay: refuses rubbish and floods, never leaks the key', async () => {
-  const { handle } = await import('../relay/relay.js');
+  const relay = (await import('../relay/relay.js')).default;
   const e = await ENTRY(), env = { REPO: 'a/b', GITHUB_TOKEN: 'SECRET' }; let waiting = []; const made = [];
   const call = async (url, o) => { expect(o.headers.Authorization).toBe('Bearer SECRET'); if (o.method === 'GET') return Response.json(waiting); made.push(JSON.parse(o.body)); return Response.json({}, { status: 201 }); };
-  const post = async (body, who = 'x', now = 1e12) => { const r = await handle(new Request('https://r.example.com/', { method: 'POST', body: typeof body === 'string' ? body : JSON.stringify(body) }), env, { call, who, now }); expect(await r.text()).not.toContain('SECRET'); return r.status; };
+  const post = async (body, who = 'x', now = 1e12) => { const r = await relay.fetch(new Request('https://r.example.com/', { method: 'POST', body: typeof body === 'string' ? body : JSON.stringify(body) }), env, null, { call, who, now }); expect(await r.text()).not.toContain('SECRET'); return r.status; };
   expect([await post('{'), await post({ ...e, extra: 1 }), await post('x'.repeat(7000)), await post({ ...e, recipe: null })]).toEqual([400, 400, 413, 400]);
   expect(await post(e)).toBe(201);
   expect(made[0].labels).toEqual(['adapter']);
@@ -515,7 +515,7 @@ test('from one volunteer to the next: relay, test on GitHub, approval, shared li
   fs.mkdirSync(`${repo}/adapters`); fs.writeFileSync(`${repo}/adapters/.gitkeep`, ''); fs.writeFileSync(`${repo}/recipes.json`, '[]');
   sh('add', '.'); sh('commit', '-q', '-m', 'start'); sh('push', '-q', 'origin', 'main');
   process.env.OPA_REPO_DIR = repo;
-  const T = await import('../tools/adapters.mjs'), { handle } = await import('../relay/relay.js'), { fitting } = await import('../src/shared.js');
+  const T = await import('../tools/adapters.mjs'), relay = (await import('../relay/relay.js')).default, { fitting } = await import('../src/shared.js');
   const issues = [], comments = [], pulls = [];
   const github = async (method, route, body) => {
     const n = Number(route.match(/^\/issues\/(\d+)/)?.[1]), issue = issues.find(i => i.number === n);
@@ -527,7 +527,7 @@ test('from one volunteer to the next: relay, test on GitHub, approval, shared li
     return {};
   };
   const call = async (url, o) => { if (o.method === 'GET') return Response.json(issues.filter(i => i.state === 'open')); const b = JSON.parse(o.body); issues.push({ number: issues.length + 1, state: 'open', title: b.title, body: b.body, labels: b.labels.map(name => ({ name })) }); return Response.json({}, { status: 201 }); };
-  const share = async e => (await handle(new Request('https://r.example.com/', { method: 'POST', body: JSON.stringify(e) }), { REPO: 'a/b', GITHUB_TOKEN: 'x' }, { call, who: 'me' })).status;
+  const share = async e => (await relay.fetch(new Request('https://r.example.com/', { method: 'POST', body: JSON.stringify(e) }), { REPO: 'a/b', GITHUB_TOKEN: 'x' }, null, { call, who: 'me' })).status;
   const tools = { load, permitted: async () => true }, e = await ENTRY();
 
   // A new website: tested, then a pull request waits for a person. Nothing reaches the shared list by itself.

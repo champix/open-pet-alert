@@ -14,14 +14,14 @@ function tooMany(who, now) {
 
 const NAME = /^[a-z0-9-]+(\.[a-z0-9-]+)+$/;
 /** A first look only. The real test is done on GitHub, by running the recipe. */
-export function check(e) {
+function check(e) {
   const r = e?.recipe;
   return e?.v === 1 && /^[A-Z]{2}$/.test(e.country) && ['cat', 'dog', 'other'].includes(e.species) && [e.lat, e.lng, e.km].every(Number.isFinite)
     && Object.keys(e).length === 7 && r && typeof r === 'object' && NAME.test(r.name) && r.name.length < 100
     && typeof r.search === 'string' && r.search.startsWith('https://') && typeof r.item === 'string' && !!r.fields?.url;
 }
 
-export async function handle(request, env, { call = fetch, now = Date.now(), who = '' } = {}) {
+async function handle(request, env, { call = fetch, now = Date.now(), who = request.headers.get('cf-connecting-ip') ?? '' } = {}) {
   const say = (status, message) => new Response(JSON.stringify({ message }), { status, headers: { 'Content-Type': 'application/json' } });
   if (request.method !== 'POST') return say(200, 'Open Pet Alert: recipes are sent here with POST.');
   if (Number(request.headers.get('content-length')) > MOST_BYTES) return say(413, 'too large');
@@ -45,6 +45,5 @@ export async function handle(request, env, { call = fetch, now = Date.now(), who
   return made.ok ? say(201, 'thank you') : say(502, 'GitHub refused it');
 }
 
-export default {
-  fetch: (request, env) => handle(request, env, { who: request.headers.get('cf-connecting-ip') ?? '' }),
-};
+// The last argument is for other hosts ("who": the sender's address) and for the tests.
+export default { fetch: (request, env, context, options) => handle(request, env, options) };
