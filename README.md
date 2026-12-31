@@ -62,7 +62,7 @@ And when your pet is home, tell the app. It will be happy for you.
 - The AI is optional. If you turn it on, photos are sent to the AI model that compares them.
 - The place of the loss is used in web searches and sent to the map and directory services [listed below](#how-it-works), never your name or phone number.
 - Sharing a website sends how to read it and the rough area, never anything about you or your pet.
-- Websites are respected: few requests, a pause between pages, no reading where they forbid it, and always a link to the original listing.
+- Websites are respected: few requests, a pause between pages, and always a link to the original listing. The websites the app discovers are only read where their robots.txt allows it. One exception, built in: petalertglobal.com is read through an address that its robots.txt leaves out.
 
 ## Good to know
 

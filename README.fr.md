@@ -62,7 +62,7 @@ Et quand ton animal est rentré, dis-le à l'appli. Elle sera contente pour vous
 - L'IA est facultative. Si tu l'actives, les photos sont envoyées au modèle d'IA qui les compare.
 - Le lieu de la disparition sert aux recherches sur le web et est envoyé aux services de carte et d'annuaire [cités plus bas](#comment-ça-marche), jamais ton nom ni ton téléphone.
 - Partager un site envoie la façon de le lire et le secteur approximatif, jamais rien sur toi ni sur ton animal.
-- Les sites sont respectés : peu de requêtes, une pause entre les pages, pas de lecture là où ils l'interdisent, et toujours un lien vers l'annonce d'origine.
+- Les sites sont respectés : peu de requêtes, une pause entre les pages, et toujours un lien vers l'annonce d'origine. Les sites que l'appli découvre ne sont lus que là où leur robots.txt le permet. Une exception, intégrée : petalertglobal.com est lu par une adresse que son robots.txt exclut.
 
 ## Bon à savoir
 

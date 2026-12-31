@@ -231,7 +231,7 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   if (withPhoto && !looksLikePhoto(await load(withPhoto.photo, 'bytes').catch(() => []))) throw new Error(`${withPhoto.photo} is not a photo that can be downloaded; "replace" may be wrong. ${sample()}`);
   // Lists of found pets that are really adoption ads, or that nobody looks after any more.
   const days = listings.map(l => l.date).filter(Boolean).sort().reverse(), before = n => new Date(Date.now() - n * DAY).toISOString().slice(0, 10);
-  if (days.length > 2 && (days[0] < before(180) || days[Math.floor(days.length / 2)] < before(365))) throw new Error(`most of these listings are too old (the newest is of ${days[0]}). If fields.date reads the wrong date, fix it; else use a more recent list of the website, or answer {"no":"old listings"}`);
+  if (days.length > 2 && (days[0] < before(180) || (days[Math.floor(days.length / 2)] < before(365) && !(days[2] > before(90))))) throw new Error(`most of these listings are too old (the newest is of ${days[0]}). If fields.date reads the wrong date, fix it; else use a more recent list of the website, or answer {"no":"old listings"}`);
   if (listings.length > 1 && listings.filter(l => ADOPTION.test(bare(`${l.title} ${new URL(l.url).pathname.replace(/[^\p{L}]+/gu, ' ')}`))).length > listings.length / 2) throw new Error('most of these animals are offered for adoption. Use another list of the website, or answer {"no":"adoption ads"}');
   const some = [...new Set([0, 1, 2, 3, 4, 5].map(i => listings[Math.floor(i * listings.length / 6)]))], read2 = [];
   for (const l of some) read2.push(await animal(l.url).catch(() => ''));
@@ -239,7 +239,7 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   if (readable.length > 3 && ads > readable.length / 2) throw new Error(`${ads} of the ${readable.length} animals opened are offered for adoption, not found and looking for their owner. Use another list of the website, or answer {"no":"adoption ads"}`);
   // No date in the list: the page of each animal often says, for search engines, when it was written.
   const written = readable.map(h => h.match(/(?:"datePublished"\s*:\s*"|(?:article:published_time|datePublished)["'][^>]{0,40}content=["'])(\d{4}-\d\d-\d\d)/i)?.[1]).filter(Boolean).sort().reverse();
-  if (!days.length && written.length > 2 && (written[0] < before(180) || written[Math.floor(written.length / 2)] < before(365))) throw new Error(`most of these listings are too old (their pages are of ${written[0]} at best). Use a more recent list of the website, or answer {"no":"old listings"}`);
+  if (!days.length && new Set(written).size > 1 && (written[0] < before(180) || written[Math.floor(written.length / 2)] < before(365))) throw new Error(`most of these listings are too old (their pages are of ${written[0]} at best). Use a more recent list of the website, or answer {"no":"old listings"}`);
   if (recipe.pages > 1) {
     // A second page that is refused, missing or the same as the first one: read only the first.
     const second = await permitted(page(2)) ? await fetchList(2).then(b => parse(b, recipe, cfg.species, cfg.country)).catch(() => null) : null;
