@@ -3,6 +3,7 @@ import path from 'node:path';
 import { randomBytes, timingSafeEqual } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { APP, FOUND_PHOTOS, ICONS, PET_PHOTOS } from './paths.js';
+import { CLOSE, VERY_CLOSE } from './alike.js';
 import { addPhoto, COMPARED, MAX_PHOTOS, petPhotos, preferPhoto, removePhoto } from './photos.js';
 import { checkRunning, log, read, tail, write } from './store.js';
 import { aiInfo, connect, disconnect, pausedUntil, PROVIDERS, validKey } from './account.js';
@@ -68,13 +69,14 @@ function shareable(name) {
   return validShared(entry) ? entry : null;
 }
 
+const steps = [CLOSE, VERY_CLOSE];
 function status() {
   const dismissed = read('dismissed', {});
   const state = read('state', {});
-  const listings = Object.values(read('listings', {})).map(({ id, source, url, title, place, date, status: s, score, reason, file }) =>
-    ({ id, source, url, title, place, date, status: s, score, reason, file, dismissed: !!dismissed[id] }));
+  const listings = Object.values(read('listings', {})).map(({ id, source, url, title, place, date, status: s, score, reason, file, alike }) =>
+    ({ id, source, url, title, place, date, status: s, score, reason, file, alike, dismissed: !!dismissed[id] }));
   return {
-    lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
+    lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, close: steps, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
     lastCheck: state.lastCheck, nextCheck: nextCheck(), hours: hours(), hourChoices: HOURS, aiRetryAt: pausedUntil(state), ai: aiInfo(read('config', null)?.country), failures: state.failures ?? {},
     sites: Object.entries(state.sites ?? {}).map(([name, { seen, ...s }]) => ({ name, ...s, dueAt: dueAt(name, s) })), aiError: state.aiError,
     local: localSites(), home: homecoming(),

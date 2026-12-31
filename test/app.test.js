@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 
 const home = fs.mkdtempSync(path.join(os.tmpdir(), 'opa-test-'));
-process.env.OPA_HOME = home;
+process.env.OPA_HOME = home; process.env.OPA_NO_ALIKE = '1';
 const R = { ...await import('../src/recipes.js'), recipesFile: JSON.parse(fs.readFileSync(new URL('../recipes.json', import.meta.url), 'utf8')) };
 const F = await import('../src/facebook.js');
 const U = await import('../src/update.js');
@@ -589,6 +589,24 @@ test('adapters: adoption ads and very old lists are refused', async () => {
   expect((await run(n => (n < 20 ? `${'very '.repeat(n - 10)}sweet, para adoção` : `${'very '.repeat(n - 20)}shy, looking for the owner or adoption`))).listings).toHaveLength(6);
   await expect(run(n => `${'very '.repeat(n - 10)}sweet, quem quer adotar?`)).rejects.toThrow('offered for adoption');
   await expect(run(n => `Found ${n}`, 400)).rejects.toThrow('too old');
+});
+
+test('likeness on this computer: the closest first, kept, and never blocking', async () => {
+  const { alike, likeness, points } = await import('../src/alike.js'), P = await import('../src/paths.js'), { petPhotos } = await import('../src/photos.js');
+  const icon = fs.readFileSync(new URL('../icons/paw.png', import.meta.url));
+  expect(points(Buffer.from(await new Bun.Image(icon).resize(4, 4, { fit: 'fill' }).png().bytes())).length).toBe(48);
+  expect(alike([1, 0], [2, 0])).toBe(1); expect(alike([1, 0], [0, 3])).toBe(0);
+  for (const f of petPhotos()) fs.rmSync(path.join(P.PET_PHOTOS, f));
+  fs.writeFileSync(path.join(P.PET_PHOTOS, 'mine.jpg'), Uint8Array.of(9, 1)); fs.writeFileSync(path.join(P.FOUND_PHOTOS, 'a.jpg'), Uint8Array.of(9, 2)); fs.writeFileSync(path.join(P.FOUND_PHOTOS, 'b.jpg'), Uint8Array.of(1, 9)); fs.writeFileSync(path.join(P.FOUND_PHOTOS, 'c.jpg'), Uint8Array.of(0));
+  let asked = 0; const load = async () => async b => { asked++; if (b.length < 2) throw new Error('broken'); return Float32Array.from(b); }, list = () => ({ a: { file: 'a.jpg' }, b: { file: 'b.jpg' }, c: { file: 'c.jpg' }, d: {} });
+  const go = async (listings, more) => { const n = likeness(listings, { save() {}, stop: () => true, load, wait: 1, ...more }); expect(n.ready(listings.d)).toBe(true); expect(n.ready(listings.a)).toBe(false); await n.done; expect(Object.values(listings).every(n.ready)).toBe(true); return listings; };
+  const one = await go(list());
+  expect(one.a.alike).toBeGreaterThan(0.95); expect(one.b.alike).toBeLessThan(0.7); expect(one.c.alike).toBeNull(); expect(asked).toBe(4);
+  await go(list()); expect(asked).toBe(4); // each photo is described once
+  const none = await go(list(), { load: async () => { throw new Error('no download'); } }); expect(none.a.alike).toBeGreaterThan(0.95);
+  fs.rmSync(path.join(P.DATA, 'alike.json'));
+  expect((await go(list(), { load: async () => { throw new Error('no download'); } })).a.alike).toBeUndefined();
+  for (const f of ['pet/mine.jpg', 'found/a.jpg', 'found/b.jpg', 'found/c.jpg']) fs.rmSync(path.join(P.DATA, f));
 });
 
 test('the pet is back: the searches stop, and the website that helped is thanked', async () => {

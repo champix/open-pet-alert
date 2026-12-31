@@ -11,6 +11,7 @@ import { farFrom } from './places.js';
 import { sharedRecipes } from './shared.js';
 import { facebook, LoginWall, pagesFor } from './facebook.js';
 import { anyModel, compare, FreeLimit, models } from './ai.js';
+import { CLOSE, likeness } from './alike.js';
 import { notify } from './notify.js';
 import { language, t } from './text.js';
 import { isDue } from './timing.js';
@@ -116,12 +117,13 @@ async function collect(cfg, sources, listings, state, all, save, outdated) {
 }
 
 /** Compares waiting photos while websites are still being read: stop() tells when no more will come. */
-async function sort(cfg, listings, state, save, stop, outdated, useAi) {
+async function sort(cfg, listings, state, save, stop, outdated, useAi, ready) {
   const compared = [], tried = new Set();
   const waiting = () => {
     const dismissed = read('dismissed', {});
     return Object.values(listings).filter(l => l.status === 'pending' && !tried.has(l.id) && !dismissed[l.id])
-      .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+      // The free AI only answers a few times a day: what looks most like the pet comes first.
+      .sort((a, b) => (b.alike ?? -1) - (a.alike ?? -1) || (b.date ?? '').localeCompare(a.date ?? ''));
   };
   if (Date.now() < pausedUntil(state)) {
     if (cfg.useAi) log(`AI paused until ${new Date(pausedUntil(state)).toISOString()}, ${waiting().length} photo(s) waiting`);
@@ -131,9 +133,9 @@ async function sort(cfg, listings, state, save, stop, outdated, useAi) {
   let limited = false;
   const work = async worker => {
     while (!limited && !outdated()) {
-      const l = useAi() ? waiting()[0] : null;
+      const l = useAi() ? waiting().find(ready) : null;
       if (!l) {
-        if (stop()) return;
+        if (stop() && !(useAi() && waiting().length)) return;
         await sleep(300);
         continue;
       }
@@ -220,21 +222,23 @@ async function checkOnce(cfg, all, outdated) {
   };
 
   let collected = false;
+  const near = likeness(listings, { save, stop: () => collected, outdated });
   const [added, compared] = await Promise.all([
     Promise.all([collect(cfg, sources, listings, state, all, save, outdated), more()]).then(l => l.flat()).finally(() => { collected = true; }),
-    sort(cfg, listings, state, save, () => collected, outdated, () => read('config', cfg).useAi),
+    sort(cfg, listings, state, save, () => collected, outdated, () => read('config', cfg).useAi, near.ready),
+    near.done,
   ]);
 
   const matches = compared.filter(l => l.score >= MATCH).sort((a, b) => b.score - a.score);
-  const unsorted = added.filter(l => l.status !== 'done');
+  const unsorted = added.filter(l => l.status !== 'done').sort((a, b) => (b.alike ?? -1) - (a.alike ?? -1)), first = unsorted[0]?.alike >= CLOSE ? unsorted[0] : null;
   if (matches.length) {
     const best = matches[0];
     notify(t(cfg.lang, 'match', cfg.petName, matches.length),
       `${best.title}, ${best.place} (${best.score}/100)\n${best.reason}`, best.url);
   }
   if (unsorted.length && !outdated()) {
-    notify(t(cfg.lang, 'unsorted', unsorted.length), t(cfg.lang, 'unsortedText'),
-      unsorted.length === 1 ? unsorted[0].url : undefined);
+    notify(t(cfg.lang, 'unsorted', unsorted.length), first ? t(cfg.lang, 'closest', [first.title, first.place].filter(Boolean).join(', ')) : t(cfg.lang, 'unsortedText'),
+      first || unsorted.length === 1 ? unsorted[0].url : undefined);
   }
   state.lastCheck = new Date().toISOString();
   save();
