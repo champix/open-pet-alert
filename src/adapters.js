@@ -237,6 +237,9 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   for (const l of some) read2.push(await animal(l.url).catch(() => ''));
   const readable = read2.filter(Boolean), ads = adoptionAds(readable).filter(Boolean).length;
   if (readable.length > 3 && ads > readable.length / 2) throw new Error(`${ads} of the ${readable.length} animals opened are offered for adoption, not found and looking for their owner. Use another list of the website, or answer {"no":"adoption ads"}`);
+  // No date in the list: the page of each animal often says, for search engines, when it was written.
+  const written = readable.map(h => h.match(/(?:"datePublished"\s*:\s*"|(?:article:published_time|datePublished)["'][^>]{0,40}content=["'])(\d{4}-\d\d-\d\d)/i)?.[1]).filter(Boolean).sort().reverse();
+  if (!days.length && written.length > 2 && (written[0] < before(180) || written[Math.floor(written.length / 2)] < before(365))) throw new Error(`most of these listings are too old (their pages are of ${written[0]} at best). Use a more recent list of the website, or answer {"no":"old listings"}`);
   if (recipe.pages > 1) {
     // A second page that is refused, missing or the same as the first one: read only the first.
     const second = await permitted(page(2)) ? await fetchList(2).then(b => parse(b, recipe, cfg.species, cfg.country)).catch(() => null) : null;
@@ -332,6 +335,9 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
     if (!found && !local) throw new Error('nothing tells where the animals were found');
     let wide = false;
     if (found) for (const n of where.slice(0, 8)) if (await far(cfg, n)) { wide = true; break; }
+    // /lyon/found-cats is no use to someone in Rennes.
+    const elsewhere = wide && land && new URL(recipe.search).pathname.split('/').map(p => p.toLowerCase().replace(/[-_]+/g, ' ')).find(p => p.length > 3 && !/found|lost|pets?\b|dogs?\b|cats?\b|animal|search|list/.test(p) && land.names.has(p));
+    if (elsewhere && await far(cfg, elsewhere)) { let near = false; for (const n of where.slice(0, 8)) near ||= !await far(cfg, n); if (!near) throw new Error(`animals around ${elsewhere} only`); }
     const full = { ...recipe, ...(wide ? { wide: true } : {}), fields: { ...recipe.fields, ...(found ? { place: found } : {}) } };
     step({ doing: 'test' });
 
@@ -386,7 +392,10 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
         const worth = (recipe.wide ? 0 : 8) + Math.min(listings.length, 20) / 4 + (here.some(h => bare(about).includes(h)) ? 4 : 0);
         if (!best || worth > best.worth) best = { recipe, listings, worth, score };
         break;
-      } catch (e) { because(e.message, 2); log(`${site.name}: ${cut(e.message, 200)}`); }
+      } catch (e) {
+        because(e.message, 2); log(`${site.name}: ${cut(e.message, 200)}`);
+        if (/too old/.test(e.message)) break; // reading the same list without its dates would only hide it
+      }
     }
     const next = roads(p.root, url, p.words, cfg);
     for (const r of next.slice(0, 5)) if (r.score > 1) todo.push(r);

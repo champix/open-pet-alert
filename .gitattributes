@@ -1,3 +1,6 @@
 * text=auto eol=lf
 # Read from GitHub when needed, one country at a time: not part of the installed app.
 towns/ export-ignore
+# Pictures of the README.
+docs/ export-ignore
+README.fr.md export-ignore

@@ -756,6 +756,8 @@ test('places: towns are known without asking anyone, even inside a sentence or a
   expect(townIn('/lost-found/found-cat-boca-raton-fl-eb0ee711', us)).toBe('Boca Raton, FL');
   expect(townIn('Perro encontrado: Desconocido en Gójar (Granada)', await towns('ES'))).toBe('Gójar, Granada');
   expect(spotsIn('Springfield, IL', us).every(s => s.region.startsWith('IL'))).toBe(true);
+  const ISIGNY = { country: 'FR', lat: 48.62, lng: -1.17, radiusKm: 50 };
+  for (const [t, far] of [['TOULOUSE Entrée le 30/12/2026', true], ['Montigny-Mornay ( 21 ) - 30/12/2026', true], ['Didier (972)', true], ['Avranches Entrée le 30/12/2026', false]]) expect([t, await farFrom(ISIGNY, t)]).toEqual([t, far]);
   expect(spotsIn('Bretteville-sur-Ay (50)', await towns('FR')).length).toBeGreaterThan(0);
   const { townsLike, townNear } = await import('../src/places.js');
   expect((await townsLike('Isigny-le-Buat', [], 'fr'))[0]).toMatchObject({ country: 'FR' });

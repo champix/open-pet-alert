@@ -86,7 +86,7 @@ export function likeness(listings, { save, stop, outdated = () => false, load = 
   const done = (async () => {
     if (off) return;
     const known = read('alike', {}), mine = petPhotos(), key = mine.join();
-    const todo = () => Object.values(listings).filter(l => l.file && l.alikeTo !== key);
+    const todo = () => Object.values(listings).filter(l => l.file && !l.same && l.alikeTo !== key);
     let describe;
     const of = async (dir, file) => {
       if (known[file] === undefined) {

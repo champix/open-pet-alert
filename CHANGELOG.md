@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.0
+
+- Works without any AI: the app finds the lost and found websites of your area, anywhere in the world, and works out by itself how to read them. When it cannot, it says why and gives you the link.
+- Photos are sorted by resemblance on your own computer, without any AI service. This downloads 39 MB, once. If the AI is on, it starts with the closest ones.
+- Photos open full screen: zoom, move from one to the next, and compare a found animal side by side with yours.
+- Help others nearby: one click shares how to read a website with everyone who loses a pet in your area. No account needed.
+- I found my pet: tell the app when your pet is home. The searches stop, and you can start again at any time.
+- You can connect an AI account of your own in Settings, for when the free AI refuses.
+- Websites that need scripts are read too, with the browser you already have.
+- The same listing published on several websites is shown once, and animals found far away are better filtered out.
+
 ## 0.4.0
 
 - Who to contact now searches the web too, for every place: many more phone numbers and emails, with a link to the page they come from. This needs no AI.

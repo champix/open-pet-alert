@@ -119,8 +119,9 @@ export function towns(country) {
 export function spotsIn(text, land) {
   if (!land) return [];
   // "Levin, LEVIN", "Bristol BS3", "10553 Berlin", "Boca, FL", "Clifton (Bristol)"
-  const parts = String(text).slice(0, 160).split(/[^\p{L}\p{N}'’ .-]+| - /u).map(p => plain(p.replace(/\b(?=[\w-]*\d)[\w-]+\b/g, ' ').replace(/^(in|near|at|à|en|bei|nahe|cerca de|vicino a) /i, ''))).filter(p => p.length > 1);
-  const number = String(text).match(/\((\d\d|2[AB]|97\d)\)/)?.[1];
+  // "TOULOUSE Entrée le 30/12/2026": the date is not a place.
+  const parts = String(text).slice(0, 160).replace(/(\s+\p{L}+){0,2}\s+\d{1,2}[/.]\d{1,2}[/.]\d{2,4}.*$/u, '').split(/[^\p{L}\p{N}'’ .-]+| - /u).map(p => plain(p.replace(/\b(?=[\w-]*\d)[\w-]+\b/g, ' ').replace(/^(in|near|at|à|en|bei|nahe|cerca de|vicino a) /i, ''))).filter(p => p.length > 1);
+  const number = String(text).match(/\(\s*(\d\d|2[AB]|97\d)\s*\)/)?.[1];
   const regions = [...parts.flatMap(p => land.areas.get(p) ?? []), ...(number && land.areas.get(`(${number})`)) || []], found = [];
   for (const p of parts) {
     if (NOT_TOWNS.has(p)) continue;
@@ -210,6 +211,8 @@ export async function farFrom(cfg, place, find = searchPlaces, regions = find ==
   const within = (v, a, b) => Math.min(Math.max(v, Math.min(a, b)), Math.max(a, b));
   const near = p => kmBetween(cfg, p.box ? { lat: within(cfg.lat, p.box[1], p.box[3]), lng: within(cfg.lng, p.box[0], p.box[2]) } : p) <= cfg.radiusKm * 1.5;
   // Several places share a name: one of them being near is enough to keep the listing.
+  // Overseas: other islands, thousands of kilometres away.
+  if (cfg.country === 'FR' && /\(\s*9[78]\d\s*\)/.test(name)) return true;
   const land = await towns(cfg.country), known = find === searchPlaces ? spotsIn(name, land) : [];
   if (foreign(name, cfg.country, land)) return true;
   if (known.length) return !known.some(near);

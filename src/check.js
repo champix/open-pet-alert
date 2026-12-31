@@ -32,6 +32,7 @@ async function fetchPhoto(listing, onItsPage) {
   const webp = String.fromCharCode(...bytes.slice(8, 12)) === 'WEBP';
   if (!(jpeg || png || webp) || bytes.length > 12_000_000) throw new Error('not a usable photo');
   const name = `${createHash('sha256').update(listing.id).digest('hex').slice(0, 24)}.jpg`;
+  listing.print = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
   fs.writeFileSync(path.join(FOUND_PHOTOS, name), bytes);
   return name;
 }
@@ -84,9 +85,12 @@ async function collect(cfg, sources, listings, state, all, save, outdated) {
         const listing = { ...item, species: cfg.species, firstSeen: new Date().toISOString(), status: 'pending', tries: 0 };
         listing.title ||= t(cfg.lang, 'found', cfg.species);
         if (item.photo || onItsPage) {
-          try { listing.file = await fetchPhoto(item, onItsPage); } catch (e) { log(`photo of ${item.url}: ${e.message}`); }
+          try { listing.file = await fetchPhoto(listing, onItsPage); } catch (e) { log(`photo of ${item.url}: ${e.message}`); }
         }
         if (!listing.file) listing.status = 'no-photo';
+        // Several websites publish the same listing, with the very same photo: one is enough.
+        const twin = listing.print && Object.values(listings).find(l => l.print === listing.print && l.source !== name && !l.same);
+        if (twin) { Object.assign(listing, { same: twin.id, status: 'same' }); listings[item.id] = listing; continue; }
         listings[item.id] = listing;
         added.push(listing);
       }
@@ -188,6 +192,7 @@ async function checkOnce(cfg, all, outdated) {
   const { species, lat, lng } = cfg;
   if (state.search && (state.search.species !== species || distanceKm(state.search, cfg) > cfg.radiusKm)) forget(listings, () => true);
   forget(listings, l => !wanted(cfg, l));
+  for (const l of Object.values(listings)) if (l.same && !listings[l.same]) Object.assign(l, { same: undefined, status: 'pending' }); // the other one is gone
   // Only what changes the websites' answers calls for reading them all again.
   const key = searchKey(cfg);
   if (state.search?.key !== key) for (const site of Object.values(state.sites)) Object.assign(site, { visited: 0, seen: undefined });

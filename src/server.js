@@ -75,7 +75,7 @@ const likely = req => [read('config', null)?.country, ...[...(req.headers.get('a
 function status() {
   const dismissed = read('dismissed', {});
   const state = read('state', {});
-  const listings = Object.values(read('listings', {})).map(({ id, source, url, title, place, date, status: s, score, reason, file, alike }) =>
+  const listings = Object.values(read('listings', {})).filter(l => !l.same).map(({ id, source, url, title, place, date, status: s, score, reason, file, alike }) =>
     ({ id, source, url, title, place, date, status: s, score, reason, file, alike, dismissed: !!dismissed[id] }));
   return {
     lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, close: steps, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
