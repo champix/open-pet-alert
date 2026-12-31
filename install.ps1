@@ -44,7 +44,7 @@ function Install-OpenPetAlert {
     if (-not (Test-Path $launcher)) { throw 'Open Pet Alert is not installed.' }
     & $launcher uninstall
     Stop-Ours
-    foreach ($part in 'app', 'bin', 'opencode', 'data', 'open-pet-alert.cmd') {
+    foreach ($part in 'app', 'bin', 'opencode', 'alike', 'data', 'open-pet-alert.cmd') {
       $p = Join-Path $root $part
       if (Test-Path $p) { Remove-Item $p -Recurse -Force }
     }

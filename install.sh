@@ -53,7 +53,7 @@ main() {
   if [ "${1:-install}" = uninstall ]; then
     [ -x "$root/open-pet-alert" ] || die "Open Pet Alert is not installed."
     "$root/open-pet-alert" uninstall
-    for part in app bin opencode data open-pet-alert; do rm -rf "${root:?}/${part:?}"; done
+    for part in app bin opencode alike data open-pet-alert; do rm -rf "${root:?}/${part:?}"; done
     rmdir "$root" 2>/dev/null || true
     say "Open Pet Alert is uninstalled."
     exit 0
