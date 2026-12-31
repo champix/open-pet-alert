@@ -569,3 +569,17 @@ test('sharing: tries again after a hiccup, not after a refusal', async () => {
   const e = await ENTRY(), go = async (...codes) => { let n = 0; const error = await send(e, { to: 'https://r.example.com/', wait: async () => {}, post: async () => new Response('', { status: codes[n++] }) }).then(() => 'sent', x => x.message); return [error, n]; };
   expect([await go(502, 201), await go(502, 502, 502), await go(429)]).toEqual([['sent', 2], ['HTTP 502', 3], ['HTTP 429', 1]]);
 });
+
+test('adapters: adoption ads and very old lists are refused', async () => {
+  const { tryRecipe, cleanRecipe } = await import('../src/adapters.js');
+  const day = n => new Date(Date.now() - n * 86_400_000).toISOString().slice(0, 10);
+  const run = (text, age = 3) => tryRecipe(cleanRecipe(GOOD, 'pets.example.com', MIAMI), MIAMI, { permitted: async () => true, load: async (u, type) => {
+    if (type === 'bytes') return JPEG;
+    const n = u.match(/\/pet\/(\d+)/)?.[1];
+    return n ? `<nav>Adopt</nav><p>${text(Number(n))}</p><h4>Similar</h4><b>Adoção</b><i>Can be adopted after 0${n % 9}/01</i>` : (PAGE(1) + PAGE(2)).replace(/Reported \d days ago/g, day(age));
+  } });
+  expect((await run(n => `Found in street ${n}, looking for the owner`)).listings).toHaveLength(6);
+  expect((await run(n => (n < 20 ? `${'very '.repeat(n - 10)}sweet, para adoção` : `${'very '.repeat(n - 20)}shy, looking for the owner or adoption`))).listings).toHaveLength(6);
+  await expect(run(n => `${'very '.repeat(n - 10)}sweet, quem quer adotar?`)).rejects.toThrow('offered for adoption');
+  await expect(run(n => `Found ${n}`, 400)).rejects.toThrow('too old');
+});

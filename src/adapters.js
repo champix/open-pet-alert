@@ -2,7 +2,7 @@
 // A recipe is only data, tied to the website it was written for, and kept only if running it really gives listings.
 import { ask, FreeLimit, models } from './ai.js';
 import { get, publicUrl } from './net.js';
-import { decode, hasWord, parse, recipes, validRecipe } from './recipes.js';
+import { bare, decode, hasWord, parse, recipes, validRecipe } from './recipes.js';
 import { search, SPOKEN } from './web.js';
 import { sharedRecipes } from './shared.js';
 import { log, read, write } from './store.js';
@@ -127,6 +127,15 @@ export function pagePhoto(html, url) {
 const NAMES = { cat: ['cat', 'kitten', 'chat', 'chatte', 'chaton', 'gato', 'gata', 'gatinho', 'katze', 'kater', 'gatto', 'gatta', 'kat', 'poes'], dog: ['dog', 'puppy', 'chien', 'chienne', 'chiot', 'perro', 'perra', 'cão', 'cadela', 'cachorro', 'hund', 'hündin', 'cane', 'cagna', 'hond'] };
 const looksLikePhoto = b => (b[0] === 0xff && b[1] === 0xd8) || (b[0] === 0x89 && b[1] === 0x50) || String.fromCharCode(...b.slice(8, 12)) === 'WEBP';
 
+const ADOPTION = /(?<!\p{L})(adop|ado[ct]|adoz|vermittel|vermittl|rehom|herplaats)/u;
+const OWNER = /(?<!\p{L})(owner|proprietaire|maitre|duen|dono|besitzer|halter|padron|proprietari|eigenaar|baasje)/u;
+/** Which of these pages offer an animal for adoption. What several pages say (menus, similar ads, legal notes) is not about the animal. */
+export function adoptionAds(pages) {
+  const texts = pages.map(html => new Set(decode(html.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<(script|style|head|nav|header|footer|noscript)\b[\s\S]*?<\/\1\s*>/gi, ' ').replace(/<[^>]+>/g, '\n'))
+    .split('\n').map(l => bare(l).replace(/\d+/g, '0').replace(/\s+/g, ' ').trim()).filter(Boolean)));
+  return texts.map(own => [...own].some(l => ADOPTION.test(l) && !OWNER.test(l) && texts.filter(t => t.has(l)).length === 1));
+}
+
 /** The AI proposes: only known keys are kept, and the website is the one we asked about. */
 export function cleanRecipe(r, name, cfg) {
   if (!r || typeof r !== 'object') return null;
@@ -155,6 +164,10 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   if (!validRecipe(recipe)) throw new Error(`the recipe is not valid: "search" must be an https address of ${recipe?.name}, "item" and fields.url are needed, "order" is DMY, MDY or YMD`);
   if (!recipe.fields.url.attr && !recipe.fields.url.template) throw new Error('fields.url reads a text: it needs "attr" (usually href), or "template"');
   const page = n => recipe.search.replaceAll('{page}', String(n));
+  const opened = new Map(), animal = async url => {
+    if (!opened.has(url)) opened.set(url, await permitted(url) ? await load(url) : '');
+    return opened.get(url);
+  };
   if (!await permitted(page(1))) throw new Error(`robots.txt of the website forbids ${page(1)}`);
   let read1;
   try { read1 = await parse(await load(page(1)), recipe, cfg.species); } catch (e) {
@@ -182,7 +195,7 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   if (!listings.some(l => l.photo)) {
     // Some websites only show photos on the page of each animal.
     const own = [];
-    for (const l of listings.slice(0, 3)) own.push(pagePhoto(await load(l.url).catch(() => ''), l.url));
+    for (const l of listings.slice(0, 3)) own.push(pagePhoto(await animal(l.url).catch(() => ''), l.url));
     if (own.filter(Boolean).length && new Set(own).size === own.length) { recipe = { ...recipe, pagePhoto: true, fields: { ...recipe.fields, photo: undefined } }; delete recipe.fields.photo; listings.forEach((l, i) => { l.photo = own[i] ?? null; }); }
   }
   if (!recipe.pagePhoto && listings.filter(l => l.photo).length < Math.max(1, listings.length / 5) || (!recipe.pagePhoto && listings.length > 3 && distinct('photo') < 2)) throw new Error(`fields.photo gives no photo. ${sample()}`);
@@ -192,9 +205,16 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   if (!recipe.titleWords && other.length > 1) throw new Error(`the list mixes cats and dogs, so titleWords is needed, with "kind" in "fields" if the title does not tell. Not a ${cfg.species}: ${JSON.stringify(other[0])}`);
   if (recipe.fields.date && listings.filter(l => l.date).length < half) throw new Error(`fields.date could not be read as a date; fix it, or leave it out. ${sample()}`);
   // A website may refuse programs there (403) and still open for people: only a missing page means a wrong link.
-  await load(listings[0].url).catch(e => { if (/HTTP (404|410)/.test(e.message)) throw new Error(`fields.url is wrong, ${listings[0].url} does not open (${e.message}). ${sample()}`); });
+  await animal(listings[0].url).catch(e => { if (/HTTP (404|410)/.test(e.message)) throw new Error(`fields.url is wrong, ${listings[0].url} does not open (${e.message}). ${sample()}`); });
   const withPhoto = listings.find(l => l.photo);
   if (!looksLikePhoto(await load(withPhoto.photo, 'bytes').catch(() => []))) throw new Error(`${withPhoto.photo} is not a photo that can be downloaded; "replace" may be wrong. ${sample()}`);
+  // Lists of found pets that are really adoption ads, or that nobody looks after any more.
+  const days = listings.map(l => l.date).filter(Boolean).sort().reverse(), before = n => new Date(Date.now() - n * DAY).toISOString().slice(0, 10);
+  if (days.length > 2 && (days[0] < before(180) || days[Math.floor(days.length / 2)] < before(365))) throw new Error(`most of these listings are too old (the newest is of ${days[0]}). If fields.date reads the wrong date, fix it; else use a more recent list of the website, or answer {"no":"old listings"}`);
+  const some = [...new Set([0, 1, 2, 3, 4, 5].map(i => listings[Math.floor(i * listings.length / 6)]))], read2 = [];
+  for (const l of some) read2.push(await animal(l.url).catch(() => ''));
+  const readable = read2.filter(Boolean), ads = adoptionAds(readable).filter(Boolean).length;
+  if (readable.length > 3 && ads > readable.length / 2) throw new Error(`${ads} of the ${readable.length} animals opened are offered for adoption, not found and looking for their owner. Use another list of the website, or answer {"no":"adoption ads"}`);
   if (recipe.pages > 1) {
     // A second page that is refused, missing or the same as the first one: read only the first.
     const second = await permitted(page(2)) ? await load(page(2)).then(b => parse(b, recipe, cfg.species)).catch(() => null) : null;
@@ -277,7 +297,13 @@ export async function discover(cfg, lang, { useAi = true, broken = [], stop = ()
   if (!cfg.place) return;
   const state = local(cfg), save = () => { if (!stop()) write('adapters', state); };
   const seek = tools.search ?? search, { load, permitted } = { ...visitor(), ...tools };
-  const put = tools.ask ?? (async (q, text) => ask((await models())[0], q, text));
+  const put = tools.ask ?? (async (q, text) => {
+    // A free model can be down or answer nonsense: ask the next one, or the same again.
+    let last;
+    const [first, second = first] = await models();
+    for (const m of [first, second]) try { return await ask(m, q, text); } catch (e) { if (e instanceof FreeLimit) throw e; last = e; log(`${m}: ${e.message}`); }
+    throw last;
+  });
   if (!state.sites || Date.now() - state.at > KEEP_MS) {
     state.step = { name: '' }; save();
     try {

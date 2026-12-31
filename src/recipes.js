@@ -153,7 +153,7 @@ function jsonItems(body, recipe) {
     Object.entries(recipe.fields).map(([k, f]) => [k, tidy(String(f.path.map(p => at(i, p)).find(v => v != null) ?? ''))])));
 }
 
-const bare = s => letters(s).normalize('NFD').replace(/\p{M}/gu, '');
+export const bare = s => letters(s).normalize('NFD').replace(/\p{M}/gu, '');
 /** Accents do not count: addresses are often written without them. */
 export const hasWord = (title, words) => { const list = words.map(bare); return bare(title).split(/[^\p{L}]+/u).some(w => list.includes(w) || list.includes(w.replace(/s$/, ''))); };
 
