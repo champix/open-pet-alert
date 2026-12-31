@@ -1,0 +1,3 @@
+[
+{"v":1,"country":"DE","species":"cat","lat":52.5,"lng":13.4,"km":40,"recipe":{"name":"tiermeldezentrale.de","search":"https://www.tiermeldezentrale.de/fundmeldungen/katzen/berlin","format":"html","item":"article.card","pages":1,"delaySeconds":5,"species":{"cat":["all"]},"fields":{"url":{"select":"a.card__photo","attr":"href"},"title":{"select":"h2"},"place":{"select":".card__place"},"date":{"select":".card__short-date","order":"DMY"},"photo":{"select":"img.thumb","attr":"src"},"posted":{"select":".card__short-date","order":"DMY"}}}}
+]
