@@ -221,6 +221,9 @@ export async function farFrom(cfg, place, find = searchPlaces, regions = find ==
     // Suburbs and hamlets. One question per second at most: this map service is free and shared.
     const pause = () => find === searchPlaces && new Promise(ok => setTimeout(ok, 1000));
     try {
+      // Every French town, even the smallest, is in the official list.
+      const town = cfg.country === 'FR' && find === searchPlaces && name.split(/[,(]/)[0].trim(), official = town ? (await get(`${GEO}?nom=${encodeURIComponent(town)}&fields=nom,centre&limit=20`, 'json', { tries: 1 }).catch(() => [])).filter(c => plain(c.nom) === plain(town)) : [];
+      if (official.length) { spots.set(key, official.map(c => ({ lat: c.centre.coordinates[1], lng: c.centre.coordinates[0] }))); remember(); return !spots.get(key).some(near); }
       await pause();
       const found = (await find(name, 'en')).filter(p => p.country === cfg.country);
       // A far suburb can have the name of a region close by.
