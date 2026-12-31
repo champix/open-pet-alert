@@ -134,7 +134,7 @@ async function htmlItems(html, recipe) {
     let open = false;
     rewriter.on(recipe.item.split(',').map(i => `${i} ${f.select}`).join(','), {
       element(e) {
-        open = !!item && item[k] === undefined; // the first match wins
+        open = !!item && (item[k] === undefined || (!f.attr && !item[k].trim())); // the first match wins, unless it is empty, like an icon
         if (!open) return;
         item[k] = f.attr ? e.getAttribute(f.attr) ?? '' : '';
         if (f.attr) open = false; else e.onEndTag(() => { open = false; });
@@ -153,7 +153,12 @@ function jsonItems(body, recipe) {
     Object.entries(recipe.fields).map(([k, f]) => [k, tidy(String(f.path.map(p => at(i, p)).find(v => v != null) ?? ''))])));
 }
 
-export const hasWord = (title, words) => letters(title).split(/[^\p{L}]+/u).some(w => words.includes(w) || words.includes(w.replace(/s$/, '')));
+const bare = s => letters(s).normalize('NFD').replace(/\p{M}/gu, '');
+/** Accents do not count: addresses are often written without them. */
+export const hasWord = (title, words) => { const list = words.map(bare); return bare(title).split(/[^\p{L}]+/u).some(w => list.includes(w) || list.includes(w.replace(/s$/, ''))); };
+
+/** "Coimbra, 3 days ago": only the town, or the map would not find it. */
+const town = s => { const parts = s.split(/\s*[,·|]\s*/), kept = parts.filter(p => p && !parseDate(p)); return kept.length && kept.length < parts.length ? kept.join(', ') : s; };
 
 /** Turns one page into listings. Throws when the page no longer looks the way the recipe expects. */
 export async function parse(body, recipe, species) {
@@ -178,7 +183,7 @@ export async function parse(body, recipe, species) {
     if (recipe.foundWords && !hasWord(i.kind ?? i.title ?? '', recipe.foundWords)) continue;
     const day = k => (i[k] ? parseDate(i[k], recipe.fields[k].order, recipe.fields[k].lang) : null);
     out.push({
-      id: `${recipe.name}:${url}`, source: recipe.name, url, title: (i.title ?? '').slice(0, 200), place: (i.place ?? '').slice(0, 120),
+      id: `${recipe.name}:${url}`, source: recipe.name, url, title: (i.title ?? '').slice(0, 200), place: town(i.place ?? '').slice(0, 120),
       date: day('date'), posted: day('posted') ?? undefined, photo: i.photo ? publicUrl(i.photo.match(/url\(\s*['"]?([^'")]+)/)?.[1] ?? i.photo, base) : null,
     });
   }

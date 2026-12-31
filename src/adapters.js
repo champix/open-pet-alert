@@ -101,7 +101,7 @@ Rules:
 - "url": the page of that one animal. "date": when it was found or published; "order" is DMY, MDY or YMD; "lang" only if months are written as words; phrases like "3 days ago" work without either.
 - "wide": true if the list covers a whole country or a much larger region than the area of the loss. Then "place" is needed: the app sorts by distance.
 - "place": the town, alone if possible.
-- "kind": {"select":…,"attr":…} only when the words telling cat from dog, or lost from found, are not in the title: where to read them. The address of the link often tells ("a", "href"), or a label.
+- "kind": one more entry of "fields", like {"select":"a","attr":"href"}, only when the words telling cat from dog, or lost from found, are not in the title: where to read them. The address of the link often tells ("a", "href"), or a label.
 - "titleWords" only if the list mixes cats and dogs: words of the title telling them apart. "foundWords" only if the list mixes lost and found animals: words of the title telling that it was FOUND.
 - Links and photos may stay as they are on the page, even when they start with "/": no "template" for them. If photos load late, the real address is often in data-src.
 - Leave out any field that is not on the page. Without "photo", the app looks for it on the page of each animal.`;
@@ -123,6 +123,8 @@ export function pagePhoto(html, url) {
   return src ? publicUrl(decode(src), url) : null;
 }
 
+// Enough to notice that a list mixes them.
+const NAMES = { cat: ['cat', 'kitten', 'chat', 'chatte', 'chaton', 'gato', 'gata', 'gatinho', 'katze', 'kater', 'gatto', 'gatta', 'kat', 'poes'], dog: ['dog', 'puppy', 'chien', 'chienne', 'chiot', 'perro', 'perra', 'cão', 'cadela', 'cachorro', 'hund', 'hündin', 'cane', 'cagna', 'hond'] };
 const looksLikePhoto = b => (b[0] === 0xff && b[1] === 0xd8) || (b[0] === 0x89 && b[1] === 0x50) || String.fromCharCode(...b.slice(8, 12)) === 'WEBP';
 
 /** The AI proposes: only known keys are kept, and the website is the one we asked about. */
@@ -135,7 +137,9 @@ export function cleanRecipe(r, name, cfg) {
   for (const w of [...Object.values(out.titleWords ?? {}), out.foundWords ?? []].flat()) if (typeof w !== 'string') return null;
   if (out.titleWords) out.titleWords = Object.fromEntries(Object.entries(out.titleWords).filter(([k]) => ['cat', 'dog'].includes(k)).map(([k, l]) => [k, [l].flat().map(w => w.toLowerCase())]));
   if (out.foundWords) out.foundWords = out.foundWords.map(w => w.toLowerCase());
-  for (const [k, f] of Object.entries(r.fields ?? {})) {
+  // Some answers put a field next to "fields" instead of inside.
+  const beside = Object.fromEntries(['kind', 'place', 'date', 'photo', 'title', 'url'].filter(k => r[k] && typeof r[k] === 'object' && !r.fields?.[k]).map(k => [k, r[k]]));
+  for (const [k, f] of Object.entries({ ...beside, ...r.fields })) {
     if (!['url', 'title', 'place', 'date', 'photo', 'kind'].includes(k) || !f || typeof f !== 'object') continue;
     out.fields[k] = Object.fromEntries(Object.entries(f).filter(([key, v]) => ['select', 'attr', 'template', 'replace', 'ignore', 'lang', 'order'].includes(key) && v != null && v !== '' && !(Array.isArray(v) && !v.length)));
   }
@@ -156,7 +160,9 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   try { read1 = await parse(await load(page(1)), recipe, cfg.species); } catch (e) {
     throw new Error(e.message === 'unexpected page' ? `"item" matched, but fields.url gave no usable link` : `${page(1)}: ${e.message}`);
   }
-  const { listings, count, raw } = read1;
+  const { count, raw } = read1;
+  // A list may show some animals twice.
+  const listings = [...new Map(read1.listings.map(l => [l.url, l])).values()], doubles = read1.listings.length - listings.length;
   if (!count) throw new Error(`"item" (${recipe.item}) matched nothing on ${page(1)}`);
   const sample = () => `First results: ${JSON.stringify(listings.slice(0, 2).map(({ url, title, place, date, photo }) => ({ url, title, place, date, photo })))}`;
   if (!listings.length) {
@@ -164,14 +170,14 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
     const says = words => raw.some(i => hasWord(i.kind ?? i.title ?? '', words)), mine = recipe.titleWords?.[cfg.species];
     if (recipe.foundWords && mine && says(recipe.foundWords) && says(mine)) {
       const { titleWords, foundWords, ...all } = recipe;
-      const { recipe: { pagePhoto, pages, search: address } } = await tryRecipe({ ...all, species: { [cfg.species]: ['all'] } }, cfg, { load, permitted });
+      const { recipe: { pagePhoto, pages, search: address } } = await tryRecipe({ ...all, species: { other: ['all'] } }, { ...cfg, species: 'other' }, { load, permitted });
       return { recipe: { ...recipe, pages, search: address, ...(pagePhoto ? { pagePhoto } : {}) }, listings };
     }
   }
   if (!listings.length) throw new Error(`${count} items matched, but titleWords or foundWords removed them all. They look at "kind", or at the title without it. First items: ${JSON.stringify(raw.slice(0, 4))}. Use other words, read "kind" somewhere else, or leave them out if the list needs no sorting`);
   if (listings.length < 2 && count < 2) throw new Error(`only one item matched, "item" is probably too wide. ${sample()}`);
   const half = listings.length / 2, distinct = k => new Set(listings.map(l => l[k]).filter(Boolean)).size;
-  if (distinct('url') < listings.length * 0.8 || listings.some(l => l.url === page(1))) throw new Error(`fields.url must be different for each animal. ${sample()}`);
+  if (doubles > listings.length || listings.some(l => l.url === page(1))) throw new Error(`fields.url must be different for each animal. ${sample()}`);
   if (recipe.wide && !recipe.fields.place) throw new Error(`the list is wide, so fields.place is needed: where is the town written? ${sample()}`);
   if (!listings.some(l => l.photo)) {
     // Some websites only show photos on the page of each animal.
@@ -179,8 +185,11 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
     for (const l of listings.slice(0, 3)) own.push(pagePhoto(await load(l.url).catch(() => ''), l.url));
     if (own.filter(Boolean).length && new Set(own).size === own.length) { recipe = { ...recipe, pagePhoto: true, fields: { ...recipe.fields, photo: undefined } }; delete recipe.fields.photo; listings.forEach((l, i) => { l.photo = own[i] ?? null; }); }
   }
-  if (!recipe.pagePhoto && listings.filter(l => l.photo).length < half || (!recipe.pagePhoto && listings.length > 3 && distinct('photo') < 2)) throw new Error(`fields.photo gives no photo for most listings. ${sample()}`);
+  if (!recipe.pagePhoto && listings.filter(l => l.photo).length < Math.max(1, listings.length / 5) || (!recipe.pagePhoto && listings.length > 3 && distinct('photo') < 2)) throw new Error(`fields.photo gives no photo. ${sample()}`);
   if (listings.filter(l => l.title || l.place).length < half) throw new Error(`neither title nor place could be read. ${sample()}`);
+  if (recipe.fields.place && listings.filter(l => l.place).length < half) throw new Error(`fields.place is empty for most listings. ${sample()}`);
+  const other = cfg.species !== 'other' && raw.filter(i => { const t = [i.url, i.title, i.kind].join(' '); return hasWord(t, NAMES[cfg.species === 'cat' ? 'dog' : 'cat']) && !hasWord(t, NAMES[cfg.species]); });
+  if (!recipe.titleWords && other.length > 1) throw new Error(`the list mixes cats and dogs, so titleWords is needed, with "kind" in "fields" if the title does not tell. Not a ${cfg.species}: ${JSON.stringify(other[0])}`);
   if (recipe.fields.date && listings.filter(l => l.date).length < half) throw new Error(`fields.date could not be read as a date; fix it, or leave it out. ${sample()}`);
   // A website may refuse programs there (403) and still open for people: only a missing page means a wrong link.
   await load(listings[0].url).catch(e => { if (/HTTP (404|410)/.test(e.message)) throw new Error(`fields.url is wrong, ${listings[0].url} does not open (${e.message}). ${sample()}`); });

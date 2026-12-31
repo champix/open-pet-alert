@@ -22,6 +22,7 @@ export const approved = () => new Set([...read(path.join(ROOT, 'recipes.json')).
 export function fromIssue(body) {
   try { const e = JSON.parse(String(body).match(/```json\r?\n([^\n]{1,8000}?)\r?\n```/)?.[1]); return validShared(e) ? e : null; } catch { return null; }
 }
+const clean = (s, most = 150) => String(s).replace(/[`@\r\n]/g, ' ').slice(0, most);
 export const fileOf = e => `adapters/${e.country}/${e.recipe.name}_${e.species}_${e.lat}_${e.lng}.json`;
 
 export async function test({ github, git, tools = visitor() }) {
@@ -33,11 +34,11 @@ export async function test({ github, git, tools = visitor() }) {
     const cfg = { species: entry.species, lat: entry.lat, lng: entry.lng, country: entry.country, radiusKm: entry.km };
     let recipe, listings;
     try { ({ recipe, listings } = await tryRecipe(entry.recipe, cfg, tools)); } catch (e) {
-      const why = String(e.message).replace(/[`@]/g, '').slice(0, 600);
+      const why = clean(e.message, 600);
       await say(`The test did not pass here. Some websites refuse GitHub's computers, so please have a look before closing it.\n\n\`\`\`\n${why}\n\`\`\``, 'failed'); continue;
     }
     const known = approved().has(recipe.name), file = fileOf(entry), text = `${JSON.stringify({ ...entry, recipe }, null, 1)}\n`;
-    const result = `Tested on the real website: ${listings.length} listing(s) on the first page, ${listings.filter(l => l.photo).length} with a photo.`;
+    const result = `Tested on the real website: ${listings.length} listing(s) on the first page, ${listings.filter(l => l.photo).length} with a photo.\n\n\`\`\`\n${listings.slice(0, 6).map(l => clean([l.title, l.place, l.date].filter(Boolean).join(' | '))).join('\n') || 'none today'}\n\`\`\``;
     const title = `Adapter for ${recipe.name} (${entry.country}, ${entry.species})`;
     if (known) {
       git.save('main', { [file]: text }, title, true);

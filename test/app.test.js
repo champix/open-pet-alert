@@ -551,3 +551,15 @@ test('from one volunteer to the next: relay, test on GitHub, approval, shared li
   delete process.env.OPA_REPO_DIR;
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+test('adapters: what Lisbon taught: empty icons, accents, doubles, mixed lists, a field beside the others', async () => {
+  const { tryRecipe, cleanRecipe } = await import('../src/adapters.js');
+  const card = (k, i, town = 'Lisboa') => `<a class="c" href="/${k}/${i}"><img src="/${i}.jpg"><h3>P${i}</h3><i class="g"></i><i class="g">${town}</i></a>`;
+  const page = [card('gato', 1), card('cao', 2), card('gato', 3, 'Coimbra, há 115 dias'), card('gato', 1), card('cao', 4)].join('');
+  const tools = html => ({ permitted: async () => true, load: async (u, type) => (type === 'bytes' ? JPEG : html) });
+  const made = extra => cleanRecipe({ search: 'https://pets.example.com/all', item: 'a.c', fields: { url: { attr: 'href' }, title: { select: 'h3' }, place: { select: '.g' }, photo: { select: 'img', attr: 'src' } }, ...extra }, 'pets.example.com', MIAMI);
+  await expect(tryRecipe(made({}), MIAMI, tools(page))).rejects.toThrow('mixes cats and dogs');
+  const { listings } = await tryRecipe(made({ titleWords: { cat: ['Gato'], dog: ['cão'] }, kind: { attr: 'href' } }), MIAMI, tools(page));
+  expect(listings.map(l => [l.title, l.place])).toEqual([['P1', 'Lisboa'], ['P3', 'Coimbra']]);
+  await expect(tryRecipe(made({}), MIAMI, tools([1, 2, 3].map(i => card('gato', i, '')).join('')))).rejects.toThrow('place is empty');
+});
