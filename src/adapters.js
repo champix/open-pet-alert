@@ -324,7 +324,7 @@ export async function discover(cfg, lang, { useAi = true, broken = [], stop = ()
         const { recipe, listings, no, calls } = await writeRecipe(site, cfg, { question: put, load, permitted });
         state.calls += calls;
         Object.assign(site, recipe ? { status: 'read', recipe } : { status: 'no', why: no });
-        log(recipe ? `${site.name}: OpenCode wrote a recipe, ${listings.length} listing(s) on the first page` : `${site.name}: not usable (${no})`);
+        log(recipe ? `${site.name}: the AI wrote a recipe, ${listings.length} listing(s) on the first page` : `${site.name}: not usable (${no})`);
         save();
         if (recipe && !stop()) await onSite(recipe);
       } catch (e) {

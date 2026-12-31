@@ -144,7 +144,7 @@ async function sort(cfg, listings, state, save, stop, outdated, useAi) {
         if (e instanceof FreeLimit) {
           limited = true; // one quota covers all free models
           pause(state, e.retryAfterMs);
-          log(`free AI limit reached, ${waiting().length + 1} photo(s) waiting`);
+          log(`AI limit reached, ${waiting().length + 1} photo(s) waiting`);
         } else {
           l.tries++;
           if (l.tries >= MAX_TRIES) l.status = 'failed';
