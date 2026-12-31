@@ -612,8 +612,10 @@ test('a busy AI model: the next one is asked, and OpenCode does not retry for ev
   expect(await anyModel(['a', 'b'], put({ a: new Busy() }))).toBe('b');
   await expect(anyModel(['a', 'b'], put({ a: new Busy(), b: new Error('nonsense') }))).rejects.toThrow('busy');
   asked.length = 0;
-  await expect(anyModel(['a', 'b'], put({ a: new FreeLimit(1000) }))).rejects.toThrow('free usage limit');
-  expect(asked).toEqual(['a']);
+  expect(await anyModel(['a', 'b'], put({}))).toBe('b'); // a was busy a moment ago
+  asked.length = 0;
+  await expect(anyModel(['c', 'b'], put({ c: new FreeLimit(1000) }))).rejects.toThrow('free usage limit');
+  expect(asked).toEqual(['c']);
 });
 
 test('the page can show what is going on while a website is learned', async () => {

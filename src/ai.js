@@ -130,13 +130,15 @@ export async function tryAccount({ check, key, name }) {
   throw new Error(`${name}: ${said ?? `HTTP ${res.status}`}`);
 }
 
-/** Tries each model in turn: a free one is often busy, or answers nonsense. */
+const busyUntil = new Map();
+/** Tries each model in turn, those that were busy a moment ago last: a free one is often busy, or answers nonsense. */
 export async function anyModel(list, put) {
   let last, busy;
-  for (const m of list) {
+  const rest = m => (busyUntil.get(m) ?? 0) > Date.now();
+  for (const m of [...list.filter(m => !rest(m)), ...list.filter(rest)]) {
     try { return await put(m); } catch (e) {
       if (e instanceof FreeLimit && !(e instanceof Busy)) throw e; // one quota covers all of them
-      if (e instanceof Busy) busy = e; else last = e;
+      if (e instanceof Busy) { busy = e; busyUntil.set(m, Date.now() + 15 * 60_000); } else last = e;
       log(`${m}: ${e.message}`);
     }
   }
