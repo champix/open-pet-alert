@@ -14,11 +14,14 @@ function Install-OpenPetAlert {
   $launcher = Join-Path $root 'open-pet-alert.cmd'
 
   function Stop-Ours {
-    # A running copy would lock the files we are about to replace.
-    Get-CimInstance Win32_Process -Filter "Name='opencode.exe'" |
-      Where-Object { $_.CommandLine -and $_.CommandLine.Contains((Join-Path $root 'app')) } |
-      ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
-    Start-Sleep -Milliseconds 500
+    # A running copy would lock the files we are about to replace: the app itself, and the OpenCode it started.
+    foreach ($try in 1..20) {
+      $ours = @(Get-CimInstance Win32_Process -Filter "Name='opencode.exe'" | Where-Object {
+        ($_.CommandLine -and $_.CommandLine.Contains((Join-Path $root 'app'))) -or $_.ExecutablePath -eq (Join-Path $root 'bin\opencode.exe') })
+      if (-not $ours) { break }
+      $ours | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
+      Start-Sleep -Milliseconds 500
+    }
   }
   # Works with OpenCode 2, which must also be able to run our own code.
   function Test-OpenCode($exe) {
