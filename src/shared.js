@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { APP } from './paths.js';
-import { get, publicUrl } from './net.js';
+import { get, publicUrl, sleep } from './net.js';
 import { SPECIES, validRecipe } from './recipes.js';
 
 const REPO = 'https://raw.githubusercontent.com/champix/open-pet-alert/main';
@@ -45,9 +45,14 @@ export async function relay() {
   return typeof url === 'string' ? publicUrl(url) : null;
 }
 
-export async function send(entry, { to, post = fetch } = {}) {
+export async function send(entry, { to, post = fetch, wait = sleep } = {}) {
   const url = to ?? await relay();
   if (!url || !validShared(entry)) throw new Error('cannot be shared');
-  const r = await post(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(entry), redirect: 'error', signal: AbortSignal.timeout(20_000) });
-  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  // GitHub sometimes hiccups. Sending twice is harmless: the relay recognises what it already has.
+  for (let n = 1; ; n++) {
+    const r = await post(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(entry), redirect: 'error', signal: AbortSignal.timeout(20_000) });
+    if (r.ok) return;
+    if (r.status !== 502 || n === 3) throw new Error(`HTTP ${r.status}`);
+    await wait(n * 3000);
+  }
 }

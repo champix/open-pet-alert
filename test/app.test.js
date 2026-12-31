@@ -563,3 +563,9 @@ test('adapters: what Lisbon taught: empty icons, accents, doubles, mixed lists, 
   expect(listings.map(l => [l.title, l.place])).toEqual([['P1', 'Lisboa'], ['P3', 'Coimbra']]);
   await expect(tryRecipe(made({}), MIAMI, tools([1, 2, 3].map(i => card('gato', i, '')).join('')))).rejects.toThrow('place is empty');
 });
+
+test('sharing: tries again after a hiccup, not after a refusal', async () => {
+  const { send } = await import('../src/shared.js');
+  const e = await ENTRY(), go = async (...codes) => { let n = 0; const error = await send(e, { to: 'https://r.example.com/', wait: async () => {}, post: async () => new Response('', { status: codes[n++] }) }).then(() => 'sent', x => x.message); return [error, n]; };
+  expect([await go(502, 201), await go(502, 502, 502), await go(429)]).toEqual([['sent', 2], ['HTTP 502', 3], ['HTTP 429', 1]]);
+});
