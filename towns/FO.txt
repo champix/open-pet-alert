@@ -1,0 +1,63 @@
+=NO	Norðoyar
+=NO/1	Fugloy
+=NO/3	Viðareiði
+=NO/5	Klaksvik
+=NO/6	Kunoy
+=OS	Eysturoy
+=OS/12	Eystur
+=OS/14	Runavík
+=OS/15	Nes
+=OS/17	Sjóvar
+=OS/19	Eiði
+=SA	Sandoy
+=SA/40	Skopun
+=SA/41	Skálavík
+=SA/43	Skúvoy
+=ST	Streymoy
+=ST/27	Kvívík
+=ST/28	Vestmanna
+=ST/29	Tórshavn
+=SU	Suðuroy
+=SU/44	Hvalbøur
+=SU/45	Tvøroyri
+=SU/47	Hov
+=SU/48	Porkeri
+=SU/49	Vágur
+=VG	Vágar
+=VG/34	Vága Municipality
+=VG/36	Sørvágur
+Tórshavn	62.01	-6.77	ST/29	Havn|THorshoefn|THunreshaefen|Thori Portus|Thorshavn|Torsavno|Torschavn|Torsgavn|Torshamn|Torshaunas|Torshgavn|Torshkhavn
+Klaksvík	62.23	-6.59	NO/5	Klakksvik|Klaksvig|Klaksvikas|Klaksvujk|ke la ke si wei ke|klaksvyk|klakswyk|kurakusuvuiku
+Hoyvík	62.03	-6.78	ST/29
+Argir	62.00	-6.77	ST/29
+Fuglafjørður	62.24	-6.81	OS	Fuglafjordur
+Vágur	61.47	-6.81	SU/49
+Vestmanna	62.15	-7.17	ST/28
+Við Sjógv	62.12	-6.75	OS/17	Vid Sjogv
+Sørvágur	62.07	-7.31	VG/36	Sorvagur
+Saltangará	62.12	-6.72	OS/14
+Leirvík	62.21	-6.69	OS
+Miðvágur	62.05	-7.19	VG/34	Midvagur
+Strendur	62.11	-6.76	OS/17
+Toftir	62.09	-6.73	OS/15
+Tvøroyri	61.56	-6.81	SU/45	Tvoroyri
+Kollafjørður	62.11	-6.91	ST	Kollafjordur
+Sandavágur	62.05	-7.15	VG/34
+Skáli	62.16	-6.78	OS/14
+Hvalba	61.60	-6.96	SU/44
+Norðragøta	62.20	-6.74	OS/12	Nordragota
+Eiði	62.30	-7.09	OS/19	Eidi
+Ytri Skáli	62.16	-6.78	ST
+Kvívík	62.12	-7.07	ST/27
+Sandur	61.84	-6.81	SA
+Runavík	62.11	-6.72	OS/14
+Trongisvágur	61.56	-6.85	SU/45
+Skopun	61.90	-6.88	SA/40
+Porkeri	61.48	-6.74	SU/48
+Skálavík	61.83	-6.66	SA/41
+Hov	61.51	-6.76	SU/47
+Kunoy	62.30	-6.65	NO/6
+Skúvoy	61.77	-6.81	SA/43
+Kirkja	62.32	-6.32	NO/1
+Eystur	62.21	-6.75	OS/12
+Viðareiði	62.36	-6.53	NO/3	Vidareidi

@@ -1,0 +1,175 @@
+=01	Boucle du Mouhoun
+=01/45	Province des Balé
+=01/46	Province des Banwa
+=01/58	Province de la Koosin
+=01/63	Province du Mouhoun
+=01/66	Province du Nayala
+=01/73	Province du Sourou
+=02	Cascades Region
+=02/55	Province de la Comoé
+=02/61	Province de la Léraba
+=03	Centre
+=03/53	Kadiogo Province
+=04	Centre-Est
+=04/28	Kouritenga Province
+=04/49	Province du Boulgou
+=04/59	Province du Koulpelogo
+=05	Centre-Nord
+=05/15	Province du Bam
+=05/64	Province du Namentenga
+=05/70	Sandbondtenga
+=06	Centre-Ouest
+=06/19	Province du Boulkiemdé
+=06/36	Province du Sanguié
+=06/72	Province de la Sissili
+=06/77	Province du Ziro
+=07	Centre-Sud
+=07/44	Zoundweogo Province
+=07/47	Bazega Province
+=07/65	Nahouri Province
+=08	Est
+=08/21	Gnagna Province
+=08/42	Province du Gobnangou
+=08/50	Province du Gourma
+=08/56	Province de la Komandjoari
+=08/57	Province de la Kompienga
+=09	Hauts-Bassins
+=09/51	Province du Houet
+=09/54	Province du Kénédougou
+=09/74	Province du Tuy
+=10	Nord
+=10/34	Province du Passoré
+=10/62	Province du Lorum
+=10/76	Province du Yatenga
+=10/78	Province du Zondoma
+=11	Plateau-Central
+=11/20	Province du Ganzourgou
+=11/60	Province du Kourwéogo
+=11/68	Province du Bassitenga
+=12	Sahel
+=12/33	Oudalan
+=12/40	Province du Djelgodji
+=12/71	Province du Séno
+=12/75	Province du Yagha
+=13	Sud-Ouest
+=13/48	Province de la Bougouriba
+=13/52	Province du Ioba
+=13/67	Province du Noumbièl
+Ouagadougou	12.37	-1.53	03/53	Huagadugu|Ouagadouga|Ouankantounkou|Ougadougou|Owagadugu|Uagadougou|Uagadugu|Uagaduguo|Uaqaduqu|Vagadugu|Waaduu|Wagadugu|awagadwgw|vakatuku|wa jia du gu|wa ka du ku|wagadougu|wagadwgw|wagadwwgww|waghadwghw
+Bobo-Dioulasso	11.18	-4.29	09/51	Bobo Dioulasso|Bobo Diulasas|Bobo-Diulaco shaary|Bobo-Diulaso|Bobo-Diulasso|Bobodjulaso|bo bo di wu la suo|bobo-di'ulaso|bobo-diyolaso|bobodiullaso|bwbw dywlasw|bwbw-dywlasw|bwbwdywlasw
+Koudougou	12.25	-2.37	06/19	Kondougou|Kudugu|Kuduguo|khu du ku|ku du gu|kudougu|kwdwghw|kwdwgw
+Saaba	12.37	-1.41	03/53	Saba
+Ouahigouya	13.58	-2.42	10/76	Uahiguja|Uakhiguja|Vakhiguja|Waiguya|o'ahigoya|oyahigoya|wa xi gu ya|wahigoya|wahiguya|wahyghwya|wahygwya
+Kaya	13.09	-1.08	05/70	Kaja|ka ya|kaya  brkyna fasw
+Banfora	10.64	-4.75	02/55	Banforu|banaphora|banfwra|bang fu la|bangpola
+Pouytenga	12.25	-0.43	04/28	Pouitenga|Pouitenga-Tanlili|Pouytenga Tanlili
+Houndé	11.50	-3.52	09/74	Hunde|Unde|handy|haunde|honide|hwndy
+Fada N'gourma	12.06	0.36	08/50	Fada Ngourma|Fada N’Gourma|Fada-Ngurma|Fada-n-Gurma|fada ngwrma|fada nqwrma|fadangoruma|phada enagorama|phada n'gaurma|phada nagorama
+Nioko I	12.40	-1.44	03/53	Nyoko
+Dédougou	12.46	-3.46	01/63	Dedugu|dai du gu|ddwgw|dedougu|dydwghw|dydwgw
+Tenkodogo	11.78	-0.37	04/49	Tenkodogas|tenakodogo|teng ke duo ge|tenikwedogo|tnkwdwghw|tnkwdwgw|tynkwdwgw
+Djibo	14.10	-1.63	12/40	Dzhibo|Jibo|jybw
+Kongoussi	13.33	-1.53	05/15	Kongusi|kongaus'si|kongausi|kongousshi|kwenigusisi|kwnghwsy|kwngwsy
+Léo	11.10	-2.11	06/72	Lev|li'o|liyo|lyw|reo
+Koupéla	12.18	-0.35	04/28	Kupela|kaupela|kopela|kupera|kwbyla|kwpla|kwpyla
+Titao	13.77	-2.07	10/62	tita'o|titanva|tytaw
+Saonré	12.28	-1.58	03/53
+Dori	14.03	-0.03	12/71	Doris|dari|duo li|dwry|dwry  brkyna fasw
+Aribinda	14.23	-0.87	12/40	Arbinda
+Gaoua	10.33	-3.18	13	Gaua|Gava|gawa|jia wa
+Garango	11.80	-0.55	04/49	jia lang ge
+Gourcy	13.21	-2.36	10/78	Goursi|Gursi|gaurasi|gaursi|ghwrsy|gorisi|gorushi|gwrsy
+Yako	12.96	-2.26	10/34	Jako|iyako|yakw|yakwe
+Zorgo	12.25	-0.62	11/20	Zorgho|Zorogo|jargo|jorago|jorgo|zorigo|zorugo|zwrghw|zwrgw
+Réo	12.32	-2.47	06/36	re'o|ri'o|ryw
+Orodara	10.98	-4.92	09/54	ao luo da la|ao luo duo la|awrwdara|wrwdara
+Ziniaré	12.58	-1.30	11/68	Zimare|Zinarie|jiniare|jiniyara|zini'are|zini'ere|ziniyare|zynyar
+Niangoloko	10.28	-4.92	02	N'jangoloko|niangoroko|nyangwlwkw
+Nouna	12.73	-3.86	01/58	Naunna|nauna|nwna
+Bama	12.04	-4.40	01/58
+Bittou	11.26	-0.31	04/49	Bitou|Bittu
+Kombissiri	12.07	-1.34	07/47	Kombisiri|Kombissiguiri|kambisiri|kombis'siri|kombisasiri|konbisshiri|kwmbysyry
+Manga	11.66	-1.07	07/44	maga|mangha|maniga|mnga|myanga
+Pô	11.17	-1.15	07/65
+Bourzanga	13.68	-1.55	05/15	Boulzanga|Bourzenga
+Barogo	12.55	-0.97	11
+Gao	11.65	-2.18	06
+Tougan	13.07	-3.07	01/73	Tugan|taugana|tugani|twgan|twghan
+Sapouy	11.55	-1.77	06/77	Sapoui|Sapui|Sapuj|sabwy|sapauya|sapo'i
+Yalgo	12.93	-0.85	05
+Kokologo	12.19	-1.88	06/19	Kokolgho
+Dano	11.15	-3.06	13/52	danw
+Mogtédo	12.28	-0.84	11/20
+Diébougou	10.96	-3.25	13/48	D'ebugu|Diebugu|di'ebaugau|di'ebogo|dibebogu|dibugu|dybwghw|dybwgw
+Boussé	12.66	-1.90	11/60	Busse|baus'se|bause|buse|bwsh|bwsy
+Solenzo	12.18	-4.08	01/46	Salanso|Solenco|Solenso|solainazo|solenajo|solenizo|solenjo|sorenzo|swlnzw|swlynzw
+Boulsa	12.67	-0.57	05/64	Boulssa|Bulsa|baulasa|burusa|bwlsa
+Pissila	13.16	-0.82	05/70
+Béguédo	11.78	-0.73	04/49
+Zabré	11.18	-0.63	04/49	Zabere
+Bogandé	12.98	-0.15	08/21	Bogunde|boganide|bwghandy|bwgndy
+Fara Department	11.53	-2.77	01	Fara
+Boromo	11.75	-2.93	01/45	Borom|baromo|bwrwmw
+Cinkansé	11.12	0.01	04/59
+Zinguédéssé	12.25	-1.58	03/53	Zeguedesse
+Korsimoro	12.83	-1.07	05/70
+Batié	9.88	-2.92	13/67	Bat'e|Bati|baty|beti
+Kouka	13.43	-1.61	05/15
+Natiaboani	11.70	0.51	08/50
+Tita	11.92	-2.52	06	Napone|Tita Napone
+Kindi	12.44	-2.03	06/19	Kindia
+Namponkoré	11.74	1.78	08/42
+Tô	11.44	-2.23	06
+Toma	12.76	-2.90	01/66	twma
+Diapaga	12.07	1.79	08/42	di'apaga|diyapaga|dyabgha|dyapaga
+Karankasso	11.22	-4.64	09/51	Karangasso
+Gomboussougou	11.43	-0.77	07/44	Bonsoungou|Bonsungu|Boussougou|Comboussougou|Komboussougou
+Gayéri	12.65	0.49	08/56	Gaeri|ga'iri|gaieri|gayry|gayyry|ghayry
+Pa	12.67	-3.95	01
+Mani	13.26	-0.21	08/21	Manni
+Sabou	12.07	-2.23	06	Sabu
+Kompienga	11.08	0.72	08/57	Komp'enga|kampi'enga|kapi'enga|konpienga|kwmbyynja|kwmpyhnga|kwmpyynga
+Pama	11.25	0.71	08/57	Panea|bama
+Ouargaye	11.50	0.06	04/59	Ouargay|Uargaje|au'araga'e|au'aragaye|oyaragaya|uarugaie|wargayh|warigaye|warkay
+Sebba	13.44	0.53	12/75	Zebba|sba|seba|syba
+Nanoro	12.69	-2.19	06
+Gorom-Gorom	14.44	-0.23	12/33	Gorum-Gorum|ghwrm ghwrm|gorama-gorama|goroma-goroma|goromugoromu|gwrm gwrm
+Mangodara	9.90	-4.36	02/55	Mangodaga
+Pitmoaga	12.25	-1.88	06/19
+Sindou	10.67	-5.17	02/61	Sindu|shindou|sido|sindau|sinidu|sndw|syndw
+Goulouré	12.23	-1.93	06/19
+Barani	13.17	-3.89	01/58
+Kiougou-Kandaga	11.79	0.08	08/50
+Sam	12.08	-2.00	06
+Niaga	11.70	-3.15	01
+Gonna	13.61	-2.87	10/76
+Sièn	12.69	-2.90	01
+Nanom	12.10	-0.72	11
+Gousi	12.66	-2.80	01
+Absouya	12.64	-1.05	11/68
+Bilanga	12.55	-0.02	08/21
+Bingo	12.30	-1.83	06/19
+Boundoré	13.44	0.91	12/75
+Boussouma	12.91	-1.08	05/70
+Dapélogo	12.67	-1.54	11/68
+Déou	14.60	-0.72	12/33
+Gaongo	12.00	-1.16	07/47
+Kayao	12.01	-1.84	07/47
+Komki-Ipala	12.18	-1.79	03/53
+Komsilga	12.19	-1.63	03/53
+Koubri	12.20	-1.41	03/53
+Laye	12.53	-1.78	11/60
+Loumbila	12.52	-1.37	11/68
+Mané	12.99	-1.34	05/70
+Nagréongo	12.48	-1.20	11
+Niou	12.77	-1.93	11/60
+Ourgou-Manéga	12.78	-1.51	11/68
+Oursi	14.68	-0.46	12/33
+Pabré	12.52	-1.59	03/53
+Saponé	12.05	-1.60	07/47
+Siglé	12.56	-1.89	06/19
+Sourgoubila	12.41	-1.81	11/60
+Tanghin-Dassouri	12.27	-1.72	03/53
+Tin-Akoff	14.97	-0.16	12/33
+Toéghin	12.82	-1.73	11/60
+Zitenga	12.75	-1.31	11/68

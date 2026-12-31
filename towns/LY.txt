@@ -1,0 +1,141 @@
+=63	Al Jabal al Akhdar
+=64	Al Jufrah
+=65	Al Kufrah
+=66	Al Marj
+=67	An Nuqat al Khams
+=68	Az Zawiyah
+=69	Banghazi
+=70	Darnah
+=71	Ghat
+=72	Misratah
+=73	Murzuq District
+=74	Nalut
+=75	Sabha District
+=76	Surt
+=77	Tripoli
+=78	Wadi ash Shati'
+=79	Al Butnan
+=80	Jabal al Gharbi
+=81	Al Jafarah
+=82	Al Marqab
+=83	Al Wahat
+=84	Wadi al Hayat
+Tripoli	32.89	13.19	77	Aea|Oea|Tarables|Tarabulus|Tarabulus al Gharb|Tarabulus el Gharb|Trables|Trablus|Triboli|Tripili|Tripol|Tripole|Tripolis|Tripolo|Tripoly|Tripołi|Tripul|Tripuli|Trypali|Trypolis|de li bo li|tarabalasa|tarabulasa|teulipolli|tirippoli|toripori|trabls|trabls  lybya|trippeali|trypwly
+Benghazi	32.11	20.07	69	Baengasi|Banghazi|Bengasi|Bengaze|Bengazi|Bengazis|Bengazy|Benghasi|Benqazi|Berenice|Bingazi|Binghazi|Bängasi|Hesperides|Vilojati Bengazi|ban jia xi|banagazi|ben ka si|benagajhi|beng-gaji|bengaji|bnghazy|pankaci
+Misratah	32.38	15.09	72	Al Misratah|Madinat Misratah|Misrata|Misrataa|Misurata|misarata|misarataha|misiratahi|msrath|msratt|myswrth
+Zliten	32.47	14.57	72	Isliten|Izliten|Subgoli|Zalitan|Ziliten|Zlitan|Zlitenas|ci li tan|jeulliten|zlytn|zuriten
+Al Khums	32.65	14.26	82	Al Hums|Al Jums|Al'-Khums|Al-Chums|Al-Khums|Ehl'-Khums|El Choms|El Hums|El Xums|Homs|Humsas|Khoms|Khums|Kums|Labdah|Lebda|Qabilat al Khums|ala khumasa|ala khumsa|alkhms|alkhms  lyby|alkhums|almrqb|el-khumsi|fumusu|hu mu si|humseu|khms  lybya|Əl-Khums
+Az Zāwīyah	32.76	12.73	68	Az Zawiya|Az Zawiyah al Gherbiyah|Ehz-Zavija|Ez Zauia|Ez Zaviye|Zauia|Zavia|Zawia|Zawiyah|aja ja'u'iyaha|alzawyh|alzawyt|aza zavi'a|aza zaviyaha|Əz-Zavija
+Zawiya	32.75	12.73	68	Al Harah|Ehz-Zavija|El-Hara|Haraf Az Zawiyah|Harat az Zawiyah|alzawyt
+Janzūr	32.82	13.02	81	Dzhanzur|Zanzur|jnzwr
+Sabha	27.04	14.43	75	El-Gedid|Fort Leclerc|Sabhaa|Sabhah|Sabkha|Saebha|Saebhiaen|Sebha|Sebhah|Säbhiän|sabaha|sabiha|sabuha|sai bo ha|sbha|sbht
+Tobruk	32.09	23.95	79	Antipyrgos|Antipyrgus|Tabruk|Thubruq|Tobroek|Tobrouk|Tobruch|Tobruck|Tobruuk|Tomprouk|Tubruk|Tubrukas|Tubruq|tbrq|tobaruka|tobiruki|tobruka|toburuku|tu bo lu ge|tubeulukeu|tupruk|twbrwq
+Ajdabiya	30.76	20.23	83	AEcdabiya|Adjadabia|Adjdabia|Adschdabiya|Adzdabija|Adzedabija|Adzhdabija|Adzsdabija|Agdabija|Agedabia|Ajdabiyaa|Ajdabiyah|Azhdabija|Corniclanum|Ecdebiye|Laecdabiaen|Läcdabiän|ai ji da bi ye|ajadabi'a|ajadabiya|ajdabia|ajdabya|ajidabiya|ajudabiya|Äcdabiya
+Al Ajaylat	32.76	12.38	67	Agelat|Al Ajajlat|Al `Ajaylat|Al `Ujaylat|El Agelat|El Ajelat|alnqat alkhms
+Al Bayḑā’	32.76	21.76	63	Al Bayda'|Al Bayda|Al-Baida|Az Zawiyah al Bayda'|Az Zāwiyah al Bayḑā’|Baida|Balagrae|Balis|Bayda|Beda|Beida|Ehl'-Bajda|El Beida|El Beyda|White Monastery|Zauia el Beda|Zawiat al-Baida|Zawiyat al Bayda'|Zawiyat el-Beda'|Zāwiyat al Bayḑā’|Zāwiyat el-Bēḑā’|ala bayada|Əl-Bajda
+Al Jadīd	27.05	14.40	75	Al'-Dzhadid|El-Gedid|aljdyd
+Sirte	31.21	16.59	76	Gasr Zaafran|Macomades-Euphranta|Qasr Sirt|Qasr Za`faran|Sert|Siirtee|Sirt|Sirta|Sirto|Surt|Surtaen|Surtas|Surtiaen|Surtiän|Surtän|Syrta|Syrte|Syrti|Szurt|Vilojati Surt|sileute|sirate|sirite|srt|su er te|su te|surti|suruto|syrt
+Darnah	32.77	22.64	70	Daernae|Darna|Darnaa|Darnis|Derna|Derne|darana|daranaha|darinahi|darnaha|daruna|drnh|drnt
+Al Jumayl	32.85	12.06	67	Al Dzhumajl|Al Jamil|El-Gemil|aljmyl
+Qaşr Bin Ghashīr	32.68	13.18	77	Kasr-Ben-Gashir
+Tājūrā’	32.88	13.35	77	Tajura'|Tadzhura|Tagiura|Tajurah
+Al Marj	32.49	20.83	66	Al'-Mardzh|Ehl'-Marzh|El Marj|El Merj|Maerciaen|Märciän|ala maraja|ala marja|almrj|Əl-Marzh
+Şabrātah	32.79	12.49	68	Madinat Sabratah|Sabra|Sabrah|Sabratha|sbratt
+Al Ḩurshah	32.76	12.67	68	alhrsht
+Şurmān	32.76	12.57	68	Baladiyat Surman|Sorman|srman
+Msalātah	32.58	14.04	82	Al Qasabat|Cussabat|El-Gusbat|Masallatah|Msallata|mslatt
+As Sawānī	32.72	13.07	81
+Tarhuna	32.44	13.63	82	El-Buerat|El-Ubberat|Gasr Tarhuna|Qasr Tarhunah|Tarhunah|Tarkhuny
+Al ‘Azīzīyah	32.53	13.02	81	Al 'Aziziyah|Al Aziziya|Al Aziziyah|Al `Aziziyah|Azizia|Ehl'-Azizija|El Azizia|El Aziziye|ala ajijiyaha|ala azizi'a|ala aziziya|Əl-Azizija
+Qaşr al Qarabūllī	32.75	13.71	77	Castelverde|Gasr Garabulli|Gasr el Gharabulli|Gasr el-Garabulli|Qarabulli|Qarah Bulli|Qasr al Qarahbulli|qsr alqrbwly|qsr alqrhbly
+At Tāj	24.20	23.29	65	Et Tag
+Bani Walid	31.75	13.98	72	Baeni Vaelid|Bani Ualid|Bani Valid|Bani Validas|Beni Ulid|Beni Valid|Beni-Valid|Beniulid|Gasr Beni Ulid|Qasr Bani Walid|bai ni wo li de|bani-validi
+Al Jawf	24.20	23.29	65	Al Gawf|Al-Jof|Ehl'-Dzhauf|El Giof|aljaupeu|aljwf|jaufu|jiao fu
+Gharyan	32.17	13.02	80	Gaariyaan|Garian|Gariao|Garjan|Garyan|Gasr Garian|Qaryan|gariyan|gariyana|gariyani|ghari'ana|ghariyana
+Zuwarah	32.93	12.08	67	Zouara|Zuara|Zuava|Zuvara|Zuwara|Zuwaraa|ju'oyaraha|juwala|zu wa la|zuart|zuwarahi|zwarh
+Ubari	26.59	12.78	84	Awbari|Oubari|Ubarii|awbary
+Zintan	31.93	12.25	80	As-Sintan|Az Zintan|Ehz-Zintan|Ez-Zintan|Zentan|alzntan|alzntan  lyby
+Al Abyār	32.19	20.60	66	Alabia|El Abiar|Madirat al Abyar
+Sīdī Bin Zīnah	32.89	11.99	67	Raqdalin|Regdalin|Riqdalin|Sidi Bu Zinah|sydy bn zynt
+Al Burayqah	30.41	19.57	83	El-Brega|Marsa Brega|Marsa Bregha|Marsa al Burayqah|Marsa el Brega|Port Brega|Qasr al Buraygah|Qasr al Burayqah|albryqt|mrsy albryqt|qsr albryqt
+Murzuk	25.92	13.92	73	Marzuq|Mourzouk|Mursuk|Murzuch|Murzuq|Murzuuk|mrzq|murajuka|murazuka|murizuki|muruzuku
+Shahhat	32.80	21.87	63	Shahat|Shakhkhat
+Nālūt	31.87	10.98	74	Lalut|Naalut|naluta|naluti|nalwt|naruto
+Al Aşābi‘ah	32.03	12.87	80	Al Asabi'ah|Al Asabi`ah|Asabaa|El-Asabaa
+Az Zahrā’	32.68	12.87	81	Az Zahra'|Bianchi
+Al Qubbah	32.76	22.24	70	Al Gubbah|Berta|El-Gubba|Giovanni Berta|Gubba|alqbt
+Hūn	29.13	15.95	64	Hon|Huun|Khun|Madinat Hun|fun|huna|hwn|mdynt hwn
+Al Ghurayfah	26.52	13.01	84	alghryft
+Yafran	32.06	12.53	80	Gasr Iefren|Iefren|Jafran|Jefren|Yaefraeniaen|Yafrin|Yefren|Yäfräniän|yfrn
+Az Zuwaytīnah	30.95	20.12	83	Ez Zuetina|Marsa Uasili|Qaryat az Zuwaytinah|Zueitina|Zuetina|Zweytinah|alzwytynt
+An Nāşirīyah	32.63	12.87	81	An Nasariya|Giordani|Jurdani
+Qaryat Sulūq	31.67	20.25	69	Qaryat Salug|Qaryat Saluq|Soluch|Solugh|Suluq|qryt slwq|slwq
+Qarqūzah	32.75	12.84	68
+Al-'Alūaṣ	32.71	13.97	82
+Wādī 'Utbah	26.10	13.56	73
+Mizdah	31.45	12.99	80	Misdah|Mizda|mzdt
+Qaşr Khiyār	32.70	13.85	77	Al-Akhyar|Gasr Chiar|Gasr Gefara|Gasr Kiar|Kiar|Qasr Al Akhyar|Qasr Khivak|Qasr al Jifarah|qsr khyar
+Brak	27.55	14.27	78	Birak|Brach|Braka|Brakas|baraka|barka|bi la ke|bilakeu|bra kh|brak alshaty|brak  lybya|braki
+Bin Jawwād	30.80	18.08	76	Bin Quwad|Qaryat Wadi Bin Quwwad|bn jwad
+Al Qawāsim	32.18	13.06	80	El-Guasem|Guasem|Guassem|Qaryat al Qawasim
+Ar Rayāyinah	32.03	12.36	80	Er-Riaina|Qabilat Awlad Bu Husayn|Riaina
+Ghat	24.96	10.18	71	Gat|Ghaat|Rhat|gati|gatto|ghata
+Abū Zayyān	32.10	12.98	80	Abu Ziyyan|Bu Zaian|Bu Zayyan|Bu Zeian
+Al Māyah	32.80	12.88	81	Lamayah|Lmaia|Oasi di Lmaia|almayt
+Zalţan	32.95	11.87	67	Zelten|zltn
+Jālū	29.03	21.55	83	Gialo
+Tūkrah	32.53	20.58	66	Al `Aquriyah|Taukra|Teuchira|Tocra|Tokrah|twkrt
+Jādū	31.96	12.03	80	Giado|jadw
+Ghadames	30.13	9.50	74	Gadames|Gadamis|Ghadamis|Ghudamis|Rhadames|ghdams
+Sūknah	29.07	15.78	64	Miani|Sawkanah|Sawknah|Socna|Soknah|swknt
+Kiklah	32.08	12.70	80	Chicla
+Wardāmah	32.80	21.79	63
+Umm al Arānib	26.13	14.74	73	Umm al-Aranib|Umm el Araneb|am alaranb
+Waddān	29.16	16.14	64	Uaddan|wdan
+Zillah	28.55	17.54	64	Zella|Zilla|zila|zlh|zlt
+Ar-Raḥaībāt	31.85	11.84	80	alrhybat
+Al Barakāt	24.89	10.18	71	Al Barkat|Al Birkah|El Barka|Elbarcat|albrkat
+Sīdī aş Şayd	32.33	13.48	77	Borgo Tazzoli|Sidi as Sid|Sidi as-Sid|Tazzoli
+Al Khaḑrā’	32.44	13.77	82	Al Khadra'|Breviglieri
+Martūbah	32.57	22.76	70	Martuba|mrtwbt
+Al Bardīyah	31.76	25.09	79	Al-Bardi|Bardia|Bardiyah|Bordi Sleman|Petras Maior|albrdyt|brdyt
+Umm ar Rizam	32.53	23.01	70	Umm ar Razam|Zauia Umm er-Rzem|Zauiet Umm er-Rzem|Zawiyat Umm ar Rizam|am alrzm
+Qamīnis	31.66	20.02	69	Caminus|Ghemines|qmyns
+Umm Sā'ad	31.61	25.05	79
+Al Abraq	32.79	22.00	63	Al Labrag|Al Labraq|Al Lazraq|El-Abragh|Luigi di Savoia|alabrq
+Tarāghin	25.92	14.42	73	Traghan|Traghen|traghn
+Tāzirbū	25.67	21.07	65	tazrbw
+Qaryat ‘Umar al Mukhtār	32.63	21.68	63	Qaryat 'Umar al Mukhtar|'Umar al-Mukhtar|Mameli|Qaryat `Umar al Mukhtar|`Umar al Mukhtar
+Massah	32.75	21.63	63	Luigi Razza|Messa|Razza|mast|mst
+Qandūlah	32.54	21.58	63	qndwlt
+Kābāw	31.85	11.33	74	Cabao
+Daryānah	32.35	20.31	69	Driana|Driyanah|Hadrianopolis|Mantigat Daryanah|Mantiqat Daryanah|Zauiet Driana|dryant
+Tamzāwah	27.57	14.20	78	Tamzana|Tamzanah|Tamzaua|tmzawt
+Sūsah	32.90	21.97	63	Abuluniya|Apollonia|Apollonie|Appolonia|Marsa Susa|Marsa Susah|Marza-Souza|Susa|abwlwnya|mrsy swst|swst
+Al Qaţrūn	24.95	14.65	73	Al Gatrun|Al Katrun|El Gatrun|alqtrwn
+Qīrah	27.59	14.35	78	Ghira|qyrt
+Kambūt	31.90	24.48	79	Gambut|Gasr Cambut|Gasr Gambut|Kambot|Qasr Kunbuth|kmbwt
+Tījī	32.01	11.35	74	Tidji|Tigi|tyjy
+Jardas al ‘Abīd	32.30	20.99	66	Jardas al 'Abid|Gerdes el-Abid|Jardas al `Abid|Jerdes el Abid
+Ar Rujbān	31.95	12.17	80	Ar-Rajban|Irejban|alrjban
+Daraj	30.17	10.46	74	Baldat Daraj|Berdj|Derg|Derj|Dirj|drj
+Qaşr Lībiyā	32.63	21.42	63	Qasr Lebia|Qasr Libya
+Barqin	27.55	13.63	78	Berghin|Brqin|brqn
+Qaryat al Bayyāḑah	32.57	21.25	66	Al Bayyadah|Al-Bayyadah|D'Annuinzio|D'Annunzio|D’Annuinzio|D’Annunzio|albyadt|qryt albyadt
+Awjilah	29.11	21.29	83	Augila|Wajilah|awjlt
+Qasr Abu Hadi	31.06	16.66	76
+Āqār	27.54	14.16	78
+Wāzin	31.94	10.67	74
+Idrī	27.45	13.05	78
+Al Ḩawāmid	31.98	11.16	74
+Samnū	27.27	14.88	75
+Zawīlah	26.16	15.13	73
+Qirnādah	32.73	21.90	63
+Bi’r al Ghanam	32.31	12.57	68	Bi'r al Ghanam
+Sīnāwin	31.03	10.60	74
+Al ‘Awinat	25.78	10.56	71	Al 'Awinat
+Qaryat al Qī‘ān	32.06	11.54	74	Qaryat al Qi'an
+Sulţān	31.09	20.22	69
+Al Jaghbūb	29.74	24.52	79
+Marādah	29.22	19.20	83
+Mukhaylá	32.16	22.28	70

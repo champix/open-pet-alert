@@ -1,0 +1,372 @@
+=01	Pinar del Río
+=01/2102	Municipio de Mantua
+=01/2103	Minas De Matahambre
+=01/2104	Municipio de Viñales
+=01/2105	Municipio de La Palma
+=01/2106	Municipio de Los Palacios
+=01/2107	Municipio de Consolación del Sur
+=01/2108	Municipio de Pinar del Río
+=01/2109	Municipio de San Luis
+=01/2110	Municipio de San Juan y Martínez
+=01/2111	Municipio de Guane
+=02	Havana
+=02/2301	Playa
+=02/2302	Plaza De La Revolucion
+=02/2303	Centro Habana
+=02/2304	La Habana Vieja
+=02/2305	Municipio de Regla
+=02/2306	La Habana Del Este
+=02/2307	Municipio de Guanabacoa
+=02/2309	Diez De Octubre
+=02/2310	Cerro
+=02/2311	Municipio de Marianao
+=02/2312	La Lisa
+=02/2313	Boyeros
+=03	Matanzas Province
+=03/2501	Municipio de Matanzas
+=03/2502	Municipio de Cárdenas
+=03/2503	Municipio de Martí
+=03/2504	Municipio de Colón
+=03/2505	Municipio de Perico
+=03/2506	Municipio de Jovellanos
+=03/2507	Municipio de Pedro Betancourt
+=03/2509	Municipio de Unión de Reyes
+=03/2511	Municipio de Jagüey Grande
+=03/2512	Calimete
+=03/2513	Municipio de Los Arabos
+=04	Isla de la Juventud
+=05	Camagüey
+=05/3001	Carlos Manuel De Cespedes
+=05/3002	Municipio de Esmeralda
+=05/3004	Minas
+=05/3005	Municipio de Nuevitas
+=05/3006	Municipio de Guáimaro
+=05/3007	Sibanicu
+=05/3008	Municipio de Camagüey
+=05/3009	Municipio de Florida
+=05/3010	Vertientes
+=05/3011	Jimaguayu
+=05/3012	Najasa
+=05/3013	Municipio de Santa Cruz del Sur
+=07	Ciego de Ávila Province
+=07/2901	Municipio de Chambas
+=07/2902	Municipio de Morón
+=07/2903	Bolivia
+=07/2904	Primero De Enero
+=07/2905	Municipio de Ciro Redondo
+=07/2906	Florencia
+=07/2907	Majagua
+=07/2908	Municipio de Ciego de Ávila
+=07/2910	Municipio de Baraguá
+=08	Cienfuegos Province
+=08/2701	Municipio de Aguada de Pasajeros
+=08/2702	Municipio de Rodas
+=08/2703	Municipio de Palmira
+=08/2704	Municipio de Santa Isabel de las Lajas
+=08/2706	Cumanayagua
+=08/2707	Municipio de Cienfuegos
+=09	Granma Province
+=09/3301	Municipio de Río Cauto
+=09/3302	Cauto Cristo
+=09/3303	Municipio de Jiguaní
+=09/3304	Municipio de Bayamo
+=09/3305	Yara
+=09/3306	Municipio de Manzanillo
+=09/3307	Municipio de Campechuela
+=09/3308	Media Luna
+=09/3309	Municipio de Niquero
+=09/3310	Pilon
+=09/3311	Bartolome Maso
+=09/3312	Buey Arriba
+=09/3313	Guisa
+=10	Guantánamo Province
+=10/3503	Municipio de Yateras
+=10/3504	Municipio de Baracoa
+=10/3505	Maisi
+=10/3507	San Antonio Del Sur
+=10/3508	Caimanera
+=10/3509	Municipio de Guantánamo
+=12	Holguín Province
+=12/3201	Municipio de Gibara
+=12/3202	Rafael Freyre
+=12/3203	Municipio de Banes
+=12/3204	Municipio de Antilla
+=12/3205	Baguanos
+=12/3206	Municipio de Holguín
+=12/3209	Urbano Noris
+=12/3210	Cueto
+=12/3211	Municipio de Mayarí
+=12/3212	Frank Pais
+=12/3213	Municipio de Sagua de Tánamo
+=12/3214	Moa
+=13	Las Tunas Province
+=13/3101	Municipio de Manatí
+=13/3102	Municipio de Puerto Padre
+=13/3103	Municipio de Jesús Menéndez
+=13/3104	Majibacoa
+=13/3105	Municipio de Las Tunas
+=13/3106	Municipio de Jobabo
+=13/3107	Colombia
+=13/3108	Amancio
+=14	Sancti Spíritus Province
+=14/2801	Municipio de Yaguajay
+=14/2802	Municipio de Jatibonico
+=14/2803	Taguasco
+=14/2804	Municipio de Cabaiguán
+=14/2805	Municipio de Fomento
+=14/2806	Municipio de Trinidad
+=14/2807	Municipio de Sancti Spíritus
+=15	Santiago de Cuba Province
+=15/3401	Contramaestre
+=15/3403	Municipio de San Luis
+=15/3404	Segundo Frente
+=15/3406	Municipio de Santiago de Cuba
+=15/3407	Municipio de Palma Soriano
+=16	Villa Clara Province
+=16/2601	Municipio de Corralillo
+=16/2602	Municipio de Quemado de Güines
+=16/2603	Municipio de Sagua la Grande
+=16/2604	Municipio de Encrucijada
+=16/2605	Municipio de Camajuaní
+=16/2606	Municipio de Caibarién
+=16/2607	Remedios
+=16/2609	Municipio de Santa Clara
+=16/2610	Municipio de Cifuentes
+=16/2611	Municipio de Santo Domingo
+=16/2612	Municipio de Ranchuelo
+=16/2613	Manicaragua
+=AR	Artemisa
+=AR/2201	Bahia Honda
+=AR/2202	Municipio de Mariel
+=AR/2203	Municipio de Guanajay
+=AR/2204	Municipio de Caimito
+=AR/2205	Municipio de Bauta
+=AR/2206	Municipio de San Antonio de los Baños
+=AR/2207	Municipio de Güira de Melena
+=AR/2208	Municipio de Alquízar
+=AR/2209	Municipio de Artemisa
+=AR/2210	Municipio de Candelaria
+=AR/2211	Municipio de San Cristóbal
+=MA	Mayabeque
+=MA/2401	Municipio de Bejucal
+=MA/2402	Municipio de San José de las Lajas
+=MA/2403	Municipio de Jaruco
+=MA/2404	Municipio de Santa Cruz del Norte
+=MA/2405	Municipio de Madruga
+=MA/2406	Municipio de Nueva Paz
+=MA/2407	Municipio de San Nicolás
+=MA/2408	Municipio de Güines
+=MA/2409	Municipio de Melena del Sur
+=MA/2410	Municipio de Batabanó
+=MA/2411	Municipio de Quivicán
+Havana	23.13	-82.38	02	A Habana|Abana|Gavana|Gavanae|Gavane|Habana|Hafana|Hahvaxnaz|Havan|Havanna|Havano|Hawana|Khavana|L'Avana|LAvan-a|LAvana|LAvann-a|LHabana|LHavana|La Ahuana|La Avan|La Habana|La Havana|La Havane|avana|ha wa na|habhana|xia wan na|Ħavana|ŁAvana
+Santiago de Cuba	20.02	-75.82	15/3406	Kubos Santjagas|Sant'jago-de-Kuba|Sant'jago-de-Kubae|Santiago|Santiago de Kubo|Santiago di Cuba|Santiago nte Kouva|Santijago de Kuba|Santjaga-deh-Kuba|Santjago de Kuba|Santyago de Kuba|Santyaqo de Kuba|sainti'ago de ki'uba|sainti'ego de kyuba|sanitiyago de kuba|santiagodekuba|santiyago de ki'uba|santyaghw dy kwba|santyagw d kwba|sheng de ya ge-de gu ba
+Camagüey	21.38	-77.92	05/3008	Camagueey|Kamaguehj|Kamaguej|Kamaguey|Puerto Principe|kamagawe|kamaghwyh|kamagu'e|kamagu'eya|kamaguei|kamagwyh|kyamaguye
+Holguín	20.89	-76.26	12/3206	Holginas|Holgun|Holquin|Ol'gin|Olgin|ao er jin|halagu'ina|holagu'ina|hwlghwyn|hwlgwyn|hwlgwyyn|olgini|orugin
+Guantánamo	20.14	-75.21	10/3509	Guantanama|Guatanamo|gawanitanamo|ghwantanamw|gu'antanamo|guyantanamo|gvantanamo|gwantanamw
+Santa Clara	22.41	-79.97	16/2609	Santa Klara|Santa-Klara|Santa-Klaro|sanita kilara|santa kalara|santa klara  kywba|santakeullala|sheng ke la la|snth qlrh
+Almendares	23.11	-82.42	02/2302
+Diez de Octubre	23.09	-82.36	02/2310	Diez De Oktubre
+Arroyo Naranjo	23.04	-82.38	02/2313	Arrojo Narankho|Ponce
+Mantilla	23.07	-82.34	02/2309	Mantil'ja|Repartimiento Mantilla|Toledo
+Las Tunas	20.96	-76.95	13/3105	Las Tunasas|Las-Tunas|Tunas|Victoria|Victoria de Las Tunas|Viktoria de las Tunas|Viktorija de Las Tunas|las twnas|las twns|lasa tunasa|laseutunaseu|lasi tunasi|wei duo li ya-de la si tu na si
+Bayamo	20.37	-76.64	09/3304	Bajamo|bayamw|byamw
+Boyeros	23.01	-82.40	02/2313	Bojeros
+Pinar del Río	22.42	-83.70	01/2108	Pinar del Rioko probintzia|Pinar del' Rio|Pinar-del'-Rio|bynar dyl ryw|pinara dela ri'o|pinara dela riyo|pynar dl ryw
+Cienfuegos	22.15	-80.45	08/2707	S'enfuegos|S'enfuehgas|S'enfuehgos|Sienfuegos|Sienfuehgos|Sjenfuegos|Sjenfuegosas|seiyn fwy kos|shienfuegosu|si'enaphi'egosa|sienpuegosi|siyenaphuyegosa|syn fwygws|synfwyghws|synfwygws|xi en fu ge si
+Fontanar	23.02	-82.41	02/2301	Reparto Fontanar
+Ciudad Camilo Cienfuegos	23.16	-82.33	02/2304	Habana del Este|Kiudad Kamilo Kienfuegos|La Habana del Este
+San Miguel del Padrón	23.10	-82.33	02/2305	San Migel Del Padron
+Centro Habana	23.13	-82.37	02/2303	Kentro Khabana
+Balcón de la Lisa	23.05	-82.45	02/2312	Balkon De La Lisa|La Lisa
+Matanzas	23.04	-81.58	03/2501	Matansas|Matansasas|San Carlos y San Severino de Matanzas|ma tan sa si|matanizasi|matanjasa|matansasu|mtanzas|myatanajasa
+Ciego de Ávila	21.84	-78.76	07/2908	S'ego-de-Avila|Siebo de Avila|Siego de Avila|si'ego de avila|si'ego de evila|siyego de ebhila|sygw dy awyla|syyghw dy afyla
+Plaza de la Revolución	23.12	-82.39	02/2302	Plaza De La Revolukion
+Marianao	23.07	-82.43	02/2301
+Cerro	23.11	-82.38	02/2302	Kerro
+Manzanillo	20.34	-77.12	09/3306	Mansanil'o|Mansaniljas|Manzanilo|man sa ni yue|mansanilio|mansaniyo|mnsnyw|mnzanylw  kywba
+Sancti Spíritus	21.93	-79.44	14/2807	Sankti Spiritus|Sankti-Spiritus|sainkti spiritasa|sankati sapiritasa|sankti spiritasa|sankty aspyrytws|sankty sbyrytws|sankty spyrytws
+Guanabacoa	23.13	-82.30	02/2305	Guanabakoa
+Vedado	23.14	-82.39	02/2302
+Palma Soriano	20.21	-75.99	15/3407
+Alamar	23.16	-82.28	02/2306	Nueva Villa Real|Reparto Alamar
+Cárdenas	23.04	-81.21	03/2502	Kardehnas|Kardenas|Kardenasas|ka er de na si
+La Habana Vieja	23.13	-82.35	02/2303
+Moa	20.66	-74.95	12/3214	Minas de Hierro Moa|Puerto Cayo Moa
+Puerto Padre	21.20	-76.60	13/3102	Puehrto-Padre
+Vedado del Cotorro	23.05	-82.25	02/2307	Siboney
+Contramaestre	20.30	-76.24	15/3401
+Güira de Melena	22.80	-82.51	AR/2207	Gueira de Melena
+Consolación del Sur	22.51	-83.51	01/2107	Consolacion
+Güines	22.84	-82.03	MA/2408	Gueines
+Artemisa	22.81	-82.76	AR/2209	aratemisa|artmysa|artymysa|arutemisa
+San Luis	20.19	-75.85	15/3403
+Morón	22.11	-78.63	07/2902	mo long|moroni
+Colón	22.72	-80.90	03/2504	Kolon|Kolonas|ke long|kwlwn  kywba
+Florida	21.53	-78.23	05/3009	La Florida
+Sagua la Grande	22.81	-80.07	16/2603	Sagua
+Trinidad	21.80	-79.98	14/2806	Trinidadas|Trynidad|te li ni da|teulinidadeu|torinida|trinidada|trynydad  kwba|trynydd
+San Cristobal	22.72	-83.06	AR/2211
+Placetas	22.31	-79.65	16/2607
+San José de las Lajas	22.96	-82.15	MA/2402	San Hose de las Hahas|San Khose de las Lakhas|San-Khose-de-las-Lakhas|saina hose de lasa lahasa|saina jose de lasa lahasa|san khwsh dy las lakhas|san khwsyh dy las lakhas|sana jose de lasa lahasa|sani hose de lasi lahasi
+Jagüey Grande	22.53	-81.13	03/2511	Jagueey Grande
+Nuevitas	21.54	-77.26	05/3005
+Banes	20.96	-75.72	12/3203
+Bartolomé Masó	20.17	-76.94	09/3311
+Corralillo	22.98	-80.59	16/2601	Coralillo
+Jesús Menéndez	21.16	-76.48	13/3103	Chaparra|Hacienda Chaparra
+Jobabo	20.91	-77.28	13/3106	Jababo
+Baracoa	20.35	-74.50	10/3504	Barakoa
+Jovellanos	22.80	-81.19	03/2506	Bemba|Jovallanos
+Bauta	22.98	-82.55	AR/2205	Hoyo Colorado
+Santo Domingo	22.59	-80.24	16/2611
+Cabaiguán	22.08	-79.50	14/2804	Poblado Cabaiguan
+Regla	23.13	-82.33	02/2305	Regea
+San Germán	20.60	-76.13	12/3209	Urbano Noris
+Ranchuelo	22.37	-80.15	16/2612
+San Antonio de los Baños	22.89	-82.51	AR/2206	San Antonio
+Cacocum	20.74	-76.33	12/3209	San Pedro de Cacocum
+Yaguajay	22.33	-79.24	14/2801
+Manicaragua	22.15	-79.98	16/2613	Poblado Manicaragua
+Amancio	20.83	-77.58	13/3108	Amancio Rodriguez|Francisco
+Jiguaní	20.37	-76.43	09/3303
+Cifuentes	22.65	-80.05	16/2610
+Guáimaro	21.05	-77.35	05/3006	Guasimaro|Guaymaro
+Caibarién	22.52	-79.47	16/2606	Caibairien|Kaibarjenas|kai wa lian|kybryyn
+Cumanayagua	22.15	-80.20	08/2706
+Condado	21.88	-79.84	14/2806	General Machado|Kondado
+Camajuaní	22.48	-79.75	16/2605
+Santiago de las Vegas	22.97	-82.39	02/2313	Sant'jago-de-las-Vegas
+Santa Cruz del Sur	20.72	-78.00	05/3013
+Minas de Matahambre	22.59	-83.95	01/2103	Matahambre
+Remedios	22.49	-79.55	16/2606	San Juan de los Remedios
+Madruga	22.91	-81.86	MA/2405
+Unión de Reyes	22.80	-81.54	03/2509	Union Reyes
+Vertientes	21.26	-78.15	05/3010
+Ciro Redondo	22.02	-78.70	07/2905	Pina
+Mariel	22.99	-82.75	AR/2202
+Yara	20.27	-76.95	09/3305	Poblado Yara
+La Salud	22.87	-82.42	MA/2411	La Saljud|Salud
+Pilón	19.91	-77.32	09/3310	Pion
+Maisí	20.25	-74.15	10/3505	Maysi|Punta De Maisi
+Gibara	21.11	-76.13	12/3201
+Naranjito	23.08	-82.38	02/2311	Noranjito
+Viñales	22.62	-83.71	01/2108	Vin'jales
+Pedro Betancourt	22.73	-81.29	03/2507	Corral Falso
+Cueto	20.65	-75.93	12/3210
+Encrucijada	22.62	-79.86	16/2604
+Río Guayabal de Yateras	20.37	-75.02	10/3503
+Los Palacios	22.59	-83.25	01/2106
+Limonar	22.95	-81.41	03/2502	Guamacaro
+Guanajay	22.93	-82.69	AR/2203
+Campechuela	20.23	-77.28	09/3307
+Cruces	22.34	-80.27	08/2704	Crues|Kruses|Las Cruces
+Chambas	22.19	-78.91	07/2901
+Perico	22.77	-81.02	03/2505
+Río Cauto	20.56	-76.92	09/3301
+Aguada de Pasajeros	22.39	-80.85	08/2701	Aguada
+Calimete	22.53	-80.91	03/2512	Poblado Calimete
+Víbora	23.09	-82.37	02/2310	El Vibora|La Vibora
+Palmira	22.24	-80.39	08/2703
+Víbora Park	23.08	-82.35	02/2309
+Lajas	22.41	-80.29	08/2704	Santa Isabel de las Lajas
+Jimaguayú	21.24	-77.83	05/3011
+Cauto Cristo	20.56	-76.47	09/3302	Cauto del Cristo|Cauto el Cristo
+Minas	21.49	-77.61	05/3004	Poblado Minas
+Cojímar	23.16	-82.30	02/2306
+Esmeralda	21.85	-78.12	05/3002	Ehsmeral'da|La Esmeralda|ai si mei la da
+Nueva Gerona	21.89	-82.81	04	Nuehva-Kherona|Nuehva-Khirona|Nueva Cherona|Nueva Kherona|Nueva Khirona|Nueva-Kherona|nu'eva jerona|nuebahelona|nuwa jerona|nuyebha jerona|nwya jyrwna|nwya khyrwna
+Jaruco	23.04	-82.01	MA/2403
+Colombia	20.99	-77.43	13/3107
+Varadero	23.16	-81.24	03/2502	La Varadero|Varaderas|Veradero|ba la de luo|baladelo|waradrw
+Fomento	22.10	-79.72	14/2805
+Bahía Honda	22.90	-83.16	AR/2201
+Florencia	22.15	-78.97	07/2906
+Jatibonico	21.94	-79.17	14/2802
+Rodas	22.34	-80.56	08/2702	Robas
+Niquero	20.05	-77.58	09/3309	Niguero
+Guisa	20.26	-76.54	09/3313	Poblado Guisa
+Santa Cruz del Norte	23.15	-81.92	MA/2404
+Sagua de Tánamo	20.58	-75.24	12/3213	Sagua de Temamo
+Bejucal	22.93	-82.39	MA/2401	Bejucall|Bekhukal'|bei hu ka er
+Primero de Enero	21.95	-78.43	07/2904	Violeta
+Jobabo	20.97	-76.30	12/3206	Jaboba
+La Sierpe	21.77	-79.27	14/2802
+Sibanicú	21.24	-77.53	05/3007	Poblado Sibanicu
+Media Luna	20.14	-77.44	09/3308
+Abreus	22.28	-80.57	08/2702	Abreu
+Venezuela	21.74	-78.79	07/2908	Stewart
+Guane	22.20	-84.09	01/2111
+Alquízar	22.80	-82.58	AR/2208
+Baraguá	21.68	-78.63	07/2910
+Guayos	22.05	-79.46	14/2804	Guajos
+Jamaica	22.98	-82.17	MA/2402
+San Nicolás de Bari	22.78	-81.91	MA/2407	San Nicolas
+Batabanó	22.72	-82.29	MA/2410
+Martí	22.95	-80.92	03/2503	Hato Nuevo
+Manatí	21.31	-76.93	13/3101
+Quivicán	22.82	-82.36	MA/2411	Kivikan
+Quemado de Güines	22.79	-80.25	16/2602	Quemado de Gueines
+Candelaria	22.74	-82.96	AR/2210
+Los Arabos	22.73	-80.72	03/2513
+Mantua	22.29	-84.28	01/2102
+Esperanza	22.45	-80.10	16/2612	La Esperanza
+Calabazar de Sagua	22.65	-79.90	16/2604	Calabazar
+Topes de Collantes	21.91	-80.02	14/2806	Topes de Kol'jantes
+Zaza del Medio	22.00	-79.37	14/2803	Zaza
+Campo Florido	22.81	-81.00	03/2505	Batey Campo Florido
+Alta Habana	23.06	-82.40	02/2311
+Soroa	22.80	-83.01	AR/2210
+Playa Baracoa	23.05	-82.57	AR/2204	Caimito|Playa de Baracoa
+Bolondrón	22.76	-81.45	03/2509
+San Luis	22.28	-83.76	01/2109
+Naval Station Guantanamo Bay	19.92	-75.14	10/3508	Guantanamo Bay
+Cabañas	22.98	-82.92	AR/2201
+Alacranes	22.77	-81.57	03/2509	Alcranes|Alfonso XII|Sitio Vlandas|Vlandas
+Puentes Grandes	23.10	-82.40	02/2302
+Leader	23.03	-82.25	02/2307	Leeder
+Australia	22.50	-81.14	03/2511
+La Casualidad	23.00	-82.22	MA
+Guanabo	23.17	-82.14	02/2306	Boca de Guanabo|Guanaba Playa del Rincon|Playa Guanabo|Playa de Guanabo|gua na bo|gwanabw|jwanabw
+El Cobre	20.05	-75.95	15/3406
+El Caney	21.30	-78.48	05/3009
+Rancho Veloz	22.88	-80.39	16/2601
+Tarará	23.17	-82.21	02/2306
+Casablanca	23.14	-82.34	02/2303
+Puerto Esperanza	22.77	-83.73	01/2104
+Isabela de Sagua	22.94	-80.01	16/2603
+Manguito	22.59	-80.91	03/2512
+Aguada de Moya	22.55	-79.72	16/2605
+Luis Arcos Bergnes	22.50	-79.81	16/2605
+San Diego de Los Baños	22.65	-83.37	01/2107
+San Francisco de Paula	23.06	-82.30	02/2307
+Vega Alta	22.55	-79.82	16/2605
+La Luz	22.53	-79.80	16/2605
+Crucero Carmita	22.45	-79.79	16/2605
+Corojal	22.96	-83.20	AR/2201
+Chorrerón	22.54	-79.71	16/2605
+Antilla	20.83	-75.74	12/3204
+Bolivia	22.08	-78.34	07/2903
+Buey Arriba	20.17	-76.76	09/3312
+Báguano	20.75	-76.03	12/3205
+Caimito	22.95	-82.60	AR/2204
+Calixto	20.92	-76.87	13/3104
+Camajuaní	22.47	-79.72	16/2605
+Carlos Manuel de Céspedes	21.58	-78.28	05/3001
+Cayo Mambí	20.66	-75.27	12/3212
+Gaspar	21.74	-78.54	07/2910
+Guara	22.81	-82.20	MA/2409
+La Máquina	20.19	-74.23	10/3505
+La Palma	22.75	-83.55	01/2105
+Majagua	21.92	-79.00	07/2907
+Mayarí	20.66	-75.68	12/3211
+Mañalich	22.81	-82.15	MA/2409
+Melena del Sur	22.79	-82.15	MA/2409
+Najasa	21.07	-77.74	05/3012
+Nueva Paz	22.76	-81.76	MA/2406
+Palenque	20.36	-74.97	10/3503
+San Antonio del Sur	20.06	-74.81	10/3507
+San Juan y Martínez	22.28	-83.84	01/2110
+Santa Lucía	21.03	-75.99	12/3202
+Segundo Frente	20.41	-75.50	15/3404
+Taguasco	22.00	-79.26	14/2803

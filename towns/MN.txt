@@ -1,0 +1,360 @@
+=01	Arkhangai Province
+=01/6619031	Tüvshrüüleh
+=02	Bayankhongor
+=03	Bayan-Ölgii Province
+=06	East Aimak
+=07	East Gobi Aymag
+=08	Middle Govĭ
+=09	Dzabkhan
+=10	Govi-Altai Province
+=11	Hentiy
+=12	Hovd
+=12/6987811	Bulgan District
+=13	Khövsgöl Province
+=13/6619011	Tosontsengel
+=13/6987860	Ih-Uul Sum
+=14	Ömnögovĭ
+=15	Övörhangay
+=16	Selenge Province
+=17	Sühbaatar
+=18	Central Aimak
+=19	Uvs Province
+=19/6619163	Böhmörön
+=20	Ulaanbaatar
+=21	Bulgan
+=21/6618895	Bulgan District
+=23	Darhan Uul
+=24	Govĭ-Sumber
+=25	Orhon
+Ulan Bator	47.91	106.88	20	Da Hueryee|Da Hüryee|Da Khure|Da-Kure|K'u-lun|Orgoo|Oulan Mpator|Oulan-Bator|Ourga|Ula Bator|Ulaan Baatar|Ulaan Baatar Hoto|Ulaanbaatar|Ulaanbaataro|Ulaanbaator|Ulaanbaator hota|Ulaanbaatur|Ulan Bator Hoto|Ulan Batoras|Ulan Batur|Ulan-Bator|Ulan-Bator Khoto|Ulanbatar|Ulanbator|Uranbatoru|Urga|Uruga|Ułan Bator|awlan batwr|ku lun|ulanabatara|ullanbataleu|ullanbatoleu|wu lan ba tuo|xulanbatxr
+Erdenet	49.03	104.08	25	Ehrdehneht|Ehrdehneht khot|Ehrdenet|Erdenetas|airadeneta|ardenaita|ardnt|ardnyt|ayrdnyt|e er deng te|eleudeneteu|eradeneta
+Darhan	49.49	105.92	23	Darchan|Darkhan|Darxan|da er han|darahana|darihani|daruhan
+Choibalsan	48.07	114.53	06	Bain Tumen|Baintomenhashu|Bajan Tumen|Bayan Tuemen|Bayan Tumen|Bayn-Tumen|Brin Tumen|Choibolsan|Chojbalsan|Choybalsan|Choybolsan|Cojbalsan
+Nalayh	47.77	107.28	20	Na-lai-ha|Nalaikh|Nalaikha|Nalayha|Nalaykha|Nalaykhu|Naraiha
+Mörön	49.63	100.16	13	Moeroen|Moeron|Moron'i hurie|Moronii Huryee|Moronii khuree|Moronu hurie|Mu-lin|Mu-lin-fu-lieh|Murehn|Muren|Murenfure|Muringoru
+Bayanhongor	46.19	100.72	02	Bajanhongor|Bajankhongor|Bayanchongor|Dzaluuchuud|Youth City|bayahnghwr|bayanahangara|bayanahonagora|bayanahongora|bayanhongoru|bayanihonigori|byanhngwr
+Ulaangom	49.98	92.07	19	Ulaan Goom|Ulaanggom|Ulaangom sumu|Ulan Kan|Ulangom|Ulankom|Wu-lan-ku-mu|awlaangwm|awlaanjwm|ula'agoma|ula'angoma|urangomu
+Khovd	48.01	91.64	12	Chirgalantu|Chzhirgalantu|Djirgalantu|Dund-Us|Dzhaghalantu|Dzhargalantu|Dzhirgalantu|Hobdo|Hobdo Gol|Jargalant|Jirgalanta|Jirgalantu
+Arvayheer	46.26	102.78	15	Arbai Khere|Arbay Heere|Arbay Khere|Arbay hure|Arbayin Khure|Arbayin hure|Arubai gere|Arvajhehehr|Arvajkhehehr|Arwaikheer|Obor Hangayin|Obor Khangai
+Ölgii	48.97	89.96	03	OElgii|Bayan-Ulegey|OElgij|OElgiy|Ologey|Ul'gey|Ulegei|Ulegey|Ulegy|Ulgij|Ulgiy|algy
+Bogd	44.67	102.17	15
+Dalandzadgad	43.57	104.42	14	Dalan Dsadagad|Dalan Dzadagad|Dalan Tszadagad|Dalan Tzadagad|Dalan-Zadagad|Dalanzadgad|Daranzagatai|Dzadagad|Ta-lan-ken-kuo-lo|Ta-leng-keng Miao|dalanajadagada|dalanizadigadi
+Sühbaatar	50.23	106.21	16	Suehbaatar|Suekhbaatar|Suhe Baatar|Suhe Batar|Sukhbaatar|Sukhboatar|Sukhe Batur|Sukhe-Bator|Sukheh-Bator|suhibataru|sukhabatara|sukibatari
+Undurkhaan	47.32	110.66	11	Ondorkhaan|Tsetsen Khan|Tsetsen Khan's Palace|Tsetsen Khan’s Palace|Under-Khan|Undur Khan|Undurhan|Undurkhon|Undurxon|andwrkhan|undouruhan|undurakhana
+Tsetserleg	47.48	101.45	01	Cecerleg|Cecerlegas|Cehcehrlehg|Cehcehrlehg khot|Tsetserlig|Tsetserlig-khoto|Tsetserlik|Tsetserurigu|chchrlg|che che er lei ge|setaseralega|tasetaseralega
+Saynshand	44.88	110.12	07	Buyant-Uhaa|Dalai Sain Shanda|Dalay Sayn Shanda|Darai Sain Shanda|Sain Shanda|Sain-Shand|Sainshand|Sajnshand|Sayn Shanda|Sayn-Shenda|sa'inasanda|sainshando
+Dzüünharaa	48.85	106.46	16	Dzueuenharaa|Dzuunkharaa|Zuunehkharaa
+Baruun-Urt	46.68	113.28	17	Barun Urt|Barun Urtas|Barun-Urt|Baruun Urta|Burunurt|Dzhapkhalanta-sharga|Dzhibkhalantu-Sharga|Jibhalanta Sharga Suma|Jibholantu Sharga sumu|Jibhulantu sharga|Sharga Sume|balun-uleuteu
+Altai	46.37	96.26	10	Altaj|Altay|Jusenbulag|Usan Bulag|Yosonbulag|Yusun-bulak|alata'i|albrz|alta'i|altayy|arutai
+Bulgan	48.81	103.53	21/6618895	Bolgan|Bulagan|Bulagan Suma|Bulagan Sumu|Bulagan somon|Bulagan-khan|Bulgan Han|Bulganas|balgana|blgan|bolgang|borugan
+Dzuunmod	47.71	106.95	18	Dzun-mod|Dzun-modo|Dzuun Modo|Zun-Mod|Zuunmod|dajunamada|dizunimodi|djunmoda|dzwn md|junamada|junmodo|jzwn mwd
+Zuunmod	47.71	106.95	18
+Uliastay	47.74	96.84	09	Chdzibkhalantu|Chzhibgalantu Somon|Chzhibkhalantu|Chzhibkholantu sumu|Djibkhlantu|Djibkhulantu|Dzhibkhalantu|Dzhibkholantu|Dzhibkhulantu|Javhlant|Javkhlant|Jawkhlant
+Kharkhorin	47.19	102.81	15	Karakorum
+Mandalgovi	45.76	106.27	08	Mandal Gobi|Mandalgov'|Mandalgow'|Mandalgow’|madalagovi|mandalagovi|mandalghwfy|mandarugobi|mndalgwy|myandalagobhi
+Zamiin Uud	43.72	111.91	07
+Choyr	46.13	108.65	24	Chior|Choir|Choiren|Choirin|Choyren|Choyrin|Tuerin
+Choyr	46.36	108.36	24	Chojr|Coyr|Sumber|Sumber Suma|Sumbur|Sumbur Somon|Sumbur Sume|Sumbur sumu|cayara|choiru|chwyr|co'ira
+Tosontsengel	48.76	98.28	09	Shumultain khure|Shumultuin Khure|Shumultuyn-khure|Shumuultayn Huryee|Shumuultiin Khuree|Shumuultuiin huriye|Shumuultuin huriye|Toson Tsengel Suma|Toson tsengel sumu|Tosyn tsengel somon
+Bor-Öndör	46.27	109.44	11	Bor-OEndoer
+Tsengel	49.48	100.89	13/6619011	Toson Tsengel Suma|Toson tsengel sumu|Toson-Cehngehl|Toson-tsengel somon|Tosontsengel
+Sharïngol	49.24	106.43	16	Sharyngol
+Hongor	49.23	105.90	23	Khongor
+Jargalant	46.93	91.09	03	Bulagan Suma|Bulgan
+Urt	43.23	101.05	14	Gurvantes
+Sört	49.32	104.38	21	Soert
+Hutag	49.40	102.69	21
+Berh	47.78	111.17	11
+Jargalant	49.06	104.40	25
+Orhon	49.83	106.14	23
+Halhgol	48.18	114.90	06
+Sharga	49.04	102.09	21
+Horiult	45.20	100.77	02
+Ergel	43.15	109.13	07
+Dashinchilling	47.85	104.05	21
+Turt	51.51	100.66	13
+Argalant	47.94	105.90	18
+Hongor	45.80	111.20	07
+Bürenhayrhan	46.09	91.55	12/6987811	Buerenhayrhan
+Ulaanhudag	47.33	104.50	18
+Altanbulag	50.32	106.50	16
+Ereencav	49.88	115.73	06
+Aldar	47.64	96.54	09
+Altan	48.12	95.72	09
+Altan-Ovoo	47.45	101.76	01
+Altanbulag	47.70	106.40	18
+Altanbulag	49.31	96.34	09
+Altanteel	47.11	92.84	12
+Altay	49.70	96.36	09
+Altraga	50.18	98.97	13
+Amardalay	46.13	106.37	08
+Ar-Asgat	48.26	105.41	18
+Argatay	45.77	107.98	08
+Arguut	45.46	102.42	15
+Arhust	47.79	107.88	18
+Asgat	49.51	96.80	09
+Avdzaga	47.63	103.52	21
+Avraga	47.18	109.19	11
+Badrah	49.62	101.99	13
+Balgatay	46.90	97.15	09
+Baruunsuu	43.66	105.76	14
+Baruunturuun	49.66	94.40	19
+Bat-Öldziyt	48.22	104.77	18
+Bayan	46.25	110.17	07
+Bayan	46.99	95.20	10
+Bayan	47.17	110.82	11
+Bayan	47.45	103.15	01
+Bayan	47.92	112.95	06
+Bayan	48.55	111.08	11
+Bayan	49.43	99.60	13
+Bayan Uula Sumu	45.17	101.40	15
+Bayan-Ovoo	44.62	94.92	10
+Bayan-Ovoo	49.02	111.63	11
+Bayan-Uhaa	48.72	98.79	09
+Bayan-Ulaan	46.52	102.59	15
+Bayanbaraat	46.87	106.25	18
+Bayanbulag	46.81	98.09	02
+Bayanbulag	47.87	109.92	11
+Bayandelger	47.73	108.11	18
+Bayangol	45.56	94.36	10
+Bayanhoshuu	46.70	100.14	02
+Bayanhoshuu	48.23	91.92	12
+Bayansayr	45.56	99.43	02
+Bayantal	46.56	108.30	24
+Bayantsagaan	48.73	100.76	01
+Bayantöhöm	46.92	105.05	18
+Bayasgalant	46.98	112.05	17
+Bayasgalant	47.18	108.26	18
+Bayshint	47.42	104.82	18
+Bayshint	49.67	90.28	19/6619163
+Bilüü	49.04	89.44	03
+Bodĭ	45.41	100.57	02
+Bor-Üdzüür	45.80	92.28	12
+Bornuur	48.47	106.27	18
+Buga	47.65	95.00	10
+Buga	48.95	89.98	03
+Bugant	49.58	106.85	16
+Bugat	49.07	103.67	21
+Bugat	49.53	93.82	19
+Bulag	48.20	108.48	18
+Bulag	49.86	100.63	13
+Bulagiyn Denj	47.32	101.12	01
+Bulagtay	49.78	107.52	16
+Bulgan	44.10	103.54	14
+Bulgan	44.78	98.65	02
+Bulgan	50.54	101.51	13
+Bumbat	46.50	104.12	15
+Burgaltay	49.27	104.74	16
+Buyanbat	46.98	95.93	10
+Buyant	46.17	98.69	02
+Buyant	46.25	110.83	11
+Buyant	47.21	97.61	09
+Buyant	48.07	91.82	12
+Buyant	48.58	89.55	03
+Böhöt	45.23	108.28	08
+Chandmanĭ	45.53	110.47	07
+Chandmanĭ	48.05	96.25	09
+Chihertey	48.30	89.52	03
+Chonogol	45.90	115.37	17
+Dalay	43.47	103.51	14
+Darhan	46.62	109.42	11
+Darhan	48.25	103.88	21
+Darvi	46.45	94.12	10
+Darvi	46.94	93.62	12
+Dashbalbar	49.55	114.40	06
+Delgerhaan	50.09	106.19	16
+Delgermörön	46.41	98.29	02
+Doloon	44.42	105.32	14
+Dund-Urt	48.04	105.92	18
+Dundbürd	47.95	111.50	11
+Duut	47.52	91.63	12
+Dzaanhoshuu	47.49	100.88	01
+Dzadgay	46.21	99.60	02
+Dzag	46.94	99.17	02
+Dzalaa	44.53	99.27	02
+Dzegstey	47.67	102.55	01
+Dzel	49.91	93.79	19
+Dzelter	50.32	105.05	16
+Dzogsool	46.80	107.15	18
+Dzuunmod	48.22	97.37	09
+Dzöölön	51.11	99.67	13
+Dzür	49.66	95.79	09	Dzuer
+Dzüyl	46.31	93.90	10
+Dzüünbulag	46.38	112.18	17	Dzueuenbulag
+Dzüünbulag	46.95	115.29	06	Dzueuenbulag
+Dzüünhövöö	50.61	92.40	19
+Dzüünkharaa	48.63	106.73	16
+Eg	48.68	110.18	11
+Eg-Uur	50.11	101.58	13
+Enhtal	49.25	105.37	16
+Erdenet	48.95	99.54	13
+Erdenetsogt	42.97	106.12	14
+Erdenetsogt	46.42	100.82	02
+Erhet	48.27	102.98	21
+Hajuu-Us	46.05	107.49	08
+Halban	49.53	97.74	13
+Haliun	45.93	96.16	10
+Hanhöhiy	47.62	112.13	17	Hanhoehiy
+Har-Us	48.48	91.43	12
+Har-Us	49.03	92.03	19
+Haraat	46.42	107.65	08
+Harhiraa	49.78	91.90	19
+Harmod	50.34	91.61	19
+Hashaat	45.24	104.81	08
+Hatansuudal	44.55	100.83	02
+Hatavch	46.17	112.95	17
+Havirga	45.67	113.08	17
+Havtsal	50.10	91.67	19
+Haylaastay	46.77	113.88	17
+Herlen	47.30	110.57	11
+Holboo	48.59	95.43	09
+Hongor	45.14	113.68	17
+Hoolt	45.53	102.98	15
+Horgo	48.16	99.88	01
+Hotont	47.36	102.47	01
+Hovd	44.67	102.38	15
+Hujirt	46.60	104.58	18
+Hujirt	48.88	101.24	01
+Hulstay	48.43	114.87	06
+Hungiy	48.52	94.29	09
+Hunt	47.87	99.47	01
+Hushaat	49.50	105.62	16
+Huurch	50.10	105.42	16
+Hödrögö	48.87	96.96	09
+Höhbürd	46.29	100.45	02
+Höhtolgoy	49.28	90.91	19
+Höshigiyn-Ar	47.56	106.96	18
+Höshööt	48.10	102.56	01
+Höshööt	48.95	89.14	03
+Höviyn Am	47.23	98.57	02	Hoeviyn Am
+Hövsgöl	43.61	109.64	07
+Hüremt	46.30	102.45	15
+Hüremt	48.66	102.62	21
+Ider	48.77	99.87	13
+Ihbulag	43.20	107.20	14
+Ihsüüj	48.23	106.29	18	Ihsueuej
+Ingettolgoy	49.46	103.97	21
+Jargalant	45.71	97.18	10
+Jargalant	47.15	99.63	02
+Jargalant	47.53	100.22	01
+Jargalant	47.79	101.97	01
+Jargalant	48.52	105.87	18
+Jargalant	49.13	104.41	25
+Jargalant	49.30	100.26	13
+Jargalant	49.31	95.45	19
+Jargalant	50.07	105.88	16
+Javarthushuu	49.15	112.73	06
+Javhlant	47.78	112.12	11
+Javhlant	48.80	105.92	18
+Khujirt	46.90	102.77	15
+Lün	47.87	105.25	18
+Maanĭt	47.25	107.53	18
+Maanĭt	48.30	103.43	21
+Mandal	48.37	106.74	18
+Mandal	48.63	103.53	21
+Mandal	49.90	99.43	13
+Manhan	50.12	100.04	13
+Mardzad	45.95	102.05	15
+Mayhan	46.09	103.84	15
+Modot	47.75	109.05	11
+Mönhbulag	46.75	103.52	15
+Mörön	47.38	110.32	11
+Namir	49.11	91.72	19
+Naranbulag	49.24	113.37	06
+Naranbulag	49.37	92.57	19
+Nart	49.15	105.39	16
+Nogoonnuur	49.62	90.24	03
+Nomgon	49.20	105.67	16
+Noyon Suma	43.17	102.13	14
+Nuga	48.32	95.12	09
+Nüden	43.58	110.47	07
+Ongi	45.45	103.90	08
+Ongi	46.47	102.28	15
+Ongon	46.98	103.78	15
+Onon	48.62	110.60	11
+Orgil	48.45	105.32	18
+Orgil	48.59	99.35	13
+Orhontuul	48.95	104.98	16
+Ovoot	45.30	113.85	17
+Oygon	48.99	96.54	09
+Rashaant	45.30	106.20	08
+Rashaant	47.87	90.70	03
+Rashaant	49.13	101.43	13
+Sangiyn Dalay	42.84	105.14	14
+Sangiyn Dalay	45.13	97.75	10
+Sangiyn Dalay	46.01	104.94	08
+Sangiyn Dalay	46.65	103.32	15
+Sayn-Ust	47.36	94.52	10
+Saynshand	43.62	102.53	14
+Selenge	49.43	101.47	13/6987860
+Senj	44.72	110.77	07
+Sergelen	46.20	111.82	17
+Sergelen	48.57	114.08	06
+Sharbulag	48.82	93.10	19
+Sharga	46.25	95.27	10
+Sharga	49.80	98.80	13
+Sharhulsan	44.65	104.05	14
+Shiree	45.85	103.40	15
+Shiree	47.50	96.80	09
+Shireet	45.73	112.36	17
+Shiveegovĭ	46.11	108.62	24
+Suugaant	45.53	107.05	08
+Sümber	47.66	118.51	06	Suember
+Sümiyn Bulag	49.13	114.88	06	Suemiyn Bulag
+Tahilt	45.35	96.65	10
+Talshand	45.33	97.98	10
+Tavanbulag	47.38	101.91	01/6619031
+Tavin	46.39	105.74	08
+Taygan	46.35	97.37	10
+Teel	48.05	100.51	01
+Tegsh	48.75	96.00	09
+Teshig	49.95	102.66	21
+Tolbo	48.42	90.28	03
+Tooromt	50.47	93.58	19
+Tsagaan-Olom	46.71	96.53	10
+Tsagaan-Ovoo	45.51	105.76	08
+Tsagaan-Ovoo	45.96	101.46	15
+Tsagaan-Owoo	48.40	113.43	06
+Tsagaanchuluut	47.11	96.67	09
+Tsagaanders	48.05	114.37	06
+Tsagaandörvölj	45.80	109.32	07
+Tsagaanhayrhan	49.40	94.23	19
+Tsagaannuur	51.36	99.34	13
+Tsagaantüngi	49.05	90.45	03
+Tsahir	48.08	98.85	01
+Tsalgar	49.72	93.27	19
+Tsant	46.18	106.72	08
+Tseel	45.57	95.87	10
+Tsenher	46.92	92.12	12
+Tsetsegnuur	46.60	93.27	12
+Tsetserleg	49.27	94.86	19
+Tsomog	45.92	109.07	07
+Tsoohor	43.31	104.07	14
+Tsul-Ulaan	47.83	104.50	21
+Tögrög	45.83	94.82	10
+Tögrög	47.42	92.22	12
+Tögöl	50.68	99.23	13
+Töhöm	44.40	108.25	07
+Ulaan Khat	47.98	89.84	03
+Ulaan-Ereg	46.90	109.75	11
+Ulaan-Uul	44.33	111.23	07
+Ulaan-Uul	46.07	100.82	02
+Ulaandel	46.36	113.58	17
+Ulaanhad	47.95	105.55	18
+Ulaanjirem	45.05	105.57	08
+Ulaanshiveet	47.29	103.86	21
+Ulaantolgoy	46.68	92.78	12
+Uldz	48.69	111.99	11
+Undur Sume	50.47	100.93	13
+Urdgol	47.83	92.65	12
+Uubulan	48.61	101.93	01
+Uujim	48.90	89.62	03
+Ögöömör	43.78	104.48	14
+Öldziyt	44.68	109.02	07
+Öldziyt	48.53	101.37	01
+Öndörhoshuu	48.00	113.93	06	OEndoerhoshuu
+Örgön	44.74	100.39	02
+Övt	46.82	102.25	15
+Övögdiy	48.64	97.62	09
+Üydzen	44.08	106.87	14	UEydzen
+Üyönch	46.05	92.02	12

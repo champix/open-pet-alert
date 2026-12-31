@@ -1,0 +1,292 @@
+=01	Anbar
+=01/6765480	Haditha District
+=01/9166576	Al-Ka'im District
+=01/9166579	Hīt District
+=01/9166650	Rawah District
+=01/98678	Al-Rutba District
+=01/98718	Ramadi District
+=01/98884	Anah District
+=01/99455	Falluja District
+=02	Basra
+=02/100049	Abu Al-Khaseeb District
+=02/9166549	Al-Faw District
+=02/9166563	Al-Midaina District
+=02/98247	Al-Zubair District
+=02/98994	Al-Qurna District
+=02/99534	Basrah District
+=03	Muthanna
+=03/9166568	Al-Rumaitha District
+=03/98532	Al-Samawa District
+=03/98534	Al-Salman District
+=04	Al-Qadisiyah
+=04/6850588	Hamza District
+=04/98634	Qada Al-Shamiya
+=04/99737	Afaq District
+=04/99763	Qada Diwaniya
+=05	Sulaymaniyah
+=05/91176	Sharbazher District
+=05/9166594	Darbandokeh District
+=05/9166596	Dokan District
+=05/9166600	Kalar District
+=05/9166684	Penjwin District
+=05/92051	Rania District
+=05/92743	Pshdar District
+=05/97416	Chamchamal District
+=05/98464	Qaḑā’ as Sulaymānīyah
+=05/9877798	Mawat District
+=06	Babil
+=06/6818313	Al-Mahawil District
+=06/99040	Al-Musayab District
+=06/99348	Al-Hilla District
+=06/99358	Hashimiya District
+=07	Baghdad
+=07/9166542	Abu Ghraib District
+=07/9166569	Al Tarmia District
+=07/9166668	Al Rusafa
+=07/99101	Mahmudiya District
+=08	Duhok
+=08/13405730	Batifa District
+=08/89569	Zakho District
+=08/9166607	Semel District
+=08/97269	Dohuk District
+=08/99612	Adhamiyah
+=09	Dhi Qar
+=09/90509	Suq Al-Shoyokh District
+=09/98623	Al-Shatra District
+=09/98700	Al-Rifa'i District
+=09/98855	Nassriya District
+=09/99185	Al-Chibayish District
+=10	Diyala
+=10/9166680	Qada Balad Ruz
+=10/94296	Qaḑā’ Kifrī
+=10/94590	Khanaqin District
+=10/99063	Al-Muqdadiya District
+=10/99170	Al-Khalis District
+=11	Erbil
+=11/9166534	Mergasur District
+=11/9166586	Choman District
+=11/9166588	Koisnjaq district
+=11/9166591	Shaqlawa
+=11/9166592	Soran District
+=11/93817	Makhmūr District
+=11/95444	Arbil
+=11/9878719	Qeza-î Ṟuwandiz
+=12	Karbala
+=12/9166603	Ain Al-Tamur District
+=12/94822	Kerbala District
+=13	Kirkuk
+=13/6770659	Al-Hawija District
+=13/9166581	Daquq District
+=13/9171727	Dabes
+=13/94786	Kirkuk District
+=14	Maysan
+=14/9166557	Al Kahla District
+=14/9166562	Al-Maimouna District
+=14/92536	Qaḑā’ Qal‘at Şāliḩ
+=14/99305	Ali Al-Gharbi District
+=14/99610	Amara District
+=15	Nineveh
+=15/90392	Tel Afar District
+=15/9166541	Al-Hamdaniya District
+=15/9166608	Al-Ba'aj District
+=15/9166618	Tel Keppe District
+=15/9166620	Sinjar
+=15/9166649	Mosul
+=15/98612	Shekhan District
+=15/98820	Akre District
+=15/99414	Hatra District
+=16	Wasit
+=16/9166606	Al-Na'maniya District
+=16/9166961	Qada Al-Azezia
+=16/98197	Badra District
+=16/98460	Al-Suwaira District
+=16/99132	Kut District
+=16/99351	Al-Hai District
+=17	Najaf
+=17/9166552	Al-Manathera District
+=17/9166629	Kufa
+=18	Salah ad Din
+=18/6783103	Al-Daur District
+=18/6804454	Al-Shirqat District
+=18/6805736	Balad District
+=18/6872046	Baiji District
+=18/90148	Tikrit District
+=18/9166598	Tooz District
+=18/9166616	Al-Faris
+=19	Halabja
+Baghdad	33.34	44.40	07/9166668	Bagda|Bagdad|Bagdadas|Bagdado|Bagdat|Bagdate|Bagdatum|Bagdod|Beghdad|Bexda|Lungsod ng Baghdad|ba ge da|bagadada|bageudadeu|bagudado|bghdad|paktat
+Al Mawşil al Jadīdah	36.33	43.11	15/9166649	Al Mavsil Al Dzhadidakh|almwsl aljdydt
+Mosul	36.34	43.12	15/9166649	Al Mawsil|Al Mosul|Al Musil|Masul|Mausilium|Mosel|Mosoel|Mosouli|Mossoul|Mossul|Mosul khot|Mosula|Mosulas|Mosulo|Moszul|Mousl|Moussoul|Musil|Musił|Musul|Musıl|almwsl|mo su er|mo sul|mocul|mosala|mosuli|mosuru|mwsl|mwswl
+Erbil	36.19	44.01	11/95444	Arbeel|Arbela|Arbil|Arvila|Ehrbil'|Erbil'|Ermpil|Hawler|Hewler|Irbil|Viloati Arbil|ai er bi lei sheng|arbyl|arubiru xian|Ərbil
+Basrah	30.51	47.78	02/99534	Al Basrah|Al-Basra|Bacora|Basora|Basra|Bassora|Bassorah|Bassra|Besre|Busra|Busrah|Bussora|Vasora|albsrt|ba shi la|ba si la|basara|basura|bsrh|bsrt|bzrh
+Karbala	32.62	44.02	12/94822	Karbala'|Karbalaa|Karbalo|Karbalā’|Karbila|Karmpala|Kerbala|Kerbela|Meshed Hussain|Meshed Hussein|Nainawa|Qerbelaja|Shathi'ul-Furat|Vilojati Karbalo|al-Ghadiriya|ka er ba la|kaleuballa|karabala|karpala|karubara|krbla|ktrbala
+Sadr City	33.39	44.46	07	Madinat-ehs-Sadr|Sadr|mdynt alsdr
+Kirkuk	35.47	44.39	13/94786	Karkh Slukh|Karkuk|Kerkouk|Kerkuek|Kerkuk|Kirkoek|Kirkouk|Kirkukas|ji er ku ke|khir khuk|kileukukeu|kirukuku|krk slwk|krkwk|kyrkwk
+Abū Ghurayb	33.31	44.18	07/9166542	Abou Ghraib|Abu Ghraib|Abu Ghraib - abw ghryb|Abu Ghraib Farms|Abu Ghuraib|Abu-Grejb|Mazari` Abi Gharib|Mazari` Abi Ghurayb|abw ghryb
+Sulaymaniyah	35.56	45.43	05/98464	As-Sulajmanijja|Silemani|Slemani|Solimania|Souleimaniye|Sueleymaniye|Sulaimaniya|Sulaimaniyya|Sulaymaniyya|Suleimania|Suleimaniya|Suleimaniyah|Sulejmanie|Sulejmanija|Suleymania|Süleymaniye|alslymanyt|as-Sulaimaniya|as-Sulaymaniyyah|slymanyh|swlymnyh
+Nasiriyah	31.06	46.26	09/98855	Al-Nasiriya|An Nasiriya|An Nasiriyah|An-Nasiriya|Muntafik|Muntifik|Nasirija|Nasirijja|Nasiriya|Nasiriyeh|Nasrie|Nasriye|alnasryh|alnasryt|nashiriya
+Najaf	32.03	44.35	17/9166629	Al Najaf al Ashraf|An Najaf|An Najaf al Ashraf|An-Nadzaf|An-Nadzhaf|An-Najaf|Ehn-Nadzhaf|Meshed 'Ali|Meshed ’Ali|Nachaf|Nadjaf|Nadschaf|Nadzaf|Nadzafas|Nadzhaf|Nagafo|Najaf - njf|Natzaf|Nayaf|Necef|Nedjef|Nedzsef|Neshed Ali|alnjf|alnjf alashrf|na jie fu|najafa|najafu|najap|najapeu|najapi|ngp|njf
+Al Hillah	32.46	44.42	06/99040	Al Hilla|Al'-Khilla|Chilla|El-Hille|Hila|Hilla|Hillah|Hille|Khila|Khilla|al-Hillah|alhlt|hirra|xi la
+Abū al-Kahṣīb	30.44	47.88	02/100049	Abu Al-Kakhsib
+Dihok	36.87	42.99	08/97269	Dahuk|Dakhuk|Dihuk|Dohuk|Duhok|Duhuk|Ntochouk|da huo ke|dhwk|dhwq|dwhwk
+Al ‘Amārah	31.84	47.14	14/99610	Al 'Amarah|Al `Amarah|Amara|Amarah|Amare|El'-Amara|`Amara
+Al Diwaniyah	31.99	44.93	04/99763	Ad Diwaniyah|Divanija|Diwaniya|Diwaniye|Diwaniyya|Ed-Divanija|Ed-Divaniye|Ehd-Divanija|Hiska|ad-Diwaniyah|aldywanyt
+Al-Kut	32.51	45.82	16/99132	Al Koet|Al Kut|Ehl'-Kut|El'-Kut|Kut|Kut al Amara|Kut al Amarah|Kut al Imara|Kut-al-Imarah|alkwt|kwt|kwwt|Əl-Kuet|Əl-Küt
+Zaxo	37.15	42.69	08/89569	Zacho|Zachu|Zaho|Zakhaw|Zakho|Zakhu|Zaxu|jaho|sako|zakhw|zakiwo|zha hu
+Al Madīnah	30.96	47.27	02/9166563	Al Madina|Al Madinakh|Medina|Medineh|almdynt
+Kelar	34.63	45.32	05/9166600	Kalar|Kallar|Klar
+Ramadi	33.42	43.31	01/98718	Al-Ramadi|Al-Rumadi|Ar Ramadi|Ar-Ramadi|Ehr-Ramadi|Er-Ramadi|Ramadie|Ramadieh|Ramadiyah|Ramanti|Remadi|Rumadiya|Rumadiyeh|alrmady|la ma di|lamadi|ramady|rmady
+Al Fallūjah	33.35	43.79	01/99455	Al Falluja|Al Falooja|Al-Falludza|Al-Falluja|Ehl'-Falludzha|Ehl'-Faludzha|Falloujah|Falludscha|Falludza|Falludzha|Falluja|Fallujah|Faludza|Faludzha|Faluga|Faluja|Faluya|Felluce|Feluce|Feludja|Feluja|alflwjt|faruja|fei lu jie|plwg'h
+Ash Shaţrah	31.41	46.17	09/98623	Ehsh-Shatra|Shatra|Shatrat al Muntafiq|Shatreh|Shatret el Muntefiq|Shattra|Shattrah el Muntifik|alshtrt
+Khānaqīn	34.35	45.39	10/94590	Kanaqin|Khanakin|Khanaqeen|Khaneqeyn|Khaneqin|Khanikin|Khaniqin|Xaneqin|khanqyn
+Bayjī	34.93	43.49	18/6872046	Baiji|Bajdzhi|byjy
+Ash Sharqāt	35.52	43.23	18/6804454	Ash Sharkat|Sharqat|alshrqat
+Sāmarrā’	34.20	43.89	18/6783103	Samarra'|Saimarreh|Samara|Samarra|Samarrah
+Al Miqdādīyah	33.98	44.94	10/99063	Muktadija|Muqdadiyah|Shahraban|Shahroban|almqdadyt
+As Samawah	31.33	45.29	03/98532	Es-Samava|Samava|Samawa|Samawah|Semave|alsmawh|smawh
+Baqubah	33.75	44.61	10/99063	Ba'quba|Ba'qubah|Baakuba|Bakouba|Bakuba|Baquba|Baqubeh|Ba’qūba|ba gu bai
+Simele	36.86	42.85	08/9166607
+Sumayl	36.86	42.85	08/9166607	Samil|Saymayl|Semel|Simayl|Simel|Sumajl|Sumel|Summail|Summayl|Summel|smyl|symyl
+Khasnahzān	36.20	44.14	11/95444	Kasnazan|Kasnazan Asmaail|Kasnazan Isma`il|Kasnazan Sin Isma`il|Kasnazan Tahsin|Kastran Siti Isma`il|Kesnezan Tehsin|Kesnezan-i Isma`il|Khasnakhzan|Markaz Kasnazan|ksnzan|mrkz ksnzan
+Qeładizê	36.18	45.13	05/92743	Qeladize|Dizah|Keladize|Qal`at Dizah|Qala Diza|Qala Dizeh|Qaladiz|Qaladiza|Qaladizay|Qaladizi|Qaladza|qladzy
+Al Hindīyah	32.54	44.22	12	Ehl'-Khindija|Hindiya|Qada' al Hindiyah|Qaḑā’ al Hindīyah|Tuwairij|Tuwairji|Tuwayrij|alhndyt
+Al Qurnah	31.02	47.43	02/98994	Al Qurna|Ehl'-Kurna|Qurnah|alqrnt
+Baḥarkah	36.32	44.04	11/95444	Bahirka|Bahirkah|Bakharkakh|Barkah|Behirke|Bharka|Markaz Bahirkah|bhrkt|brkh|mrkz bhrkt
+Sīnah	36.81	43.04	08/9166607	Sina|Sinakh|Sine|synt
+Az Zubayr	30.39	47.70	02/98247	Az Zubair|Az Zuhair|Ehz-Zubajr|El Zubair|Zobier|Zubair|alzbyr
+Al Maḩmūdīyah	33.06	44.37	07/99101	Al Mahmudiya|Al Makhmudijakh|Mahmudie|Mahmudiya|Mahmudiyeh|almhmwdyt
+Ţūz Khūrmātū	34.89	44.63	18/9166598	Khurmati|Touz Hourmato|Tozkhurmato|Tozkhurmatu|Tuz|Tuz Kermatli|Tuz Khurmatli|Tuz Khurmatu District|Tuz Xurmatu|Tuz-Khurmatu|Tuzkhurmatu|twz|twz khwrmatw|twzkhwrmatw
+Rānyah	36.26	44.88	05/92743	Ran'ja|Rania|Raniya|Raniyah|Raniye|Raniyeh|Ranya|ranyt
+An Nu‘mānīyah	32.56	45.41	16/9166606	An Nu'maniyah|Al Bughaylah|An Nu`maniyah|Baghailah|Baghela|Bghailah|Bogheileh|Bogheili|Bughaila|Bughaylah|Ehn-Nuumanija|N`amaniya|Na'amiya|Na’amiya
+Kufa	32.05	44.44	17/9166629	Al Kufa|Al-Kufa|Al-Kufah|Cufa|Ehl'-Kufa|Koefa|Koufa|Kufah|Kufe|Qada' al Kufah|Qaḑā’ al Kūfah|alkwfh|alkwft|ku fei|kupa|kupha|kwfh|kwph
+Qal‘at Sukkar	31.86	46.07	09/98700	Qal'at Sukkar|Kalat Sukkar|Qal`a Sikar|Qal`at Sikar|Qal`at Sukkar|Qal`at es Sikkar|Qalat Sukkar
+Abu Gharaq	32.53	44.34	06/99348	Abi Gharaq|Abu Gkharak|Nahiyat Abi Gharaq|aby ghrq|nahyt aby ghrq
+Umm Qaşr	30.04	47.92	02/98247	Omolgasr|Um Kasr|Umm-Kasr|am qsr
+'Ākra	36.73	43.88	15/98820	Akra|Biuk|Biyuk|Byok|bywk
+Al Fāw	29.97	48.47	02/9166549	Al'-Fau|Fao|Fao Terminal|Fava|alfaw
+Al-Musayab	32.78	44.29	06/99040	Al Musaiyib|Al Musayyib|Al'-Ehl'-Musajibe|Mosayab|Musaiyib|Musayyib|Museyib|almsyb
+Nāḩiyat al Iskandarīyah	32.89	44.35	06/6818313	Al Iskandariyah|Ehl'-Iskandarija|Iskandariya|Iskanderiyeh|Iskenderie|Khan Iskandariya|Sikandariyeh|alaskndryt|nahyt alaskndryt
+Al-Qāsim	32.30	44.68	06/99358	Al Qasim|Al'-Kasim|Imam Qasim|Nahiyat al Qasim|Qasim|alqasm|nahyt alqasm
+Al Hārithah	30.58	47.76	02/99534	Al Harthah|Al'-Kharrisa|Hartha|Harthah|alhartht
+Soran	36.66	44.54	11/9166592	Diana|Diyana|Diyane|Qaryat Diyana|Sawran|dyana|qryt dyana|swran
+Hajiawa	36.24	44.79	05/92051
+Al Ḩayy	32.17	46.04	16/99351	Al Hai|Al Hay|Al'-Khaja|Kut al Hai|alhy
+Aş Şuwayrah	32.93	44.78	16/98460	Jazira|Jumeiseh|Juweimiseh|Sewairah|Suvajra|Suwaira|Suweireh|Suweiri|alswyrt
+Seyid Sadiq	35.35	45.87	05	Said Sadiq|Saiyid Sadiq|Sayyid Sadiq|Seyyed Sadeq|syd sadq
+Al Qā’im	34.39	40.99	01/9166576	Al Qa'im|Al Kaim|Al-Kaim|Al-Qa'im|Al-Qaim|Dulaym al Husaybah|Ehl'-Kaim|El Kaim|El Qa'im|El Qa’im|El'-Kajm|Hsaiba
+Khāliş	33.81	44.53	10/99063	Al Khalis|Al'-Khalisa|Diltawah|khals
+Baladrūz	33.70	45.08	10/9166680	Balad Ruz|bldrwz
+Ash Shāmīyah	31.96	44.60	04/98634	Ash Shamiya|Shamiya|Ummal Barur|alshamyt
+Halabja	35.18	45.99	19	Halabdscha|Halabdza|Halepce|Helebce|Khalabdza|Khalabdzha|hlbchh|hlbg'h|hlbjt
+Derbendîxan	35.11	45.69	05/9166594	Darbandekhan|Darbandikhan|Debendi Khan|Derbend Khan|drbndkhan|drbndykhan
+Al-Hamdaniya	36.27	43.38	15/9166541	Al Hamdaniya|Al Hamdaniyah|Al-Hamdaniya District|Qada' al Hamdaniyah|Qarah Qosh|Qarah Qush|Qaraqosh|Qaraqush|Qaḑā’ al Ḩamdānīyah
+Shelādiz	37.03	43.78	08/99612
+Xebat	36.28	43.67	11/95444	Aski Kalak|Eski Kalak|Eski Kellek|Kalak|Kelek|Kelleck|Kellek|Khabat|Ksebat|Qalak|Qalaq|khbat
+Ar Rumaythah	31.53	45.20	03/9166568	Al-Rumitha|Rumaith|Rumaitha|Rumaithah|Rumeitheh|Rumetha|Ubaiyidh|alrmytht
+Koysinceq	36.08	44.63	11/9166588	Kawiyah|Koi Sanjaq|Koisnjaq|Kou Senaq|Kou Senjaq|Koy Senjaq|Koye|Koysinjaq|Kuwaysinjaq|Kuyah|Kuysanjaq|Kuysinjaq
+Al ‘Azīzīyah	32.91	45.06	16/9166961	Al 'Aziziyah|Al `Aziziya|Al `Aziziyah|Al-Azizya|Azizie|Aziziya|Aziziyah|`Aziziyeh
+Dêrelûk Devera Nihêliya	37.06	43.65	08/99612	Deralok Davara Nihele|Derelok Devera Niheliya|dyrlwk mntqh nhyly
+Jamjamāl	35.53	44.83	05/97416	Cemcemal|Chamchamal|Chemchemal|Chemchemał|Shamshamal|chmchmal|jmjmal
+Tikrīt	34.62	43.68	18/90148	Tekrit|Tikret|Tikritas|Tıkrit|ti ke li te|tikurito|tkryt|tykryt
+Balad	34.01	44.15	18/6805736	Balada|Belad|Beled|bld
+Qal‘at Şāliḩ	31.53	47.29	14/92536	Qal'at Salih|Kala Salih|Kalaat Saleh|Kale Sale|Qal`at Salih|Qala Salih|Qalat Saleh|Shatra el Amara|Shatrat al `Amara|Shatret el `Amareh
+Pīrmām	36.39	44.20	11/9166591	Selahedin|slah aldyn
+Sinjār	36.32	41.88	15/9166620	Shengal|Shingal|Sincar|Sindjar|Sindschar|Sindzar|Sindzhar|Sintzar|Sncar|shngal|shygor|snjar
+Saddat al Hindīyah	32.72	44.28	06/99040	Al Hindiyah|Hindiya|Nahiyat Saddat al Hindiyah|Qaryat Saddat al Hindiyah|nahyt sdt alhndyt|sdt alhndyt
+‘Afak	32.06	45.25	04/99737	'Afak|Afag|Afak|Afaq|Sok el Afej|`Afak
+Shaqlāwah	36.40	44.33	11/9166591	Shaglawa|Shaklawa|Shaqlawa|Shaqlwah|Sheqlawe|Sheqławe|shqlawh|shqlawt|shqlbd
+Ḩarir	36.55	44.35	11/9166591	Dayrah Harir|Herir|dyrh hryr|hryr
+Hīt	33.64	42.83	01/9166579	hyt
+Al Maḩāwīl	32.66	44.41	06/6818313	Khan al Mahawil|Mahawil|Qada' al Mahawil|Qaḑā’ al Maḩāwīl|almhawyl
+Ḩadīthah	34.14	42.38	01/6765480	Al Hadithah|Haditha|Khadita|hdytht
+Nahiyat Ghammas	31.74	44.62	04/98634	Al Ghammas|Ghammas|ghmas|nahyt ghmas
+Kifrī	34.69	44.96	10/94296	Kiffri|Kufri|Salahie|Salahiya|Salahiyeh|Sallahiya|Sallahiyah|Zeng Abad|kfry
+Shūrash	35.52	44.84	05/97416	Shorsh|Soris|shwrsh
+Mandalī	33.75	45.56	10/9166680	Mendali|Mendeli|mndly
+Batifa	37.17	43.01	08/13405730	Batifa District|Bativa|Batofa|Batufa|Batufah|Batufe|ba di fa|batikkufa|batwfa|batwft|batyfa
+Baynjiwayn	35.62	45.95	05/9166684	Banjiwayn|Banjwin|Pandjvin|Panjvin|Panjwin|Penciwen|Pendjevin|Pendjevine|Pendsevine|Penjevin|Penjvin|Penjwen
+‘Anah	34.37	41.98	01/98884	'Anah|Ana|Ar Rayhanah|Ar Rihanah|Madinat `Anah al Jadidah|Madinat `Annat al Jadidah|Rayhanah|`Anah|`Anah al Jadidah|`Annah|`Annah al Jadidah|alryhant
+Ad Dujayl	33.85	44.23	18/9166616	Al Ibrahimiyah|Doujail|Dudschail|Dudzail|Dujail|Dujayl|Nahiya Sumaika|Nahiyat ad Dujayl|Sumaicha|Sumaichah|Sumaika|Sumaikcheh
+Al-'Alam	34.71	43.70	18/90148	Al `Alam|Albu `Ajil|Nahiyat al `Alam
+Tallkayf	36.49	43.12	15/9166618	Qada' Talkif|Qada' Tallkayf|Qaḑā’ Talkīf|Qaḑā’ Tallkayf|Tall Kaif|Tall Kayf|Tall'-Kajf|Tel Kaif|Tilkayf|tlkyf
+Al Mishkhāb	31.80	44.49	17/9166552	Al Faysaliyah|Faisailiya|almshkhab
+‘Aqrah	36.76	43.89	15/98820	'Aqrah|Akra|Akre|Aora|`Aqra|`Aqrah
+Ṟuwandiz	36.61	44.52	11/9878719	Ravanduz|Rawandiz|Rawandoz|Rawanduz|Rawanduze|Rawndoz|Revandis|Rewandus|Rewanduz|Roandiz|Roanduz|Rowanduz
+Şafwān	30.12	47.72	02/98247	Sufwan|sfwan
+Nāḩiyat ash Shināfīyah	31.58	44.65	04/6850588	Ash Shinafiyah|Chinafiyah|Shannafiuah|Shenafiya|Shinafie|Shinafiya|Shinafiyeh|alshnafyt|nahyt alshnafyt
+Ar Ruţbah	33.04	40.29	01/98678	Al Rutbah|Rutba|Rutbah|alrtbt
+Tāzah Khūrmātū	35.30	44.33	13/9166581	Taza Khormatu|Taza Khurmath|Taza Khurmatu|Tazah Khormatu|Tazat Khurmatu|Taze Xurmatu|tazt khwrmatw
+Nāḩiyat al Fuhūd	30.97	46.72	09/90509	Al Fuhud|Fuhud
+Habhab	33.78	44.51	10/99063	Habbah|Hibhib|Qariya Habhab|Qaryat Habhab|hbhb
+Khalīfān	36.61	44.40	11/9166592	khlyfan
+‘Alī al Gharbī	32.46	46.69	14/99305	'Ali al Gharbi|Ali Gharbi|Ali el Gharbi|Ali-ehl'-Garbi|Imam Ali Gherbi|`Ali al Gharbi
+AlZwya	35.26	43.41	18/6872046
+Barţalah	36.35	43.38	15/9166541	Bard Allah|Bartallah|Bartella|Bartila|brtlt
+Begova	37.24	43.16	08/13405730	Be Guve|Begova Sub-district|Beguva|Nahiya Beguva|bykwfa
+Khaznah Tabah	36.36	43.36	15/9166541	Khaznah|Khaznah Tappeh|khznt tbh|khznt tbt|qryt khznt tbt
+Rāwah	34.48	41.92	01/9166650	Rawa|rawt
+Zāwītah	36.91	43.14	08/97269	Zawete|Zawita|Zawita-i Zheri|Zawite|zawytt
+Al-Mūwaffaqiyah	36.36	43.33	15/9166541	almwfqyt|qryt almwfqyt
+Kays Qal‘ah	36.63	43.30	15/98612	Kays Qal'ah|Kays Qal`ah|Kis Qala`a|Kis Qela|Kis Qele|Kys|Kîs Qeła
+Sarājīq	34.02	44.74	10/99170	srajyq
+Qaryat Manārat Shabak	36.32	43.33	15/9166541	Jamil Hamad|Manarat Shabak|jmyl hmd|qryt mnart shbk
+Taxa Cheya	37.04	43.76	08/99612
+Hetit	37.04	43.73	08/99612
+Kuchka	37.04	43.85	11/9166534
+Taxe Cheya Azadiye	37.05	43.36	08/99612
+As Salmān	30.50	44.54	03/98534
+Qaryat al Lakk	36.30	43.26	15/9166541
+Hawe Ben Alean	35.27	43.38	18/6872046
+Mawet	35.90	45.41	05/9877798
+Mangêsh	37.04	43.10	08/97269
+Hetite	37.11	43.71	08/99612
+Hilora	37.00	43.85	08/99612
+Ruye shen	37.06	43.88	08/99612
+Taxe Nerwa Doskiya	37.03	43.79	08/99612
+Abī al Khaşīb	30.45	47.98	02/100049
+Ad Dawr	34.46	43.79	18/6783103
+Al Ba‘āj	36.04	41.72	15/9166608	Al Ba'aj
+Al Hāshimīyah	32.36	44.66	06/99358
+Al Jabāyish	30.97	47.00	09/99185
+Al Kaḩlā’	31.67	47.29	14/9166557	Al Kahla'
+Al Khāliş	33.85	44.52	10/99170
+Al Manādhirah	31.91	44.49	17/9166552
+Al Maymūnah	31.68	46.97	14/9166562
+Al Qayyārah	35.80	43.29	15/9166649
+Al Ḩamzah	31.72	44.98	04/6850588
+Al Ḩaqlānīyah	34.09	42.36	01/6765480
+Al Ḩawījah	35.33	43.77	13/6770659
+Al Ḩaḑar	35.57	42.73	15/99414
+Al ‘Abbāsī	35.28	43.60	13/6770659	Al `Abbasi
+Al ‘Amādīyah	37.09	43.49	08/99612	Al 'Amadiyah
+Al ‘Awjah	34.53	43.73	18/90148	Al 'Awjah
+Ar Rifā‘ī	31.72	46.11	09/98700	Ar Rifa'i
+Ar Riyāḑ	35.27	43.91	13/6770659
+Ash Shaykhān	36.70	43.35	15/98612
+Aţ Ţārmīyah	33.67	44.40	07/9166569
+Badrah	33.12	45.93	16/98197
+Bāmarnī	37.12	43.27	08/99612
+Choman	36.64	44.89	11/9166586
+Chwarta	35.72	45.57	05/91176
+Dare Tû	36.13	44.05	11/95444
+Derkar	37.20	42.82	08/89569
+Dibis	35.67	44.07	13/9171727
+Dukan	35.93	44.96	05/9166596
+Dāqūq	35.14	44.45	13/9166581
+Halshaw	36.21	45.27	05/92743
+Hayraw	36.13	45.28	05/92743
+Hīrān	36.28	44.49	11
+Ibrāhīm al Khalīl	37.14	42.57	08/89569
+Kānī Māsī	37.23	43.44	08/99612
+Mexmur	35.78	43.58	11/93817
+Mêrgasur	36.84	44.30	11/9166534
+Nāḩiyat Alī ash Sharqī	32.12	46.75	14/99305
+Nāḩiyat Baḩār	30.18	48.40	02/9166549
+Nāḩiyat Hīrān	36.28	44.49	11/9166591
+Nāḩiyat ‘Atbah	30.48	48.01	02	Nahiyat `Atbah
+Qeredagh	35.31	45.39	05/98464
+Qushtepe	36.01	44.03	11/95444
+Sūq ash Shuyūkh	30.89	46.45	09/90509
+Tall ‘Afar	36.38	42.45	15/90392	Tall 'Afar
+‘Ayn Tamr	32.57	43.49	12/9166603	'Ayn Tamr
+‘Aynkāwah	36.23	43.99	11/95444	'Aynkawah

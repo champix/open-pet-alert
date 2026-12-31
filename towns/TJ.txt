@@ -1,0 +1,115 @@
+=01	Gorno-Badakhshan
+=01/8220920	Nohiyai Rŭshon
+=02	Khatlon Province
+=02/8221255	Nohiyai Qubodiyon
+=02/8221292	Nohiyai Shahritus
+=03	Sughd
+=03/8209860	Nohiyai Bobojon Ghafurov
+=03/8216028	Istaravshan District
+=04	Dushanbe
+=RR	Republican Subordination
+=RR/7669388	Varzob District
+=RR/8238355	Nohiyai Hisor
+Dushanbe	38.54	68.78	04	Djuschambe|Doesjanbe|Douchanbe|Dusanbe|Dusanbeo|Duschanbe|Dushambe|Dusjanbe|Duszanbe|Dyushambe|Jushambe|Ntousanmpe|Stalinabad|doushanbe|du shang bie|dusyanbe|dwshnbh|dwsnbh
+Isfara	40.13	70.63	03	asfrh|asfrt|iseupala|isufara|yi si fa la
+Istaravshan	39.91	69.00	03/8216028	Bundzhikat|Istaravchan|Istaravsan|Istaravsanas|Istaravsjan|Istaravson|Istarawschan|Istarawshan|Istarawszan|Ura-Tyube|Uroteppa|astrwshn|iseuteulabeusyan|isutarafushan|yi si ta la fu shang
+Kŭlob	37.91	69.78	02	Kulab|Kuljab|Kulyab
+Konibodom	40.29	70.43	03	Kanibadam|Konibodomas|kan badam|kany badam|ke ni bo duo mu
+Khujand	40.28	69.62	03/8209860	Choedzjand|Chudschand|Chudzandas|Chudzjand|Hodjent|Hucand|Hudzand|Khodjent|Khodyent|Khodzhent|Khojend|Khudzhand|Khuzhant|Kojend|Leninabad|Leninobod|Ursaten|Xo'jand|hojendo|khjnd|khujada|khujanda|ku zhan
+Bokhtar	37.84	68.78	02	Kurgan Tjube|Kurgan-Tyube|Qurghan Tyube|Qurghonteppa|bkhtar|bofutaru|bokhatara|bokhtara|bokitari
+Qayroqqum	40.27	69.80	03	Kaikak Kum|Kajrokkum|Kayrakkum|Kayrakum|Khodzhent|Qayraqqum
+Vahdat	38.56	69.01	RR	Kofarnihon|Kofarnikhon|Kofarnikhona|Ordhonikidzeabad|Ordzhonikidzeabad|Orjonikidzeabad|Orjonikidzeobod|Vakhdat|Yangi-Bazar
+Tursunzoda	38.51	68.23	RR	Tursunsoda|Tursunzade|Turszunzoda|tourusunzoda|tu er sun zha de|tuleusunjoda|twrswnzadh
+Buston	40.23	69.69	03/8209860	Chkalov|Chkalovsk|bwstan|qi ka luo fu si ke
+Panjakent	39.50	67.61	03	Pandschakent|Pandzakent|Panjkent|Panxaquent|Pendjikent|Pendshikent|Pendzhakent|Pendzhikent|Pendzikentas|Pendzjikent|Penjikent|bnjknt
+Zarhalol	37.46	68.17	02	Bashkala|Bishkala|Boshkala|Kommunizm
+Khorugh	37.49	71.55	01	Khorog|Khorug|Xorog|horogu|khoruga|khrwgh
+Muchun	39.88	69.18	03	Mudshum|Mudzhum|Mujum|Muzhyun
+Ishqoshim	36.72	71.61	01	Ishkashim|Ishkashim Post|Nud|Nuda
+Hisor	38.53	68.55	RR/8238355	Gissar|Khisor|Staryy Gissar
+Boshkengash	38.47	68.81	04	Bashkyngash|Boshkengosh
+Dalyoni Bolo	39.75	69.00	03	Dal'yan Bolo|Daljoni Bolo|Dal’yan Bolo|Verkhm Dalyan|Verkhni Dalyan|Verkhniy Dal'yan|Verkhniy Dal’yan
+Shahriston	39.77	68.81	03	Shakhrislan|Shakhristan|Shakhriston|Verkhne-Dal'yan|Verkhne-Dal’yan
+Danghara	38.10	69.34	02	Dangar|Dangara
+Moskovskiy	37.61	68.58	02	Moskovskij
+Farkhor	37.49	69.40	02	Parkbar|Parkhar
+Hulbuk	37.81	69.65	02	Aral|Imeni Vose|Kal Khaz|Kolkhozabad|Paytok|Vose'|Voseu|Vose’
+Chubek	37.61	69.71	02	Moskovskiy
+Kolkhozobod	37.59	68.66	02	Kaganovichabad|Kaganowtschab|Kolkhozabad|Tugalan|Tugolan
+Norak	38.39	69.32	02	Nurek
+Istiqlol	40.57	69.64	03	Taboshar|Taboshary
+Yovon	38.31	69.04	02	Jovon|Yavan|Yovan
+Proletar	40.17	69.50	03	Dragomirovo|Jabar Rasulov|Jabbor Rasulov|Mekhrabad|Proletarsk
+Vakhsh	37.71	68.83	02	Vakhshstroi|Vakhshstroy
+Nov	40.15	69.37	03	Nau
+Amondara	39.51	67.81	03	Amandara
+Adrasmon	40.65	69.98	03	Adrasman|adrasmwn|adrsman
+Bŭston	40.52	69.33	03	Bustan|Yantak
+Shahritus	37.26	68.14	02	Shaarfuz|Shaartuz|Shahrtuz|Shakhritus
+Mŭ’minobod	38.11	70.03	02	Mu'minobod|Leningrad|Leningradskiy|Muminabad|Muminobod|Mumynabad|Muuminobod
+Shaydon	40.67	70.35	03	Asht|Shaidan|Shajdon|Shaydan
+Murghob	38.17	73.97	01	Margab|Murgab|Murgap|Murghab|Murghabi|Murgob|Pamir Post|Pamirski Post|Post Pamirskiy
+Rasht	39.03	70.37	RR	Garm|Gharm
+Avzikent	37.80	69.28	02	Navbahor
+Nijoní	39.96	68.92	03	Nidzhani|Nidzhoni|Nizan'|Nizany|Nizan’|Nizhdani
+Abdurahmoni Jomí	37.95	68.81	02	Aral|Kuibyshevabad|Kujbishev|Kuybishev|Kuybishevsk|Kuybyshevabad|Kuybyshevsk|Kuybyshevskiy
+Khodzha-Maston	38.74	68.63	RR
+Dŭstí	37.35	68.66	02	Dusty|Molotovabad|Pyandzh
+Sovet	38.05	69.59	02	Kizyl-Mazar|Kizyl-Mazar-Bolo|Kyzul-Mazar-Bolo|Kyzyl-Mazar|Kyzyl-Mazar-Bolo|Kzyl-Mazar|Kzyl-Mazar-Bolo|Sovetskiy|Sovetskoye|Sovety
+Gharavŭtí	37.57	68.45	02	Garavuti
+Pakhtakoron	40.16	68.75	03	Paxtakoron
+Panj	37.24	69.10	02	Baumanabad|Kirovabad|Kirowabad|Pandzh|Pyandzh|Sarai|Sarai-Kamar|Saray Komar|Saray-Kamar
+20-solagii Istiḳlolijati Toçikiston	37.55	68.46	02
+Bokhtariyon	37.88	68.73	02	Bokhtarijon|Bokhtariyo|Bokkhtarijon|Kuybishevskiy|Kuybyshevsk|Kuybyshevskiy|Vakhsh|bakhtryan
+Roghun	38.78	69.87	RR	Ragun|Rogun
+Kirov	37.82	68.86	02	Imeni Kirova|Kirovskiy|Sovkhoz Imeni Kirova
+Obigarm	38.72	69.71	RR
+Vahdat	39.22	71.19	RR	Dzhergatol|Dzhirgatal'|Dzhirgatal’|Dzhirgatol|Dzhirgital'|Dzhirgital’|Jirgatal'|Jirgatal’|Jirgatol|Jirghatol
+Chorbogh	39.43	67.76	03	Charbak|Chorbog|Chorbok
+Tavildara	38.70	70.48	RR	Tavil'-Dara|Tavil’-Dara|Tovil'-Dora|Tovildara|Tovil’-Dora
+Konsoy	40.49	69.70	03	Kaindisoy|Kansai|Kansay|Konsoj|Svints
+Orzu	37.56	68.82	02
+Sarikhosor	38.54	69.83	02	Sarikkhosor|Sary-Khasor|Sarykhosor
+Jilikŭl	37.49	68.53	02	Dzhil'kul'|Dzhilikol|Dzhilikul'|Dzhilikul’|Dzhil’kul’
+Shahrinav	38.57	68.33	RR	Cheptura|Schachrinau|Shahr-e Now|Shakhrinau|Shakhrinav|Shakhrinay|shhr nw
+Novobod	39.01	70.15	RR	Navabad|Navobod|Novabad|Nusratobod|Nusstatobad|Shul'mak|Shul’mak|nwabad
+Panji Poyon	37.19	68.58	02	Kizyl-Kala|Nizhni Pyandzh|Nizhniy Pandzh|Nizhniy Pyandza|Nizhniy Pyandzh|Nizhny Panj|Pandzhi Pojon|Qizil Qala
+Bŭstonqal’a	37.85	68.83	02	Bustonqal'a
+Oltintopkan	40.65	69.60	03
+Neftobod	40.22	70.57	03
+Boshchorbogh	37.52	68.13	02
+Rŭshon	37.94	71.56	01/8220920
+Shhriston	38.56	68.99	RR
+Vorukh	39.85	70.58	03
+Quruqsoy	40.58	69.38	03
+Palos	40.32	69.74	03
+Shŭrob	40.05	70.54	03
+Karakenja	39.24	71.52	RR
+Vanj	38.37	71.45	01
+Tagob	38.84	68.90	RR
+Tartiki	37.58	68.13	02
+Zarxoq	40.27	70.57	03
+Varzob	38.77	68.82	RR/7669388
+Ayní	39.39	68.54	03
+Qalaikhumb	38.45	70.79	01
+Kim	40.21	70.47	03
+Darband	38.87	69.97	RR
+Navgarzan	41.00	70.43	03/8209860
+Bahorí	37.40	67.99	02/8221292
+Baljuvon	38.31	69.68	02
+Fayzobod	38.55	69.32	RR
+Ghafurov	40.22	69.73	03/8209860
+Ghonchí	39.96	69.13	03
+Ismoili Somoní	37.77	68.80	02
+Khovaling	38.34	69.98	02
+Levakant	37.87	68.92	02
+Mehron	39.42	69.29	03
+Moskva	37.66	69.63	02
+Obikiik	38.16	68.67	02
+Qubodiyon	37.41	68.19	02/8221255
+Roghun	38.69	69.74	RR
+Roshtqal’a	37.26	71.83	01	Roshtqal'a
+Shŭrobod	37.84	70.05	02
+Somoniyon	38.44	68.77	RR
+Tajikobod	39.12	70.84	RR
+Zafarobod	40.18	68.85	03

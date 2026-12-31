@@ -1,0 +1,55 @@
+=01	Seenu
+=05	Laamu
+=10346475	Southern Ari Atoll
+=30	Northern Ari Atoll
+=31	Baa Atholhu
+=32	Dhaalu Atholhu
+=33	Faafu Atholhu
+=34	Gaafu Alif Atoll
+=35	Gaafu Dhaalu Atoll
+=36	Haa Alifu Atholhu
+=37	Haa Dhaalu Atholhu
+=38	Kaafu Atoll
+=39	Faadhippolhu Atoll
+=40	Male
+=41	Meemu Atholhu
+=42	Gnyaviyani Atoll
+=43	Noonu Atoll
+=44	Raa Atoll
+=45	Shaviyani Atholhu
+=46	Thaa Atholhu
+=47	Vaavu Atholhu
+Male	4.18	73.51	38	Maale|ma lei|ma lu|malle|mare
+Fuvahmulah	-0.30	73.42	42	Foammulah|Fuvahmulaku|Fuvakhmula|Fuvammulah|fubamura|fwfahmwlah|fwwah mwlah|phubhahamulaha|phuvahamulaha|phuvahmulaha
+Hithadhoo	-0.60	73.08	01	Hitaddu|Khitkhadu|hitada|hitadu|hitazo|hithadhu|hythadhw
+Kulhudhuffushi	6.62	73.07	37	Kulkhuduffushi|kul'hudhuphasi|kulahudhuphusi|kurudofushi|kwl hwd fwshy
+Thinadhoo	0.53	73.00	35	Tkhinadu|chinada|thinadhu|thynadhw|tinazo|tynadw
+Naifaru	5.44	73.37	39	Najfaru|na'ipharu|nayfarw
+Hulhumale	4.21	73.54	38
+Dhihdhoo	6.89	73.11	36
+Maafushi	3.94	73.49	38
+Viligili	0.76	73.43	34
+Funadhoo	6.15	73.29	45
+Eydhafushi	5.10	73.07	31
+Mahibadhoo	3.76	72.97	10346475
+Vilufushi	2.50	73.31	46
+Thulusdhoo	4.37	73.65	38
+Guraidhoo	2.32	73.32	46
+Guraidhoo	3.90	73.47	38
+Fonadhoo	1.83	73.50	05
+Meedhoo	-0.58	73.23	01
+Manadhoo	5.77	73.41	43
+Un’goofaaru	5.67	73.03	44	Un'goofaaru
+Kudahuvadhoo	2.67	72.89	32
+Vaadhoo	0.23	73.27	35
+Open Stage	5.11	73.07	31
+Madifushi	2.36	73.35	46
+Veymandoo	2.19	73.10	46
+Muli	2.92	73.58	41
+Diyamigili	2.34	73.34	46
+Maafaru	5.83	73.48	43
+Hithadhoo	1.80	73.39	05
+Buruni	2.56	73.11	32
+Felidhoo	3.47	73.55	47
+Gadhdhoo	0.29	73.46	35
+Nilandhoo	3.06	72.89	33

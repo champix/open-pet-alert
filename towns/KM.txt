@@ -1,0 +1,122 @@
+=01	Anjouan
+=02	Grande Comore
+=03	Mohéli
+Moroni	-11.70	43.26	02	Maroni|Moronio|Moronis|Morony|Muruni|mo luo ni|mo ro ni|moloni|mwrwny
+Moutsamoudou	-12.17	44.40	01	Johanna Town|Matsamudu|Mucomodu|Mutsamudu|Mutsomodu|mautasamaudau|mutisamudu|mutsamaudau|mutsusamudou|mwtsamwdw
+Fomboni	-12.29	43.74	03	Fumboni|fonboni|fwmbwny|phomboni
+Tsimbeo	-12.21	44.46	01	Cimbeo|Tsembehou|symbyhw|tonbeu
+Domoni	-12.26	44.53	01	Deumoni|Domonis|duo mo ni shi|dwmwny
+Mirontsi	-12.16	44.41	01	myrwntsy
+Adda-Douéni	-12.29	44.50	01	Adda Daoueni|Adda-Daoueni|Adda-Dueni|ada dwyny|ada-dwyny
+Ouani	-12.14	44.42	01	Oani|Ouany|Owani|awany|wani
+Nkourani	-11.39	43.29	02	Nkourani Sima|Nkourani ya Sima
+Sima	-12.20	44.28	01	shima|syma
+Koni-Djodjo	-12.23	44.48	01	Koni|Koni Djodjo|Koni-Jojo|koni=jojo|kwny|kwny jwjw
+Moya	-12.31	44.44	01
+Barakani	-12.14	44.43	01
+Chandra	-12.20	44.46	01	Chanda
+Ouellah	-11.39	43.33	02
+Ikoni	-11.74	43.24	02
+Mrémani	-12.31	44.50	01	Mrenani|mrmany|muremani
+Mbéni	-11.50	43.38	02	ambyny|mubeni
+Mramani	-12.35	44.53	01	M'Ramoni|M’Ramoni|muramani
+Koki	-12.17	44.44	01
+Mitsamiouli	-11.38	43.28	02
+Mvouni	-11.72	43.28	02
+Tsidjé	-11.70	43.27	02
+Kangani	-12.32	44.47	01
+Lingoni	-12.26	44.42	01
+Ntsoudjini	-11.66	43.27	02
+Foumbouni	-11.87	43.50	02
+Koni-Ngani	-12.22	44.48	01
+Mitsoudjé	-11.81	43.28	02
+Mjimandra	-12.19	44.37	01
+Ntsaouéni	-11.47	43.26	02
+Bambao	-12.20	44.52	01
+Nioumachoua	-12.36	43.72	03
+Itsandra	-11.68	43.26	02
+Daji	-12.33	44.49	01
+Dembéni	-11.87	43.40	02
+Chouani	-11.82	43.29	02
+Vouani	-12.24	44.37	01
+Hajoho	-12.12	44.49	01
+Boungouéni	-12.21	44.30	01
+Chironkamba	-12.19	44.35	01
+Chezani	-11.43	43.40	02
+Singani	-11.85	43.32	02
+Magnassini-Nindri	-12.28	44.42	01
+Kyo	-12.33	44.52	01
+Kavani	-12.19	44.27	01
+Djoyézi	-12.31	43.77	03
+Ongoni	-12.17	44.51	01
+Koimbani	-11.62	43.36	02
+Bimbini	-12.19	44.24	01
+Mohoro	-11.83	43.45	02
+Hantsindzi	-11.43	43.41	02
+Dzahadjou	-11.85	43.35	02
+Ouhozi	-11.40	43.28	02
+Bandamadji-Domba	-11.79	43.45	02
+Ouanani	-12.34	43.80	03
+Pajé	-12.17	44.39	01
+Ouzini	-12.27	44.48	01
+Vanadjou	-11.61	43.28	02
+Bandajou	-12.19	44.29	01
+Douniani	-11.42	43.29	02
+Dziani	-12.18	44.48	01
+Oussivo	-11.59	43.27	02
+Harembo	-12.15	44.50	01
+Salimani	-11.81	43.27	02
+Séléa	-11.79	43.27	02
+Vanambouani	-11.61	43.25	02
+Mandza	-11.42	43.30	02
+Patsi	-12.16	44.44	01
+Mjamaoué	-12.19	44.31	01
+Chindini	-11.92	43.49	02
+Héroumbili	-11.54	43.38	02
+Ourovéni	-11.91	43.50	02
+Maraharé	-12.23	44.31	01
+Mtakoudja	-12.26	43.70	03
+Koua	-11.41	43.35	02
+Mavingouni	-11.72	43.26	02
+Itsandzéni	-11.47	43.38	02
+Bambadjani	-11.48	43.38	02
+Madjeouéni	-11.82	43.28	02
+Ivouani	-11.39	43.39	02
+Bahani	-11.64	43.28	02
+Ziroudani	-12.33	43.78	03
+Antsahé	-12.36	44.52	01
+Mtsamdou	-11.61	43.38	02
+Hoani	-12.25	43.67	03
+Assimpao	-12.23	44.32	01
+Bouni	-11.49	43.39	02
+Chitrouni	-12.19	44.34	01
+Nioumamilima	-11.85	43.45	02
+Dar Salam	-12.25	44.39	01
+Limbi	-12.24	44.51	01
+Mnoungou	-11.52	43.37	02
+Wela	-11.65	43.28	02
+Zivandani	-11.65	43.27	02
+Mdjoyézi	-11.84	43.31	02
+Vassy	-12.23	44.34	01
+Panda	-11.87	43.39	02
+Milembéni	-12.20	44.26	01
+Mirongani	-12.19	44.25	01
+Kangani	-12.34	43.82	03
+Miringoni	-12.30	43.64	03
+Chomoni	-11.64	43.39	02
+Milembéni	-11.66	43.27	02
+Hetsa	-11.84	43.32	02
+Hamavouna	-12.37	43.84	03
+Oungoni	-11.75	43.44	02
+Bibavou	-11.58	43.29	02
+Milévani	-11.55	43.30	02
+Dima	-11.89	43.41	02
+Batsa	-11.63	43.26	02
+Kové	-11.88	43.47	02
+Itsamia	-12.36	43.87	03
+Hamba	-12.27	43.63	03
+Batou	-11.50	43.36	02
+Sidjou	-11.67	43.41	02
+Sada-Chihoué	-11.51	43.38	02
+Dzahani	-11.66	43.28	02
+Mbambani	-11.85	43.34	02

@@ -1,0 +1,96 @@
+=38	East
+=38/7300	Fjarðabyggð
+=38/7400	Múlaþing
+=38/7502	Vopnafjarðarhreppur
+=38/7708	Sveitarfélagið Hornafjörður
+=39	Capital Region
+=39/0000	Reykjavíkurborg
+=39/1000	Kópavogsbær
+=39/1100	Seltjarnarneskaupstaður
+=39/1300	Garðabær
+=39/1400	Hafnarfjarðarkaupstaður
+=39/1604	Mosfellsbaer
+=40	Northeast
+=40/6000	Akureyrarkaupstaður
+=40/6100	Norðurþing
+=40/6250	Fjallabyggð
+=40/6400	Dalvíkurbyggð
+=40/6612	Þingeyjarsveit
+=41	Northwest
+=41/5200	Sveitarfélagið Skagafjörður
+=41/5508	Húnaþing Vestra
+=41/5613	Húnabyggð
+=42	South
+=42/8000	Vestmannaeyjabær
+=42/8200	Sveitarfélagið Árborg
+=42/8508	Mýrdalshreppur
+=42/8613	Rangárþing Eystra
+=42/8614	Rangárþing Ytra
+=42/8710	Hrunamannahreppur
+=42/8716	Hveragerðisbær
+=42/8717	Sveitarfélagið Ölfus
+=43	Southern Peninsula
+=43/2000	Reykjanesbær
+=43/2300	Grindavíkurbær
+=43/2506	Sveitarfélagið Vogar
+=43/2507	Suðurnesjabær
+=44	Westfjords
+=44/4100	Bolungarvíkurkaupstaður
+=44/4200	Ísafjarðarbær
+=44/4607	Vesturbyggð
+=45	West
+=45/3000	Akraneskaupstaður
+=45/3609	Borgarbyggð
+=45/3709	Grundarfjarðarbær
+=45/3714	Snæfellsbær
+=45/3716	Stykkishólmur-Helgafellssveit
+Reykjavík	64.14	-21.90	39/0000	Recwic|Refkiavik|Rehjkjavik|Reiciavicia|Reicivic|Reikiavik|Reikiavike|Reikjaveks|Reikjavik|Reikjavika|Reikjavikas|Reiquiavik|Reiquiavique|Rejk'javik|Rejkijavik|Rejkjavik|Rejkjaviko|Rekyavik|Reykiavica|Reykjavikur|Reykjawik|Reykyabik|Reykyavik|kartuli|lei ke ya wei ke|leikyabikeu|re'ikiyabhika|reikyavuiku|rekavik|rekh ya wik|reki'avika|rekjabhika|rekjavika|rekyavika|reyikyavik|rykjawk|rykyafyk|rykyawk|rykyawyk
+Kópavogur	64.11	-21.91	39/1000	Kopavog|Kopavogi|Kopavogs|Kopavogsbaer|Kopavogskaupstadur|Kopavonkour|Koupavagur|Koupavogir|Koupavogjur|Koupavogur|Koupavoguras|Koupavogyur
+Hafnarfjörður	64.07	-21.94	39/1400	Hafnarfjoerdur|Chafnarfiordour|Gapnarfjordur|Habnarfjorduras|Habnarfyordyur|Hafnarfirdi|Hafnarfirði|Hafnarfjardar|Hafnarfjardarkaupstadur|Hafnarfjarðar|Hafnarfjarðarkaupstaður|Hafnarfjordur
+Reykjanesbær	64.00	-22.56	43/2000	Reykjanesbaer|Reykjanesbae|Reykjanesbaejar|Reykjanesbar|Reykjanesbæ|Reykjanesbæjar
+Akureyri	65.68	-18.09	40/6000	Agireiri|Akirejri|Akjurehjry|Akjurejri|Akourefri|Akuereyri|Akureiris|Akurejri|Akureyrar|Akureyrarbaer|Akureyrarbær|a ke lei li
+Keflavík	64.00	-22.56	43/2000	Keblavik|Keblavikas|Keflavika|Keflavikur|Kephlabik|Keplavik|kai fu la wei ke|kepeullabikeu|kepuravuiku|kyflafyk
+Mosfellsbær	64.17	-21.70	39/1604	Mosfellsbaer|Mosfedl'sbajr|Mosfedlsbajr|Mosfel'sbair|Mosfellsbae|Mosfellsbaejar|Mosfellsbæ|Mosfellsbæjar|mo si fei de si bai er
+Garðabær	64.09	-21.92	39/1300	Gardabaer|Gardabae|Gardabaejar|Gardabair|Gardabairas|Gardabajr|Gardabayr|Garðabaer|Garðabæ|Garðabæjar|galeudabaileu|gardhabayr
+Selfoss	63.93	-21.00	42/8200	Arborg|Sel'fas|Sel'foss|Selfos|Selfosas|Selfossi|sai er fu si|selaphasa|selposeu|serufosu|slfws|slpws
+Akranes	64.32	-22.07	45/3000	Akranesas|Akranesi|Akraneskaupstadur|Akraneskaupstaður|Skipaskagi|a ke la nei si|akeulaneseu|akuranesu
+Seltjarnarnes	64.15	-21.99	39/1100
+Vestmannaeyjar	63.44	-20.27	42/8000
+Norðurþing	66.04	-17.34	40/6100	Nordurthing
+Grindavík	63.84	-22.44	43/2300
+Ísafjörður	66.07	-23.13	44/4200	Isafjoerdur
+Hveragerði	64.00	-21.19	42/8716	Hveragerdi
+Sauðárkrókur	65.75	-19.64	41/5200	Saudarkrokur
+Egilsstaðir	65.27	-14.39	38/7400	Egilsstadir
+Álftanes	64.10	-22.02	39/1300
+Þorlákshöfn	63.86	-21.38	42/8717	THorlakshoefn
+Borgarnes	64.54	-21.92	45/3609
+Borgarnes	64.56	-21.90	45/3609
+Höfn	64.25	-15.21	38/7708	Hoefn
+Sandgerði	64.04	-22.71	43/2507	Sandgerdi
+Neskaupstaður	65.15	-13.68	38/7300	Neskaupstadur
+Garður	64.07	-22.65	43/2507	Gardur
+Reyðarfjörður	65.03	-14.22	38/7300	Reydarfjoerdur
+Dalvík	65.97	-18.53	40/6400
+Stykkishólmur	65.08	-22.73	45/3716
+Siglufjörður	66.15	-18.91	40/6250	Siglufjoerdur
+Hvolsvöllur	63.75	-20.22	42/8613	Hvolsvoellur
+Eskifjörður	65.07	-14.02	38/7300	Eskifjoerdur
+Vogar	63.98	-22.38	43/2506
+Ólafsvík	64.89	-23.71	45/3714
+Laugar	65.72	-17.37	40/6612
+Bolungarvík	66.16	-23.25	44/4100
+Blönduós	65.66	-20.28	41/5613	Bloenduos
+Grundarfjörður	64.92	-23.26	45/3709	Grundarfjoerdur
+Hella	63.83	-20.40	42/8614
+Flúðir	64.13	-20.32	42/8710	Fludir
+Ólafsfjörður	66.07	-18.64	40/6250	Olafsfjoerdur
+Vík í Mýrdal	63.42	-19.01	42/8508
+Patreksfjörður	65.60	-24.00	44/4607	Patreksfjoerdur
+Vopnafjörður	65.76	-14.83	38/7502	Vopnafjoerdur
+Seyðisfjörður	65.26	-14.01	38/7400	Seydisfjoerdur
+Fáskrúðsfjörður	64.93	-14.02	38/7300	Faskrudsfjoerdur
+Hvammstangi	65.40	-20.94	41/5508
+Hellissandur	64.92	-23.89	45/3714
+Eyrarbakki	63.86	-21.15	42/8200
+Grundarhverfi	64.24	-21.84	39/0000

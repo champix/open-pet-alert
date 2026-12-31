@@ -1,0 +1,233 @@
+=01	Greater Accra
+=01/301	Ga South
+=01/302	Ga West
+=01/303	Ga East
+=01/304	Accra
+=01/305	Adenta
+=01/306	Ledzekuku-Krowor
+=01/307	Ashaiman
+=01/308	Tema Metropolitan District
+=02	Ashanti
+=02/605	Obuasi
+=02/607	Bekwai
+=02/614	Kumasi
+=02/617	Ahafo Ano North
+=02/618	Offinso Municipal District
+=02/620	Kwabre District
+=02/622	Mampong
+=02/623	Sekyere East
+=02/626	Ejura Sekyedumase
+=02/629	Asante Akim North
+=04	Central
+=04/201	Komenda/Edina/Eguafo/Abirem
+=04/202	Cape Coast
+=04/204	Mfatseman
+=04/206	Gomoa West
+=04/207	Effutu
+=04/208	Gomoa East
+=04/211	Agona West
+=04/214	Assin North
+=04/215	Twifo Ati-Morkwa
+=04/216	Upper Denkyira East
+=04/220	Awutu Senya East Municipal
+=05	Eastern
+=05/501	Birim South
+=05/502	Birim Central
+=05/503	West Akim
+=05/504	Suhum/Kraboa/Coaltar
+=05/505	Nsawam Adoagyiri
+=05/506	Akuapim North
+=05/507	New Juaben
+=05/512	Fanteakwa
+=05/513	East Akim
+=05/514	Kwaebibirem
+=05/517	Atiwa
+=05/518	Kwahu West
+=05/519	Kwahu South
+=05/523	Akuapim South
+=05/525	Denkyembour
+=06	Northern
+=06/806	Kpandai
+=06/808	Nanumba North
+=06/810	Yendi
+=06/811	Tamale
+=06/813	Savelugu Municipal District
+=08	Volta
+=08/401	South Tongu District
+=08/402	Keta
+=08/403	Ketu South District
+=08/404	Ketu North District
+=08/405	Akatsi South
+=08/408	Ho
+=08/410	Kpando
+=08/411	Hohoe
+=09	Western
+=09/101	Jomoro
+=09/103	Nzema East
+=09/104	Ahanta West
+=09/105	Secondi Takoradi
+=09/106	Shama
+=09/108	Tarkwa Nsuaem
+=09/109	Prestea-Huni Valley
+=09/110	Wassa Amenfi East
+=10	Upper East
+=10/903	Kassena Nankana
+=10/904	Bolgatanga Municipal District
+=10/909	Bawku Municipal District
+=11	Upper West
+=11/1002	Wa
+=11/1005	Nadowli
+=11/1006	Jirapa
+=12	Ahafo
+=12/702	Asunafo North
+=12/706	Tano South
+=12/707	Tano North
+=13	Bono
+=13/704	Dormaa
+=13/708	Sunyani
+=13/709	Sunyani West
+=13/710	Berekum
+=13/711	Jaman South
+=13/714	Wenchi
+=14	Bono East
+=14/715	Techiman North District
+=14/716	Nkoranza South
+=14/718	Atebubu-Amantin District
+=14/720	Pru
+=14/722	Kintampo North Municipal District
+=14/725	Techiman Municipal District
+=15	North East
+=15/819	East Mamprusi
+=16	Oti
+=16/415	Krachi East
+=16/416	Krachi West
+=17	Savannah
+=17/802	Sawla-Tuna-Kalba
+=17/803	West Gonja
+=17/805	East Gonja
+=18	Western North
+=18/114	Sefwi-Wiawso
+=18/115	Bibiani/Ahwiaso/Bekwai
+Kumasi	6.69	-1.62	02/614	Coomassie|Kumase|Kumasi shaary|Kumasis|Kumaso|Kumassi|Kumasy|ku ma xi|kumashi|kwmasy
+Accra	5.56	-0.20	01/304	Aakra|Acra|Akara|Akkr|Akkra|Akkrae|Akra|Akrao|Nkran|a ke la|akeula|akura|xak kra
+Tamale	9.40	-0.84	06/811
+Takoradi	4.90	-1.76	09/105	Takoradze
+Sekondi	4.93	-1.71	09/105
+Cape Coast	5.11	-1.25	04/202	Cabo Corso|Cape Coast Castle|Igua Ogwa|Keip Kostas|Kejp-Kost|Ogwa|hai an jiao|keipeukoseuteu|kyp kwst
+Atsiaman	5.70	-0.33	01/302	Achiaman|Ashaiman
+Ashaiman	5.70	-0.03	01/307	Asaimana|Asaimanas|Aschaiman|Ashiaman|ao ba xi|ashaman|ashyaman|asi'amana|asiaman|asimana|asiyaman|asyamena
+Obuase	6.20	-1.67	02/605	Oboase|Obuasi|Obuasis|Obuassi
+Tema	5.67	-0.02	01/308	Tehma|Temma|Toma|te ma|the ma|tma|tmh|tyma
+Koforidua	6.09	-0.26	05/507	ke fu li du ya|kopolidua|kwfwrydwa|kwfwrydwya
+Teshi Old Town	5.58	-0.11	01/306	Tassi|Teshhi|Teshie
+Sekondi-Takoradi	4.93	-1.76	09/105	Sekandy-Takarady|Sekondi|Sekondi Takoradi|Sekondis-Takoradis|se kan di-ta ko ra di|sekonditakoladi|skwndy-takwrady|sqwndy-tqwrdy|sykwndy takwrady
+Ho	6.60	0.47	08/408	Hohoe|Kho|hw. ghna
+Amanfrom	5.54	-0.40	01/301	Amanfro
+Medina Estates	5.67	-0.16	01/303	Madina
+Twifu Praso	5.61	-1.55	04/215	Tuifu Praso
+Japekrom	7.58	-2.79	13/711	Gyapekurom
+Tema New Town	5.65	0.03	01/308
+Sunyani	7.34	-2.33	13/708	Sun'jani|Sunjanis|su ni ya ni|suniani
+Hohoe	7.15	0.47	08/411	Chochoe|Chokhoe|Khokhoe
+Jirapa	10.54	-2.70	11/1006
+Kasoa	5.53	-0.42	04/220	Oduponkpehe|kaswa|odouponkupehe
+Gbawe	5.58	-0.31	01/301
+Techiman	7.59	-1.94	14/715	Takyiman|Tekyiman|Tekyiman-Brong
+Bolgatanga	10.79	-0.85	10/904	Bolagatanga|Bolga|Bolgatange|bo er jia tan jia|bolgatang-ga|borugatanga
+Wa	10.06	-2.50	11/1002
+Mandela	5.55	-0.34	01/301
+Bawku	11.06	-0.24	10/909
+Winneba	5.35	-0.62	04/207	Simpa|Vinnebe|Winnebah
+Ejura	7.39	-1.36	02/626
+Berekum	7.45	-2.58	13/710
+Nungua	5.60	-0.08	01/306	Nungoa|Nungwa
+Aflao	6.12	1.19	08/403	Aflahu|Afloa|Dano|Porura
+Yendi	9.44	-0.01	06/810	Jendi
+Buduburam	5.52	-0.48	04/208	Bruburam
+Akim Oda	5.93	-0.99	05/502	Akyem Oda|Insuaim|Nsuaem|Oda|akym awda
+Swedru	5.54	-0.70	04/211	Agona|Agona Swedru|Jwewuhu|agonaseuwedeulu|agwna swydrw|aqwna swydrw
+Kintampo	8.06	-1.73	14/722
+Mampong	7.06	-1.40	02/622	Mampon|Mampon Asante|mampwng|man pang|manpon|mmpwng
+Adenta	5.71	-0.15	01/305
+Suhum	6.04	-0.45	05/504	Sukhum|sufumu
+Tafo	6.73	-1.61	02/614	Old Tafo
+Tarkwa	5.30	-1.99	09/108	Takwa|Tarkva|Tarquah|takuwa
+Lashibi	5.68	-0.04	01/307
+Nsawam	5.81	-0.35	05/505	en sa wa mu|nsawamu
+Dome	5.65	-0.24	01/303	Dam|Dom
+Nkawkaw	6.55	-0.76	05/518
+Agogo	6.80	-1.08	02/629
+Asamankese	5.86	-0.66	05/503	Asamankese Constituency
+Wankyi	7.74	-2.10	13/714	Wenchi|uenchi|wen qi|wynchy
+Osu	5.56	-0.19	01/304
+Konongo	6.62	-1.22	02/629	Konongo-Odumase
+Dunkwa	5.96	-1.78	04/216	Dunkwa-on-Offin|ao fen he panDunkwa|dnkwa-an-awfn
+Taifa	5.66	-0.25	01/303
+Mankesim	5.27	-1.02	04/204	Mankessim|manksym|mnqsym
+Savelugu	9.62	-0.83	06/813	Saveluga|saberugu|saylwgw
+Domaa-Ahenkro	7.27	-2.87	13/704	Ahinkrom|Dormaa-Ahenkro|Pamu
+Assin Foso	5.70	-1.65	04/215
+New Achimota	5.63	-0.26	01/302
+Bibiani	6.45	-2.32	18/115	Babianeha|Bebiani|Bebianiha
+Mim	6.90	-2.56	12/702	Mmem
+Prestea	5.43	-2.14	09/109	Esamang|brystyh|brystyt|prystya|puresuti
+Esim	4.87	-2.24	09/103	Axim
+Nkoranza	7.57	-1.71	14/716	Nkoransa
+Elmina	5.08	-1.35	04/201	Dena|Edina|Ehlmina|El'mina|Mina Sancti Georgii|Saint George Del Mina|Sao Jorge da Mina|ai er mi na|almyna|aylmyna|erumina
+Bimbila	8.85	0.06	06/808	Bambilla|Bimbilla
+Anloga	5.79	0.90	08/402	Awunaga|anlwga|anroga
+Akwatia	6.04	-0.81	05/525
+Sakumona	5.62	-0.05	01/308	Sakumono Estates
+Atebubu	7.76	-0.98	14/718	Attebubu|a tai bu bu
+Awoshi	5.58	-0.28	01/304	Awoshie
+Ahwiaa	6.76	-1.59	02/620	Abwia|Ebwia|Ehwia|Ehwiaa
+Bekwai	6.45	-1.58	02/607	Bekawi|bekuwai
+Akatsi	6.13	0.80	08/405	Akachi
+Dzodze	6.24	1.00	08/404	Djoje
+Nsoatre	7.40	-2.47	13/709	Nsuatre|Suatre
+Effiduase	6.85	-1.40	02/623
+New Tafo	6.72	-1.61	02/614
+Yegyi	8.23	-0.65	14/720	Yeji|ieji|yjy
+Kade	6.09	-0.84	05/514
+Anyinam	6.38	-0.55	05/517
+Atronie	7.15	-2.40	13/708	Antronie|Atroni
+Begoro	6.39	-0.38	05/512
+Kpandu	7.00	0.29	08/410	Gabi|Kpando|Tsakpe|kbandw|kpandw|kupandou
+Salaga	8.55	-0.52	17/805	sallaga|saraga
+Navrongo	10.89	-1.09	10/903
+Saltpond	5.21	-1.06	04/204	Achimfu|Soltpond|sorutopondo
+Elubo	5.29	-2.77	09/101
+Damongo	9.08	-1.82	17/803
+Dambai	8.07	0.18	16/415	Dambae|Danbae|Dangbae|Dumbai
+Goaso	6.80	-2.52	12/702	Gawso|Gooso
+Shama Junction	5.02	-1.66	09/106	Shama
+Apam	5.29	-0.75	04/206	Apaa|Appam|apamu
+Foso	5.70	-1.29	04/214
+Ahwiaa	6.90	-1.65	02/618
+Aburi	5.85	-0.17	05/523
+Keta	5.92	0.99	08/402	Kitta|Kwitta|Quittah|kai ta|kta
+Tepa	7.01	-2.17	02/617	Tepi|Teppa
+Nalerigu	10.53	-0.37	15/819
+Bechem	7.09	-2.02	12/706
+Duayaw-Nkwanta	7.17	-2.10	12/707	Nkwanta
+Sefwi	6.52	-1.64	02/607	Sehwi
+Mumford	5.26	-0.76	04/206	Gamma|Gammah|Jumba|Mumfort
+Akropong	5.97	-0.09	05/506	Akropong-Akwapim|Akuropon
+Kete Krachi	7.79	-0.05	16/416	Kete Krakye|Kete-Kratschi|Kete-Ktachi|Krachi|Krete Kratschi
+Sawla	9.27	-2.41	17/802
+Akim Swedru	5.89	-1.02	05/501
+Kibi	6.16	-0.55	05/513	Kibbi|Kyebi
+Mpraeso	6.59	-0.73	05/519
+Saman	6.32	-0.50	05/512	Saaman
+Aboso	5.36	-1.95	09/109	Abosso|abwsw
+Kpandae	8.47	-0.01	06/806	Kpandai
+Dixcove	4.80	-1.95	09/104	Dikskov|Nfuma|di ke si duo fu|dyqsqwb
+Hikpo / Xikpo	6.05	0.73	08/401	Huipo|Xikpo
+Kokoago	7.72	-2.06	14/725
+Larabanga	9.22	-1.86	17/803
+Zonno	10.78	-0.78	10/904
+Nyimbale	10.16	-2.61	11/1005
+Mamponteng	6.73	-1.55	02/620
+Odumase Krobo	6.53	-0.82	05/518
+Sefwi Wiawso	6.21	-2.49	18/114
+Wassa-Akropong	5.79	-2.08	09/110

@@ -1,0 +1,274 @@
+=01	Boa Vista
+=01/11996041	Santa Isabel
+=02	Brava
+=02/11429279	São João Baptista
+=02/11468093	Nossa Senhora do Monte
+=04	Maio
+=04/7669150	Nossa Senhora da Luz
+=05	Paul
+=05/11996043	Santo Antonio das Pombas
+=07	Ribeira Grande
+=07/11468013	Nossa Senhora do Rosário
+=07/11468615	Santo Crucifixo
+=08	Sal
+=08/11996036	Nossa Senhora das Dores
+=11	São Vicente
+=11/11996047	Nossa Senhora da Luz
+=13	Mosteiros
+=13/11996037	Nossa Senhora da Ajuda
+=14	Praia
+=14/11996057	Nossa Senhora da Graca
+=15	Santa Catarina
+=15/11996052	Santa Catarina
+=16	Santa Cruz
+=16/11996053	Santiago Maior
+=17	São Domingos
+=17/11468611	Sao Nicolau Tolentino
+=17/11996046	Nossa Senhora da Luz
+=18	São Filipe
+=18/11429194	Nossa Senhora da Conceicao
+=18/11996051	Sao Lourenco
+=19	São Miguel
+=19/11996056	Sao Miguel Arcanjo
+=20	Tarrafal
+=20/11996054	Santo Amaro Abade
+=21	Porto Novo
+=21/11996050	Sao Joao Baptista
+=22	Ribeira Brava
+=23	Ribeira Grande de Santiago
+=23/11996058	Santissimo Nome de Jesus
+=23/11996059	Sao Joao Baptista
+=24	Santa Catarina do Fogo
+=25	São Lourenço dos Órgãos
+=26	São Salvador do Mundo
+=26/11996044	Sao Salvador do Mundo
+=27	Tarrafal de São Nicolau
+=27/11996048	Sao Francisco de Assis
+Praia	14.93	-23.51	14	Braia|Cidade da Praia|Municipio da Praia|Nossa Senhora da Graca|Pragia|Praja|Praje|Prajo|Praya|braya|pei ya|peulaia|pirxa|pra'i'a|pra'iya|prayya|puraia
+Mindelo	16.89	-24.98	11	Mihdelo|Mindelas|Mindello|Mindelu|Mintelo|midelo|mindellu|mindero|ming de lu|minidelo|mndlw|mndylw
+Espargos	16.76	-22.94	08	Ehspargush|aisaparagosa|asbarkws|aspargws|esapargosa|espargosa|esuparugosu
+Assomada	15.10	-23.68	15	Assumada|a suo ma da|asomada|aswmada
+Tarrafal	15.28	-23.75	20	Cidade de Mangui|Vila do Tarrafal|tarafal|tarafaru|taraphala|tararaphala
+Palmarejo	14.91	-23.53	14
+Porto Novo	17.02	-25.06	21	Carvoeiros|Porto-Novo|Vila do Porto Novo|alto de peixim|bwrtw nwfw|porato novo|porto nobho|porutonobo|pwrtw nww
+Sal Rei	16.18	-22.92	01	Sal-Rej|Sal-Rel|Vila de Sal Rei|sal ry|sala re'i|sarurei
+Achada Santo Antonio	14.91	-23.52	14/11996057
+São Filipe	14.90	-24.50	18	Luz|Saint Philip|San-Filipi|Vila de Sao Filippe|sa'o philipe|sanfiripe|saw fylyby|saw fylyph|sheng fei li pu xian
+Pedra Badejo	15.14	-23.53	16	Pedra-Badezhu|bydra badyjw|pdra badyjw|pedara badejo|pedorabadejo
+Santa Cruz	15.13	-23.56	16/11996053
+Ponta de Água	14.94	-23.51	14	Ponta d'Agua
+Santa Maria	16.60	-22.91	08	Santa Marija|Santa-Marija|santamalia|sheng ma li ya|snth mryh
+Ribeirinha	16.89	-24.98	11/11996047
+São Filipe Praia	14.96	-23.52	14/11996057	Achada Sao Filipe
+Achadinha	14.93	-23.51	14/11996057
+Terra Branca	14.92	-23.52	14/11996057
+Achada Eugénio Lima	14.93	-23.52	14
+Safende	14.94	-23.52	14/11996057
+Calheta de São Miguel	15.19	-23.59	19	Calheta|Cidade de Calheta de Sao Miguel|Kaleta|ka lie ta-di sheng mi ge er|kal'heta|kalaheta|kalhta|kalhyta|karyeta
+Chã de Alecrim	16.90	-24.99	11/11996047
+Fonte Inês	16.89	-24.98	11/11996047	Espia|Fonte Ines/Espia
+Várzea	14.92	-23.51	17/11468611
+Bela Vista	16.88	-24.97	11/11996047	Bela Vista/Pedreira|Pedreira
+Calabaceira	14.93	-23.51	14/11996057
+Chão Bom	15.26	-23.74	20/11996054
+Tira Chapeu	14.91	-23.52	14/11996057
+São Pedro Latada	14.94	-23.52	14/11996057
+Chão de Matias	16.76	-22.94	08/11996036
+Vila do Maio	15.14	-23.21	04
+Tarrafal de São Nicolau	16.57	-24.36	27
+Monte Sossego	16.88	-24.99	11/11996047
+Achada Grande Trás	14.92	-23.49	14/11996057
+Igreja	15.03	-24.33	13
+Achada Grande Frente	14.92	-23.50	14/11996057
+Bela Vista	14.93	-23.52	14/11996057
+Vila Nova/Lombo Tanque	16.89	-24.98	11/11996047
+Vila Nova	14.93	-23.51	14/11996057
+Coqueiro Castelão	14.94	-23.50	14/11996057
+Ribeira Bote	16.88	-24.98	11/11996047
+Fonte Francês	16.88	-24.98	11/11996047
+Cidade Velha	14.92	-23.61	23
+Ponta do Sol	17.20	-25.09	07
+Madeiralzinho	16.90	-24.99	11/11996047
+São Paulo	16.60	-22.90	08/11996036
+Achada Mato/Covão Mendes	14.93	-23.50	14/11996057
+Ribeira Grande	17.18	-25.07	07
+São Domingos	15.02	-23.56	17
+Ribeira Brava	16.62	-24.30	22
+Cova do Minhoto	14.91	-23.53	14/11996057
+Ribeira de Craquinha	16.87	-24.98	11/11996047
+Hortelã de Cima	16.75	-22.94	08/11996036
+Fonte Filipe	16.89	-24.98	11/11996047
+Atrás do Cemitério	16.87	-24.99	11/11996047
+Achada Fazenda	15.12	-23.52	16/11996053
+Achada da Água Funda	14.95	-23.49	14/11996057
+Achada Limpo	14.94	-23.50	14/11996057
+Palmarejo Grande	14.92	-23.54	14/11996057
+Pensamento	14.93	-23.52	14/11996057
+Palmeira	16.76	-22.98	08/11996036
+Ribeira de Julião	16.86	-24.98	11/11996047
+Nova Sintra	14.87	-24.70	02
+São Martinho Pequeno	14.95	-23.56	14/11996057
+Pedra Rolada	16.88	-24.97	11/11996047
+Berlim	17.02	-25.07	21/11996050
+Ribeira da Barca	15.14	-23.76	15
+Picos	15.08	-23.63	26
+Achada Riba	15.09	-23.67	15/11996052
+Cruz João Évora	16.89	-24.98	11/11996047
+Santa Maria Centro	16.60	-22.90	08/11996036
+Montagarro	14.95	-23.51	14
+Achada Lem	15.14	-23.68	15
+Cancelo	15.15	-23.57	16/11996053
+Vale Palmarejo	14.92	-23.55	14/11996057
+Paiol	14.93	-23.51	14/11996057
+Lem Cachorro	14.93	-23.51	14/11996057
+Bom Sossego	16.18	-22.92	01/11996041
+Fazenda	14.93	-23.51	14
+Fernando Pau	16.87	-24.98	11/11996047
+Hortelã de Baixo	16.76	-22.94	08/11996036
+Chã de Monte Sossego	16.88	-24.99	11/11996047
+Salinas	15.13	-23.53	16/11996053
+Alto Santo Cruz	16.77	-22.94	08/11996036
+Centro Histórico	14.90	-24.50	18/11429194
+África 70	16.76	-22.94	08/11996036
+Pombas	17.15	-25.02	05
+Santa Filomena	14.90	-24.49	18/11429194
+Ribeira Funda	16.76	-22.95	08/11996036
+Rabil	16.13	-22.89	01
+Achada Monte	15.23	-23.64	19
+Nhagar	15.10	-23.67	
+Picos Acima	15.07	-23.65	26/11996044
+Bairro Novo I	16.76	-22.94	08/11996036
+Zona Tenda	15.14	-23.54	16/11996053
+Simão Ribeiro	14.94	-23.53	14/11996057
+Imobiliária Fundiária e Habitat	16.75	-22.94	08/11996036
+Bairro Craveiro Lopes	14.92	-23.51	14/11996057
+Horta Seca	16.87	-24.98	11/11996047
+Bairro Novo II	16.75	-22.93	08/11996036
+Chã de Pedras	17.13	-25.11	07/11468615
+Tira Chapeu Industrial	14.92	-23.52	14/11996057
+Gil Bispo	15.11	-23.66	15/11996052
+Achada Tenda	15.25	-23.66	20/11996054
+Veneza	15.19	-23.60	19/11996056
+Lem Ferreira	14.92	-23.50	14/11996057
+Chã da Silva	15.12	-23.55	16/11996053
+Rincão	15.06	-23.76	15
+Cutelinho	15.14	-23.53	19/11996056
+Queimada Guincho	15.04	-24.33	13/11996037
+Principal	15.20	-23.67	19/11996056
+Calhau	16.85	-24.87	11
+Salamansa	16.90	-24.94	11
+Campinho	16.88	-24.99	11/11996047
+Janela	17.12	-24.99	05
+São Francisco	14.98	-23.49	14/11996057
+Cha de Tanque	15.09	-23.70	15
+City Center of Mindelo	16.89	-24.99	11/11996047
+Figueira das Naus	15.18	-23.73	15
+Garça de Cima	17.11	-25.16	07
+Ponta Verde	15.20	-23.60	18
+Ribeirao Manuel	15.11	-23.71	15
+Calheta	15.23	-23.21	04/7669150
+Rui Vaz	15.04	-23.60	14
+Ponta Verde	14.98	-24.46	18/11996051
+Boa Entrada	15.12	-23.67	15
+Fundura	15.17	-23.70	15
+Ribeirão Chiqueiro	15.01	-23.52	17
+Relva	14.98	-24.30	13
+São Pedro	16.83	-25.07	11/11996047
+Cova Figueira	14.89	-24.29	24
+Achada Leitão	15.10	-23.62	26
+Achada Fatima	15.14	-23.53	16/11996053
+Salineiro	14.94	-23.60	23/11996058
+Zona Militar	16.90	-24.99	11/11996047
+Platô	14.92	-23.51	14/11996057
+Ribeira da Prata	15.23	-23.75	20
+Fonteana	15.12	-23.68	15/11996052
+Cumbem	15.09	-23.67	15/11996052
+Alto Mira	17.10	-25.22	21
+Achada Galego	15.09	-23.68	15/11996052
+Achadinha Pires	14.93	-23.50	14
+Água de Gato	15.03	-23.58	17/11468611
+Cruz Grande	15.13	-23.67	15/11996052
+Ribeira de Passarão	16.87	-24.97	11/11996047
+Praia Baixo	15.06	-23.47	17
+Bombardeiro	15.08	-23.68	15/11996052
+Abafadouro	17.02	-25.07	21/11996050
+Achada Tossa	15.13	-23.70	15/11996052
+Porto Mosquito	14.95	-23.68	23
+Monte/Craca	16.88	-24.99	11/11996047
+Pilão Cão	15.20	-23.63	19/11996056
+Eito	17.14	-25.02	
+Achada Igreja	15.08	-23.63	26/11996044
+Mancholy	15.13	-23.69	15/11996052
+Fonte Lima	15.09	-23.66	15/11996052
+Corda	17.14	-25.09	07
+Ribeira Julião	16.86	-24.99	11/11996047
+Alto Electra	16.76	-22.94	08/11996036
+Ponta da Achada	15.13	-23.54	16/11996053
+Patim	14.87	-24.43	18
+Renque de Purga	15.08	-23.53	16/11996053
+Preguiça	16.76	-22.95	08/11996036
+Espinho Branco	15.21	-23.63	19/11996056
+Tongom	14.93	-24.48	18
+Praia Formosa	15.04	-23.51	17/11996046
+Palha Carga	15.07	-23.70	15/11996052
+Fontes Almeida	15.00	-23.55	17/11468611
+Leitão Grande	15.08	-23.63	26/11996044
+Santana	14.99	-23.64	23/11996059
+Bolanha	15.10	-23.66	15/11996052
+Junco	15.08	-23.65	26
+Porto Baixo	15.14	-23.53	16/11996053
+Achada Abaixo	15.15	-23.56	16/11996053
+Mato Gege	15.07	-23.67	15/11996052
+Galinheiros	15.00	-24.44	18
+Alto Solarine	16.89	-24.98	11/11996047
+Camp de Cão	17.13	-25.04	05/11996043
+Faja de Baixo	16.65	-24.32	22
+Tarrafal de Monte Trigo	16.96	-25.31	21
+São João	16.76	-22.95	08/11996036
+Centro (Cidade)	15.10	-23.67	15/11996052
+Dji d'Sal	16.88	-24.99	11/11996047
+Bel Bel	15.15	-23.58	16/11996053
+Achada Laje	15.17	-23.58	16/11996053
+Cutelo	15.11	-23.68	15/11996052
+Ribeira Seca	15.10	-23.53	16/11996053
+Ribeira Ilhéu	15.04	-24.38	13/11996037
+Lomba	14.97	-24.45	
+Cabo da Ribeira	17.12	-25.05	05/11996043
+Rocha Lama	15.13	-23.53	16/11996053
+Tagarra	15.16	-23.62	19/11996056
+João Teves	15.07	-23.59	25
+São Martinho Grande	14.92	-23.57	23
+Matinho	15.10	-23.58	16/11996053
+Campanas de Baixo	15.02	-24.41	18
+São Jorge	15.01	-24.43	18
+Fajã de Domingas Bento	17.15	-25.07	07/11468013
+Furna	14.89	-24.68	02
+Chã da Igreja	17.16	-25.16	07
+Terra Boa	16.79	-22.95	08/11996036
+Amarelo Pintado	16.57	-24.35	27/11996048
+Achada Gomes	15.10	-23.68	15/11996052
+Tomé Barraz	14.86	-24.73	02/11468093
+Telha	16.57	-24.36	27/11996048
+Pinha de Engenho	15.08	-23.66	15/11996052
+Preguiça	16.56	-24.28	22
+Milho Branco	15.03	-23.52	17/11996046
+Alto Fontainhas	16.56	-24.36	27/11996048
+João Dias	15.15	-23.67	15/11996052
+Estância de Baixo	16.14	-22.88	01/11996041
+Pinhão	17.16	-25.06	07/11468013
+Terra Branca	15.13	-23.55	16/11996053
+Pedra Barro	15.10	-23.67	15/11996052
+Santo António	14.94	-24.48	18/11996051
+Pico Leao	15.04	-23.65	23
+Lugar de Guene	17.17	-25.07	07/11468013
+Aboboreiro	15.08	-23.65	26/11996044
+Ribeira da Vinha	16.86	-25.00	11/11996047
+Figueiral	17.16	-25.10	07/11468615
+Monte Negro	15.06	-23.52	16/11996053
+Ribeira Filipe	14.99	-24.43	18/11996051
+Lem Rural	14.88	-24.70	02/11429279
+Lem de Cima	14.90	-24.50	18/11429194
+Fontona	15.14	-23.21	04/7669150
+Lajedo	17.02	-25.17	21/11996050
+Cutelo Gomes	15.16	-23.65	19/11996056
+Saltos de Cima	15.14	-23.64	15/11996052

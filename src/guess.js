@@ -4,7 +4,7 @@
 import { first, inside, textOf, tree } from './dom.js';
 import { LEXICON, lexicon } from './lexicon.js';
 import { publicUrl } from './net.js';
-import { bare, hasWord, parseDate } from './recipes.js';
+import { bare, cutOut, hasWord, parseDate, town } from './recipes.js';
 
 const MOST_ITEMS = 40;
 const share = (list, ok) => (list.length ? list.filter(ok).length / list.length : 0);
@@ -33,7 +33,9 @@ function pointers(node, item) {
   if (node.attrs.itemprop && /^[\w-]+$/.test(node.attrs.itemprop)) out.push(`[itemprop="${node.attrs.itemprop}"]`);
   if (node.attrs['data-testid'] && /^[\w-]+$/.test(node.attrs['data-testid'])) out.push(`[data-testid="${node.attrs['data-testid']}"]`);
   const up = node.up !== item && node.up?.cls[0];
-  if (!node.cls.length) out.push(...(up ? [`${node.up.tag}.${up} ${node.tag}`, `${node.up.tag}.${up} ${node.tag}:nth-child(${node.n})`] : []), `${node.tag}:nth-child(${node.n})`);
+  if (!node.cls.length && up) out.push(`${node.up.tag}.${up} ${node.tag}`);
+  // Lines that look the same are told apart by their position.
+  if (node.up.kids.some(k => k !== node && k.tag === node.tag)) out.push(...(up ? [`${node.up.tag}.${up} > ${node.tag}:nth-child(${node.n})`] : []), `${node.tag}:nth-child(${node.n})`);
   return [...out, node.tag];
 }
 
@@ -99,15 +101,41 @@ export function dateOf(cols, langs, country) {
 }
 
 const PLACE = /loc(ation|alit|alid)?\b|place|city|town|\bort\b|lieu|ville|ciudad|local|plz|address|adress|suburb|region|area|where|zona|zone|barrio|comune|citt|woonplaats|plaats|state|county|marker|map|geo/i;
+const LABELS = ['location', 'found location', 'found at', 'found in', 'found near', 'area', 'suburb', 'town', 'city', 'where found', 'where', 'address', 'place', 'lieu', 'ville', 'commune', 'trouvé à', 'trouvée à', 'localisation', 'ort', 'fundort', 'gefunden in', 'stadt', 'plz', 'lugar', 'ciudad', 'localidad', 'municipio', 'zona', 'encontrado en', 'encontrada en', 'luogo', 'comune', 'città', 'trovato a', 'trovata a', 'plaats', 'gevonden in', 'gevonden te', 'woonplaats', 'local', 'cidade', 'concelho', 'encontrado em', 'encontrada em', 'miejscowość', 'miasto', 'lokalita', 'plats', 'sted', 'paikka'];
+const JOINTS = [' in ', ' near ', ' at ', ' from ', ' à ', ' en ', ' bei ', ' em ', ' a ', ' te ', ' i ', ' v ', ' w '], ENDS = [' on ', ' date', ' le ', ' am ', ' el ', ' il ', ' op ', ' since ', ' breed', ' species', ' colour', ' color', ' sex', ' gender', ' (', ' - ', ' | ', '. '];
+/** Towns said inside a longer text: "Location: Levin Date: 3 May", "Cat found in Levin". */
+function hidden(cols, words) {
+  const out = [];
+  for (const [key, values] of cols) {
+    const texts = values.filter(Boolean), length = texts.reduce((n, v) => n + v.length, 0) / Math.max(1, texts.length);
+    if (key.includes('@') || texts.length < values.length * 0.6 || length > 900) continue;
+    for (const [list, bonus, most] of [[LABELS.map(l => `${l}:`), 0.7, 900], [LABELS.filter(l => l.includes(' ')), 0.5, 200], ...JOINTS.map(j => [[j], 0.1, 140])]) {
+      if (length > most) continue;
+      const after = list.filter(w => share(texts, v => v.toLowerCase().includes(w.toLowerCase())) > 0.5).sort((a, b) => b.length - a.length).slice(0, 1);
+      if (!after.length) continue;
+      const until = ENDS.filter(e => texts.some(v => cutOut(v, after).toLowerCase().includes(e))), cutted = values.map(v => cutOut(v, after, until.length ? until : undefined)), good = share(cutted, v => v.length > 2 && v.length < 60 && /^\p{Lu}/u.test(v) && !animal(v, words));
+      if (good > 0.6) out.push({ key, after, until: until.length ? until : undefined, values: cutted, score: 0.3 + bonus + good * 0.4 - length / 1500 + lasting(key) });
+    }
+  }
+  return out.sort((a, b) => b.score - a.score).slice(0, 3);
+}
+
 /** Texts that may be the town, the likely ones first: their class says so, or they are short and change from one animal to the next. */
 export function placesOf(cols, words, title) {
   const seen = new Set();
-  return [...cols].filter(([k]) => k && !k.includes('@')).map(([key, values]) => {
-    const full = share(values, v => v), texts = values.filter(Boolean), length = texts.reduce((n, v) => n + v.length, 0) / Math.max(1, texts.length);
+  return [...[...cols].filter(([k]) => k && !k.includes('@')).map(([key, all]) => {
+    const values = all.map(town), full = share(values, v => v), texts = values.filter(Boolean), length = texts.reduce((n, v) => n + v.length, 0) / Math.max(1, texts.length);
     if (full < 0.6 || length > 90 || length < 3 || share(texts, v => /\p{Lu}/u.test(v)) < 0.7) return { score: 0 };
     const said = share(texts, v => animal(v, words) || state(v, words)), dates = share(texts, v => !/\p{L}{3}/u.test(v.replace(/\d+/g, '')));
     return { key, values, score: 0.6 + full * 0.2 + (PLACE.test(key) ? 0.8 : 0) + Math.min(distinct(texts) / texts.length, 0.5) - said - dates - length / 200 - (key === title?.key ? 0.3 : 0) + lasting(key) };
-  }).filter(p => p.score > 0).sort((a, b) => b.score - a.score).filter(p => { const id = p.values.join('|'); return !seen.has(id) && seen.add(id); }).slice(0, 5);
+  }), ...hidden(cols, words)].filter(p => p.score > 0).sort((a, b) => b.score - a.score).filter(p => { const id = p.values.join('|'); return !seen.has(id) && seen.add(id); }).slice(0, 5);
+}
+
+/** Where a town may be said among other things: the title first, then short texts, the whole block, and the address of the animal. */
+function sentences(cols, title, link) {
+  const seen = new Set(), size = v => v.reduce((n, x) => n + x.length, 0) / v.length;
+  return [title?.key, ...[...cols].filter(([k, v]) => k && /@(alt|title|aria-label)$|^[^@]+$/.test(k) && size(v) > 5 && size(v) < 300).sort((a, b) => size(a[1]) - size(b[1])).map(([k]) => k), '', link?.key].filter(k => k !== undefined && cols.has(k))
+    .map(key => ({ key, values: cols.get(key) })).filter(t => { const id = t.values.join('|'); return !seen.has(id) && seen.add(id); }).slice(0, 40);
 }
 
 export function titleOf(cols, words, date) {
@@ -201,29 +229,47 @@ export function proposals(html, url, cfg, spoken) {
     const cols = columns(g.nodes), link = linkOf(cols, url), photo = photoOf(cols, url), date = dateOf(cols, langs, cfg.country), title = titleOf(cols, words, date);
     const sort = sorting(cols, about, words, cfg.species, title);
     if (sort.no) { refused.push({ why: sort.no, rough: g.rough }); continue; }
-    if (!link && !(photo && title)) { refused.push({ why: 'no link', rough: g.rough / 2 }); continue; }
+    // Without a page for each animal, more is asked: names that differ, and a date.
+    if (!link && !(photo && date && title && distinct(title.values) > title.values.length * 0.6)) { refused.push({ why: 'no link', rough: g.rough / 2 }); continue; }
     const { kind, ...rest } = sort, clean = f => ({ ...field(f.key), ...(f.order && f.order !== 'YMD' ? { order: f.order } : {}), ...(f.lang ? { lang: f.lang } : {}) });
     // Animals without a page of their own: the list itself, with the photo to tell them apart.
     const own = link ? field(link.key) : { ...field(photo.key), template: `${url.replace(/#.*/, '')}#{value}` };
     const recipe = { name, search: url, format: 'html', item: g.item, pages: 1, delaySeconds: 5, ...rest, fields: { url: own, ...(title ? { title: field(title.key) } : {}), ...(date ? { date: { order: 'YMD', ...clean(date) }, posted: { order: 'YMD', ...clean(date) } } : {}), ...(photo ? { photo: field(photo.key) } : {}), ...(kind ? { kind } : {}) } };
-    const score = Math.log2(g.nodes.length + 1) * ((link ? 1 : 0.4) + (photo ? 1 : 0) + (date ? 0.8 : 0) + (title ? 0.4 : 0));
-    out.push({ recipe, places: placesOf(cols, words, title), about, score });
+    const score = Math.log2(g.nodes.length + 1) * (link ? share(link.links, l => l) ** 2 : 1) * ((link ? 1 : 0.4) + (photo ? 1 : 0) + (date ? 0.8 : 0) + (title ? 0.4 : 0));
+    out.push({ recipe, places: placesOf(cols, words, title), texts: sentences(cols, title, link), about, score });
   }
   return { list: out.sort((a, b) => b.score - a.score), why: refused.sort((a, b) => b.rough - a.rough)[0]?.why ?? 'no list', root, about, words };
 }
 
+const TWINS = [['cats', 'dogs'], ['cat', 'dog'], ['chats', 'chiens'], ['chat', 'chien'], ['gatos', 'perros'], ['gato', 'perro'], ['gatos', 'caes'], ['katzen', 'hunde'], ['katze', 'hund'], ['gatti', 'cani'], ['gatto', 'cane'], ['katten', 'honden'], ['kat', 'hond']];
+function twinOf(url, species) {
+  for (const [cat, dog] of TWINS) { const [other, mine] = species === 'cat' ? [dog, cat] : [cat, dog], re = new RegExp(`(?<![a-z])${other}(?![a-z])`, 'gi'), at = url.indexOf('/', 8); if (at > 0 && re.test(url.slice(at))) return url.slice(0, at) + url.slice(at).replace(re, w => (/^[A-Z]/.test(w) ? mine[0].toUpperCase() + mine.slice(1) : mine)); }
+  return null;
+}
+
 const GO = /(report|submit|post|publish|publier|declar|signal|melden|aufgeben|publicar|tips?|advice|conseil|guide|how|que-?faire|what-to|happy|reunit|blog|news|article|adopt|vermittl|login|register|sign)/i;
+// Addresses often hold the short name of a state: /missing/found/fl/
+const STATES = Object.fromEntries('alabama:al alaska:ak arizona:az arkansas:ar california:ca colorado:co connecticut:ct delaware:de florida:fl georgia:ga hawaii:hi idaho:id illinois:il indiana:in iowa:ia kansas:ks kentucky:ky louisiana:la maine:me maryland:md massachusetts:ma michigan:mi minnesota:mn mississippi:ms missouri:mo montana:mt nebraska:ne nevada:nv new hampshire:nh new jersey:nj new mexico:nm new york:ny north carolina:nc north dakota:nd ohio:oh oklahoma:ok oregon:or pennsylvania:pa rhode island:ri south carolina:sc south dakota:sd tennessee:tn texas:tx utah:ut vermont:vt virginia:va washington:wa west virginia:wv wisconsin:wi wyoming:wy alberta:ab british columbia:bc manitoba:mb ontario:on quebec:qc nova scotia:ns new brunswick:nb saskatchewan:sk new south wales:nsw victoria:vic queensland:qld south australia:sa western australia:wa tasmania:tas'.split(/ (?=[a-z ]+:)/).map(p => p.split(':')));
+/** How likely an address is to be the list: found animals, of the right kind, near the right place. */
+export function promise(to, label, words, cfg) {
+  const path = bare(decodeURIComponent((new URL(to).pathname + new URL(to).search).replace(/%(?![0-9a-f]{2})/gi, ''))).replace(/[^a-z0-9]+/g, ' '), text = `${path} | ${bare(label)}`;
+  const parts = (cfg.place ?? '').split(',').map(p => bare(p).trim()).filter(p => p.length > 2), has = p => new RegExp(`(?<![a-z])${p.replace(/[^a-z0-9 ]/g, '.')}(?![a-z])`).test(text), region = parts.slice(1, -1);
+  const s = state(text, words), a = animal(text, words); NEITHER.lastIndex = 0; const both = !s && NEITHER.test(text); NEITHER.lastIndex = 0;
+  return (s === 'found' ? 3 : both ? 1.5 : s === 'lost' ? -2 : 0) + (a === cfg.species ? 1.5 : a ? -2 : 0) + (parts[0] && has(parts[0]) ? 2 : region.some(r => has(r) || (STATES[r] && ` ${path} `.includes(` ${STATES[r]} `))) ? 1.2 : 0) - (GO.test(text) ? 3 : 0) - (/\d{4,}/.test(path) ? 2 : 0) - path.length / 100;
+}
+
 /** The links of a page that may lead to the list, the likely ones first. */
 export function roads(root, url, words, cfg) {
-  const here = hostOf(url), town = bare(cfg.place?.split(',')[0] ?? '').trim(), out = new Map();
+  const here = hostOf(url), out = new Map();
   for (const node of inside(root)) {
     if (node.tag !== 'a' || !node.attrs.href) continue;
     const to = publicUrl(node.attrs.href, url)?.replace(/#.*/, '');
-    if (!to || hostOf(to) !== here || to === url.replace(/#.*/, '') || /\.(pdf|jpe?g|png|docx?)$/i.test(to)) continue;
-    const path = bare(decodeURIComponent((new URL(to).pathname + new URL(to).search).replace(/%(?![0-9a-f]{2})/gi, ''))).replace(/[^a-z0-9]+/g, ' '), label = bare(textOf(node)).slice(0, 80), text = `${path} | ${label}`;
-    const s = state(text, words), a = animal(text, words), both = !s && NEITHER.test(text) ? 1 : 0; NEITHER.lastIndex = 0;
-    let score = (s === 'found' ? 3 : both ? 1.5 : s === 'lost' ? -2 : 0) + (a === cfg.species ? 1.5 : a ? -2 : 0) + (town && text.includes(town) ? 1.5 : 0) - (GO.test(text) ? 3 : 0) - (/\d{4,}/.test(path) ? 1.5 : 0) - path.length / 100;
+    if (!to || hostOf(to) !== here || to.replace(/\/$/, '') === url.replace(/#.*/, '').replace(/\/$/, '') || /\.(pdf|jpe?g|png|docx?)$/i.test(to)) continue;
+    const score = promise(to, textOf(node).slice(0, 80), words, cfg);
     if (score > (out.get(to) ?? 0)) out.set(to, score);
+    // The same list for the other kind of animal: /found/cat/leeds tells that /found/dog/leeds may exist.
+    const twin = cfg.species !== 'other' && twinOf(to, cfg.species), more = twin && promise(twin, '', words, cfg) - 0.3;
+    if (twin && more > (out.get(twin) ?? 0)) out.set(twin, more);
   }
   return [...out].sort((a, b) => b[1] - a[1]).map(([to, score]) => ({ url: to, score }));
 }
@@ -270,7 +316,7 @@ export function fromData(data, url, cfg, spoken, links = []) {
     if (sort.no) return;
     const { kind, ...rest } = sort, need = [...new Set([rest.titleWords && a?.key, rest.foundWords && s?.key].filter(k => k !== false && k !== undefined))];
     const single = need.length === 1 || !kind;
-    out.push({ rows: list.length, places: placesOf(cols, words, title), recipe: { name: hostOf(url), search: from, format: 'json', item, pages: 1, delaySeconds: 5, ...rest,
+    out.push({ rows: list.length, places: placesOf(cols, words, title), texts: sentences(cols, title), recipe: { name: hostOf(url), search: from, format: 'json', item, pages: 1, delaySeconds: 5, ...rest,
       fields: { url: own, ...(title ? { title: { path: [title.key] } } : {}), ...(date ? Object.fromEntries(['date', 'posted'].map(k => [k, { path: [date.key], order: date.order, ...(date.lang ? { lang: date.lang } : {}) }])) : {}), ...(photo ? { photo: { path: [photo] } } : {}),
         ...(kind ? { kind: single ? { path: need } : { path: need, join: true } } : {}) } } });
   };

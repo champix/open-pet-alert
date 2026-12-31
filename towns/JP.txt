@@ -1,0 +1,3415 @@
+=01	Aichi
+=01/1848455	Yatomi-shi
+=01/1849535	Tsushima-shi
+=01/1849809	Toyota-shi
+=01/1849840	Toyokawa Shi
+=01/1849862	Toyoake Shi
+=01/1850183	Tokoname Shi
+=01/1850219	Tōkai Shi
+=01/1851258	Tahara-shi
+=01/1852044	Shinshiro Shi
+=01/1852647	Seto-shi
+=01/1853518	Owariasahi-shi
+=01/1854373	Okazaki Shi
+=01/1854797	Ōbu Shi
+=01/1854914	Nukata-gun
+=01/1855103	Niwa-gun
+=01/1855111	Nisshin-shi
+=01/1855183	Nishio Shi
+=01/1855273	Nishikasugai-gun
+=01/1856053	Nagoya-shi
+=01/1856225	Nagakute-shi
+=01/1856697	Miyoshi-shi
+=01/1858832	Kōnan-shi
+=01/1858921	Komaki-shi
+=01/1859272	Kitashitara-gun
+=01/1859890	Kasugai-shi
+=01/1860033	Kariya Shi
+=01/1861527	Inuyama-shi
+=01/1861601	Inazawa-shi
+=01/1861940	Ichinomiya Shi
+=01/1862911	Hekinan Shi
+=01/1863204	Handa Shi
+=01/1863692	Gamagōri Shi
+=01/1864539	Chita Shi
+=01/1864542	Chita-gun
+=01/1864548	Chiryū Shi
+=01/1865293	Anjō Shi
+=01/1865365	Ama-gun
+=01/1865696	Aichi-gun
+=01/7369797	Kiyosu Shi
+=01/7369798	Aisai Shi
+=01/7369799	Iwakura Shi
+=01/7369800	Kitanagoya Shi
+=01/7369801	Takahama Shi
+=01/7369802	Toyohashi Shi
+=01/9405857	Ama-Shi
+=02	Akita
+=02/1854681	Oga Shi
+=02/1855401	Nikaho-shi
+=02/2110459	Yuzawa Shi
+=02/2110504	Yokote Shi
+=02/2111153	Semboku-gun
+=02/2111935	Minamiakita-gun
+=02/2112235	Kitaakita-gun
+=02/2113122	Akita Shi
+=02/2127468	Yamamoto-gun
+=02/2128783	Ōdate-shi
+=02/2128864	Noshiro Shi
+=02/2129593	Kazuno Shi
+=02/2129594	Kazuno-gun
+=02/7443147	Ogachi-gun
+=02/7443149	Daisen Shi
+=02/7443155	Katagami Shi
+=02/7443156	Kitaakita-shi
+=02/7443160	Yuri-honjō Shi
+=02/9035660	Semboku-shi
+=03	Aomori
+=03/2127674	Towada Shi
+=03/2128134	Shimokita-gun
+=03/2128302	Sannohe Gun
+=03/2129089	Mutsu Shi
+=03/2129224	Minamitsugaru Gun
+=03/2129393	Kuroishi Shi
+=03/2129525	Kitatsugaru Gun
+=03/2129754	Kamikita-gun
+=03/2130056	Hirosaki Shi
+=03/2130088	Higashitsugaru-gun
+=03/2130200	Hachinohe Shi
+=03/2130225	Goshogawara Shi
+=03/2130654	Aomori Shi
+=03/7439929	Nakatsugaru Gun
+=03/7439934	Hirakawa Shi
+=03/7439937	Misawa Shi
+=03/7439944	Tsugaru Shi
+=03/8534376	Nishitsugaru-gun
+=04	Chiba
+=04/1849185	Urayasu-shi
+=04/1850520	Tateyama Shi
+=04/1855071	Noda-shi
+=04/1856183	Nagareyama-shi
+=04/1857552	Matsudo Shi
+=04/1859468	Kimitsu Shi
+=04/1861964	Ichikawa Shi
+=04/1863711	Futtsu Shi
+=04/1863903	Funabashi-shi
+=04/1864901	Awa-gun
+=04/2110578	Yachiyo Shi
+=04/2110747	Tomisato-shi
+=04/2110773	Tōgane Shi
+=04/2110982	Sodegaura-shi
+=04/2111017	Shiroi-shi
+=04/2111171	Katori-shi
+=04/2111211	Sambu-gun
+=04/2111215	Sakura Shi
+=04/2111683	Narita Shi
+=04/2111686	Narashino Shi
+=04/2111854	Mobara Shi
+=04/2112318	Katori-gun
+=04/2112330	Kashiwa Shi
+=04/2112386	Kamogawa-shi
+=04/2112445	Kamagaya Shi
+=04/2112557	Isumi-gun
+=04/2112602	Inzai-shi
+=04/2112631	Imba-gun
+=04/2112663	Ichihara Shi
+=04/2112994	Chōshi Shi
+=04/2112997	Chōsei-gun
+=04/2113012	Chiba Shi
+=04/2113074	Asahi Shi
+=04/2113162	Abiko Shi
+=04/7465520	Yotsukaidō Shi
+=04/7465521	Minamibōsō Shi
+=04/7465522	Sōsa Shi
+=04/7465523	Sanmu Shi
+=04/7465524	Isumi Shi
+=04/7465528	Ōamishirasato-shi
+=04/8304237	Kisarazu Shi
+=04/8304238	Yachimata Shi
+=04/9062338	Katsuura-shi
+=05	Ehime
+=05/10861187	Seiyo Shi
+=05/1849041	Uwajima-shi
+=05/1853240	Saijō Shi
+=05/1853424	Ōzu-shi
+=05/1854782	Ochi-gun
+=05/1855138	Nishiuwa-gun
+=05/1855422	Niihama Shi
+=05/1857121	Minamiuwa-gun
+=05/1857456	Matsuyama-shi
+=05/1859256	Kitauwa-gun
+=05/1859338	Kita-gun
+=05/1861141	Iyo-gun
+=05/1861143	Iyo-shi
+=05/1926017	Yawatahama-shi
+=05/1926135	Imabari-shi
+=05/6691620	Tōon-shi
+=05/6691622	Kamiukena-gun
+=05/7406319	Shikoku-chūō Shi
+=06	Fukui
+=06/1849587	Tsuruga Shi
+=06/1854517	Ōi-gun
+=06/1854843	Obama-shi
+=06/1854875	Nyū-gun
+=06/1859762	Katsuyama Shi
+=06/1861716	Imadate-gun
+=06/1863982	Fukui-shi
+=06/7465770	Yoshida Gun
+=06/7465771	Nanjō-gun
+=06/7465772	Mikata-gun
+=06/7465773	Mikatakaminaka-gun
+=06/7467384	Ōno Shi
+=06/7467385	Awara-shi
+=06/7467386	Echizen Shi
+=06/7467387	Sakai-shi
+=06/8304246	Sabae Shi
+=07	Fukuoka
+=07/12324191	Nakagawa
+=07/1848086	Yukuhashi Shi
+=07/1848572	Yanagawa Shi
+=07/1848578	Yame Shi
+=07/1848579	Yame-gun
+=07/1851268	Tagawa Shi
+=07/1851269	Tagawa-gun
+=07/1854000	Ōnojō Shi
+=07/1854055	Onga-gun
+=07/1854081	Ōmuta Shi
+=07/1854385	Ōkawa-shi
+=07/1854627	Ogōri-shi
+=07/1855902	Nakama Shi
+=07/1856443	Munakata-shi
+=07/1858087	Kurume Shi
+=07/1858305	Kuraten-gun
+=07/1859090	Koga-shi
+=07/1859306	Kitakyushu-shi
+=07/1859874	Kasuya-gun
+=07/1859888	Kasuga Shi
+=07/1860814	Kaho-gun
+=07/1861834	Iizuka Shi
+=07/1863955	Fukuoka-shi
+=07/1864394	Dazaifu-shi
+=07/1864573	Chikushino-shi
+=07/1864588	Chikujō-gun
+=07/1864591	Chikugo Shi
+=07/1864660	Buzen-shi
+=07/7406948	Asakura-gun
+=07/7406950	Miyako-gun
+=07/7406951	Mizuma-gun
+=07/7407411	Asakura Shi
+=07/7407412	Fukutsu Shi
+=07/7407413	Kama Shi
+=07/7407415	Miyama Shi
+=07/7407416	Miyawaka Shi
+=07/7407417	Nōgata Shi
+=07/7407420	Ukiha Shi
+=07/9035649	Itoshima-shi
+=08	Fukushima
+=08/1848677	Yama-gun
+=08/1857203	Minamiaizu-gun
+=08/1859317	Kitakata-shi
+=08/1859662	Kawanuma-gun
+=08/1865633	Aizu-wakamatsu Shi
+=08/2110839	Tamura-gun
+=08/2110958	Sukagawa Shi
+=08/2110975	Sōma Shi
+=08/2110976	Sōma-gun
+=08/2111029	Shirakawa Shi
+=08/2111613	Nishishirakawa-gun
+=08/2111654	Nihonmatsu Shi
+=08/2112139	Kōriyama Shi
+=08/2112535	Iwaki-shi
+=08/2112921	Fukushima Shi
+=08/2112978	Date-shi
+=08/2112979	Date-gun
+=08/2113158	Adachi-gun
+=08/7451488	Futaba-gun
+=08/7451501	Higashishirakawa-gun
+=08/7451502	Ishikawa-gun
+=08/7451503	Iwase-gun
+=08/7451504	Ōnuma-gun
+=08/7451517	Minamisōma Shi
+=08/9035647	Tamura-shi
+=08/9035648	Motomiya-shi
+=09	Gifu
+=09/1850200	Toki Shi
+=09/1850890	Takayama Shi
+=09/1851192	Tajimi Shi
+=09/1852765	Seki-shi
+=09/1854700	Ōgaki Shi
+=09/1855750	Nakatsugawa Shi
+=09/1856506	Motosu-gun
+=09/1856666	Mizunami Shi
+=09/1857051	Mino-kamo Shi
+=09/1860188	Kani-gun
+=09/1860193	Kani Shi
+=09/1860326	Kamo-gun
+=09/1860734	Kakamigahara Shi
+=09/1860766	Kaizu-shi
+=09/1863085	Hashima-gun
+=09/1863639	Gifu Shi
+=09/1863645	Gero-shi
+=09/1863710	Fuwa-gun
+=09/1864208	Ena-shi
+=09/1865323	Ampachi-gun
+=09/7418819	Ibi-gun
+=09/7418821	Yōrō-gun
+=09/7419031	Gujō Shi
+=09/7419032	Hida Shi
+=09/7419033	Mino Shi
+=09/7419034	Mizuho Shi
+=09/7419035	Motosu Shi
+=09/7419036	Yamagata Shi
+=10	Gunma
+=10/1850090	Tomioka-shi
+=10/1850653	Tano-gun
+=10/1850994	Takasaki Shi
+=10/1852593	Shibukawa-shi
+=10/1852846	Sawa-gun
+=10/1853626	Ōta-shi
+=10/1853946	Ōra-gun
+=10/1857842	Maebashi Shi
+=10/1859339	Kitagumma-gun
+=10/1860108	Kanra-gun
+=10/1861435	Isesaki Shi
+=10/7453747	Agatsuma-gun
+=10/7453748	Tone-gun
+=10/7453835	Annaka Shi
+=10/7453836	Fujioka Shi
+=10/7453839	Kiryū Shi
+=10/7453841	Midori Shi
+=10/7453843	Numata Shi
+=10/7453849	Tatebayashi Shi
+=11	Hiroshima
+=11/1848699	Yamagata-gun
+=11/1849812	Toyota-gun
+=11/1850858	Takehara-shi
+=11/1853661	Ōtake-shi
+=11/1853990	Onomichi-shi
+=11/1856691	Miyoshi Shi
+=11/1857327	Mihara Shi
+=11/1858288	Kure-shi
+=11/1861022	Jinseki-gun
+=11/1862412	Hiroshima-shi
+=11/1862821	Higashihiroshima Shi
+=11/1863017	Hatsukaichi-shi
+=11/1863914	Fukuyama Shi
+=11/1864151	Fuchū-shi
+=11/1865442	Aki-gun
+=11/7372274	Aki-takata Shi
+=11/7372275	Shōbara-shi
+=11/7372276	Sera-gun
+=11/8740425	Etajima-shi
+=12	Hokkaido
+=12/11497558	Kamikawa-gun (Tokachi)
+=12/11497755	Kamikawa-gun (Teshio no kuni)
+=12/2038726	Okushiri-gun
+=12/2127415	Yūbari Shi
+=12/2127440	Yoichi-gun
+=12/2127513	Wakkanai Shi
+=12/2127544	Utashinai Shi
+=12/2127730	Tomamae Gun
+=12/2127732	Tomakomai Shi
+=12/2127817	Teshio Gun
+=12/2127895	Takikawa Shi
+=12/2127954	Sunagawa Shi
+=12/2128201	Shibetsu Shi
+=12/2128291	Sapporo-shi
+=12/2128378	Rumoi Shi
+=12/2128405	Rishiri Gun
+=12/2128418	Rebun Gun
+=12/2128570	Otaru Shi
+=12/2128812	Obihiro Shi
+=12/2128892	Noboribetsu Shi
+=12/2128971	Nemuro-shi
+=12/2129098	Muroran Shi
+=12/2129370	Kushiro Shi
+=12/2129532	Kitami Shi
+=12/2129597	Kayabe-gun
+=12/2129758	Kamikawa-gun (Ishikari)
+=12/2129763	Kamiiso-gun
+=12/2129779	Kameda-gun
+=12/2129864	Iwanai-gun
+=12/2129869	Iwamizawa Shi
+=12/2130044	Hiyama-gun
+=12/2130058	Hiroo-gun
+=12/2130184	Hakodate Shi
+=12/2130304	Furano Shi
+=12/2130331	Fukagawa Shi
+=12/2130385	Eniwa-shi
+=12/2130402	Ebetsu Shi
+=12/2130419	Date-shi
+=12/2130449	Chitose Shi
+=12/2130533	Bibai Shi
+=12/2130609	Ashibetsu Shi
+=12/2130628	Asahikawa-shi
+=12/2130704	Akabira Shi
+=12/2130724	Abuta-gun
+=12/2130736	Abashiri Shi
+=12/7428076	Abashiri-gun
+=12/7428077	Akan-gun
+=12/7428078	Akkeshi-gun
+=12/7428079	Ashoro-gun
+=12/7428080	Esashi Gun
+=12/7428081	Furuu-gun
+=12/7428082	Futami-gun
+=12/7428083	Hidaka-gun
+=12/7428084	Horoizumi-gun
+=12/7428085	Ishikari-gun
+=12/7428086	Isoya-gun
+=12/7428087	Kabato-gun
+=12/7428088	Kasai-gun
+=12/7428089	Katō-gun
+=12/7428090	Kawakami-gun
+=12/7428091	Kudō-gun
+=12/7428092	Mashike-gun
+=12/7428093	Matsumae-gun
+=12/7428094	Menashi-gun
+=12/7428095	Monbetsu Gun
+=12/7428096	Nakagawa Gun
+=12/7428097	Nakagawa-gun
+=12/7428099	Nishi-gun
+=12/7428101	Rumoi Gun
+=12/7428102	Samani-gun
+=12/7428103	Saru-gun
+=12/7428104	Setana-gun
+=12/7428105	Shakotan-gun
+=12/7428106	Shari-gun
+=12/7428107	Shibetsu-gun
+=12/7428108	Shimamaki-gun
+=12/7428109	Shiranuka-gun
+=12/7428110	Shiraoi-gun
+=12/7428111	Sorachi-gun
+=12/7428112	Sōya Gun
+=12/7428113	Suttsu-gun
+=12/7428114	Tokachi-gun
+=12/7428115	Tokoro-gun
+=12/7428117	Uryū Gun
+=12/7428118	Usu-gun
+=12/7428119	Yamakoshi-gun
+=12/7428120	Yūbari-gun
+=12/7428121	Yūfutsu-gun
+=12/7429513	Hokuto Shi
+=12/7429514	Ishikari Shi
+=12/7429515	Monbetsu Shi
+=12/7429516	Nayoro Shi
+=12/8301405	Mikasa Shi
+=12/9072585	Kitahiroshima-shi
+=13	Hyōgo
+=13/11668516	Aioi Shi
+=13/1847945	Tatsuno-shi
+=13/1848845	Yabu-shi
+=13/1849826	Toyooka Shi
+=13/1851005	Takasago Shi
+=13/1851011	Takarazuka Shi
+=13/1851159	Taka-gun
+=13/1852830	Sayō-gun
+=13/1855132	Nishiwaki Shi
+=13/1855204	Nishinomiya Shi
+=13/1859161	Kōbe Shi
+=13/1859671	Kawanishi Shi
+=13/1859755	Kawanabe-gun
+=13/1860701	Kako-gun
+=13/1860702	Kakogawa Shi
+=13/1861308	Itami Shi
+=13/1862022	Ibo-gun
+=13/1862625	Himeji Shi
+=13/1864981	Ashiya Shi
+=13/1865383	Amagasaki Shi
+=13/1865406	Akō Shi
+=13/1865409	Akō-gun
+=13/1865470	Akashi Shi
+=13/7370808	Kanzaki-gun
+=13/7370809	Mikata-gun
+=13/7370810	Sumoto Shi
+=13/7370811	Miki Shi
+=13/7370812	Ono Shi
+=13/7370813	Sanda Shi
+=13/7370814	Kasai Shi
+=13/7370815	Tanba-Sasayama-shi
+=13/7370816	Tanba Shi
+=13/7370817	Minamiawaji Shi
+=13/7370818	Asago Shi
+=13/7370819	Awaji Shi
+=13/7370820	Shisō Shi
+=13/7370821	Katō Shi
+=14	Ibaraki
+=14/1848088	Yūki Shi
+=14/1848093	Yūki-gun
+=14/1852162	Shimotsuma Shi
+=14/1852883	Sashima-gun
+=14/1859082	Koga Shi
+=14/2110701	Tsuchiura-shi
+=14/2110728	Toride Shi
+=14/2111256	Ryūgasaki Shi
+=14/2111741	Naka-shi
+=14/2111742	Naka-gun
+=14/2111899	Mito Shi
+=14/2112115	Kuji-gun
+=14/2112231	Kitaibaraki Shi
+=14/2112334	Kashima-shi
+=14/2112342	Kasama Shi
+=14/2112399	Kamisu-shi
+=14/2112616	Inashiki-gun
+=14/2112704	Hitachi Shi
+=14/2112705	Hitachi-ōta Shi
+=14/2112766	Higashiibaraki-gun
+=14/6950859	Moriya-shi
+=14/7452677	Bandō Shi
+=14/7452678	Chikusei Shi
+=14/7452680	Hitachi-ōmiya Shi
+=14/7452799	Hokota Shi
+=14/7452800	Ishioka Shi
+=14/7452801	Itako Shi
+=14/7452802	Jōsō Shi
+=14/7452804	Namegata Shi
+=14/7452805	Omitama Shi
+=14/7452807	Takahagi Shi
+=14/7452808	Tsukuba-mirai Shi
+=14/7452809	Tsukuba Shi
+=14/7452810	Ushiku Shi
+=14/8304033	Hitachinaka Shi
+=14/8304034	Inashiki Shi
+=14/8304035	Sakuragawa Shi
+=14/8741149	Kasumigaura Shi
+=14/9072668	Kitasoma-gun
+=15	Ishikawa
+=15/1848973	Wajima Shi
+=15/1851337	Suzu Shi
+=15/1854977	Nonoichi-shi
+=15/1855000	Nomi Gun
+=15/1858904	Komatsu Shi
+=15/1860240	Kanazawa-shi
+=15/1860811	Kahoku Gun
+=15/1860845	Kaga Shi
+=15/1863340	Hakui Shi
+=15/7467838	Hakui Gun
+=15/7467839	Hōsu Gun
+=15/7467840	Kashima Gun
+=15/7467879	Nanao Shi
+=15/7467880	Kahoku Shi
+=15/7467881	Hakusan Shi
+=15/7467882	Nomi Shi
+=16	Iwate
+=16/11497023	Isawa-gun
+=16/2110604	Waga-gun
+=16/2110732	Tōno Shi
+=16/2110852	Takizawa-shi
+=16/2111005	Shiwa-gun
+=16/2111528	Ōfunato-shi
+=16/2111833	Morioka Shi
+=16/2111883	Miyako Shi
+=16/2112223	Kitakami Shi
+=16/2112264	Kesen-gun
+=16/2112424	Kamihei-gun
+=16/2112441	Kamaishi Shi
+=16/2112655	Ichinoseki-shi
+=16/2112822	Hanamaki Shi
+=16/2128940	Ninohe Shi
+=16/2128941	Ninohe-gun
+=16/2129400	Kunohe-gun
+=16/2129423	Kuji Shi
+=16/7441804	Iwate-gun
+=16/7441805	Nishiiwai Gun
+=16/7441806	Shimohei-gun
+=16/7441808	Hachimantai Shi
+=16/7441816	Ōshū Shi
+=16/7441817	Rikuzen-takata Shi
+=17	Kagawa
+=17/1847982	Zentsūji Shi
+=17/1851095	Takamatsu Shi
+=17/1851654	Shōzu-gun
+=17/1853186	Sakaide Shi
+=17/1855768	Nakatado-gun
+=17/1856906	Mitoyo Shi
+=17/1857664	Marugame Shi
+=17/1859337	Kita-gun
+=17/1860119	Kan’onji Shi
+=17/1860835	Kagawa-gun
+=17/7391347	Higashikagawa Shi
+=17/7391348	Ayauta-gun
+=17/9036694	Sanuki-shi
+=18	Kagoshima
+=18/1850587	Tarumizu Shi
+=18/1851576	Soo Gun
+=18/1852587	Shibushi-shi
+=18/1852852	Satsuma Gun
+=18/1853737	Ōshima-gun
+=18/1855201	Nishinoomote Shi
+=18/1857710	Makurazaki Shi
+=18/1860823	Kagoshima Shi
+=18/1861090	Izumi Shi
+=18/1862007	Ibusuki Shi
+=18/1865399	Akune Shi
+=18/1865649	Aira Gun
+=18/1865650	Aira Shi
+=18/7383987	Amami Shi
+=18/7383988	Hioki Shi
+=18/7383990	Ichiki-kushikino Shi
+=18/7383991	Isa Shi
+=18/7383992	Kirishima Shi
+=18/7383993	Minamikyushu Shi
+=18/7383994	Minamisatsuma Shi
+=18/7383995	Satsuma-sendai Shi
+=18/7383996	Soo Shi
+=18/7383997	Izumi-gun
+=18/7383998	Kagoshima-gun
+=18/7383999	Kimotsuki Gun
+=18/8300556	Kanoya Shi
+=18/8714932	Kumage-gun
+=19	Kanagawa
+=19/1847999	Zama Shi
+=19/1848308	Yokosuka Shi
+=19/1848350	Yokohama Shi
+=19/1848595	Yamato-shi
+=19/1853293	Sagamihara-shi
+=19/1854744	Odawara-shi
+=19/1855966	Naka-gun
+=19/1856849	Miura Shi
+=19/1856851	Miura-gun
+=19/1858593	Kōza-gun
+=19/1859635	Kawasaki-shi
+=19/1860670	Kamakura Shi
+=19/1861448	Isehara Shi
+=19/1862461	Hiratsuka Shi
+=19/1863429	Hadano-shi
+=19/1864091	Fujisawa Shi
+=19/1864622	Chigasaki Shi
+=19/1864864	Ayase Shi
+=19/1864928	Atsugi Shi
+=19/1865009	Ashigarashimo-gun
+=19/1865011	Ashigarakami-gun
+=19/7468160	Aikō-gun
+=19/7470888	Zushi Shi
+=19/7470889	Ebina
+=19/7470890	Minamiashigara Shi
+=20	Kochi
+=20/1849927	Tosa-shimizu Shi
+=20/1849928	Tosa Shi
+=20/1851029	Takaoka-gun
+=20/1851387	Susaki-shi
+=20/1855637	Nankoku Shi
+=20/1856197	Nagaoka Gun
+=20/1856389	Muroto Shi
+=20/1859127	Kōchi Shi
+=20/1863048	Hata-gun
+=20/1865426	Aki Shi
+=20/1865443	Aki Gun
+=20/1865726	Agawa-gun
+=20/7405897	Sukumo Shi
+=20/7405898	Shimanto Shi
+=20/7405899	Kōnan Shi
+=20/7405900	Kami Shi
+=21	Kumamoto
+=21/1848441	Yatsushiro Shi
+=21/1848443	Yatsushiro-gun
+=21/1849062	Uto Shi
+=21/1850743	Tamana Shi
+=21/1850744	Tamana-gun
+=21/1857206	Minamata Shi
+=21/1858418	Kumamoto Shi
+=21/1859488	Kikuchi Shi
+=21/1859490	Kikuchi-gun
+=21/1862350	Hitoyoshi Shi
+=21/1864973	Aso-shi
+=21/1864975	Aso-gun
+=21/1865168	Arao Shi
+=21/1865358	Amakusa Shi
+=21/1865360	Amakusa Gun
+=21/7412705	Ashikita-gun
+=21/7412706	Kamimashiki-gun
+=21/7412708	Kuma-gun
+=21/7412709	Shimomashiki-gun
+=21/7413150	Yamaga Shi
+=21/7413151	Kamiamakusa Shi
+=21/7413152	Uki Shi
+=21/7413153	Kōshi Shi
+=22	Kyoto
+=22/1848224	Yosa-gun
+=22/1849362	Uji Shi
+=22/1851574	Sōraku-gun
+=22/1856196	Nagaokakyō Shi
+=22/1857764	Maizuru Shi
+=22/1857906	Kyōto Shi
+=22/1859202	Kizugawa-shi
+=22/1860633	Kameoka Shi
+=22/1860951	Jōyō Shi
+=22/1864008	Fukuchiyama Shi
+=22/1864872	Ayabe Shi
+=22/7412122	Funai-gun
+=22/7412123	Kuse-gun
+=22/7412124	Otokuni-gun
+=22/7412125	Tsuzuki-gun
+=22/7412197	Miyazu Shi
+=22/7412199	Yawata Shi
+=22/7412200	Kyōtango Shi
+=22/7412201	Nantan Shi
+=22/7412210	Kyōtanabe Shi
+=23	Mie
+=23/1848370	Yokkaichi-shi
+=23/1848873	Watarai-gun
+=23/1849544	Tsu-shi
+=23/1850342	Toba-shi
+=23/1851345	Suzuka-shi
+=23/1852464	Shima Shi
+=23/1853513	Owase Shi
+=23/1856290	Nabari-shi
+=23/1857355	Mie-gun
+=23/1857496	Matsuzaka-shi
+=23/1857965	Kuwana-shi
+=23/1857966	Kuwana-gun
+=23/1858408	Kumano Shi
+=23/1859297	Kitamuro-gun
+=23/1861434	Ise Shi
+=23/1861901	Iga-shi
+=23/7417702	Inabe-gun
+=23/7417703	Minamimuro-gun
+=23/7417704	Taki-gun
+=23/7417710	Inabe Shi
+=23/7417711	Kameyama Shi
+=24	Miyagi
+=24/12324190	Tomiya-shi
+=24/2110755	Tome Shi
+=24/2111014	Shiroishi Shi
+=24/2111045	Shiogama Shi
+=24/2111130	Shibata-gun
+=24/2111147	Sendai Shi
+=24/2111817	Motoyoshi Gun
+=24/2111889	Miyagi Gun
+=24/2112074	Kurokawa-gun
+=24/2112092	Kurihara Shi
+=24/2112261	Kesennuma Shi
+=24/2112306	Katta-gun
+=24/2112525	Iwanuma-shi
+=24/2112574	Ishinomaki Shi
+=24/7446984	Igu-gun
+=24/7446985	Kami-gun
+=24/7446986	Oshika Gun
+=24/7446987	Tōda Gun
+=24/7446988	Watari-gun
+=24/7446990	Higashimatsushima Shi
+=24/7446991	Kakuda Shi
+=24/7447001	Ōsaki Shi
+=24/8303940	Natori Shi
+=24/8303941	Tagajō Shi
+=25	Miyazaki
+=25/1853223	Saito Shi
+=25/1855094	Nobeoka Shi
+=25/1855473	Nichinan Shi
+=25/1856706	Miyazaki-shi
+=25/1856774	Miyakonojō Shi
+=25/1858035	Kushima Shi
+=25/1858599	Kōyu-gun
+=25/1862036	Hyūga Shi
+=25/1862717	Higashiusuki-gun
+=25/1864313	Ebino-shi
+=25/7413964	HIgashimorokata Gun
+=25/7413965	Kitamorokata Gun
+=25/7413967	Nishimorokata Gun
+=25/7413968	Nishiusuki-gun
+=25/7413970	Kobayashi Shi
+=26	Nagano
+=26/10629642	Azumino-Shi
+=26/1849427	Ueda Shi
+=26/1851356	Suzaka-shi
+=26/1851362	Suwa Shi
+=26/1851367	Suwa-gun
+=26/1852001	Shiojiri-shi
+=26/1852186	Shimotakai-gun
+=26/1852253	Shimominochi-gun
+=26/1852309	Shimoina-gun
+=26/1853055	Saku Shi
+=26/1854184	Ōmachi-shi
+=26/1854378	Okaya Shi
+=26/1855829	Nakano Shi
+=26/1856209	Nagano Shi
+=26/1857141	Minamisaku-gun
+=26/1857516	Matsumoto Shi
+=26/1858856	Komoro Shi
+=26/1858938	Komagane Shi
+=26/1859278	Kitasaku-gun
+=26/1859364	Kitaazumi Gun
+=26/1860414	Kamitakai-gun
+=26/1860552	Kamiina-gun
+=26/1861606	Ina Shi
+=26/1861837	Iiyama Shi
+=26/1861858	Iida Shi
+=26/1862841	Higashichikuma Gun
+=26/1863187	Hanishina-gun
+=26/1864555	Chino Shi
+=26/1864613	Chiisakata-gun
+=26/7416552	Kamiminochi-gun
+=26/7416554	Kiso-gun
+=26/7417078	Chikuma Shi
+=26/7417079	Tōmi Shi
+=27	Nagasaki
+=27/1852895	Sasebo Shi
+=27/1855163	Nishisonogi-gun
+=27/1856152	Nagasaki Shi
+=27/1857159	Minamimatsuura Gun
+=27/1857466	Matsuura Shi
+=27/1859301	Kitamatsuura-gun
+=27/1861758	Iki Shi
+=27/1862734	Higashisonigi-gun
+=27/7418804	Gotō Shi
+=27/7418805	Hirado Shi
+=27/7418806	Minamishimabara Shi
+=27/7418807	Ōmura Shi
+=27/7418808	Saikai Shi
+=27/7418809	Shimabara Shi
+=27/7418810	Tsushima Shi
+=27/7418811	Unzen Shi
+=27/8301120	Isahaya Shi
+=28	Nara
+=28/1848164	Yoshino-gun
+=28/1848592	Yamatotakada-shi
+=28/1848602	Yamatokōriyama-shi
+=28/1849448	Uda-gun
+=28/1850395	Tenri-shi
+=28/1852501	Shiki-gun
+=28/1853062	Sakurai-shi
+=28/1855604	Nara-shi
+=28/1859955	Kashiba-shi
+=28/1861747	Ikoma-shi
+=28/1861748	Ikoma-gun
+=28/1863538	Gose Shi
+=28/1863590	Gojō-shi
+=28/7411375	Kitakatsuragi-gun
+=28/7411376	Takaichi-gun
+=28/7411377	Yamabe-gun
+=28/7412211	Katsuragi Shi
+=28/7412212	Uda Shi
+=28/9036699	Kashihara-shi
+=29	Niigata
+=29/1849786	Tsubame Shi
+=29/1850218	Tōkamachi-shi
+=29/1852604	Shibata Shi
+=29/1852957	Santō-gun
+=29/1852981	Sanjō Shi
+=29/1853313	Sado Shi
+=29/1854443	Ojiya-shi
+=29/1855274	Nishikanbara-gun
+=29/1855427	Niigata Shi
+=29/1856195	Nagaoka Shi
+=29/1856876	Mitsuke Shi
+=29/1859323	Kitakambara-gun
+=29/1859907	Kashiwazaki Shi
+=29/1860308	Kamo Shi
+=29/1860992	Jōetsu Shi
+=29/1861238	Iwafune-gun
+=29/1862804	Higashikambara-gun
+=29/1863539	Gosen Shi
+=29/1865200	Myoko-shi
+=29/7468155	Minamikanbara-gun
+=29/7468157	Minamiōnuma-gun
+=29/7468158	Nakaōnuma-gun
+=29/7468159	Kariwa-gun
+=29/7468177	Murakami Shi
+=29/7468178	Itoigawa Shi
+=29/7468179	Agano Shi
+=29/7468180	Uonuma Shi
+=29/7468181	Minamiuonuma Shi
+=29/7468182	Tainai Shi
+=30	Oita
+=30/1849092	Usuki Shi
+=30/1849160	Usa Shi
+=30/1849659	Tsukumi-shi
+=30/1850823	Taketa Shi
+=30/1853234	Saiki Shi
+=30/1854480	Ōita-shi
+=30/1855742	Nakatsu Shi
+=30/1858008	Kusu-gun
+=30/1859233	Kitsuki Shi
+=30/1862367	Hita Shi
+=30/1864667	Bungo-takada Shi
+=30/7279571	Kunisaki-shi
+=30/7414041	Hayami-gun
+=30/7414042	Higashikunisaki-gun
+=30/7414050	Beppu Shi
+=30/7414051	Bungo-ōno Shi
+=30/8739980	Yufu-shi
+=31	Okayama
+=31/1849518	Tsuyama Shi
+=31/1849672	Tsukubo-gun
+=31/1850139	Tomata-gun
+=31/1850741	Tamano Shi
+=31/1851133	Takahashi Shi
+=31/1854380	Okayama Shi
+=31/1854770	Oda-gun
+=31/1857232	Mimasaka-shi
+=31/1858309	Kurashiki Shi
+=31/1858395	Kume-gun
+=31/1859776	Katsuta-gun
+=31/1859989	Kasaoka Shi
+=31/1864698	Bizen Shi
+=31/1865049	Asakuchi-gun
+=31/7405219	Aida-gun
+=31/7405220	Kaga-gun
+=31/7405221	Maniwa-gun
+=31/7405222	Wake-gun
+=31/7405223	Ibara Shi
+=31/7405224	Sōja Shi
+=31/7405225	Niimi Shi
+=31/7405226	Setouchi Shi
+=31/7405227	Akaiwa Shi
+=31/7405228	Maniwa Shi
+=31/7405229	Asakuchi Shi
+=32	Osaka
+=32/1848519	Yao-shi
+=32/1850033	Tondabayashi Shi
+=32/1850907	Takatsuki Shi
+=32/1851123	Takaishi Shi
+=32/1851482	Suita Shi
+=32/1852523	Shijonawate
+=32/1852642	Settsu Shi
+=32/1852716	Sennan-gun
+=32/1853167	Sakai Shi
+=32/1853897	Osaka-shi
+=32/1855493	Neyagawa Shi
+=32/1856974	Mishima-gun
+=32/1857043	Minoo Shi
+=32/1857170	Minamikawachi-gun
+=32/1857563	Matsubara-shi
+=32/1859382	Kishiwada Shi
+=32/1859747	Kawachi-nagano Shi
+=32/1859848	Katano Shi
+=32/1859912	Kashiwara-shi
+=32/1860764	Kaizuka Shi
+=32/1860870	Kadoma Shi
+=32/1861089	Izumi Shi
+=32/1861094	Izumiōtsu Shi
+=32/1861785	Ikeda Shi
+=32/1862032	Ibaraki Shi
+=32/1862538	Hirakata Shi
+=32/1862751	Higashiōsaka Shi
+=32/1863185	Hannan Shi
+=32/1863476	Habikino-shi
+=32/1864125	Fujiidera-shi
+=32/1864413	Daitō Shi
+=32/7391698	Izumisano Shi
+=32/7391699	Ōsaka-sayama Shi
+=32/7391700	Sennan Shi
+=32/7391701	Toyonaka Shi
+=32/7391703	Senboku-gun
+=32/8300631	Moriguchi Shi
+=32/8714934	Toyono Gun
+=33	Saga
+=33/1849903	Tosu Shi
+=33/1850771	Taku Shi
+=33/1850832	Takeo Shi
+=33/1853274	Saga Shi
+=33/1854650	Ogi-shi
+=33/1855238	Nishimatsuura-gun
+=33/1856784	Miyaki-gun
+=33/1859936	Kashima
+=33/1862779	Higashimatsuura-gun
+=33/7391354	Fujitsu-gun
+=33/7391355	Imari Shi
+=33/7391356	Kanzaki-gun
+=33/7391357	Kanzaki Shi
+=33/7391358	Kishima-gun
+=33/7391363	Ureshino Shi
+=33/8300623	Karatsu Shi
+=34	Saitama
+=34/10942180	Konosu-Shi
+=34/11668552	Yashio-shi
+=34/1848902	Warabi-shi
+=34/1848915	Wakō-shi
+=34/1849187	Saitama-shi
+=34/1849586	Tsurugashima-shi
+=34/1850180	Tokorozawa-shi
+=34/1850300	Toda-shi
+=34/1851882	Shiraoka-shi
+=34/1852833	Sayama-shi
+=34/1853207	Sakado Shi
+=34/1854369	Okegawa-shi
+=34/1855405	Niiza-shi
+=34/1856987	Misato Shi
+=34/1857143	Minamisaitama Gun
+=34/1858728	Koshigaya Shi
+=34/1859316	Kitakatsushika Gun
+=34/1859369	Kitaadachi-gun
+=34/1859584	Kazo-shi
+=34/1859726	Kawaguchi-shi
+=34/1859739	Kawagoe Shi
+=34/1861469	Iruma-shi
+=34/1861470	Iruma-gun
+=34/1862192	Honjō Shi
+=34/1862655	Hiki-gun
+=34/1862777	Higashimatsuyama Shi
+=34/1863058	Hasuda-shi
+=34/1863182	Hannō-shi
+=34/1863481	Gyōda Shi
+=34/1864030	Fukaya-shi
+=34/1864112	Fujimi-shi
+=34/1864636	Chichibu-gun
+=34/1865056	Asaka-shi
+=34/7458572	Kodama-gun
+=34/7458573	Ōsato-gun
+=34/7464121	Chichibu Shi
+=34/7464122	Hanyū Shi
+=34/7464123	Sōka Shi
+=34/7464124	Kuki-shi
+=34/7464125	Kitamoto Shi
+=34/7464126	Satte Shi
+=34/7464127	Yoshikawa Shi
+=34/7464128	Fujimino Shi
+=34/8304212	Kumagaya Shi
+=34/8304213	Kasukabe Shi
+=34/8304214	Ageo Shi
+=34/8304215	Shiki Shi
+=34/9881554	Hidaka-shi
+=35	Shiga
+=35/1848489	Yasu-shi
+=35/1853408	Rittō-shi
+=35/1853552	Ōtsu Shi
+=35/1854152	Ōmi-hachiman Shi
+=35/1856237	Nagahama Shi
+=35/1856568	Moriyama Shi
+=35/1858063	Kusatsu Shi
+=35/1858739	Konan-shi
+=35/1858984	Kōka-shi
+=35/1862635	Hikone Shi
+=35/1863686	Gamō-gun
+=35/1864254	Echi-gun
+=35/6822197	Higashiōmi-shi
+=35/7394802	Maibara-shi
+=35/7394806	Inukami-gun
+=35/8740424	Takashima-shi
+=36	Shimane
+=36/1854361	Oki-gun
+=36/1854750	Ōda Shi
+=36/1854781	Ōchi Gun
+=36/1857549	Matsue Shi
+=36/1857590	Masuda Shi
+=36/1861082	Izumo Shi
+=36/1863308	Hamada Shi
+=36/1863519	Gōtsu Shi
+=36/7392547	Ishii Gun
+=36/7392548	Nita Gun
+=36/7392549	Kanoashi Gun
+=36/7392557	Unnan Shi
+=36/7392558	Yasugi Shi
+=37	Shizuoka
+=37/1848772	Yaizu Shi
+=37/1851274	Tagata-gun
+=37/1851376	Susono Shi
+=37/1851401	Suntō-gun
+=37/1851714	Shizuoka Shi
+=37/1852349	Shimoda-shi
+=37/1854181	Omaezaki-shi
+=37/1854900	Numazu-shi
+=37/1856971	Mishima Shi
+=37/1859485	Kikugawa-shi
+=37/1860327	Kamo-gun
+=37/1861167	Iwata Shi
+=37/1863288	Hamamatsu Shi
+=37/1863397	Haibara-gun
+=37/1863526	Gotenba Shi
+=37/1863944	Fukuroi Shi
+=37/1864089	Fuji Shi
+=37/1864104	Fujinomiya Shi
+=37/1864131	Fujieda Shi
+=37/1864943	Atami-shi
+=37/7418312	Shūchi-gun
+=37/7418320	Izunokuni-shi
+=37/7418321	Makinohara Shi
+=37/7418322	Shimada-shi
+=37/8301106	Itō Shi
+=37/8301107	Kakegawa Shi
+=37/8301108	Kosai Shi
+=37/9036693	Izu-shi
+=38	Tochigi
+=38/1848775	Yaita Shi
+=38/1849052	Utsunomiya Shi
+=38/1851957	Shioya-gun
+=38/1852170	Shimotsuga-gun
+=38/1853473	Oyama Shi
+=38/1859750	Kawachi-gun
+=38/1860097	Kanuma Shi
+=38/1861696	Nikko-shi
+=38/1865004	Ashikaga Shi
+=38/2111324	Ōtawara Shi
+=38/2111674	Nasu-gun
+=38/2111835	Mooka-shi
+=38/2112845	Haga-gun
+=38/7453512	Nasu-karasuyama Shi
+=38/7453513	Nasu-shiobara Shi
+=38/7453516	Sakura Shi
+=38/7453517	Sano Shi
+=38/7453590	Tochigi Shi
+=39	Tokushima
+=39/10172903	Naruto-shi
+=39/1850156	Tokushima Shi
+=39/1856299	Myōzai Gun
+=39/1856695	Miyoshi-gun
+=39/1858900	Komatsushima Shi
+=39/1859771	Katsuura Gun
+=39/1860803	Kaifu Gun
+=39/1861303	Itano-gun
+=39/1864902	Awa-shi
+=39/1865306	Anan Shi
+=39/7406321	Mima Gun
+=39/7406322	Myōdō Gun
+=39/7406323	Naka Gun
+=39/7406324	Yoshinogawa Shi
+=39/7406325	Mima Shi
+=39/7406326	Miyoshi Shi
+=40	Tokyo
+=40/1850731	Tama Shi
+=40/1851306	Tachikawa Shi
+=40/1851451	Sumida-ku
+=40/1851510	Suginami-ku
+=40/1852083	Shinjuku-ku
+=40/1852140	Shinagawa-ku
+=40/1852582	Shibuya-ku
+=40/1852675	Setagaya-ku
+=40/1853655	Ōta-ku
+=40/1853724	Ōshima Shichō
+=40/1854160	Ōme-shi
+=40/1855156	Nishitama-gun
+=40/1855502	Nerima-ku
+=40/1855848	Nakano-ku
+=40/1856366	Musashino-shi
+=40/1856368	Musashi-murayama Shi
+=40/1856786	Miyake Shichō
+=40/1856942	Mitaka-shi
+=40/1857091	Minato-ku
+=40/1857420	Meguro-ku
+=40/1857869	Machida Shi
+=40/1858346	Kunitachi Shi
+=40/1858665	Kōtō-ku
+=40/1858941	Komae-shi
+=40/1858962	Kokubunji Shi
+=40/1859087	Koganei-shi
+=40/1859115	Kodaira-shi
+=40/1859211	Kiyose-shi
+=40/1859308	Kita-ku
+=40/1859779	Katsushika Ku
+=40/1861322	Itabashi-ku
+=40/1861634	Inagi-shi
+=40/1862576	Hino Shi
+=40/1862703	Higashiyamato Shi
+=40/1862768	Higashi-murayama-shi
+=40/1862785	Higashikurume-shi
+=40/1863251	Hamura-shi
+=40/1863453	Hachijō Shichō
+=40/1863780	Fussa Shi
+=40/1864148	Fuchū-shi
+=40/1864242	Edogawa Ku
+=40/1864487	Chūō Ku
+=40/1864514	Chōfu-shi
+=40/1864529	Chiyoda-ku
+=40/1865187	Arakawa Ku
+=40/1865425	Akishima Shi
+=40/1865750	Adachi Ku
+=40/2111520	Ogasawara Shichō
+=40/7475133	Bunkyō-ku
+=40/7475134	Taitō-ku
+=40/7475135	Toshima-ku
+=40/8304374	Akiruno Shi
+=40/8304375	Hachiōji Shi
+=40/8304376	Nishitōkyō-shi
+=41	Tottori
+=41/1848276	Yonago Shi
+=41/1848416	Yazu-gun
+=41/1849887	Tottori Shi
+=41/1850247	Tōhaku-gun
+=41/1853173	Sakaiminato Shi
+=41/1853248	Saihaku-gun
+=41/1862590	Hino Gun
+=41/7392255	Kurayoshi Shi
+=41/7392260	Iwami-gun
+=42	Toyama
+=42/1849235	Uozu Shi
+=42/1849870	Toyama Shi
+=42/1850038	Tonami Shi
+=42/1851028	Takaoka Shi
+=42/1852239	Shimoniikawa Gun
+=42/1853505	Oyabe Shi
+=42/1855693	Namerikawa-shi
+=42/1855873	Nakaniikawa Gun
+=42/1858253	Kurobe Shi
+=42/1861653	Imizu Shi
+=42/1862610	Himi Shi
+=42/7391183	Nanto Shi
+=43	Wakayama
+=43/1848936	Wakayama Shi
+=43/1850706	Tanabe Shi
+=43/1852105	Shingū Shi
+=43/1855225	Nishimuro-gun
+=43/1860774	Kaisō-gun
+=43/1860782	Kainan Shi
+=43/1861287	Ito-gun
+=43/1862767	Higashimuro-gun
+=43/1862875	Hidaka-gun
+=43/1863079	Hashimoto Shi
+=43/1865121	Arida Shi
+=43/1865123	Arida-gun
+=43/7411112	Gobō Shi
+=43/7411113	Iwade Shi
+=43/7411114	Kinokawa Shi
+=44	Yamagata
+=44/1849562	Tsuruoka Shi
+=44/1853136	Sakata Shi
+=44/1855187	Nishiokitama-gun
+=44/1862730	Higashitagawa-gun
+=44/2110496	Yonezawa Shi
+=44/2110552	Yamagata Shi
+=44/2111061	Shinjō Shi
+=44/2111245	Sagae-shi
+=44/2111620	Nishimurayama-gun
+=44/2111692	Nan'yō Shi
+=44/2111778	Nagai-shi
+=44/2111805	Murayama Shi
+=44/2111850	Mogami-gun
+=44/2112407	Kaminoyama-shi
+=44/2112756	Higashiokitama-gun
+=44/2112760	Higashimurayama-gun
+=44/7450014	Higashine Shi
+=44/7450018	Obanazawa Shi
+=44/7450462	Akumi-gun
+=44/7450463	Kitamurayama-gun
+=44/7450466	Tendō Shi
+=45	Yamaguchi
+=45/1848548	Yanai Shi
+=45/1848678	Yamaguchi Shi
+=45/1849494	Ube Shi
+=45/1852222	Shimonoseki Shi
+=45/1853738	Ōshima-gun
+=45/1856090	Nagato Shi
+=45/1857072	Mine Shi
+=45/1858484	Kuga Gun
+=45/1858497	Kudamatsu Shi
+=45/1861209	Iwakuni Shi
+=45/1862301	Hofu Shi
+=45/1862667	Hikari Shi
+=45/1863413	Hagi Shi
+=45/1865762	Abu-gun
+=45/7392999	San'yō-onoda Shi
+=45/7393001	Shūnan Shi
+=45/8740711	Kumage-gun
+=46	Yamanashi
+=46/1848648	Yamanashi Shi
+=46/1849406	Uenohara-shi
+=46/1849556	Tsuru Shi
+=46/1853562	Ōtsuki Shi
+=46/1855121	Nishiyatsushiro-gun
+=46/1855362	Nirasaki Shi
+=46/1857168	Minamikoma-gun
+=46/1859096	Kōfu-shi
+=46/1859260	Kitatsuru-gun
+=46/1864076	Fuji-yoshida Shi
+=46/7415908	Minamitsuru-gun
+=46/7415909	Nakakoma-gun
+=46/7415914	Minami Alps Shi
+=46/7415915	Hokuto Shi
+=46/7415916	Fuefuki Shi
+=46/7415917	Kōshū Shi
+=46/7415926	Chūō Shi
+=46/9062326	Kai-shi
+=47	Okinawa
+=47/1848816	Yaeyama-gun
+=47/1849184	Urasoe Shi
+=47/1850107	Tomigusuku-shi
+=47/1852456	Shimajiri-gun
+=47/1854344	Okinawa Shi
+=47/1855990	Nakagami-gun
+=47/1856030	Naha Shi
+=47/1856061	Nago Shi
+=47/1858371	Kunigami-gun
+=47/1861279	Itoman Shi
+=47/1861412	Ishigaki-shi
+=47/1863626	Ginowan Shi
+=47/7415817	Miyako-gun
+=47/7415819	Miyakojima Shi
+=47/7415820	Nanjō Shi
+=47/7415821	Uruma Shi
+Tokyo	35.69	139.69	40	Edo|Tochiu|Tocio|Tokija|Tokijas|Tokio|Toquio|dokyo|dong jing|dong jing dou|dong-gyeong|tokeiyw|toki'o|tokkiyo|twkyw|twqyw
+Yokohama	35.43	139.65	19/1848350	Iokogama|Jakagama|Jokohama|Jokohamo|Jokokhama|Yokohama-shi|Yokohamashi|heng bang|heng bang shi|heng bin shi|yoa koa ha ma|yokohama si|ywkwhama|ywqwhmh
+Osaka	34.69	135.50	32/1853897	Osaacke|Osaca|Osaca - da ban shi|Osaka-shi|Osako|Oszaka|awsaka|awzaka|da ban|da ban shi|oosakashi|osaka si|xo sa ka|ywsaka
+Nagoya	35.18	136.91	01/1856053	Nagoia|Nagoja|Nagojo|Nagoya City|Nagoya-shi|Naqoya|ming gu wu|ming gu wu shi|na ngoa ya|naghwya|nagoya si|nagoyashi|nagwya  aychy|ngwyh
+Sapporo	43.07	141.35	12/2128291	Sapara|Saporas|Saporo|Sapporo-chhi|Sapporo-shi|Sapporoshi|Sapporum|Szapporo|capporo|sabwrw|sap poa roa|sapwrw|saspolo si|sypwrw|zha huang|zha huang shi
+Fukuoka	33.60	130.42	07/1863955	Fucuoca|Fukuoka-shi|Fukuokashi|Fukuoko|Hukuoka|fu gang|fu gang shi|fwkwka|hukuoka si
+Kawasaki	35.52	139.72	19/1859635	Cita de Kawasaki|Kauasaki|Kavasaki|Kavasakis|Kavaszaki|Kawasaki City|Kawasaki Si|Kawasaki-chhi|chuan qi|chuan qi shi|gawasaki si|kawasaky|kawasaky  kanagawa|kha wa saki
+Kobe	34.69	135.18	13/1859161	Kobe-chhi|Kobe-shi|Kobeh|Kobeo|Kompe|Lungsod ng Kobe|gobe si|kaube|kho bea|kope|koubeshi|kwbh|qwbh|shen hu|shen hu shi
+Kyoto	35.02	135.75	22/1857906	Kejuots|Kijota|Kiotas|Kioto|Kjoto|Kyoto-shi|Kyotu|Kyotum|Lungsod ng Kyoto|Quioto|gyoto si|jing dou|jing dou shi|kheiyw toa|ki'oto|kiyoto|kiyotto|kyeattea|kyouto|kyoutoshi|kywtw|qywtw
+Saitama	35.91	139.66	34/1849187	saytama
+Hiroshima	34.40	132.45	11/1862412	Chirosima|Hiroshima-shi|Hiroshimashi|Hirosima|Hirosimo|Hiroszima|Hiroxima|Hiroxima - guang dao shi|Khiroshima|Khirosima|canghwad hi roa chi ma|guang dao|guang dao shi|hi ro chi ma|hilosima si|hyrwshyma|hyrwsymh
+Sendai	38.27	140.87	24/2111147	Sendai-shi|Sendaishi|Sendaj|xian tai|xian tai shi
+Chiba	35.60	140.12	04/2113012	Chiba-shi|Chibashi|Ciba|Tiba|jiba si|qian ye|qian ye shi|tshyba
+Kitakyushu	33.85	130.85	07/1859306	Kita-Kjushju|Kitakiusiu|Kitakjushju|Kitakjushu|Kitakjusju|Kitakjusu|Kitakyuesue|Kitakyusyu|Kitakyüşü|Pak-kiu-chiu-chhi|bei jiu zhou|bei jiu zhou shi|gitakyusyu si|khi ta kiw chu|kytakywshw|kytakywshw  fwkwywka
+Setagaya	35.64	139.65	40/1852675	Setagaja|Setagaya City|shi tian gu|shi tian gu qu
+Sakai	34.58	135.47	32/1853167	Sacaia|Sacaium|jie|jie shi|sakai si
+Niigata	37.92	139.04	29/1855427	Niahi-niigata|Nigita|nigata si|niigatashi|xin xi|xin xi shi
+Hamamatsu	34.70	137.73	37/1863288	Hamamacu|Hamamatsu City|Hamamatsu-shi|Hamamatu|Hamamatu-chhi|Khamamacu|bang song|bang song shi|bin song shi|ha ma masu|hamamasseu si|hamamatsw|hamamatsw  shyzwywka
+Ōta	35.56	139.72	40/1853655	Ota City|Ota-ku|da tian qu
+Kumamoto	32.81	130.69	21/1858418	Kumamoto-shi|gumamoto si|kumamotoshi|xiong ben|xiong ben shi
+Aihara	35.60	139.32	19/1853293	Aikhara|Sagamihara|xiang yuan
+Okayama	34.65	133.93	31/1854380	Okajama|Okayama-shi|Okayamashi|gang shan|gang shan shi|okayama si
+Sagamihara	35.57	139.24	19/1853293	Sagamikhara|saghamyhara|xiang mo yuan
+Edogawe	35.69	139.87	40/1864242	Edogave|Edogawa|Edogawa City|jiang hu chuan qu
+Adachi	35.76	139.81	40/1865750	Adachi City|zu li|zu li qu
+Shizuoka	34.98	138.38	37/1851714	Lungsod ng Shizuoka|Shidzuoka|Shizuoka-shi|Shizuokashi|Siduoka|Sidzuok|Sidzuoka|Sizuoka|Sizuoka-chhi|chisu xoa ka|jing gang|jing gang shi|shyzwka|shyzwywka|sijeuoka si|sijhu'oka
+Honchō	35.70	139.99	04/1863903	Funabashi|Funabasi|Furabeshi|Hunabasi|Hunabasi-chhi|ben ding|chuan qiao|chuan qiao shi|fu naba chi|fwnabashy|fwnabashy  chyba|hunabasi si
+Kawaguchi	35.81	139.71	34/1859726	Kauaguchi|Kavaguchi|Kavagucis|Kavaguti|Kavaquci|Kawaguti-chhi|Kawagutsi|chuan kou|chuan kou shi|gawaguchi si|kawaghwtshy|kawagwchy  saytama|kawagwchy  sayytama|kha wangu chi
+Kagoshima	31.57	130.55	18/1860823	Kagoshima-shi|Kagoshimashi|Kagosima|gagosima si|kaghwshyma|lu er dao|lu er dao shi|lu r dao shi
+Suginami	36.20	140.28	14/7452800	Suginami City|shan bing
+Itabashi	35.75	139.71	40/1861322	Itabashi-ku|Itabashicho|Itabashimachi|ban qiao|itabashiku|tabashi City
+Hachiōji	35.66	139.32	40/8304375	Hachiouji|Haciodzis|Haciogi|Hatiozi|Hatiozi-chhi|Khachiodzhi|Khachiodzi|Khatiodzi|ba wang zi|ba wang zi shi|ha chi xo ci|hachioji si|hatshywwjy
+Kotō	32.78	130.75	21/1858418	Koto City|hu dong|jiang dong qu|kotou
+Himeji	34.82	134.70	13/1862625	Hime|Himeci|Himedi|Himegi|Himezi|Himezi-chhi|Khimedzhi|Khimedzi|Khimehdzi|Khimeđi|hi mea ci|himeji si|hymgy|hymyjy|ji lu shi|zhen lu
+Utsunomiya	36.57	139.88	38/1849052	Ucunomija|Utsunomiya-shi|Utsunomiyashi|usseunomiya si|yu dou gong|yu dou gong shi
+Matsuyama	33.84	132.77	05/1857456	Macujama|Matsujama|Matsuyama-shi|Matuyama|Matuyama-chhi|masseuyama si|masu ya ma|matsuyamashi|matswyama|matswyama  ahymh|song shan|song shan shi
+Matsudo	35.78	139.90	04/1857552	Macudo|Matudo-chhi|masseudo si|masu doa|matswdw|matswdw  chyba|song hu|song hu shi
+Ichikawa	35.73	139.91	04/1861964	Ichikava|ayshykawa|shi chuan
+Higashiosaka	34.67	135.58	32/1862751	Higashi-osaka|Higasiosaka|Khigashiosaka|Osaca Orientalis|dong da ban|dong da ban shi|higasiosaka si|hyghashywsaka  awsaka
+Nishinomiya	34.72	135.33	13/1855204	Nishinomiya-hama|Nisinomija|xi gong|xi gong bang|xi gong shi
+Kurashiki	34.58	133.77	31/1858309	Kurasiki|Kurasiki-chhi|Kurasyiki|cang fu|cang fu shi|gulasiki si|khu ra chiki|kwrashyky  awkayama
+Ōita	33.23	131.60	30/1854480	Oita-shi|Oitashi|da fen|da fen shi|oita si|ooita|ooitashi
+Fukuyama	34.48	133.37	11/1863914	Fukujama|Hukuyama|Hukuyama-chhi|fu ku ya ma|fu shan|fu shan shi|fwkwyama|fwkwyama  hyrwshyma|hukuyama si
+Kanazawa	36.60	136.62	15/1860240	Canasava|Kanadzava|Kanazaua|Kanazawa-shi|Kanazawa-si|Kanazawashi|ganajawa si|jin ze|jin ze shi
+Amagasaki	34.72	135.42	13/1865383	ni qi|ni qi shi
+Katsushika	35.73	139.85	40/1859779	Kacushika|Katsushika City|Katsushika-ku|ge shi|ge shi qu
+Fujisawa	35.35	139.48	19/1864091	Fudzhisava|Fudzisava|Fujisava|Huzisawa-chhi|Pudyisawa|fu ci sa wa|fwjysawa|fwjysawa  kanagawa|hujisawa si|teng ze|teng ze shi
+Kashiwa	35.86	139.98	04/2112330	Kashiva|Kasiva|Kasiwa-chhi|bai|bai shi|gasiwa si|kashywa|kashywa  chyba|kha chi wa
+Machida	35.54	139.45	40/1857869	Macida|Matida|Matida-chhi|ding tian|ding tian shi|ma chi da|machida si|machyda  twkyw|matshyda|ting tian shi
+Toyota	35.08	137.15	01/1849809	Koromo|Tojoota khot|Tojota|Toyoda|Toyota i Aichi|Toyota-chhi|doyota si|feng tian shi|li tian|li tian shi|thoa yoa ta|twywta|twywta  aychy
+Shinagawa	33.64	133.01	05/6691622	Shinagava|Shinagawa City|pin chuan qu
+Takamatsu	34.33	134.05	17/1851095	Takamacu|Takamatsu-shi|Takamatsushi|Takamatu|Takamatu-chhi|dakamasseu si|gao song|gao song shi|takamastu|takamatsw|takamatsw  kagawa|tha ka masu
+Toyama	36.70	137.22	42/1849870	Tojama|Toyama-shi|Toyamashi|fu shan|fu shan shi
+Yokosuka	35.28	139.67	19/1848308	Iakosuka|Jokosuka|Yokosuka-chhi|heng xu he|heng xu he shi|yoa koa suk a|yokoseuka si|ywkwska  knagwa|ywkwswka|ywkwswka  kanagawa|ywqwswqh
+Nagasaki	32.75	129.88	27/1856152	Nagasacium|Nagasaki-shi|Nagasakis|Nagasakishi|Nagasako|Nagaszaki|Nangasaque|nagasaki si|nagazaky|naghasaky|najazaky|zhang qi|zhang qi shi
+Hirakata	34.81	135.65	32/1862538	Khirakata|hilakata si|hyrakata  awsaka|mei fang|mei fang shi
+Gifu	35.42	136.76	09/1863639	Gifu City|Gifu-shi|Gihu|gifushi|gihu si|qi fu|qi fu shi
+Toyonaka	34.78	135.47	32/7391701	Tojonaka|li zhong
+Miyazaki	31.92	131.42	25/1856706	Mijadzaki|Miyazaki-shi|Miyazakishi|gong qi|gong qi shi
+Suita	34.76	135.52	32/1851482	Suika|Suita-chhi|Sujta|chui tian|chui tian shi|seu-ita si|suxi ta|swyta  awsaka|swyyta  awsaka
+Okazaki	34.95	137.17	01/1854373	Aichi|Okadzaki|Okasaki|Okazaki-chhi|awkazaky|awkazaky  aychy|gang qi|gang qi shi|okajaki si|xoa ka saki
+Ichinomiya	35.30	136.80	01/1861940	Ichinomija|Itinomija|Itinomiya|Itinomiya-chhi|Owari-ichinomiya|achynwmya  aychy|aychynwmya  aychy|aytshynwmya|ichinomiya si|xi chi noa mi ya|yi gong|yi gong shi
+Toyohashi	34.77	137.38	01/7369802	Toekhasi|Tojohashi|Tojokhashi|Tojokhasi|Toyohashi-shi|Toyohasi|Toyohasi-chhi|Toyohasyi|doyohasi si|feng qiao shi|li qiao|li qiao shi|thoa yoa ha chi|twywhashy  aychy|twywhashy  aytshy
+Minato	34.22	135.15	43/1848936	Shimminatocho|Shinkomachi|cou
+Takasaki	36.33	139.02	10/1850994	Takasaki-chhi|dakasaki si|gao qi|gao qi shi|takasaky|takasaky  gwnma|tha ka saki
+Nagano	36.65	138.18	26/1856209	Nagano-shi|Naganoshi|zhang ye|zhang ye shi
+Nara-shi	34.69	135.80	28/1855604	Nara|nai liang|nai liang shi|nala si|narashi
+Iwaki	37.05	140.88	08/2112535	Banjsingz Si|Iuaki|Ivaki|Iwaki-chhi|aywaky  fwkwshyma|iwaki shi|iwaki si|lwaky|pan cheng|pan cheng shi|xi waki
+Wakayama	34.23	135.17	43/1848936	Vakajama|Wakayama-shi|Wakayamashi|he ge shan|he ge shan shi
+Kawagoe	35.91	139.49	34/1859739	Kavagoe|Kavagoeh|Kawagoe-chhi|chuan yue|chuan yue shi|gawago-e si|kawaghwyh|kawagwyh  saytama|kha wa ngoa xea
+Takatsuki	34.85	135.62	32/1850907	Takacuki|Takatuki|gao gui|gao gui shi
+Shinjuku	35.69	139.71	40/1852083	Shinjuku City|xin su|xin su qu
+Koshigaya	35.89	139.79	34/1858728	Koshigaja|Kosigaja|Kosigaya-chhi|Kosyigaya|gosigaya si|khoa chi nga ya|kwshygaya  saytama|kwshygaya  sayytama|kwshyghaya|yue gu|yue gu shi
+Ōtsu	35.00	135.87	35/1853552	Ocu|Otsu-shi|Otsushi|Otu|Otu-chhi|atsw  shyga|awtsw|da jin|da jin shi|ootsu|ootsushi|osseu si|xosu
+Nakano	35.70	139.67	40/1855848	Kvartalo Nakano|Nakanas|Nakano City|Nakano-khu|Rajon Nakano|na ka noa|nakano gu|nakanw|nakanw  twkyw|zhong ye|zhong ye qu
+Tokorozawa	35.80	139.47	34/1850180	Tokorodzava|Tokorosawa|Tokorozaua|Tokorozava|Tokorozawa-chhi|dokolojawa si|suo ze|suo ze shi|thoa koa roa sa wa|twkwrwzawa|twkwrwzawa  saytama|twkwrwzawa  sayytama
+Asahikawa	43.77	142.36	12/2130628	Asahikava|Asahikawa-chhi|Asakhikava|asahikawa si|asahykawa|asahykawa  hwkaydw|xa sa hi kawa|xu chuan|xu chuan shi
+Maebashi	36.40	139.08	10/1857842	Maebashi-shi|Maebashishi|Maebasi|Maehbasi|ma-ebasi si|qian qiao|qian qiao shi
+Kita	35.75	139.73	40/1859308	Kita City|Kita-ku|bei|bei qu
+Kochi	33.55	133.53	20/1859127	Kochi-shi|Kochin|Kochishi|Koci|Koti|gao zhi|gao zhi shi|kouchi|kouchishi
+Kōriyama	37.40	140.38	08/2112139	Ginqsan Si|Korijama|Koriyama-chhi|goliyama si|jun shan|jun shan shi|kho ri ya ma|kwryama|kwryama  fwkwshyma|kwryyama  fwkwshyma
+Naha	26.21	127.68	47/1856030	Nafa|Naha-shi|Nahashi|Nakha|Nawa|na ba|na ba shi|naha si|nhh
+Kasugai	35.25	136.97	01/1859890	Kasugai-chhi|Kasugaj|chun ri jing|chun ri jing shi|gaseugai si|kaswgay|kaswgay  aychy|kaswgayy  aychy|kaswghay|khasu ngi
+Akita	39.72	140.12	02/2113122	Akita-shi|akita si|akyta|qiu tian|qiu tian shi
+Yokkaichi	34.97	136.62	23/1848370	Jokaichi|Jokaici|Jokkaichi|Jokkaiti|Yokkaiti|Yokkaiti-chhi|Yokkaitsi|si ri|si ri shi shi|yk ki chi|yoskaichi si|ywkaychy|ywkaytshy|ywkychy
+Akashi	34.66	135.01	13/1865470	Akasi|Akasi-chhi|Akasis|Akasyi|akashy|akashy  hywgw|akasi si|ming shi|ming shi shi|xa ka chi
+Kurume	33.32	130.52	07/1858087	Kurume-chhi|gulume si|jiu liu mi|jiu liu mi shi|khuru mea|kwrwmh  fwkwywka|kwrwmy|kwrwmy  fwkwka
+Toshima	35.76	139.74	40/1859308	Toshima City|li dao
+Aomori	40.82	140.73	03/2130654	Aomori-shi|Aomorishi|aomoli si|awmwry|qing sen|qing sen shi
+Fukushima	37.75	140.47	08/2112921	Fukushima-shi|Fukushimashi|Fukusima|Furukawa|Hukusima|fu dao|fu dao shi
+Morioka	39.70	141.15	16/2111833	Morioka-chhi|Morioka-shi|Moriokashi|moa ri xoa ka|molioka si|mwrywka|mwrywka  aywath|sheng gang|sheng gang shi
+Meguro	35.63	139.70	40/1857420	Meguro City|mu hei|mu hei qu
+Sumida	35.73	139.82	40/1851451	Sumida City|Sumidacho|Sumidamachi|mo tian
+Ibaraki	34.82	135.57	32/1862032	Ibaragi|Ibaraki-chhi|abaraky|aybaraky  awsaka|ci cheng shi|ci mu|ci mu shi|ibalaki si|xiba raki
+Ichihara	35.52	140.08	04/2112663	Ichikhara|Icihara|Itihara-chhi|Itikhara|aychyhara  chyba|aytshyhara|ichihala si|shi yuan shi|xi chi ha ra|yuan
+Hakodate	41.78	140.74	12/2130184	Hakodate-chhi|Hokodate|Khakodate|Khakodateh|ha koa da tea|hakodate si|hakwdath|hakwdath  hwkaydw|han guan|han guan shi
+Tsu	34.73	136.52	23/1849544	Tsu-shi|Tsushi|jin|jin shi|sseu si
+Yao	34.62	135.60	32/1848519	Jao|Yaocho|ba wei|ba wei shi
+Kakogawachō-honmachi	34.77	134.83	13/1860702	Kakogava|Kakogawa|gakogawa si|jia gu chuan ding ben ding|jia gu chuan shi
+Mito	36.35	140.45	14/2111899	Mito-shi|Mitoshi|shui hu|shui hu shi
+Tokushima	34.07	134.57	39/1850156	Tokushima - de dao shi|Tokushima-shi|Tokushimashi|Tokusima|de dao|de dao shi|dokusima si
+Nagaoka	37.45	138.85	29/1856195	Nagaoka-chhi|na nga xoa ka|nagaoka si|nagawka  nygata|nagaywka  nygata|naghawka|zhang gang|zhang gang shi
+Shimonoseki	33.96	130.94	45/1852222	Simanaseki|Simonoseki|Simonoseki-chhi|chi moa noa seaki|shymwnwsky|shymwnwsky  yamagwchy|shymwnwsyky  yamagwchy|simonoseki si|xia guan shi
+Fuchū	35.67	139.48	40/1864148	fu zhong
+Fukui-shi	36.06	136.22	06/1863982	Fukui|Fukuj|fu jing|fu jing shi|fukuishi
+Minato City	35.66	139.75	40/1857091	Minato|gang qu
+Hiratsuka	35.33	139.34	19/1862461	Hiracuka|Hiratuka|Hiratuka-chhi|Khiracuka|hi ra suk a|hilasseuka si|hyratswka|hyratswka  kanagawa|ping zhong|ping zhong shi
+Sōka	35.84	139.80	34/7464123	Sok|cao jia
+Yamagata	38.23	140.37	44/2110552	Jamagata|Yamagata-shi|Yamagatashi|shan xing|shan xing shi
+Fuji	35.17	138.68	37/1864089	Foutzi|Fudzhi|Fudzi|Fudzis|Huzi-chhi|fu ci|fu shi|fu shi shi|fwjy|fwjy  shyzwywka|fywjy  shyzwka|huji si|phuji
+Sasebo	33.17	129.73	27/1852895	Saseba|Sasebo-chhi|Sasebum|Saseho|sa sea boa|sasebo si|sasybw|sasybw  nagasaky|ssbw|zuo shi bao|zuo shi bao shi
+Chigasaki	35.34	139.40	19/1864622	Chigaraki|Cigasakis|Tigasaki|Tigasaki-chhi|chi nga saki|chygasaky  kanagawa|jigasaki si|mao qi shi|maoke qi|maoke qi shi|tshyghasaky
+Chōfu	35.66	139.55	40/1864514	Chofugaoka|diao buke qiu
+Yamato	35.47	139.45	19/1848595	Jamato|da he
+Tsukuba	36.08	140.12	14/7452809	Cukuba|Tsukuba-kenkyugakuen-toshi|Tukuba-chhi|sseukuba si|suku ba|tsukuba shi|tswkwba|tswkwba  aybaraky|zhu bo|zhu bo shi
+Matsumoto	36.23	137.97	26/1857516	Fukase|Fukashi|Macumoto|Matumoto|Matumoto-chhi|Shonai|masseumoto si|masu moa toa|matswmwtw|matswmwtw  naganw|song ben|song ben shi
+Bunkyo	35.53	139.42	19/1853293	Bunkjo|Bunkyo City|Bunkyo-ku|wen jing
+Hachinohe	40.50	141.50	03/2130200	Khachinokhe|Khacinokhe|ba hu
+Neyagawa	34.77	135.63	32/1855493	Nejagava|Neyagawa-shi|qin wu chuan|qin wu chuan shi
+Saga	33.23	130.30	33/1853274	Saga Japonija|Saga-shi|Sagashi|sa nga|saga si|sagha|zuo he|zuo he shi
+Shibuya	35.66	139.71	40/1852582	Shibuja|Shibuya City|se gu|se gu qu
+Kasukabe	35.98	139.75	34/8304213	Kasukabe-chhi|chun ri bu|chun ri bu shi|gaseukabe si|kaswkabh  saytama|kaswkaby|kha suk a bea|po bi
+Ageo	35.97	139.61	34/8304214	Ageomura|Ageoshimo|shang wei|shang wei shi|shang wei xia
+Takarazuka	34.80	135.36	13/1851011	Takaradzuka|Takarazuka-chhi|bao zhong|bao zhong shi|dakalajeuka si|takarazwka|takarazwka  hywgw|tha ka ra suk a
+Ōta	36.30	139.37	10/1853626	Ota-chhi|awta|awta  gwnma|ota si|tai tian|tai tian shi|xo ta
+Minamirinkan	35.50	139.44	19/1848595	Minami Rinkan Yamato|Minami-rinkan|nan lin jian
+Atsugi	35.44	139.37	19/1864928	Acugi|Atsugicho|Atsuki|Atugi|Atugi-chhi|asseugi si|atswghy|atswgy  kanagawa|hou mu|hou mu ding|hou mu shi|xa sungi
+Arakawa	35.74	139.78	40/1865187	Arakava|Arakawa City|huang chuan|huang chuan qu
+Kure	34.23	132.57	11/1858288	Kure-chhi|gule si|khurea|kwrh  hyrwshyma|kwrshy|qwrh|wu shi
+Isesaki	36.32	139.20	10/1861435	Iseaki|Isehsaki|Isesaki-chhi|Isezaki|asysaky|asysaky  gwnma|isesaki si|xi sea saki|yi shi qi|yi shi qi shi
+Taito	35.71	139.78	40/7475134	Taito City|tai dong|tai dong qu
+Nishi-Tokyo-shi	35.73	139.54	40/8304376	Hoya|Hoya-shi|Nishitokyo|Nishitokyo-shi|Nisitokjo|Tanashi|Tanashi-machi|bao gu shi|tian wu shi|xi dong jing|xi dong jing shi
+Kishiwada	34.47	135.37	32/1859382	Kisivada|Kisiwada|an he tian|an he tian shi|gisiwada si
+Matsue	35.48	133.05	36/1857549	Macue|Macueh|Macuje|Matsu|Matsue-shi|Matsue-su|Matsueshi|Matue|Matue-chhi|masseue si|masu xea|matswa|matswyh|song jiang|song jiang shi
+Nagareyama	35.86	139.90	04/1856183	Nagarejama|Nagareyama-chhi|liu shan|liu shan shi|na ngarea ya ma|nagaleyama si|nagaryama  chyba|nagaryyama  chyba|nagharh yama
+Yachiyo	35.74	140.12	04/2110578	Jachijo|Jatijo|Yatiyo-chhi|ba qian dai|ba qian dai shi|ya chi yoa|yachiyo si|yashyw  chyba|yatshyw|ychyw  chba
+Kodaira	35.73	139.49	40/1859115	xiao ping
+Itami	34.78	135.40	13/1861308	Itami-chhi|Itan|atamy|aytamy  hywgw|itami si|xi ta mi|yi dan|yi dan shi
+Higashihiroshima	34.41	132.74	11/1862821	Khigashikhiroshima|dong guang dao
+Suzuka	34.88	136.58	23/1851345	Kambe|Sudzuka|Susuka|Suzuka-chhi|ling lu|ling lu shi|seujeuka si|swzwka|swzwka  myh
+Kamirenjaku	35.69	139.55	40/1856942	Kami-renjaku|Mitaka|Mitaka-machi|Mitaka-mura|shang lian que
+Kumagaya	36.13	139.39	34/8304212	Kumagai|Kumagaja|Kumagaya-chhi|gumagaya si|khu ma nga ya|kwmagaya  saytama|kwmagaya  sayytama|kwmaghaya|xiong gu|xiong gu shi
+Yamaguchi	34.18	131.47	45/1848678	Jamaguci|Jamaguti|Yamaguchi-shi|Yamaguchishi|Yamaguti|shan kou|shan kou shi|yamaghwtshy|yamaguchi si
+Uji	34.89	135.80	22/1849362	Udyi|Udzhi|Udzi|Udzis|Ugi|Uji-cho|Uzi-chhi|Uđi|awjy  kywtw|uji si|xu ci|yu zhi|yu zhi shi|ywjy
+Hino	35.67	139.40	40/1862576	Hinas|Hino-chhi|Khino|hi noa|hino si|hynw|hynw  twkyw|ri ye|ri ye shi
+Kofu	35.67	138.57	46/1859096	Kofe|Kofu-shi|Kofushi|Kohu|Kohu-chhi|gohu si|jia fu|jia fu shi|kho fu|koufu|koufushi|kwfw|kwfw  yamanashy|qwpw
+Numazu	35.10	138.87	37/1854900	Numadu|Numadzu|Numasu|Numazu-chhi|namazw|nu masu|numajeu si|nwmazw  shyzwka|nwmazw  shyzwywka|zhao jin|zhao jin shi
+Jōetsu	37.15	138.24	29/1860992	Dz'oecu|Dzjoehcu|Joecu|Joetsu-shi|Zyoetu-chhi|co xeasu|jo-esseu si|jwytsw|jwytsw  nygata|jwyytsw  nygata|shang yue|shang yue shi|Đoecu
+Odawara	35.26	139.16	19/1854744	Odauara|Odavara|Odawara-chhi|Ontagouara|awdawara  kanagawa|awdawara  kanaghawa|odawala si|xiao tian yuan|xiao tian yuan shi|xoa da wa ra
+Anjō	34.96	137.08	01/1865293	Andyo|Andz'o|Andzijas|Andzjo|Andzo|Andzso|Anziyan|Anzyo-chhi|an cheng|an cheng shi|anjo si|anjw|anjw  aychy|aynjw|xan co
+Tottori-shi	35.50	134.23	41/1849887	Lungsod ng Tottori|Totori|Totoris|Tottori|Tottori-chhi|Tottori-su|Toturi|dostoli si|niao qu|niao qu shi|tht toa ri|twtwry|twtwry  twtwry
+Toyokawa	34.82	137.40	01/1849840	Tojokava|Toyokawa-chhi|doyokawa si|feng chuan shi|li chuan|li chuan shi|thoa yoa kawa|twywkawa  aychy|twywkawa  aytshy
+Izumi	34.48	135.43	32/1861089	he quan
+Tachikawa	35.71	139.42	40/1851306	Tachikava|li chuan
+Narashino	35.68	140.04	04/2111686	xi zhi ye
+Tomakomai	42.64	141.60	12/2127732	Tomakomai-chhi|Tomakomaj|domakomai si|shan xiao mu|shan xiao mu shi|thoa ma koami|twmakwmay|twmakwmay  hwkaydw
+Hitachi	36.60	140.65	14/2112704	Hidachi|Hitati-chhi|Khitachi|Khitati|hi ta chi|hitachi si|hytachy  aybaraky|hytatshy|ri li|ri li shi
+Sakura	35.72	140.23	04/2111215	Sakura-chhi|sa kura|sakula si|sakwra|sakwra  chyba|zuo cang|zuo cang shi
+Ube	33.94	131.25	45/1849494	Ube-chhi|Ubi|awbh  yamagwchy|ube si|xu bea|yu bu|yu bu shi|ywby
+Kamakura	35.31	139.55	19/1860670	Kamakura-chhi|Komakura|gamakula si|kamakwra|kamakwra  kanagawa|kha ma kura|lian cang|lian cang shi
+Izumo	35.37	132.77	36/1861082	Idzumo|Isumo|Itsumo|Izumo-chhi|ayzwmw|azwmw|chu yun|chu yun shi|ijeumo si|xisu moa
+Urayasu	35.66	139.90	04/1849185	Urajasu|Urayasu-chhi|awrayasw  chyba|pu an shi|ulayaseu si|xu ra yasu|ywrayasw  chyba|ywraysw
+Imabari	34.07	133.00	05/1926135	Imabari-shi|Imabaru-shi|jin zhi
+Takaoka	36.75	137.02	42/1851028	Takaoka-chhi|dakaoka si|gao gang|gao gang shi|takawka|takaywka  twyama
+Nishio	34.87	137.05	01/1855183	Nisio|Nisio-chhi|Nisyio|nisio si|nyshw|nyshyw|nyshyw  aychy|xi wei|xi wei shi
+Chūō	35.67	139.78	40/1864487	Chuo City|zhong yang qu
+Hirosaki	40.59	140.47	03/2130056	Hirosaki-chhi|Hiroszaki|Khirosaki|hi roa saki|hilosaki si|hong qian|hong qian shi|hyrwsaky|hyrwzaky  aywmwry
+Kushiro	42.98	144.37	12/2129370	Kushira|Kushiro  Hokkaido|Kushiro-shi|Kusiras|Kusiro|Kusiro-chhi|Kusyiro|chuan lu|chuan lu shi|gusilo si|khu chi roa|kwshyrw|kwshyrw  hwkaydw|qwsyrw
+Oyama	36.30	139.80	38/1853473	Ojama|Oyama-chhi|awyama|awyama  twchygy|oyama si|xiao shan|xiao shan shi
+Iwata	34.70	137.85	37/1861167	Ivata|Iwata-chhi|awata|aywata  shyzwywka|iwata si|pan tian|pan tian shi|xi wa ta
+Obihiro	42.92	143.20	12/2128812	Obibiro|Obihiro-chhi|Obikhiro|awbyhyrw|awbyhyrw  hwkaydw|dai guang|dai guang shi|obihilo si|xoa bi hi roa
+Niiza	35.82	139.56	34/1855405	Niidza|Niisa|Niiza-chhi|Niza|nija si|nyza|xin zuo|xin zuo shi
+Hadano	35.37	139.22	19/1863429	Hadano-chhi|Hatano|Hatano-machi|Khadano|ha da noa|hadano si|hadanw|hadanw  kanagawa|qin ye|qin ye shi
+Ōgaki	35.35	136.62	09/1854700	Oaki|Ogaki-chhi|awgaky  gyfw|awghaky|da yuan|da yuan shi|ogaki si
+Miyakonojō	31.73	131.07	25/1856774	Mijakonodzh'o|Mijakonodzjo|Mijakonojo|Mijakonođo|Miyakonozyo|Miyakonozyo-chhi|dou cheng|dou cheng shi|mi ya koa noa co|miyakonojo si|myakwnwjw|myakwnwjw  myazaky
+Sayama	35.85	139.41	34/1852833	Irumagawa|Sajama|Sayama-chhi|sayama si|sayama  saytama|xia shan|xia shan shi
+Matsusaka	34.58	136.54	23/1857496	Macusaka|song ban|song ban shi
+Tochigi	36.38	139.73	38/7453590	Lungsod ng Tochigi|Totigi|Totigi-chhi|dochigi si|li mu|li mu shi|twchygy|twtshyghy
+Ueda	36.40	138.28	26/1849427	Oweda|Ueda-chhi|Uehda|awyda  naganw|shang tian|shang tian shi|ueda si|ywyda
+Hitachi-Naka	36.40	140.53	14/8304033	Khitachinaka|Khitatinaka|hitachinaka|hitachinaka shi|hitachinaka-shi
+Katsuta	36.38	140.53	14/8304033	Kacuta
+Kawanishi	34.82	135.42	13	Kauanishi|Kavanishi|Kavanisi|Kawanisi-chhi|chuan xi|chuan xi shi|gawanisi si|kawanyshy|kawanyshy  hywgw
+Noda	35.95	139.87	04/1855071	Noda-Shi|Noda-chhi|noa da|noda si|nwda|nwda  chyba|ye tian|ye tian shi
+Kariya	34.98	136.98	01/1860033	Karija|Kariya-chhi|Kariya-cho|galiya si|karya  aychy|karyya|karyya  aychy|yi gu|yi gu shi
+Higashimurayama	35.75	139.47	40/1862768	Higashi-Murayama|Higashi-Murayama-shi|Khigasimurajama|dong cun shan|dong cun shan shi
+Kukichūō	36.07	139.67	34/7464124	Kuki|jiu xi|jiu xi zhong yang|kukichuuou
+Musashino	35.71	139.56	40/1856366	Musasinas|Musasino|Musasino-chhi|mu sa chi noa|musasino si|mwsashynw|mwsashynw  twkyw|wu cang ye shi|wu zang ye|wu zang ye shi
+Shūnan	34.08	131.83	45/7393001	zhou nan
+Komaki	35.28	136.92	01/1858921	Komaki-chhi|gomaki si|khoa maki|kwmaky|kwmaky  aychy|kwmaky  aytshy|xiao mu|xiao mu shi
+Yonago	35.43	133.33	41/1848276	Jonagas|Jonago|Yonago-chhi|ionago|mi zi|mi zi shi|yonago si|ywnaghw|ywnaghw  twtwry|ywnagw  twtwry
+Tama	35.64	139.47	40/1850731	Tama-chhi|dama si|duo mo|duo mo shi|tama  twkyw|tha ma
+Iruma	35.82	139.37	34/1861469	Iruma-chhi|arwma|ayrwma  saytama|iluma si|ru jian|ru jian shi
+Fujieda	34.87	138.27	37/1864131	Fudziehda|teng zhi|teng zhi shi
+Ashikaga	36.33	139.45	38/1865004	Ashikaga - zu li shi|Asikaga|Asikaga-chhi|ashykaga  twchygy|ashykagha|asikaga si|zu li|zu li shi
+Kakamigahara	35.42	136.87	09/1860734	Kagamigahara|Kagamihara|Kakamigahara-chhi|Kakamigakhara|gakamigahala si|ge wu yuan|ge wu yuan shi|kakamygahara  gyfw|kakamyghhara
+Tsuchiura	36.09	140.21	14/2110701	Cuchiura|tu pu
+Kusatsu	35.02	135.97	35/1858063	Kusacu|Kusatsu-cho|Kusatu|Susatsu|cao jin
+Moriguchi	34.73	135.57	32/8300631	Moriguci|Moriguti|Moriguti-chhi|Morigutsi|moa ringu ci|moliguchi si|mwryghwtshy  awsaka|mwrygwchy  awsaka|shou kou|shou kou shi
+Okinawa	26.34	127.80	47/1854344	Lungsod ng Okinawa|Okinava|Okinawa-chhi|awkynawa|chong sheng shi|chong ying|chong ying shi|mdynt awkynawa|okinawa si|xoa kin a wa
+Misato, Saitama	35.84	139.88	34/1856987	Misato|Misato  Saitama|Misato-chhi|misato si|mysatw|mysatw  saytama|san xiang|san xiang shi
+Asaka	35.80	139.60	34/1865056	Asaka-chhi|asaka si|asaka  saytama|asaky|chao xia|chao xia shi|xa sa ka
+Shimotoda	35.81	139.69	34/1850300	Toda|xia hu tian
+Ishinomaki	38.42	141.30	24/2112574	Ishinomachi|Isinomaki|Isinomaki-chhi|Isyinomaki|ayshynwmaky|ayshynwmaky  myagy|isinomaki si|shi juan|shi juan shi|xi chi noa maki
+Kuwana	35.05	136.67	23/1857965	Kuvana|sang ming|sang ming shi
+Yaizu	34.87	138.32	37/1848772	Jaidzu|Jaizu|Jajdzu|Yaidu|Yaisu|Yaizu Mati|Yaizu-chhi|shao jin|shao jin shi|yaijeu si|yayzw|yayzw  shyzwywka|yyzw  shzwka
+Koga	36.18	139.72	14/1859082	Koga-chhi|goga si|gu he|gu he shi|kwga  aybaraky|kwgha
+Minoh	34.83	135.47	32/1857043	Mino-shi|Minoh City|Minoo|ji mian|ji mian shi
+Ebina	35.38	139.40	19/1858593	Ebina-chhi|Ehbina|abyna|abyna  kanagawa|ebina si|hai lao ming|hai lao ming shi|xea bi na
+Kisarazu	35.38	139.93	04/8304237	Kisaradu|Kisaradzu|Kisarazu-chhi|Kizarazu|gisalajeu si|khi sa rasu|ksarazw  chyba|kysarazw|kysarazw  chyba|mu geng jin|mu geng jin shi
+Isahaya	32.84	130.04	27/8301120	Isahaja|Isahara|Isahaya-chhi|Isakhaja|aysahaya|aysahaya  nagazaky|dong zao|dong zao shi|isahaya si|jian zao|jian zao shi
+Inazawa	35.25	136.78	01/1861601	Inadzava|Inasawa|Inasawacho|Inazava|Inazawa-chhi|Inazawacho|anazawa|anazawa  aychy|aynazawa  aychy|dao ze|dao ze shi|inajawa si
+Ebetsu	43.11	141.55	12/2130402	Ebecu|Ebetu-chhi|Ehbecu|abtsw  hwkaydw|abytsw|ebesseu si|jiang bie|jiang bie shi
+Ōme	35.78	139.24	40/1854160	Ome-chhi|Oume|awmh|awmh  twkyw|ome si|qing mei|qing mei shi|xo mea
+Narita	35.78	140.32	04/2111683	Narita-chhi|cheng tian|cheng tian shi|na ri ta|nalita si|naryta|naryta  chyba
+Tondabayashichō	34.50	135.60	32/1850033	Tondabajashicho|Tondabayashi|fu tian lin|fu tian lin ding|fu tian lin shi
+Sandachō	34.88	135.23	13/7370813	Sanda|san tian ding|sandachou
+Fujinomiya	35.22	138.62	37/1864104	Fudzinomija|Fujimiya|Fujinomija|Huzinomiya-chhi|Omiya|Pudyinomiya|fu ci noa mi ya|fu shi gong|fu shi gong shi|fwjynwmya|hujinomiya si
+Zama	35.49	139.39	19/1847999	Dzama|Sama|Zama-chhi|jama si|sa ma|zama  kanagawa|zuo jian|zuo jian shi
+Ōmuta	33.03	130.45	07/1854081	Omuda|Omuta-chhi|awmwta|awmwta  fwkwywka|da mou tian|da mou tian shi|omuta si
+Abiko	35.87	140.02	04/2113162	abykw  chyba|wo sun zi|wo sun zi shi
+Kadoma	34.74	135.57	32/1860870	Kadoma-chhi|Kadome|gadoma si|kadwma  awsaka|kha doa ma|men zhen|men zhen shi
+Onomichi	34.42	133.20	11/1853990	Onomici|Onomiti|Onomiti-chhi|awnwmychy  hyrwshyma|awnwmytshy|onomichi si|wei dao|wei dao shi
+Matsubara	34.57	135.55	32/1857563	Macubara|song yuan
+Kokubunji	35.70	139.48	40/1858962	Kokubundzi|Kokubundzis|Kokubungi|Kokubunzi-chhi|gokubunji si|guo fen si|guo fen si shi|khoa ku bun ci|kwkwbwnjy|kwkwbwnjy  twkyw
+Iwakuni	34.16	132.22	45/1861209	Ivakuni|Iwakuni-chhi|Ngam-koet-su|awakwny|aywakwny  yamagwchy|iwakuni si|yan guo|yan guo shi
+Ōsaki	38.59	140.97	24/7447001	Osaki-chhi|awsaky|awsaky  myagy|da qi|da qi shi|osaki si
+Seto	35.23	137.10	01/1852647	Seto-chhi|Setu|lai hu|lai hu shi|seto si|stw  aychy|sytw|sytw  aychy
+Iizuka	33.64	130.69	07/1861834	Iidzuka|Iisuka|Iizuka-chhi|Izuka|ayzwka  fwkwywka|fan zhong|fan zhong shi|ijeuka si|lyzwka
+Koganei	35.70	139.51	40/1859087	xiao jin jing
+Tsuruoka	38.72	139.82	44/1849562	Curuoka|Turuoka|Turuoka-chhi|he gang|he gang shi|sseuluoka si|tswrwawka  yamagata|tswrwka
+Uruma	26.38	127.86	47/7415821	Uruma-chhi|awrwma  awkynawa|uluma si|uruma shi|xuru ma|yu liu ma shi|ywrwma  awkynawa
+Kashihara-shi	34.51	135.79	28/9036699	Kashihara|Kasikhara|jiang yuan|jiang yuan shi
+Ise	34.48	136.70	23/1861434	Ise-chhi|Iseh|Udiyamada|Uji|Uji-Yamada|Uziyamada|Yamada|aysh|aysh  myh|ise si|yi shi|yi shi shi
+Kirishima	31.74	130.76	18/7383992	wu dao
+Honmachi	32.50	130.60	21/1848441	Jacushiro|Jacusiro|Jatsushiro|Yatsushiro|Yatsusiro|Yatusiro|Yatusiro-chhi|ba dai shi|ben ding|iatsusiro|yasseusilo si|yatswshyrw|yatswshyrw  kwmamwtw
+Niihama	33.96	133.31	05/1855422	Niihama-chhi|Niikhama|Nijihama|Nikhama|niihama si|nyhama|xin ju bang|xin ju bang shi|xin ju bin shi
+Beppu	33.28	131.50	30/7414050	Behppu|Beppu-chhi|Bepu|bespu si|bie fu|bie fu shi|bpw  awyyta|bybw
+Kashiwara	34.45	135.77	28/1863538	Kashihara|Kashivara|Kashiwabara
+Ikoma	34.68	135.70	28/1861747	Ikoma-chhi|Ikuma|akwma|aykwma  nara|ikoma si|sheng ju|sheng ju shi|xi koa ma
+Nobeoka	32.58	131.67	25/1855094	Nobeoka-chhi|nobe-oka si|nwbywka|yan gang|yan gang shi
+Daitō	34.71	135.62	32/1864413	da dong|daitoushi
+Kitami	43.80	143.89	12/2129532	Kitami-chhi|Kitamis|Kity|Nokkeushi|Nokkeusi|Notsukeushi|Nupukeushi-mura|bei jian|bei jian shi|gitami si|khi ta mi|kytamy|kytamy  hwkaydw
+Aizu-Wakamatsu	37.49	139.95	08/1865633	Aidzuvakamacu|Aizuwakamatsu|hui jin ruo song|hui jin ruo song 
+Kakegawa	34.77	138.02	37/8301107	Kakegaua|Kakegava|Kakegawa-chhi|Kakehgava|gakegawa si|gua chuan|gua chuan shi|kakyghawa
+Handa	34.88	136.93	01/1863204	Handa-chhi|Khanda|Manda|ban tian|ban tian shi|handa si|handa  aychy
+Sano	36.32	139.58	38/7453517	Sana|Sano-chhi|sano si|sanw|sanw  twchygy|zuo ye|zuo ye shi
+Karatsu	33.44	129.97	33/8300623	Karacu|Karatu|Karatu Si|Karatu-chhi|galasseu si|karatsw|karatsw  saga|tang jin|tang jin shi
+Higashikurume	35.75	139.51	40/1862785	Khigashikurume|dong jiu liu mi
+Hōfu	34.05	131.57	45/1862301	Bofu|Bohu|Khofu|fang fu
+Kōnosu	36.07	139.52	34/10942180	hong chao|kounosu
+Nasushiobara	36.98	140.07	38/2111674	Nasu-Siobara|Nasusiobara|Nasusiobara-chhi|na xu yan yuan|na xu yan yuan shi|naseusiobala si|naswshywbara|naswshywbara  twchygy
+Urasoe	26.26	127.73	47/1849184	Urasoeh|pu tian
+Otaru	43.19	141.00	12/2128570	Otaru-chhi|awtarw|awtarw  hwkaydw|otalu si|xiao zun|xiao zun shi|xoa ta ru
+Ichinoseki	38.92	141.13	16/2112655	Icinoseki|Icinosekis|Itinoseki|Itinoseki-chhi|Itschinoseki|atshynwsyky|aychynwsky  aywath|ichinoseki si|yi guan|yi guan shi
+Hatsukaichi	34.35	132.33	11/1863017	Hacukaici|Hatukaiti|Hatukaiti-chhi|Khacukaichi|Khacukaiti|hasseukaichi si|hasu ki chi|hatswkaaychy  hyrwshyma|hatswkayjy|nian ri|nian ri shi shi
+Akishima	35.72	139.38	40/1865425	Akisima|Akisima-chhi|akisima si|akyshyma|akyshyma  twkyw|xaki chi ma|zhao dao|zhao dao shi
+Tōkai	35.02	136.91	01/1850219	dong hai
+Hikone	35.25	136.25	35/1862635	Khikoneh|yan gen|yan gen shi
+Nagahama	35.38	136.27	35/1856237	Nagakhama|zhang bang|zhang bang shi
+Fujimino	35.90	139.52	34/1859739	Fudzimino|Fujimi|fujimi ye
+Ōshū	39.14	141.17	16/7441816	Osiu|Osju|Osu|Osyu-chhi|ao zhou|ao zhou shi|awshw|awshw  aywath|osyu si
+Youkaichi	35.12	136.20	35/6822197	Higashiomi|Joukaichi|Yokaichi-shi|Yokaichicho|Yokkaichi|ba ri shi shi
+Kazo	36.12	139.60	34/1859584	Kadzo|Kaso|Kazo-chhi|gajo si|jia xu|jia xu shi|kazw|kazw  saytama
+Kasuga	33.53	130.46	07/1859888	Kasuga-chhi|chun ri|chun ri shi|gaseuga si|kaswga  fwkwywka|kaswgha
+Matsutō	36.52	136.57	15/7467881	Hakusan|Matto
+Kamagaya	35.77	140.00	04/2112445	Kamagaja|lianke gu
+Marugame	34.28	133.78	17/1857664	Marugame-chhi|Marukame|Maruqame|malugame si|marwgamh  kagawa|marwghamh|wan gui|wan gui shi
+Habikino	34.55	135.59	32/1863476	Habikino-chhi|Khabikino|ha bi ki noa|habikino si|habykynw|yu ye ye|yu ye ye shi
+Kiryū	36.40	139.33	10/7453839	Kiri|Kiriu|Kirju|Kiryu-chhi|gilyu si|kyrw|kyryw  gwnma|tong sheng|tong sheng shi
+Iwatsuki	35.96	139.70	34/1849187	Ivacuki|yan gui
+Komatsu	36.40	136.45	15/1858904	Komacu|Komatu-chhi|gomasseu si|kwmatsw|kwmatsw  ayshykawa|xiao song|xiao song shi
+Mishima	35.12	138.92	37/1856971	Misima|Misima-chhi|Misyima|mi chi ma|misima si|myshyma|myshyma  shyzwywka|san dao|san dao shi
+Tajimi	35.32	137.13	09/1851192	Tadimi|Tadzimi|Tajima|Tajumi|Tazimi|Tazimi-chhi|Tađimi|dajimi si|duo zhi jian|duo zhi jian shi|tajymy ghyfw|tajymy  gyfw
+Inzai	35.83	140.16	04/2112602	Indzaj|Inzai-chhi|anzay|anzayy  chyba|aynzay  chyba|injai si|xin si|yin xi|yin xi shi
+Ikeda	34.82	135.43	32/1861785	chi tian|chi tian shi
+Saijō	33.92	133.18	05/1853240	Saidyo|Saidzo|Saizyo|Saizyo-chhi|Sajdzh'o|Sajdzjo|saijo si|sajyw|sayjw  ahymh|xi tiao|xi tiao shi
+Toride	35.90	140.08	14/2110728	Toride-chhi|Torite|dolide si|qu shou|qu shou shi|thoa ridea|twrydh|twrydh  aybaraky
+Isehara	35.40	139.31	19/1861448	Isekhara|yi shi yuan
+Chikushino-shi	33.50	130.52	07/1864573	Tikusino|chikushino|zhu zi ye|zhu zi ye shi
+Yono	35.88	139.63	34/1849187	Jono|zhong yang qu
+Tsuyama	35.05	134.00	31/1849518	Cujama|Tsujama|Tuyama|Tuyama-chhi|jin shan|jin shan shi|sseuyama si|tswyama|tswyama  awkayama
+Kani	35.40	137.06	09/1860193	Kani-chhi|gani si|kany ghyfw|kany  gyfw|ke er|ke er shi|ke r shi
+Ōnojō	33.54	130.48	07/1854000	Onodyo|Onodzh'o|Onodzjo|Onodzo|Onojyo|Onozyo-chhi|awnjw|awnwjw  fwkwywka|da ye cheng|da ye cheng shi|onojo si
+Kawachi-Nagano	34.44	135.58	32/1859747	Kavachi-Nagano|Kawachinagano|he nei zhang ye
+Iida	35.52	137.82	26/1861858	Ida|Iida-chhi|ayda  naganw|ayyda|fan tian|fan tian shi|ida si|xi da
+Tokuyama	34.05	131.82	45/7393001	Kakuyama|Tokujama
+Kanoya	31.38	130.85	18/8300556	Kanoja|Kanoya-chhi|ganoya si|kanwya|kanwya  kagwshyma|lu wu|lu wu shi
+Chikusei	36.32	139.98	14/7452678	Chikusej|Tikusei-chhi|Tikusej|chykwsy  aybaraky|jikusei si|tshykwsh|zhu xi|zhu xi shi
+Sakado	35.96	139.39	34/1853207	Sakado-chhi|ban hu|ban hu shi|sakado si|sakadw  saytama|sakwdw
+Sakata	38.92	139.85	44/1853136	Sakata-chhi|jiu tian|jiu tian shi|sakata si|sakata  yamagata
+Izumisano	34.42	135.32	32/7391698	Idzumisano|Izumi-Sano|Izumisano-shi|Sano
+Ginowan	26.26	127.76	47/1863626	Chinon|Ginovan|Jinon|ginowan si|yi ye wan|yi ye wan shi
+Saku	36.22	138.48	26/1853055	Saku-chhi|sa ku|saku si|sakw|sakw  naganw|zuo jiu|zuo jiu shi
+Itoshima	33.54	130.18	07/9035649	mi dao
+Kōnan	35.33	136.87	01/1858832	jiang nan
+Chitose	42.82	141.65	12/2130449	Citose|Titose|Titose-chhi|chi toa sea|chytwsh  hwkaydw|jitose si|qian sui|qian sui shi|tshytwzy
+Kameoka	35.00	135.58	22/1860633	Kameoka-chhi|game-oka si|gui gang|gui gang shi|kamywka|kha mea xoa ka
+Munakata	33.80	130.56	07/1856443	zong xiang
+Shibata	37.95	139.33	29/1852604	Sibata|Sibata-chhi|Syibata|shybata|shybata  nygata|sibata si|xin fa tian|xin fa tian shi
+Muroran	42.32	140.99	12/2129098	Muroran-chhi|mu roa rang|mulolan si|mwrwan|mwrwran  hwkaydw|shi lan|shi lan shi
+Shimada	34.82	138.18	37/7418322	Simada|Simada-chhi|Syimada|dao tian|dao tian shi|shymada|shymada  shyzwywka|simada si
+Kamisu	35.90	140.67	14/2112399	Kamisu-chhi|gamiseu si|kamysw|kamysw  aybaraky|shen qi|shen qi shi
+Ōmura	32.92	129.95	27/7418807	Omura-chhi|awmwra|awmwra  nagazaky|da cun|da cun shi|omula si|xo mu ra
+Yotsukaidō	35.65	140.17	04/7465520	si jie dao|si jie dao shi
+Kanuma	36.55	139.73	38/1860097	Kamima|Kanuma-chhi|ganuma si|kanwma|kanwma  twchygy|lu zhao|lu zhao shi
+Hanamaki	39.38	141.12	16/2112822	Hanamaki-chhi|Hanamakis|Khanamaki|ha na maki|hanamaki si|hanamaky|hanamaky  aywath|hua juan|hua juan shi
+Sanjō	37.62	138.95	29/1852981	Sandscho|Sandyo|Sandz'o|Sandze|Sandzjo|Sanzyo|Sanzyo-chhi|Sanđo|san tiao|san tiao shi|sanjo si|sanjw
+Yonezawa	37.91	140.12	44/2110496	Jonedzava|Jonehdzava|Jonezava|Yonesawa|Yonezawa-chhi|ionedzava|mi ze|mi ze shi|yoanea sa wa|yonejawa si|ywnyzawa|ywnyzawa  yamagata
+Azumino	36.29	137.89	26/10629642	an tan ye
+Ashiya	34.73	135.30	13/1864981	Ashija|Asija|Asiya|Asiya-chhi|ashya|ashya  hywgw|asiya si|lu wu|lu wu shi
+Yashio	35.82	139.84	34/11668552	ba chao
+Inagi	35.63	139.50	40/1861634	dao cheng
+Ōbu	35.02	136.95	01/1854797	Obu-chhi|Ofu|awbw|awbw  aychy|da fu|da fu shi|obu si|xo bu
+Kitakami	39.28	141.12	16/2112223	Kitakami-chhi|Kitakamis|bei shang|bei shang shi|gitakami si|kytakamy|kytakamy  aywath
+Kaizuka	34.45	135.35	32/1860764	Kaitsuka|bei zhong|bei zhong shi
+Maizuru	35.45	135.33	22/1857764	Maidsuru|Maiduru|Maidzuru|Maizuru-chhi|Majdzuru|maijeulu si|mayzwrw|mayzwrw  kywtw|misu ru|wu he|wu he shi
+Sendai	31.82	130.30	18/7383995	Sacuma-Sendaj|Sacumasendaj|Satsumasendai|Satumasendai-chhi|Sendaj|Sendajus|chuan nei|chuan nei shi|sa mo chuan nei|sa mo chuan nei shi|sasseumasendai si|satswmasnday  kagwshyma
+Sakai	36.15	136.19	06/7467387	ban jing
+Nisshin	35.14	137.05	01/1855111	Nissin|Nissin-chhi|Nissyin|nis-sin si|nyshyn|nysshyn  aychy|ri jin|ri jin shi
+Higashi-Matsuyama	36.03	139.42	34/1862777	Higashimatsuyama|dong song shan
+Daisen	39.44	140.49	02/7443149	Daisen-chhi|Dajsen|Dajsen Japonija|da xian|da xian shi|daisen si|daysn  akyta|daysyn|daysyn  akyta
+Imizu	36.77	137.13	42/1861653	Imizucho|imizuchou|she shui|she shui ding
+Mihara	34.40	133.08	11/1857327	Mihama|Mihara-chhi|Mikhara|mihala si|myhara|myhara  hyrwshyma|san yuan|san yuan shi
+Kōka	34.98	136.16	35/1858984	Koka-chhi|goka si|jia he|jia he shi|kwka|kwka  shyga
+Iga	34.76	136.13	23/1861901	yi he|yi he shi
+Takayama	36.13	137.25	09/1850890	Takajama|Takayama-chhi|dakayama si|fei tuono gao shan|gao shan|gao shan shi|takayama  gyfw|tha ka ya ma
+Fukuroi	34.75	137.92	37/1863944	Fukuroj|Hukuroi-chhi|Pukuroi|dai jing|dai jing shi|fu ku roaxi|fwkwrwyy  shyzwywka|fwkwry|hukuloi si|phukro'i
+Mobara	35.43	140.30	04/2111854	Mobara-chhi|Mobaramachi|Mohara|mao yuan|mao yuan shi|moaba ra|mobala si|mwbara  chyba|mwbara  tshyba
+Takasago	34.76	134.79	13/1851005	gao sha
+Settsu	34.78	135.60	32/1852642	Settsu-no-kuni|she jin
+Gotemba	35.32	138.94	37/1863526	Gotenba|Kyu-gotemba|yu dian chang
+Hamakita	34.80	137.78	37/1863288	bang bei shi
+Kitanagoya	35.25	136.88	01/7369800	bei ming gu wu
+Gyōda	36.14	139.46	34/1863481	G'oda|Gjoda|Gyoda-chhi|ghywda|gyoda si|gywda  saytama|xing tian|xing tian shi
+Kashiwazaki	37.37	138.55	29/1859907	Kashivazaki|Kasivadzaki|Kasiwazaki-chhi|Kasyiwasaki|bai qi|bai qi shi|gasiwajaki si|kashywazaky|kashywazaky  nygata
+Ama	35.18	136.80	01/9405857
+Ryūgasaki	35.90	140.18	14/2111256	Rjugasaki|Ryugasaki-chhi|long qi shi|longke qi|longke qi shi|lyugasaki si|rywgasaky  aybaraky|rywghasaky
+Yokote	39.32	140.55	02/2110504	Jokote|Yokotemachi|heng shou|heng shou ding
+Moriyama	35.07	135.98	35/1856568	Morijama|shou shan
+Sekimachi	35.48	136.92	09/1852765	Seki|guan
+Iwamizawa	43.20	141.76	12/2129869	Iuamizaua|Iuamizava|Ivamidzava|Ivamizava|Iwamisawa|Iwamizawa-chhi|Twamizawa|aywamyzawa|aywamyzawa  hwkaydw|iwamijawa si|yan jian ze|yan jian ze shi
+Komae	35.63	139.58	40/1858941	bo jiang
+Nakatsu	33.60	131.19	30/1855742	Nakacu|Nakatu|Nakatu-chhi|nakasseu si|nakatsw  awyta|nakatsw  awyyta|zhong jin shi
+Ushiku	35.97	140.13	14/7452810	Usiku|Usiku-chhi|awshykw|awshykw  aybaraky|niu jiu|niu jiu shi|usiku si
+Chita	35.00	136.86	01/1864539	Cita|Tita|Tita-chhi|chitashi|chyta  aychy|jita si|tshyta|zhi duo|zhi duo shi
+Wako	35.79	139.62	34/1848915	Vako|he guang
+Ayase	35.44	139.43	19/1864864	ling lai
+Higashiyamato	35.76	139.45	40/1862768	Higashi-yamato|Higasijamatas|Higasiyamato-chhi|Higasyiyamato|Hikasiyamato|Khigasi-Jamato|Khigasijamato|dong cun shan|dong da he|dong da he shi|hi nga chi ya ma toa|higasiyamato si
+Yamatokōriyama	34.61	135.77	28/1848602	da he jun shan
+Owariasahi	35.21	137.03	01/1853518	wei zhang xu
+Amakusa	32.46	130.19	21/1865358	amakusashiyakusho|tian cao|tian cao shi yi suo
+Echizen	35.89	136.17	06/7467386	yue qian
+Kimitsu	35.35	139.87	04/1859468	Kimicu|Kimitu-chhi|gimisseu si|jun jin|jun jin shi|khi misu|kymytsw|kymytsw  chyba
+Kamigyō-ku	35.03	135.76	22/1857906
+Shikokuchūō	33.98	133.55	05/7406319	si guo zhong yang
+Ōmihachiman	35.13	136.10	35/1854152	Omi-Khachiman|Omihachiman-shi|Omihatiman-chhi|Omikhatiman|awmyhachyman  shyga|awmyhatshyman|jin jiang ba fan|jin jiang ba fan shi|omihachiman si
+Tanashichō	35.73	139.54	40/8304376	Tanashi|tanashichou|tian wu ding
+Akiruno	35.73	139.23	40/8304374	akiru ye
+Tatebayashi	36.25	139.53	10/7453849	Tatebajashi|Tatebajasi|Tatebayasi-chhi|datebayasi si|guan lin|guan lin shi|tatybayashy
+Kōtari	34.92	135.71	22/1856196	Nagaokakyo|shen zu
+Hannō	35.85	139.32	34/1863182	Channo|Hanno-chhi|Khanno|fan neng|fan neng shi|hanno si|hanw
+Gamagōri	34.83	137.23	01/1863692	Gamagori-chhi|gamagoli si|gamagwry|gamagwry  aychy|ghamaghwry|pu jun|pu jun shi
+Kashihara	34.58	135.62	32/1859912	Kashiharacho|Kashiwabara|Kashiwara|bai yuan
+Nakatsugawa	35.48	137.50	09/1855750	Nakacugava|Nakatsu|Nakatsugava|Nakatugawa-chhi|na ka sung a wa|nakasseugawa si|nakatswgawa  gyfw|nakatswghawa ghyfw|zhong jin chuan|zhong jin chuan shi
+Mooka	36.43	140.02	38/2111835	Moka|Moka-chhi|moka si|mwka|mwka  twchygy|zhen gang|zhen gang shi
+Natori-shi	38.17	140.88	24/8303940	Natori|ming qu
+Honjō	36.24	139.19	34/1862192	Hondyo|Honzyo-chhi|Khondz'o|Khondzjo|ben zhuang|ben zhuang shi|honjo si|hwnjw|hwnjw  saytama
+Toyooka	35.54	134.82	13/1849826	Tojoka|Tojooka|Toyo'oka|Toyooka-chhi|doyooka si|feng gang shi|li gang|li gang shi|twywawka  hywgw|twywka
+Kashiba	34.53	135.71	28/1859955	Kasiba|Kasiba-chhi|Kasyiba|gasiba si|kashyba|kashyba  nara|kha chiba|xiang zhi|xiang zhi shi
+Kizugawa	34.74	135.84	22/1859202	mu jin chuan
+Tome	38.71	141.16	24/2110755	deng mi
+Nikkō	36.75	139.62	38/1861696	Nikko-chhi|Niko|nik ko|nisko si|nykw|nykw  twchygy|nyqw|ri guang|ri guang shi
+Tsubame	37.66	138.93	29/1849786	Cubame|Cubameh|Tsubame-chhi|Tsubamemachi|sseubame si|tswbamh  nygata|tswbamy|yan|yan shi
+Fukuchiyama	35.30	135.12	22/1864008	Fukuchijama|Fukucijama|Fukutijama|Hukutiyama|fu ku chi ya ma|fu zhi shan|fu zhi shan shi|fwkwtshyama|hukuchiyama si
+Akihabara	35.70	139.77	40/1864529	qiu ye yuan
+Kunitachi	35.68	139.44	40/1858346	guo li
+Nabari	34.62	136.08	23/1856290	ming zhang|ming zhang shi
+Tsurusaki	33.25	131.69	30/1854480	he qi
+Shiki	35.83	139.58	34/8304215	Siki|zhi mu|zhi mu shi
+Aira	31.77	130.59	18/1865650	e liang
+Furukawa	38.57	140.96	24/7447001	Hurukawa|gu chuan shi
+Kiyose	35.78	139.53	40/1859211	qing lai
+Shibukawa	36.48	139.00	10/1852593	Shibukava|Sibukava|Sibukawa|Sibukawa-chhi|se chuan|se chuan shi|shybwkawa|shybwkawa  gwnma|sibukawa si
+Yurihonjō	39.39	140.06	02/7443160	Juri-Khondz'o|Jurihondzso|Jurikhondzjo|Jurikhonđo|Yurihondyo|Yurihonzyo-chhi|you li ben zhuang|you li ben zhuang shi|yulihonjo si|ywryhwnjw|ywryhwnjw  akyta
+Takefu	35.90	136.17	06/7467386	Takebo|Takebu|Takehu|wu sheng shi
+Warabi	35.82	139.69	34/1848902	jue
+Miki	34.80	134.98	13/7370811	Miki-chhi|miki si|myky|myky  hywgw|san mu|san mu shi
+Kai	35.68	138.51	46/9062326	jia fei
+Okegawa	36.00	139.56	34/1854369	Okugawamachi|tong chuan|tong chuan shi
+Katano	34.79	135.69	32/1859848	jiao ye
+Sukagawa	37.28	140.38	08/2110958	xu he chuan|xu he chuan shi
+Yotsuya	35.69	139.72	40/1852083	si gu|sitsu gu
+Jōyō	34.84	135.81	22/1860951	cheng yang
+Katori-shi	35.90	140.50	04/2111171	Katori|Sawara|Sawara-shi|xiang qu|xiang qu shi|zuo yuan shi
+Izumiōtsu	34.50	135.40	32/1861094	Ebisucho|Idzumotsu|Otsu|quan da jin
+Tatsuno	34.83	134.54	13/1847945
+Tosu	33.37	130.52	33/1849903	Tosu-chhi|doseu si|niao qi|niao qi shi|twsw|twsw  saga
+Inuyama	35.38	136.94	01/1861527	Inujama|Inuyama-chhi|Inuyama-cho|anwyama  aytshy|aynwyama  aychy|inuyama si|quan shan|quan shan shi|xinu ya ma
+Kyōtanabe	34.80	135.77	22/7412210	jing tian bian
+Kasama	36.38	140.27	14/2112342	Kasama-chhi|gasama si|kasama  aybaraky|li jian|li jian shi
+Yoshikawa	35.89	139.84	34/7464127	Esikava|ji chuan
+Dazaifu	33.51	130.52	07/1864394	Dadzajfu|Dasaipu|Dazaifu-chhi|Dazaifu-shiyakusho|dajaihu si|dazaifushiyakusho|dazayfw|dazayfw  fwkwywka|tai zai fu|tai zai fu shi
+Ishioka	36.18	140.27	14/7452800	Isioka|Isioka-chhi|ayshywka|isioka si|shi gang|shi gang shi
+Hekinan	34.88	136.98	01/1862911	Hekinan-chhi|Khekinan|bi nan|bi nan shi|hekinan si|hkynan  aychy|hykynan
+Chiryū	35.00	137.03	01/1864548	Chirju|Chiryu-cho|Csirju|Tirju|Tiryu-chhi|Tsiryu|chyrw  aychy|chyryw  aychy|jilyu si|tshyryw|zhi li|zhi li shi
+Ōtawara	36.87	140.03	38/2111324	Otahara|Otavara|Otawara-chhi|awtawara|awtawara  twchygy|da tian yuan|da tian yuan shi|otawala si
+Yawata	34.87	135.70	22/7412199	Jauata|Javata|Yahata|Yahatanosho|Yahatasho|Yavata|Yawata-chhi|ba fan|ba fan shi|yawata si|yawata  kywtw
+Minami-Alps	35.62	138.46	46/7415914	nanarupusu
+Yukuhashi	33.73	130.98	07/1848086	Jukukhashi|Jukukhasi|Yukihashi|Yukuhasi-chhi|Yukuhasyi|xing qiao|xing qiao shi|yukuhasi si|ywkhashy  fwkwka|ywkwhashy|ywkwhashy  fwkwywka
+Tenri	34.58	135.83	28/1850395	Tehnri|Tenri-chhi|denli si|tian li|tian li shi|tnry  nara|tyrny
+Tanabe	33.73	135.37	43/1850706	Tanabe-chhi|Tanabeh|danabe si|tanaba|tanabh  wakayama|tian bian|tian bian shi
+Musashimurayama	35.74	139.43	40/1856368	Musashimurajama|Musasi-Murajama|Musasimurajama|Musasimurayama|Musasimurayama-chhi|mu sa chi mu raya ma|musasimulayama si|mwsashymwrayama|wu cang cun shan shi|wu zang cun shan|wu zang cun shan shi
+Uwajima	33.22	132.56	05/1849041	Uvadzhima|Uvadzima|Uvađima|Uwadyima|Uwazima|Uwazima-chhi|awajyma  ahymh|uwajima si|yu he dao|yu he dao shi|ywajyma
+Maebaru-chūō	33.56	130.20	07/9035649	Maebaru|Maeharu|qian yuan zhong yang
+Eniwa	42.89	141.58	12/2130385	hui ting
+Rittō	35.03	136.00	35/1853408	li dong
+Anan	33.92	134.65	39/1865306	Anan-chhi|a nan|a nan shi|anan si|anan  twkwshyma
+Tsurugashima	35.96	139.40	34/1849586	heke dao
+Yokota	35.75	139.38	40/1856368	heng tian
+Fuefuki	35.64	138.64	46/7415916	di chui
+Minamiarupusu	35.61	138.46	46/7415914	nanarupusu shi
+Toyoake	35.04	137.00	01/1849862	li ming|li ming shi
+Ōdate	40.27	140.56	02/2128783	Odate-chhi|Otate|awdath|awdath  akyta|da guan|da guan shi|odate si|oodate|xo da tea
+Sōja	34.68	133.75	31/7405224	Sozya|zong she
+Moriya	35.93	140.00	14/6950859	Morija|Moriya-chhi|moliya si|mwrya|mwrya  aybaraky|shou gu|shou gu shi
+Itō	34.97	139.08	37/8301106	Itas|Ito-chhi|atw|aytw  shyzwywka|ito si|xi to|yi dong|yi dong shi
+Yachimata	35.65	140.32	04/8304238	Jachimata|Jatimata|Yatimata-chhi|ba jie|ba jie shi|ya chi ma ta|yachimata si|yachymata  chyba|yatshymata|ychmata  chba
+Gion	34.43	132.47	11/1862412	Gion-machi|qi yuan
+Tsuruga	35.65	136.06	06/1849587	Curuga|Turuga|Turuga-chhi|dui he|dui he shi|dun he shi|sseuluga si|tswrwga  fwkwyy|tswrwgha
+Sabae	35.95	136.18	06/8304246	qing jiang shi|zheng jiang
+Ina	35.83	137.95	26/1861606	Ina-chhi|ana|ayna  naganw|ina si|xin a|yi na|yi na shi
+Hashima	35.33	136.68	09/1865323	Hasima|Hasima-chhi|Khasima|hashyma|hashyma  gyfw|hasima si|yu dao|yu dao shi
+Kaga	36.30	136.33	15/1860845	jia he
+Tamano	34.52	133.95	31/1850741	Tamano-chhi|damano si|tamanw|tamanw  awkayama|yu ye|yu ye shi
+Tsushima	35.17	136.72	01/1849535	Cusima|Tsushima cho|jin dao
+Kiyosu	35.22	136.83	01/7369797	Kiesu|Kijosu|Kiyosu-chhi|giyoseu si|khi yoasu|kywsw|kywsw  aychy|kyywsw  aychy|qing xu|qing xu shi
+Shiojiri	36.10	137.97	26/1852001	Siodziri|Siojiri|Sioziri|Sioziri-chhi|shywjyry|shywjyry  naganw|siojili si|yan kao|yan kao shi
+Fukutsu	33.78	130.49	07/7407412	fu jin
+Kashima-shi	35.97	140.64	14/2112334	Kashima|lu dao|lu dao shi
+Saiki	32.95	131.90	30/1853234	Saeki|Saiki-chhi|saiki si|sayky  awyta|sayky  awyyta|syky  wyta|zuo bo|zuo bo shi
+Chiyoda	35.68	139.75	40/1864529	Chiyoda City|qian dai tian qu
+Kurihara	38.75	141.00	24/2112092	li yuan
+Tōgane	35.55	140.37	04/2110773	Togane-chhi|Toganemachi|dogane si|dong jin|dong jin shi|tho nganea|twganh  chyba|twghanh
+Kitamoto	36.03	139.54	34/7464125	bei ben
+Niitsu-honchō	37.80	139.12	29/1855427	Niitsu|Niitu|Niizu|xin jin ben ding|xin jin shi
+Tanabe	34.82	135.77	22/7412210	tian bian
+Mitoyo	34.21	133.67	17/1856906	san li
+Tendō	38.35	140.37	44/7450466	tian tong
+Gushikawa	26.36	127.87	47/7415821	Geshicha|Gushichaa|Gusikawa|ju zhi chuan|ju zhi chuan shi
+Sodegaura	35.41	140.02	04/2110982	xiuke pu
+Hita	33.32	130.94	30/1862367	Hida|Hita-chhi|Khita|Khity|hita si|hyta  awyta|hyta  awyyta|ri tian|ri tian shi
+Asahi	35.72	140.65	04/2113074	Asahi-chhi|Asakhi|asahi si|asahy|asahy  chyba|xa sa hi|xu shi
+Tomigusuku	26.19	127.68	47/1850107	Gusuku|Temigusuku|Timigusuku|Tomigusuki|li jian cheng
+Fujioka	36.25	139.07	10/7453836	Fudzioka|Huzioka-chhi|fwjywka|hujioka si|teng gang|teng gang shi
+Yanagawa	33.17	130.40	07/1848572	Janagava|Yanagawa-chhi|liu chuan|liu chuan shi|yanagawa si|yanagawa  fwkwywka|yanaghawa
+Imaichi	36.72	139.68	38/1861696	Imaichi-shi|jin shi shi
+Tamana	32.95	130.57	21/1850743	Tamana-chhi|Tamano|damana si|tamana  kwmamwtw|yu ming|yu ming shi
+Narutochō-mitsuishi	34.20	134.61	39/10172903	Muya|Naruto|ming men|ming men ding santsu shi
+Fujiidera	34.57	135.60	32/1864125	teng jing si
+Shimodate	36.30	139.98	14/7452678	Simodate|xia guan shi
+Nago	26.62	127.99	47/1856061	Naga|Nago-chhi|Nagu|Okaneku|ming hu|ming hu shi|naghw  awkynawa|nago si|nagw  awkynawa
+Ōjima	35.69	139.83	40/1858665	da dao
+Tagajō-shi	38.30	141.00	24/8303941	Tagajo|Tagajo-machi|Tagajo-mura|duo he cheng
+Shiroi	35.80	140.07	04/2111017	Siroi|Siroi-chhi|Siroj|bai jing|bai jing shi|chi roaxi|shyrwy|shyrwy  chyba|shyrwyy  chyba|siloi si
+Tanba	35.16	135.04	13/7370816	dan bo
+Asakusa	35.72	139.80	40/7475134	Asakusa-ku|Aszakusza|asakwsa|qian cao|qian cao qu|xa sa ku sa
+Miyoshi	35.09	137.09	01/1856697
+Kōshi	32.89	130.78	21/7413153	he zhi
+Yamato-Takada	34.52	135.75	28/1848592	Takada|Takadacho|da he gao tian
+Ueno-ebisumachi	34.76	136.13	23/1861901	Ueno|shang ye hui mei xu ding
+Hasuda	35.97	139.65	34/1863058	lian tian|lian tian shi
+Tamba	35.17	135.03	13/7370816	dan bo shi
+Mizusawa	39.13	141.13	16/7441816	Midzusava|Mizuzawa|shui ze shi
+Kuroiso	36.97	140.05	38/7453513	Kuroiso-shi|hei ji shi
+Chichibu	35.99	139.08	34/7464121	Cicibu|Titibu|Titibu-chhi|Titubunomiya|Tsitsibu|chi chi bu|chychybw  saytama|jichibu si|tshytshybw|zhi fu|zhi fu shi
+Kesennuma	38.90	141.58	24/2112261	Kesen-Numa|Kesennuma-chhi|Kesenuma|Kissennuma|gesennuma si|khea sen nu ma|kysyn-nwma  myaghy|qi xian zhao
+Hashimoto	34.32	135.62	43/1863079	Hasimoto|Hasimoto-chhi|Khasimoto|hashymwtw|hashymwtw  wakayama|hasimoto si|qiao ben|qiao ben shi
+Itoman	26.13	127.67	47/1861279	Ichuman|Shionja|Shunja|Sunja|Sunza|mi man
+Jōsō	36.04	139.96	14/7452802	chang zong|chang zong shi
+Aisai	35.16	136.73	01/7369798	Aisai-chhi|Aisajus|Aiszai|Ajsaj|ai xi|ai xi shi|aisai si|aisaishi|aysay|aysay  aychy|aysayy  aychy|xi si
+Towada	40.62	141.21	03/2127674	Touada|Tovada|Towada-chhi|dowada si|shi he tian|shi he tian shi|thoa wa da|twada  aywmwry|twwada|twwada  awmwry
+Yame	33.23	130.65	07/1848578	ba nu
+Kinokawa	34.27	135.41	43/7411114	Kinokava|Kinokawa-chhi|ginokawa si|ji zhi chuan shi|jino chuan|jino chuan shi|kynwkawa|kynwkawa  wakayama
+Takaishi	34.52	135.43	32/1851123	Takaishi-kita|Takashi-kita|gao shi
+Sanyōonoda	34.03	131.16	45/7392999	San'yo-Onoda|shan yang xiao ye tian
+Shimotsuke	36.41	139.87	38/1859750	Simocuke|Simotuke-chhi|shymwtswka|shymwtswkh  twchygy|simosseuke si|xia ye|xia ye shi
+Tahara	34.67	137.27	01/1851258	Tahara-chhi|Takhara|Tawara|dahala si|tahara  aychy|tian yuan|tian yuan shi
+Nagakute	35.17	137.06	01/1856225	zhang jiu shou
+Sennan	34.35	135.27	32/7391700	quan nan
+Zushi	35.29	139.58	19/7470888	dou zi
+Hyūga	32.42	131.64	25/1862036	ri xiang
+Uki	32.62	130.66	21/7413152	yu cheng
+Kosai	34.70	137.52	37/8301108	hu xi
+Date	37.82	140.50	08/2112978	Nagaoka|yi da
+Shirakawa	37.12	140.26	08/2111029	bai he
+Chikuma	36.53	138.09	26/7417078	Tikuma|Tikuma-chhi|chi ku ma|chykwma  naganw|jikuma si|qian qu|qian qu shi|tshykwma
+Ogōri	33.39	130.55	07/1854627	xiao jun
+Minami-Sōma	37.63	140.98	08/7451517	nan xiang ma
+Kitahiroshima	42.98	141.57	12/9072585	Hiroshima|Khirosima|Kitahirosima|Kitahirosima-chhi|Kitakhirosima|Nakaosawa|bei guang dao|bei guang dao shi|gitahilosima si|khi ta hi roa chi ma|kytahyrwshyma|kytahyrwshyma  hwkaydw
+Koga	33.73	130.47	07/1859090	gu he
+Ishikari	43.24	141.35	12/7429514	Isikari|Isikari-chhi|ashykary|ayshykary  hwkaydw|isikali si|shi shou|shi shou shi
+Tokoname	34.88	136.85	01/1850183	Tokoname-chhi|Tokoname-cho|Tokonameh|chang hua|chang hua shi|dokoname si|gmagwry|thoa koa na mea|twkwnamh|twkwnamh  aychy
+Hanyū	36.17	139.53	34/7464122	Hanyu-chhi|Khan'juj|Khanju|hanya|hanyu si|hanyw|hanyw  saytama|yu sheng|yu sheng shi
+Toki	35.35	137.18	09/1850200	Toka|Toki-chhi|Tokitsu-cho|doki si|tu qi|tu qi shi|twky|twky  gyfw
+Sayama	34.52	135.56	32/7391699	Osakasayama|da ban xia shan|xia shan
+Choshi	35.73	140.83	04/2112994	Chosi|Tyosi|josi si|yao zi|yao zi shi
+Sakurai	34.50	135.85	28/1853062	Sakurai-chhi|Sakuraj|Sakuri|sakulai si|sakwray|sakwray  nara|ying jing|ying jing shi
+Murakami	38.23	139.48	29/7468177	Murakami-chhi|Murakamimachi|cun shang|cun shang shi|mulakami si|mwrakamy|mwrakamy  nygata
+Imarichō-kō	33.27	129.88	33/7391355	Imari|Imarimachi|yi wan li ding jia
+Kokubu-matsuki	31.73	130.77	18/7383992	Kokubo|Kokubu|Kokubun|guo fen|guo fen song mu
+Kan’onjichō	34.13	133.65	17/1860119	Kan'onjicho|Kan'onji|Kannonji|Kannonzi|Kanonji|Kanonji-cho|guan yin si ding
+Nonoichi	36.53	136.62	15/1854977
+Hamada	34.88	132.08	36/1863308	Hamada-chhi|Khamada|bang tian|bang tian shi|bin tian shi|hamada si|hamada  shymanh
+Bandō	36.07	139.87	14/7452677	ban dong
+Sakaidechō	34.32	133.84	17/1853186	Sakaide|Sakaide-cho|Sakate|ban chu|ban chu ding
+Annaka	36.33	138.90	10/7453835	Annaka-chhi|an zhong|an zhong shi|anaka|annaka si|annaka  gwnma
+Minokamo	35.48	137.02	09/1857051	Mino-Kamo|Minokamo-chhi|mei nong jia mao|mei nong jia mao shi|minokamo si|mynwkamw ghyfw|mynwkamw  gyfw
+Mukō	34.97	135.70	22/1857906	Muka|xiang ri
+Nōgata	33.74	130.72	07/7407417	Naogata|Naokata|zhi fang
+Fussa	35.74	139.32	40/1863780	Fusa|Hussa-chhi|fu sheng|fu sheng shi|fus sa|fwsa|fwsa  twkyw|hus-sa si
+Chino	35.99	138.15	26/1864555	Cino|Tino|Tino-chhi|chi noa|chynw  naganw|jino si|mao ye|mao ye shi|tshynw
+Mizuho	35.39	136.67	09/7419034	rui sui
+Mutsu	41.29	141.22	03/2129089	Mucu|Mutu-chhi|Tanabe|Tanabu|lu ao shi|musseu si|musu|mutsu shi|mwtsw|mwtsw  awmwry|mwtsw  aywmwry
+Kudamatsu	34.01	131.87	45/1858497	xia song
+Takizawa	39.80	141.13	16/2110852	long ze
+Minamiuonuma	37.08	138.87	29/7468181	nan yu zhao
+Hidaka	35.92	139.36	34/9881554	Hidaka-chhi|Khidaka|hidaka si|hydaka|hydakh  saytama|ri gao|ri gao shi
+Satte	36.07	139.73	34/7464126	xing shou
+Shijōnawate	34.73	135.68	32/1852523	si tiao zhui
+Miyakojima	24.79	125.31	47/7415819	Mijakodzhima|Mijakodzima|Miyakozima-chhi|gong gu dao|gong gu dao shi|mi ya koa ci ma|miyakojima si|myakwjyma  awkynawa
+Hamura	35.76	139.32	40/1863251	yu cun
+Konan	35.00	136.10	35/1858739	hu nan
+Himimachi	36.86	136.99	42/1862610	bi mei ding
+Okaya	36.06	138.05	26/1854378	Hirano|gang gu
+Suzaka	36.65	138.32	26/1851356	Susaka|xu ban|xu ban shi
+Iwade	34.25	135.32	43/7411113	yan chu
+Kurihama	35.23	139.70	19/1848308	Yawata|Yawata-Kurihama|jiu li bang
+Arao	32.98	130.45	21/1865168	huang wei
+Miyoshi	34.80	132.85	11/1856691	Mijoshi|Mijosi|Miyosi|miyosi si|mywshy|mywshy  hyrwshyma|san ci|san ci shi
+Goshogawara	40.80	140.44	03/2130225	Gos'ogavara|Goshogavara|Gosjogavara|Gosogauara|Gosyogawara|Gosyogawara-chhi|ghwshwghawara|gosiogavara|gosyogawala si|gwshwgawara  awmwry|gwshwgawara  aywmwry|koachoa nga wa ra
+Nihommatsu	37.58	140.43	08/2111654	Nihonmatsu|er ben song
+Inada	36.43	140.52	14/2111741	Inata|Naka
+Tōkamachi	37.13	138.77	29/1850218	Toka|Tokamati|shi ri ding|shi ri ding shi
+Ōami	35.52	140.32	04/2111211
+Naka	36.05	140.17	14/2110701	Naka-shi|Nakamuracho|na ke shi
+Hatogaya-honchō	35.83	139.74	34/1859726	Hatagayacho|Hatogaya|Hatogayamachi|hatogayahonchou|jiuke gu ben ding
+Yokkaichi	33.54	131.33	30/1849160	Usa|si ri shi
+Shiogama	38.32	141.03	24/2111045	Schiogama|Siogama|yan zao
+Tomiya	38.39	140.89	24/12324190	fu gu shi
+Hannan	34.33	135.25	32/1863185	ban nan
+Kamifukuoka	35.87	139.51	34/7464128	shang fu gang|shang fu gang shi
+Noshiro	40.21	140.03	02/2128864	Noshiro-shi|Noshiromachi|Noshirominato|Nosiro|neng dai|neng dai ding|neng dai shi|nosilo si|nwshyrw|nwshyrw  akyta
+Shiraoka	36.02	139.66	34/1851882	bai gang
+Kariya	34.75	134.39	13/1865406	Akaho|Ako|jia wu
+Izumi	32.08	130.37	18/1861090	chu shui
+Futtsu	35.31	139.82	04/1863711	Fuccu|Futtso|Huttu-chhi|fu jin|fu jin shi|fut su|fwtsw  chyba|fwtsw  tshyba|hus-sseu si
+Tagawa	33.63	130.80	07/1851268	Tagava|Tagawa-chhi|Takawa|dagawa si|tagawa  fwkwywka|taghawa|tian chuan|tian chuan shi
+Sado	38.02	138.36	29/1853313	Japonija|zuo du
+Miura	35.14	139.62	19/1856849	Miura-chhi|mi xura|miula si|mywra|mywra  kanagawa|san pu|san pu shi
+Nichinan	31.60	131.37	25/1855473	Nitinan|Nitinan-chhi|nichinan si|nychynan  myazaky|nytshynan|ri nan|ri nan shi
+Susono	35.17	138.91	37/1851376	Susono-chhi|ju ye|ju ye shi|seusono si|susonoshi|swswnw|swswnw  shyzwywka
+Fuchū	34.39	132.51	11/1865442
+Miyako	39.65	141.94	16/2111883	Mijakas|Mijako|Miyako-chhi|gong gu|gong gu shi|maykw|miyako si|myakw  aywath
+Hikari	33.95	131.95	45/1862667	Hikari-chhi|Khikari|guang|guang shi|hikali si|hykary|hykary  yamagwchy
+Kyōtango	35.61	135.04	22/7412200	jing dan hou
+Fuchūchō	34.57	133.24	11/1864151	Fuchu|fu zhong|fu zhong ding
+Yasu	35.10	136.02	35/1848489	ye zhou
+Yūki	36.30	139.88	14/1848088	Juki|Yuki-chhi|jie cheng|jie cheng shi|yky  abaraky|yuki si|ywky|ywky  aybaraky
+Ōi	35.85	139.52	34/7464128	Oi-machi|da jing|ooi
+Nanao	37.05	136.97	15/7467879	Nanao-chhi|nanao si|nanaw|nanayw  ayshykawa|qi wei|qi wei shi
+Asakura	33.41	130.72	07/7407411	chao cang
+Midori	36.44	139.28	10/7453841	Midori-chhi|lu shi|mi doa ri|midoli si|midori shi|mydwry|mydwry  gwnma
+Kasaoka	34.51	133.50	31/1859989	li gang
+Katanawa	33.52	130.42	07/12324191	Nakagawa|pian ying
+Tateyama	34.98	139.87	04/1850520	Hojo|Tatejama|Tateyama-chhi|Tateyamahojo|Tateyamahozyo|dateyama si|guan shan|guan shan shi|tath yama|tatyama  chyba|tatyyama  chyba|tha tea ya ma
+Arashiyama	35.01	135.68	22/1857906	Arashijama|lan shan
+Tsukubamirai	35.98	140.01	14/7452808	Cukuba-Miraj|Cukubamiraj|Tukubamirai-chhi|sseukubamilai si|tsukubamirai shi|tswkwba-myray|tswkwbamyray  aybaraky|zhu bo wei lai shi
+Kameyama	34.85	136.45	23/7417711	gui shan
+Ryōgoku	35.72	140.37	04/2110747	Tokura|Tomisato
+Takashimadaira	35.79	139.66	40/1861322	gao dao ping
+Ogawa	34.97	136.97	01/1864542	Okawa|xu chuan
+Kikuchi	32.98	130.82	21/1859488	Kikuti|Kikuti-chhi|gikuchi si|ju chi|ju chi shi|kykwchy  kwmamwtw|kykwtshy
+Yamaga	33.02	130.69	21/7413150	Jamaga|Yamaga-chhi|shan lu|shan lu shi|yamaga si|yamaga  kwmamwtw|yamagha
+Suwa	36.04	138.11	26/1851362	Kamisuwa|Suva|Suwa-chhi|seuwa si|swa|swwa  naganw|zou fang|zou fang shi
+Omitama	36.25	140.38	14/7452805	xiao mei yu|xiao mei yu shi
+Chikugo	33.21	130.49	07/1864591	zhu hou
+Fujiyoshida	35.44	138.80	46/1864076	Fudziesida|Fudzijosida|fu shi ji tian shi
+Ena	35.45	137.38	09/1864208	Ehna|Ena-chhi|ana  gyfw|ayna|ena si|hui na|hui na shi|xea na
+Takahama	34.92	136.98	01/7369801	Takahama-cho|Takakhama|gao bang|gao bang shi
+Tonami	36.62	136.94	42/1850038	li bo
+Hitachi-ota	36.55	140.53	14/2112705	chang lu tai tian
+Izunokuni	35.04	138.95	37/7418320	yi douno guo
+Kurayoshi	35.43	133.82	41/7392255	Kurajoshi|Kurajosi|Kurajosis|Kurayosi-chhi|Kurayosyi|cang ji|cang ji shi|gulayosi si|kwraywshy|kwraywshy  twtwry
+Ami	36.03	140.20	14/2112616	a jian
+Nomimachi	36.41	136.48	15/1858904	Nomi|neng mei|neng mei ding
+Kikugawa	34.70	138.12	37/1859485	ju chuan
+Gosen	37.73	139.17	29/1863539	wu quan
+Sanmu	35.63	140.42	04/7465523	Sammu|Sanmu-chhi|san mu|sanmu si|sanmw|sanmw  chyba|shan wu|shan wu shi
+Kainan	34.15	135.21	43/1860782	Kainan-chhi|Kajnan|gainan si|hai nan|hai nan shi|kaynan|kaynan  wakayama
+Nihammatsu	35.37	139.39	19/1858593	Samukawa
+Wakasugi	33.61	130.53	07/1859874	Kasuya|ruo shan
+Ōamishirasato	35.51	140.35	04/7465528	da wang bai li
+Iwakura	35.28	136.87	01/7369799	yan cang
+Nanto	36.51	136.89	42/7391183	Nanto-chhi|nan li|nan li shi|nanto si|nantw|nantw  twyama
+Nanto-shi	36.57	136.91	42/7391183	Nanto|nan li|nan li shi
+Takeo	33.19	130.02	33/1850832	Takeo-chhi|dake-o si|takyw  sagha|wu xiong shi
+Tomioka	36.25	138.90	10/1850090	Tomioka-chhi|domioka si|fu gang|fu gang shi|twmywka
+Shima	34.33	136.83	23/1852464	zhi mo|zhi mo shi
+Higashine	38.44	140.40	44/7450014	Higasine-chhi|Khigasine|dong gen|dong gen shi|hi nga chinea|higasine si|hygashynh  yamagata|hyghashyna
+Ishigaki	24.34	124.16	47/1861412	Ishigachi|Ishigaki-jima|Isigaki|Isigaki-chhi|Isigakis|Shika|ashyghaka|ayshygaky  awkynawa|isigaki si|shi yuan|shi yuan shi
+Ono	34.85	134.93	13/7370812	Ono-chhi|Onocho|awnw|awnw  hywgw|ono si|xiao ye|xiao ye shi
+Sawara	35.88	140.50	04/2111171	Sawara-shi|zuo yuan shi
+Umeki	31.67	130.38	18/7383988	Hioki
+Shido	34.32	134.17	17/9036694	Sanuki|zhi du
+Inashiki	35.96	140.32	14/8304034	Inasiki|Inasiki-chhi|anashyky|aynashyky  aybaraky|dao fu|dao fu shi|inasiki si|sakuragawa|sakuragawa-mura
+Takashima	35.41	136.02	35/8740424	Takasima|Takasima-chhi|dakasima si|gao dao|gao dao shi|takashyma|takashyma  shyga
+Numata	36.63	139.05	10/7453843	Numata-chhi|numata si|nwmata|nwmata  gwnma|zhao tian|zhao tian shi
+Hokuto	35.83	138.40	46/7415915	bei du|bei du shi
+Nakama	33.82	130.71	07/1855902	Nakama-chhi|nakama si|nakamh  fwkwywka|zhong jian|zhong jian shi
+Nankoku	33.57	133.65	20/1855637	nan guo
+Noboribetsu	42.45	141.18	12/2128892	Noboribecu|Noboribetsucho|Noboribetu-chhi|deng bie|deng bie shi|noa boa ri bea su|nobolibesseu si|nwbwrybtsw  hwkaydw|nwbwrybytsw
+Shime	33.59	130.49	07/1859874	zhi mian
+Komoro	36.32	138.43	26/1858856	Komoro-chhi|gomolo si|kwmwrw|kwmwrw  naganw|xiao zhu|xiao zhu shi
+Kitakata	37.65	139.87	08/1859317	Kitagata|Kitakata-chhi|gitakata si|khi ta ka ta|kytakata|kytakata  fwkwshyma|xi duo fang|xi duo fang shi
+Hokuto	41.82	140.63	12/7429513	Khokuto|bei dou|bei dou shi|hokuto si|hwkwtw|hwkwtw  hwkaydw
+Hokota	36.15	140.52	14/7452799	Hokota-chhi|Khokota|hokota si|hwkwta|hwkwta  aybaraky|mou tian|mou tian shi
+Uozu	36.80	137.40	42/1849235	Oozu|Owatsu|Owoju|Uodzu|Uosu|Uozo|Uozu-chhi|awywzw  twyama|uojeu si|yu jin|yu jin shi|ywzw
+Minamiawaji	34.27	134.78	13/7370817	nanawaji
+Obita	32.82	129.88	27/1855163	Nagayo
+Takikawa	43.55	141.91	12/2127895	Takigawa|long chuan
+Masuda	34.67	131.85	36/1857590	Masud|Masuda-chhi|Maszuda|maseuda si|maswda|maswda  shymanh|yi tian|yi tian shi
+Inabe	35.11	136.57	23/7417710	inabe shi
+Shinden	36.00	139.62	34/1859369	Ina|xin tian
+Sakura	36.72	139.99	38/7453516
+Hagi	34.40	131.42	45/1863413	Hagi-chhi|Khagi|haghy|hagi si|hagy|hagy  yamagwchy|qiu|qiu shi
+Sugito	36.03	139.73	34/1859316	shan hu
+Shinshiro	34.90	137.50	01/1852044	Sinsiro|Sinsiro-chhi|Syinsyiro|shynshyrw  aychy|shynshyrw  aytshy|sinsilo si|xin cheng|xin cheng shi
+Yuzawa	39.17	140.50	02/2110459	Judzava|Juzava|Yuzawa-chhi|tang ze|tang ze shi|yujawa si|ywzawa akyta|ywzawa  akta|ywzawa  akyta
+Onoda	34.00	131.18	45/7392999
+Otofuke	42.99	143.20	12/7428089	Otopuke|yin geng
+Kobayashi	31.98	130.98	25/7413970	Kobajasi|Kobayashi-cho|xiao lin
+Iwanuma	38.10	140.86	24/2112525	yan zhao
+Nanjō	26.14	127.77	47/7415820	nan cheng
+Himi	36.85	136.98	42/1862610	bing jian|bing jian shi
+Ogi	33.28	130.20	33/1854650	xiao cheng
+Morowa	35.10	137.07	01/1865696	zhu lun
+Ōkubo-naka	34.40	135.34	32/1852716	Kumatori|O-kubo|da jiu bao zhong
+Akaiwa	34.81	134.02	31/7405227	chi pan
+Sagae	38.37	140.27	44/2111245	Sagae-chhi|Sagaeh|han he jiang|han he jiang shi|saga-e si|sagayh  yamagata|saghay
+Taketoyo	34.85	136.92	01/1864542	Taketoyocho|wu li ding
+Maruobara	34.74	138.14	37/7418321	Makinohara|wan wei yuan
+Shimabara	32.78	130.37	27/7418809	Simabara|Simabara-chhi|dao yuan|dao yuan shi|shymabara  nagazaky|shymbara|simabala si
+Okino	32.87	130.79	21/1859490	Kikuyo|chong ye
+Nakatogari	35.14	138.90	37/1851401	Nagaizumi|zhong tu shou
+Unnan	35.24	132.90	36/7392557	yun nan
+Mitsuke	37.53	138.93	29/1856876	jian fu
+Ryūō	35.65	138.50	46/7415914
+Nishifukuma	33.77	130.47	07/7407412	Fukuma|xi fu jian
+Kamaishi	39.28	141.87	16/2112441	Kamaischi|Kamaisi|Kamaisi-chhi|Kamaisis|Kamaisyi|fu shi|fu shi shi|gamaisi si|kamaayshy  aywath|kamayshy
+Yatomi	35.11	136.73	01/1848455	mi fu
+Misawa	40.69	141.39	03/7439937	Misaua|Misava|Misawa-chhi|Omisawa|misawa si|mysawa|mysawa  awmwry|mysawa  aywmwry|san ze|san ze shi
+Maniwa	35.11	133.72	31/7405228	zhen ting
+Kasai	34.93	134.85	13/7370814	jia xi
+Nakano	36.75	138.37	26/1855829	zhong ye
+Awaji	34.48	134.93	13/7370819	dan lu
+Shimo-tsuma	36.18	139.97	14/1852162	Shimotsuma|xia qi
+Iwai	36.05	139.90	14/7452677
+Kōta	34.87	137.17	01/1854914
+Minamishimabara	32.67	130.27	27/7418806	nan dao yuan
+Amagi	33.42	130.65	07/7407411	Amaki|gan mu|gan mu shi
+Sumoto	34.34	134.89	13/7370810	zhou ben
+Kamikoizumi	36.26	139.43	10/1853946	Kami-koizumi|Oizumi|shang xiao quan
+Gujō	35.74	136.96	09/7419031	Gudyo|Gudz'o|Gudzjo|Gudzyo|Guzyo-chhi|ghwjw ghyfw|gujo si|gwjw  gyfw|jun shang|jun shang shi
+Kitaibaraki	36.79	140.75	14/2112231	Kita-Ibaraki|Kitaibaragi|Kitaibaraki-chhi|bei ci cheng|bei ci cheng shi|gitaibalaki si|kyta aybaraky|kytaaybaraky  aybaraky
+Hisai-motomachi	34.67	136.47	23/1849544	Hisai|jiu ju yuan ding
+Kurobe-shi	36.90	137.45	42/1858253	Kurobe|Kurobeshin|hei bu|hei bu xin
+Komono	35.00	136.52	23/1857355	Komono-cho|gu ye
+Ibara	34.60	133.47	31/7405223	Ibara-chhi|Ihara|abara|aybara  awkayama|ibala si|jing yuan|jing yuan shi
+Shirone	37.76	139.02	29/1855427	Shirone-shi|bai gen|bai gen shi
+Amami	28.38	129.49	18/7383987	yan mei
+Naze	28.37	129.48	18/7383987	Nase|Naze-shi|ming lai shi
+Yomitan	26.40	127.75	47/1855990	Yomitan-son|du gu cun
+Mitsukaidō	36.02	139.98	14/7452802	Mizukaido
+Shinjō	38.76	140.30	44/2111061	Shinđo|Sindscho|Sindze|Sinzyo|xin zhuang
+Unzen	32.77	130.25	27/7418811	yun xian
+Minamiashigara	35.32	139.11	19/7470890	Minami-Ashigara|Minami-Asigara|Minamiasigara|Minamiasigara-chhi|mi na mixa chi nga ra|minamiasigala si|mynamy ashyghara|nan zu bing|nan zu bing shi
+Hondomachi-hondo	32.46	130.17	21/1865358	Hondo|Khondo|ben du ding ben du|hondomachihondo
+Kannabechō-yahiro	34.56	133.42	11/1863914	Kannabe|shen bian ding ba xun
+Itoigawa	37.03	137.85	29/7468178	Itoigava|Itoigawa-chhi|Itoikawa|atwyghawa|itoigawa si|mi yu chuan|mi yu chuan shi
+Agano	37.84	139.22	29/7468179	a he ye
+Katō	34.92	135.03	13/7370821	jia dong
+Ōzu	33.50	132.55	05/1853424	Odzu|Oozu-chhi|Osu|awzw|awzw  ahymh|da zhou|da zhou shi|ojeu si
+Kanegusuku	26.20	127.73	47/1852456	Haebaru|Kanigusuku|jian cheng
+Toyosu	35.65	139.79	40/1858665	Fukagawa-Toyosu|Hoshu|Toyosucho|li zhou
+Hirai	35.71	139.84	40/1864242	ping jing
+Kasumigaura	36.15	140.25	14/8741149	Kasumigaura-chhi|gaseumigaula si|kasumigaura shi|kaswmygaywra  aybaraky|kaswmyghawra|xia pu shi
+Sasayama	35.07	135.22	13/7370815	Sasajama|Sasayama-chhi|sasayama si|sasayama  hywgw|xiao shan|xiao shan shi
+Tatsunochō-tominaga	34.86	134.55	13/1847945	Tatsuno|long ye ding fu yong
+Minawa	35.52	139.32	19/7468160	Aikawa
+Umi	33.57	130.51	07/1859874	Umi-machi|yu mei
+Morohongō	35.94	139.30	34/1861470	Moroyama
+Tamba-Sasayama	35.07	135.22	13/7370815	dan bo xiao shan shi
+Aobadai	35.55	139.52	19/1848350	qing ye tai
+Hamanoichi	31.72	130.73	18/7383992	Hama-no-iti|Hayato
+Mibu	36.42	139.80	38/1852170	mibu jeong|ren sheng ding
+Hitachiomiya	36.56	140.40	14/7452680	chang lu da gong
+Ōkawa	33.21	130.38	07/1854385	Okava|da chuan|da chuan shi
+Hasaki	35.73	140.83	04/2112994	Hazaki|Namisaki
+Iwase	36.35	140.10	14/8304035	Ivaseh|Sakuragawa|yan lai ding
+Bizen	34.79	134.24	31/1864698	bei qian
+Higashimatsushima	38.41	141.18	24/7446990	dong song dao
+Sakuragawa	36.25	140.12	14/8304035	Sakuragava|Sakuragawa-chhi|sakulagawa si|sakwragawa  aybaraky|sakwraghawa|ying chuan|ying chuan shi
+Kaseda-shirakame	31.42	130.32	18/7383994	Kaseda|jia shi tian bai gui
+Ibusuki	31.23	130.65	18/1862007	Ibusuki-chhi|aybwswky|aybwswky  kagwshyma|ibuseuki si|zhi su|zhi su shi
+Minakuchichō-matoba	34.97	136.17	35/1858984	Minakuchi|shui kou ding de chang
+Yasugichō	35.42	133.24	36/7392558	Yasugi|an lai ding
+Ōmagari	39.45	140.48	02/7443149	da qu|da qu shi
+Yoshinogawa	34.04	134.29	39/7406324	ji ye chuan
+Nishiwaki	34.98	134.97	13/1855132	Nishivaki|xi xie
+Kuroishi	40.65	140.58	03/2129393	Kuroisi|Kuroisi-chhi|Kuroisyi|guloisi si|hei shi|hei shi shi|khu roaxi chi|kwrwayshy  aywmwry|kwrwyshy|kwrwyshy  awmwry
+Miyoshidai	35.83	139.54	34/1861470	Miyoshi|miyoshi tai
+Murata	38.12	140.72	24/2111130	Shibata|cun tian
+Maibara	35.32	136.28	35/7394802	Maibara-chhi|Maihara|Majbara|maibala si|maybara|maybara  shyga|mi yuan|mi yuan shi|miba ra
+Kamiiso	41.82	140.64	12/7429513	Kamiiso-cho|shang ji ding
+Hitoyoshi	32.22	130.75	21/1862350	Hitoyosi|Hitoyosi-chhi|Khitojoshi|Khitojosi|hitoyosi si|hytwywshy|hytwywshy  kwmamwtw|ren ji|ren ji shi
+Tokai	36.47	140.56	14/2111742	dong hai
+Mizunami	35.37	137.25	09/1856666	Midzunami|Mizunami-chhi|Mizunami-cho|mijeunami si|myzwnamy ghyfw|myzwnamy  gyfw|rui lang|rui lang shi
+Tsubata	36.67	136.74	15/1860811	jin fan
+Kanda	33.78	130.98	07/7406950	Karita|yi tian
+Kawanoechō	34.02	133.58	05/7406319	Kawanoe|Kawanoe-shi|chuan zhi jiang ding
+Uto	32.68	130.67	21/1849062	Udo|yu tu
+Katsuragi	34.49	135.70	28/7412211	Kacuragi|Katuragi-chhi|gasseulagi si|ge cheng|ge cheng shi|katswraghy|katswragy  nara
+Tomobe	36.35	140.30	14/2112342
+Kanekomachi	36.41	139.00	10/1850994	Kaneko|jin gu ding
+Hanawa	40.18	140.79	02/2129593	Kadzuno|Kazuno|Kazuno-chhi|gajeuno si|hua lun|kazwnw|kazwnw  akyta|lu jiao shi
+Kamizawa	35.10	138.95	37/1851274	Kannami|shang ze
+Washinomiya	36.10	139.66	34/7464124	jiu gong
+Kanie	35.13	136.80	01/1865365	xie jiang ding
+Tamamura	36.30	139.12	10/1852846	yu cun ding
+Sakaiminato	35.54	133.23	41/1853173	Sakae|Sakai|Sakaiminatas|Sakaiminato-chhi|Sakaj-Minato|jing gang|jing gang shi|sakaiminato si|sakaymynatw
+Yaita	36.80	139.93	38/1848775	Jaita|Yaita-chhi|shi ban|shi ban shi|yaita si|yayta|yayta  twchygy
+Sugai	34.75	135.80	22/1851574	Seika|jian jing
+Usuki	33.12	131.80	30/1849092	Usuki-chhi|awswky|awswky  awyyta|jiu chu|jiu chu shi|useuki si
+Komatsushimachō	34.00	134.58	39/1858900	Komatsujima|Komatsushima|Komatusima|xiao song dao|xiao song dao ding
+Setouchi	34.66	134.14	31/7405226	lai hu nei
+Rifu	38.33	140.98	24/2111889	Rifuhongo|Ritu|li fu|li fu ding
+Nishishinminato	36.78	137.08	42/1861653	Shimminato|Shinminato|xi xin cou
+Miyama	33.12	130.50	07/7407415
+Minamibōsō	35.03	139.93	04/7465521	nan fang zong
+Abashiri	44.02	144.27	12/2130736	Abasiri|Abasiri-chhi|Abasiris|Aburatsu|abashyry|abashyry  hwkaydw|abasili si|wang zou|wang zou shi|xaba chi ri
+Sōsa	35.72	140.55	04/7465522	Sosa-chhi|so sa|sosa si|swsa|swsa  chyba|za cuo|za cuo shi
+Shisō	34.98	134.56	13/7370820	rou su
+Kaminoyama	38.15	140.27	44/2112407	Kaminojama|Kaminoyama-chhi|gaminoyama si|kamynwyama|kamynwyama  yamagata|shang shan|shang shan shi
+Isumi	35.23	140.40	04/7465524	Isumi-chhi|aswmy|aswmy  chyba|ayswmy  chyba|iseumi si|isumi shi|xisu mi|yi yu shi
+Kami	33.53	130.76	07/7407413	Kama|shang
+Ōfunato	39.07	141.72	16/2111528	Ofunatas|Ohunato-chhi|afwnatw|awfwnatw  aywath|da chuan du|da chuan du shi|ohunato si
+Uwa	33.36	132.51	05/10861187	Seiyo
+Funaishikawa	36.47	140.57	14/2111742	Tokai-mura|zhou shi chuan
+Yakami	34.14	134.50	39/1861303	Aizumi|shi shang
+Ōzu	32.88	130.87	21/1859490	Odzu|Otsu|da jin|da jin ding|oodzu
+Tamura	37.43	140.60	08/9035647	Tamura-chhi|damula si|tamwra|tamwra  fwkwshyma|tian cun|tian cun shi
+Iyo	33.75	132.70	05/1861143	Ijo|Iyo-chhi|ayw|ayw  ahymh|iyo si|yi yu|yi yu shi
+Gero	35.80	137.23	09/1863645	Gero-chhi|Qero|gelo si|ghyrw|grw  gyfw|kea roa|xia lu|xia lu shi
+Nishihara	26.25	127.74	47/1849184	Nishibara|Nishibaru|Nishihara-cho|xi yuan|xi yuan ding
+Kaizu	35.20	136.64	09/1860766	hai jin
+Date	42.47	140.87	12/2130419	Nishi-mombetsu|yi da|yi da shi
+Kahoku	36.76	136.71	15/7467880	Kahoku-chhi|Kakhoku|gahoku si|he bei shi|kahoku shi|kahwkw|kahwkw  ayshykawa
+Sōma	37.79	140.93	08/2110975	xiang ma
+Awa	34.09	134.28	39/1864902	a bo
+Ojiya	37.30	138.80	29/1854443	xiao qian gu
+Namerikawa	36.76	137.36	42/1855693	Namehrikava|Namerigawa|Namerikaua|Namerikava|Namerikawa-chhi|hua chuan|hua chuan shi|namelikawa si|namyrykawa
+Okunoya	36.28	140.42	14/2112766	ao gu
+Nakamura	32.98	132.93	20/7405898	Nakamuramachi|zhong cun shi
+Ōizumi-gakuenchō	35.77	139.59	40/1855502	Oizumi-gakuen|da quan xue yuan ding|ooizumigakuenchou
+Uonuma	37.24	138.96	29/7468180	Juonuma|Uonuma-chhi|awywnwma  nygata|uonuma si|yu zhao|yu zhao shi|ywnwma
+Kuji	40.19	141.77	16/2129423	Kudschi|Kuzi|Kuđi|jiu ci
+Gotō	32.68	128.81	27/7418804	wu dao
+Hirara	24.80	125.30	47/7415819	Pisara|Taira|ping liang|ping liang shi
+Ōdachō-ōda	35.19	132.51	36/1854750	Oda|Ota|da tian ding da tian|da tian shi
+Gojō	34.35	135.70	28/1863590	Godyo|Godz'o|Godzjo|Gogo|Goio|Gozyo-chhi|ghwjw|gojo si|gwjw  nara|koa co|wu tiao|wu tiao shi
+Tsuma	32.10	131.40	25/1853223	Tuma
+Katsuren-haebaru	26.33	127.87	47/7415821	Haebaru|Hiebaru|sheng lian nan feng yuan
+Atami	35.09	139.05	37/1864943	Atami-chhi|Atamis|atami si|atamy|atamy  shyzwywka|re hai|re hai shi|xa ta mi
+Miyashiro	36.02	139.73	34/1857143	gong dai
+Fusō	35.36	136.91	01/1855103
+Tōon	33.79	132.89	05/6691620	dong wen
+Wakkanai	45.41	141.67	12/2127513	Inai|Vakanaj|Vakkanai|Vakkanaj|Wakkanai-chhi|wakanay|wakanay  hwkaydw|wakka ni|waskanai si|zhi nei|zhi nei shi
+Hikiso	34.54	135.74	28/7411375	Koryo|pi xiang
+Mie	32.97	131.58	30/7414051	Bungo-ono|Mie-machi
+Ono	35.98	136.49	06/7467384	da ye
+Shōbara	34.85	133.02	11/7372275	S'obara|Sjobara|Syobara-chhi|shwbara|shwbara  hyrwshyma|syobala si|zhuang yuan|zhuang yuan shi
+Higashinozoe	34.72	134.88	13/1860701	Harima|Nozoe|dong ye tian
+Maruoka	36.15	136.27	06/7467387	Maruoka-cho|wan gang ding
+Ikaruga	34.83	134.58	13/1862022	Taishi|jiao
+Watari	38.03	140.85	24/7446988	Vatari
+Yamanashi	35.67	138.70	46/1848648	shan li
+Shiroishi	38.00	140.62	24/2111014	Siroisi|bai shi
+Soo	31.65	130.99	18/7383996	ceng wu
+Kakuda	37.97	140.77	24/7446991	Kakuda-chhi|Kakudskij|gakuda si|jiao tian|jiao tian shi|kakwda|kakwda  myagy|kha ku da
+Hotaka	36.34	137.88	26/10629642
+Fujishiro	35.92	140.12	14/2110728	Fujishiro-machi|teng dai ding
+Minamikyushu	31.35	130.46	18/7383993	nan jiu zhou
+Motosu	35.48	136.67	09/7419035	Motosu-chhi|ben chao|ben chao shi|motoseu si|mwtsw|mwtwsw  gyfw
+Shingū	33.71	130.43	07/1859874	Sing|Singu|xin gong|xin gong ding
+Minamisatsuma	31.39	130.28	18/7383994	nansatsuma
+Yorii	36.12	139.19	34/7458573	ji ju
+Asakuchi	34.53	133.60	31/7405229	qian kou
+Yufu	33.20	131.38	30/8739980	you bu
+Kameda-honchō	37.87	139.11	29/1855427	Kameda|gui tian ben ding
+Shimoda	32.95	132.99	20/7405898	Shimanto
+Yōkaichiba	35.70	140.55	04/7465522	Yokaichiba-shi|ba ri shi chang shi
+Ōiso	35.32	139.32	19/1855966	Oiso-machi|da ji
+Kuroda	35.35	136.78	01/1861940	Kisogawa
+Nagato	34.38	131.20	45/1856090	Chhong-mun-su|Nagato-chhi|nagato si|nagatw  yamagwchy|naghwtw|zhang men|zhang men shi
+Shimada	32.76	130.79	21/7412706	Mashiki|dao tian
+Yanai	33.97	132.12	45/1848548	Janai|liu jing
+Haruta	35.14	136.81	01/1856053	chun tian
+Ōharu	35.17	136.82	01/1865365
+Aki-takata	34.67	132.68	11/7372274	Akitakata|an yun gao tian
+Akatsuka	35.78	139.64	40/1861322	chi zhong
+Tawaramoto	34.55	135.79	28/1852501	Taharamoto
+Yamashita	33.57	133.70	20/7405899	Konan|shan xia
+Komagane	35.72	137.94	26/1858938	Komagane-chhi|Komagene|gomagane si|ju gen shi|juke gen|juke gen shi|kwmaganh  naganw|kwmaghanh
+Namegata	36.01	140.50	14/7452804	Namekata|xing fang|xing fang shi
+Hizume	39.55	141.17	16/2111005	Hizumeskinden|Koriyama|Shiwa|ri jie
+Kamogawa	35.10	140.10	04/2112386	ya chuan
+Yamoto	38.43	141.21	24/7446990	shi ben
+Yawatahama	33.46	132.43	05/1926017	ba fan bang
+Ayabe	35.30	135.25	22/1864872	Ajabe|Ayabe-chhi|ayabe si|ayabh|ayabh  kywtw|ling bu|ling bu shi
+Hakonegasaki	35.77	139.35	40/1855156	Mizuho|xiang genke qi
+Katagami	39.88	140.00	02/7443155	xi shang
+Fushimi	35.11	138.90	37/1851401	fu jian
+Uekimachi-mōno	32.90	130.69	21/1858418	Ueki|uekimachimouno|zhi mu ding wu wei
+Hayama	35.28	139.58	19/1856851	Khajama|ye shan
+Zentsujichó	34.23	133.78	17/1847982	Zentsuji|shan tong si|shan tong si ding
+Nantan	35.11	135.49	22/7412201	nan dan
+Takahashi	34.78	133.62	31/1851133	Takahasi|Takahasi-chhi|Takahasyi|Takakhashi|Takakhasi|dakahasi si|gao liang|gao liang shi|takahashy|takahashy  awkayama
+Kōshū	35.72	138.77	46/7415917	jia zhou
+Kita-Akita	40.20	140.39	02/7443156	bei qiu tian
+Sakai-nakajima	36.27	139.25	10/1861435	Sakai|jing zhong dao
+Kaminokawa	36.43	139.92	38/1859750	shang san chuan
+Nemuro	43.32	145.57	12/2128971	Nehmuro|Nemuras|Nemuro-chhi|gen shi|gen shi shi|nea mu roa|nemulo si|nmwrw  hwkaydw|nymwrw
+Chūō	35.59	138.50	46/7415926	zhong yang qu
+Sasaguri	33.62	130.55	07/1859874	xiao li|xiao li ding
+Hirado	33.37	129.55	27/7418805	Hirado-chhi|Hirato|Khirado|hi ra doa|hilado si|hyradw|hyradw  nagazaky|ping hu|ping hu shi
+Omaezaki	34.60	138.22	37/1854181	Omaedzaki|Omaehdzaki|Omaesaki|Omaezaki-chhi|awmazaky|oma-ejaki si|xoa ma xea saki|yu qian qi|yu qian qi shi
+Nagai	38.10	140.03	44/2111778	Nagai-chhi|Nagaj|nagai si|nagay  yamagata|naghay|zhang jing|zhang jing shi
+Kanzakimachi-kanzaki	33.31	130.37	33/7391357	Kanzaki|shen qi ding shen qi
+Tsuru	35.55	138.91	46/1849556	dou liu
+Yurigaoka	33.85	130.63	07/1854055	Okagaki|bai heke qiu
+Ikegami	35.58	139.71	40/1853655	chi shang
+Yaese	26.13	127.74	47/1852456	ba zhong lai
+Hirakawa	40.59	140.57	03/7439934	Hirakaua|Hirakawa-chhi|Khirakava|hi raka wa|hilakawa si|hyrakawa|hyrakawa  aywmwry|ping chuan|ping chuan shi
+Tsugaru	40.80	140.40	03/7439944	Cugaru|Tugaru-chhi|jin qing shi|sseugalu si|sung a ru|swgarw  awmwry|tsugaru shi|tswgarw  aywmwry|tswgharw
+Minase	34.88	135.67	32/1856974	Shimamoto|shui wu lai
+Izu	34.97	138.95	37/9036693	Idzu|Isu|Izu-chhi|ayzw  shyzwywka|azw|ijeu si|yi dou|yi dou shi
+Niimi	34.98	133.47	31/7405225	xin jian
+Ichikikushikino	31.73	130.29	18/7383990	ichiki chuan mu ye
+Masaki-chō	33.79	132.71	05/1861141	Masaki|song qian ding
+Takehara	34.34	132.92	11/1850858	Takehara-chhi|Takekara|Takekhara|dakehala si|takyhara|zhu yuan|zhu yuan shi
+Nanyō	38.04	140.11	44/2111692	Nan'yo|nan yang
+Myoko	37.03	138.26	29/1865200	miao gao
+Ujiie	36.68	139.97	38/7453516
+Iki	33.78	129.72	27/1861758	yi qi
+Ishigami	36.25	139.15	34/7458572	Ishikaki|Ishikami|Kamisato
+Inami	34.75	134.91	13/1860701	dao mei ting
+Motomiya	37.51	140.40	08/9035648	Motomija|Motomiya  Fukushima|Motomiya-chhi|ben gong|ben gong shi|motomiya si|mwtwmaya|mwtwmya  fwkwshyma
+Shibushi	31.48	131.10	18/1852587	Sibusi|Sibusi-chhi|shybwshy|shybwshy  kagwshyma|sibusi si|zhi bu zhi|zhi bu zhi shi
+Narimasu	35.78	139.63	40/1861322	cheng zeng
+Kashima	33.11	130.09	33/1859936	Kasima|gasima si|kashyma|kashyma  saga|lu dao|lu dao shi
+Ōtake	34.21	132.22	11/1853661	Otakeh|da zhu
+Tōmi	36.36	138.36	26/7417079	dong yu
+Togitsu	32.83	129.85	27/1855163	Tokitsu|shi jin ding
+Kimokawa	34.88	135.37	13/1859755	Inagawa|gan chuan
+Kaitaichi	34.37	132.53	11/1865442	Kaidaichi|Kaita
+Isawa	35.65	138.63	46/7415916	shi he ding
+Yamaguma	33.42	130.61	07/7406948	Chikuzen|shan wei
+Nirasaki	35.70	138.45	46/1855362	Nirasakimachi|Nirazaki|Nirazakimachi|jiu qi
+Obama	35.50	135.75	06/1854843	Obama-chhi|Ohama|awbama|awbama  fwkwyy|obama si|xiao bang|xiao bang shi|xiao bin shi|xoaba ma
+Minamata	32.22	130.40	21/1857206	Minamata-chhi|Mizumata|minamata si|mynamata|mynamata  kwmamwtw|shui yu|shui yu shi
+Machiya	35.75	139.78	40/1865187	ding wu
+Saito	32.08	131.40	25/1853223	xi dou
+Hōshakuji	36.63	139.98	38/1851957	Takanezawa
+Muikamachi	37.07	138.88	29/7468181	Muika|liu ri ding
+Maki	37.75	138.88	29/1855427	zhen mu
+Bibai	43.32	141.86	12/2130533	Bibai-chhi|Bibaj|Numakai|bibai si|bybay|bybay  hwkaydw|mei bei|mei bei shi
+Wadayama	35.32	134.87	13/7370818	Asago
+Oyabe	36.67	136.85	42/1853505	xiao shi bu
+Ogawamachi	36.05	139.27	34/1862655	Ogava|Ogawa|xiao chuan ding
+Sumiyoshi	34.75	138.25	37/1863397	Yoshida|zhu ji
+Matsubushi	35.92	139.81	34/1859316	Matsubushi-machi|song fu|song fu ding
+Yoshioka	38.44	140.88	24/2112074	Taiwa|ji gang
+Makuhari	35.65	140.05	04/2113012	Makuwari|mu zhang
+Tanuma	36.37	139.58	38/7453517	Tanuma-machi|tian zhao ding
+Sue	33.59	130.50	07/1859874	Sue-machi|xu hui|xu hui ding
+Hiji	33.37	131.53	30/7414041	Higi|Hinode|Hizi|ri chu|ri chu ding
+Honchō	41.89	140.69	12/2129779	Nanae|ben ting|honchou
+Tainai	38.06	139.41	29/7468182	tai nei
+Tsushima	34.21	129.29	27/7418810	Cusima|dui ma|dui ma shi|sseusima si|tswshyma
+Horikiri	35.75	139.83	40/1859779	ku qie
+Agui	34.93	136.91	01/1864542	a jiu bi
+Aioi	34.80	134.47	13/11668516	Aioi-shi|aioishi|xiang sheng|xiang sheng shi
+Fukiage-fujimi	36.10	139.45	34/10942180	Fukiage|chui shang ding|chui shang fu shi jian
+Higashikagawa	34.21	134.34	17/7391347	dongkagawa
+Chatan	26.31	127.77	47/1855990	Tyatan|bei gu
+Hiratachō	35.43	132.82	36/1861082	Hirata|ping tian ding
+Ōuda-yamaguchi	34.46	135.95	28/7412212	Uda|da yu tuo shan kou|yu tuo
+Miyaodai	33.85	130.71	07/1854055	Mizumaki|gong wei tai
+Yahaba	39.61	141.15	16/2111005	shi jin ting
+Mima	34.05	134.14	39/7406325	mei ma
+Kitsuki	33.42	131.62	30/1859233	Kicuki|chu zhu
+Hōjō	33.98	132.78	05/1857456	Hojo-shi|Khodze|bei tiao shi
+Ukiha	33.36	130.75	07/7407420
+Aoto	35.75	139.85	40/1859779	Aodocho|Aotocho|qing hu
+Toyoshina	36.30	137.90	26/10629642
+Kurihashi	36.13	139.70	34/7464124	Kurihashi-machi|li qiao ding
+Takahagi	36.72	140.72	14/7452807	Takahagi-chhi|Takakhagi|dakahagi si|gao qiu|gao qiu shi|takahaghy|takahagy  aybaraky
+Menuma	36.22	139.38	34/8304212	qi zhao|qi zhao ding
+Itako	35.93	140.55	14/7452801	Idako|Itako-chhi|atakw|aytakw  aybaraky|chao lai|chao lai shi|itako si
+Ōmiya	36.55	140.42	14/7452680
+Hōryūji	34.61	135.74	28/1861748	Hofuriuji|Ikaruga|Ikaruga-cho|ban jiu ding|fa long si
+Ninomiya	35.30	139.26	19/1855966	Ninomija|er gong
+Ōmachi	36.50	137.87	26/1854184	Omati|Omati-chhi|awmachy  naganw|awmatshy|da ding shi|da ting|omachi si
+Awara	36.22	136.19	06/7467385	Avara|Awara-chhi|awala si|awara shi|awara  fwkwyy|lu yuan shi
+Shingū	33.73	135.98	43/1852105	Schingu|Shingui|Sing|Singu|Singu-chhi|shynghw|shyngw  wakayama|singu si|xin gong|xin gong shi
+Arai	37.00	138.23	29/1865200	xin jing
+Tarui	35.37	136.53	09/1863710	chui jing ding
+Yamagata	35.48	136.77	09/1863639	Jamagata Japonija|Yamagata-shi|shan xian|shan xian shi
+Nayoro	44.35	142.46	12/7429516	Naero|Najoro|Nayoro-chhi|Nayoru|ming ji|ming ji shi|na yoa roa|nayolo si|naywrw|naywrw  hwkaydw
+Minami-ōi	35.59	139.73	40/1852140	Minamioi|nan da jing
+Kachidoki	35.66	139.77	40/1864487	shengdoki
+Katsuyama	36.06	136.50	06/1859762	Kacujama|Katsujama|Katuyama-chhi|gasseuyama si|katswyama|katswyama  fwkwyy|sheng shan|sheng shan shi
+Aso	32.94	131.08	21/1864973	a su|a su shi
+Buzen	33.61	131.13	07/1864660	li qian
+Takada	35.30	136.57	09/7418821	Takata|Yoro|gao tian
+Hiragi	34.27	134.13	17/1859337	Miki|ping mu
+Funabori	35.68	139.87	40/1864242	chuan ku
+Arida	34.08	135.12	43/1865121	you tian
+Fukuechō	32.70	128.85	27/7418804	Fukae|Fukaye|Fukue|Fukuego|Hukae|Hukue|fu jiang ding|fukuechou
+Makubetsu	45.37	141.82	12/2127513	Makubetsu-cho|mu bie ding
+Mukai-awagasaki	36.63	136.64	15/1860811	Uchinada|xiang su qi
+Fujikawaguchiko	35.49	138.69	46/7415908	Fudzi-Kavagutiko|Fudzikavaguchiko|Fudzikavagutiko|Fudzsikavagucsiko|Fujikavagutiko|fu ci ka wangu chi koa|fu shi he kou hu ding|hujikawaguchiko jeong
+Gose	34.45	135.73	28/1863538	Gose-chhi|Gosecho|Gosho|Goze|ghwsy|gose si|gwsh  nara|yu suo|yu suo shi
+Tosayamadachō-nakano	33.60	133.68	20/7405900	Kami|Yamada|Yamadamachi|tu zuo shan tian ding zhong ye
+Rumoi	43.93	141.64	12/2128378	Rumoe|Rumoi-chhi|Rumoj|liu meng|liu meng shi|lumoi si|rwmwy|rwmwy  hwkaydw
+Miyawaka	33.72	130.64	07/7407416	gong ruo
+Saikai	32.98	129.68	27/7418808	xi hai
+Kunisaki	33.55	131.73	30/7279571	guo dong
+Susaki	33.39	133.29	20/1851387	xu qi|xu qi shi
+Ōno-hara	34.28	132.27	11/1863017	Hama|Ono|da ye yuan
+Matsubase	32.65	130.67	21/7413152	song yuan
+Fukagawa	43.71	142.04	12/2130331	Fukagaua|Fukagava|Fukaqava|Hukagawa|Hukagawa-chhi|fwkagawa  hwkaydw|fwkaghawa|hukagawa si|shen chuan|shen chuan shi
+Innoshima	34.28	133.18	11/1853990	Innoshima-shi|yin dao shi
+Hikarigaoka	35.76	139.63	40/1855502	guangga qiu
+Tōno	39.32	141.53	16/2110732	Nambu|Tona|Tonas|Tono-chhi|dono si|twnw|twnw  aywath|yuan ye|yuan ye shi
+Mashiko	36.47	140.10	38/2112845	yi zi
+Kamo	37.66	139.04	29/1860308	jia mao
+Hayashino	35.00	134.15	31/1857232	Kurashiki|Mimasaka|lin ye
+Sagara	34.69	138.20	37/7418321	xiang liang|xiang liang ding
+Ginan	35.39	136.78	09/1863085
+Shimo-furano	43.35	142.38	12/2130304	Shimo-furanoshigai
+Tōyō	35.67	139.81	40/1858665	Fukagawa-Hiraicho|Fukagawa-Shiozakicho|Fukagawa-Susakibentencho|Fukagawa-Toyocho|Hiraicho|Susaki|Susakibentencho|Toyocho|dong yang
+Semboku	39.71	140.75	02/9035660	xian bei
+Ureshinomachi-shimojuku	33.11	130.00	33/7391363	Ureshino|xi ye ding xia su
+Tōin	35.09	136.60	23/7417702	dong yuan ting
+Sarubetsu	42.87	143.34	12/7428097	Makubetsu|Nanse|yuan bie
+Omigawa	35.85	140.62	04/2111171	Omikawa|xiao jian chuan ding
+Kushikino	31.72	130.27	18/7383990	Kushigino|Kusiki-no|chuan mu ye shi
+Tosa	33.50	133.44	20/1849928	tu zuo
+Narutō	35.60	140.42	04/7465523	cheng dong ding
+Noborito	35.62	139.56	19/1859635	deng hu
+Yoshii	36.25	138.98	10/1850994
+Ogikubo	35.70	139.62	40/1851510	di wa
+Mochibaru	31.76	131.13	25/7413965	Mimata|bing yuan
+Sakuradai	35.74	139.66	40/1855502	ying tai
+Ōwa	36.20	139.49	10/1853946	Ora|da lun
+Ninohe	40.29	141.31	16/2128940	er hu
+Nakatsukuma	33.32	130.44	33/1856784	Miyaki|zhong jin wei
+Yoshida-kasugachō	37.68	138.88	29/1849786	Yoshida|ji tian chun ri ding
+Kamimaruko	36.32	138.27	26/1849427	Mariko|Maruko|shang wan zi
+Itogawa	34.03	135.25	43/1865123	Aridagawa|mi chuan
+Ijūin	31.62	130.40	18/7383988	Izyuin
+Oga	39.87	139.85	02/1854681	Oga-chhi|awga  akyta|awgha|nan lu|nan lu shi|oga si
+Enzan	35.70	138.73	46/7415917	Enzan-shi|yan shan shi
+Yamazakichō-nakabirose	35.00	134.55	13/7370820	Yamasaki|shan qi ding zhong guang lai
+Akune	32.02	130.20	18/1865399	a jiu gen
+Hachimantai	39.90	141.13	16/7441808	Hacimantai|Hacimantajus|Hatimantai-chhi|Khatimantaj|ba fan ping|ba fan ping shi|hachimantai si|hachymantay  aywath|hatshymantay
+Ishii	34.07	134.44	39/1856299	Isii|shi jing|shi jing ding
+Nyūzen	36.94	137.50	42/1852239	ru shan
+Kinoshita	35.90	137.99	26/1860552	Minowa
+Itsukaichi	35.73	139.22	40/8304374	wu ri shi ding
+Ishige	36.12	139.97	14/7452802	Ishige-machi|Moto-ishige|shi xia ding
+Nogi	36.23	139.73	38/1852170	ye mu
+Nasukarasuyama	36.65	140.16	38/7453512	Nasu-Karasujama|Nasukarasujama|Nasukarasuyama-chhi|na xu wu shan|na xu wu shan shi|naseukalaseuyama si|naswkaraswyama|naswkaraswyama  twchygy
+Gohyakkoku	36.66	137.32	42/1855873	Gohyakkoko|Tateyama|wu bai shi
+Wajima	37.40	136.90	15/1848973	Vadzima|Vađima|Wajima-shi|Wajimazakimachi|Wazima|Wazima-chhi|lun dao|lun dao qi ding|lun dao shi|wajima si|wajyma|wajyma  ayshykawa
+Etajima	34.24	132.48	11/8740425	jiang tian dao
+Ōyanomachi-noboritate	32.60	130.43	21/7413151	Kamiamakusa|Noboritate|Nobotate|da shi ye ding deng li|ooyanomachinoboritate
+Hakui	36.88	136.78	15/1863340	Hagui|yu za
+Hobaramachi	37.82	140.55	08/2112978	Hobara|Hobara-machi|bao yuan ding
+Isa	32.07	130.61	18/7383991	yi zuo
+Kamojimachō-jōgejima	34.07	134.35	39/7406324	Kamojima|Kamoshima|kamojimachoujougejima|ya dao ding shang xia dao
+Asagayakita	35.71	139.64	40/1851510	a zuo gu bei
+Nishinippori	35.73	139.77	40/1865187	Nippori|Nipporimachi|Nishi-nippori|xi ri mu li
+Ōguchi	35.34	136.91	01/1855103
+Hitokawame	40.64	141.44	03/2129754	Shitokawame|yi chuan mu
+Sakai	36.10	139.80	14/1852883	jing ding
+Yoyogi	35.68	139.69	40/1852582
+Oji	34.60	135.70	28/7411375	wang si
+Ukima	35.79	139.70	40/1859308	fu jian
+Nakashibetsu	43.55	144.97	12/7428107	Nakashibetsu-cho|Nakasibecu|nakasibesseu jeong|zhong biao jin|zhong biao jin ding
+Gōtsuchō	35.01	132.23	36/1863519	Gatsu|Gotsu|Gotu|Gozu|jiang jin|jiang jin ding
+Kogota-ekimae	38.53	141.07	24/7446987	Fujigasaki|Misato|tengke qi
+Setakamachi-takayanagi	33.15	130.47	07/7407415	Sedaka|Setaka|lai gao ding gao liu
+Ōtsuki	35.62	138.97	46/1853562	Ocuki|Otuki-chhi|awtswky|awtswky  yamanashy|da yue|da yue shi|osseuki si|xo suki
+Ishiki	34.80	137.02	01/1855183	Isshiki
+Nasu	37.04	140.09	38/2111674
+Kitahama	35.17	135.92	35/1853552
+Ōji	35.76	139.74	40/1859308	Ojimachi|wang zi
+Tadotsu	34.27	133.75	17/1855768	Tadotsucho|duo du jin ding
+Ōkawara	38.05	140.73	24/2111130	Ogawara
+Ikedachō	34.03	133.81	39/7406326	Ikeda|Miyoshi|chi tian ding
+Matsuura	33.34	129.70	27/1857466	Macuura|Matuura-chhi|masseuula si|matswra|matswywra  nagazaky|song pu|song pu shi
+Funehikimachi-funehiki	37.45	140.58	08/9035647	Funahiki|Funehiki|chuan yin ding|chuan yin ding chuan yin
+Ogōri-shimogō	34.10	131.40	45/1848678	Ogori|xiao jun xia xiang
+Gobō	33.88	135.17	43/7411112	Gobo-chhi|Hidaka|ghwbw|gobo si|gwbw  wakayama|yu fang|yu fang shi
+Mikuni	36.21	136.15	06/7467387
+Nikaho	39.27	139.94	02/1855401	Nikaho-chhi|Nikakho|nikaho shi|nikaho si|nykahw|nykahw  akyta|ren he bao shi
+Yugawara	35.15	139.07	19/1865009	tang he yuan ding
+Sobue	35.25	136.72	01/1861601
+Takahata	38.00	140.19	44/2112756	Takakhata|gao tian|gao tian ding
+Ikeno	35.43	136.58	09/7418819	Ikeda|chi ye
+Shirahama	33.68	135.35	43/1855225	Shirahama-cho|Shuzenji-cho|bai bang ding
+Mine	34.19	131.22	45/1857072	mei mi
+Tatsuno-kita	34.60	135.69	28/1861748	Sango|li ye bei
+Shirahamachō-usazakiminami	34.78	134.72	13/1862625	Shirahama|Shirahama-ku|Shirakhama|bai bang ding yu zuo qi nan
+Uenohara	35.62	139.12	46/1849406	Owenohara|Uehnokhara|Uenohara-chhi|Uenokhara|awynwhara  yamanashy|shang ye yuan|shang ye yuan shi|uenohala si|xu xea noa ha ra|ywynwhwra
+Bungo-Takada-shi	33.56	131.45	30/1864667	Bungo-Takada|Bungo-Takata|BungoTakada|Takata|gao tian|li hou gao tian|li hou gao tian shi
+Tochio-honchō	37.48	139.00	29/1856195	Tochio|Tochiomachi|li wei ben ding
+Kajiki	31.73	130.67	18/1865650	Kajiki-cho|jia zhi mu ding
+Mombetsu	44.35	143.35	12/7429515	Mobetsu|Mombecu|Monbetsu|Monbetu|wen bie
+Motomachi	43.83	144.10	12/7428076	Biboro|Biholo|Bihoro|Biporo|yuan ting
+Kamata	35.56	139.72	40/1853655	Kamatamachi|pu tian
+Kumano	34.33	132.57	11/1865442
+Kanmaki	34.56	135.71	28/7411375	shang mu|shang mu ding
+Takabō	34.13	134.53	39/1861303	Kitajima|Takabusa|Takafusa|gao fang
+Tennō	39.90	139.97	02/7443155	tian wang
+Takanawa	35.63	139.73	40/1857091	Takawa|gao lun
+Takinomiya	34.25	133.92	17/7391348	Ayagawa|Matoba|long gong
+Furukawa	36.23	137.18	09/7419032	Furukawacho|Hida|Hida-shi|fei tuo|fei tuo shi
+Hida	36.24	137.17	09/7419032	fei tuo
+Murayama	38.47	140.41	44/2111805	cun shan
+Kaminoma	34.81	136.86	01/1864542	shang ye jian
+Saikū	34.53	136.63	23/7417704	Meiwa|zhai gong
+Shizunai-furukawachō	42.33	142.37	12/7428083	Shimo geho|Shimo-kebo|Shimo-keho|Shizunai|jing nei gu chuan ding
+Ōkuchi-shinohara	32.07	130.62	18/7383991	Oguchi|Okuchi|Okuti|da kou xiao yuan|ookuchishinohara
+Ishikawa	26.42	127.82	47/7415821	Ishicha|Ishija|Ishikawa-shi|Ishiza|Isikava|shi chuan|shi chuan shi
+Kasamatsuchō	35.37	136.77	09/1863085	Kasamatsu|li song ding
+Yatsuomachi-higashikumisaka	36.57	137.13	42/1849870	Yatsuo|ba wei ding dong ge ban
+Yabu	35.40	134.77	13/1848845	yang fu|yang fu shi
+Nakagusuku	26.25	127.78	47/1855990	zhong cheng
+Shōbu	36.07	139.60	34/7464124	Sebu|chang pu|shoubu
+Ino	33.55	133.43	20/1865726	Inocho|ino ding
+Kushima	31.49	131.24	25/1858035	Kusima|Kusima-chhi|chuan jian|chuan jian shi|gusima si|kwshyma|kwshyma  myazaky
+Yokoshiba	35.65	140.48	04/2111211	Yokoshibahikari|heng zhi|heng zhi ding
+Kozakai-chō	34.80	137.36	01/1849840	Kozakai|kozakaichou|xiao ban jing ding
+Higashigō	33.19	130.14	33/7391358	Shiroishi|dong xiang
+Tsurugi-asahimachi	36.45	136.63	15/7467881	Tsurugi|he lai chao ri ding
+Kurono	35.47	136.63	09/7418819	Ono|hei ye
+Makurazaki	31.27	130.32	18/1857710	Makurasaki|Mazuraki|zhen qi
+Naka-niida	38.57	140.85	24/7446985	Kami
+Toyohama	34.71	136.93	01/1864542	li bang
+Ōizumimachi	35.76	139.60	40/1855502	da quan ding|ooizumimachi
+Nishiarai	35.78	139.78	40/1865750	Nishiaraicho|xi xin jing
+Namie	37.48	141.00	08/7451488
+Ogura	36.46	139.00	10/1859339	Yoshioka|xiao cang
+Shibetsu	43.66	145.13	12/7428107	Byau Tzin|Shibe'tsu|Shibe’tsu|Sibecu|Sibetsu|Sibetu|Sipetu|biao jin
+Ōyama	34.60	138.22	37/1854181	da shan
+Tsukumiura	33.08	131.87	30/1849659	Tsukumi|Tukumi|jin jiu jian|jin jiu jian pu
+Yashiro	34.92	134.97	13/7370821
+Kodamachō-kodamaminami	36.18	139.13	34/1862192	Kodama|er yu ding er yu nan
+Shimoda	34.68	138.94	37/1852349	Simoda|Simoda-chhi|Syimoda|shymwda|shymwda  shyzwywka|simoda si|xia tian|xia tian shi
+Akaike	33.69	130.77	07/1851269	Fukuchi|chi chi
+Sugita	35.38	139.62	19/1848350	shan tian
+Ōmamachō-ōmama	36.43	139.28	10/7453841	Omama
+Ebara	35.61	139.70	40/1852140	ren yuan
+Tanushimarumachi-toyoki	33.35	130.68	07/1858087	Tanushimaru|tian zhu wan ding li cheng
+Hino	35.00	136.25	35/1863686	ri ye ding
+Furano	43.35	142.38	12/2130304	Furano-cho|Furano-machi|Hurano|Hurano-chhi|Shima-furano|fu liang ye|fu liang ye shi|fu ra noa|fwranw|fwranw  hwkaydw|hulano si
+Shin’ichi	34.56	133.27	11/1863914	Shin'ichi|xin shi
+Yachiyo	36.18	139.89	14/1848093	ba qian dai ting
+Shonai	38.85	139.90	44/1862730	Shonai-machi|zhuang nei ding
+Ichinoe	35.69	139.88	40/1864242	yi zhi jiang
+Shōwa	35.63	138.54	46/7415909	zhao he ting
+Sendagi	35.73	139.76	40/7475133	qian tuo mu
+Echigawa	35.17	136.20	35/1864254	Aisho|Echigawa-cho|Echikawa|ai zhi chuan
+Kisai	36.10	139.58	34/1859584	Kisai-machi|qi xi
+Kamiichi	36.70	137.37	42/1855873	Kamiichi-machi|shang shi ding
+Obanazawa	38.60	140.40	44/7450018	Obanadzava|Obanasawa|Obanazava|Obanazawa-chhi|awbanazawa|awbanazawa  yamagata|obanajawa si|wei hua ze|wei hua ze shi
+Kumakura	37.15	140.17	08/2111613	Kumagura|Nishigo|xiong cang
+Yanagawamachi-saiwaichō	37.85	140.60	08/2112978	Janagava|Yanagawa|Yanakawa|liang chuan ding xing ding
+Edosaki	35.95	140.32	14/8304034	jiang hu qi ding
+Mino	35.53	136.92	09/7419033	Mina|Minomachi|mei nong
+Shisui	35.72	140.27	04/2112631	Shisuimachi|Shusui
+Namioka	40.71	140.59	03/2130654	lang gang|lang gang ding
+Takanosu	40.22	140.37	02/7443156	Takanosu-machi|ying chao|ying chao ding
+Haramachi	33.77	132.79	05/1861141	Hiraimachi|Tobe|yuan ting
+Miyata	33.71	130.65	07/7407416	Miyada|Miyata-machi|gong tian|gong tian ding
+Suibara	37.85	139.23	29/7468179	shui yuan
+Takedamachi	32.97	131.40	30/1850823	Takeda|Taketa|Taketa-machi
+Kanaya	34.82	138.13	37/7418322	jin gu|jin gu ding
+Tsuruda	31.95	130.48	18/1852852	Satsuma|Tsuruta|he tian
+Ōhara	35.25	140.39	04/7465524	da yuan|oohara
+Takanabe	32.13	131.50	25/1858599	Takanabecho|gao guo ding
+Shiozawa	37.04	138.85	29/7468181	Shiozawa-machi|yan ze|yan ze ding
+Ajiki	35.83	140.23	04/2112631	Sakae|an shi
+Iiyama	36.85	138.37	26/1861837	Iyama|fan shan
+Sunagawa	43.49	141.91	12/2127954	Sunagava|Sunagawa-chhi|Sunakawa|Sunaqava|Sunigawa|seunagawa si|sha chuan|sha chuan shi|swnagawa  hwkaydw|swnaghawa
+Yotsutsuji	35.53	135.10	22/1848224	Yosano|Yotsuji|si shi
+Shimosuwa	36.07	138.08	26/1851367
+Karuizawa	36.35	138.63	26/1859278	Karuisawa|zhi jing ze
+Sueyoshichō-ninokata	31.65	131.02	18/7383996	Sueyoshi|mo ji ding er zhi fang
+Hirokawa	33.24	130.55	07/1848579
+Ikebukuro	35.74	139.71	40/7475135	akh-bwkwrw|chi dai|ikebukulo|xi kea bu ku roa
+Minamishibetsuchō	44.15	142.37	12/2128201	Shibetsu|minamishibetsuchou|nan shi bie ding|shi bie shi
+Kogota	38.55	141.05	24/7446987	xiao niu tian ding
+Nukui	35.74	139.63	40/1855502	guan jing
+Yamata	36.08	139.37	34/1862655	Namegawa|shan tian
+Muramatsu	37.69	139.17	29/1863539	Muramatsu-machi|cun song|cun song ding
+Yonabaru	26.20	127.75	47/1852456	Yonabaru-cho|Yonahara|Yonawa|Yunabaru|yu na yuan|yu na yuan ding
+Wakabayashi	35.65	139.66	40/1852675	ruo lin
+Mishōhirajō	32.96	132.57	05/1857121	Ainan|Hirajo|Hirazyo|yu zhuang ping cheng
+Fukumitsu	36.56	136.87	42/7391183	Fukumitsumachi|fu guang
+Ibi	35.48	136.57	09/7418819	Ibi-cho|Ibigawa
+Igusa	35.97	139.47	34/1862655	Ikusa|Kawajima|yi cao
+Nishitawara	34.96	134.77	13/7370808	Fukusaki|Nishi-tawara|xi tian yuan
+Gōdo	35.42	136.60	09/1865323	Goda|Godo-cho|shen hu ding
+Makabe	36.27	140.10	14/8304035	zhen bi ding
+Sukumo	32.93	132.73	20/7405897	su mao|su mao shi
+Kajiya	35.07	134.92	13/1851159	Taka
+Engaru	44.05	143.55	12/7428095	Ehngaru|Mukaiengaru|Yengaru|xiang yuan zhi
+Asagaya-minami	35.70	139.64	40/1851510	Asagaya|a zuo gu nan|a zuoke gu|asagayaminami
+Tarumizu	31.48	130.70	18/1850587	Tarumi|chui shui
+Ashibetsu	43.51	142.19	12/2130609	Asibecu|Asibetsu|Asibetu-chhi|Shimo-ashibetsu|ashybytsw|asibesseu si|lu bie|lu bie shi
+Ōtsuka	35.72	139.73	40/7475133	da zhong
+Aizu-misato Machi	37.41	139.81	08/7451504	Aizumisato|Aizumisato-machi|aidzumisatomachi|hui jin mei li ding
+Arita	33.18	129.90	33/1855238	Arita-cho|you tian ding
+Yoichi	43.20	140.77	12/2127440	Minatomachi|Yoichicho|Yoiti|gang ting|yu shi ding
+Iijima	36.09	136.36	06/7465770	Eiheiji|fan dao
+Den’enchōfu	35.60	139.67	40/1853655	Den'enchofu|Den-en-chofu|Denenchofu|Denyenchofu|tian yuan diao bu
+Tatsuno	35.98	138.00	26/1860552	chen ye|chen ye ding
+Shimokizukuri	40.82	140.38	03/7439944	Kizukuri|mu zao ding|shimokidzukuri|xia mu zao
+Miyako	33.70	130.92	07/7406950
+Ishikawa	37.15	140.45	08/7451502	Isikava|shi chuan ding
+Takenotsuka	35.79	139.80	40/1865750	zhuno zhong
+Koga	33.86	130.69	07/1854055	Onga|gu he
+Fukura	34.26	134.72	13/7370817	Hukura|fu liang
+Utazu	34.30	133.82	17/1857664	Utazu-cho|yu duo jin ding
+Sugamo	35.73	139.73	40/7475135	chao ya
+Oshima	36.99	136.77	15/7467838	Shika|da dao
+Rokugō	39.42	140.55	02/2111153	liu xiang
+Oyama	35.36	139.00	37/1851401	Ojama|Oyama-cho|oyama jeong|xiao shan|xiao shan ding
+Karasuyama	36.65	140.15	38/7453512
+Haibara-akanedai	34.53	135.95	28/7412212	Hagihara|Hagiwara|Haibara|zhen yuanakane tai
+Kamogatachō-kamogata	34.54	133.59	31/7405229	Kamogata|Kamokata|ya fang ding ya fang
+Kitagata	35.43	136.68	09/1856506	Kitagata-cho|Kitakata|bei fang|bei fang ding
+Honjō	31.98	131.33	25/7413964	Kunitomi
+Hasune	35.78	139.68	40/1861322	lian gen
+Minakami	36.69	138.99	10/7453748	Tsukiyono|Tsukiyono-machi|yue ye ye|yue ye ye ding
+Tsukawaki	33.28	131.16	30/1858008	Kusu|zhong xie
+Mitake	35.42	137.13	09/1860188	Mitake-cho|yu song|yu song ding
+Fujioka	36.25	139.65	38/7453590	Fudzioka|Fujioka-machi|teng gang ding
+Kanaishima	35.34	139.12	19/1865011	Kaisei|jin jing dao
+Mori	34.83	137.93	37/7418312	More|sen|sen ding
+Taku	33.28	130.11	33/1850771	duo jiu
+Yono	34.92	135.50	32/8714934	Toyono|yu ye
+Shimoigusa	35.72	139.62	40/1851510	xia jing cao
+Rikuzen-Takata	39.02	141.65	16/7441817	lu qian gao tian
+Nagasaki	35.73	139.69	40/7475135	zhang qi
+Ōgushi	36.02	139.47	34/1862655	Yoshimi|da chuan
+Shōbudahama	38.28	141.06	24/2111889	Shichigahama|Shobutahama|chang pu tian bang
+Ishitsuka	36.48	140.38	14/2112766	Ishizuka|Shirosato|shi zhong
+Memuro-minami	42.91	143.04	12/7428088	Memuro|Memuroshigai|ya shi nan
+Fuki	34.63	135.70	28/1861748	Heguri|fu gui
+Kanamachi	35.77	139.87	40/1859779	jin ding
+Kishaba	26.30	127.79	47/1855990	Chishaba|Kitanakagusuku|xi she chang
+Tsuha	26.66	128.09	47/1858371	Tsuhuwa|Tsunami|Tsuwa|jin bo
+Kawage	34.80	136.55	23/1849544
+Ranzan	36.06	139.32	34/1862655	lan shan|lan shan ting
+Shibetsu	44.17	142.40	12/2128201	Shi Bie|Shi-betsu
+Anamizu	37.23	136.90	15/7467839	Anmizu|xue shui ding
+Nishinoomote	30.73	131.00	18/1855201	Nisinoomote|Nisinoomote-chhi|nisinoomote si|nyshynwawmwth  kagwshyma|nyshynwmwty|xi zhi biao|xi zhi biao shi
+Yae	34.68	132.53	11/1848699	Kitahiroshima
+Shiraoi	42.55	141.35	12/7428110	bai lao ding
+Toba	34.48	136.84	23/1850342	niao yu|niao yu shi
+Akitsu	35.77	139.49	40/1862768	Akitsucho|qiu jin|qiu jin ting
+Azamino	35.57	139.54	19/1848350	azami ye
+Wakimachi	34.07	134.15	39/7406325	Waki|xie ding
+Yachi	38.42	140.31	44/2111620	Kahoku|Yazi|gu de
+Ebino	32.05	130.84	25/1864313
+Akasaka	35.67	139.73	40/1857091	chi ban
+Muroto-misakicho	33.29	134.17	20/1856389	Muroto|shi hu jia ding|shi hu shi
+Komagome	35.74	139.74	40/7475135	ju ru
+Kadogawa	32.47	131.65	25/1862717	Kadogawa-cho|men chuan ding
+Kamigotō	32.98	129.08	27/1857159	Shinkamigoto
+Miharu	37.43	140.48	08/2110839
+Aoi	35.77	139.82	40/1865750	qing jing
+Shioiri	34.16	133.85	17/1855768	Manno|yan ru
+Kawasaki	33.60	130.81	07/1851269	chuan qi|chuan qi ding
+Yabuki	37.20	140.32	08/2111613	Yabuki-machi|shi chui|shi chui ding
+Igusa	35.73	139.62	40/1851510	jing cao
+Sonobe	33.42	130.50	33/1856784	Kiyama|yuan bu
+Tsuiki	33.67	131.04	07/1864588	Chikujo|zhu cheng
+Kamiōi	35.32	139.16	19/1865011	Kami-oi|shang da jing
+Sashiōgi	35.91	139.58	34/1849187	sashiougi|zhi shan
+Minaminagareyama	35.84	139.90	04/1856183	nan liu shan
+Takatsukadai	34.58	135.73	28/7411375	Kawai|gao zhong tai
+Miyazu	35.54	135.20	22/7412197	Mijadzu|Mijazu|Miyazu-chhi|gong jin|gong jin shi|miyajeu si|myazw|myazw  kywtw
+Arai	34.68	137.57	37/8301108	Arai-cho
+Iwai	35.75	139.23	40/1855156	Hinode|Yuwai
+Katsuura	35.15	140.32	04/9062338	Kacuura|Katsura|Katuura-chhi|gasseuula si|katswra  tshyba|katwswra  chyba|khasu xura|sheng pu|sheng pu shi
+Owase	34.07	136.20	23/1853513	Otaka|Ovaseh|Owashi|wei jiu
+Mifune	32.72	130.82	21/7412706	yu chuan|yu chuan ding
+Nanaku	40.40	141.27	03/2128302	Nanbu|qi qu
+Sasazuka	35.68	139.67	40/1852582	sasadzuka|ti zhong
+Togoshi	35.61	139.72	40/1852140	hu yue
+Shimobuchi	34.39	135.79	28/1848164	Oyodo|xia yuan
+Isogo	35.41	139.62	19/1848350	Isogocho|Isogomachi|ji zi
+Tōbetsu	43.22	141.52	12/7428085	dang bie ding
+Ushibukamachi	32.20	130.02	21/1865358	Ushibuka|Ushibuka-shi|Usibuka|niu shen ding|niu shen shi
+Minamichita	34.68	137.01	01/1864542	nan zhi duo ding
+Saginomiya	35.72	139.64	40/1855848	lu gong
+Tadaoka-higashi	34.49	135.40	32/7391703	Tadaoka|zhong gang dong
+Shintomi	32.06	131.49	25/1858599	xin fu
+Hitoto	36.99	136.90	15/7467840	Nakanoto|Shitoto|yi qing
+Sekimachi-minami	35.72	139.58	40/1855502	guan ding nan|sekimachiminami
+Toyota	40.75	141.25	03/2129754	li tian
+Aki	33.50	133.90	20/1865426	Aki-chhi|Akii|aki si|aky|aky  kwchy|an yi shi|an yun|an yun shi
+Yabase	35.50	133.68	41/1850247	Kotoura|ba qiao
+Matsushima	38.37	141.06	24/2111889	Macusima|Matsusima|song dao
+Ryōtsu-minato	38.08	138.44	29/1853313	Ryotsu|Ryotu|Ryozu|liang jin cou
+Shuzenji	34.97	138.92	37/9036693	Shusenji|xiu shan si|xiu shan si ding
+Ishinari	33.36	130.40	33/7391356	Yoshinogari|shi dong
+Ōkubo	35.70	139.70	40/1852083	Higashi-okubo|Nishi-okubo|da jiu bao|ookubo
+Shizukuishi	39.69	140.98	16/7441804	na shi
+Kushimoto	33.47	135.78	43/1862767	Kushimoto-cho|Kusimoto|chuan ben ding|gusimoto jeong
+Kumano	33.90	136.12	23/1858408	xiong ye|xiong ye shi
+Nagasu	32.93	130.44	21/1850744	Nagasu-machi|zhang zhou|zhang zhou ding
+Kamiya	35.77	139.73	40/1859308	shen gu
+Kasumi	35.63	134.63	13/7370809	Kami|Kosumi
+Matsuzaki	35.47	133.90	41/1850247	Yurihama|song qi
+Hakurōmachi	40.52	141.31	03/2128302	bo lao ding|hakuroumachi
+Nakaiburi	34.30	135.53	43/1861287	Katsuragi|zhong fan jiang
+Oyamazaki	34.89	135.68	22/7412124	xia shan
+Kōge	35.41	134.25	41/1848416	Kunoji|Yazu|jiu neng si
+Nakanobu	35.60	139.71	40/1852140	zhong yan
+Sayō	35.00	134.36	13/1852830	Sayo-cho|zuo yong|zuo yong ding
+Inokashira	35.69	139.58	40/1856942	jingno tou
+Yakumo	42.25	140.27	12/7428082	ba yun ding
+Yōga	35.63	139.64	40/1852675	yong he
+Kutchan	42.90	140.74	12/2130724	Kuchian|Kutchian|Kuttyan
+Minamiminowa	35.87	137.98	26/1860552	nan ji lun cun
+Ōarai	36.31	140.58	14/2112766	da xi ding
+Kamiigusa	35.72	139.61	40/1851510	shang jing cao
+Wakuya	38.54	141.13	24/7446987	yong gu|yong gu ding
+Daigo	36.77	140.35	14/2112115	da zi
+Ōgi	35.77	139.77	40/1865750	shan
+Eifuku	35.68	139.64	40/1851510	yong fu
+Kanō	34.49	135.64	32/1857170	Kanan|jia na
+Ushitsu	37.31	137.15	15/7467839	Noto|Udetsu|Usetsu|Usetu|yu chu jin
+Sashiki	32.30	130.50	21/7412705	Ashikita|Sashichi|Sasiki|zuo fu
+Toyoyama	35.25	136.91	01/1855273
+Sakai	35.71	139.54	40/1856366	jing
+Shimo’ochiai	35.72	139.70	40/1852083	Shimo'ochiai|Shimo-ochiai|Shimoochiai|xia luo he
+Kanegasaki	39.20	141.12	16/11497023	Kanegasaki-cho|jinke qi ding
+Nakanojō	36.59	138.84	10/7453747	Nakanojomachi|zhong zhi tiao ding
+Tachiarai	33.40	130.62	07/7407411	Tachiarai-machi|da dao xi ding
+Miyota	36.34	138.51	26/1859278	Miyota-machi|yu dai tian
+Higashigotanda	35.63	139.73	40/1852140	Golanda|Gotanda|dong wu fan tian|wu fan tian
+Toneri	35.81	139.77	40/1865750	she ren
+Kamigōri	34.87	134.36	13/1865409	shang jun|shang jun ding
+Kawaminami	32.18	131.52	25/1858599	Kawanami|chuan nan
+Mikuriya	35.51	133.50	41/1853248	Daisen|yu lai wu
+Fukawa	35.85	140.15	14/9072668	Tone|bu chuan
+Uchiko	33.55	132.65	05/1859338	nei zi
+Moritake	40.10	140.08	02/2127468	Moridake|sen yue
+Sayama	34.88	135.75	22/7412123	Kumiyama|zuo shan
+Asso	33.70	135.42	43/1855225	Kamitonda|chao lai
+Ogawa	36.75	140.13	38/2111674	Nakagawa|Ogawa-machi|Okawa|xiao chuan|xiao chuan ding
+Yamada	39.47	141.95	16/7441806	Jamada|Yamatamachi|shan tian|shan tian ding
+Minami-aoyama	35.66	139.72	40/1857091	Akasaka-Aoyama-minamicho|Aoyama-Minami|Aoyama-minamicho|Minamiaoyama|nan qing shan
+Kōzan	34.58	133.05	11/7372276	Kayama|Sera
+Toyoda	35.02	136.67	23/1857355	Kawagoe|li tian
+Ebisu	35.65	139.72	40/1852582	hui bi shou
+Ōno	40.29	141.63	16/2129400	Hirono|Ono-mura|da ye cun
+Inokura	33.80	130.68	07/1858305	Kurate|zhu cang
+Bange	37.56	139.82	08/1859662	Aizubange|ban xia
+Tamaru	34.48	136.63	23/1848873	Tamaki|Watarai|tian wan
+Sakaki	36.47	138.18	26/1863187	Sakai|ban cheng|ban cheng ding
+Takasaka	36.00	139.40	34/1862777	gao ban
+Ubagai	36.55	140.07	38/2112845	Haga|zu mu jing
+Nakameguro	35.64	139.70	40/1857420	zhong mu hei
+Fujisaki	40.65	140.50	03/2129224	teng qi|teng qi ding
+Haneda	35.55	139.75	40/1853655	yu tian
+Ōshima	33.94	132.19	45/1853738	Suo-Oshima
+Fuke	34.32	135.15	32/1852716	Misaki|shen ri
+Ichikawadaimon	35.57	138.50	46/1855121	Ichikawamisato|shi chuan da men
+Takanodai	35.75	139.61	40/1855502	gao ye tai
+Buzō	35.84	139.67	34/1849187	buzou|wen zang
+Mendahigashi	32.24	130.90	21/7412708	Asagiri|mian tian dong
+Myōden	35.69	139.93	04/1861964	miao dian
+Katakai	35.53	140.45	04/2111211	Katagai|Kujukuri|pian bei
+Kihoku	34.21	136.33	23/1859297	ji bei ding
+Kihara	36.02	140.30	14/2112616	Miho|mu yuan
+Matsushige	34.13	134.58	39/1861303	song mao ting
+Komatsu	38.00	140.04	44/2112756	Kawanishi|xiao song
+Shichinohe	40.69	141.15	03/2129754	qi hu|qi hu ding
+Fujimi	35.90	138.25	26/1851367	Fujimi-machi|fu shi jian ding
+Tabuse	33.95	132.07	45/8740711
+Tabata	35.74	139.76	40/1859308	Tabatacho|tian duan
+Mizunashi	37.18	139.80	08/1857203	Minamiaizu|shui wu
+Kikuna	35.50	139.63	19/1848350	Kikunacho|ju ming
+Tako	35.73	140.47	04/2112318	duo gu|duo gu ding
+Anpachi	35.34	136.67	09/1865323
+Higashimorichō	42.11	140.60	12/2129597	Mori
+Shukugō	33.14	129.89	27/1862734	Hasami|Kami-hasami|Shuku|su xiang
+Seirō	37.98	139.25	29/1859323	Seiro-machi|sheng long ding
+Hara-machida	35.53	139.45	19/1853293	Haramachida|yuan ting tian
+Yura	35.48	133.75	41/1850247	Hokuei|Yurashuku|you liang su
+Maeda	31.33	130.94	18/7383999	Kimotsuki|qian tian
+Kajikazawa	35.55	138.45	46/1857168	(qiu ze ding|Fujikawa|Kajikazawa-cho|qiu ze
+Hirobaba	36.42	138.97	10/1859339	Shinto|guang ma chang
+Akabira	43.55	142.05	12/2130704	Akabira-chhi|Kami-akabira|akabila si|akabyra|akabyra  hwkaydw|chi ping|chi ping shi|xa kabi ra
+Wake	34.81	134.14	31/7405222	he qi|he qi ding
+Ashiya	33.87	130.65	07/1854055	lu wu|lu wu ding
+Mejiro	35.72	139.70	40/7475135	mu bai
+Kakunodatemachi	39.59	140.57	02/9035660	Kakudate|Kakunodate|Kakunodate-machi|jiao guan ding
+Katsuura	33.63	135.94	43/1862767	Nachikatsuura
+Itakura	36.22	139.61	10/1853946
+Yakage	34.63	133.59	31/1854770	Yagake|Yakage-cho|Yakake|shi gua|shi gua ding
+Ōka	34.50	136.55	23/7417704	Taki
+Kumagawa	35.44	135.90	06/7465773	Kumakawa|Wakasa|xiong chuan
+Furukawamen	33.24	129.65	27/1859301	Furukawa|Sasa|Saza|gu chuan mian
+Horikoshi	34.46	134.30	17/1851654	Shodoshima|ku yue
+Numabukuro	35.72	139.67	40/1855848	zhao dai
+Tanagura	37.03	140.38	08/7451501	Tanagura-machi|Tanakura|peng cang|peng cang ding
+Nishimonai	39.20	140.41	02/7443147	xi ma yin nei
+Hatchō-muta	33.21	130.43	07/7406951	Oki|ba ding mou tian
+Inawashiro	37.57	140.12	08/1848677
+Hongō	35.42	140.35	04/2112997	Chosei|ben xiang|hongou
+Heiwadai	35.76	139.66	40/1855502	ping he tai
+Inba	35.78	140.20	04/2112602
+Yamanobe	38.29	140.27	44/2112760	Yamanobe-machi|shan bian ding
+Kadena	26.37	127.76	47/1855990	Kadina|Katena|jia shou na|jia shou na ding
+Taishi	34.52	135.64	32/1857170	tai zi|tai zi ding
+Hara	34.04	133.93	39/1856695	Higashimiyoshi|Kamo|yuan
+Yuza	39.02	139.93	44/7450462	Yusa|Yusamachi|Yuzamachi|you zuo
+Hatoyama	35.98	139.33	34/1862655	jiu shan ting
+Yamada	32.70	130.96	21/7412706	Yamato|shan tian
+Tashiro	40.39	141.54	03/2128302	tian dai
+Ōsaki	31.43	131.02	18/1851576	Osaki-cho|da qi ding
+Motobu	26.66	127.91	47/1858371	Motobu-cho|ben bu ding
+Nishida	36.20	133.31	36/1854361	Okinoshima|xi tian
+Roppongi	35.66	139.73	40/1857091	liu ben mu
+Hikawadai	35.76	139.67	40/1855502	bing chuan tai
+Kawatana	33.07	129.87	27/1862734
+Uetake	36.21	139.10	34/7458572	Kamikawa|zhi zhu
+Higashiagatsuma	36.57	138.83	10/7453747	Hara|Haramachi|yuan ding
+Itayanagi	40.70	140.46	03/2129525	Itavanagi|Itayanagi-machi|ban liu|ban liu ding
+Hamasaka	35.62	134.45	13/7370809	Shin'onsen|bang ban
+Saka	34.33	132.52	11/1865442	Saka-cho|ban ding
+Sukayama	35.83	140.67	04/2112318	Sugayama|Tonosho
+Sakawa	33.51	133.28	20/1851029	Sakawa-cho|zuo chuan ding
+Iwanai	42.97	140.51	12/2129864	yan nei ding
+Marumori	37.92	140.77	24/7446984	wan sen
+Sakai	34.96	133.91	31/1858395	Misaki|jing
+Okuno	34.12	134.49	39/1861303	Itano|ao ye
+Suzu	37.43	137.26	15/1851337	Sudzu|Susu|Suzu-chhi|seujeu si|swzw|swzw  ashykawa|swzw  ayshykawa|zhu zhou|zhu zhou shi
+Tonoshō	34.48	134.17	17/1851654	Tonosyo|tu zhuang|tu zhuang ding
+Kyōtamba	35.16	135.42	22/7412122	jing dan bo ting
+Aratokō	38.18	140.09	44/1855187	Arato|Shirataka|huang di jia
+Toi	33.58	130.68	07/1860814	Keisen|tu ju
+Tsuruta	40.75	140.43	03/2129525	Tsuruta-machi|he tian|he tian ding
+Shimura	35.78	139.69	40/1861322	zhi cun
+Yamabuki	35.58	137.90	26/1852309	Takamori|shan chui
+Urakawa	42.16	142.78	12
+Kanbara	35.12	138.61	37/1851714	Kambara|pu yuan|pu yuan ding
+Hayashima	34.60	133.83	31/1849672	zao dao|zao dao ding
+Minabe	33.77	135.32	43/1862875	minabe ding
+Kamikatagiri	35.62	137.90	26/1852309	Matsukawa|shang pian tong
+Ichinomiya	35.37	140.38	04/2112997	Ichimiya-machi|Itinomiya|yi gong
+Obata	36.23	138.92	10/1860108	Kanra|xiao fan
+Kosuge	35.75	139.82	40/1859779	xiao jian
+Umejima	35.78	139.80	40/1865750	mei dao
+Tosashimizu	32.78	132.96	20/1849927	tu zuo qing shui
+Tokiwadai	35.76	139.69	40/1861322	chang pan tai
+Nobeji	40.87	141.13	03/2129754	Nobedi|Nobeti|Noheji|Noheji-machi|Nohezi|ye bian de
+Kasaishi	37.24	140.34	08/7451503	Kagamiishi|li shi
+Numakunai	39.97	141.22	16/7441804	Fumakunai|Iwate|Numakunni|zhao gong nei
+Minamisanriku	38.68	141.44	24/2111817	Minamisanriku-cho|Shizugawa-cho|Shizukawa|nan san lu ting|zhi jin chuan|zhi jin chuan ting
+Tamagawa	35.62	139.62	40/1852675	Tamagawacho|yu chuan
+Yamakiya	37.61	140.66	08/2112979	Kawamata|shan mu wu
+Hōdatsushimizu	36.86	136.80	15/7467838	bao da zhi shui ting
+Nishiya	35.17	133.88	31/1850139	Kagamino|xi wu
+Ichinohe	40.22	141.29	16/2128941	Ehinohe|Ichinobe|Itinohe|Itschinohe|yi hu|yi hu ding
+Sakamoto	37.92	140.90	24/7446988	Yamamoto|ban yuan
+Yuasa	34.04	135.18	43/1865123	Yuasa-cho|tang qian|tang qian ding
+Hirao	33.94	132.07	45/8740711	Hirao-cho|Hirau|ping sheng ding
+Honmachi	43.91	144.67	12/7428106	Shari|Syari|ben ting|xie li
+Motegi	36.52	140.18	38/2112845	mao mu
+Koseda	30.39	130.65	18/8714932	Yakushima|xiao lai tian
+Minari	35.20	133.00	36/7392548	Minarimachi|Okuizumo|san cheng
+Ryūō	35.06	136.12	35/1863686	long wang ting
+Futaba	35.60	139.72	40/1852140	er ye
+Shiida	33.65	131.06	07/1864588	Shiita|chui tian
+Kamikawa	35.08	134.74	13/7370808	shen he ding
+Koori	37.83	140.52	08/2112978	Koori-machi|Kori|sang zhe ding
+Ebie	34.70	135.47	32/1853897	hai lao jiang
+Mitai	32.70	131.30	25/7413968	Takachiho|san tian jing
+Aoyama-hane	34.66	136.17	23/1861901	Aoyama|qing shan yu gen
+Yabe	35.57	139.39	19/1853293	shi bu
+Ōtsuchi	39.37	141.90	16/2112424	Ozuchi|Ozuti
+Kichijōji-honchō	35.71	139.58	40/1856366	Kichijoji|ji xiang si|ji xiang si ben ding|kichijoujihonchou
+Egota	35.73	139.67	40/1855848	Egoda|Egotacho|Egotamachi|Ekoda|Ekodacho|jiang gu tian
+Kemigawa	35.65	140.07	04/2113012	Kemigawa-machi|Kemigawacho|jian jian chuan ding
+Inatori	34.78	139.04	37/1860327	Higashiizu|dao qu
+Tagami	37.71	139.07	29/7468155	Tagami-machi|tian shang|tian shang ding
+Nagano	38.09	140.66	24/2112306	Zao|yong ye
+Shichijō	34.12	134.41	39/1861303	Hichijo|Kamiita|qi tiao
+Hirao	36.75	138.42	26/1852186	Yamanouchi|ping wen
+Ogose	35.96	139.29	34/1861470	Ogose-machi|yue sheng|yue sheng ding 
+Hakone	35.19	139.03	19/1865009	Khakone|ha koanea|hakone jeong|hakwnh|xiang gen|xiang gen ding
+Monbetsu-honchō	42.48	142.07	12/7428103	Hidaka|Mombetsu|Monbetu|men bie ben ding
+Kuriyama	43.06	141.78	12/7428120	Kuriyama-cho|Kuriyamacho|Kuriyamamachi|li shan ding
+Ichikai	36.54	140.10	38/2112845	shi bei ting
+Kin	26.45	127.92	47/1858371	Chimu|Chin|Kimmu|Kimu|Kin-cho|Kinmu|jin wu|jin wu ding
+Amaji	34.99	134.76	13/7370808	Ichikawa|gan de
+Senzoku	35.72	139.79	40/7475134	qian shu
+Ogano	36.02	139.00	34/1864636	Kogano|xiao lu ye|xiao lu ye ding 
+Wakasu	32.60	130.64	21/1848443	Hikawa|ruo zhou
+Koshi	36.91	137.57	42/1852239	Asahi|yue
+Kiba	35.67	139.81	40/1858665	Fukagawa-Heikyucho|Heikyucho|mu chang
+Yaotsu	35.47	137.15	09/1860326	Yaotsu-cho|ba bai jin
+Asahi	35.03	136.66	23/1857355	chao ri ting
+Akabane	35.78	139.72	40/1859308	Akabanemachi|chi yu
+Minamiise	34.35	136.70	23/1848873	nan yi shi ding
+Shin’imazato	34.66	135.55	32/1853897	Shin'imazato|xin jin li
+Satoshō	34.51	133.56	31/1865049	li zhuang ting
+Katsumada	35.03	134.12	31/1859776	Katsumata|Shoo|sheng jian tian
+Shimogamo	34.86	133.81	31/7405220	Kibichuo|Shimo-gamo|Shimo-kami|Shimo-kamo|xia jia mao
+Ō-zanuki	36.20	139.52	10/1853946	Meiwa|O-sanuki
+Onna	26.50	127.85	47/1858371	Unna|en na|en na cun|onna chon
+Akaiwa	36.21	139.44	10/1853946	Chiyoda|chi yan
+Matsuda-sōryō	35.35	139.14	19/1865011	Matsuda|Matsudasoryo|song tian zong ling
+Mizue	35.69	139.89	40/1864242	rui jiang
+Hiranai	40.92	140.96	03/2130088	Hiranai-machi|Kominato|ping nei ding
+Iwai	35.56	134.36	41/7392260	Iwami|yan jing
+Kihoku-chō	33.26	132.68	05/1859256	Kihoku|gui bei ting
+Nagasaki	38.33	140.28	44/2112760	Nakayama|zhang qi
+Kishimoto	35.38	133.42	41/1853248	Hoki|an ben
+Iitomi	35.43	138.43	46/1857168	Minobu|fan fu
+Obuse	36.70	138.31	26/1860414	Kobuse|xiao bu shi
+Kawara	33.67	130.84	07/1851269	Kawara-machi|xiang chun|xiang chun ding
+Sakae	35.17	136.91	01/1856053	rong
+Ōmorinaka	35.57	139.73	40/1853655	Omori|Omorimachi|Oomori|da sen|da sen zhong
+Kiso	35.84	137.69	26/7416554
+Sendagaya	35.68	139.71	40/1852582	qian tuoke gu
+Banshō	36.00	139.30	34/1862655	Tokigawa
+Oshiage	35.71	139.82	40/1851451	ya shang
+Takahama	35.49	135.55	06/1854517	Takahama-cho|gao bang ding
+Shibayama	40.61	141.33	03/2129754	chai shan
+Biei	43.58	142.46	12/2129758	mei ying ding
+Obuchi	40.97	141.37	03/2129754	Osame|wei bo
+Ōmiya	36.73	139.87	38/1851957	Shioya
+Kami-furano	43.46	142.47	12/7428111	Kamifurano
+Tenman	35.38	133.36	41/1853248	Nanbu|Tema|Teman|Temashuku|Temman|tian wan
+Udono	33.74	136.01	23/7417703	Kiho|Udono-mura|ti dian|ti dian cun
+Ushigome	35.46	140.39	04/2112997	Shirako|niu ru
+Mure	36.75	138.24	26/7416552	Iizuna|Murei|mou li
+Naganuma	43.01	141.69	12/7428120	Naganuma-cho|Naganuma-shigaichi|zhang zhao ding
+Kinoenishi	32.22	130.82	21/7412708	Nishiki|mu shang xi
+Irino	33.02	133.00	20/1863048	Kuroshio|ru ye
+Takanomachi	36.17	138.48	26/1857141	Sakuho|gao ye ding
+Tatsumi	35.65	139.81	40/1858665	chen si
+Kyōmendao	34.88	132.43	36/1854781	Kyomentao|Kyomotao|Onan
+Tokuwase	27.76	129.03	18/1853737	Tokunoshima|de he lai
+Iwashita	32.65	130.81	21/7412706	Kosa|jia zuo ding|yan xia
+Higashikagura	43.70	142.45	12/2129758	dong shen le ting
+Tsunō	32.25	131.57	25/1858599	Tsuno-cho|dou nong ding
+Yunoo	35.79	136.20	06/7465771	Minamiechizen|Yuno|Yuno-mura|tang wei
+Baraki	35.70	139.95	04/1861964	yuan mu
+Tsugawa	37.68	139.46	29/1862804	Aga|Tsugawa-machi|jin chuan|jin chuan ding
+Naka-kawabe	35.48	137.07	09/1860326	Kawabe
+Nakamatsu	32.84	131.05	21/1864975	Minamiaso|zhong song
+Yurigaoka	35.60	139.52	19/1859635	bai he qiu
+Yushima	35.71	139.77	40/7475133	tang dao
+Soeda	33.57	130.85	07/1851269	Soeda-machi|Soeta|Soida|tian tian|tian tian ding
+Asahi	35.97	136.12	06/1854875
+Ikeda	36.42	137.88	26/1859364	Ikeda-machi|chi tian|chi tian ding
+Shimizu	43.01	142.88	12/11497558	Shimizu-cho|qing shui ding
+Yamakita	35.36	139.08	19/1865011	Jamakita|shan bei|shan bei ding|yamakita jeong
+Senju	35.75	139.80	40/1865750	Senjucho|Senjyu
+Oshino	35.46	138.86	46/7415908	Oshino-mura|ren ye cun
+Takanosu	32.20	130.18	18/7383997	Nagashima|ying chao
+Nakasato	40.97	140.44	03/2129525	Nakasato-machi|Nakazato|zhong li|zhong li ding
+Wanouchi	35.29	136.64	09/1865323
+Ajigasawa	40.77	140.20	03/8534376	Adigasawa|Adzigasava|Ajigasawa-machi|Azigasawa|ajigasawa jeong|ajygasawa  awmwry|ajygasawa  aywmwry|shen ze ding|shenke ze ding
+Funado	35.79	139.68	40/1861322	zhou du
+Sarushi	33.22	130.17	33/7391358	Kohoku|zuo liu zhi
+Uejima	32.74	130.75	21/7412706	Kashima|shang dao
+Minamino	35.63	139.32	40/8304375	minami ye
+Minano	36.07	139.10	34/1864636	Minano-machi|jie ye|jie ye ding 
+Ono-niimachi	37.29	140.63	08/2110839	Ono|Ononii|Onoshimachi|xiao ye xin ding
+Iijima	35.67	137.93	26/1860552	Iijima-machi|fan dao|fan dao ding
+Samata	32.62	130.82	21/7412709	Misato|zuo yu
+Asahi	36.95	137.56	42/1852239
+Nagaoda	33.00	130.60	21/1850744	Nagomi|zhang xiao tian
+Ōwani	40.52	140.57	03/2129224	Owani-machi|da e|da e ding|oowani
+Sakai	35.35	139.21	19/1865011	Nakai|jing
+Bōjo	33.32	130.42	33/1856784	Kamimine|fang suo
+Gamō	35.87	139.80	34/1858728	pu sheng
+Hakuba	36.70	137.86	26/1859364	Khakuba|bai ma cun|hakuba chon
+Wasa	33.90	135.21	43/1862875	Hidakagawa|he zuo
+Sugahama	35.66	135.97	06/7465772	Mihama|Sougahama|jian bang
+Tara	33.02	130.18	33/7391354	Tara-cho|duo liang|tai liang ding
+Kurino	31.95	130.72	18/1865649	Yusui
+Sannohe	40.37	141.26	03/2128302	qi hu ding
+Ōzato	34.97	135.41	32/8714934	Nose|da li
+Taragi	32.27	130.93	21/7412708	Taraki|duo liang mu
+Yamada	33.66	130.49	07/1859874	Hisayama|shan tian
+Zōshigaya	35.72	139.72	40/7475135	za siga gu
+Miyada	35.77	137.95	26/1860552	Miyada-mura|Miyata|gong tian cun
+Gojōnome	39.93	140.12	02/2111935	Gojome|Gojome-machi|wu cheng mu ding
+Ōwarino	37.01	138.65	29/7468158	O-warino|Tsunan|da ge ye
+Iwaizumi	39.85	141.80	16/7441806	Ivaidzumi|iwaijeumi jeong|yan quan ding
+Ōtaki	35.29	140.24	04/2112557	Odaki|awtaky  chyba|da duo xi|da duo xi ding|ootaki|otaki jeong
+Sekimachi	33.06	130.54	21/1850744	Nankan|guan ding
+Minatomirai	35.46	139.63	19/1848350
+Umegaoka	35.66	139.65	40/1852675	mei qiu
+Hibarigaoka	35.75	139.54	40/8304376	hibariga qiu
+Tajiri	34.43	135.25	32/1852716	Tadziri|Tajiri-cho|tian kao ding
+Akkeshi	43.04	144.85	12/7428078	Akkeshi-cho|Akkesi|Atsukeshi|Atukesi|hou an|hou an ding
+Tachikawa	34.85	135.88	22/7412125	Ujitawara|li chuan
+Tamanoi	37.53	140.37	08/2113158	Otama|Tamanoimachi|yu jing
+Nakijin	26.68	127.97	47/1858371	Nakidzin|jin gui ren cun|nakijin chon
+Saikubo	36.52	138.54	10/7453747	Nishikubo|Tsumagoi|xi wa
+Ōdai	34.40	136.41	23/7417704	zuo yuan
+Yoshino-chō	34.40	135.86	28/1848164	ji ye ting
+Dake-onsen	37.61	140.36	08/2111654	Dakeonsen|yue wen quan
+Ryūmaichō	36.28	139.42	10/1853626	Ryumai|long wu ding
+Yokokawa	35.70	139.82	40/1851451	Yokogawabashi|Yokokawabashi|heng chuan
+Fujita	37.88	140.55	08/2112979	Kunimi|teng tian
+Takaharu	31.92	131.02	25/7413967	Takabaru|Takahara
+Kawasaki	38.17	140.64	24/2111130	Kawasaki-machi|chuan qi ding
+Hatsudai	35.68	139.69	40/1852582	chu tai
+Esashi	44.94	142.58	12/7428080	Ehsasi|Esasi|Yesashi|zhi xing ding
+Seisui	28.14	129.33	18/1853737	Higashino|Setouchi|Sezui|Shimizu|qing shui
+Hikiji	33.23	131.18	30/1858008	Kokonoe|yin zhi
+Shojihigashi	34.66	135.56	32/1853897	Higashi-Shoji|xiao lu dong
+Kotohira	34.18	133.82	17/1855768	Kotohira-cho|Kotohiro|qin ping|qin ping ding
+Tōyako-onsemmachi	42.57	140.82	12/2130724	Doyaonsen|Toya-onsemmachi|Toyako|Toyakoonsen
+Karumai	40.32	141.46	16/2129400	zhi mi|zhi mi ding
+Kamiitoda	33.66	130.78	07/1851269	Itoda|shang mi tian
+Kamitakeda	36.18	137.87	26/1862841	Yamagata|shang zhu tian
+Ikatagoshi	33.50	132.34	05/1855138	Ikata|yi fang yue
+Hanawa	36.95	140.42	08/7451501	que|que ding
+Tomoura	33.59	134.36	39/1860803	Kaiyo|bing pu
+Aobadai	35.65	139.69	40/1857420	qing ye tai
+Abira	42.82	141.83	12/7428121	an ping|an ping ding
+Higashikawa	43.70	142.51	12/2129758	dong chuan ting
+Kamiyūbetsu Tonden Shigaichi	44.14	143.57	12/7428095	Kami-yubetsu|Tondenshigai|Yubetsu|kamiyuubetsutondenshigaichi|shang yong bie tun tian shi jie de
+Tsukiji	35.66	139.77	40/1864487	Odawaracho|Tokyo Metropolitan Central Wholesale Market|Tsukiji Fish Market|Tsukiji Market|zhu de
+Nishino	34.17	135.35	43/1860774	Kimino|xi ye
+Kobatake	34.71	133.25	11/1861022	Jinsekikogen|Obatake|xiao tian
+Noshio	35.78	139.50	40/1859211	ye yan
+Nagasao	35.88	140.28	14/2112616	Kawachi|zhang gan
+Shinkoyasu	35.49	139.66	19/1848350	xin zi an
+Yūzaki	34.59	135.78	28/1852501	Kawanishi|jie qi
+Esashi	41.86	140.13	12/2130044	Esa|Esasi|Ksashi|zhi xing
+Fuyugi	36.10	139.75	14/1852883	Goka|dong mu
+Nakami	38.80	140.51	44/2111850	Mogami|zhong shen
+Shimo-ichigi	33.83	136.05	23/7417703	Mihama|Shibarajiri|Shiharajiri
+Sakahogi	35.43	136.99	09/1860326
+Mikasa	43.26	141.89	12/8301405	Mikasa-cho|Mikasa-shi|Mikasayama-mura|san li|san li shi
+Yokoze	35.98	139.09	34/1864636	heng lai
+Shiranuka	42.96	144.09	12/7428109	Siranuka|bai kang ding
+Inami	33.81	135.22	43/1862875	Inami-cho|yin nan|yin nan ding
+Yuzawa	36.94	138.81	29/7468157	Judzava|Yusawa|tang ze|tang ze ding|yujawa jeong|ywzawa  nygata
+Hongō	35.48	135.62	06/1854517
+Kōzu	35.28	139.21	19/1854744	guo fu jin
+Yachigoya	37.88	140.91	08/2110976	Shinchi|gu de xiao wu
+Fukaura	40.64	139.93	03/8534376	fwkawra  awmwry|hukaula jeong|shen pu|shen pu ding
+Minato	34.64	138.89	37/1860327	Minamiizu|cou
+Saki	34.30	136.39	23/1848873	Taiki
+Satohata	38.43	141.02	24/2112074	Osato|li tian
+Inakadate	40.63	140.55	03/2129224	Inakadate-mura|tian she guan
+Chōnan	35.40	140.24	04/2112997	chounan|zhang nan
+Kashiwabara	36.80	138.19	26/7416552	Kashiwahara|Shinano|bai yuan
+Sonogishukugō	33.04	129.92	27/1862734	Higashisonogi|Sonogi|bi chu su xiang
+Wada	35.04	140.02	04/7465521	Wata|he tian ding
+Sadamitsu	34.03	134.07	39/7406321	Tsurugi|zhen guang
+Yahiko	37.70	138.83	29/1855274	mi yan
+Nakazawa	35.98	138.22	26/1851367	Hara|Nakasawa|Nakassawa
+Tōkōji	33.93	135.13	43/1862875	Hidaka
+Asakusabashi	35.70	139.78	40/7475134	qian cao qiao
+Ide	34.80	135.81	22/7412125	jing chu|jing shou ding
+Mukawa	42.57	141.93	12/7428121
+Aterazawa	38.38	140.21	44/2111620	zuo ze
+Teshikaga	43.48	144.50	12/7428090	Teshikaga-cho|di zi qu|di zi qu ding
+Sukekawa	38.75	139.86	44/1862730	Mikawa|zhu chuan
+Nōkan	30.57	130.96	18/8714932	Nakatane|na guan
+Shinmachi	35.19	140.36	04/2112557	Onjuku|Shimmachi|xin ding|yu su ding
+Jiyūgaoka	35.61	139.67	40/1857420	zi youga qiu
+Ozora	43.91	144.17	12/7428076	Odzora|Ozora-cho|da kong ding|ojola jeong
+Masuda	35.55	137.25	09/1860326	Shirakawa
+Kuma	33.66	132.90	05/6691622	Kuma-cho|Kumakogen|Kumamachi|jiu wan
+Kuramae	35.70	139.79	40/7475134	zang qian
+Setana	42.45	139.85	12/7428091
+Tennodai	35.87	140.04	04/2113162	tian wang tai
+Usui	35.73	140.18	04/2111215
+Ogunimachi	38.06	139.75	44/1855187	Kokuni|Oguni|Oguni-machi|Okuni|xiao guo ding
+Kawaguchi	33.80	134.47	39/7406323	Naka|chuan kou
+Haboro	44.36	141.70	12/2127730	Haboro-cho|Hahoro|Haporo|Khaporo|yu huang ding
+Yūbari	43.04	141.96	12/2127415	Jubari|Yubari-chhi|Yuebari|xi zhang|xi zhang shi|yuba ri|yubali si|ywbary|ywbary  hwkaydw
+Horomui	43.07	141.65	12/7428111	Hachigo-shigaichi|Nanporo
+Sekichō-furumaya	34.85	136.40	23/7417711	Seki|guan ding gu jiu|sekichoufurumaya
+Taga	35.23	136.29	35/7394806	duo he
+Asahigaoka	35.73	139.68	40/1855502	xu qiu
+Tateishi	38.98	141.12	16/7441805	Hiraizumi
+Harai	33.52	131.17	07/1864588	Hara|Koge|yuan jing
+Shibecha	43.28	144.56	12/7428090	Shibeca|Shibetsu|Sipetiya|biao cha|biao cha ding
+Higashiando	34.61	135.76	28/1861748	Ando|Higashi-ando|dong an du
+Nambu	35.28	138.45	46/1857168	Nanbu-cho|nan bu|nan bu ding
+Hachijō	33.10	139.78	40/1863453	ba zhang ding
+Kuriyazawa	38.90	140.25	44/2111850	Kuriyasawa|Mamurogawa|li gu ze
+Kōchi	34.70	138.94	37/1852349	Kachi|Kawazu|Kawazu-cho|he jin ding|he nei
+Kumejima	26.34	126.81	47/1852456	jiu mi dao
+Hiroo	42.28	143.30	12/2130058	Biroo|Hiroo-cho|guang wei|guang wei ding
+Sakaridani	34.27	132.92	11/1849812	Osakikamijima
+Kotake	33.69	130.71	07/1858305	xiao zhu
+Ashoro	43.24	143.54	12/7428079	Ashiyorobute|Ashiyorobuto|Ashoro-cho|Ashorobuto|Nishi-ashiyoro|zu ji ding
+Toyosato	35.20	136.23	35/7394806	li xiang ting
+Shibayama	35.68	140.43	04/2111211
+Tomioka	32.52	130.04	21/1865360	Reihoku|fu gang
+Nakazato	35.74	139.75	40/1859308	zhong li
+Sekigahara	35.37	136.47	09/1863710	Sekigahara-cho|guanke yuan
+Ōshima	34.75	139.36	40/1853724	da dao ding
+Nishina	34.78	138.78	37/1860327	Nishiizu|ren ke
+Manazuru	35.15	139.14	19/1865009	Manazuru-machi|zhen he|zhen he ding
+Shimonita	36.22	138.78	10/1860108	Shimonita-machi|xia ren tian|xia ren tian ding
+Chizu	35.27	134.23	41/1848416	Chizu-cho|Tidzu|jijeu jeong|zhi tou ding
+Etchūjima	35.67	139.79	40/1858665	Etchujimacho|Etchujimamachi|Fukagawa-Eichujimacho|Fukagawa-Etchujima|Fukagawa-Etchujimacho|yue zhong dao
+Aya	31.98	131.27	25/7413964	Aya-cho|Ayamachi
+Motona	35.15	139.84	04/1864901	Kyonan|yuan ming
+Morishita	36.61	139.05	10/7453748	Showa|sen xia
+Ōishida	38.60	140.37	44/7450463	da shi tian|da shi tian ding
+Shiromoto	31.24	130.79	18/7383999	Kinko|cheng yuan
+Ikeda	42.92	143.45	12/7428097	Ikeda-cho|Kawaai|chi tian ding
+Wadomari	27.38	128.65	18/1853737	Wadomari-cho|Watomari|he po|he po ding
+Mabashi	35.81	139.92	04/1857552	ma qiao
+Tsuwano	34.47	131.77	36/7392549
+Yoshitomi	33.60	131.18	07/1864588
+Kawazu-ikadaba	34.77	138.97	37/1860327	Kawazu|chuan jin fa chang
+Hamanose	33.88	135.15	43/1862875	Hamanoseura|Mihama|bangno lai
+Higashiemi	35.06	140.06	04/2112386	Emi|Higashi-emi|dong jiang jian
+Nagatoro	36.10	139.11	34/1864636	zhang jing
+Rokuchō	35.78	139.82	40/1865750	liu ding
+Higashinaka	34.02	135.18	43/1865123	Hirogawa|dong zhong
+Kawasugaya	35.37	140.34	04/2112997	Mutsuzawa|he xuke gu
+Kamitosa	34.45	135.80	28/7411376	Takatori|Tosa|shang tu zuo
+Nagadomi	35.43	140.23	04/2112997	Nagara|zhang fu
+Shikama	38.55	140.86	24/7446985	se ma ding|si zao
+Akaren	28.32	129.93	18/1853737	Agare|Akare|Kikai|chi lian
+Kamihonbetsu	43.14	143.61	12/7428097	Hombetsu|Honbetsu|Pombetsu|shang ben bie
+Nakayama	36.69	138.37	26/1860414	Takayama|zhong shan
+Matsubara	38.03	139.99	44/1855187	Iide|Matsuhara|song yuan
+Ashida	36.27	138.32	26/1859278	Ashita|Tateshina|lu tian
+Nagata	34.68	135.56	32/1853897	yong tian
+Isen	27.68	128.94	18/1853737	Isen-cho|yi xian|yi xian ding
+Miyahara	33.12	131.07	21/1864975	Miyanoharu|Oguni|gong yuan
+Kaminakazato	35.75	139.75	40/1859308	shang zhong li
+Minehama-menagata	40.32	140.04	02/2127468	feng bang mu ming xi
+Takasu	43.84	142.35	12/2129758	ying qi ting
+Matsuzaki	34.75	138.78	37/1860327	Matsuzaki-cho|song qi|song qi ding
+Gōtokuji	35.65	139.65	40/1852675	hao de si
+Miyanoura	30.43	130.57	18/8714932	Mijanoura|Miranoura
+Nezu	35.72	139.76	40/7475133	gen jin
+Kami-yuge	34.27	133.22	05/1854782	Kamijima
+Kikusuichō	43.55	141.88	12/7428087	Kikusui|Kikusuimachi|Shintotsukawa
+Nejime-kawaminan	31.21	130.78	18/7383999	Minamiosumi|Nejime-kawaminami|gen zhan chuan nan
+Nishimagome	35.59	139.70	40/1853655	Magome|Magomecho|Magomemachi|Umaokoshi|ma ru|xi ma ru
+Rinkan	35.50	139.45	19/1848595	lin jian
+Kaigan	35.65	139.76	40/1857091	Kaigandori|Shiba-Kaigandori|Shiba-Shiodome|Shiodome|hai an
+Tomondo	34.57	135.77	28/1852501	Miyake|ban tang
+Onagawa Chō	38.45	141.45	24/7446986	Onagawa|Onakawa|Onogawa|nu chuan ding|onagawachou
+Ichiba	35.55	137.90	26/1852309	Toyooka
+Kawahara	32.81	130.90	21/1864975	Nishihara|he yuan
+Misasa	35.41	133.89	41/1850247	Misasa-cho|san chao
+Azabu-jūban	35.66	139.74	40/1857091	Azabujuban|ma bu shi fan
+Kitasugama	37.22	140.45	08/7451502	Tamakawa|bei xu fu
+Miyajuku	38.30	140.14	44/2111620	Asahi|Mijuku|Miyajiku|Miyajikumachi|gong su
+Kōra	35.20	136.26	35/7394806	jia liang ting
+Amagi	27.82	128.90	18/1853737	Afukina|Amagi-cho|tian cheng
+Tōma	43.82	142.52	12/2129758
+Asakawa	37.08	140.41	08/7451502	Asagawa|qian chuan|qian chuan ding
+Ōmachi	33.22	130.12	33/7391358	Omachi-cho|da ding|da ding ding
+Shintoku	43.07	142.83	12/11497558	Shintoku-cho|Sintoku|xin de ding
+Izumizaki	37.16	140.30	08/2111613	Izumizaki-mura|quan qi|quan qi cun
+Matsumae	41.43	140.10	12/7428093	Fukuyama|Hukuyama|Matsumae-cho|fu shan|song qian ding
+Kusatsu	36.62	138.60	10/7453747	Kusacu|Kusatsu-machi|Kusatu|cao jin|cao jin ding|gusasseu jeong
+Kawahigashi	31.37	131.01	18/7383999	Higashikushira|chuan dong
+Saruhashi	35.62	138.98	46/1853562	Enkyo-gumi|yuan qiao
+Iriya	35.72	139.79	40/7475134	ru gu
+Hiwasaura	33.73	134.54	39/1860803	Hiwasa|Minami|ri he zuo pu
+Tanokuchi	35.06	138.10	37/1863397	Kawanehon|tian ye kou
+Takamori	32.82	131.13	21/1864975	Takamori-machi|gao sen
+Nakajima	36.46	136.59	15/1855000	Kawakita|zhong dao
+Ōuchi	37.88	140.82	24/7446984	da nei
+Nagawa	36.27	138.26	26/1849427	Nagawa-machi|zhang he ding
+Okugano	34.42	131.83	36/7392549	Fukuyama|Yoshika
+Komaba	35.43	137.73	26/1852309	Achi|Komamba|ju chang
+Waki	34.20	132.22	45/1858484	Waki-cho|Wakimura|he mu|he mu ding
+Fujisato	35.06	136.74	23/1857966	Kisosaki
+Jūjō-nakahara	35.77	139.72	40/1859308	Jujo|shi tiao zhong yuan
+Yoshino	33.32	133.13	20/1851029	Nakatosa
+Yonedacho Sendo	34.78	134.83	13/1860702
+Tatsugō	28.45	129.60	18/1853737	Tatsugo-cho|Tatugo|long xiang ding
+Iizakamachi	37.83	140.45	08/2112921	Iizaka|fan ban ding
+China	27.33	128.57	18/1853737	China-cho|zhi ming|zhi ming ding
+Ajima	35.52	137.88	26/1852309	Ashima|Takagi|a dao
+Sarugamori	41.29	141.40	03/2128134	yuanke sen
+Ōhira	38.47	140.87	24/2112074	Ohira-mura|da heng|da heng cun
+Tsuruhashi	34.67	135.53	32/1853897	he qiao
+Kōzaki	35.90	140.40	04/2112318	Kansaki|Kozakihon|shen qi ding
+Shihoro	43.17	143.25	12/7428089	Kami-shihoro|shi huang|shi huang ding
+Suga-inadazutsumi	35.63	139.54	19/1859635	Inadazutsumi|jian dao tian di
+Ginoza	26.48	127.98	47/1858371	Jinoza|Jinusa|Jinuza|yi ye zuo|yi ye zuo cun
+Ōyama-higashichō	35.75	139.71	40/1861322	da shan dong ding
+Kitakata	37.19	140.58	08/7451502	Hirata|bei fang
+Kozawa	42.97	140.68	12/2129864	Kosawa|Kyowa|xiao ze
+Nozawa	37.59	139.65	08/1848677	Nishiaizu|Nosawa|ye ze
+Togōchi	34.57	132.23	11/1848699	Akiota|Hongo|Togaachi
+Niikappu	42.35	142.32	12
+Oshamambe	42.51	140.38	12/7428119	Oshamambe-cho|Osyamanbe|zhang wan bu|zhang wan bu ding
+Nishitokorozawa	35.79	139.46	34/1850180	xi suo ze
+Asuka	34.48	135.82	28/7411376	aseuka chon|aswka|fei niao|ming ri xiang cun
+Naie	43.42	141.89	12/7428111
+Ōyama-kanaichō	35.75	139.70	40/1861322	da shan jin jing ding
+Kuzumaki	40.04	141.44	16/7441804	Kuzumaki-machi|ge juan ding
+Higashi-nihombashi	35.69	139.79	40/1864487	Nihombashi-Ryogoku|Ryogoku|dong ri ben qiao
+Tomika	35.48	136.98	09/1860326
+Waseda-tsurumakichō	35.71	139.72	40/1852083	Waseda|zao dao tian he juan ding
+Moroura	33.47	129.87	33/1862779	Genkai|zhu pu
+Hachirougata	39.93	140.08	02/2111935
+Nagi	35.12	134.18	31/1859776	nai yi ting
+Daiba	35.63	139.77	40/1857091	tai chang
+Hamanaka-sakuraminami	43.15	145.10	12/7428078	Hamanaka|Hamanaka-shigai|bang zhong ying nan|hamanakasakuraminami
+Naganohara	36.55	138.63	10/7453747	zhang ye yuan|zhang ye yuan ding
+Nakanokami	30.41	130.91	18/8714932	Kami-nakano|Kaminaka|Minamitane|Nakano-kami|zhong zhi shang
+Yuni	43.01	141.78	12/7428120	you ren ding
+Taiki	42.50	143.27	12/2130058	Oki|da shu
+Ōyauchi	37.20	140.98	08/7451488	Asamigawa|Hirono|Otaniuchi
+Kanita	41.04	140.64	03/2130088	Kanida|xie tian
+Rausu	44.02	145.19	12/7428094	Raushi|Rausu-cho|luo jiu|luo jiu ding
+Higashidate	36.87	140.43	08/7451501	Higashitate|Yamatsuri|dong guan
+Minamida	40.22	141.42	16/2129400	Kunohe|nan tian
+Shimoichi	34.37	135.79	28/1848164	Shimo-ichi|xia shi|xia shi ding
+Sato	33.96	135.12	43/1862875	Yura
+Kinshi	35.70	139.81	40/1851451	Kinshicho|jin mi
+Biratori	42.58	142.13	12/7428103	ping qu ding
+Kamikawa	43.84	142.77	12/2129758	shang chuan ding
+Fudaba	33.45	133.20	20/1851029	Satsuba|Tsuno
+Shikaoi	43.10	143.00	12/7428089
+Yagoshima	37.27	139.89	08/1857203	Shimogo|mi wu dao
+Shoji	34.66	135.56	32/1853897	xiao lu
+Kaneyama	38.88	140.34	44/2111850	Kanayama|Kaneyama-machi|jin shan|jin shan ding
+Dōjō	35.86	139.61	34/1849187	dao chang|doujou
+Toi	34.90	138.80	37/9036693	Doi|Tohi|Toi-cho|tu fei
+Shimomatsumoto	37.25	140.24	08/7451503	Ten'ei|xia song ben
+HIgashifushimi	35.73	139.56	40/8304376	dong fu jian
+Ochi	33.53	133.25	20/1851029	Ochi-cho|yue zhi ding
+Yamanaka	35.42	138.84	46/7415908	Yamanakako|shan zhong
+Utashinai	43.52	142.05	12/2127544	Utasinai|Utasinai-chhi|Utasinaj|awtashynay  hwkaydw|ge zhi nei|ge zhi nei shi|utasinai si|ywtashyna
+Kaminokuni	41.80	140.11	12/2130044	Jokoku|shangno guo
+Ōma	41.53	140.91	03/2128134	da jian|da jian ding|ooma
+Shimoseki	38.09	139.56	29/1861238	Sekikawa|Shimo-seki|xia guan
+Ōta	39.43	140.75	16/2110604	Nishiwaga|tai tian
+Chabana	27.05	128.42	18/1853737	Akasa|Chahana|Tyabana|Yoron|Yoron-cho|cha hua|yu lun ding
+Funagata	38.69	140.32	44/2111850	Funagata-machi|zhou xing
+Sekimachi-higashi	35.73	139.58	40/1855502	guan ding dong
+Niseko	42.81	140.69	12/2130724
+Imagane	42.42	140.01	12/7428104	Imakane|jin jin
+Sumiyoshi	35.69	139.81	40/1858665	zhu ji
+Konoha	32.92	130.63	21/1850744	Gyokuto|Konona|mu ye
+Setamai	39.13	141.58	16/2112264	Sumita|shi tian mi
+Koshimizu	43.86	144.47	12/7428106	Koshimizu-shigai|xiao qing shui|xiao qing shui ding
+Honchō	42.81	143.65	12/7428114	Urahoro|Uraporo|ben ting|honchou
+Honchō	43.70	144.02	12/7428076	Tsubetsu|Tsubetsu-shigai|ben ting|honchou|jin bie ding
+Daigyōji	33.60	130.85	07/1851269	Oto|da xing shi
+Ōyama-nishichō	35.75	139.69	40/1861322
+Takko	40.33	141.15	03/2128302
+Mizusawa	38.43	140.10	44/2111620
+Suibun	34.47	135.63	32/1857170
+Kamishihoro	43.24	143.29	12/7428089
+Kunigami	26.76	128.16	47
+Takajō	32.17	131.48	25/1858599
+Rankoshimachi	42.81	140.54	12/7428086
+Kawaharada	37.13	140.35	08/2111613
+Toppushi	44.09	143.81	12/7428115
+Yokose	33.93	134.48	39/1859771
+Ikegawa	33.60	133.18	20/1865726
+Ko-bae	32.47	131.38	25/1862717
+Takanuki	37.10	140.54	08/7451502
+Hidaka	33.53	133.37	20/1851029
+Kosaka	40.38	140.73	02/2129594
+Hikawa	35.80	139.10	40/1855156
+Naka-furano	43.40	142.42	12/7428111
+Motomachi	43.73	143.74	12/7428115
+Niseko Town	42.78	140.67	12/2130724
+Katagiri	35.63	137.93	26/1860552
+Yorii	33.97	134.35	39/1856299
+Mashike	43.85	141.52	12/7428092
+Bifuka	44.48	142.34	12/7428096
+Ōmu	44.58	142.96	12/7428095
+Kariwa	37.43	138.62	29/7468159
+Akana	35.00	132.72	36/7392547
+Tobishima	35.08	136.79	01/1865365
+Tsunagi	32.24	130.48	21/7412705
+Hamaikawa	39.91	140.07	02/2111935
+Shitara	35.10	137.57	01/1859272
+Shimoyuge	34.92	133.96	31/1858395
+Honchō	42.13	142.92	12/7428102
+Yūtenji	35.64	139.69	40/1857420
+Kikonai	41.68	140.43	12/2129763
+Hiromi	32.83	132.72	20/1863048
+Kamiatsuma	42.64	141.85	12/7428121
+Yokohama	41.08	141.25	03/2129754
+Fukushima	41.48	140.25	12/7428093
+Kamikijima	36.84	138.41	26/1852186
+Erimo	42.02	143.15	12/7428084
+Obara	35.08	132.58	36/1854781
+Koumibara	36.06	138.48	26/1857141
+Hara	35.97	138.55	26/1857141
+Katashina	36.84	139.26	10/7453748
+Awano	35.35	137.80	26/1852309
+Hario	36.12	137.84	26/1862841
+Toyoura	42.57	140.71	12
+Noda	40.11	141.82	16/2129400
+Furukuchi	38.74	140.14	44/2111850
+Shōyama	35.17	133.32	41/1862590
+Ie	26.71	127.81	47/1858371
+Saijō	34.93	133.12	11/7372275
+Oshima-shiriuchi	41.60	140.42	12/2129763
+Sakakita	36.43	138.02	26/1862841
+Agematsu	35.78	137.69	26/7416554
+Aoki	36.37	138.13	26/1864613
+Izumozaki	37.53	138.68	29/1852957
+Nagiso	35.61	137.61	26/7416554
+Yanase	32.22	130.79	21/7412708
+Toyotomi	45.10	141.78	12/2127817
+Yunomae	32.28	130.98	21/7412708
+Tadami	37.35	139.32	08/1857203
+Onuma	35.52	138.85	46/7415908
+Urasa	37.17	138.92	29/7468181
+Okoppe	44.47	143.12	12/7428095
+Shirahama	24.36	123.75	47/1848816
+Tokugawa	35.19	136.93	01/1856053
+Otobe	41.97	140.14	12/7428099
+Shikabe	42.03	140.82	12/2129597
+Sado	38.80	140.22	44/2111850
+Naka-satsunai	42.70	143.13	12/7428088
+Mizumotomachi	43.84	144.60	12/7428106
+Niki	43.15	140.77	12/2127440
+Kudoyama	34.29	135.56	43/1861287
+Pippu	43.87	142.47	12/2129758
+Hamatonbetsu	45.13	142.38	12/7428080
+Shinshimokawa	44.24	142.68	12/11497755
+Motoyoyogichō	35.67	139.69	40/1852582
+Hongū	33.83	135.77	43/1850706
+Akababa	33.10	131.07	21/1864975
+Mugiura	33.67	134.42	39/1860803
+Ide	37.29	140.98	08/7451488
+Ueno	35.71	139.77	40/7475134
+Wajiki	33.52	133.81	20/1865443
+Tsukigata	43.34	141.67	12/7428087
+Susami	33.55	135.50	43/1855225
+Heda	34.96	138.79	37/1854900
+Matsumaru	33.23	132.71	05/1859256
+Hinokage	32.65	131.40	25/7413968
+Ginza	35.67	139.77	40/1864487
+Motoyama	33.79	133.58	20/1856197
+Kinugawa Onsen	36.84	139.72	38/1861696
+Sakanoue	41.92	140.29	12/2130044
+Maihama	35.63	139.88	04/1849185
+Wassamu	44.02	142.42	12/11497755
+Shimojō	35.40	137.79	26/1852309
+Hatchōbori	35.68	139.78	40/1864487
+Nakayama	36.63	138.97	10/7453747
+Futatsuimachi	40.21	140.23	02/2128864
+Hiezu	35.44	133.38	41/1853248
+Tatsuiwa	36.68	139.10	10/7453748
+Kamatsuka	34.80	135.91	22/1851574
+Sankasho	32.68	131.21	25/7413968
+Nojiri	35.67	137.64	26/7416554
+Negishichō	35.42	139.64	19/1848350
+Higashikanagawa	35.48	139.64	19/1848350
+Kamiaso	35.54	137.12	09/1860326
+Abu	34.50	131.47	45/1865762
+Kawamoto	34.98	132.50	36/1854781
+Ōtera	37.56	139.99	08/1848677
+Yusuhara	33.38	132.92	20/1851029
+Yanaizu	37.52	139.72	08/1859662
+Toranomon	35.67	139.74	40/1857091
+Iwamotochō	35.69	139.78	40/1864529
+Asahimachi	44.10	142.36	12/11497755
+Kōya	34.21	135.62	43/1861287
+Toyosato	36.92	138.45	26/1852186
+Sarabetsu	42.66	143.19	12/7428088
+Furubira	43.27	140.64	12
+Toyokoro	42.83	143.55	12/7428097
+Tomamae	44.31	141.65	12/2127730
+Sugi	33.75	133.66	20/1856197
+Uminokuchi	36.00	138.50	26/1857141
+Teshio	44.88	141.74	12/2127817
+Yamae	32.25	130.77	21/7412708
+Ōnishi	34.68	136.04	28/7411377
+Wakasa	35.33	134.40	41/1848416
+Numata	43.80	141.94	12/7428117
+Kanda-jinbōchō	35.70	139.76	40/1864529
+Funabashi	36.71	137.31	42/1855873
+Suttsu	42.79	140.23	12/7428113
+Iidabashi	35.70	139.75	40/1864529
+Honmura	34.46	134.00	17/1860835
+Ōgimi	26.70	128.12	47/1858371
+Heian	35.19	136.93	01/1856053
+Oikawa	37.57	139.89	08/1859662
+Toyoda	35.65	139.38	40/1862576
+Komori	33.98	135.78	28/1848164
+Tanohata	39.93	141.93	16/7441806
+Akasaka-nakano	37.05	140.50	08/7451501
+Oketo	43.68	143.59	12/7428115
+Kawara	35.47	139.27	19/7468160
+Nahari	33.42	134.02	20
+Shimizu	38.70	140.23	44/2111850
+Idogaya-kamimachi	35.43	139.60	19/1848350
+Kita	40.03	139.96	02/2111935
+Obirachō	44.02	141.67	12/7428101
+Aibetsu	43.91	142.58	12/2129758
+Kanaura	44.71	141.79	12/2127817
+Aka	33.60	130.87	07/1851269
+Hongō	35.07	137.70	01/1859272
+Kyōgoku	42.86	140.91	12/2130724
+Ogasawara	27.10	142.20	40/2111520
+Neu	35.24	133.45	41/1862590
+Fujikoto	40.28	140.26	02/2127468
+Kamisunagawa	43.48	141.98	12/7428111
+Narusawa	35.48	138.70	46/7415908
+Kuromatsunai	42.67	140.31	12/7428113
+Taiji	33.58	135.95	43/1862767
+Funagoshi	36.11	133.01	36/1854361
+Takinoue	44.19	143.08	12/7428095
+Sōbetsu	42.56	140.89	12/7428118
+Yomogita	40.98	140.65	03/2130088
+Omi	36.45	138.05	26/1862841
+Higashichichibu	36.06	139.19	34/1864636
+Ichigaya-honmurachō	35.69	139.73	40/1852083
+Tagonai	39.18	140.65	02/7443147
+Moseushi	43.69	141.96	12/7428117
+Rishiri Town	45.16	141.20	12/2128405
+Ebi	35.28	133.49	41/1862590
+Nagase	35.23	139.72	19/1848308
+Rebun	42.57	140.60	12
+Dorosaki	36.77	137.90	26/1859364
+Tano	33.42	134.02	20
+Kita-aoyama	35.67	139.72	40/1857091
+Ikeda	35.89	136.34	06/1861716
+Shinbashi	35.66	139.76	40/1857091
+Yasuda	33.44	133.99	20/1865443
+Karibetsu	45.25	142.13	12/7428112
+Ojika	33.18	129.07	27
+Imabetsu	41.17	140.48	03/2130088
+Tsurui	43.25	144.30	12/7428077
+Ōshio	37.67	139.98	08/1848677
+Uryū	43.64	141.89	12/7428117
+Rikubetsu	43.47	143.75	12/7428079
+Kafukamura	45.30	141.04	12/2128418
+Shība	32.47	131.16	25/1862717
+Fudai	40.00	141.88	16/7441806
+Takaike	33.53	135.82	43/1862767
+Oshidomari	45.24	141.21	12/2128405
+Shikinejima	34.33	139.22	40/1853724
+Isshōchi	32.24	130.64	21/7412708
+Sanjūkyūsen	44.03	143.00	12/7428095
+Horonobe	45.02	141.85	12/2127817
+Okushiri	42.17	139.51	12/2038726
+Kitaōgawara	34.77	136.00	22/1851574
+Ikutora	43.16	142.57	12/7428111
+Furuya-hongō	35.91	139.54	34/1859739
+Monzen-nakachō	35.67	139.79	40/1858665
+Kaminoseki	33.83	132.11	45/8740711
+Chippubetsu	43.77	141.97	12/7428117
+Kabukicho	35.69	139.70	40/1852083
+Ama	36.09	133.09	36/1854361
+Kagurazaka	35.70	139.74	40/1852083
+Kimobetsu	42.79	140.94	12/2130724
+Hamamatsuchō	35.66	139.76	40/1857091
+Miyake	34.09	139.52	40/1856786
+Kōraku	35.71	139.75	40/7475133
+Wada	36.61	137.99	26/7416552
+Shimogotō	40.49	141.18	03/2128302
+Kannoura	33.55	134.30	20/1865443
+Tomioka	37.33	141.02	08/7451488
+Hakuraku	35.49	139.63	19/1848350
+Takenouchi	36.71	137.31	42/1855873
+Daikan’yamachō	35.65	139.71	40/1852582	Daikan'yamacho
+Kosawada	40.06	140.29	02/2112235
+Sanagōchi	33.99	134.45	39/7406322
+Makkari	42.76	140.80	12/2130724
+Shimokawauchi	37.33	140.83	08/7451488
+Yudomari	30.23	130.48	18/8714932
+Yuyama	32.33	131.05	21/7412708
+Miyajima	34.30	132.32	11/1863017
+Taira	35.63	137.33	09/1860326
+Sasadaira	35.71	139.14	40/1855156
+Kameshima	35.67	135.29	22/1848224
+Hokuryū	43.78	141.92	12/7428117
+Tsumori	34.65	135.48	32/1853897
+Rusutsu	42.73	140.87	12/2130724
+Sai	41.43	140.86	03/2128134
+Nihonbashi-bakurochō	35.69	139.78	40/1864487
+Koishiwara	33.47	130.83	07/7406948
+Nakagawa	37.47	139.53	08/7451504
+Kōzushima	34.20	139.13	40/1853724
+Uken	28.30	129.23	18/1853737
+Funama	43.29	140.60	12/7428105
+Sakuragaokachō	35.66	139.70	40/1852582
+Kurio	30.27	130.42	18/8714932
+Nakatonbetsu	44.97	142.29	12/7428080
+Tomari	43.07	140.50	12/7428081
+Tennōzu	35.62	139.75	40/1852140
+Urausunai	43.42	141.82	12/7428087
+Minamiura	33.72	131.65	30/7414042
+Yonakuni	24.47	123.00	47/1848816
+Taira	26.63	128.15	47/1858371
+Sakae	36.99	138.58	26/1852253
+Manba	36.12	138.92	10/1850653
+Kamiikusaka	36.42	137.93	26/1862841
+Furukamaya	41.51	140.96	03/2128134
+Iwado	36.17	138.73	10/1860108
+Kotsubaki	35.53	139.05	46/7415908
+Nakagawa	44.81	142.08	12/7428096
+Enokichō	35.43	139.61	19/1848350
+Yasuoka	35.38	137.85	26/1852309
+Izena	26.92	127.93	47/1852456
+Ogawa	34.40	135.97	28/1848164
+Wado	36.04	139.70	34/1857143
+Tsukabaru	32.52	131.33	25/1862717
+Shikitsu	34.51	136.20	28/1849448
+Miyashita	37.47	139.64	08/7451504
+Funagatōge	32.92	132.83	20/1863048
+Nishiawakura	35.18	134.35	31/7405219
+Ubuyama	33.00	131.24	21/1864975
+Hōji	33.92	134.42	39/1859771
+Horokanai	44.01	142.15	12/7428117
+Yamatohama	28.36	129.39	18/1853737
+Ashigakubo	35.98	139.14	34/1864636
+Nagatoyomachi	42.70	140.06	12/7428108
+Kusano	37.70	140.75	08/2110976
+Umeda	34.70	135.50	32/1853897
+Shimukappu	43.00	142.42	12/7428121
+Nihonbashi-Kayabachō	35.68	139.78	40/1864487
+Imai	34.51	136.12	28/1849448
+Zaisho	25.83	131.23	47/1852456
+Kasagi	34.75	135.93	22/1851574
+Shibakōen	35.66	139.75	40/1857091
+Ajiharacho	34.67	135.53	32/1853897
+Shirasawa	40.59	140.28	03/7439929
+Seki	37.99	140.45	24/2112306
+Shosanbetsu	44.53	141.77	12/2127730
+Shimonakatsukawa	37.34	139.61	08/7451504
+Koshima	30.23	130.54	18/8714932
+Daitōchō	34.72	135.62	32/1864413
+Iheya	27.02	127.97	47
+Minamidaito	25.83	131.23	47/1852456
+Tarama	24.67	124.70	47/7415817
+Nagata	30.40	130.43	18/8714932
+Kanda-awajichō	35.70	139.77	40/1864529
+Mitsushima	35.27	137.85	26/1852309
+Kawai	34.25	135.86	28/1848164
+Akaigawa	43.08	140.82	12/2127440
+Takahara	34.32	135.95	28/1848164
+Kitagawa	33.45	134.04	20/1865443
+Otomo	36.08	138.77	10/1850653
+Nishiokoppe	44.33	142.95	12/7428095
+Hayakawa	35.24	139.14	19/1854744
+Hayakawa	35.45	138.35	46/1857168
+Toyone	35.17	137.74	01/1859272
+Ichiba	35.55	138.05	26/1852309
+Aomi	35.62	139.78	40/1858665
+Murasho	32.23	131.15	25/1858599
+Yotsueda	32.01	130.74	18/1865649
+Kuryūgawa	36.03	138.56	26/1857141
+Shinjō	35.17	133.57	31/7405221
+Tōji	32.40	130.83	21/7412708
+Zamami	26.23	127.30	47/1852456
+Kamoenai	43.14	140.43	12/7428081
+Hutami	27.08	142.20	40
+Neba	35.25	137.58	26/1852309
+Kumamachi	37.38	141.01	08/7451488
+Otoineppu	44.73	142.26	12/7428096
+Shimoikehara	34.04	135.97	28/1848164
+Ōtaki	35.80	137.55	26/7416554
+Nakao	36.06	138.56	26/1857141
+Yanase	33.62	134.11	20/1865443
+Nakanoshima	29.87	129.87	18/7383998
+Tokashiki	26.20	127.36	47/1852456
+Kosuge	35.76	138.94	46/1859260
+Higashi	26.58	127.23	47/1852456
+Enokichō	35.71	139.73	40/1852083
+Kōri	36.01	133.04	36/1854361
+Akataki	34.30	135.88	28/1848164
+Nakano	25.95	131.31	47/1852456
+Nebukawa	35.20	139.13	19/1854744
+Dōgenzaka	35.66	139.70	40/1852582
+Hinoemata	37.02	139.39	08/1857203
+Urugi	35.27	137.71	26/1852309
+Nagatachō	35.68	139.74	40/1864529
+Tabayama	35.79	138.92	46/1859260
+Agano	37.77	139.22	29/7468179
+Ako	34.76	134.37	13/1865406
+Asago	35.26	134.81	13/7370818
+Bungo-ōno	32.97	131.53	30/7414051
+Ebina	35.43	139.39	19/7470889
+Fuji-yoshida	35.48	138.81	46/1864076
+Fujimi	35.85	139.56	34/1864112
+Fujimino	35.86	139.52	34/7464128
+Fukaya	36.18	139.26	34/1864030
+Funabashi	35.72	140.01	04/1863903
+Furudate	40.53	141.31	03/2128302
+Hakusan	36.48	136.59	15/7467881
+Handayama	34.77	137.74	37/1863288
+Higashiyamato	35.75	139.43	40/1862703
+Higashiōmi	35.10	136.26	35/6822197
+Hioki	31.58	130.35	18/7383988
+Ichikawa-minami	35.73	139.90	04/1861964
+Ikata-chō	33.49	132.35	05/1855138
+Imari	33.29	129.89	33/7391355
+Inuotose	40.60	141.33	03/2129754
+Izumisano	34.38	135.32	32/7391698
+Kakogawa	34.75	134.87	13/1860702
+Kama	33.53	130.74	07/7407413
+Kami	33.68	133.84	20/7405900
+Kamiamakusa	32.49	130.39	21/7413151
+Kanzaki	33.32	130.34	33/7391357
+Kan’onji	34.07	133.65	17/1860119	Kan'onji
+Kasado	34.89	136.53	23/1851345
+Kawanishi	34.88	135.40	13/1859671
+Kazuno	40.21	140.78	02/2129593
+Kofu	35.70	138.59	46/1859096
+Kuroishi	40.64	140.62	03/2129393
+Kōnan	33.58	133.78	20/7405899
+Makinohara	34.77	138.15	37/7418321
+Mimasaka	35.04	134.22	31/1857232
+Mitaka	35.68	139.56	40/1856942
+Miyoshi	33.93	133.86	39/7406326
+Mobetsu	44.27	143.36	12/7429515
+Muroto	33.33	134.14	20/1856389
+Nagaoka	34.93	135.69	22/1856196
+Nakatsu	33.46	131.14	30/1855742
+Nasushiobara	36.98	139.99	38/7453513
+Nishitōkyō	35.73	139.55	40/8304376
+Nomi	36.43	136.55	15/7467882
+Oda	35.20	132.50	36/1854750
+Rikuzentakata	39.04	141.60	16/7441817
+Sanda	34.95	135.21	13/7370813
+Sanuki	34.27	134.23	17/9036694
+Seiyo	33.39	132.63	05/10861187
+Shimanto	33.08	132.85	20/7405898
+Shimonoseki	34.17	131.00	45/1852222
+Taketa	32.96	131.37	30/1850823
+Toda	35.81	139.66	34/1850300
+Tomisato	35.74	140.40	04/2111211
+Ureshino	33.14	130.06	33/7391363
+Usa	33.44	131.34	30/1849160
+Yamagata	35.58	136.76	09/7419036
+Yasugi	35.34	133.18	36/7392558
+Yatsushiro	32.56	130.65	21/1848441
+Ōsaka-sayama	34.50	135.55	32/7391699
+Ōuda	34.47	135.93	28/7412212

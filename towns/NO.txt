@@ -1,0 +1,1006 @@
+=01	Akershus
+=01/3201	Bærum
+=01/3203	Asker
+=01/3205	Lillestrøm
+=01/3207	Nordre Follo
+=01/3209	Ullensaker
+=01/3212	Nesodden
+=01/3214	Frogn
+=01/3216	Vestby
+=01/3218	Ås
+=01/3220	Enebakk
+=01/3222	Lørenskog
+=01/3224	Rælingen
+=01/3226	Aurskog-Høland
+=01/3228	Nes
+=01/3230	Gjerdrum
+=01/3232	Nittedal
+=01/3234	Lunner
+=01/3236	Jevnaker
+=01/3238	Nannestad
+=01/3240	Eidsvoll
+=01/3242	Hurdal
+=04	Buskerud
+=04/3301	Drammen
+=04/3303	Kongsberg
+=04/3305	Ringerike
+=04/3310	Hole
+=04/3312	Lier
+=04/3314	Øvre Eiker
+=04/3316	Modum
+=04/3318	Krødsherad
+=04/3320	Flå
+=04/3322	Nesbyen
+=04/3324	Gol
+=04/3326	Hemsedal
+=04/3328	Ål
+=04/3330	Hol
+=04/3332	Sigdal
+=04/3334	Flesberg
+=04/3336	Rollag
+=04/3338	Nore og Uvdal
+=05	Finnmark
+=05/5601	Alta
+=05/5603	Hammerfest
+=05/5605	Sør-Varanger
+=05/5607	Vadsø
+=05/5610	Karasjok
+=05/5612	Kautokeino
+=05/5614	Loppa
+=05/5616	Hasvik
+=05/5618	Måsøy
+=05/5620	Nordkapp
+=05/5622	Porsanger
+=05/5624	Lebesby
+=05/5626	Gamvik
+=05/5628	Tana
+=05/5630	Berlevåg kommune
+=05/5632	Båtsfjord
+=05/5634	Vardø kommune
+=05/5636	Nesseby
+=08	Møre og Romsdal
+=08/1505	Kristiansund
+=08/1506	Molde
+=08/1508	Ålesund
+=08/1511	Vanylven
+=08/1514	Sande
+=08/1515	Herøy
+=08/1516	Ulstein
+=08/1517	Hareid
+=08/1520	Ørsta
+=08/1525	Stranda
+=08/1528	Sykkylven
+=08/1531	Sula
+=08/1532	Giske
+=08/1535	Vestnes
+=08/1539	Rauma
+=08/1547	Aukra
+=08/1554	Averøy
+=08/1557	Gjemnes
+=08/1560	Tingvoll
+=08/1563	Sunndal
+=08/1566	Surnadal
+=08/1573	Smøla
+=08/1576	Aure
+=08/1577	Volda
+=08/1578	Fjord
+=08/1579	Hustadvika
+=08/1580	Haram
+=09	Nordland
+=09/1804	Bodø
+=09/1806	Narvik
+=09/1811	Bindal
+=09/1812	Sømna
+=09/1813	Brønnøy
+=09/1815	Vega
+=09/1816	Vevelstad
+=09/1818	Herøy
+=09/1820	Alstahaug
+=09/1822	Leirfjord
+=09/1824	Vefsn
+=09/1825	Grane
+=09/1826	Hattfjelldal
+=09/1827	Dønna
+=09/1828	Nesna
+=09/1832	Hemnes
+=09/1833	Rana
+=09/1834	Lurøy
+=09/1835	Træna
+=09/1836	Rødøy
+=09/1837	Meløy
+=09/1838	Gildeskål
+=09/1839	Beiarn
+=09/1840	Saltdal
+=09/1841	Fauske
+=09/1845	Sørfold
+=09/1848	Steigen
+=09/1851	Lødingen
+=09/1853	Evenes
+=09/1856	Røst
+=09/1857	Værøy
+=09/1859	Flakstad
+=09/1860	Vestvågøy
+=09/1865	Vågan
+=09/1866	Hadsel
+=09/1867	Bø
+=09/1868	Øksnes
+=09/1870	Sortland
+=09/1871	Andøy
+=09/1874	Moskenes
+=09/1875	Hamarøy
+=12	Oslo
+=12/0301	Oslo
+=13	Østfold
+=13/3101	Halden
+=13/3103	Moss
+=13/3105	Sarpsborg
+=13/3107	Fredrikstad
+=13/3110	Hvaler
+=13/3112	Råde
+=13/3114	Våler
+=13/3116	Skiptvet
+=13/3118	Indre Østfold
+=13/3120	Rakkestad
+=13/3122	Marker
+=13/3124	Aremark
+=14	Rogaland
+=14/1101	Eigersund
+=14/1103	Stavanger
+=14/1106	Haugesund
+=14/1108	Sandnes
+=14/1111	Sokndal
+=14/1112	Lund
+=14/1114	Bjerkreim
+=14/1119	Hå
+=14/1120	Klepp
+=14/1121	Time
+=14/1122	Gjesdal
+=14/1124	Sola
+=14/1127	Randaberg
+=14/1130	Strand
+=14/1133	Hjelmeland
+=14/1134	Suldal
+=14/1135	Sauda
+=14/1144	Kvitsøy
+=14/1145	Bokn
+=14/1146	Tysvær
+=14/1149	Karmøy
+=14/1151	Utsira
+=14/1160	Vindafjord
+=17	Telemark
+=17/4001	Porsgrunn
+=17/4003	Skien
+=17/4005	Notodden
+=17/4010	Siljan
+=17/4012	Bamble
+=17/4014	Kragerø
+=17/4016	Drangedal
+=17/4018	Nome
+=17/4020	Midt-Telemark
+=17/4022	Seljord
+=17/4024	Hjartdal
+=17/4026	Tinn
+=17/4028	Kviteseid
+=17/4030	Nissedal
+=17/4032	Fyresdal
+=17/4034	Tokke
+=17/4036	Vinje
+=18	Troms
+=18/5501	Tromsø
+=18/5503	Harstad
+=18/5510	Kvæfjord
+=18/5512	Tjeldsund
+=18/5514	Ibestad
+=18/5516	Gratangen
+=18/5518	Lavangen
+=18/5520	Bardu
+=18/5522	Salangen
+=18/5524	Målselv
+=18/5526	Sørreisa
+=18/5528	Dyrøy
+=18/5530	Senja
+=18/5532	Balsfjord
+=18/5534	Karlsøy
+=18/5536	Lyngen
+=18/5538	Storfjord
+=18/5540	Kåfjord
+=18/5542	Skjervøy
+=18/5544	Nordreisa
+=18/5546	Kvænangen
+=20	Vestfold
+=20/3901	Horten
+=20/3903	Holmestrand
+=20/3905	Tønsberg
+=20/3907	Sandefjord
+=20/3909	Larvik
+=20/3911	Færder
+=21	Trøndelag
+=21/5001	Trondheim
+=21/5006	Steinkjer
+=21/5007	Namsos
+=21/5014	Frøya
+=21/5020	Osen
+=21/5021	Oppdal
+=21/5022	Rennebu
+=21/5025	Røros
+=21/5026	Holtålen
+=21/5027	Midtre Gauldal
+=21/5028	Melhus
+=21/5029	Skaun
+=21/5031	Malvik
+=21/5032	Selbu
+=21/5033	Tydal
+=21/5034	Meråker
+=21/5035	Stjørdal
+=21/5036	Frosta
+=21/5037	Levanger
+=21/5038	Verdal
+=21/5041	Snåase - Snåsa
+=21/5042	Lierne
+=21/5043	Raarvihke - Røyrvik
+=21/5044	Namsskogan
+=21/5045	Grong
+=21/5046	Høylandet
+=21/5047	Overhalla
+=21/5049	Flatanger
+=21/5052	Leka
+=21/5053	Inderøy
+=21/5054	Indre Fosen
+=21/5055	Heim
+=21/5056	Hitra
+=21/5057	Ørland
+=21/5058	Åfjord
+=21/5059	Orkland
+=21/5060	Nærøysund
+=21/5061	Rindal
+=34	Innlandet
+=34/3401	Kongsvinger
+=34/3403	Hamar
+=34/3405	Lillehammer
+=34/3407	Gjøvik
+=34/3411	Ringsaker
+=34/3412	Løten
+=34/3413	Stange
+=34/3414	Nord-Odal
+=34/3415	Sør-Odal
+=34/3416	Eidskog
+=34/3417	Grue
+=34/3418	Åsnes
+=34/3419	Våler
+=34/3420	Elverum
+=34/3421	Trysil
+=34/3422	Åmot
+=34/3423	Stor-Elvdal
+=34/3424	Rendalen
+=34/3425	Engerdal
+=34/3426	Tolga
+=34/3427	Tynset
+=34/3428	Alvdal
+=34/3429	Folldal
+=34/3430	Os
+=34/3431	Dovre
+=34/3432	Lesja
+=34/3433	Skjåk
+=34/3434	Lom
+=34/3435	Vågå
+=34/3436	Nord-Fron
+=34/3437	Sel
+=34/3438	Sør-Fron
+=34/3439	Ringebu
+=34/3440	Øyer
+=34/3441	Gausdal
+=34/3442	Østre Toten
+=34/3443	Vestre Toten
+=34/3446	Gran
+=34/3447	Søndre Land
+=34/3448	Nordre Land
+=34/3449	Sør-Aurdal
+=34/3450	Etnedal
+=34/3451	Nord-Aurdal
+=34/3452	Vestre Slidre
+=34/3453	Øystre Slidre
+=34/3454	Vang
+=42	Agder
+=42/4201	Risør
+=42/4202	Grimstad
+=42/4203	Arendal
+=42/4204	Kristiansand
+=42/4205	Lindesnes
+=42/4206	Farsund
+=42/4207	Flekkefjord
+=42/4211	Gjerstad
+=42/4212	Vegårshei
+=42/4213	Tvedestrand
+=42/4214	Froland
+=42/4215	Lillesand
+=42/4216	Birkenes
+=42/4217	Åmli
+=42/4218	Iveland
+=42/4219	Evje og Hornnes
+=42/4220	Bygland
+=42/4221	Valle
+=42/4222	Bykle
+=42/4223	Vennesla
+=42/4224	Åseral
+=42/4225	Lyngdal
+=42/4226	Hægebostad
+=42/4227	Kvinesdal
+=42/4228	Sirdal
+=46	Vestland
+=46/4601	Bergen
+=46/4602	Kinn
+=46/4611	Etne
+=46/4612	Sveio
+=46/4613	Bømlo
+=46/4614	Stord
+=46/4615	Fitjar
+=46/4616	Tysnes
+=46/4617	Kvinnherad
+=46/4618	Ullensvang
+=46/4619	Eidfjord
+=46/4620	Ulvik
+=46/4621	Voss
+=46/4622	Kvam
+=46/4623	Samnanger
+=46/4624	Bjørnafjorden
+=46/4625	Austevoll
+=46/4626	Øygarden
+=46/4627	Askøy
+=46/4628	Vaksdal
+=46/4629	Modalen
+=46/4630	Osterøy
+=46/4631	Alver
+=46/4632	Austrheim
+=46/4633	Fedje
+=46/4634	Masfjorden
+=46/4635	Gulen
+=46/4636	Solund
+=46/4637	Hyllestad
+=46/4638	Høyanger
+=46/4639	Vik
+=46/4640	Sogndal
+=46/4641	Aurland
+=46/4642	Lærdal
+=46/4643	Årdal
+=46/4644	Luster
+=46/4645	Askvoll
+=46/4646	Fjaler
+=46/4647	Sunnfjord
+=46/4648	Bremanger
+=46/4649	Stad
+=46/4650	Gloppen
+=46/4651	Stryn
+Oslo	59.91	10.75	12/0301	Asloa|Christiania|Kristiania|Ohoro|Osla|Oslas|Oslo osh|Oslu|ajalo|ao si lu|asalo|aslw|awslw|osalo|oseullo|oslea|osuro|xxslo|ywslw
+Bergen	60.39	5.32	46/4601	Bargen|Berga|Bergen (Hordaland)|Bergena|Bergenas|Bergeno|Bergn|Bernken|Birgon|Bjoergvin|Björgvin|baragena|barajana|bargana|bargena|bei er gen|beleugen|bergeni|berigeni|berugen|brghn|brgn|perkan
+Trondheim	63.43	10.40	21/5001	Drontheim|Kaupangen|Kommun Trondheim|Nidaros|Nidrosia|THrandheimur|Troandin|Trondheimas|Trondhjem|Trondkhajm|Trondkhejm|Trongejm|Tronheima|Tronkhejm|Trontchaim|Truondheims|te long he mu|teulonheim|thrx nd hem|toronhaimu|toronheimu|tronad'ehima|troneim|trwndhaym|trwndhyym|Þrándheimur
+Stavanger	58.97	5.73	14/1103	Stafangur|Stavangera|Stavenger|astawnjr|satavenjara|sitavanigeri|stabhanjara|stafanjr|stavenjara|sutavuangeru
+Kristiansand	58.15	8.00	42/4204	Christiansand|Krisjansanna|Kristiansand S|Kristiansand Sor|Kristiansand Sør|Kristiansann|Kryscijansan|ke li si di an sang|kirisitiyanisanidi|krisi'anasainda|kristiyanasanda|krystyansand|krystyansnd|kurisutiansando
+Drammen	59.74	10.20	04/3301	Dramen|Dramenas|Dramens|Kommun Drammen|Ntramen|de la men|deulammen|dirameni|doranmen|dram men|dramana|dramena|dramn
+Lillestrøm	59.96	11.05	01/3205	Lillestrom|Lilestr'om|Lilestrem|Lilestriomas|Lillestrem|Lillestrjom|li lei si te luo mu
+Sandnes	58.85	5.74	14/1108	Sandnes kommun
+Fredrikstad	59.22	10.93	13/3107	Frederikstad|furedorikusuta
+Sandefjord	59.13	10.22	20/3907	Kommun Sandefjord|Sandefjord kommuna|Sandefjordas|Sandefjordi vald|Sanef'or|Sannef'ord|Sannefiord|sanadephajarda|sang de er fu de|sannepioleu
+Asker	59.83	10.44	01/3203	Asker koezseg|Asker kommuna|Asker község|Askeri vald|Askeris|Askers kommun|Kommun Asker|a si ke er|asakera|aseukeleu|asuke
+Sarpsborg	59.28	11.11	13/3105	Kommun Sarpsborg|Sarpsborgas|Sarpsborgs kommun|Sarpsbuorgs|sa er pu si bao|saleubseuboleugeu|sarapasabaraga|sarpasabarga|sarpasaborga|sarps brg|sarpsbrg|sarpsbrj
+Tønsberg	59.27	10.41	20/3905	Tonsberg|Cjonsberg|Kommun Tonsberg|Kommun Tønsberg|T'onsberg|Tensberg|Tionsbergas|Tjonsberg|Toensberg|tanasabarga|teng si bei ge|toenseubeleugeu
+Ålesund	62.47	6.15	08/1508	Aalesund|Alasund|Estrecio Anguilla|Kommun Alesund|Olesiundas|Olesun|Olesund|Olesunn|alesunda|ao lei song|ollesun|oresun
+Skien	59.21	9.61	17/4003	Kommun Skien|Seins|Shien|Shijen|Shyen|Sienas|Skieni vald|askyn|saki'ana|sien|sikiyeni|skayn
+Moss	59.43	10.66	13/3103	Kommun Moss|Mos|Mosas|Moss kommun|Mossi vald|mo si|mosa|moseu|mosi|mws|mws  nrwzh
+Tromsø	69.65	18.96	18/5501	Tromso|Kommun Tromso|Kommun Tromsø|Romsa|Troms'o|Tromse|Tromsieg|Tromsjo|Tromsoe|Tromsoe kommun|Tromsonda|Tromssa
+Haugesund	59.41	5.27	14/1106	Gaugesun|Haugesiundas|Khaugesun|Khaugezund|Khavesund|Khjougesunn|Kommun Haugesund|hai yu ge song|haugesun|haugesunda|he-ugesun
+Åsane	60.47	5.33	46/4601	Aasane
+Nesttun	60.32	5.35	46/4601	nai si dun zhan
+Porsgrunn	59.14	9.66	17/4001	Kommun Porsgrunn|Porsgrun|Porsgrund|Porsgrunni vald|Porsgrunns kommun|Posgriunas|Poshgrun|Pushgrjon|bo shen ge lun|poleuseugeulun|porsagruna
+Bodø	67.28	14.38	09/1804	Bodo|Badaddjo|Bode|Bodjo|Bodo vald|Bodoe|Bodø vald|Bud'o|Bude|Budejju|Budjo|Budzjo
+Arendal	58.46	8.77	42/4203	Arehndal|Arendale|Arendales|Arendali vald|Arendalis|Arendals kommun|Kommun Arendal|a lun da er|alendal|arenadala|arendala|arendaru
+Sola	58.89	5.65	14/1124	Haaland|Haland|Kommun Sola|Sola koezseg|Sola kommun|Sola község|Sola vald|Sole|su la
+Hamar	60.79	11.07	34/3403	Gamar|Hamaras|Hamars|Hammaria|Khamar|Kommun Hamar|ha ma er|hamaleu|hamara|hamari|hamaru
+Lillehammer	61.12	10.47	34/3405	Lelehameris|Lilechamer|Lilehameris|Lilekhamer|Lillegammer|Lillehammere|Lillehammers kommun|Lillekhammer|li lei ha mo er|lilahaimara|lilehaimara|lilehameri
+Horten	59.42	10.48	20/3901	Hortenas|Hortens kommun|Khorten|Khuten|Kommun Horten|holeuten|hortena|huo er teng|hwrtn
+Ytrebygda	60.31	5.28	46/4601
+Grimstad	58.34	8.59	42/4202	Grimsta|Grimstadi vald|Kommun Grimstad|ge li mu si ta|geulimseutadeu|grimastada|gurimusutaddo
+Kristiansund	63.11	7.73	08/1505	Kristiansund Nord|Kristiansund kommun|Kristiansunn
+Larvik	59.05	10.04	20/3909	Kommun Larvik|Larvikas|Larviki vald|Larviks kommun|la er wei ke|laleubikeu|larabhika|raruvuiku
+Molde	62.74	7.16	08/1506	Kommun Molde|Mol'de|Molde kommun|Mole|Muolde|mo er de|molade|morude|mwldh
+Halden	59.12	11.39	13/3101	Fredrikshald|Khalden
+Harstad	68.80	16.54	18/5503	Harsta|Kharstad
+Levanger	63.75	11.30	21/5037	Kommun Levanger|Levangers kommun|Levangken|Lievenge|lai wang e er|lebang-eleu|lebhanera
+Time	58.73	5.70	14/1121	Gmina Time|Kommun Time|Time kommun|Time kommune|di mo|ta'ima
+Mo i Rana	66.31	14.14	09/1833	Mu i Ran|Mu i Rana|Mu-i-Rana|mo cheng|moilana|mw ay rana
+Tromsdalen	69.65	19.02	18/5501	Tromsdal|Trondalen
+Kongsberg	59.67	9.65	04/3303	Kongsberg kommun
+Gjøvik	60.80	10.69	34/3407	Gjovik|Gjoevik|Gjoviki vald|Gjoviks kommun|Gjøviki vald|Gjøviks kommun|Jevik|Jjovik|Jovik|Jovikas|Kommun Gjovik|Kommun Gjøvik
+Stjørdalshalsen	63.47	10.93	21/5035	Stjordalshalsen|Schjordalshalsenas|Skh'jordalskhalsen|St'ordalskhalsen|Stjerdalkhalsen|astywrdalzhalsn|sucherudarusharusen
+Alta	69.97	23.27	05/5601	Alattio|Alta vald|Kommun Alta|a er ta|aruta
+Narvik	68.44	17.43	09/1806	Kommun Narvik|Narviika|Narvikas|Narviks kommun|Narwik|na er wei ke|naleubikeu|narbhika|naruvuiku|nrwwyq
+Leirvik	59.78	5.50	46/4614
+Hønefoss	60.17	10.26	04/3305	Honefoss|Hionefosas|Kh'onefos|Khenefos|Khjonefoss|he ne fu si|hoeneposeu|hwnfws
+Strand	59.05	5.93	14/1130	Kommun Strand|Strand kommune|Strands kommun|Strann|si te lan
+Steinkjer	64.01	11.50	21/5006	Stejnk'er|Stenkjaer|astaynkjr|satainakajara|shtaynkjyr|sitenikijeri|ste'inakajara|stenakjera|sutainkya
+Stjørdal	63.47	10.92	21/5035	Stjordal
+Vennesla	58.27	7.97	42/4223	Vennesla kommun
+Ski	59.72	10.84	01/3207	Kommun Ski|Shi|Ski kommun
+Elverum	60.88	11.56	34/3420	Ehl'verum|Elverumi vald|Kommun Elverum|ai er wo lu mu|elabheruma
+Askim	59.58	11.16	13/3118	Ashim|Askimi vald|Kommun Askim|a xi mu|asim|askima
+Bryne	58.74	5.65	14/1121
+Jessheim	60.14	11.18	01/3209	Jeskhajm|Jesseim|Jesskhejm
+Notodden	59.56	9.26	17/4005	Nutodden
+Kongsvinger	60.19	12.00	34/3401	Kommun Kongsvinger|Kongsvingeris|kansabhinajera|kong si wen e er|kongseubing-eleu
+Lenvik	69.44	18.16	18/5530	Leangaviika|Leaŋgáviika|Lenvik kommun
+Stokke	59.22	10.30	20/3907
+Kopervik	59.28	5.31	14/1149	ke po wei ke
+Hammerfest	70.66	23.68	05/5603	Hammarfeasta|Hammerfest koezseg|Hammerfest község|Hammerfesti vald|Khamerfest|Khammerfest|Kommun Hammerfest|ham'meraphista|hamrfst|hanmerufesuto|heng mo fei si|hmrpst
+Egersund	58.45	6.00	14/1101	Ajersun|Ejersund|agshn|ai ge er song|aygrswnd
+Strømmen	59.95	11.01	01/3205	Strommen|Stremen|Striomenas|si tuo lei man
+Drøbak	59.66	10.63	01/3214	Drobak|Dr'obak|Drebak|Drjobak|de lei ba ke|drwbak
+Mandal	58.03	7.45	42/4205	Kommun Mandal|Mandali vald|Mandalis|Mandals kommun|man da er|manadala|mandaru
+Brumunddal	60.88	10.94	34/3411	Brumunddalen
+Nesoddtangen	59.86	10.66	01/3212
+Volda	62.15	6.07	08/1577	Hallkjellsvik|Hallkjelsvik|Kommun Volda|Volda kommun|Volden|bholada|wo er da
+Sortland	68.70	15.40	09/1870	Kommun Sortland|Sortlan|Sortlands kommun|Sortlann|Suorta|sortalenda|sorutoran|su te lan
+Førde	61.45	5.86	46/4647	Forde|Fords
+Kleppe	58.77	5.63	14/1120
+Ensjø	59.91	10.79	12/0301	Ensjo
+Mosjøen	65.84	13.19	09/1824	Mosjoen|Mush'oen|Mushjoehn|mo she en
+Haram	62.66	6.24	08/1508	Harams kommun|Haramsoy|Haramsøy|Kharam|Kommun Haram|ha la mu
+Flekkefjord	58.30	6.66	42/4207	Flekef'or|Flekkef'ord|Flekkefjords kommun|Kommun Flekkefjord|fu lai ke fei you er|furekkefiyoru|phlekkephajorda
+Florø	61.60	5.03	46/4602	Floro|Flore|Flur'o|Flurjo|Kinn|flwra  shhr|fu lu lei
+Søgne	58.09	7.78	42/4204	Sogne|Sogne kommun|Søgne kommun
+Råholt	60.28	11.18	01/3240
+Namsos	64.47	11.50	21/5007	Kommun Namsos|Namsus|Njaarke|na mu suo si|namasosa|namsoseu|namsws|namusosu
+Verdal	63.79	11.48	21/5038	Vaerdalsoren|Verdalsora|Verdalsoren|Verdalsoyra|Verdalsøra|Værdalsören
+Orkanger	63.31	9.85	21/5059
+Lillesand	58.25	8.38	42/4215	Lillesand kommun|Lillesann
+Ås	59.66	10.79	01/3218	Aas
+Sæveland	59.27	5.20	14/1149	Saeveland|Saevelandsvik|Sevland
+Raufoss	60.73	10.61	34/3443
+Orstad	58.79	5.70	14/1120
+Jar	59.92	10.62	01/3201	yar|yaru
+Nærbø	58.67	5.64	14/1119	Naerbo|Narbo|Narbø
+Jørpeland	59.02	6.04	14/1130	Jorpeland
+Stryn	61.90	6.72	46/4651	Kommun Stryn|Nedstryn|Strjun|Stryni vald|Stryns kommun|si te lin|strayana
+Ask	60.07	11.04	01/3230
+Indre Arna	60.42	5.47	46/4601	Arna
+Fetsund	59.92	11.16	01/3205	Fetsun|fetosun
+Malvik	63.43	10.68	21/5031	Malvik kommun
+Melhus	63.29	10.28	21/5028
+Tananger	58.94	5.57	14/1124
+Ørsta	62.20	6.13	08/1520	Orsta|Ehrsta|Joshha|Kommun Orsta|Kommun Ørsta|arsta|e shen ta
+Holmestrand	59.49	10.32	20/3903	Holmestrand kommun
+Tvedestrand	58.62	8.93	42/4213	Kommun Tvedestrand|Tvedestran|Tvedestrandi vald|Tvedestrands kommun|Tvedestrann|tabhedestranda|te wei de si te lan
+Kvinesdal	58.31	6.96	42/4227	Kvinesdal kommun
+Fauske	67.26	15.39	09/1841
+Kløfta	60.07	11.14	01/3209	Klofta|ke lei fu ta|klwfta
+Stavern	59.00	10.03	20/3909	Fredriksvaern|Fredriksvern|Fredriksværn
+Sørumsand	59.99	11.24	01/3205	Sorumsand
+Knarvik	60.55	5.28	46/4631	Knarrevik|Knarrvik|Knarrviki
+Ulsteinvik	62.34	5.85	08/1516	Ul'stejnvik|Ulstajnvik|Ulsteinvikas|Ulstejnvik|yu er si tai yin wei ke
+Sandnessjøen	66.02	12.63	09/1820	Sandnessjoen|Sandnessheen|Sannessh'oen|Sannesshjoehn
+Hommersåk	58.93	5.85	14/1108	Hommarsak
+Røros	62.57	11.38	21/5025	Roros|Kommun Roros|Kommun Røros|Plassje|R'oros|Reros|Rerusas|Rjorus|Roros kommun|Rorosi vald|Rorus|Røros kommun
+Voss	60.63	6.41	46/4621	Kommun Voss|Reino de Voss|Vos|Voss kommun|Vossavangen|Vossevangen|Vossi vald|bhosa|boseu|vuosu|wo si
+Mysen	59.55	11.33	13/3118
+Flaktveit	60.47	5.36	46/4601
+Hommelvik	63.41	10.79	21/5031
+Vestby	59.61	10.75	01/3216	Kommun Vestby|Vestbju|Vestby kommun|bestaba'i|wei si te bi
+Tranby	59.81	10.26	04/3312	Tranbj
+Luster	61.44	7.46	46/4644	Kommun Luster|Lusters kommun|lu si te
+Austevoll	60.11	5.16	46/4625	Austevolls kommun|Ehustevoll|Kommun Austevoll|ai yu si te wo er|ausatebhola
+Kragerø	58.87	9.41	17/4014	Kragero|Kommun Kragero|Kommun Kragerø|Krager'o|Kragerjo|Kragero kommun|Kragero vald|Kragerø kommun|Kragerø vald|ke la ge lei|kragera
+Brønnøysund	65.47	12.21	09/1813	Bronnoysund|Br'on'ojsun|Brjonnjojsunn|Bronno|Bronnoy|Brønnø|Brønnøy|bu lun ni
+Åkrehamn	59.26	5.19	14/1149	Aakrehamn|Akrahamn|Akrehavn|Okrekhamn|awkrham|awkrhamn
+Fevik	58.38	8.68	42/4202
+Tjøme	59.11	10.39	20/3911	Tjome
+Odda	60.07	6.55	46/4618
+Jaren	60.39	10.56	34/3446
+Svolvær	68.23	14.57	09/1865	Svolvaer
+Rotnes	60.06	10.86	01/3232
+Vadsø	70.07	29.75	05/5607	Vadso
+Risør	58.72	9.23	42/4201	Risor
+Moelv	60.93	10.70	34/3411
+Greverud	59.77	10.80	01/3207
+Norheimsund	60.37	6.15	46/4622
+Oppdal	62.59	9.69	21/5021
+Jevnaker	60.24	10.39	01/3236
+Maura	60.26	11.03	01/3238
+Sauda	59.65	6.35	14/1135
+Sunndalsøra	62.68	8.56	08/1563	Sunndalsora
+Skarbøvik	62.47	6.11	08/1508	Skarbovik
+Sogndal	61.23	7.10	46/4640
+Svelvik	59.61	10.41	04/3301
+Finnsnes	69.23	17.98	18/5530
+Ågotnes	60.40	5.02	46/4626
+Rakkestad	59.43	11.35	13/3120
+Nordstranda	62.51	6.13	08/1532
+Lyngdal	58.14	7.07	42/4225
+Hareid	62.37	6.03	08/1517
+Rjukan	59.88	8.59	17/4026
+Leknes	68.15	13.61	09/1860
+Kirkenes	69.73	30.05	05/5605
+Skui	59.93	10.45	01/3201
+Farnes	61.31	7.80	46/4643
+Lysaker	59.91	10.64	01/3201
+Sagvåg	59.78	5.39	46/4614
+Aure	63.27	8.53	08/1576
+Farsund	58.09	6.80	42/4206
+Tertnes	60.46	5.29	46/4601
+Stokmarknes	68.56	14.91	09/1866
+Måløy	61.94	5.11	46/4602	Maloy
+Skudeneshavn	59.15	5.26	14/1149
+Varhaug	58.62	5.66	14/1119
+Flateby	59.83	11.15	01/3220
+Årnes	60.12	11.47	01/3228
+Vikersund	59.97	9.99	04/3316
+Tau	59.06	5.92	14/1130
+Spydeberg	59.62	11.09	13/3118
+Eidsvåg	60.44	5.31	46/4601
+Tofte	59.54	10.56	01/3203
+Morvik	60.47	5.28	46/4601
+Sætre	59.68	10.53	01/3203	Saetre
+Nordfjordeid	61.91	5.99	46/4649
+Stranda	62.31	6.94	08/1525
+Birkeland	58.33	8.23	42/4216
+Åsgårdstrand	59.35	10.47	20/3901
+Svortland	59.79	5.17	46/4613
+Dokka	60.84	10.07	34/3448
+Vik	61.06	6.58	46/4639
+Løding	67.30	14.74	09/1804	Loding
+Tynset	62.28	10.78	34/3427
+Røyken	59.75	10.39	01/3203	Royken
+Vormedal	59.36	5.32	14/1149
+Justvik	58.20	8.03	42/4204
+Løten	60.82	11.34	34/3412	Loten
+Vedavågen	59.29	5.22	14/1149
+Ulefoss	59.28	9.27	17/4018
+Andenes	69.31	16.12	09/1871
+Vinstra	61.59	9.75	34/3436
+Auli	60.03	11.36	01/3228
+Ytre Arna	60.46	5.43	46/4601
+Rørvik	64.86	11.24	21/5060	Rorvik
+Gullhaug	59.50	10.25	20/3903
+Skålevik	58.08	8.02	42/4204
+Rognan	67.10	15.39	09/1840
+Rygge	59.38	10.75	13/3103
+Skarnes	60.25	11.68	34/3415
+Skodje	62.50	6.69	08/1508
+Bjørnevatn	69.67	29.99	05/5605	Bjornevatn
+Gol	60.70	8.95	04/3324
+Bø	59.41	9.07	17/4020
+Geilo	60.53	8.21	04/3330
+Frosta	63.59	10.74	21/5036
+Honningsvåg	70.98	25.97	05/5620
+Kyrksæterøra	63.29	9.09	21/5055	Kyrksaeterora
+Setermoen	68.86	18.35	18/5520
+Skjervøy	70.03	20.97	18/5542	Skjervoy
+Sandane	61.77	6.21	46/4650
+Alvdal	62.11	10.63	34/3428
+Vatne	62.56	6.62	08/1508
+Innbygda	61.31	12.26	34/3421
+Ryggebyen	59.38	10.75	13/3103
+Stange	60.72	11.19	34/3413
+Åndalsnes	62.57	7.69	08/1539
+Elnesvågen	62.85	7.14	08/1579
+Billingstad	59.88	10.48	01/3203
+Bjørkelangen	59.88	11.56	01/3226	Bjorkelangen
+Lervik	59.27	10.75	13/3107
+Løpsmarka	67.31	14.45	09/1804	Lopsmarka
+Kabelvåg	68.21	14.48	09/1865
+Lakselv	70.05	24.97	05/5622
+Otta	61.77	9.54	34/3437
+Ål	60.63	8.56	04/3328
+Hylkje	60.51	5.35	46/4601
+Nyborg	60.47	5.34	46/4601
+Melbu	68.50	14.80	09/1866
+Rena	61.13	11.37	34/3422
+Fossbergom	61.84	8.57	34/3434
+Tomter	59.66	10.99	13/3118
+Nodeland	58.16	7.84	42/4204
+Lyefjell	58.74	5.74	14/1121
+Aursmoen	59.93	11.44	01/3226
+Båtsfjord	70.63	29.72	05/5632
+Hauge i Dalane	58.34	6.28	14/1111
+Brattvåg	62.60	6.44	08/1580
+Hermansverk	61.18	6.85	46/4640
+Liknes	58.31	6.96	42/4227
+Evjen	68.27	13.73	09/1860
+Rensvik	63.10	7.82	08/1505
+Hauknes	66.28	14.07	09/1833
+Vigrestad	58.57	5.68	14/1119
+Vestnes	62.63	7.09	08/1535
+Myre	68.91	15.08	09/1868
+Nesbyen	60.57	9.10	04/3322
+Melsomvik	59.22	10.34	20/3907
+Hov	60.70	10.35	34/3447
+Årøysund	59.18	10.46	20/3911	Aroysund
+Høyanger	61.22	6.08	46/4638	Hoyanger
+Vanse	58.10	6.69	42/4206
+Kautokeino	69.01	23.04	05/5612
+Myre	69.11	15.96	09/1871
+Fagerstrand	59.74	10.59	01/3212
+Lødingen	68.41	16.00	09/1851	Lodingen
+Spetalen	60.18	11.90	34/3401
+Fagernes	60.99	9.23	34/3451
+Skogn	63.70	11.19	21/5037
+Moi	58.46	6.55	14/1112
+Hell	63.45	10.90	21/5035
+Blakstad	59.82	10.46	01/3203
+Hemsedal	60.86	8.55	04/3326
+Vardø	70.37	31.11	05/5634	Vardo
+Skjeberg	59.21	11.19	13/3105
+Kárášjohka	69.47	25.51	05/5610
+Brekstad	63.69	9.67	21/5057
+Selvik	59.57	10.26	20/3903
+Sem	59.28	10.33	20/3905
+Karlshus	59.35	10.87	13/3112
+Espeland	60.38	5.47	46/4601
+Fitjar	59.92	5.32	46/4615
+Rypefjord	70.64	23.67	05/5603
+Ørje	59.48	11.66	13/3122	Orje
+Skoppum	59.39	10.41	20/3901
+Skaun	63.25	10.05	21/5029
+Straumen	63.87	11.30	21/5053
+Gravdal	68.12	13.55	09/1860
+Knappskog	60.38	5.06	46/4626
+Hesseng	69.69	30.00	05/5605
+Øystese	60.39	6.19	46/4622	Oystese
+Ørnes	66.87	13.71	09/1837	Ornes
+Frekhaug	60.51	5.24	46/4631
+Storebø	60.09	5.23	46/4625	Storebo
+Grua	60.26	10.66	01/3234
+Vang	61.13	8.57	34/3454
+Sjøholt	62.48	6.81	08/1508	Sjoholt
+Sveio	59.54	5.35	46/4612
+Borkenes	68.77	16.17	18/5510
+Frydenberg	59.93	10.79	12/0301
+Sjølyststranda	59.92	10.68	12/0301	Sjolyststranda
+Vågåmo	61.88	9.10	34/3435
+Vigeland	58.08	7.30	42/4205
+Kolvereid	64.87	11.60	21/5060
+Storslett	69.77	21.02	18/5544
+Lunde	59.30	9.10	17/4018
+Eike	59.40	5.36	14/1149
+Tveit	58.23	8.12	42/4204
+Sande	59.59	10.21	20/3903
+Lindås	60.74	5.16	46/4631
+Årdalstangen	61.24	7.70	46/4643
+Larkollen	59.33	10.67	13/3103
+Åneby	60.09	10.87	01/3232
+Skotterud	59.98	12.13	34/3416
+Hemnesberget	66.22	13.62	09/1832
+Hagavik	60.18	5.40	46/4624
+Etne	59.67	5.94	46/4611
+Herre	59.10	9.56	17/4012
+Malm	64.08	11.22	21/5006
+Strai	58.19	7.93	42/4204
+Rubbestadneset	59.82	5.27	46/4613
+Gaupne	61.40	7.29	46/4644
+Lena	60.67	10.81	34/3442
+Sand	59.48	6.25	14/1134
+Barkåker	59.32	10.39	20/3905
+Kirkenær	60.46	12.06	34/3417	Kirkenaer
+Prestestranda	59.10	9.06	17/4016
+Nesna	66.20	13.02	09/1828
+Svelgen	61.77	5.30	46/4648
+Skoger	59.71	10.25	04/3301
+Fyresdal	59.18	8.09	17/4032
+Dale	60.59	5.82	46/4628
+Dale	61.36	5.40	46/4646
+Seljord	59.48	8.63	17/4022
+Leirsund	60.00	11.09	01/3205
+Frogner	60.02	11.10	01/3205
+Syfteland	60.24	5.45	46/4624
+Mosterhamn	59.70	5.39	46/4613
+Tomra	62.58	6.93	08/1535
+Dombås	62.08	9.13	34/3431
+Neskollen	60.12	11.34	01/3228
+Eide	62.92	7.45	08/1579
+Våler	60.67	11.83	34/3419
+Å i Åfjord	63.96	10.22	21/5058
+Botngård	63.76	9.81	21/5057
+Åros	59.71	10.51	01/3203
+Ávanuorri	71.00	24.66	05/5618
+Lærdalsøyri	61.10	7.47	46/4642	Laerdalsoyri
+Knappstad	59.62	11.03	13/3118
+Berger	59.55	10.39	04/3301
+Vestbygd	58.10	6.59	42/4206
+Koppang	61.57	11.05	34/3423
+Glomfjord	66.82	13.94	09/1837
+Bjerkvik	68.55	17.56	09/1806
+Reinsvoll	60.68	10.62	34/3443
+Tysvær	59.33	5.49	14/1146	Tysvaer
+Storsteinnes	69.24	19.23	18/5532
+Naustdal	61.51	5.72	46/4647
+Sandsli	60.30	5.29	46/4601
+Ulvik	60.57	6.92	46/4620
+Grong	64.46	12.32	21/5045
+Lundamo	63.15	10.29	21/5028
+Skreia	60.65	10.94	34/3442
+Fjellfoten	60.09	11.47	01/3228
+Vikeså	58.64	6.09	14/1114
+Hvittingfoss	59.49	10.01	04/3303
+Oltedal	58.83	6.04	14/1122
+Tingvoll	62.91	8.21	08/1560
+Hjelset	62.78	7.49	08/1506
+Stamsund	68.13	13.85	09/1860
+Bykle	59.35	7.36	42/4222
+Slevik	59.20	10.82	13/3107
+Tanem	63.32	10.45	21/5001
+Magnor	59.95	12.20	34/3416
+Meråker	63.41	11.74	21/5034
+Kjøpsvik	68.10	16.37	09/1806	Kjopsvik
+Follebu	61.22	10.28	34/3441
+Ballangen	68.34	16.83	09/1806
+Sand	60.39	11.54	34/3414
+Kjøllefjord	70.95	27.35	05/5624	Kjollefjord
+Løkken Verk	63.13	9.71	21/5059	Lokken Verk
+Lørenfallet	60.02	11.23	01/3205	Lorenfallet
+Vaksdal	60.48	5.74	46/4628
+Berkåk	62.82	10.01	21/5022
+Berlevåg	70.86	29.09	05/5630
+Løken	59.80	11.47	01/3226	Loken
+Kil	58.89	9.30	17/4014
+Indra Haga	60.39	5.77	46/4623
+Kaupanger	61.18	7.24	46/4640
+Straumen	67.35	15.60	09/1845
+Eidsvåg	62.78	8.07	08/1506
+Siljan	59.29	9.71	17/4010
+Ølen	59.60	5.81	14/1160	Olen
+Berg	69.45	17.25	18/5530
+Bangsund	64.39	11.40	21/5007
+Korgen	66.08	13.82	09/1832
+Ilseng	60.78	11.23	34/3413
+Lonevåg	60.53	5.50	46/4630
+Tonstad	58.66	6.72	42/4228
+Gvarv	59.39	9.17	17/4020
+Roverud	60.25	12.05	34/3401
+Segalstad	61.23	10.23	34/3441
+Tretten	61.31	10.30	34/3440
+Kvelde	59.19	9.97	20/3909
+Nordkisa	60.19	11.26	01/3209
+Moen	69.13	18.61	18/5524
+Kvam	61.66	9.69	34/3436
+Sæbøvik	59.79	5.71	46/4617	Saebovik
+Trofors	65.53	13.41	09/1825
+Fjellstrand	59.79	10.61	01/3212
+Lyngseidet	69.58	20.22	18/5536
+Manger	60.64	5.04	46/4631
+Hof	60.55	12.02	34/3418
+Rosendal	59.99	6.01	46/4617
+Tyristrand	60.09	10.10	04/3305
+Sigerfjord	68.64	15.51	09/1870
+Myra	58.75	8.86	42/4212
+Sjøvegan	68.87	17.85	18/5522	Sjovegan
+Mehamn	71.04	27.85	05/5626
+Stanghelle	60.55	5.74	46/4628
+Dale	61.78	9.49	34/3437
+Hallingby	60.27	10.18	04/3305
+Leira	60.97	9.29	34/3451
+Balestrand	61.21	6.54	46/4640
+Bud	62.91	6.91	08/1579
+Ballstad	68.07	13.55	09/1860
+Andselv	69.07	18.52	18/5524
+Ikornnes	62.39	6.55	08/1528
+Langevåg	59.61	5.23	46/4613
+Aukra	62.78	6.90	08/1547
+Søvik	60.22	5.39	46/4624	Sovik
+Leland	66.06	12.94	09/1822
+Sundvollen	60.06	10.31	04/3310
+Uskedalen	59.93	5.86	46/4617
+Raudeberg	61.99	5.14	46/4602
+Tyssedal	60.12	6.56	46/4618
+Roald	62.58	6.12	08/1532
+Aurdal	60.92	9.41	34/3451
+Selje	62.04	5.35	46/4649
+Ise	59.30	11.22	13/3105
+Storforshei	66.40	14.53	09/1833
+Sistranda	63.73	8.83	21/5014
+Homborsund	58.27	8.51	42/4202
+Tomteråsen	60.11	11.37	01/3228
+Os	62.50	11.22	34/3430
+Nykirke	59.42	10.38	20/3901
+Snåase	64.25	12.38	21/5041
+Eina	60.63	10.60	34/3443
+Heiås	59.70	11.30	13/3118
+Jordtveit	58.27	8.51	42/4202
+Sesvoll	60.25	11.17	01/3209
+Hegra	63.46	11.12	21/5035
+Inndyr	67.03	14.03	09/1838
+Rindal	63.06	9.21	21/5061
+Rykene	58.41	8.64	42/4203
+Tolga	62.41	11.00	34/3426
+Hellvik	58.48	5.88	14/1101
+Skjærhalden	59.03	11.04	13/3110	Skjaerhalden
+Kviteseid	59.40	8.49	17/4028
+Sørland	67.67	12.70	09/1857	Sorland
+Forset	61.20	10.14	34/3441
+Sparbu	63.92	11.43	21/5006
+Klokkarvik	60.22	5.15	46/4626
+Larsnes	62.20	5.58	08/1514
+Holme	59.65	5.16	46/4613
+Hundorp	61.56	9.94	34/3438
+Hemnes	59.72	11.46	01/3226
+Visnes	59.36	5.24	14/1149
+Bagn	60.82	9.55	34/3449
+Spangereid	58.05	7.14	42/4205
+Skage	64.47	11.76	21/5047
+Skånevik	59.73	5.94	46/4611
+Evenskjer	68.58	16.57	18/5512
+Skjold	59.50	5.59	14/1160
+Børgen	60.09	11.21	01/3209	Borgen
+Indre Ålvik	60.43	6.43	46/4622
+Åmot	59.63	8.37	17/4022
+Beisfjord	68.38	17.60	09/1806
+Hovin	63.11	10.22	21/5028
+Syvik	62.55	6.30	08/1508
+Svarstad	61.70	11.22	34/3424
+Sira	58.42	6.66	42/4207
+Kolbu	60.65	10.74	34/3442
+Haga	60.05	11.37	01/3228
+Smestad	59.93	10.43	01/3201
+Bismoen	61.88	8.27	34/3433
+Åmli	58.77	8.48	42/4217
+Lindeberg	60.04	11.12	01/3205
+Eidfjord	60.47	7.07	46/4619
+Valvatna	59.77	5.42	46/4614
+Lofthus	60.33	6.66	46/4618
+Strand	68.70	15.45	09/1870
+Judaberg	59.17	5.88	14/1103
+Fosser	59.82	11.49	01/3226
+Ådalsbruk	60.80	11.31	34/3412
+Oppeid	68.09	15.61	09/1875
+Årås	60.78	4.93	46/4632
+Giskemo	62.48	6.87	08/1508
+Sokna	60.24	9.93	04/3305
+Sande	61.33	5.80	46/4647
+Terråk	65.09	12.37	09/1811
+Ivgobahta	69.39	20.27	18/5538
+Sollsvika	60.44	4.97	46/4626
+Sandeid	59.54	5.86	14/1160
+Dalen	59.44	8.00	17/4034
+Vikevåg	59.10	5.70	14/1103
+Sylling	59.89	10.29	04/3312
+Øksfjord	70.24	22.35	05/5614	Oksfjord
+Ginnasluokta	68.41	17.31	09/1806
+Våge	60.04	5.52	46/4616
+Fillan	63.61	8.97	21/5056
+Ranemsletta	64.49	11.95	21/5047
+Langangen	59.09	9.80	17/4001
+Grøa	62.64	8.72	08/1563	Groa
+Folldal	62.13	10.00	34/3429
+Hansnes	69.97	19.63	18/5534
+Fedje	60.78	4.71	46/4633
+Hamnvik	68.78	17.17	18/5514
+Midsund	62.67	6.67	08/1506
+Lauvsnes	64.50	10.89	21/5049
+Prestfoss	60.04	9.64	04/3332
+Granvin	60.52	6.72	46/4621
+Kinsarvik	60.38	6.72	46/4618
+Dovre	61.99	9.26	34/3431
+Hovden	59.56	7.36	42/4222
+Burfjord	69.94	22.05	18/5546
+Bogen	68.53	16.99	09/1853
+Batnfjordsøra	62.89	7.67	08/1557	Batnfjordsora
+Vik	65.31	12.17	09/1812
+Hardbakke	61.08	4.84	46/4636
+Straume	68.69	14.47	09/1867
+Noresund	60.18	9.62	04/3318
+Olderdalen	69.60	20.53	18/5540
+Fossby	59.22	11.70	13/3124
+Reine	67.93	13.09	09/1874
+Uggdal	60.00	5.53	46/4616
+Gladstad	65.68	11.96	09/1815
+Gjerstad	58.88	9.02	42/4211
+Valle	59.21	7.54	42/4221
+Solfjellsjøen	66.12	12.48	09/1827	Solfjellsjoen
+Røyrvik	64.88	13.56	21/5043	Royrvik
+Bruflat	60.89	9.64	34/3450
+Utsira	59.31	4.89	14/1151
+Aas	63.05	11.65	21/5033
+Aksdal	59.42	5.45	14/1146
+Askvoll	61.35	5.06	46/4645
+Aurlandsvangen	60.91	7.19	46/4641
+Austrheim	60.78	4.93	46/4632
+Bergset	61.89	11.08	34/3424
+Birketveit	58.46	7.92	42/4218
+Bismo	61.88	8.27	34/3433
+Blakstad	58.50	8.65	42/4214
+Bokn	59.23	5.44	14/1145
+Borgheim	59.23	10.41	20/3911
+Breivikbotn	70.59	22.29	05/5616
+Bruhagen	63.05	7.63	08/1554
+Brøstadbotn	69.09	17.69	18/5528	Brostadbotn
+Bygland	58.83	7.80	42/4220
+Børsa	63.33	10.07	21/5029	Borsa
+Eidsvoll	60.33	11.26	01/3240
+Eivindvik	60.98	5.07	46/4635
+Elvestad	59.62	10.95	13/3118
+Engerdal	61.76	11.96	34/3425
+Evje	58.59	7.80	42/4219
+Falkhytta	62.80	6.89	08/1547
+Fiskå	62.10	5.56	08/1511
+Fjerdingby	59.93	11.07	01/3224
+Flisa	60.61	12.01	34/3418
+Flå	60.43	9.46	04/3320
+Fosnavåg	62.34	5.63	08/1515
+Gratangen	68.65	17.68	18/5516
+Hatteng	69.27	19.96	18/5538
+Hattfjelldal	65.60	13.99	09/1826
+Heggenes	61.14	9.07	34/3453
+Hjelmelandsvågen	59.24	6.18	14/1133
+Hokksund	59.77	9.91	04/3314
+Hol	60.62	8.29	04/3330
+Hopen	63.47	8.01	08/1573
+Hornindal	61.97	6.52	08/1577
+Hurdal	60.44	11.07	01/3242
+Husøya	66.50	12.10	09/1835	Husoya
+Hyllestad	61.17	5.30	46/4637
+Høylandet	64.63	12.30	21/5046	Hoylandet
+Isdalstø	60.56	5.27	46/4631	Isdalsto
+Jondal	60.28	6.25	46/4618
+Kirkebygda	59.49	10.87	13/3114
+Kirkebygda	59.76	11.14	01/3220
+Kjenn	59.93	10.95	01/3222
+Kleppestø	60.41	5.23	46/4627	Kleppesto
+Klæbu	63.30	10.48	21/5001	Klaebu
+Kolbotn	59.81	10.80	01/3207
+Krokstadøra	63.40	9.50	21/5059	Krokstadora
+Kyrkjebygda	58.62	7.41	42/4224
+Lampeland	59.83	9.58	04/3334
+Langesund	59.00	9.75	17/4012
+Langevåg	62.44	6.19	08/1531
+Leinesfjorden	67.78	15.02	09/1848
+Leknes	65.10	11.70	21/5052
+Lesja	62.12	8.86	34/3432
+Lierbyen	59.79	10.24	04/3312
+Lurøy	66.42	12.84	09/1834	Luroy
+Masfjorden	60.80	5.30	46/4634
+Mebonden	63.23	11.03	21/5032
+Meieribyen	59.47	11.16	13/3116
+Mjøndalen	59.75	10.02	04/3301	Mjondalen
+Mo	60.82	5.81	46/4629
+Moldjord	67.01	14.57	09/1839
+Namsskogan	64.93	13.16	21/5044
+Osøyro	60.18	5.46	46/4624	Osoyro
+Ramberg	68.09	13.23	09/1859
+Randaberg	59.00	5.62	14/1127
+Revetal	59.37	10.26	20/3905
+Ringebu	61.53	10.14	34/3439
+Rissa	63.58	9.96	21/5054
+Roa	60.29	10.62	01/3234
+Rollag	59.98	9.30	04/3336
+Rødberg	60.27	8.95	04/3338	Rodberg
+Røst	67.52	12.12	09/1856	Rost
+Sandvika	59.89	10.53	01/3201
+Sandvika	64.46	13.59	21/5042
+Sauland	59.62	8.94	17/4024
+Segalstad bru	61.23	10.22	34/3441
+Silvalen	65.98	12.29	09/1818
+Skjønhaug	59.64	11.32	13/3118	Skjonhaug
+Slidre	61.09	8.98	34/3452
+Sogndalsfjøra	61.23	7.10	46/4640	Sogndalsfjora
+Steinsdalen	64.30	10.51	21/5020
+Stordal	62.38	6.99	08/1578
+Straume	60.36	5.12	46/4626
+Støren	63.04	10.29	21/5027	Storen
+Surnadal	62.97	8.72	08/1566
+Sykkylven	62.40	6.59	08/1528
+Sørreisa	69.15	18.15	18/5526	Sorreisa
+Tana Bru	70.20	28.19	05/5628
+Tangvall	58.10	7.82	42/4204
+Teigebyen	60.22	11.02	01/3238
+Tennevoll	68.75	17.81	18/5518
+Tingvatn	58.38	7.22	42/4226
+Treungen	59.02	8.52	17/4030
+Trøim	60.86	8.57	04/3326	Troim
+Tysse	60.37	5.76	46/4623
+Valderøy	62.50	6.13	08/1532	Valderoy
+Vevelstad	65.70	12.44	09/1816
+Vik	60.08	10.28	04/3310
+Vikøyri	61.09	6.58	46/4639	Vikoyri
+Vuonnabahta	70.17	28.56	05/5636
+Vågaholmen	66.71	13.29	09/1836
+Ydstebøhamn	59.06	5.40	14/1144	Ydstebohamn
+Ålen	62.84	11.30	21/5026
+Ålgård	58.76	5.85	14/1122
+Åmot	59.57	7.99	17/4036
+Årnes	63.96	10.23	21/5058

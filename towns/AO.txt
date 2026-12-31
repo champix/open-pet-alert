@@ -1,0 +1,605 @@
+=01	Benguela
+=01/3351661	Benguela
+=02	Bíe
+=03	Cabinda
+=03/2240660	Cacongo
+=05	Cuanza Norte
+=05/2240384	Lucala
+=05/2242801	Cambambe
+=06	Kwanza Sul
+=06/3346558	Quilenda
+=06/3346659	Porto Amboim
+=06/3347989	Libolo
+=07	Cunene
+=07/3348986	Cuvelai
+=07/3349237	Cuanhama
+=08	Huambo
+=08/3345667	Ucuma
+=08/3345909	Chinjenje
+=08/3347879	Londuimbali
+=09	Huíla
+=09/3347760	Lubango
+=09/3349996	Chibia
+=12	Malanje
+=12/2239859	Malanje Municipality
+=12/3347614	Luquembo
+=13	Namibe
+=13/3351646	Bibala
+=14	Moxico
+=14/876125	Cameia
+=15	Uíge
+=16	Zaire
+=17	Luanda Norte
+=17/145775	Chitato
+=18	Lunda Sul
+=19	Bengo
+=19/2243911	Ambriz
+=20	Luanda
+=20/2240445	Luanda Municipality
+=CBG	Cubango
+=CUB	Cuando Province
+=ICB	Icolo e Bengo Province
+=MLE	Moxico Leste Province
+Luanda	-8.84	13.23	20	Loanda|Louanda|Louanta|Luand|Luandae|Luando|Lwanda|Saint Paul de Loanda|Sao Paolo de Loanda|Sao Paulo da Assuncao de Luanda|Sao Paulo de Loanda|Sao Paulo de Luanda|St Paul de Loanda|lu an da|lu'anda|luo an da|luvanta|luxanda|luyanda|ruanda
+Mulenvos	-8.87	13.33	20
+Viana	-8.91	13.37	20
+Kikolo	-8.78	13.33	20	Quicolo
+Maianga	-8.85	13.24	20
+Camama	-8.94	13.27	20	Kamama
+Golfe	-8.87	13.26	20
+Calumbo	-9.15	13.42	19	Catumbo|Columbo|Kalumbo
+Hoji ya Henda	-8.81	13.29	20	Khoj Ja Khenda
+Lubango	-14.92	13.49	09	Lubangas|Sa da Bandeira|lu ban ge|lubang-gu|lubanigo|lwbanghw|lwbangw|lwbngw  angwla|rubango
+Huambo	-12.78	15.74	08	Huambas|Huamdo|Khuambo|Nova Lisboa|Uambo|hu'ambo|huyambo|hwambw|hwambw  angwla|uambu|uanbo|wambu|wan bo
+Benguela	-12.58	13.40	01	Bengela|Benguella|Sao Felipe de Benguela|ben ji la|bengera|bengu'ela|benguyela|benigela|bnghyla|bngwyla
+Cabinda	-5.56	12.19	03	Kabenda|Kabinda|kabida|kabinida|kabnda|kabynda
+Talatona	-8.92	13.19	20
+Nova Vida	-8.91	13.22	20
+Malanje	-9.54	16.34	12/2239859	Malandje|Malane|Malange|Malanzhe|malanije|malanjh|malanjy|maranje
+Kima Kieza	-8.83	13.30	20	Quima Quieza
+Cazenga	-8.84	13.28	20	Kazenga
+Lobito	-12.36	13.54	01	Labitu|Llobin|Lobita|Lobitas|Lobitu|Lompito|Lubitu|labito|lbytw  angwla|lbytw  anqwla|lo bi to|lopitu|luo bi tuo|lwbytw|robito|wbytw
+Saurimo	-9.66	20.39	18	Henrique de Carvalho|Saurimu|Vila Henrique de Carvalho|sawrymw|swrmw
+Samba	-8.88	13.20	20	Szamba|sanba
+Cuíto	-12.38	16.93	02	Bie|Bihe|Kuito|Silva Porto|Vila Salva Porto|ku'ito|kuyito|kwytw
+Ramiros	-9.06	13.05	20
+Uíge	-7.61	15.06	15	Carmona|Uije|Uizhe|Vila Marchel Carmona|u'ige|wayige|wyg|wygh|yu'ija
+Luena	-11.78	19.92	14	Luehna|Luene|Luso|Luzo|Vila Luso|Vila Luzo|Vila Luzu|Villa Luso|lu ai na|lu'ena|luwena|luyena|lwna  angwla|lwyna|ruena
+Vila Flor	-8.98	13.31	20
+Mossamedes	-15.20	12.15	13	Mocamedes|Mosamedes|Namibe|mosamedesa|mosamedesi|mwsamdys|mwsamyds|na mi bei|namibeu|namybh  angwla
+Menongue	-14.66	17.69	CBG	Menonge|Menongve|Serpa Pinto|Vila Serpa Pinto|mei nong gai|menong-geu|menongu|mnngw  angwla|mnwngh|mynwngw|mynwnjy
+Chitato	-7.30	20.73	17	Chilalo
+Navegantes	-12.59	13.39	01	Administracao Municipal dos Navegantes
+Kilamba	-8.85	13.28	20	Kilamba Kiaxi
+Soyo	-6.13	12.37	16	Saint Antonio do Zaire|San Antonio|Santo Antoni|Santo Antonio do Zaire|Santo-Antonio|Sao Antonio|Sazaire|Soio|Sojo
+Sumbe	-11.21	13.84	06	Angungescapolo|Ngunza|Nova Redonda|Nova Redondo|Novo Redondo|sube|sun bei|sunbe|swmbh  angwla|swmby
+Zango	-9.01	13.38	20
+Benfica	-8.94	13.16	20	Bemfica|Benfika|Cabolombo|Gomes e Irmao
+Rangel	-8.83	13.26	20/2240445	rangeru
+Sambizanga	-8.79	13.28	20/2240445	Sambizanha|sanbizanga
+Dundo	-7.37	20.82	17/145775	Dundu|doundo|dudo|dunido|dwndw
+Bocoio	-12.47	14.14	01	Bokoio|Sousa Lara|Sousa de Lara|Vila Sousa Lara
+N'dalatando	-9.30	14.91	05	Dalatando|Ndalatanda|Ndalatando|N’dalatando|Salazar|Vila Salazar|Villa Salazar|aina'dalatando|ayndalatandw|ena'dalatando|enadalatando|ndalatandw|ndaratando|nidalatanido
+Panguíla	-8.69	13.45	19
+Mbanza Kongo	-6.27	14.24	16	M'banza Kongo|Mbanza Congo|Mbanza-Kongo|San Salvador|Sao Salvador|Sao Salvador do Congo|emabanaja kango|mabanza kango|mbanja kango|mbanza kangw|mbanza kwnghw|mbanza kwngw|mubanzakongo
+Cacuaco	-8.78	13.37	20	Bengo|Kakuako
+Ingombota	-8.82	13.23	20	ingonbota
+Caála	-12.85	15.56	08	Cahala|Kaala|Kaale|Robert Williams|Roberto Williams|Vila Robert Williams
+Ondjiva	-17.07	15.73	07	N'Giva|N'Jiva|N’Giva|N’Jiva|Ondyiva|Ondzhiva|Ondzhive|Ondziva|Ongiva|Onjiva|Pereira d'Eca|Pereira de Eca|Pereira d’Eca|Vila Pereira d'Eca|Vila Pereira de Eca|Vila Pereira de Eco|Vila Pereira d’Eça|andjywa|andzhywa  angwla|awndjyfa|ondajibha|ondajiva|onjiba|weng ji wa
+Catchiungo	-12.57	16.23	08	Bela Vista|Cachiungo|Katchiungo|Vila-Nova
+Gabela	-10.85	14.38	06	Amboim|Cabela
+Lucapa	-8.42	20.74	17	Lukapa
+Balombo	-12.35	14.77	01	Norton de Matos|Vila Norton de Matos
+Baía Farta	-12.60	13.20	01	Bahia Farta|Farta
+Catumbela	-12.43	13.55	01	Asseiceira|Catumbella|Katumbela
+Negage	-7.76	15.27	15	Dimuca|N'gage|N'gaje|N’gage|N’gáje
+Longonjo	-12.91	15.25	08	Congonjo|Logonzhu
+Porto Amboim	-10.73	13.77	06/3346659	Amboim|Ambonim|Ambouim|Benguela Velha|Benguela-a-Velha|Benguella Velha|Old Benguela|Port Amboim|Porto Hmboim|Portu Amboim
+Cubal	-13.04	14.25	01	Cubal da Ganda|Hanha|Kubal|Vila do Cubal
+Cafunfo	-8.77	18.00	17	Kafounfo|kafunfo|kafwnfw  angwla
+Cela	-11.42	15.12	06	Cela-Cungo|Kela
+Quissecula	-11.39	15.09	06
+Ecunna	-12.68	15.51	08	Ecunha|Ekunha|Vila Flor
+Matala	-14.73	15.03	09	Aldeia da Matala
+Barra do Dande	-8.47	13.37	19	Dande
+Bailundo	-9.57	15.99	12	Bajlundu|Vunda
+Cahama	-16.29	14.31	07	Kaama|Kahama
+Luquembo	-10.74	17.72	12
+Gama	-8.57	13.48	19
+Camucuio	-14.11	13.24	13	Camacuio
+Ganda	-13.02	14.64	01	Genda|Kakenda|Mariano Machado|Vila Mariano Machado
+Dondo	-9.05	15.32	05/2240384
+Dondo	-9.68	14.43	05/2242801
+Nzagi	-8.39	15.30	05	Zage
+Camacupa	-12.02	17.48	02	General Machado|General Machado Villa|General Mathado|Kamakupa|Machado|Vila General Machado
+Luau	-10.71	22.22	14	Luao|Teixeira de Sousa|Teixera de Sousa|Texeira-de Susa|Vila Teixeira de Sousa|Vila Teixeira de Souza|Vila Teixera de Souza|Vila Texeira de Sousa
+Caxito	-8.58	13.66	19	Kashito|Kaxito|kaikasito|kaiksito|kakisito|kaksytw|kashytw|kyaksito
+Cuango-Luzamba	-9.15	18.04	17	Cuango|Luzamba
+Cangandala	-9.78	16.43	12	Cagandala|Kangandala
+Andulo	-11.49	16.70	02	Andulu|Caunde|Vila Macedo de Cavaleiros
+Ucu Seles	-11.41	14.31	06	Seles|Uco|Uku|Vila Nova de Seles|Vila Nova do Seles
+Tômbua	-15.80	11.84	13	Port Alexander|Porto Alexandre|Tombwa
+Calulo	-10.00	14.90	06/3347989	Kalulo|Santo Antonio de Callulo
+Virei	-15.73	12.95	13
+Maquela do Zombo	-6.06	15.11	15	Maguela do Zombo|Makello do Zombo|Maquela
+Cuímba	-6.12	14.62	16	Banza Cuimba|Cuimbo|Kuimba|Kuimbo
+Úcua	-8.65	14.16	19	Castendo
+Buco Zau	-4.77	12.55	03	Bucco-Lau
+Cacuso	-9.42	15.75	12	Cacoso|Kakuso|Kakuzu
+Alto Hama	-12.23	15.55	08	Alto-Uama|Wama
+Humbe	-16.69	14.90	07	Humbe Mutano|Mutano
+Xangongo	-16.74	14.97	07	Chingongo|Forte Rocadas|Ksangongo|Rocadas|Vila Rocadas
+Cazombo	-11.90	22.90	14	Kazombo|Kazombu
+Cazombo	-8.73	15.37	05	Cazemba|Kazombo
+Mussende	-10.51	16.02	06	Munende
+Chindumbo	-11.95	14.47	01
+Songo	-7.35	14.85	15
+Caluquembe	-13.87	14.43	09
+Bula Atumba	-8.67	14.80	19
+Santa Clara	-10.19	15.43	06
+N'zeto	-7.23	12.87	16	Ambrisette|Ambrizete|Ambrizette|Nzeto
+Catabola	-12.15	17.28	02	Katabola
+Quibala	-10.73	14.98	06	Kibala
+Chinguar	-12.56	16.34	02	Chingwari|Xinguar
+Cuilo	-8.24	19.53	17
+Piri	-8.53	14.44	19
+Lubalo	-9.15	19.28	17	Lobalu
+Chitembo	-13.55	16.63	02
+Dombe Grande	-12.95	13.10	01	Dombe
+Belize	-4.65	12.77	03
+Quipungo	-14.82	14.54	09
+Sanza Pombo	-7.31	16.00	15	Sanza
+Ucuma	-12.96	15.06	08/3345667	Cuma|Ukuma
+Camabatela	-8.19	15.37	05	Ambaca|Kamabatela
+Mungo	-11.83	16.24	08
+Capunda	-11.13	14.47	06
+Conda	-11.11	14.34	06	Konda
+Muxaluando	-8.12	14.29	19	General Freire|Muchalnau|Muchaluando|Muchaluau|Muxaluau|Muxuluando
+Canacassala	-8.16	14.12	19
+Tombôco	-6.81	13.33	16	Bembe
+Cassanguidi	-7.48	21.30	17	Cassanguide|Cassinguidi
+Cuemba	-12.15	18.08	02	Coemba|Koemba|Neves Ferreira
+Golungo Alto	-9.13	14.77	05	Galungo Alto|Golungu Al'tu
+Lucala	-9.27	15.25	05
+Gombe	-8.12	14.29	19	Gombe Dua
+Cubal do Lumbo	-12.31	14.13	01	Fazenda Maria Judite
+Nharêa	-11.48	16.96	02	N'Harreia|Nhareia|N’Harreia
+Cambundi	-10.89	17.76	12
+Cambundi	-7.47	17.04	12
+Cambundi Catembo	-10.08	17.55	12	Gaia|Nova Gaia|Vila-Nova-de-Gaia
+Londuimbali	-12.24	15.32	08	Luimbale|Vila Massano de Amorim
+Mabubas	-8.52	13.69	19
+Cage Mazumbo	-8.30	14.34	19	Cage|Caje
+Pango Aluquém	-8.71	14.46	19
+Kunda dya Baze	-8.91	17.05	12	Cunda Ria-Baza|Cunda Rio-Baza|Cunda dia Baze|Kunda-dia-Baze|Kunda-ria-Baza|Montalegre
+Caconda	-13.74	15.06	09	Kakonda
+Cacongo	-5.24	12.14	03/2240660	Guilherme Capelo|Landana|Vila Guilherme Capelo
+Calonamba	-13.77	15.09	09
+Cuchi	-14.65	16.90	CBG	Cuche|Kuchi|Kushi
+Caimbambo	-13.02	14.00	01	Caibambo|Kaimbambu|Kaimbango
+Camboio	-12.93	14.10	01
+Quixico	-7.99	14.42	19	Quixico de Barro
+Cameia	-11.69	20.84	14	Calunga|Calunga Cameia|Calungo Cameia|Cassai-Gare|Forte Cameia|Forte da Cameia|Kalunga Kameia|Kalunga Kameja|Kalungu Kameia|Lumeje
+Quicunzo	-8.18	14.45	19	Quicunza
+Quilenda	-11.47	14.13	06
+Cacolo	-10.15	19.27	18	Cacola|Kakolo|Kipolu
+Buco	-9.56	16.15	12
+Tabi	-8.18	13.36	19	Fazenda Tabi
+Camanongue	-11.44	20.16	14	Bucaco|Busaso|Bussaco|Camenongue|Kamenongue|Kamononge
+Zala	-7.84	14.06	19	Quibumbe|Quimbombe|Quimbumbe
+Banza Damba	-6.89	15.02	15	Banza Domba|Quidamba
+Chongoroi	-13.57	13.94	01	Chingoroi
+Damba	-6.68	15.13	15	Bamba
+Jamba	-17.50	22.67	CUB
+Cunhinga	-12.23	16.78	02	Dondeiro|Vouga|Vouga Gare|Vuga
+Ambriz	-7.85	13.11	19/2243911	Ambris
+Waku Kungo	-11.36	15.12	06	Santa Comba|Santa Comba Dao|Uacu Cungo|Vaku Kungu|Vila de Santa Comba Dao|Waco-Kungo|Waku-Kungo
+Quicabo	-8.31	13.83	19	Anapasso
+Bela Vista	-7.81	13.80	19
+Bibala	-14.77	13.35	13/3351646	Tchivala|Vila Arriaga|Villa Arriaga
+Chibia	-15.18	13.70	09/3349996	Joao de Almeida|Khibia|Sao Pedro da Chibia|Sao Pedro de Chibia|Shibija|Vila Joao de Almeida
+Chipindo	-13.81	15.79	09	Quipindo|Shipindu
+Ebo	-11.05	14.72	06
+Mavinga	-15.79	20.36	CUB
+Cuango Calumbo	-7.68	15.11	15	Calumbo|Quiongua Calumbo
+Chicomba	-14.13	14.92	09	Chikombo
+Praia Bebe	-12.41	13.50	01
+Calandula	-13.47	19.62	14	Caiandula
+Calandula	-9.09	15.95	12	Braganca|Duque de Braganca|Kalandula|Nalandula
+Calai	-17.89	19.77	CBG
+Quibaxe	-8.50	14.59	19	Quibaxi
+Muxima	-9.52	13.96	19	Mushima
+Muconda	-10.59	21.32	18	Meconde|Mukonda|Nova Chaves|Nova Shavezh|Novas Chaves
+Chissamba	-12.17	17.33	02	shysmba  angwla
+Puri	-7.69	15.65	15
+Dala	-11.03	20.20	18
+Dala	-13.78	16.72	02	Ndala
+Paredes	-8.61	14.67	19
+Chela	-12.30	15.43	08/3347879
+Quiage	-8.51	14.95	19	Quiege
+Léua	-11.66	20.45	14	Sandando
+Cameia	-11.56	20.78	14/876125
+Coxe	-8.48	14.79	19
+Cazage	-11.07	20.70	18
+Cazuangongo	-8.19	14.47	19
+Aldeía Nova	-8.61	15.11	05
+Alfândega	-7.54	15.84	15
+Alto Chicapa	-10.93	19.15	18
+Alto Cuito	-13.43	18.87	14
+Ambiula	-7.44	14.65	15
+Amboíva	-11.53	14.74	06
+Assango	-10.98	14.41	06
+Atóme	-11.75	14.50	06
+Babaera	-12.90	14.80	01
+Bailundo	-12.20	15.87	08
+Baixo Longa	-15.71	18.64	CBG
+Bambi	-14.05	15.57	09
+Banga	-8.73	15.17	05
+Barra do Cuanza	-9.31	13.14	20
+Belo Horizonte	-11.91	16.90	02
+Bembe	-7.03	14.31	15
+Bengo	-8.24	15.89	15
+Bentiaba	-14.26	12.39	13
+Bimbe	-11.82	15.83	08
+Bindo	-8.15	15.21	05
+Biópio	-12.47	13.74	01
+Boa Entrada	-10.87	14.33	06
+Bolongongo	-8.46	15.25	05
+Bolonguera	-13.54	13.58	01
+Bom Jesus	-9.17	13.57	19
+Bondo Caíla	-17.32	18.35	CBG
+Botera	-11.62	14.26	06
+Buela	-5.92	14.55	16
+Buenga-Sul	-6.95	15.86	15
+Bungo	-7.44	15.39	15
+Béu	-6.23	15.47	15
+Cabiri	-8.92	13.66	19
+Cabo Ledo	-9.66	13.24	19
+Cabolombo	-8.99	13.18	20
+Cabombo	-8.21	16.64	12
+Cabuta	-9.84	14.86	06
+Cachimo	-8.35	21.33	17
+Cachingues	-13.07	16.75	02
+Cacimbas	-14.07	13.59	13
+Cacoma	-12.60	15.21	08
+Cacula	-14.50	14.12	09
+Caculama	-9.48	16.85	12
+Caculo Cabaça	-8.75	15.27	05
+Caculo Cahango	-9.30	14.07	19
+Caianda	-11.01	23.53	14
+Caiave	-12.84	13.99	01
+Caieie	-12.21	16.99	02
+Cainde	-15.50	13.37	13
+Caiongo	-7.74	15.91	15
+Caita	-7.80	20.70	17
+Caitou	-14.48	13.08	13
+Caiuera	-11.92	17.26	02
+Caiundo	-15.70	17.46	CBG
+Calima	-12.88	15.83	08
+Caluango	-8.27	19.70	17
+Caluca	-6.78	14.11	16
+Calunda	-12.12	23.48	14
+Caluquembe	-13.79	14.69	09
+Camame	-8.99	14.99	05
+Camatambo	-6.51	15.32	15
+Camaxilo	-8.34	18.91	17
+Cambamba	-8.17	14.77	15
+Cambaxe	-9.40	16.49	12
+Cambo Suinginge	-8.81	16.79	12
+Cambondo	-9.16	14.66	05
+Cambuengo	-11.61	16.09	08
+Cambândua	-12.51	17.32	02
+Camissombo	-8.16	20.66	17
+Camuine	-13.76	14.34	01
+Cangamba	-13.70	19.86	14
+Cangola	-7.96	15.86	15
+Cangombe	-14.44	20.04	14
+Cangote	-12.73	16.63	02
+Cangumbe	-11.96	19.20	14
+Canhamela	-13.26	14.09	01
+Canhoca	-9.25	14.68	05
+Canjala	-12.01	13.97	01
+Canzar	-7.62	21.56	17
+Capaia	-8.34	20.22	17
+Capangombe	-15.10	13.14	13
+Capelongo	-14.88	15.08	09
+Capenda Camulemba	-9.42	18.44	17
+Capolo	-10.39	13.99	06
+Capunda	-10.68	17.37	12/3347614
+Capunda Cavilongo	-14.97	13.98	09
+Capupa	-13.44	14.28	01
+Cariamba	-8.60	15.20	05
+Cariango	-10.58	15.33	06
+Caribo	-9.65	16.67	12
+Cassai-Sul	-10.59	21.97	18
+Cassamba	-13.13	20.30	14
+Cassanje	-11.06	14.95	06
+Cassanje Calucala	-8.91	17.64	17
+Casseche	-7.58	14.96	15
+Cassengo	-9.68	20.40	18
+Cassinga	-15.12	16.09	09
+Cassoneca	-9.24	13.85	19
+Cassongo	-12.11	20.29	14
+Cassongue	-11.85	15.05	06
+Cassumbe	-11.14	16.60	02
+Catata	-13.40	15.42	08
+Cateco Cangola	-8.46	15.83	12
+Catengue	-13.03	13.74	01
+Catete	-9.11	13.69	ICB
+Caungula	-8.42	18.64	17
+Cavunga	-8.92	14.65	05
+Caxicane	-9.22	13.73	19
+Caxinga	-9.54	17.02	12
+Chiaca	-12.71	14.84	08
+Chiange	-15.74	13.89	09
+Chibemba	-15.75	14.08	09
+Chicala	-12.80	17.06	02
+Chicuma	-12.19	14.13	01
+Chicungo	-14.88	14.19	09
+Chila	-12.07	14.49	01
+Chilata	-13.26	15.16	08
+Chiluage	-9.52	21.80	18
+Chindumbo	-12.47	14.95	01
+Chingo	-14.22	12.90	13
+Chinguanja	-15.03	16.94	CBG
+Chinhama	-13.10	16.43	08
+Chinjenje	-12.82	14.93	08/3345909
+Chinjenje	-12.93	14.99	08
+Chipeta	-12.26	17.13	02
+Chissuata	-15.35	16.88	07
+Chitado	-17.31	13.91	07
+Chitato	-7.34	20.82	17
+Chitembo	-13.51	16.76	02
+Chiuca	-11.50	18.55	02
+Chivaúlo	-11.64	16.46	02
+Chiéde	-17.17	15.99	07
+Chiúme	-15.14	21.18	14
+Condé	-10.85	14.68	06
+Cota	-9.27	16.10	12
+Cuale	-8.35	16.16	12
+Cuangar	-17.61	18.62	CBG
+Cuanza	-11.99	17.66	02
+Cucumbi	-10.28	19.05	18
+Cuilo Camboso	-5.92	16.51	15
+Cuilo Futa	-6.43	15.73	15
+Cuilo Pombo	-7.20	15.72	15
+Cuima	-13.25	15.64	08
+Culamagia	-9.80	16.90	12
+Cumbira	-12.18	15.14	08
+Cunga Palanga	-10.37	17.04	12
+Cunjamba	-15.37	20.14	CUB
+Cunje	-12.34	16.95	02
+Cunjo	-11.16	14.56	06
+Cusse	-13.51	15.18	09
+Cutato	-12.38	16.44	02
+Cutato	-14.37	16.49	CBG
+Cutenda	-14.37	15.07	09
+Cutuile	-15.12	21.00	CUB
+Cuvango	-14.47	16.29	09
+Cuvelai	-15.66	15.80	07
+Cuíto Cuanavale	-15.17	19.17	CUB
+Cêrca	-9.06	14.57	05
+Cünga diá Samba	-8.10	14.95	15	Cuenga dia Samba
+Dala Cachibo	-10.47	14.65	06
+Dambi	-7.77	15.17	15
+Dando	-11.24	17.42	02
+Dange ya Menha	-9.53	14.65	05
+Demba Chio	-9.85	14.04	19
+Dimuca	-7.89	15.51	15
+Dinde	-14.27	13.69	09/3347760
+Dinge	-5.00	12.33	03
+Dirico	-17.98	20.78	CUB
+Dombo wa Zanga	-8.56	15.89	12
+Dongo	-14.60	15.72	09
+Dumba Cambango	-10.35	17.43	12
+Dumbi	-11.69	14.85	06
+Ebo	-11.05	14.70	06
+Egito Praia	-11.96	13.76	01
+Evale	-16.55	15.74	07/3349237
+Funda	-8.84	13.55	19
+Galanga	-12.06	15.14	08
+Galangue	-13.79	16.11	09
+Gamba	-11.75	17.11	02
+Gangula	-11.01	13.91	06
+Gungo	-11.81	14.15	06
+Gungue	-13.73	15.41	09
+Hengue	-11.65	15.65	08
+Hoque	-14.66	13.90	09
+Huila	-15.05	13.54	09
+Humpata	-15.01	13.38	09
+Iambala	-13.37	14.50	01
+Icoca	-6.20	16.20	15
+Impulo	-13.90	13.68	09
+Inhuca	-4.85	12.40	03
+Iona	-16.88	12.57	13
+Iongo	-9.21	17.75	17
+Jamba Cueio	-15.42	17.98	04
+Jamba Mineira	-14.69	16.03	09
+Jau	-15.22	13.51	09
+Kiwaba Nzoji	-8.95	16.51	12
+Lago Dilolo	-11.50	22.01	14
+Lemba	-8.77	17.24	12
+Liambo	-5.56	12.28	03
+Liangongo	-11.66	20.69	14
+Lola	-14.30	13.61	13
+Lombe	-9.49	16.15	12
+Longa	-14.61	18.48	CBG
+Lonhe	-10.83	15.55	06
+Luacano	-11.22	21.65	14
+Luali	-5.09	12.47	03
+Luando	-11.62	18.47	02
+Luangue	-9.54	19.61	17
+Lucira	-13.87	12.52	13
+Lucunga	-7.57	15.28	15
+Lucusse	-12.52	20.82	14
+Luengue	-16.70	20.26	CUB
+Lufico	-6.37	13.51	16
+Luia	-8.17	21.55	17
+Luiana	-17.51	22.73	CUB
+Luinga	-8.47	15.61	05
+Luma Cassai	-11.23	19.78	18
+Lumbala Caquengue	-12.64	22.59	14
+Lumbala Nguimbo	-14.13	21.38	14
+Lunge	-12.21	16.11	08
+Lupire	-14.64	19.60	CUB
+Luremo	-8.52	17.83	17
+Lutembo	-13.49	21.37	14
+Lutuai	-12.66	20.13	14
+Luvaca	-5.98	14.77	16
+Luvemba	-11.96	15.44	08
+Luvo	-5.85	14.08	16
+Luvuei	-13.07	21.17	14
+Lépi	-12.87	15.39	08
+Lêmboa	-6.85	14.92	15
+Lóvua	-7.34	20.17	17
+Lóvua do Zambeze	-11.56	23.55	14
+Lúbia	-11.02	17.10	02
+Mabaia	-6.96	14.79	15
+Maca Mombolo	-12.14	14.70	01
+Macocola	-6.98	16.14	15
+Macolo	-7.08	16.73	15
+Macondo	-12.58	23.76	14
+Madimba	-6.57	14.37	16
+Malembo	-5.34	12.19	03
+Malengue	-13.92	16.82	02
+Mamué	-13.80	13.12	13
+Mangando	-8.05	17.13	12
+Marimba	-8.36	17.02	12
+Massabi	-4.97	12.08	03
+Massangano	-9.63	14.26	05
+Massango	-8.03	16.34	15
+Massau	-7.23	16.92	15
+Mateus	-7.57	15.12	15
+Mauengue	-14.35	14.26	09
+Maué	-16.92	19.31	CBG
+Mavengue	-17.14	19.62	04
+Mbanji ya Ngola	-8.44	16.67	12
+Mbave	-12.44	15.89	08
+Micanda	-8.51	16.36	12
+Miconje	-4.45	12.88	03
+Milando	-8.82	17.55	12
+Milunga	-6.92	16.35	15
+Moma	-10.35	17.50	12
+Mona Quimbundo	-9.92	20.01	18
+Monte Belo	-12.42	14.39	01
+Mpala	-6.14	13.74	16
+Muangueji	-9.61	20.42	18
+Mucaba	-7.26	15.08	15
+Mucope	-16.39	14.89	07
+Mucusso	-18.02	21.43	CUB
+Mufuma	-9.11	17.05	12
+Muinha	-11.86	17.51	02
+Muié	-14.36	20.41	14
+Mulondo	-15.64	15.20	09
+Mumbondo	-10.20	14.12	19
+Mumbué	-13.90	17.30	02
+Mundundo	-13.02	15.07	08
+Munenga	-10.02	14.64	06
+Munhango	-12.16	18.56	02
+Mupa	-16.18	15.75	07/3348986
+Muquixe	-9.50	16.65	12
+Muriege	-9.91	21.21	18
+Musserra	-7.62	13.04	16
+Mussulo	-8.94	13.08	20
+Mussuma Mitete	-14.20	21.91	14
+Mussungue	-7.41	20.79	17
+Mutumbo	-13.18	17.40	02
+Muvulege	-8.98	18.77	17
+Máua	-8.28	15.31	05
+Môngua	-16.73	15.35	07
+Namacunde	-17.31	15.85	07
+Nana Candundo	-11.52	23.02	14
+Nancova	-16.39	18.99	CBG
+Naulila	-17.20	14.68	07
+Necuto	-4.95	12.62	03
+Negola	-14.14	14.49	09
+Nehone	-16.64	16.03	07
+Ninda	-14.81	21.38	14
+Nova Esperança	-6.73	15.89	15
+Nsosso	-6.90	15.32	15
+Nzaji	-7.69	21.36	17
+Nóqui	-5.88	13.43	16
+Ombala yo Mungu	-17.08	15.13	07
+Oncócua	-16.66	13.42	07
+Otchindjau	-16.50	13.92	07
+Palanca	-15.04	13.45	09
+Pambangala	-11.71	15.25	06
+Pedra do Feitiço	-5.92	12.96	16
+Pungo a Ndongo	-9.67	15.59	12
+Quela	-9.26	17.07	12
+Quenha	-10.15	15.45	06
+Quiangombe	-9.08	15.25	05
+Quibala Norte	-7.19	13.86	16
+Quibocolo	-6.27	15.07	15
+Quicombo	-11.32	13.82	06
+Quiculungo	-8.52	15.31	05
+Quifangondo	-8.77	13.43	20
+Quihita	-15.38	13.96	09
+Quihuhu	-7.75	16.59	12
+Quilenda	-10.64	14.34	06/3346558
+Quilengues	-14.08	14.08	09
+Quilombo dos Dembos	-8.91	14.72	05
+Quilombo quía Puto	-9.08	14.71	05
+Quimbango	-10.96	17.57	12
+Quimbele	-6.52	16.22	15
+Quindeje	-7.16	13.64	16
+Quinguengue	-7.64	16.96	12
+Quinzau	-6.87	12.76	16
+Quipedro	-6.90	15.88	15
+Quipeio	-12.43	15.50	08
+Quiquiemba	-8.34	14.91	05
+Quirima	-10.90	18.08	12
+Quirimbo	-10.67	14.26	06
+Quisseque	-7.88	15.22	15
+Quissongo	-10.04	15.08	06
+Quitapa	-10.30	18.20	17
+Quitexe	-7.94	15.04	15
+Quivuenga	-7.09	14.85	15
+Quixinge	-9.96	14.42	19
+Quêlo	-6.44	12.74	16
+Quêssua	-9.47	16.29	12
+Ringoma	-12.40	17.54	02
+Rito	-16.69	19.09	CBG
+Rivungo	-16.33	22.04	CUB
+Sacandica	-5.98	15.96	15
+Sachinemuna	-11.65	17.97	02
+Sacomar	-15.12	12.15	13
+Samba Cajú	-8.76	15.41	05
+Samba Lucala	-8.99	15.58	05
+Sambo	-13.06	16.12	08
+Samboto	-13.32	16.01	08
+Sande	-12.31	17.35	02
+Sanga	-11.13	15.43	06
+Sautar	-11.19	18.44	12
+Savate	-16.83	17.96	CBG
+Sende	-5.64	12.21	03
+Sequele	-8.81	13.46	19
+Serra de Canda	-6.30	14.79	16
+Sessa	-13.91	20.80	14
+Soma Cuanza	-13.51	17.36	02
+Sombo	-8.74	20.98	18
+Soqueco	-9.26	15.81	12
+São Pedro da Quilemba	-9.68	14.79	05
+Tando Zinze	-5.37	12.50	03
+Tango	-8.09	15.63	05
+Tchicuaqueia	-14.62	14.30	09
+Tchimporo-Yonde	-16.32	16.70	07
+Terreiro	-8.43	15.11	05
+Uaba	-13.87	14.89	09
+Uamba	-7.32	16.17	15
+Uando Mucaba	-7.05	15.00	15
+Ucuma	-12.85	15.06	08
+Umpulo	-12.70	17.69	02
+Ussoque	-12.35	15.10	08
+Viangombe	-13.03	14.13	01
+Vissati	-14.21	16.74	CBG
+Vista Alegre	-7.61	15.76	15
+Viti Vivali	-14.44	14.04	09
+Xamavera	-17.90	20.44	CUB
+Xandel	-9.39	17.19	12
+Xassengue	-10.46	18.53	18
+Xinge	-9.78	19.14	17
+Xipundo	-16.67	22.22	CUB
+Xá Muteba	-9.52	17.81	17
+Zenza do Itombe	-9.29	14.21	05
+Zone (Zona) E	-12.57	13.41	01/3351661

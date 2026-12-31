@@ -1,0 +1,6 @@
+=01	Saint-Paul-et-Amsterdam
+=02	Crozet
+=03	Kerguelen
+=04	Terre-Adélie
+=05	Îles Éparses
+Port-aux-Français	-49.35	70.22	03

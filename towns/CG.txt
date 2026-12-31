@@ -1,0 +1,75 @@
+=01	Bouenza
+=04	Kouilou
+=04/11996206	Hinda
+=05	Lékoumou
+=06	Likouala
+=07	Niari
+=08	Plateaux
+=10	Sangha
+=10/7731853	Ouesso
+=11	Pool
+=12	Brazzaville
+=13	Cuvette
+=13/11996205	Ntokou
+=14	Cuvette-Ouest
+=15	Pointe-Noire
+Brazzaville	-4.27	15.28	12	Braza|Brazavil|Brazavil'|Brazavilis|Brazavilo|Brazzavil|Brazzavil'|Maya-Maya|Mprazabil|N'Tamo|beulajabil|brazafyl|brazawyl|brzwwyl|bu la chai wei er|burazavuiru
+Pointe-Noire	-4.78	11.86	15	Puehnt-Nuar|Puent Nuaras|bwant nwar|po'inta-noyara|ponta-nu'ara|powantonowaru|poyenta-noyara|puaengteunualeu|pwant nwar
+Dolisie	-4.20	12.67	07	Dolisi|Dolisje|Dolizi|Dolosie|Loubomo|Lubomo|dolliji|dorishi|duo li xi|dwlysy
+Nkayi	-4.18	13.29	01	Nkaj
+Kayes	-4.20	13.29	01	Jacob|Kai|Kajes|Kaye
+Impfondo	1.62	18.06	06	Desbordesville|Imponfo|ambfwndw|ampfwndw|imapaphondo|impaphando|imphondo|inpufondo
+Ouesso	1.61	16.05	10/7731853	Uehsso|awysw|o'eso|oyeso|uesso
+Owando	-0.48	15.90	13	Fort Pousset|Fort-Rousset|Ouando|Ovando|awwandw|awwndw|oyando
+Sibiti	-3.68	13.35	05	Sibidi|sbyty|shibiti|sybyty
+Loutété	-4.30	13.85	01
+Bouansa	-4.22	13.76	01	Bouenza|Le Briz|Moukoukoulou|Moukoulou|Moukouloukoulou
+Gamboma	-1.88	15.86	08
+Loandjili	-4.76	11.86	15	Louantili|roanjiri
+Mossaka	-1.22	16.80	13	Village Mossaka
+Mindouli	3.10	18.51	06
+Oyo	-1.17	15.97	13
+Makoua	0.01	15.63	13	Makoue
+Loudima	-4.12	13.07	01	Loudima Poste|Louidma
+Mossendjo	-2.95	12.70	07	Massendjo|Mossendio
+Mouyondzi	-3.99	13.93	01	Mouionzi|Mouyondji|Muyonzi
+Bétou	3.06	18.52	06
+Djambala	-2.54	14.75	08	Dambala|Djamballa|Dzhambala|jamabala|jambala|janbara|jmbala|jyambala
+Pokola	1.41	16.32	10
+Ngo	-2.49	15.76	08	Bessala|Bossala|N'Gao|N’Gao
+Makabana	-3.46	12.61	07
+Kinkala	-4.36	14.76	11	kikala|kinakala|kinikala|kinkara|knkala|kynkala
+Ewo	-0.87	14.82	14	Ehvo|Eouo|awww|ayww|aywww|e'oyo|euo|ivo
+Etoumbi	0.03	14.91	13	Ehtumbi|Etoumpi|Etumbi|Etumbio|Etumbis|ai tong bi|atwmby|etounbi
+Boundji	-1.03	15.36	13	Saint-Francois de Boundji
+Dongou	2.05	18.05	06	Dongue
+Komono	-3.28	13.23	05
+Kellé	-0.07	14.50	14	Kelli
+Enyellé	2.81	18.01	06	Envelle|Enyele|Enyielle
+Kindamba	-3.73	14.52	11	Kindanba|Kindemba
+Nzassi	-4.98	12.04	15	Nzasi
+Olombo	-1.27	15.90	08	Ollombo
+Loukoléla	-1.04	17.11	13	Lukolela
+Sémbé	1.65	14.58	10	Ssembe
+Mbinda	-2.11	12.87	07
+Zanaga	-2.85	13.83	05
+Ntokou-Raymondville	0.00	16.39	13/11996205	Ntokou-Remondville
+Lékana	-2.33	14.60	08	Lecania|Lekania
+Mokéko	1.56	15.94	10	Mokelo
+Divenié	-2.68	12.09	07	Divanie|Divegni|Divina
+Souanké	2.06	14.13	10	Souanke-Semne|Suangue|Zouanke
+Kimongo	-4.47	12.94	07
+Hinda	-4.61	12.04	04
+Epéna	1.35	17.45	06
+Kibangou	-4.17	12.07	04
+Abala	-3.36	15.48	11
+Ngabé	-3.21	16.17	11
+Mvouti	-4.25	12.49	04
+Mabombo	-3.98	13.58	01
+Baratier	-4.15	14.90	11
+Boko	-0.42	15.75	13
+Tchikapika	-1.26	16.18	13
+Madingou	-4.15	13.55	01
+Boukiéro	-4.20	15.29	12
+Loango	-4.66	11.81	04/11996206
+Nyanga	-2.91	11.89	07

@@ -1,0 +1,662 @@
+=01	Rakhine
+=01/MMR012D001	Sittwe District
+=01/MMR012D002	Maungdaw District
+=01/MMR012D003	Kyaunkpyu District
+=01/MMR012D004	Thandwe District
+=01/MMR012D005	Mrauk-U
+=02	Chin State
+=02/MMR004D001	Falam
+=02/MMR004D002	Mindat
+=02/MMR004D003	Hakha
+=03	Ayeyarwady
+=03/MMR017D001	Pathein District
+=03/MMR017D002	Hinthada District
+=03/MMR017D003	Myaungmya District
+=03/MMR017D004	Labutta District
+=03/MMR017D005	Ma-ubin District
+=03/MMR017D006	Pyapon District
+=04	Kachin State
+=04/MMR001D001	Myitkyinā District
+=04/MMR001D002	Mohnyin District
+=04/MMR001D003	Bhamo District
+=04/MMR001D004	Putao District
+=05	Kayin State
+=05/MMR003D001	Hpa-an District
+=05/MMR003D002	Myawaddy District
+=05/MMR003D003	Kawkareik District
+=05/MMR003D004	Hpapun
+=06	Kayah State
+=06/MMR002D001	Loikaw District
+=08	Mandalay Region
+=08/MMR010D001	Mandalay District
+=08/MMR010D002	Pyin Oo Lwin District
+=08/MMR010D003	Kyaukse District
+=08/MMR010D004	Myingyan District
+=08/MMR010D005	Nyaung-U District
+=08/MMR010D006	Yamethin District
+=08/MMR010D007	Meiktila District
+=10	Sagaing Region
+=10/MMR005D001	Sagaing District
+=10/MMR005D002	Shwebo District
+=10/MMR005D003	Monywa
+=10/MMR005D004	Katha District
+=10/MMR005D005	Kale District
+=10/MMR005D006	Tamu District
+=10/MMR005D007	Mawlaik District
+=10/MMR005D008	Hkamti District
+=11	Shan State
+=11/MMR014D001	Taunggyi District
+=11/MMR014D002	Loilem District
+=11/MMR015D001	Lashio District
+=11/MMR015D002	Mu Se District
+=11/MMR015D003	Kyaukme District
+=11/MMR015D005	Laukkaing
+=11/MMR015D006	Hopang
+=11/MMR015D007	Matman
+=11/MMR015D008	Mongmit
+=11/MMR016D001	Kengtung District
+=11/MMR016D003	Tachileik District
+=12	Tanintharyi Region
+=12/MMR006D001	Dawei District
+=12/MMR006D002	Myeik District
+=12/MMR006D003	Kawthaung District
+=13	Mon
+=13/MMR011D001	Mawlamyine District
+=13/MMR011D002	Thaton District
+=15	Magway
+=15/MMR009D001	Magway District
+=15/MMR009D002	Minbu District
+=15/MMR009D003	Thayet District
+=15/MMR009D004	Pakokku District
+=15/MMR009D005	Gangaw District
+=16	Bago Region
+=16/MMR007D001	Bago District
+=16/MMR007D002	Taungoo District
+=16/MMR008D001	Pyay District
+=16/MMR008D002	Thayarwady District
+=17	Yangon
+=17/MMR013D001	Yangon (North)
+=17/MMR013D002	East Yangon District
+=17/MMR013D003	Yangon South District
+=17/MMR013D004	West Yangon District
+=18	Nay Pyi Taw
+=18/MMR018D002	Nay Pyi Taw (South)
+Yangon	16.81	96.16	17/MMR013D004	Dagon|Gian'nkon|Jangon|Jangon khot|Jangona|Jangono|Jangun|Ngiong-kong|Rangon|Rangoon|Rangoun|Rangum|Rangun|Rangunas|Yangjgvangh|Yankoun|Yanqon|iangoni|iyanguna|raankone|raankonemyahoet|raguna|ranguna|rngwn|yang guang|yang-gon|yanghwn|yangkung|yanguna|yangwn|yanjwn|yankon
+Mandalay	21.97	96.08	08/MMR010D001	Mandalaj|Mandalaja|Mandalajo|Mandalajus|Mandalay piirkond|Mandale|Mandalej|madale|man de lei|mandallei|mandaly|mandare|manidale|mantalai|manth a ley
+Nay Pyi Taw	19.75	96.13	18/MMR018D002	Kyatpyay|Kyetpyay|Naipidau|Najp'ido|Naypyidaw|Naypyitaw|Ne Pyi Daw|Nejp'ido|Nejpjido|Nepjido|Pyinmana|naepido|nepido
+Hlaingthaya	16.85	96.07	17/MMR013D001	Hlaing Thar Yar|Hlaing Tharyar|Khlaingtaja
+Mawlamyine	16.49	97.63	13/MMR011D001	Maulamiain|Mawlamyaing|Molam'in|Molam'jajn|Molamjainas|Molamjajn|Molamyaing|Moulamjin|Moulmein|Mulmain|Mulmejn|mallama'ina|mao dan mian|maulama'ina|mawlamyayn|mawlamyyn|meaa la leing|molamina|moramyain|mwlmyn
+Kalemyo	23.19	94.06	10/MMR005D005	Kalay|Kalaymyo|Kale|Kalem'o
+Insein	16.89	96.10	17/MMR013D001	Inzein
+Bago	17.34	96.48	16/MMR007D001	Bagas|Begu|Pegou|Pegu|baghw|bagw  brma|bagw  myanmar|bo gu|peku|pha kho
+Amarapura	21.91	96.05	08/MMR010D001	Amajapuja|Amarapura Hmandan|Amayabuya|amalapula|amrapwra
+Pathein	16.78	94.73	03/MMR017D001	Basejn|Bassein|Bassejn|Pantejn|Patein|Patejn|Patheinas|Puthein|bathyyn|bo sheng|patha'ina|pathe'ina|pathina|patyn
+Yawnghwe	20.66	96.93	11/MMR014D001	N'jaung-Shve|Nyaungshwe
+Monywa	22.11	95.14	10/MMR005D003	Moniva|Mounujua|Munya|Munywa|mani'oya|meng yu wa|mon'yava|mon'yuwa|moni'a|moniwa|mony wa|mwnywa
+Kyaukpyu	19.43	93.55	01/MMR012D003	Kjaukpju|Kyaukpyn|ceaa ph yu|chauppyu|jiao piao|kyawkbyw
+Sittwe	20.15	92.90	01/MMR012D001	Ak'jab|Akjab|Akyab|Sittvi|Situe|Situeh|Sitve|shi dui|shittoue|sitave|siteuwe|sitiwe|sitta'oye|sytwh|sytwy|wytwy
+Meiktila	20.88	95.86	08/MMR010D007	Mejtkhila|Miktila|mea thi la|meikeutilla|meittira|myyktyla
+Myeik	12.44	98.60	12/MMR006D002	M'ej|M'joj|Mergui|Merguj|Mgeik|Mjeik|Mjeika|Mjeikas|Mjejk|dan lao|ma'eka|ma'inyeka|maiyik|marid|maya'eka|mayek|mayeka|mayyk|mayyk  myanmar|meleugwi|meykka|myeiku|myyyk
+Kēng Tung	21.63	99.93	11/MMR016D001
+Mu-se	24.00	97.90	11/MMR015D002
+Taunggyi	20.79	97.04	11/MMR014D001	Taundzhi|Taundzi|Taundzis|Taunggi Mong|Taunji|dong zhi|ta'ungi|ta'ungyi|ta'unji|taungji|tawngyy|tawnjy|txng yi
+Myingyan	21.46	95.39	08/MMR010D004	M'indzhan|Mgin'nkgian|Mijngjan|Mjindzana|Mjindzanas|Myingan|Myringyan|m yi n chan|ma'in'gyana|ma'inyana|maiyinkiyan|mayajina|mayingyan|maynghyan|maynjyan|min jian|mindjan|minjian|myynjyan|yinajnana
+Dawei	14.08	98.19	12/MMR006D001	Davei|Davejus|Tavoj|Tavoy|Tawe|da'oya'i|dauei|dave|dave'i|dawi|dawy|dawyy|thway|tu wa
+Mingaladon	16.92	96.10	17/MMR013D001
+Pyay	18.82	95.22	16/MMR008D001	P'i|Pjaj|Pjajus|Pji|Prome|Pyain|Pye|Pyei|Pyit|bei miu shi|bei miu zhen|peulom|pii|proma
+Hinthada	17.65	95.46	03/MMR017D002	Chinthanta|Henzada|Hintada|Hithada|Khintada|Khintkhada|hin ta da|hinttata|hnthada|xing shi da|xuan hua da
+Thandwe	18.47	94.37	01/MMR012D004	Sandoway|Tkhandve|dan dui|e bu li hai tan|sandoue
+Kyauktan	16.64	96.33	17/MMR013D003	Kjauktan
+Mingala Tangnyunt	16.79	96.17	17/MMR013D002	Mingala Tangnjunt
+Lashio	22.94	97.75	11/MMR015D001	Lasha|Lasho|Lasijas|Lasio|la seiyw|la shu|lashyw|lashyyw|lasi'o|lasiyo|rasho
+Pakokku	21.33	95.08	15/MMR009D004	Pagukku|Pakkoku|pahkukkuumyahoet
+Thaton	16.92	97.37	13/MMR011D002	Taton|Tha-tun|Thadon
+Ann	19.80	94.05	01/MMR012D003	Ann Town
+Pyin Oo Lwin	22.04	96.46	08/MMR010D002	Maymo|Maymyo|Meimyu|Mem'o|Memyo
+Möng Yang	21.85	99.68	11/MMR016D001	Moeng Yang|Moeng Jang|mineyaannmyahoet
+Kyimyindine	16.81	96.12	17/MMR013D004	Kijmijndine
+Set Ka Lay	16.81	96.11	17/MMR013D004	Set Ka Laj|Setgale
+Yenangyaung	20.47	94.87	15/MMR009D001	Enandzhaun|Yaynangyoung|Yenangyoung
+Taungoo	18.94	96.43	16/MMR007D002	Taung-ngu|Taungngu|Taungu|Toungoo|taung-u|txng xu
+San Chaung	17.10	96.10	17/MMR013D001	Sanchaung|Sang Young|Sangyoung
+Thayetmyo	19.32	95.18	15/MMR009D003	Thayetmo|Thyatmyo
+Pyinmana	19.74	96.21	18/MMR018D002	P'inmana|Pinmana|Pjinmana|Pyinmana Naypyidaw|Pyinmank|Rangun|bin ma na|p yi nma na
+Magway	20.15	94.93	15/MMR009D001	Magueh|Magvay|Magve|Magwe|maghwy|maguue|magwy|maigave|myaga'oye
+Heho	20.72	96.82	11/MMR014D001	He-ha|Khekho
+Kalaw	20.63	96.56	11/MMR014D001	Kalo|ge lao|kallo|karo
+Myitkyina	25.38	97.40	04/MMR001D001	M'ichina|M'itkina|Michina|Mitkina|Mjicina|Myitkyin|ma'itaka'ina|mi zhi na|mit ci na|mitchina|mitikina|myitaka'ina
+Chauk	20.90	94.82	15/MMR009D001	Chouk|Cokas|Czauk|chau|cheaa
+Mogok	22.92	96.51	08/MMR010D002	Magok
+Nyaunglebin	17.95	96.72	16/MMR007D001	N'jaunlebin|Njaunglebin
+Sangyoung	16.81	96.13	17/MMR013D004	Sanchaung
+Mudon	16.26	97.72	13/MMR011D001	Mudoun|mu don|mudum
+Shwebo	22.57	95.70	10/MMR005D002
+Taikkyi	17.31	95.96	17/MMR013D001	titekyeemyahoet
+Lakang	24.66	97.19	04/MMR001D003	La Kang-gahtawng
+Sagaing	21.88	95.98	10/MMR005D001	Sagajn|Sagang|Sitkaing
+Thanhlyin	16.78	96.25	17/MMR013D003	Syriam
+Dawbon	16.52	95.60	03/MMR017D006
+Taungdwingyi	20.01	95.55	15/MMR009D001
+Thanlyin	16.77	96.25	17/MMR013D003
+Bogale	16.29	95.40	03/MMR017D006	Bogalay
+Gwa	17.59	94.58	01/MMR012D004	Gwa Twon|Khwa|Kwa
+Hpākān	25.61	96.31	04/MMR001D002	Hpakant|hparrkan
+Yamethin	20.43	96.14	08/MMR010D006	Jametin|Jametkhin|Yamethinn|yameten|yang mi ding
+Shwegu	24.23	96.79	04/MMR001D003
+Myaungmya	16.60	94.92	03/MMR017D003	Mjaungm'ja|Myoungmya|m yxng meiy a|myanmya|myawngmya
+Kanbe	16.71	96.00	17/MMR013D003	Kanhe
+Kawthoung	9.98	98.55	12/MMR006D003	Kau Saung|Kawsong|Kawsung|Kawthaung|Kodaun|Pulodua|Victoria Point|keaa sxng
+Myaydo	19.37	95.22	15/MMR009D003	Allanmyo|Aunglan|Aunglanmyo
+Minbu	20.18	94.88	15/MMR009D002	min wu
+Thanbyuzayat	15.97	97.73	13/MMR011D001	Thanbyuxayat|Thanbyuzat|dan biao zha ya|tagwndayng|tan-ph yu sa ya|tanbyuzaya
+Buthidaung Town	20.88	92.53	01/MMR012D002	Buthedaung|Buthidaung
+Bhamo	24.25	97.23	04/MMR001D003	Bamo|Banmaw|Banmo|Bkhamo|Hsinkai|ba mo|ba mx|bhamw
+Tharyarwady	17.65	95.79	16/MMR008D002	Tharrawaddy|Thayawadi
+Thongwa	16.76	96.52	17/MMR013D003	Thon-Khwa
+Kyaiklat	16.45	95.72	03/MMR017D006	Keiklat|Kjaiklat
+Tachilek	20.45	99.88	11/MMR016D003	Tachajlejk|Tachileik|Tha Chaleak|Tha Chi Lek|Wan Ta-hki-lek
+Manaung	18.85	93.73	01/MMR012D003	Cheduba|Man-aung
+Kyaukse	21.61	96.14	08/MMR010D003	Chzhauskhi|Kjaukse|cheuse|jiao ke xi
+Hpa-An	16.89	97.63	05/MMR003D001	Khpa-An|Pa-an|Pan|hapa-ana|hapan|hba an|hpa an|hpa-ana
+Kyaikto	17.31	97.01	13/MMR011D002
+Martaban	16.53	97.62	13/MMR011D002	Marteban|Moktama
+Nyaung-U	21.20	94.91	08/MMR010D005	N'gion'k-Ou|N'jaung-U|Nayung-U|Njaung-U|Njaunga-U|Nyaung U|Nyaungoo|Nyaungu|Nyoungoo|liang wu xian|n'ya'unga-yu|n'yaunga-yu
+Kawkareik	16.56	98.24	05/MMR003D003	Kawkareit|Kawkayeik|kokarei|kx kare a
+Kyaikkami	16.08	97.56	13/MMR011D001	Amherst|Kjaikami|Kyaikkhami|chaikkami|ci kha mi|ji kan mei
+Pyapon	16.29	95.68	03/MMR017D006	P'japon|Pjapon|Pkh'japoun|Pyabon|Pyapun|byabwn|pi ya peng|shu bang
+Twante	16.71	95.93	17/MMR013D003
+Myawaddy	16.69	98.51	05/MMR003D002	Myawadi|myawate
+Mawlaik	23.64	94.40	10/MMR005D007
+Nyaung	16.83	96.09	17/MMR013D001	Nyaung-ywa
+Tamu	24.22	94.31	10/MMR005D006	Tama|Tammu|Tana
+Möng La	21.67	100.01	11/MMR016D001	Moeng La|Meng La
+Kyaukpadaung	20.84	95.13	08/MMR010D005	Kyaukpandaung
+Kyauktan	24.28	95.89	10/MMR005D004
+Wakema	16.60	95.18	03/MMR017D003	Vakema|Wagay-ma|Wagema|Wancuma|Wankinna|wa xi ma zhen
+Maubin	16.73	95.65	03/MMR017D005	Ma-oo-beng|Manbin
+Thin Gan Kyun Gyi	16.96	96.16	17/MMR013D001	Thingangyun
+Myanaung	18.29	95.32	03/MMR017D002	Mjanaung|mian ang|myananwng
+Oke Kan	16.85	96.07	17/MMR013D001	Oke Kan Thaung Kyar|Okkan|Yae Oke Kan
+Tatkon	24.68	95.07	10/MMR005D008
+Ahlone	16.79	96.13	17/MMR013D004	Ahlon|Rangoon Ahlone
+Pazundaung	16.80	96.17	17/MMR013D002
+Pyu	18.48	96.44	16/MMR007D002	Pju
+Kayan	16.91	96.56	17/MMR013D003
+Nyaungdon	17.04	95.64	03/MMR017D005	Njaungdon|Nyanngdon|Nyaung-dun|Yandoon|Yandun|yang dong
+Shwenatha	16.99	96.16	17/MMR013D001	Shwe Nant Thar
+Kyaukme	22.54	97.03	11/MMR015D003
+Möng Yawng	21.18	100.36	11/MMR016D003	Moeng Yawng|Maingyaung|Meng-yang|Mong Yaung|Mong Yong
+Letpandan	17.79	95.75	16/MMR008D002	Letpadan|Letpatan
+Hlegu	17.10	96.22	17/MMR013D001
+Daik-u	17.80	96.67	16/MMR007D001	Daik U
+Thanatpin	17.29	96.58	16/MMR007D001	Tanatpin
+Paungde	18.49	95.51	16/MMR008D001	Paung-deh
+Botataung	16.77	96.17	17/MMR013D002	Botahtaung
+Mrauk U	20.59	93.19	01/MMR012D005	M'jau-U|Mrauk-U|Mrauk-oo|Mrohaung|Myauk U|Myohaung|Myonaung
+Ye	15.25	97.86	13/MMR011D001	Yelamaingtwp
+Mawlamyinegyunn	16.38	95.26	03/MMR017D004	Mawlamyainggyun|Moulmeingyu|Moulmeingyun
+Tangyan	22.49	98.39	11/MMR015D001	Lan-ts'ang-hsien|Lan-ts’ang-hsien
+Namhkam	23.83	97.68	11/MMR015D002	Hambkan|Nam Khan|Namgkan|Namhkama|Namkam|Namkamas|Namkham|Nangan|nam h kham|namahkama|namakhama|namhakam
+Mohnyin	24.78	96.37	04/MMR001D002	Mochn'gin|Mohnjin|Mohnyn|Mokhnin|Monain|Monjina|Monjinas|mhnyyn|mo ning|mo yi n|mohan'yin|mohanim
+Wundwin	21.09	96.03	08/MMR010D007
+Pyawbwe	20.59	96.05	08/MMR010D006	Pyawlow
+Danai	26.36	96.72	04/MMR001D001	Tanai
+Kyauktaga	17.49	96.98	13/MMR011D002	Kyautaga
+Aungban	20.66	96.63	11/MMR014D001
+Ywar Ma West	16.90	96.09	17/MMR013D001	Ywa Ma West|Ywa Ma West Ward|Ywama West|Ywama West Ward|Ywar Ma West Ward
+Lewe	19.64	96.11	18/MMR018D002	lai wei
+Pauk Kone	16.95	96.15	17/MMR013D001	Pauk Kone Ward
+Labutta	16.15	94.76	03/MMR017D004	la bu da|labwta|reppota
+Lawksawk	21.25	96.87	11/MMR014D001	Yatsauk|lao suo
+Paung	16.62	97.46	13/MMR011D002	paun
+Shwe Lin Ban	16.90	96.07	17/MMR013D001	Shwelinban
+Kungyangon	16.44	96.02	17/MMR013D003	Kwon-khyan-gon
+Payathonzu	15.32	98.39	05/MMR003D003
+Panglong	24.10	98.31	11/MMR015D002	Mong Ko
+Taungup	18.86	94.24	01/MMR012D004	Taung-gup|Taunggok
+Katha	24.18	96.34	10/MMR005D004
+Pyan Lel Nay Yar Cha Htar Ye	16.97	96.13	17/MMR013D001	Pyan Lel Nay Yar Cha Htar Ye Ward
+Hmaw Bi	16.64	97.62	13/MMR011D002	Hmawbi|Hmawbiywathit
+Kanbalu	23.20	95.52	10/MMR005D002	Kanbala
+Mogaung	25.31	96.94	04/MMR001D002	Mogaun|Mogoung|Mongkawng|mo gang|mo kxng|mougan
+Kutkai	23.46	97.94	11/MMR015D002	Kutkaing|gui gai|kukkai
+Zee Kone	16.95	96.10	17/MMR013D001	Zigon
+Hakha	22.64	93.61	02/MMR004D003	Haha|Haka|Khakha|haxa
+Shwegyin	17.92	96.88	16/MMR007D001
+Yedashe	19.16	96.35	16/MMR007D002
+Madaya	22.21	96.10	08/MMR010D002	Mattaya
+Pawgan	16.91	96.10	17/MMR013D001	Hpawt Kan|Hpawt Kan Ward|Pawgan Ward
+Kyonpyaw	17.30	95.20	03/MMR017D001	K'onp'ja|Kionpgio|Kjonpiava|Kjonpja|Kyonbyaw|Kyunpyaw|con-b yx|jing song|kayonopaya|kayopayo|kiyampa|kiyompyav
+Nansang	20.89	97.72	11/MMR014D002	Namsang
+Min Ga Lar Don Zay	16.92	96.12	17/MMR013D001	Min Ga Lar Don Zay Ward
+Kyeintali	18.01	94.49	01/MMR012D004	Kyeintali Town|jing de li
+Laukkai	23.70	98.76	11/MMR015D005
+Hopin	24.99	96.53	04/MMR001D002	Hobin
+Yesagyo	21.63	95.25	15/MMR009D004	Yezagyo|yejajo|ysgyw
+Ah Lel	16.92	96.06	17/MMR013D001	Ale-ywa
+Waw	17.48	96.68	16/MMR007D001
+Sinngu	16.91	96.10	17/MMR013D001	Sinngu Ward|Sint Ngu|Sint Ngu Ward
+Da Nyin Kone	16.93	96.09	17/MMR013D001	Da Nyin Gone|Da Nyin Gone Ward|Da Nyin Kone Ward|Ta Nyin Kone|Ta Nyin Kone Ward
+Kone Ta La Paung	17.01	96.15	17/MMR013D001	Talabaung
+Zalun	17.48	95.56	03/MMR017D002
+Hsipaw	22.62	97.30	11/MMR015D003	Thibaw|si px|xi bo
+Saw Bwar Gyi Kone	16.89	96.13	17/MMR013D001	Saw Bwar Gyi Kone Ward
+Ye-u	22.77	95.43	10/MMR005D002
+Ingabu	17.81	95.27	03/MMR017D002	Ingapu|ying jia wu
+Kyauktaw	20.84	92.98	01/MMR012D005
+Taung Thu Kone	16.90	96.11	17/MMR013D001	Taung Thu Kone Ward
+Myenigon	16.81	96.14	17/MMR013D004	Myaynigone
+Aung San	16.92	96.10	17/MMR013D001	Aung San Ward
+Myo Thit Ka	16.87	96.10	17/MMR013D001	Myo Thit Ka Ward|Myo Thit Kha|Myo Thit Kha Ward
+Okpo	16.97	96.09	17/MMR013D001
+Pangtara	20.94	96.66	11/MMR014D001	Pindajja|Pindaya|bin da ya|pintaya|pndaya
+Loikaw	19.68	97.21	06/MMR002D001	Lojkaun|Lojko|Loykau|Lwegaw|la'ika'o|lo'ika'o|lo'iko|loyika|lwykaw|roika
+Ywar Ma East	16.90	96.10	17/MMR013D001	Ywa Ma East|Ywa Ma East Ward|Ywama East Ward|Ywar Ma East Ward
+Kyo Kone East	16.89	96.11	17/MMR013D001	Gyogon East|Gyogon East Ward|Kyo Kone East Ward
+Pangkham	22.18	99.17	11/MMR015D007	Pang Hseng|Pang Kham|Pang Sang|Panghsang|Pangszang|Pangxam|Pankan|Pansan|Wan Long|bang kang|bang sang|banghkham
+Shan Chaung	16.86	96.09	17/MMR013D001	Shangyaung
+Kan Nar Middle	16.88	96.10	17/MMR013D001	Kan Nar Middle Ward
+Pèkon	19.87	97.01	11/MMR014D001	Phekhon|hpaalhkonemyahoet
+Zigon	18.34	95.62	16/MMR008D002	Zugon
+Setsan	16.81	96.11	17/MMR013D004
+Kalagyisu	16.88	96.03	17/MMR013D001	Ku Lar Gyi Su
+Hlaw Kar	17.00	96.07	17/MMR013D001	Hlawga
+Nwe Khway	17.02	96.15	17/MMR013D001	Nwe-gwe
+Pyin Ma Pin	17.00	96.13	17/MMR013D001	Pyinmabin
+Seikgyi	16.76	96.12	17/MMR013D003
+Sar Bu Taung	17.21	96.23	17/MMR013D001	Sabudaung
+Tedim	23.38	93.65	02/MMR004D001	Tiddim|teeteinmyahoet
+Kasin	16.89	96.08	17/MMR013D001
+Namtu	23.08	97.40	11/MMR015D003	Nanmadu
+Hpaung Gyi East	17.33	96.18	17
+Ah Twin Pa Dan	16.87	96.03	17/MMR013D001	Atwinpadan
+Inbawhkon	20.45	96.90	11/MMR014D001	Impawkon
+Nant Thar Kone	16.89	96.11	17/MMR013D001	Nant Thar Kone Ward
+Kyo Kone West	16.87	96.11	17/MMR013D001	Gyogon West|Gyogon West Ward|Kyo Kone East West
+Min Kone	17.35	96.21	17/MMR013D001	Mingon
+Me Taw	11.72	98.63	12/MMR006D003	Medaw|Medaw Ywa
+Chit Tee Kone	16.93	96.16	17/MMR013D001	Chit Tee Kone Ward
+Taukkyan	17.04	96.14	17/MMR013D001	Htauk Kyant
+Dar Pein South	17.03	96.37	17
+Kyar Inn West	17.17	96.14	17/MMR013D001	Kya-in-anauk
+Ngapali	18.44	94.32	01/MMR012D004	Naples Beach|Ngapali Beach
+Htantabin	17.13	95.92	17/MMR013D001	htaanntapainmyahoet
+Ywar Ma Middle	16.90	96.10	17/MMR013D001	Ywa Wa Middle|Ywa Wa Middle Ward|Ywama Middle|Ywama Middle Ward|Ywar Ma Middle Ward
+Ah Pyin Pa Dan	16.86	96.03	17/MMR013D001	Apyinpadan
+Indaw	24.22	96.14	10/MMR005D004	yin tao
+Inn Taing	17.12	96.32	17/MMR013D001	Intaing
+Za Yat Kwin	17.15	96.31	17/MMR013D001	Zatkwin|Zayatkwin
+Pyi Taw Thar	16.94	96.13	17/MMR013D001	Pyi Taw Thar Ward
+Putao	27.35	97.40	04/MMR001D004	Fort Hertz|Hkamti|Hkamti Patau|Kamde|Pudao|Puta-O
+Kyan Khin Su	16.90	96.14	17/MMR013D004	Kyan Khin Su Ward
+Kanaungto	16.76	96.10	17/MMR013D003
+Shwe Kokko	16.82	98.53	05/MMR003D002	Shwekokko|shwaykukkomyaine
+San Gyi Wa	16.94	96.14	17/MMR013D001	San Gyi Wa Ward
+War Net Kone	17.13	96.27	17/MMR013D001	Wanetkon
+Kan Nar West	16.88	96.09	17/MMR013D001	Kan Nar West Ward
+Kyun Ka Lay	17.09	96.20	17/MMR013D001	Kyungale
+Hsenwi	23.30	97.97	11/MMR015D001	Hsinwi|Theinni|Thinni|mu bang|sein'ni
+Ward 1	16.91	96.19	17/MMR013D002
+Zay Kone East	16.88	96.11	17/MMR013D001	Zay Kone East Ward
+Haing Ku	17.28	96.19	17/MMR013D001	Hainggu
+Htauk Kyant Toe Cheit	17.03	96.14	17/MMR013D001	Htauk Kyant Toe Cheit Ward
+Kalewa	23.20	94.30	10/MMR005D005	Kalawa|Kalay-wa
+Taw Pyar	12.22	98.45	12/MMR006D003	Tawbyagyi
+Hledan	16.83	96.13	17/MMR013D004
+Ye Su	17.06	96.13	17/MMR013D001	Yezu
+Ananbin	16.91	96.13	17/MMR013D001	Ah Nan Pin
+Tha Pyay Kone	16.73	96.14	17/MMR013D003	Thabyegon
+Peinnegon	16.88	96.10	17/MMR013D001	Pein Hne Kone|Pein Hne Kone Ward
+Ward 5	16.89	96.20	17/MMR013D002
+Pa Du Mone	26.01	95.86	10/MMR005D008
+Nyaung Waing	16.67	96.32	17/MMR013D003	Nyaungwaing
+Myo Thit Ga	16.87	96.10	17/MMR013D001	Myo Thit Ga Ward
+Don Wun	17.14	97.27	13/MMR011D002	Donwun
+Tha Wun Taw	16.76	95.94	17/MMR013D003	Thawundaw
+Bawhan	19.87	96.83	11/MMR014D001	Baw Yan|Bawyan|bhawraan
+Ta Dar Chaung	16.74	96.17	17/MMR013D003	Tadachaung
+Hpaung Gyi West	17.33	96.17	17
+Kyaung Kone	17.00	96.08	17/MMR013D001	Kyaunggon
+Longwa	26.66	95.22	10	Lungwa|lonew
+Hpa Yar Gyi	16.66	96.02	17/MMR013D003	Payagyi
+Hpa Yar Gyi Su	16.74	96.06	17/MMR013D003	Payagyi|Puyagyi
+Nat Sin Kone	16.60	96.05	17/MMR013D003	Natsingon
+Shwe Pyauk	16.66	96.31	17/MMR013D003	Shwebyauk
+Mee Pya	16.54	96.32	17/MMR013D003	Mibya
+Kyaik Tha Le	16.67	96.01	17/MMR013D003	Kyaikthale
+Dimawso	19.55	97.16	06/MMR002D001	Demoso|Dimawhso|deemotsomyahoet
+Kan Beit	16.72	95.99	17
+Tanintharyi	12.09	99.01	12/MMR006D002	Tanangthayi|Tanintaji|Tanintayi|Taninthayi|Tenasserim|dan na sha lin|tanaw sri
+Taw Taik	16.96	96.12	17/MMR013D001	Taw Taik Ward
+Pyawbwe Gyi	16.68	96.14	17/MMR013D003	Pyawbwe
+Falam	22.91	93.68	02/MMR004D001	Falamas|Palan|Pkhalan|fa lan|falam  bwrma|faramu|pallam
+Htein Hnit Pin	16.97	95.99	17
+Bokpyin	11.27	98.76	12/MMR006D003	Bokpyinn
+Min Ga Lun	16.58	96.46	17/MMR013D003	Mingalun
+Zi Byu Gon	16.74	95.92	17/MMR013D003	Zee Hpyu Kone|Zibyugon
+Ka Lok	16.67	95.92	17/MMR013D003	Kalok|Kha Loke
+Pya Tha Taik	16.64	95.92	17/MMR013D003	Pyar Tha Taik|Pyathataik
+Ye Mun	17.14	96.28	17/MMR013D001	Yemungale|Yemungyi
+Tagondaing	16.07	97.91	05/MMR003D003
+Ngazutaung	17.21	96.21	17/MMR013D001
+Ma Se Zeik	16.53	95.92	17
+Twen Te Wa	16.67	95.86	17/MMR013D003
+Zee Hpyu Kone	25.99	95.70	10/MMR005D008
+Pauktaw	16.88	96.09	17/MMR013D001
+Sane	19.22	93.73	01/MMR012D003
+Gway Tauk Aing	17.29	96.19	17/MMR013D001
+Shwe Hle Gyaung	16.66	95.86	17
+Thar Yar Kone	21.86	96.06	08
+Kye	12.80	98.72	12/MMR006D002
+Ka Mar Ka Loke	16.55	96.41	17/MMR013D003
+Khat Hti Ya Ywar Thit	16.88	95.85	17
+Nan Ti	17.24	96.19	17/MMR013D001
+Wet Kaik	16.37	96.23	17/MMR013D003
+Ohn Hne Kone	17.11	96.26	17/MMR013D001
+Sar Ta Lin	17.06	96.31	17/MMR013D001
+Htaw Tho	16.70	95.98	17
+Kyain Seikgyi	15.82	98.25	05/MMR003D003
+Ah Lan Ga Po	17.12	96.34	17
+Mahlwagon	16.80	96.18	17/MMR013D002
+Taw Kha Yan Lay	16.42	95.92	17
+Taw Kha Yan Ah Nauk	16.41	96.04	17
+Pi La Khat	16.46	96.26	17/MMR013D003
+Pan Taw	16.63	96.35	17/MMR013D003
+Ta Hlaing Hmi	17.13	95.80	17
+War Ba Lauk Thauk	16.52	96.17	17/MMR013D003
+Pyawbwe Lay	16.75	96.09	17/MMR013D003
+Kyun Bet	16.65	95.85	17
+Nattalin	18.43	95.55	16/MMR008D002
+Sar Hpyu Su	16.85	95.95	17/MMR013D003
+To	12.87	98.66	12/MMR006D002
+Kyaik Htaw North	16.52	95.86	17
+Ward 3	16.90	96.20	17/MMR013D002
+Dar Pein North	17.04	96.37	17
+Ka Nyin Kone	16.34	96.13	17/MMR013D003
+Ka Pin Gyi	16.61	95.83	17
+Ah Shey Ah Yoe Taung	16.63	95.97	17
+Ward 4	16.90	96.20	17/MMR013D002
+Yangon Rubber Chan	16.68	95.94	17/MMR013D003
+Ga Yet La Mi	16.63	95.85	17
+Shan Te Gyi Upper	17.04	96.30	17/MMR013D001
+Ne Tha Mein	17.04	95.82	17
+Ta Ge Hle	16.75	95.99	17/MMR013D003
+Ma Gyi Kan	16.56	96.06	17/MMR013D003
+Ah Twin Yae Kyaw	16.60	95.89	17
+Kan Pyaung	16.68	96.41	17/MMR013D003
+Par Da Gyi	16.66	96.32	17/MMR013D003
+Ah Hpyauk	16.62	96.05	17/MMR013D003
+Ma Ngay Su	16.93	95.90	17
+Tha Khut Pin	16.61	96.23	17/MMR013D003
+Ward 2	16.89	96.21	17/MMR013D002
+Paw Maing	26.00	95.65	10/MMR005D008
+Ka Li Htaw	16.78	95.99	17
+Kon Wet Chaung	16.69	95.92	17/MMR013D003
+Ma Au	16.96	96.36	17/MMR013D001
+Let Pan Gwa	16.76	96.07	17/MMR013D003
+Pa Thi	16.68	95.87	17/MMR013D003
+Sha Bwa	16.61	95.94	17/MMR013D003
+Ti Law Kar Yon	17.04	96.13	17/MMR013D001
+Yae Kyaw	16.78	96.01	17/MMR013D003
+Ale Gyaung	16.59	95.87	17
+Bar Lar Upper	16.99	96.18	17
+Ma Yan Chaung	17.41	96.21	17
+Pu Law Kone	13.01	98.68	12/MMR006D002
+In Ga Lone	16.48	96.06	17/MMR013D003
+Ta Gun Daing	16.74	95.88	17
+Pan Set	23.05	94.71	10/MMR005D005
+Yae Kyaw	16.70	96.34	17/MMR013D003
+Tu Chaung Gyi	16.82	95.87	17/MMR013D003
+Kyauk Ku Din	17.17	96.22	17/MMR013D001
+Tha Nat Pyin	17.08	96.32	17/MMR013D001
+Than Pu Yar Khon	16.94	95.96	17
+Kha Naung Ywar Ma	16.70	96.18	17/MMR013D003
+Mya Kaing	16.59	96.53	17/MMR013D003
+Yae Kyaw Su	16.68	96.04	17/MMR013D003
+Papun	18.06	97.44	05/MMR003D004
+Baw Lel	17.16	95.79	17/MMR013D001
+Boe Yin Ka Lay	17.04	96.26	17/MMR013D001
+Kha Lauk Chaik	16.84	96.06	17/MMR013D003
+Ta Man Gyi Ta Khun Taing	16.80	96.02	17/MMR013D003
+Wazu	16.79	96.19	17/MMR013D002
+Sinpon	16.95	96.20	17/MMR013D001
+A Dun	16.71	95.85	17/MMR013D003
+Tone Tin Gan South	16.66	96.19	17/MMR013D003
+Tha Yet Pin Chaung	16.91	96.34	17/MMR013D002
+La Mu Tan Gyi	17.03	95.96	17/MMR013D001
+Ta Loke Htaw	16.71	95.96	17
+Myauk Chaung	16.55	96.04	17
+Ah Se	16.60	96.46	17/MMR013D003
+Man Ga leik	16.48	95.96	17/MMR013D003
+Let Khaik	16.52	96.07	17/MMR013D003
+Ta Lok Taw	16.58	95.92	17
+Ka Li Htaw East	17.15	96.22	17
+Taw Kha Yan Ah Shey	16.41	96.05	17
+Taungtalok	16.97	96.26	17/MMR013D002
+Wein Nawng	21.84	98.59	11/MMR015D007
+Nyaung Pin Thar	16.49	96.12	17/MMR013D003
+Nant Hpar	26.07	95.80	10/MMR005D008
+Pokthinnyo	17.32	96.14	17/MMR013D001
+Kha Laung Ywa Ma	16.60	95.90	17
+Hman Pin	26.02	95.76	10/MMR005D008
+Sin Thay	26.02	95.66	10/MMR005D008
+Ma Lit West	16.99	96.24	17
+Ywar Thit Ka Lay	16.60	96.41	17/MMR013D003
+Ngar Bat Gyi	24.18	96.80	04/MMR001D003
+Yae Twin Kone	16.82	95.96	17
+Zwe Bar Kone Tan	16.53	96.36	17/MMR013D003
+Day Da Naw	16.47	96.05	17/MMR013D003
+Ka Li Htaw West	17.14	96.22	17
+San	16.70	96.01	17/MMR013D003
+Kywe Da Yut	16.89	95.93	17
+Yangon Pauk	16.71	96.05	17
+Aye Ka Rit	17.05	96.14	17/MMR013D001
+Peik Swei	16.73	96.07	17/MMR013D003
+Kwet Thit	16.89	96.10	17/MMR013D001
+Nanyun	26.98	96.17	10/MMR005D008
+Kyaik Htaw South	16.51	95.86	17
+Cangva	22.27	93.84	02
+Auk Kyaung	16.51	95.85	17
+Htaw Lower	16.72	96.12	17/MMR013D003
+Kya Khat Kone Gyi	16.39	96.18	17/MMR013D003
+Pein Hne Kone	16.64	96.03	17/MMR013D003
+Htu Gyi	16.70	96.10	17/MMR013D003
+Wa Thin Kha	16.50	95.90	17
+War Yon Sun	17.08	96.34	17
+Hsupwo	21.84	98.83	11/MMR015D007
+Si In	24.25	97.29	04/MMR001D003
+Than Man Chaung	16.67	96.14	17/MMR013D003
+Gyaung Waing Gyi	16.79	96.09	17/MMR013D003
+Nyaung Gon	16.54	95.90	17/MMR013D003
+Lar Wa Di	16.51	96.07	17/MMR013D003
+Sitpin	16.95	96.23	17/MMR013D002
+Taung Kone	16.46	96.31	17/MMR013D003
+Wea Gyi	16.64	96.46	17/MMR013D003
+Taw Ku Ah Shey	16.44	96.12	17
+Moke Soe Nyaung Pin	17.06	96.25	17/MMR013D001
+Tha Yet Kone	24.83	96.36	04
+Hmaw Daw	16.48	95.89	17/MMR013D003
+Du-San Pya	17.04	96.14	17/MMR013D001
+Min Ga Lun Kya Khat Kone Lay	16.36	96.13	17
+Kwa Hnee	16.55	96.38	17/MMR013D003
+Taw Ku Ah Nauk	16.43	96.11	17
+Taw Lan	16.45	96.24	17/MMR013D003
+Sa Khan Gyi	17.12	96.22	17/MMR013D001
+Hle Seik	17.24	95.88	17/MMR013D001
+Zay Kone West	16.89	96.10	17/MMR013D001
+Hpe Kha Me	17.08	96.39	17
+Ingaung	20.70	96.77	11/MMR014D001
+Chaung Wa	16.59	96.28	17/MMR013D003
+Me Pa Li	17.21	95.82	17
+Möng Pawk	22.01	99.31	11/MMR016D001	Moeng Pawk
+Kyon Kan	16.67	96.45	17/MMR013D003
+Thon Gwa	16.42	95.99	17/MMR013D003
+Nyaung Pin	16.92	96.33	17/MMR013D002
+Taik Gyi	16.45	95.91	17/MMR013D003
+Thakutpin	17.02	96.35	17/MMR013D001
+Mikenaungea	15.96	98.43	05/MMR003D003
+Tamoowoug	16.03	97.91	05/MMR003D003
+No (1) Ward	18.47	94.36	01/MMR012D004
+Klonhtoug	15.95	98.43	05/MMR003D003
+Pulei	16.06	97.88	05/MMR003D003
+Dellok	16.04	97.92	05/MMR003D003
+Kalein	17.00	96.01	17/MMR013D001
+Sa Bagan	16.49	96.06	17/MMR013D003
+Kyar Kan	16.68	96.35	17/MMR013D003
+Da Yei Lu	16.44	96.19	17/MMR013D003
+Kyi Tan	16.76	96.02	17/MMR013D003
+Hta Min Ma Sar	13.12	98.64	12/MMR006D002
+Rakhine Chaung North	16.66	96.18	17
+Ma Yan	16.46	96.00	17/MMR013D003
+Taw Kha Lu	16.49	96.28	17/MMR013D003
+Da Noke San Pya	16.62	96.22	17
+Koe Taung	16.60	96.14	17/MMR013D003
+Kywe Lu Aing	16.63	96.12	17/MMR013D003
+Kyun Kone	17.08	96.26	17/MMR013D001
+Pok Pa	16.47	95.89	17/MMR013D003
+Boe Ba	16.58	96.52	17/MMR013D003
+Kha Yan Wa	16.84	96.00	17/MMR013D003
+Daunt Gyi	17.00	95.88	17/MMR013D001
+Hnget Pyaw San	16.65	95.95	17
+Minsin	25.53	95.38	10/MMR005D008
+Kan Yin Ngu	16.62	95.93	17
+Kyan Pin	16.62	96.39	17/MMR013D003
+Ah Ka La	16.89	95.87	17
+Na Ywe Chaung	16.57	96.51	17/MMR013D003
+Hnget Yawng	22.00	98.78	11/MMR015D007
+Ah Lat Chaung	16.80	96.11	17/MMR013D003
+Wa Gauk Taw	16.43	95.95	17
+Man Wein	21.94	98.98	11/MMR015D007
+Rakhine Chaung South	16.66	96.18	17/MMR013D003
+Tha Meit	16.46	95.87	17/MMR013D003
+Zee Pin Wea	17.08	96.22	17/MMR013D001
+Baw Lone Kwin	17.05	96.13	17/MMR013D001
+Byauk Yoe	16.78	96.05	17/MMR013D003
+Tha Yaw Tan	16.65	96.09	17/MMR013D003
+Kyon Da Yei	16.57	96.21	17/MMR013D003
+Yae Twin Kone	17.12	95.91	17/MMR013D001
+Hti Pha	16.51	95.95	17
+Ywar Thit Gyi	16.62	96.42	17/MMR013D003
+San Kin Gyi	17.06	95.87	17/MMR013D001
+Ah Waing West	17.01	96.25	17
+Tha Byu San	16.52	95.99	17/MMR013D003
+Kyun Ka Lay	16.78	96.08	17
+Tha Bawt Chaung	17.08	95.93	17/MMR013D001
+Ta Mar Ta Kaw Ah Htet	16.82	96.05	17
+Hnget Aw San	16.56	95.97	17
+Ywar Tan Shey	16.64	96.08	17/MMR013D003
+Pauk Taw	16.69	96.01	17/MMR013D003
+Chaung Nyi Ah Ko	17.01	95.96	17
+Ma Wun	16.85	95.98	17/MMR013D003
+Ta Dar U	21.42	95.88	08/MMR010D004
+San Kauk	16.53	96.00	17/MMR013D003
+Nat Yae Twin	16.61	95.97	17
+Homalin	24.87	94.91	10/MMR005D008
+Ingyi	23.80	96.53	10/MMR005D004
+U Yin	16.61	96.42	17/MMR013D003
+Yae Hpyu Twin	16.62	96.09	17/MMR013D003
+Nyaung Chaung	16.63	96.22	17/MMR013D003
+Seinnan	25.94	95.61	10/MMR005D008
+Kan	16.79	96.04	17/MMR013D003
+Taung Chaung	16.55	96.04	17/MMR013D003
+Saing Di Kone	17.12	96.35	17/MMR013D001
+Ye Chaung	16.71	96.15	17/MMR013D003
+Kayin Chaung	16.57	96.41	17/MMR013D003
+Shwe Hlay Chaung Pa	16.67	96.15	17/MMR013D003
+Kin Taw	26.03	95.82	10/MMR005D008
+Kawt Dun	16.44	96.17	17/MMR013D003
+Ta Gu Pon	16.57	95.97	17
+Bago Lan	17.04	96.14	17/MMR013D001
+Tha Nat Pin Chin	16.60	96.30	17/MMR013D003
+Linhpa	25.81	95.53	10/MMR005D008
+Min Yan Aung	21.82	98.64	11/MMR015D007
+Aung Myay	25.96	95.72	10/MMR005D008
+Baw Ga Lut	16.59	96.30	17/MMR013D003
+Kyi	21.70	95.37	08/MMR010D004
+Pi La Khat	16.64	96.38	17/MMR013D003
+Kha Yaik Kha Ni	16.54	96.20	17/MMR013D003
+Kant Ma Lar	16.41	96.21	17/MMR013D003
+Kyaung Su	16.56	95.86	17
+Htan Ta Pin	16.49	96.21	17/MMR013D003
+Seik Gyi	16.40	96.02	17/MMR013D003
+Nyaungshwe	20.66	96.93	08
+Kyaw	21.93	94.36	15/MMR009D005
+Pa Kauk	16.46	96.25	17/MMR013D003
+Pyin Ka Do	16.58	95.91	17
+Tha Yet Taw	16.51	96.26	17/MMR013D003
+Nyaung Ngoke To	16.73	96.14	17/MMR013D003
+Yana	25.62	95.44	10/MMR005D008
+Kaunghein	25.68	95.42	10/MMR005D008
+Sar Taing Hmut	16.54	96.25	17/MMR013D003
+Kha Yan Gyi	16.82	96.00	17/MMR013D003
+Taik Tee	26.27	96.07	10/MMR005D008
+In Gyin Thay Taw	21.04	95.45	08/MMR010D004
+Kauktaung-ashe	25.73	95.45	10/MMR005D008
+Za Yat Kone	16.65	96.02	17/MMR013D003
+Boet Din	16.47	96.15	17/MMR013D003
+Hnget Gyi Daung	16.40	96.19	17/MMR013D003
+Ne Byaw	17.03	95.87	17/MMR013D001
+Boe Hpyu Chaung	16.63	96.17	17/MMR013D003
+Nyaung Pin	16.63	96.15	17/MMR013D003
+Kyu Taw Chaung	16.55	96.23	17/MMR013D003
+Ma Wun	16.54	96.14	17/MMR013D003
+Da La Ban	16.94	96.36	17/MMR013D002
+Tha Min Chan	16.49	96.24	17/MMR013D003
+Webula	23.02	93.92	02/MMR004D001
+Hsu Ka Lat	16.45	95.96	17
+Kyon La Ta	16.43	95.88	17
+Yoe Gwa	16.96	95.96	17/MMR013D001
+Nyaung Ngu	16.47	96.04	17/MMR013D003
+Ka Don	16.62	95.92	17
+Pi Naung Sut	27.11	96.41	10/MMR005D008
+Kya Man	17.20	95.80	17/MMR013D001
+Payo	26.00	95.40	10/MMR005D008
+Ka Zi Ta Dar U	13.90	98.27	12/MMR006D001
+Tet Thit	16.87	95.98	17
+Saung Lin	25.92	95.45	10/MMR005D008
+Ka Tha Paung	16.91	95.89	17
+Pay Kone	16.42	96.00	17/MMR013D003
+Pet Inn Ka Lay	16.98	95.93	17
+Yae Tein	16.48	96.09	17/MMR013D003
+Ka Mar Ka Nee	16.56	96.18	17/MMR013D003
+Hpoe Nat Pay	17.06	95.83	17/MMR013D001
+Kan Thone Kan	16.58	96.14	17/MMR013D003
+Nyaung Ta Chan	17.11	96.27	17/MMR013D001
+Let Pan	17.06	96.25	17/MMR013D001
+Ye Chaung Wa	16.71	96.14	17/MMR013D003
+Tar Taik	16.50	96.24	17/MMR013D003
+Thaung Gyi	16.64	96.37	17/MMR013D003
+Taw Pyar	16.49	96.22	17/MMR013D003
+Ingongyi	23.04	94.43	10/MMR005D005
+Pyar Hmut	16.49	96.16	17/MMR013D003
+Sit Pin North	16.96	96.23	17
+Let Khoke Kone	16.34	96.16	17/MMR013D003
+Mei Ya Kone	16.43	96.21	17
+Thea Kone Tan	16.46	96.20	17/MMR013D003
+Kha Naung Upper	16.70	96.17	17/MMR013D003
+Htein Ta Pin	16.86	95.96	17
+Hopang	23.43	98.75	11/MMR015D006
+Nangtaw	21.77	98.88	11/MMR015D007
+Hpa Yar Ngoke To North	16.72	96.03	17
+Hpaung Saing	26.05	95.79	10/MMR005D008
+Htan Pin Chaung	16.52	96.03	17/MMR013D003
+Tat Ma Daw San Pya	16.95	96.13	17/MMR013D001
+Yawng Au	21.65	98.92	11/MMR015D007
+Kha Maung	25.99	95.51	10/MMR005D008
+Pāchaung	26.04	95.56	10/MMR005D008
+Darling	22.11	93.20	02/MMR004D002
+Kha Naung	16.71	96.19	17
+Mar La Kar Rubber Chan	16.82	96.08	17/MMR013D003
+Indein	20.46	96.84	11/MMR014D001
+Ingyinbin	23.70	96.49	11/MMR015D008
+Kauktaung-anauk	25.71	95.44	10/MMR005D008
+Sit Ta Pin	16.59	96.54	17/MMR013D003
+Pa-San Pya	17.05	96.13	17/MMR013D001
+Aye Kyant	21.97	98.90	11/MMR015D007
+Mān Kawngleng	22.02	98.79	11/MMR015D007
+Hpa Yar Ngoke To South	16.71	96.03	17
+Kyi Seik	16.86	95.99	17/MMR013D003
+Kye Tha Yauk(Sun Par)	27.11	96.37	10/MMR005D008
+Yae Paw Thaung	17.23	95.85	17
+Mākmang	21.94	98.88	11/MMR015D007
+Hmawbi	17.10	96.04	17/MMR013D001

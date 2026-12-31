@@ -1,0 +1,121 @@
+=10096138	Ferizaj
+=10096138/03	Komuna e Ferizajt
+=10096138/09	Komuna e Kaçanikut
+=10096138/23	Opština Štrpce
+=10096138/24	Komuna e Shtimes
+=10096138/32	Hani i Elezit
+=10096859	Gjakova
+=10096859/01	Komuna e Deçanit
+=10096859/05	Komuna e Gjakovës
+=10096859/22	Orahovac
+=10096859/33	Komuna e Junikut
+=10097357	Gjilan
+=10097357/06	Komuna e Gjilanit
+=10097357/10	Kamenica
+=10097357/27	Komuna e Vitisë
+=10097357/34	Komuna e Kllokotit
+=10097357/36	Komuna e Parteshit
+=10097357/37	Komuna e Ranillugut
+=10097358	Mitrovica
+=10097358/12	Komuna e Leposaviqit
+=10097358/15	Komuna e Mitrovicës
+=10097358/25	Komuna e Skenderajt
+=10097358/28	Vushtrri
+=10097358/29	Komuna e Zubin Potokut
+=10097358/30	Komuna e Zveçanit
+=10097359	Pec
+=10097359/08	Komuna e Istogut
+=10097359/11	Komuna e Klines
+=10097359/18	Komuna e Pejës
+=10097360	Pristina
+=10097360/04	Kosovo Polje
+=10097360/07	Komuna e Drenasit
+=10097360/13	Lipjan
+=10097360/16	Novo Brdo
+=10097360/17	Komuna e Obiliqit
+=10097360/19	Podujevo
+=10097360/20	Komuna e Prishtinës
+=10097360/31	Komuna e Graçanicës
+=10097361	Prizren
+=10097361/02	Komuna e Dragashit
+=10097361/14	Komuna e Malisheves
+=10097361/21	Prizren
+=10097361/26	Komuna e Thërandës
+=10097361/35	Komuna e Mamushës
+Pristina	42.67	21.17	10097360/20	Prestena|Prishhina|Prishtina|Prishtinae|Prishtine|Prisjtina|Pristin|Pristine|Pristino|Prisztina|Prixtina|Pryshcina|bryshtyna|peulisyutina|phrich ti na|piristina|prisatina|pryshtyna|prystynh|pu li shen di na|purishutina
+Prizren	42.21	20.74	10097361/21	Perzeren|Perzerin|Prizrena|Prizrenas|Prizreni|bryzrn|peulijeulen|prijarena|prizarena|pryzrn|pu li ci lun|purizuren
+Mitrovicë	42.88	20.87	10097358/15	Kosovska Mitrovica|Mitrovica|mitirovice|mitorovuitsue|mitrobhice|mytrwfytsa|mytrwwychh|mytrwwytsa
+Gjakovë	42.38	20.43	10096859/05	Dzhakovica|GJakovica|Gjakova|gajakobhe|gajakove|jakovua|jakwfa|jakwwa|Đakovica
+Suva Reka	42.36	20.82	10097361/26	Lumthate|Suha Reka|Suhareka|Suhareke|Suharjeka|Sukareke|Suva Reki|Theranda
+Ferizaj	42.37	21.16	10096138/03	Ferezaj|Ferizovic|Ferizovik|Urosevac|Uroshevac|ferizai|fryzaj|fyryzaj|pherijaja|pherizaja
+Glogovac	42.63	20.89	10097360/07	Drenas|Drenasi|Gllogoc|Gllogoci|Gllogofc|Gllogovc|Glogovce
+Gjilan	42.46	21.47	10097357/06	Gilan|Gillan|Gjilani|Gnilane|Gniljane|Gnjilane|Komuna e Gjilanit|gajilana|gjylan|gylan|jiran|jylan
+Deçan	42.54	20.29	10096859/01	Decani|Dekan
+Pejë	42.66	20.29	10097359/18	Pec|Pecas|Pech|Pegia|Peja|Picaria|byja|pch|peie|pyjh
+Vitina	42.32	21.36	10097357/27	Viti
+Istok	42.78	20.49	10097359/08	Burim|Burimi|Istog|Istogu
+Dragash	42.03	20.65	10097361/02	Dagash|Dragas|Dragashi|Sharr|Sharri
+Podujeva	42.91	21.19	10097360/19	Besiana|Besiane|Podjeve|Podujeve|Podujevo
+Shtime	42.43	21.04	10096138/24	Shtimle|Stimle|Stimlja|Stimlje
+Vushtrri	42.82	20.97	10097358/28	Vicianum|Vicitirin|Vuchitrn|Vucitern|Vuciterne|Vucitrn|Vıçıtırın
+Orahovac	42.40	20.65	10096859/22	Orakhovac|Rahavec|Rahovec|Rahoveci
+Llazicë	42.56	20.76	10097361/14	Llozice|Lozica
+Leposaviq	43.10	20.80	10097358/12	Albaniku|Leposavic|Leposavici
+Zvečan	42.91	20.84	10097358/30	Zaccan|Zvechan
+Kosovo Polje	42.66	21.10	10097360/04	Fushe Kosove|Fushe-Kosova|Kosovo|Kosovo Pole
+Zubin Potok	42.91	20.69	10097358/29	Zubin Potoku|Zubinpotok
+Obiliq	42.69	21.07	10097360/17	Gllaboder|Kastriot|Obilic
+Kačanik	42.23	21.26	10096138/09	Kacanikas|Kacaniku|Kachanik|Orhanye|ka cha ni ke|kachanyk
+Hani i Elezit	42.15	21.30	10096138/32	Deneral Jankovic|Elez Han|Han i Elezit|Jankovic|Ðeneral Janković
+Kamenica	42.58	21.58	10097357/10	Dardana|Dardane|Gurash|Kamenice|Kosovska Kamenica
+Lipljan	42.52	21.13	10097360/13	Lipjan|Liplan|Lipljane
+Klina	42.62	20.58	10097359/11	Kliha|Kline
+Štrpce	42.24	21.03	10096138/23	Shterpce|Shtrpce|Strice
+Novo Brdo	42.62	21.43	10097360/16	Artana|Artane|Novaberd|Novoberda|Novoberde|Novus Mons
+Zhabari i Ultë	42.87	20.84	10097358/15	Done Zhabare|Donje Zabare|Zabari i Ulte|Zhabar i Poshtem|Zhabare
+Strellc i Epërm	42.58	20.29	10096859/01	Strallc i Eperm
+Mamuša	42.33	20.73	10097361/35	Mamus|Mamusha|Mamushe
+Isniq	42.56	20.30	10096859/01	Isniqi|Rrezari
+Srbica	42.75	20.79	10097358/25	Skenderaj
+Shipol	42.86	20.85	10097358/15
+Gropa e Erenikut	42.52	20.17	
+Ranilug	42.49	21.60	10097357/37
+Strellc i Ulët	42.58	20.32	10096859/01
+Bradash	42.94	21.14	10097360/19
+Klokot	42.37	21.37	10097357/34
+Prilep	42.51	20.32	10096859/01
+Mališevo	42.48	20.75	10097361/14
+Irzniq	42.52	20.35	10096859/01
+Dranoc	42.52	20.29	10096859/01
+Gllogjan	42.51	20.36	10096859/01
+Peqan	42.38	20.82	10097361/26
+Partesh	42.40	21.43	10097357/36
+Budakovo	42.35	20.93	10097361/26
+Leshan	42.33	20.78	10097361/26
+Gjinoc	42.32	20.82	10097361/26
+Lluka e Eperme	42.55	20.31	10096859/01
+Lumbardhi	42.55	20.35	10096859/01
+Laplje Selo	42.60	21.14	10097360/31
+Pagaruša	42.42	20.74	10097361/14
+Čabra	42.91	20.77	10097358/29
+Papraqan	42.55	20.33	10096859/01
+Lëbushë	42.56	20.29	10096859/01
+Kosuriq	42.57	20.46	10097359/18
+Nishor	42.42	20.80	10097361/26
+Dubova (Driloni)	42.71	20.37	10097359/18
+Lloqan	42.52	20.28	10096859/01
+Cerrcë	42.78	20.45	10097359/08
+Gračanica	42.60	21.20	10097360/20
+Pasjane	42.41	21.50	10097357/06
+Lybeniq	42.60	20.29	10097359/18
+Zhabari i Epërm	42.86	20.83	10097358/15
+Donja Budriga	42.41	21.45	10097357/36
+Buqan	42.56	20.45	10097359/18
+Broboniq	42.84	20.79	10097358/15
+Lluka e Poshtme	42.55	20.34	10096859/01
+Pozhar	42.54	20.35	10096859/01
+Slup	42.51	20.28	10096859/01
+Shaptej	42.50	20.38	10096859/01
+Ljušta	42.85	20.83	10097358/15
+Glanica	42.55	21.06	10097360/31
+Junik	42.48	20.28	10096859/33

@@ -1,0 +1,59 @@
+=007	Ailinginae Atoll
+=010	Ailinglaplap Atoll
+=030	Ailuk Atoll
+=040	Arno Atoll
+=050	Aur Atoll
+=060	Bikar Atoll
+=070	Bikini Atoll
+=073	Bokak Atoll
+=080	Ebon Atoll
+=090	Enewetak Atoll
+=100	Erikub Atoll
+=110	Jabat Island
+=120	Jaluit Atoll
+=130	Jemo Island
+=140	Kili Island
+=150	Kwajalein Atoll
+=160	Lae Atoll
+=170	Lib Island
+=180	Likiep Atoll
+=190	Majuro Atoll
+=300	Maloelap Atoll
+=310	Mejit Island
+=320	Mili Atoll
+=330	Namdrik Atoll
+=340	Namu Atoll
+=350	Rongelap Atoll
+=360	Rongrik Atoll
+=385	Taka Atoll
+=390	Ujae Atoll
+=400	Ujelang
+=410	Utrik Atoll
+=420	Wotho Atoll
+=430	Wotje Atoll
+Majuro	7.09	171.38	190	Madzhuro|Majur|Mazouro|majulo
+Dalap-Uliga-Dorrit	7.09	171.38	190	Delap-Uliga-Djarrit
+Ebaye	8.77	167.74	150	Ehbaje|Epja|Ibae|abay|eba'e|ebaie
+Arno	7.07	171.55	040
+Laura	7.15	171.04	190
+Jabor	5.92	169.64	120
+Wotje	9.45	170.24	430
+Mili	6.08	171.74	320
+Namdrik	5.60	168.10	330
+Ebon	4.58	168.70	080
+Kili	5.64	169.12	140
+Likiep	9.83	169.31	180
+Ailuk	10.22	169.98	030
+Ujae	8.93	165.76	390
+Aur	8.15	171.17	050
+Utrik	11.23	169.85	410
+Lae	8.92	166.26	160
+Mejit	10.28	170.86	310
+Wotho	10.17	166.01	420
+Lib	8.31	167.38	170
+Jabat	7.75	168.98	110
+Rongelap	11.16	166.89	350
+Airuk	7.28	168.82	010
+Enewetak	11.35	162.34	090
+Loen	7.76	168.23	340
+Taroa	8.71	171.23	300

@@ -1,0 +1,234 @@
+=56	Alytus
+=56/11	Alytus
+=56/15	Druskininkai
+=56/33	Alytaus rajonas
+=56/38	Varėna
+=56/59	Lazdijai
+=57	Kaunas
+=57/12	Birštonas
+=57/19	Kaunas
+=57/46	Jonava
+=57/49	Kaišiadorys
+=57/52	Kauno rajonas
+=57/53	Kėdainiai
+=57/69	Prienai
+=57/72	Raseiniai
+=58	Klaipėda County
+=58/21	Klaipėda
+=58/23	Neringa
+=58/25	Palanga
+=58/55	Klaipėdos rajonas
+=58/56	Kretinga
+=58/75	Skuodas
+=58/88	Šilutė
+=59	Marijampolė County
+=59/18	Marijampolė Municipality
+=59/39	Vilkaviškis District Municipality
+=59/48	Kalvarija Municipality
+=59/58	Kazlų Rūda Municipality
+=59/84	Sakiai
+=60	Panevėžys
+=60/27	Panevėžys City
+=60/36	Biržai
+=60/57	Kupiškis
+=60/66	Panevėžys District Municipality
+=60/67	Pasvalys
+=60/73	Rokiškis
+=61	Siauliai
+=61/29	Šiauliai
+=61/32	Akmenės Rajonas
+=61/47	Joniškis
+=61/54	Kelmė
+=61/65	Pakruojis
+=61/71	Radviliškis
+=61/91	Šiaulių rajonas
+=62	Tauragė County
+=62/63	Pagėgiai
+=62/77	Tauragė
+=62/87	Šilalė
+=62/94	Jurbarkas
+=63	Telsiai
+=63/61	Mažeikiai
+=63/68	Plungė
+=63/74	Rietavas
+=63/78	Telšiai
+=64	Utena
+=64/30	Visaginas
+=64/34	Anykščiai
+=64/43	Zarasai
+=64/45	Ignalina
+=64/62	Moletai
+=64/82	Utena
+=65	Vilnius
+=65/13	Vilnius
+=65/41	Vilnius District Municipality
+=65/42	Elektrėnai
+=65/79	Trakai
+=65/81	Ukmergė
+=65/85	Šalčininkai
+=65/86	Svencionys
+=65/89	Sirvintos
+Vilnius	54.69	25.28	65/13	IVilnyusi|Vil'njus|Vil'no|Vil'nyus|Viln'|Vilna|Vilnia|Vilnias|Vilniaus miestas|Vilnious|Vilnis|Vilnjus|Vilno|Vilnues|Vilnus|Vilnyus|Wilna|Wilnius|Wilno|Wilnus|bhilani'usa|bilnyuseu|fylnyws|vhilniyasa|vilniusi|vilniyas|vuirinyusu|vylnyws|wei er niu si|wi lni xus|wlnys|wylnh|wylnyws
+Kaunas	54.90	23.91	57/19	Caunas|Couna|Kaounas|Kauen|Kauna|Kauno|Kauns|Kawnas|Kovno|Kowno|Palemonas|ka'unasa|kao na si|kaunasa|kaunaseu|kaunasu|kawns|khea nas|konasa|qwbnh
+Klaipėda	55.71	21.14	58/21	Klaipada|Klaipenta|Klajpeda|Klaypeda|Kłajpeda|Lungsod ng Klaipeda|Memel|Memela|kalaipida|ke lai pei da|keullaipeda|khil pheda|kla'ipeda|klaipedas|klaybyda|klaypda|klaypyda|kuraipeda|qlypdh|qlyypdh
+Šiauliai	55.93	23.32	61/29	Comune urbano di Siauliai|Sauli|Schaulen|Shauli|Shauljaj|Shaulyay|Shavli|Shawllay|Shjaulaj|Shjauljaj|Shyaulyay|Siaouliai
+Panevėžys	55.73	24.36	60/27	Paneveza|Panevezhi|Panevezhis|Panevezio|Panevezis|Panevjazhys|Panjavezhis|Ponewesch|Ponewiesch|Poniewesch|Poniewiesh|Poniewiez
+Dainava (Kaunas)	54.92	23.97	57/19
+Alytus	54.40	24.04	56/11	Alita|Alitos|Alitous|Alitus|Alytaus|Olita|a li tu si|alitasa|allituseu|alwts|alytas|alyts
+Šilainiai	54.93	23.89	57/19	Shilajnjaj
+Eiguliai	54.93	23.93	57/19	Ehjguljaj
+Antakalnis	54.71	25.32	65/13	Antakal'nis|Antokol
+Fabijoniškės	54.73	25.24	65/13	Fabijonishkes
+Naujoji Vilnia	54.70	25.42	65/13	Nauja Vilnia|Nauya Vil'nya|Nauya Vil’nya|Nova Vileika|Nova Vileyka|Novaya Vileika|Novaya Vileyka|Novo Vil'nya|Novo Vil’nya|Novovil'nja|Novovileyka|Novyy Vileysk
+Šeškinė	54.71	25.25	65/13
+Marijampolė	54.56	23.35	59/18	Kapsukas|Mar'jampole|Marejampuole|Mariampol|Mariampol'|Mariampole|Mariampoles|Mariampol’|Marigiampole|Mariyampol'|Mariyampole|Mariyampol’
+Naujininkai	54.66	25.28	65/13	Naujininkaj
+Pašilaičiai	54.73	25.22	65/13
+Mazeikiai	56.32	22.33	63/61	Mazeiki|Mazeikiu|Mazhejkjaj|Mazheykyay|Mozejki|Mozhejki|Muravjovo|Murawlewo
+Karoliniškės	54.69	25.22	65/13	Karolinishkes
+Lazdynai	54.67	25.21	65/13	Lazdinaj
+Justiniškės	54.72	25.22	65/13	Justinishkes
+Naujamiestis	54.68	25.27	65/13	Naujamestis
+Jonava	55.08	24.28	57/46	Ionava|Janow|Jonavos Miestelis|Juonava|Yonava|Yonawa|yonaba|yonavua|yue na wa
+Utena	55.50	25.60	64/82	Otena|Outena|Owtena|Uciana|Uciany|Ucjana|Ucjany|Uten|Utena ili|Utenos|Utyana|Uzjany
+Aleksotas	54.88	23.91	57/19	Aleksota|Aleksoto
+Kėdainiai	55.29	23.97	57/53	Kedaini|Kedainiu|Kedajnaj|Kedajnjaj|Kedayny|Kedaynyai|Kedaynyay|Kehdain'aj|Keidany|Kentainiai|Keydany|Kidaynay
+Vilkpėdė	54.67	25.25	65/13	Vil'kpede
+Telsiai	55.98	22.25	63/78	Cel'shy|Cjal'shehj|Tel'she|Tel'shjaj|Telsai|Telsche|Telschen|Telse|Telshay|Telshi|Telshjaj|Telshyay
+Taurage	55.25	22.29	62/77	Taouranke|Taurages|Tauragie|Taurague|Taurogen|Tauroggen|Taurogi|ta'ureja|tao la ge|taulage|taureja|tawragh
+Pilaitė	54.70	25.18	65/13	Pilajte
+Ukmerge	55.25	24.75	65/81	Okmergie|Oukmernke|Ukmerge kommune|Ukmerges|Ukmjarge|Vil'komir|Vilkmerge|Vilkomir|Wilkomierz|Wilkomir|Wiłkomierz|ukeumeleuge
+Plunge	55.91	21.84	63/68	Plunges|Plungiany|Płungiany
+Palanga	55.92	21.07	58/21	Palan'nka|Palanga bykommune|Palangos|Palanqa|Palonga|Polaga|Polanga|Polangen|Połąga|balangha|balanja|pa lan jia
+Visaginas	55.60	26.44	64/30	Snechkus|Snieckus|Visagina|Wisaginia
+Kretinga	55.89	21.24	58/56	Kratinga|Kretin'nka|Kretingos|Kretynga|Krottingen|Myasto Kretinga|keuleting-ga
+Gargždai	55.71	21.39	58/55	Gardzdai|Gargzdi|Gargzdu|Gargzhdaj|Gargzhday|Garsden|Garzdai|Gordzhi|Gorzdy|Gorzhdy
+Radviliskis	55.82	23.53	61/71	Radvilai|Radvilishkis|Radviliski|Radviliskio|Radviliskis-Nemunelio|Radvilisks|Radziwiliszki|Rantbiliskis
+Silute	55.35	21.48	58/88	Heidekrug|Heydekrug|Heydekrug-Matzicken|Shilute|Szylokarczma|Szyłokarczma|sillute
+Birzai	56.20	24.75	60/36	Birsche|Birsen|Birza|Birze|Birzhaj|Birzhay|Birzhi|Birzi|Birzu|Mpirzai|Myasto Birzhay|bi er zha yi
+Elektrėnai	54.79	24.66	65/42	Ehlektrehnaj|Ehlektrenaj|Elektrenaj|Elektrenay|Elektreni|Elektreny|Elektriena|ai lai ke te lei nai|alktrnay|alyktrynyy|ellegteulenai|erekutorenai
+Druskininkai	54.02	23.99	56/15	Droskininka|Drushkininkaj|Druskeniki|Druskieniki|Druskiniki|Druskininkaj|Druskininkay|Druskininki|Ntrouskinin'kai|de lu si ji ning kai|dorusukininkai|drwskykynkayy
+Naujoji Akmene	56.32	22.90	61/32	Karpenai|Naougiogi Akmene|Naujogi-Akmene|Nauyeyi-Akmyane|Nowe Okmiany
+Rokiškis	55.96	25.59	60/73	Myasto Rokishkis|Rakischki|Rakishki|Rakiskis|Rakiszki|Rokishkis|Rokiski|Rokiskio
+Grigiškės	54.68	25.08	65/41	Grigishkes|Grigor'yevo|Grigor’yevo
+Joniškis	56.24	23.62	61/47	Gioniskis|Ionishkis|Janiszki|Jonischki|Jonishkis|Joniski|Joniskio|Yanishki|Yonishkis
+Kuršėnai	56.00	22.94	61/91	Korsiena|Koursenai|Kurchenaj|Kurseni|Kurshchenay|Kurshehnaj|Kurshenaj|Kurshenay|Kurszany|Kurzenu|ku er she nai|kuleusyenai
+Rasos	54.68	25.31	65/13
+Anykščiai	55.53	25.10	64/34	Aniksci|Anikshchay|Anikshchyay|Anikshhjaj|Anyksciu|Anykshchay|Anykstsiai|Onikschty|Onikshty|Onikszty|Onukszty
+Jurbarkas	55.08	22.76	62/94	Georgenburg|Jurbarka|Jurbarko|Jurbork|Jurburg|Yurbarkas|Yurburg|ywrbwrg
+Lentvaris	54.64	25.05	65/79	Landvaruv|Landwarow|Lentvaravas|Lentvare|Liudvtvaras|Liutavariskes|Ljantvarys|Lyandvarovo|Lyandvaruv|lntwarys|lun te wa li si
+Garliava	54.82	23.87	57/52	Garlava|Garleva|Garliavos|Garljava|Garlyava|Godlewo|Godlezo|Gorleva|garlyawa|jia er li a wa
+Kaišiadorys	54.87	24.47	57/49	Kaisedorys|Kaisiadorio|Kajshjadoris|Kashedary|Kasheydarys|Kayshadoris|Kayshadorys|Kayshyadoris|Koshedary|Koszedary
+Raseiniai	55.38	23.12	57/72	Raseinen|Raseini|Raseiniu|Rasejnjaj|Raseny|Raseynyay|Reseiniai|Rosienie|Rossienie|Rossieny|Rossingen|Rossiyeny
+Vilkaviskis	54.65	23.03	59/39	Bilkabiskis|Vil'kavishkis|Vilkavishkis|Vilkaviski|Vilkaviskio|Wilkowyszki|Wiłkowyszki|Wylkowyszki|Wyłkowyszki
+Prienai	54.64	23.95	57/69	Prenaj|Prenay|Preny|Prieni|Prienu|Priyenay
+Kupiskis	55.84	24.98	60/57	Koupiskis|Kupishki|Kupishkis|Kupiskio|Kupiszki|Myasto Kupishkis
+Kelmė	55.63	22.93	61/54	Kel'me|Kel'my|Kelmes|Kielmy
+Varėna	54.22	24.58	56/38	Orany|Varehna|Varena kommune|Variena|vuarena|wa lei na|warna  ltwny|wwryyna
+Širvintos	55.04	24.95	65/89	Shirvintay|Shirvintos|Shyrvinty|Sirvintai|Sirvintar|Sirvintu|Szyrwinty
+Molėtai	55.22	25.42	64/62	Malaty|Maletai|Maletaj|Maletay|Maletu|Malyaty|Moletaj|Moletay|Moleti|Muolieta|mo lei tai|moretai
+Šalčininkai	54.31	25.39	65/85	Bol'shiye Solechniki|Bol’shiye Solechniki|Salechniki|Shal'chininkaj|Shal'chininkay|Shal’chininkay|Soleczniki Wielkie|Vel'ke Solechniki|Velikiye Solechniki|Velke Solecniki|Vel’ke Solechniki
+Pabradė	54.98	25.76	65/86	Maloye Podbrodze|Pabradze|Podbrodzie|pa bu la de|pabradh|paburade
+Pasvalys	56.06	24.40	60/67	Pasvalio|Pasvalis|Posvol|Posvol'|Poswol
+Zarasai	55.73	26.25	64/43	Ezerenai|Jeziorossy|Jeziorosy|Novo Aleksandrovsko|Novo Alexandrovsk|Novoaleksandrovsk|Zarasaj|Zarasay|Zarasu|Zargrad
+Kazlų Rūda	54.75	23.49	59/58	Kazlai|Kazlou Rounta|Kazlu Rudos|Kazlu-Ruda|Kozlova-Ruda|Kozlowa Ruda|Kozłowa Ruda|ka ci lu lu da|ka zi lu lu da|kazlw rwda|qzlw rwdh
+Kybartai	54.64	22.76	59/39	Kibarta|Kibartaj|Kibartay|Kibartehj|Kibarti|Kibarty|Kimpartas|Kjbartai|Kybartu|ji ba er tai|kibarutai|kybartay
+Švenčionys	55.13	26.16	65/86	Shvenchenis|Shvenchionis|Sventsyany|Swieciany
+Trakai	54.64	24.93	65/79	Novyye Troki|Trakai kommune|Trakaj|Trakay|Troki|Troki Nove|Troki Nowe
+Skuodas	56.27	21.53	58/75	Schoden|Shkudy|Skoda|Skouontas|Skudoas|Skuodo|Szkudy
+Domeikava	54.97	23.92	57/52	Domejkava
+Ignalina	55.34	26.16	64/45	Ignaline|Ignalino|Inknalina
+Nemenčinė	54.85	25.47	65/41	Nemencene|Nemenchin|Nemenchine|Nemenchyn|Niemenczyn|Njamjanchyne|nei men qi nei|nmnchynh|nymynsynh
+Šakiai	54.95	23.05	59/84
+Švenčionėliai	55.16	26.00	65/86
+Šilalė	55.49	22.19	62/87
+Vievis	54.77	24.81	65/42
+Kalvarija	54.42	23.22	59/48
+Pakruojis	55.98	23.86	61/65
+Raudondvaris	54.94	23.77	57/52
+Skaidiškės	54.61	25.40	65/41
+Rudamina	54.59	25.35	65/41
+Ariogala	55.26	23.48	57/72
+Lazdijai	54.23	23.51	56/59
+Nida	55.31	21.00	58/23
+Eišiškės	54.17	25.00	65/85
+Šeduva	55.75	23.76	61/71
+Venta	56.19	22.70	61/32
+Žiežmariai	54.81	24.44	57/49
+Rietavas	55.73	21.92	63/74
+Pervalka	55.41	21.10	58/23
+Akmenė	56.25	22.75	61/32
+Akademija (Kaunas)	54.90	23.82	57/52
+Tytuvėnėliai	55.62	23.17	61/54
+Sargėnai	54.95	23.88	57/19
+Rusnė	55.30	21.37	58/88
+Neringa	55.37	21.06	58/23
+Ramučiai	54.95	24.03	57/52
+Birštonas	54.61	24.03	57/12
+Rūdiškės	54.52	24.83	65/79
+Vilkija	55.05	23.59	57/52
+Nemėžis	54.64	25.35	65/41
+Ežerėlis	54.88	23.60	57/52
+Šventoji	56.03	21.08	58/25
+Juodupė	56.09	25.61	60/73
+Būgai	55.41	22.61	62/77
+Kudirkos Naumiestis	54.77	22.86	59/84
+Viekšniai	56.24	22.52	63/61
+Simnas	54.38	23.65	56/33
+Gelgaudiškis	55.08	22.98	59/84
+Salantai	56.06	21.57	58/56
+Tytuvėnai	55.60	23.20	61/54
+Viečiūnai	54.05	24.05	56/15
+Linkuva	56.09	23.97	61/65
+Priekulė	55.55	21.32	58/55
+Baisogala	55.64	23.73	61/71
+Veisiejai	54.10	23.70	56/59
+Pagėgiai	55.14	21.91	62/63
+Leipalingis	54.09	23.86	56/15
+Senieji Trakai	54.61	24.98	65/79
+Ramygala	55.51	24.30	60/66
+Kulautuva	54.94	23.64	57/52
+Karmėlava	54.97	24.06	57/52
+Mastaiciai	54.82	23.84	57/52
+Žagarė	56.36	23.25	61/47
+Žemaičių Naumiestis	55.36	21.70	58/88
+Daugai	54.37	24.33	56/33
+Obeliai	55.97	25.16	60/73
+Seda	56.17	22.09	63/61
+Matuizos	54.28	24.68	56/38
+Plateliai	56.05	21.82	63/68
+Senoji Varėna	54.25	24.55	56/38
+Baltoji Vokė	54.60	25.19	65/41
+Jieznas	54.60	24.18	57/69
+Papilė	56.15	22.80	61/32
+Aukstadvaris	54.58	24.53	65/79
+Pandėlys	56.03	25.23	60/73
+Merkinė	54.16	24.19	56/38
+Varniai	55.74	22.37	63/78
+Butrimonys	54.50	24.26	56/33
+Šėta	55.28	24.25	57/53
+Noreikiškės	54.89	23.85	57/52
+Kačerginė	54.93	23.72	57/52
+Virbalis	54.63	22.82	59/39
+Dūkštas	55.52	26.32	64/45
+Vabalninkas	55.98	24.75	60/36
+Dusetos	55.75	25.85	64/43
+Užventis	55.78	22.65	61/54
+Linksmakalnis	54.76	23.93	57/52
+Šveicarija	55.05	24.26	57/46
+Seirijai	54.23	23.82	56/59
+Naujamiestis	55.69	24.15	60/66
+Kavarskas	55.43	24.93	64/34
+Šiaulėnai	55.68	23.40	61/71
+Juodkrantė	55.54	21.12	58/23
+Paluknys	54.50	24.99	65/79
+Dotnuva	55.37	23.88	57/53
+Eigirdžiai	56.01	22.38	63/78
+Smalininkai	55.08	22.58	62/94
+Lavoriškės	54.71	25.64	65/41
+Vepriai	55.15	24.57	65/81
+Aukštelkai	55.85	23.63	61/71
+Šeštokai	54.36	23.45	56/59
+Grinkiškis	55.56	23.64	61/71
+Alksniupiai	55.81	23.78	61/71
+Juragiai	54.79	23.80	57/52

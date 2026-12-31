@@ -1,0 +1,5393 @@
+=01	Australian Capital Territory
+=02	New South Wales
+=02/10050	Albury
+=02/10130	Armidale
+=02/10250	Ballina
+=02/10300	Balranald
+=02/10470	Bathurst
+=02/10500	Bayside (NSW)
+=02/10550	Bega Valley
+=02/10600	Bellingen
+=02/10650	Berrigan
+=02/10750	Blacktown
+=02/10800	Bland
+=02/10850	Blayney
+=02/10900	Blue Mountains
+=02/10950	Bogan
+=02/11150	Bourke
+=02/11200	Brewarrina
+=02/11250	Broken Hill
+=02/11300	Burwood
+=02/11350	Byron
+=02/11400	Cabonne
+=02/11450	Camden
+=02/11500	Campbelltown (NSW)
+=02/11520	Canada Bay
+=02/11570	Canterbury-Bankstown
+=02/11600	Carrathool
+=02/11650	Central Coast (NSW)
+=02/11700	Central Darling
+=02/11720	Cessnock
+=02/11730	Clarence Valley
+=02/11750	Cobar
+=02/11800	Coffs Harbour
+=02/12000	Coolamon
+=02/12150	Coonamble
+=02/12350	Cowra
+=02/12380	Cumberland
+=02/12700	Dungog
+=02/12730	Edward River
+=02/12750	Eurobodalla
+=02/12850	Fairfield
+=02/12870	Federation
+=02/12900	Forbes
+=02/12930	Georges River
+=02/12950	Gilgandra
+=02/13010	Glen Innes Severn
+=02/13310	Goulburn Mulwaree
+=02/13340	Greater Hume
+=02/13450	Griffith
+=02/13510	Cootamundra-Gundagai
+=02/13550	Gunnedah
+=02/13660	Gwydir
+=02/13800	Hawkesbury
+=02/13850	Hay
+=02/13910	Hilltops
+=02/14000	Hornsby
+=02/14100	Hunters Hill
+=02/14170	Inner West
+=02/14200	Inverell
+=02/14300	Junee
+=02/14350	Kempsey
+=02/14400	Kiama
+=02/14500	Ku-ring-gai
+=02/14550	Kyogle
+=02/14600	Lachlan
+=02/14650	Lake Macquarie
+=02/14700	Lane Cove
+=02/14750	Leeton
+=02/14850	Lismore
+=02/14870	Lithgow
+=02/14900	Liverpool
+=02/14920	Liverpool Plains
+=02/14950	Lockhart
+=02/15050	Maitland
+=02/15240	Mid-Coast
+=02/15270	Mid-Western
+=02/15300	Moree Plains
+=02/15350	Mosman
+=02/15520	Murray River
+=02/15560	Murrumbidgee
+=02/15650	Muswellbrook
+=02/15700	Nambucca Valley
+=02/15750	Narrabri
+=02/15800	Narrandera
+=02/15850	Narromine
+=02/15900	Newcastle
+=02/15950	North Sydney
+=02/15990	Northern Beaches
+=02/16100	Oberon
+=02/16150	Orange
+=02/16200	Parkes
+=02/16260	Parramatta
+=02/16350	Penrith
+=02/16380	Port Macquarie-Hastings
+=02/16400	Port Stephens
+=02/16490	Queanbeyan-Palerang
+=02/16550	Randwick
+=02/16610	Richmond Valley
+=02/16700	Ryde
+=02/16900	Shellharbour
+=02/16950	Shoalhaven
+=02/17000	Singleton
+=02/17040	Snowy Monaro
+=02/17080	Snowy Valleys
+=02/17100	Strathfield
+=02/17150	Sutherland
+=02/17200	Sydney
+=02/17310	Tamworth
+=02/17350	Temora
+=02/17400	Tenterfield
+=02/17420	The Hills
+=02/17550	Tweed
+=02/17620	Upper Hunter
+=02/17640	Upper Lachlan
+=02/17650	Uralla
+=02/17750	Wagga Wagga
+=02/17850	Walcha
+=02/17900	Walgett
+=02/17950	Warren
+=02/18020	Warrumbungle
+=02/18050	Waverley
+=02/18100	Weddin
+=02/18200	Wentworth
+=02/18230	Dubbo
+=02/18250	Willoughby
+=02/18350	Wingecarribee
+=02/18400	Wollondilly
+=02/18450	Wollongong
+=02/18500	Woollahra
+=02/18710	Yass Valley
+=03	Northern Territory
+=03/70200	Alice Springs
+=03/70420	Barkly
+=03/70620	Central Desert
+=03/70700	Coomalie
+=03/71000	Darwin
+=03/71300	East Arnhem
+=03/72200	Katherine
+=03/72300	Litchfield
+=03/72330	MacDonnell
+=03/72800	Palmerston
+=03/73600	Roper Gulf
+=03/74050	Tiwi Islands
+=03/74660	West Arnhem
+=03/74680	West Daly
+=04	Queensland
+=04/30250	Aurukun
+=04/30300	Balonne
+=04/30370	Banana
+=04/30410	Barcaldine
+=04/30760	Blackall Tambo
+=04/31000	Brisbane
+=04/31820	Bundaberg
+=04/31900	Burdekin
+=04/32080	Cairns
+=04/32250	Carpentaria
+=04/32260	Cassowary Coast
+=04/32270	Central Highlands (Qld)
+=04/32310	Charters Towers
+=04/32330	Cherbourg
+=04/32450	Cloncurry
+=04/32500	Cook
+=04/32770	Doomadgee
+=04/32810	Douglas
+=04/33200	Flinders (Qld)
+=04/33220	Fraser Coast
+=04/33360	Gladstone
+=04/33430	Gold Coast
+=04/33610	Goondiwindi
+=04/33620	Gympie
+=04/33800	Hinchinbrook
+=04/33830	Hope Vale
+=04/33960	Ipswich
+=04/33980	Isaac
+=04/34420	Kowanyama
+=04/34530	Livingstone
+=04/34570	Lockhart River
+=04/34580	Lockyer Valley
+=04/34590	Logan
+=04/34710	Longreach
+=04/34770	Mackay
+=04/34800	McKinlay
+=04/34860	Maranoa
+=04/34880	Mareeba
+=04/35010	Moreton Bay
+=04/35250	Mornington
+=04/35300	Mount Isa
+=04/35600	Murweh
+=04/35740	Noosa
+=04/35760	North Burnett
+=04/35780	Northern Peninsula Area
+=04/35790	Palm Island
+=04/35800	Paroo
+=04/36070	Pormpuraaw
+=04/36150	Quilpie
+=04/36250	Redland
+=04/36300	Richmond
+=04/36370	Rockhampton
+=04/36510	Scenic Rim
+=04/36580	Somerset
+=04/36630	South Burnett
+=04/36660	Southern Downs
+=04/36720	Sunshine Coast
+=04/36820	Tablelands
+=04/36910	Toowoomba
+=04/36950	Torres
+=04/37010	Townsville
+=04/37300	Weipa
+=04/37310	Western Downs
+=04/37340	Whitsunday
+=04/37400	Winton
+=04/37550	Woorabinda
+=04/37600	Yarrabah
+=05	South Australia
+=05/40070	Adelaide
+=05/40120	Adelaide Hills
+=05/40220	Alexandrina
+=05/40250	Anangu Pitjantjatjara Yankunytjatjara
+=05/40310	Barossa
+=05/40430	Barunga West
+=05/40520	Berri Barmera
+=05/40700	Burnside
+=05/40910	Campbelltown (SA)
+=05/41010	Ceduna
+=05/41060	Charles Sturt
+=05/41140	Clare and Gilbert Valleys
+=05/41190	Cleve
+=05/41330	Coober Pedy
+=05/41560	Copper Coast
+=05/41830	Flinders Ranges
+=05/41960	Franklin Harbour
+=05/42030	Gawler
+=05/42110	Goyder
+=05/42250	Grant
+=05/42600	Holdfast Bay
+=05/42750	Kangaroo Island
+=05/43080	Karoonda East Murray
+=05/43220	Kimba
+=05/43360	Kingston (SA)
+=05/43650	Light
+=05/43710	Lower Eyre
+=05/43790	Loxton Waikerie
+=05/43920	Adelaide Plains
+=05/44060	Marion
+=05/44210	Mid Murray
+=05/44340	Mitcham
+=05/44550	Mount Barker
+=05/44620	Mount Gambier
+=05/44830	Mount Remarkable
+=05/45040	Murray Bridge
+=05/45090	Naracoorte Lucindale
+=05/45120	Northern Areas
+=05/45290	Norwood, Payneham & St Peters
+=05/45340	Onkaparinga
+=05/45400	Orroroo Carrieton
+=05/45540	Peterborough
+=05/45680	Playford
+=05/45890	Port Adelaide Enfield
+=05/46090	Port Augusta
+=05/46300	Port Lincoln
+=05/46450	Port Pirie
+=05/46510	Prospect
+=05/46670	Renmark Paringa
+=05/46860	Robe
+=05/46970	Roxby Downs
+=05/47140	Salisbury
+=05/47290	Southern Mallee
+=05/47490	Streaky Bay
+=05/47630	Tatiara
+=05/47700	Tea Tree Gully
+=05/47800	Coorong
+=05/47910	Tumby Bay
+=05/47980	Unley
+=05/48050	Victor Harbor
+=05/48130	Wakefield
+=05/48260	Walkerville
+=05/48340	Wattle Range
+=05/48410	West Torrens
+=05/48540	Whyalla
+=05/48640	Wudinna
+=05/48750	Yankalilla
+=05/48830	Yorke Peninsula
+=06	Tasmania
+=06/60210	Break O'Day
+=06/60410	Brighton
+=06/60610	Burnie
+=06/60810	Central Coast (Tas.)
+=06/61210	Circular Head
+=06/61410	Clarence
+=06/61510	Derwent Valley
+=06/61610	Devonport
+=06/61810	Dorset
+=06/62210	George Town
+=06/62410	Glamorgan-Spring Bay
+=06/62610	Glenorchy
+=06/62810	Hobart
+=06/63010	Huon Valley
+=06/63210	Kentish
+=06/63410	King Island
+=06/63610	Kingborough
+=06/63810	Latrobe (Tas.)
+=06/64010	Launceston
+=06/64210	Meander Valley
+=06/64610	Northern Midlands
+=06/64810	Sorell
+=06/65010	Southern Midlands
+=06/65410	Waratah-Wynyard
+=06/65610	West Coast
+=06/65810	West Tamar
+=07	Victoria
+=07/20110	Alpine
+=07/20260	Ararat
+=07/20570	Ballarat
+=07/20660	Banyule
+=07/20740	Bass Coast
+=07/20830	Baw Baw
+=07/20910	Bayside (Vic.)
+=07/21010	Benalla
+=07/21110	Boroondara
+=07/21180	Brimbank
+=07/21270	Buloke
+=07/21370	Campaspe
+=07/21450	Cardinia
+=07/21610	Casey
+=07/21670	Central Goldfields
+=07/21750	Colac Otway
+=07/21830	Corangamite
+=07/21890	Darebin
+=07/22110	East Gippsland
+=07/22170	Frankston
+=07/22250	Gannawarra
+=07/22310	Glen Eira
+=07/22410	Glenelg
+=07/22490	Golden Plains
+=07/22620	Greater Bendigo
+=07/22670	Greater Dandenong
+=07/22750	Greater Geelong
+=07/22830	Greater Shepparton
+=07/22910	Hepburn
+=07/22980	Hindmarsh
+=07/23110	Hobsons Bay
+=07/23190	Horsham
+=07/23270	Hume
+=07/23350	Indigo
+=07/23430	Kingston (Vic.)
+=07/23670	Knox
+=07/23810	Latrobe (Vic.)
+=07/23940	Loddon
+=07/24130	Macedon Ranges
+=07/24210	Manningham
+=07/24250	Mansfield
+=07/24330	Maribyrnong
+=07/24410	Maroondah
+=07/24600	Melbourne
+=07/24650	Melton
+=07/24780	Mildura
+=07/24850	Mitchell
+=07/24900	Moira
+=07/24970	Monash
+=07/25060	Moonee Valley
+=07/25150	Moorabool
+=07/25250	Merri-bek
+=07/25340	Mornington Peninsula
+=07/25430	Mount Alexander
+=07/25490	Moyne
+=07/25620	Murrindindi
+=07/25710	Nillumbik
+=07/25810	Northern Grampians
+=07/25900	Port Phillip
+=07/25990	Pyrenees
+=07/26080	Queenscliffe
+=07/26170	South Gippsland
+=07/26260	Southern Grampians
+=07/26350	Stonnington
+=07/26430	Strathbogie
+=07/26490	Surf Coast
+=07/26610	Swan Hill
+=07/26670	Towong
+=07/26700	Wangaratta
+=07/26730	Warrnambool
+=07/26810	Wellington
+=07/26890	West Wimmera
+=07/26980	Whitehorse
+=07/27070	Whittlesea
+=07/27170	Wodonga
+=07/27260	Wyndham
+=07/27350	Yarra
+=07/27450	Yarra Ranges
+=07/27630	Yarriambiack
+=08	Western Australia
+=08/50080	Albany
+=08/50210	Armadale
+=08/50250	Ashburton
+=08/50280	Augusta Margaret River
+=08/50350	Bassendean
+=08/50420	Bayswater
+=08/50490	Belmont
+=08/50560	Beverley
+=08/50630	Boddington
+=08/50770	Boyup Brook
+=08/50840	Bridgetown-Greenbushes
+=08/50910	Brookton
+=08/50980	Broome
+=08/51120	Bruce Rock
+=08/51190	Bunbury
+=08/51260	Busselton
+=08/51310	Cambridge
+=08/51330	Canning
+=08/51400	Capel
+=08/51540	Carnarvon
+=08/51680	Chittering
+=08/51750	Claremont
+=08/51820	Cockburn
+=08/51890	Collie
+=08/51960	Coolgardie
+=08/52100	Corrigin
+=08/52170	Cottesloe
+=08/52450	Cunderdin
+=08/52520	Dalwallinu
+=08/52590	Dandaragan
+=08/52660	Dardanup
+=08/52730	Denmark
+=08/52800	Derby-West Kimberley
+=08/52870	Donnybrook-Balingup
+=08/53080	Dundas
+=08/53150	East Fremantle
+=08/53220	East Pilbara
+=08/53290	Esperance
+=08/53360	Exmouth
+=08/53430	Fremantle
+=08/53570	Gingin
+=08/53640	Gnowangerup
+=08/53710	Goomalling
+=08/53780	Gosnells
+=08/53800	Greater Geraldton
+=08/53920	Halls Creek
+=08/53990	Harvey
+=08/54060	Irwin
+=08/54170	Joondalup
+=08/54200	Kalamunda
+=08/54280	Kalgoorlie-Boulder
+=08/54310	Karratha
+=08/54340	Katanning
+=08/54410	Kellerberrin
+=08/54550	Kojonup
+=08/54830	Kwinana
+=08/54900	Lake Grace
+=08/54970	Laverton
+=08/55040	Leonora
+=08/55110	Mandurah
+=08/55180	Manjimup
+=08/55250	Meekatharra
+=08/55320	Melville
+=08/55460	Merredin
+=08/55600	Moora
+=08/55670	Morawa
+=08/55740	Mosman Park
+=08/55810	Mount Magnet
+=08/56090	Mundaring
+=08/56230	Murray
+=08/56300	Nannup
+=08/56460	Narrogin
+=08/56580	Nedlands
+=08/56620	Ngaanyatjarraku
+=08/56730	Northam
+=08/56790	Northampton
+=08/56930	Peppermint Grove
+=08/57080	Perth
+=08/57140	Pingelly
+=08/57210	Plantagenet
+=08/57280	Port Hedland
+=08/57350	Quairading
+=08/57420	Ravensthorpe
+=08/57490	Rockingham
+=08/57700	Serpentine-Jarrahdale
+=08/57770	Shark Bay
+=08/57840	South Perth
+=08/57910	Stirling
+=08/57980	Subiaco
+=08/58050	Swan
+=08/58330	Toodyay
+=08/58510	Victoria Park
+=08/58570	Vincent
+=08/58610	Wagin
+=08/58760	Wanneroo
+=08/58820	Waroona
+=08/59170	Williams
+=08/59310	Wongan-Ballidu
+=08/59340	Wyndham-East Kimberley
+=08/59350	Yalgoo
+=08/59360	Yilgarn
+=08/59370	York
+Sydney	-33.87	151.21	02	Sanctus Dionysius|Sedniejos|Sek-na|Sidnef|Sidnei|Sidnej|Sidneja|Sidnejo|Sidnejus|Sidney|Sidni|Sit-ni|Syd|Sydneium|Sydney City|citni|shidoni|sidani|sideuni|sidniy|sydny|xi ni|xue li
+Melbourne	-37.81	144.96	07/24600	Greater Melbourne|Mel'burn|Melben|Melborns|Melbourne City|Melbournum|Melburn|Melburna|Melburnas|Melburno|Melpurn|Melvourni|mailabarana|mel beirn|melaborna|melbeoleun|melbeon|melporn|meruborun|mlbwrn|mo er ben|mylbrn|xin jin shan
+Brisbane	-27.47	153.03	04/31000	Bresbens|Brisbane City|Brisbano|Brisbehn|Brisben|Brisbena|Brisbenas|Brisbin|Brismpein|Brizbejn|Brysben|Pu-li-su-pan|beulijeubeon|brisabena|brizabana|brizbeni|brsban|brsbyn|brysban|bryzbn|bryzbyn|bryzbyyn|bu li si ban|bu li si ben|burisuben|pirispen
+Perth	-31.95	115.86	08/57080	Peairt|Pert|Perta|Pertas|Perth City|Perthia|Perto|Perþ|Pet|Pirth|Purt|byrth|paratha|part|partha|pasu|peoseu|pheirth|po si|prt|prt'
+Adelaide	-34.93	138.60	05/40070	Adalet|Adehlaida|Adelaida|Adelaidae|Adelaidis|Adelajda|Adelajdo|Adelejd|Edelaid|Tarndanya|Tarndarnya|a de lai de|aderedo|adilaid|adiled|adlayd|adylyd|aedeulleideu|aidileda|atileyit|edile'ida|edileda
+Gold Coast	-28.00	153.43	04/33430	City of Gold Coast|Costa Dorada|Gold|Gold Koust|gorudokosuto|huang jin hai an
+Newcastle	-32.93	151.78	02/15900	Avstralyn N'jukasl|N'jukasl|Niukasel|Niukaslas|Njukasl|Njukasul|Novkastelo|Nyukasl|n'yukaisala|n'yukesala|ni'ukaisala|ni'ukyasala|niu ka si er|niyukacil|nyukaeseul|nyukassuru|nyw kasl|nywkasl|nywkasl  nyw sawt wlz|nywkasl  yyny gwnyy wlz
+Sunshine Coast	-26.66	153.08	04/36720	Poberezh'e Solnechnogo berega|Sokhili Oftob|sahl aftaby|sahl alshms|sanasa'ina kosata|sanasa'ina kosta|sanshainkosuto|sn shayn sahl
+Canberra	-35.28	149.13	01	Camberra|Canberrah|Kamberra|Kambra|Kampera|Kanapera|Kanbera|Kanbero|Kanberr|Kanberra|Kanberrae|Kanberre|Kham-phi-la|kaenbeola|kainabara|kainberra|kan pei la|kanabera|kanbra|kanpara|kenabera|kyanabara|kyanabera|kyanbera|kynbra|qnbrh
+Central Coast	-33.43	151.37	02/11650	Costa Central|Sentral Koast
+Logan City	-27.64	153.11	04/34590	Citta di Logan|Logan|logani|luo gen shi|lwghan syty
+Geelong	-38.15	144.36	07/22750	Dzhelong|Dzhilong|Dzilong|Dzilongas|Jelongo|Zhelon|ghylwngh|gilonga|gylang|gylwng|jeollong|ji lang|jilongi|jirongu|jylang|jylanq
+Wollongong	-34.42	150.89	02/18450	City of Greater Wollongong|Uulongong|Vollonggong|Vulangang|Vullongon|Vullongong|Vulongong|Vulongongas|Vulongongo|ulangam|ulleongong|urongon|volon'gon'ga|volongonga|vulamgamga|vulongongi|wlwnghwngh|wlwngwng|wo long gang|wo long gang shi|wwlwngwng|wwlwnqwnq
+Hobart	-42.88	147.33	06/62810	Chompart|Gobart|Hobart Town|Hobarta|Hobartas|Hobarto|Hobat|Khobart|Khoubart|he ba te|hobarata|hobariti|hobateu|hobato|hopart|huo ba te|hwbart
+Townsville	-19.27	146.81	04/37010	Taunsvil|Taunsvil'|Taunsvilis|Taunsvill|ta'unsavhila|ta'unsavila|tang shi wei lu|tang si wei er|taunjeubil|taunzubiru|tawnsfyl|tawnzvyl|tawnzwyl
+Cairns	-16.92	145.77	04/32080	Cuirn|Kehrns|Kens|Kenz|Kerns|Kernsa|Kernsas|kai en si|kairns|kairnsa|karnz|ke'irnsa|keanzu|keeonjeu|keeonseu|keyarnasa|keyrns|knz|kreyins|kyrnz|kyrnz  kwynzland|qyyrns
+Toowoomba	-27.56	151.95	04/36910	Tuuomba|Tuvumba|teoumba|tounba|tu wen ba|tuvumpa|twwmba|twwwmba
+Darwin	-12.46	130.84	03/71000	Daarwin|Darvin|Darvina|Darvinas|Darvino|Ntargouin|Palmerston|Port Darwin|da er wen|da er wen gang|dar win|dara'u'ina|daravina|dariwini|darvini|darwyn|dauin|dawin|drwwyn|tarvin
+City of Port Phillip	-37.83	144.94	07/25900	Port Fillip
+Ballarat	-37.57	143.85	07/20570	Balarat|Balarata|Balaratas|Ballaarat|ba la la te|ba la rui te|ba xia la|baelleolaes|balart|ballarata|bararatto|belarata|bellarata|blrt|byalareta|pallarat
+Mandurah	-32.53	115.72	08/55110	Mandujura|Mandura|Mandzhera|madura|man du la|mandula|manduraha|mandwrah|manidurahi|manjura|mndwra|mondurahi|myanduraha
+Bendigo	-36.76	144.28	07/22620	Bentinko|ban de ge|ben di ge|benidigo|bndygw|byndyghw
+Caloundra	-26.80	153.12	04/36720	Kalaundra|Kalundra|kalwndra|klawndra
+Launceston	-41.44	147.13	06/64010	Launcestown|Launseston|Lonseston|Patersonia|lancecutan|lancestana|lang sai si dun|lansstwn  tasmany|launasesatana|lawnsstwn|lawnsystwn|lonasesatana
+Maitland	-32.73	151.56	02/15050	Mehjtlend|Mejtland|Mejtlend|Meytlend|West Maitland|maitalainda|maytland|mei te lan|meitorando|metalainda|metalenda|metilanidi
+Tuggeranong	-35.42	149.07	01	Taggeranong|Tuggeranong keruelet|Tuggeranong kerület
+Mackay	-21.15	149.17	04/34770	Makaj|Makay|Makej|Makkaj|maekai|mai kai|maikaya|maike|makayi|make|makkai|mkay
+Rockhampton	-23.38	150.51	04/36370	Rakgemptan|Rockhampton City|Rokchampton|Rokgempton|Rokhemptona|Rokhemptonas|Rokkhempton|loghaempeuteon|luo kan pu dun|rak'hyamptan|rakhmptwn|rokahaimpatana
+Coffs Harbour	-30.30	153.11	02/11800	Kofs Charmpor|Kofs Harbor|Kofs Harboras|Kofs Kharbor|Kofs-Garbor|Kofs-Kharbar|Kofs-Kharbor|Kofsharbora|bndr kafs|kafs harbr|kaphasa harabara|kaphs harbar
+Blue Mountains	-33.71	150.33	02/10900
+Bunbury	-33.33	115.64	08/51190	Banberi|Banberis|Bunberi|ban bo li|banabari|banbari|banbary|banbry|beonbeoli|bini beri|bnbry
+Bundaberg	-24.87	152.35	04/31820	Bandaberg|Bandaberga|Bundaburg|ban de bao|bandabarga|bandabergi|bwndabrg|bwndabyrj
+Adelaide Hills	-34.91	138.71	05/40120
+Point Cook	-37.91	144.75	07/27260
+Craigieburn	-37.60	144.95	07/23270
+Melbourne City Centre	-37.82	144.97	07/24600	Melbourne CBD|Melbourne central business district
+Tarneit	-37.84	144.66	07/27260
+Pakenham	-38.07	145.47	07/21450
+Hervey Bay	-25.29	152.77	04/33220	Kharvi Bej|Kharvi-Bej|harvi be|harwy by|he wei wan|hervi-bei|khlyj hyrfy
+Port Macquarie	-31.43	152.91	02/16380	Port Macqarie|Port Makkuori|Port Makvori|Porth Macquarie|bwrt makwary|mai jue li gang|porta makvari|potomakkori|pwrt makwary|pwrt mkwayr
+Reservoir	-37.72	145.00	07/21890
+Berwick	-38.03	145.35	07/21610
+Werribee	-37.90	144.67	07/27260	wei lei bi
+Blacktown	-33.77	150.92	02/10750
+Gladstone	-23.85	151.26	04/33360	Gladston|Gledston|Glehdston|galaidasatona|ge la de si tong|gladstwn|glaidastona|glyadastona|guraddosuton|jladstwn|qladstwn  kwyynzlnd
+Tamworth	-31.09	150.93	02/17310	Tamuort|Tamvort|Tehmuortch|ta mu wo si|tamavaratha|tamavartha|tamuwasu|tamwrth|tyama'oyartha
+Dubbo	-32.24	148.60	02/18230	Daba|Dabbo|Dabo|Ntoumpo|da bo|dab bo|dabw  astralya|de bao shi|deobo|dubo|dubya|duo bao
+Glen Waverley	-37.88	145.16	07/24970	ge lian wei hua li
+Orange	-33.28	149.10	02/16150	Orains|Orandza|Orandzh|Orango|Orantz|Orinc|Orindz|ao lan zhi|aren|arenj|awranj|awrnj
+Castle Hill	-33.73	151.00	02/17420
+Wodonga	-36.12	146.89	07/27170	Gouonton'nka|Uodonga|Vodonga|Vudonga|he dong jia|odonga|otonka|vodanga|vodon'ga|wo dong jia|wo tong ge|wodong-ga
+Sunbury	-37.58	144.73	07/23270	Sanberi|sunburi
+Geraldton	-28.78	114.61	08/53800	Dzeraldton|Dzheral'dton|Dzheraldton|Heraldton|geraldatana|grldtwn|jeleolteon|jeraladatana|jeraldatana|jeraruton|jie la er dun|jraldtwn
+Baldivis	-32.33	115.83	08/57490
+St Albans	-37.74	144.80	07/21180	Saint Albans|St. Albans
+Frankston	-38.14	145.12	07/22170	fu lan ke si dun|furankusuton|peulaengkeuseuteon
+Auburn	-33.85	151.03	02/12380	ao ben
+Hoppers Crossing	-37.88	144.70	07/27260
+Baulkham Hills	-33.76	150.99	02/17420
+Truganina	-37.82	144.75	07/27260
+Bathurst	-33.42	149.58	02/10470	Baterst|Behtkherst|Betkherst|ba se si te|baeseoseuteu|baitharasata|basasuto|batharsta|bathrst|batwrst  nyw sawt wlz|batwrst  yyny gwnyy wlz|byatharsta
+Mount Waverley	-37.88	145.13	07/24970	Mt. Waverley
+Saint Albans	-37.73	144.80	07/21180
+Albany	-35.03	117.88	08/50080	Albani|Olbani|alabani|ao ban ni|arubani|olbeoni
+Bankstown	-33.92	151.03	02/11570	bankusutaun
+Mildura	-34.19	142.16	07/24780	Mild'jura|Mildjura|mi er du la|mildiura|mildula|mildyura|mirudeyura|mldwra|myldwrh
+Canning Vale	-32.06	115.92	08/51330
+Frankston East	-38.13	145.13	07/22170	Frenkston
+Preston	-37.75	145.02	07/21890
+Palmerston	-12.49	130.98	03/72800	Palmerstonas|pa mo si dun|palmrstwn|pamasuton|phal me xrs tan
+Rowville	-37.93	145.23	07/23670
+Epping	-37.65	145.03	07/27070
+Southport	-27.97	153.40	04/33430	nan gang
+Warrnambool	-38.38	142.49	07/26730	Gouornampoul|Uornambul|Varnambul|Varnambula|Varnambulas|Vornambul|Warnambool|hua nan bu er|hua nan bu lin|oyaranamabula|uonanburu|uornambuli
+Shepparton	-36.38	145.40	07/22830	Mooroopna|Separton|Separtona|Separtonas|Shehpartan|Sheparton|chep pexr tan|separtana|sepatana|seppartan|seppartana|seppartn
+Liverpool	-33.92	150.93	02/12850	Liverpul|Liverpul'|libharapula|livarapula|lyfrbwl|lywrpwl|lywrpwl  astralya|rivuapuru
+Surfers Paradise	-28.00	153.43	04/33430	Sjorfers Paradajz|srfrz paradayz  kwyynzlnd|srprz prdyyz
+Doncaster East	-37.79	145.15	07/24210
+Noble Park	-37.97	145.17	07/22670
+Narre Warren South	-38.04	145.29	07/21610
+Kwinana	-32.23	115.78	08/54830	Kuinana
+Maroubra	-33.95	151.23	02/16550	Maroubra Beach|marubura
+Parramatta	-33.82	151.00	02/16260	City of Parramatta|baramata|pairamatta|paramata|paramatta
+Bentleigh East	-37.92	145.05	07/22310
+Dandenong	-37.98	145.20	07/22670	Dandenong South|dandenongi|dandenongu
+Keysborough	-37.99	145.17	07/22670	ji si bao|khiy s bx ro|kizuboro
+Wangaratta	-36.36	146.32	07/26700	Gouan'nkarata|Uangaratta|Vangarata|Vangaratta|Wangratta|oyangaratta|vanjarata|vankaraitta|wang jia la ta|wang-galata|wangarata|wanjarta
+Hurstville	-33.97	151.10	02/12930
+Merrylands	-33.83	150.98	02/12380
+Kalgoorlie	-30.75	121.47	08/54280	Kalgoorlie-Boulder|Kalgurli|Kalgurli-Bolder|ka er gu li|kaelgulli|kalagurli|kalghwrly|kalgurli-bauldara|kalgwrly|kalgwrlyy|karuguri|qlgwrly
+Randwick	-33.91	151.25	02/16550	rndwwyq
+Buderim	-26.68	153.06	04/36720
+Mill Park	-37.67	145.07	07/27070
+Richmond	-37.82	145.00	07/27350
+Bundoora	-37.70	145.06	07/20660
+Mosman	-33.84	151.24	02/15350	mosamana
+Narre Warren	-38.03	145.30	07/21610
+Kellyville	-33.71	150.95	02/17420
+Maryborough	-25.54	152.70	04/33220	Mehriboro|Mehrybara|Meriboras|Meriboro|Merimporoou|ma li bo lei|mairibaro|mari baro|mariporo|marybwrw|mearibara|melibeoleo
+Ferntree Gully	-37.88	145.30	07/23670	prntry gly
+Busselton	-33.65	115.35	08/51260	Bassel'ton|Basselton|baselatana|baseltana|basseruton|bsltwn|bwsltwn|bwsyltwn
+Doreen	-37.60	145.15	07/25710
+Traralgon	-38.20	146.54	07/23810	Traralgona|Traralgonas|Traralnkon|ta la lei gong|te la la er gen|teuleollaegeon|thraral kxn|torarugon|traralagona|traralgana|traralghwn|traralgn
+Quakers Hill	-33.73	150.88	02/10750
+Coburg	-37.75	144.97	07/25250
+Croydon	-37.80	145.28	07/24410
+Ryde	-33.82	151.11	02/16700	Top Ryde
+Caboolture	-27.08	152.95	04/35010	kaburucha
+Devonport	-41.18	146.35	06/61610	Devenport|Devonporta|Devonportas|Ntevonport|dafnbwrt|de wen gang|de wxn phxrt|debhanaporta|debonpoteu|debonpoto|devan port|devanaporta
+Marrickville	-33.91	151.16	02/14170	marikkubiru
+Glen Iris	-37.87	145.07	07/21110
+Hampton Park	-38.03	145.25	07/21610
+Alice Springs	-23.70	133.88	03/70200	Alic-Fonto|Alice Springs Region|Alis Springs|Alis-Springs|Alisspringsa|Elis Springs|Elis Springsas|Springs|Stuart|aelliseuseupeulingseu|ai li si ping|ai li si quan
+Strathfield	-33.88	151.08	02/17100
+Mornington	-38.22	145.04	07/25340
+Sydney Central Business District	-33.86	151.21	02/17200	Inner West|Sydney CBD
+Mount Gambier	-37.83	140.78	05/44620	Gambier Town|Maount Nkampier|Maunt Gambir|Maunt Gambjeras|Maunt-Gambier|Maunt-Gambir|Mauntgambjera|Mont Gambier|Monto Gambier|Mt Gambier|Mt. Gambier|gan bi er shan
+Northcote	-37.77	145.00	07/21890
+South Yarra	-37.84	144.99	07/26350
+Chatswood	-33.80	151.18	02/18250	che shi huo
+Doncaster	-37.79	145.12	07/24210
+South Morang	-37.65	145.10	07/27070	Morang|Morang South
+Upper Coomera	-27.88	153.29	04/33430
+Brunswick	-37.77	144.97	07/25250
+Bacchus Marsh	-37.67	144.44	07/25150	Bakkus-Marsh|baks marsh|bikutoria zhou
+Cranbourne North	-38.08	145.30	07/21610
+Cranbourne East	-38.12	145.30	07/21610
+Ellenbrook	-31.77	115.97	08/58050
+Goulburn	-34.75	149.72	02/13310	Golbern|Goulbern|Gulbern|Nkoulmpern|gao bin|ghwlbrn|golbeon|goulberni|gouruban|gu er ben|gwlbrn|gwlbrn  nyw sawt wlz
+Kew	-37.81	145.03	07/21110	Kju
+Caroline Springs	-37.74	144.74	07/24650
+Campsie	-33.91	151.10	02/11570
+Endeavour Hills	-37.98	145.26	07/21610
+Wollert	-37.58	145.03	07/27070	Woolert
+Greenacre	-33.90	151.06	02/11570
+Dianella	-31.89	115.87	08/57910
+Carlingford	-33.78	151.05	02/16260
+Roxburgh Park	-37.63	144.93	07/23270
+Morphett Vale	-35.13	138.52	05/45340
+Cheltenham	-37.97	145.05	07/20910
+Glenroy	-37.70	144.93	07/25250
+Ashfield	-33.89	151.12	02/14170
+Thornlie	-32.06	115.95	08/53780
+Boronia	-37.87	145.28	07/23670
+Greystanes	-33.82	150.95	02/12380
+Epping	-33.77	151.08	02/16260	ai ping
+Mernda	-37.60	145.10	07/27070
+Brighton	-37.91	145.00	07/20910
+Lalor	-37.67	145.02	07/27070
+Cessnock	-32.83	151.36	02/11720	Kesnok|Sesnok|Sesnoka|Sesnokas|cesnak|chess nxkh|ksnak|kysnwk|sai si nuo ke|secanaka|ses nak|seseunog
+Robina	-28.07	153.39	04/33430
+Mooroolbark	-37.78	145.32	07/27450
+Glenmore Park	-33.79	150.67	02/16350
+Southbank	-37.82	144.96	07/24600	Sautbenk|nan an
+Forest Lake	-27.63	152.97	04/31000
+Dandenong North	-37.97	145.21	07/22670
+Morley	-31.89	115.91	08/50420
+Hornsby	-33.70	151.10	02/14000	Chorsmpi|Khornsbi|honzubi|huo en si bi|hwrnsby|hwrnzby  nyw sawt wlz
+Gympie	-26.19	152.66	04/33620	Gimpi|gympy|jin pi
+Hawthorn	-37.82	145.04	07/21110
+Malvern East	-37.87	145.04	07/26350	East Malvern
+Springvale	-37.95	145.15	07/22670
+Langwarrin	-38.17	145.17	07/22170
+Carrum Downs	-38.10	145.17	07/22170
+Camberwell	-37.84	145.07	07/21110
+Cabramatta	-33.90	150.93	02/12850
+Mount Barker	-35.07	138.87	05/44550	Maunt Barker|Mt Barker
+Armidale	-30.50	151.67	02/10130	Armideila|Armideilas|Armidejl|Armideyl|Arminteil|a mi dai er|amideil|amideiru|armdal|armideili|armidel|armidela
+Balwyn North	-37.79	145.09	07/21110	balwyn shmaly|bo wen bei
+Cranbourne	-38.11	145.28	07/21610
+Greenvale	-37.63	144.87	07/23270
+North Lakes	-27.22	153.02	04/35010
+Essendon	-37.75	144.91	07/25060
+Morayfield	-27.11	152.95	04/35010
+Glenferrie	-37.83	145.05	07/21110
+Hawthorn South	-37.83	145.04	07/21110	Hawthorne South
+Gosnells	-32.08	116.01	08/53780
+Dee Why	-33.75	151.29	02/15990	dy way
+Greensborough	-37.70	145.10	07/20660
+Kirwan	-19.30	146.73	04/37010
+Narangba	-27.20	152.96	04/35010	naran'gba|narangba  kwyynzlnd
+Whyalla	-33.03	137.56	05/48540	Gouaialla|Uajala|Uajalla|Vajala|Vajalla|Vayalla|hoiara|hoya'iyala|huai a la|hwaiaella|uaiala|vaha'ila
+Wantirna South	-37.88	145.22	07/23670
+Wheelers Hill	-37.90	145.18	07/24970
+Griffith	-34.29	146.05	02/13450	Griffit|gripiti|gryfys|gryfyt  astralya|gurifisu|qryfyt  yyny gwnyy wlz
+Wyndham Vale	-37.89	144.62	07/27260
+Burnie	-41.06	145.90	06/60610	Barni|Berni|bani|barani|bo er ni|brny|brny  tasmany|burini|bwrny|bwrny  tasmanya|byrny
+Thomastown	-37.68	145.02	07/27070	Germantown|Neu Mecklenburg|Westgarthtown
+Kallangur	-27.25	152.99	04/35010
+Punchbowl	-33.93	151.05	02/11570
+Gawler	-34.60	138.75	05/42030	Goler|Gouler|Qoler|ga'olara|galara|galr|gawlr|golara|gora|jwlr
+Cranbourne West	-38.10	145.27	07/21610
+Mulgrave	-37.93	145.18	07/24970
+St Clair	-33.80	150.78	02/16350
+Warragul	-38.16	145.93	07/20830	Uorragul|fa la gu lei|waragl
+Mount Martha	-38.27	145.02	07/25340
+Adelaide city centre	-34.93	138.60	05/40070	Adelaide CBD
+Lidcombe	-33.86	151.04	02/12380	Lidcomb|Lidkomb
+Bexley	-33.95	151.12	02/10500
+Deception Bay	-27.19	153.03	04/35010
+Saint Kilda	-37.87	144.98	07/25900	St Kilda
+Willetton	-32.05	115.89	08/51330
+Grafton	-29.68	152.93	02/11730	Graftan|Graftona|Graftonas|Nkrafton|ge la fu dun|geulaepeuseun|graftwn  nyw sawt wlz|graphatana|graphtan|graphtana|grephatana|grephtona
+Seven Hills	-33.78	150.93	02/10750
+Ringwood	-37.82	145.23	07/24410
+Wollongong city centre	-34.43	150.89	02/18450
+Redbank Plains	-27.65	152.86	04/33960
+Thornbury	-37.76	145.01	07/21890
+Clayton	-37.92	145.12	07/24970
+Byford	-32.22	116.01	08/57700	Bajford
+Eltham	-37.73	145.15	07/25710
+Frankston South	-38.17	145.14	07/22170
+Mount Eliza	-38.18	145.08	07/25340
+Cherrybrook	-33.72	151.05	02/14000
+Sunshine West	-37.79	144.82	07/21180
+Torquay	-38.33	144.33	07/26490	Torki|twrqy
+Officer	-38.06	145.41	07/21450
+Altona Meadows	-37.88	144.78	07/23110
+Ballajura	-31.84	115.90	08/58050
+Highton	-38.17	144.31	07/22750
+Saint Ives	-33.73	151.16	02/17200
+Maroochydore	-26.66	153.10	04/36720
+Labrador	-27.94	153.40	04/33430
+Mount Isa	-20.73	139.50	04/35300	Maunt Ajza|Maunt Iza|Maunt-Ajza|Mont Isa|Mount Ajza|Mount Iza|Mt Isa|Mt. Isa|ma'unta a'isa|ma'unta a'iza|ma'unta isa|maunteuaija
+Burwood	-33.88	151.10	02/11300	bao huo
+Pascoe Vale	-37.73	144.93	07/25250
+Deer Park	-37.77	144.77	07/21180
+Capalaba	-27.54	153.20	04/36250
+Fairfield	-33.87	150.95	02/12850
+Bentleigh	-37.92	145.04	07/22310
+Carnegie	-37.89	145.06	07/22310
+Yagoona	-33.90	151.02	02/11570
+Sunnybank Hills	-27.61	153.05	04/31000
+Westmead	-33.80	150.99	02/16260
+Eastwood	-33.79	151.08	02/16700
+Cronulla	-34.06	151.15	02/17150	Cronulla Beach|Gunnamatta|krona'ulla
+Bairnsdale	-37.82	147.61	07/22110	Bairsdale|Behrnsdejl|Bernsdejl
+Wahroonga	-33.72	151.12	02/17200
+Port Melbourne	-37.84	144.94	07/25900	Sandridge
+Scarborough	-31.90	115.76	08/57910	Scarborough Beach
+Earlwood	-33.92	151.13	02/11570
+Batemans Bay	-35.71	150.18	02/12750	Bateman|Batemans|bei tuo ma en si wan
+Broken Hill	-31.97	141.45	02/11250	Broken Chil|Broken Hilas|Broken-Gill|Broken-Khill|Brokenhila|Cnoc Briste|Willyama|beulokeunhil|borkh khen hill|brokan hil|brokana hila|broken hil
+Lilydale	-37.75	145.35	07/27450
+Hillside	-37.69	144.74	07/24650
+Seaford	-38.10	145.13	07/22170
+Engadine	-34.07	151.01	02/17150	Ehngadin
+Footscray	-37.80	144.90	07/24330
+Karratha	-20.74	116.85	08/54310	Karatha|Karrasta|kararatha|karata|krata
+Horsham	-36.71	142.20	07/23190	Chorsam|Gorsham|Horsama|Horsamas|Khorshem|h xrcham|harasama|harsam|hor sam|horshemi|hoshamu|hosyam
+Templestowe	-37.75	145.15	07/24210
+Calamvale	-27.62	153.05	04/31000
+Lakemba	-33.92	151.08	02/11570
+Caulfield North	-37.87	145.02	07/22310
+Parafield Gardens	-34.78	138.61	05/47140
+Helensvale	-27.92	153.33	04/33430
+Mitcham	-37.82	145.20	07/26980
+Brighton East	-37.90	145.02	07/20910
+Nerang	-27.99	153.34	04/33430
+Granville	-33.84	151.01	02/12380	Granville Junction
+Bracken Ridge	-27.32	153.03	04/31000
+Mount Druitt	-33.77	150.82	02/10750	Mt Druitt|Mt. Druitt
+Pacific Pines	-27.94	153.31	04/33430
+Paralowie	-34.76	138.61	05/47140
+Kogarah	-33.97	151.14	02/12930
+Umina Beach	-33.52	151.31	02/11650
+The Gap	-27.44	152.94	04/31000
+Taree	-31.91	152.45	02/15240	Tari|Taris|ta rui|tale|tary|tary  astralya|teri|thari
+Moonee Ponds	-37.77	144.92	07/25060	Moni Pontz
+Manly	-33.80	151.29	02/15990	Manli
+West Pennant Hills	-33.75	151.05	02/17420
+Carlton	-37.80	144.97	07/24600	Karlton
+Alexandra Hills	-27.53	153.23	04/36250
+Glenwood	-33.73	150.93	02/10750
+Muswellbrook	-32.26	150.89	02/15650	Musclebrook
+Australind	-33.28	115.72	08/53990
+Mascot	-33.93	151.19	02/10500	msqwt
+Duncraig	-31.83	115.78	08/54170
+Coorparoo	-27.49	153.06	04/31000
+Lara	-38.02	144.41	07/22750
+Banora Point	-28.21	153.54	02/17550
+Surry Hills	-33.88	151.21	02/17200
+Casula	-33.95	150.90	02/14900
+Cranebrook	-33.71	150.71	02/16350
+Yarraville	-37.82	144.90	07/24330
+Albany Creek	-27.35	152.97	04/35010
+Docklands	-37.81	144.95	07/24600	Doklends|mo er ben bin hai gang qu
+Rockdale	-33.95	151.13	02/10500	Rokdejl
+Taylors Hill	-37.71	144.75	07/24650
+Carindale	-27.51	153.10	04/31000
+Landsdale	-31.81	115.87	08/58760
+North Melbourne	-37.80	144.95	07/24600	Hotham|Parkside
+Warwick	-28.22	152.03	04/36660	Uorik|uorikku
+Eight Mile Plains	-27.58	153.10	04/31000
+Kingsford	-33.92	151.23	02/16550
+Coogee	-33.92	151.26	02/16550	ku ji zhen|qwgy
+Prestons	-33.94	150.87	02/14900
+Rockingham	-32.28	115.73	08/57490	Rokingam|Rokingem|Rokinqem|rakighama|rakinhyama|rakyngham|rokinghama|rokkingamu|rwkynghham
+Port Hedland	-20.31	118.61	08/57280	Port Khedland|Port-Gedlend|Port-Khedlend|poteuhedeullaendeu|potoheddorando|pwrt hdlnd
+Corio	-38.08	144.38	07/22750
+Palm Beach	-28.12	153.47	04/33430
+Ascot Vale	-37.78	144.92	07/25060
+Taylors Lakes	-37.70	144.79	07/21180
+Elwood	-37.88	144.98	07/25900
+Burwood	-37.85	145.12	07/26980
+Miranda	-34.04	151.10	02/17150
+Springfield Lakes	-27.67	152.92	04/33960
+Keilor East	-37.73	144.87	07/25060
+Rochedale South	-27.60	153.12	04/34590
+Echuca	-36.14	144.75	07/21370	Ecuka|Ichuka|ai chu ka|akwka|atshwka|aychwka|echuka
+Kensington	-33.92	151.22	02/16550
+Wallan	-37.42	144.98	07/24850	fa lang|walan  wyktwrya|wo lan
+Wendouree	-37.53	143.83	07/20570
+Ingleburn	-34.00	150.87	02/11500
+Emerald	-23.52	148.16	04/32270	Ehmeral'd|Ehmerald
+Kambah	-35.39	149.06	01
+Meadow Heights	-37.65	144.92	07/23270
+Grovedale	-38.20	144.35	07/22750	Germantown
+Inala	-27.60	152.97	04/31000
+Hawthorn East	-37.82	145.05	07/21110
+Rooty Hill	-33.77	150.83	02/10750
+Newtown	-33.90	151.18	02/14170	xin zhen
+Como	-31.99	115.86	08/57840
+Varsity Lakes	-28.09	153.41	04/33430
+Brunswick West	-37.76	144.94	07/25250
+Victoria Point	-27.58	153.31	04/36250
+Broome	-17.96	122.24	08/50980	Brum|beulum|bruma|brumi|brwm|bu lu mu|burumu
+Redland Bay	-27.61	153.30	04/36250
+Prospect	-34.88	138.59	05/46510	Prospekt|praspkt|pu shu bi|purosupekuto
+Cleveland	-27.53	153.27	04/36250
+Murray Bridge	-35.12	139.27	05/45040	Marri-Bridzh|Marri-Brij|mo lei qiao|mry brydj  gwnyy awstwralya|murei-briji|mwray bryj
+Blackburn	-37.82	145.15	07/26980
+Bossley Park	-33.86	150.88	02/12850
+Thornlands	-27.56	153.26	04/36250
+Halls Head	-32.54	115.70	08/55110
+Runcorn	-27.60	153.08	04/31000
+Williamstown	-37.86	144.90	07/23110	Uil'jamstaun|Uill'jamstaun|Williamstown (State of Victoria)|wei lian si dun
+Rosebud	-38.36	144.91	07/25340
+Leichhardt	-33.88	151.16	02/14170
+Box Hill	-37.82	145.13	07/26980
+Concord	-33.85	151.10	02/11520
+Sale	-38.11	147.07	07/26810	Sejl|seil|syl
+West Wodonga	-36.12	146.85	07/27170
+Fawkner	-37.72	144.97	07/25250
+Wantirna	-37.85	145.22	07/23670
+Bayswater	-31.92	115.92	08/50420
+Toongabbie	-33.78	150.95	02/16260
+Birkdale	-27.48	153.22	04/36250
+Ormeau	-27.77	153.24	04/33430
+Ocean Grove	-38.26	144.52	07/22750
+Burleigh Waters	-28.10	153.42	04/33430
+Templestowe Lower	-37.77	145.12	07/24210	Lower Templestowe
+Revesby	-33.95	151.02	02/11570
+Rockingham city centre	-32.28	115.74	08/57490
+Beaumaris	-37.99	145.03	07/20910
+Marsden	-27.67	153.10	04/34590
+Clarkson	-31.68	115.72	08/58760
+Port Pirie	-33.19	138.02	05/46450	Port Piri|Port-Piri|bwrt byry|porata piri|porta pa'iri|porta piri|poteupili|potopiri|pwrt pyry
+Esperance	-33.86	121.89	08/53290	Ehsperans|Esperance-Urbo|Esperans|Esperansos|eseupeoleonseu|esuperansu
+Balga	-31.85	115.84	08/57910
+Port Lincoln	-34.73	135.87	05/46300	Port-Linkol'n|Pt Lincoln|lin ken gang|poteulingkeon|potorinkan
+Burpengary	-27.16	152.96	04/35010
+Belmont	-38.17	144.34	07/22750
+Macquarie Fields	-33.99	150.89	02/11500
+Perth city centre	-31.95	115.85	08/57080	Perth CBD
+Forster	-32.18	152.52	02/15240
+Newport	-37.84	144.88	07/23110
+Surrey Hills	-37.82	145.10	07/21110
+Morwell	-38.23	146.39	07/23810	Moruehll|Moruel|morueli|moueru|mwrwl
+Pyrmont	-33.87	151.19	02/17200	pyrmwnt
+Dulwich Hill	-33.90	151.14	02/14170
+Hampton	-37.95	145.00	07	Sandringham
+Balwyn	-37.81	145.08	07/21110	Deepene
+Butler	-31.64	115.70	08/58760
+Mudgeeraba	-28.08	153.37	04/33430
+Armadale	-32.15	116.01	08/50210	Armadejl
+North Parramatta	-33.79	151.00	02/16260
+Clayton South	-37.93	145.12	07/23430
+Doonside	-33.77	150.87	02/10750
+Goonellabah	-28.82	153.32	02/14850
+Penrith	-33.75	150.70	02/16350	penrisu
+Brunswick East	-37.77	144.97	07/25250
+Frenchs Forest	-33.75	151.22	02/15990
+West Ryde	-33.81	151.07	02/16700
+Port Kennedy	-32.37	115.75	08/57490
+Padstow	-33.96	151.03	02/11570
+Mawson Lakes	-34.82	138.61	05/47140
+Marsfield	-33.78	151.11	02/16700
+Kingsley	-31.81	115.80	08/54170
+Maylands	-31.93	115.89	08/50420	meiranzu
+Eagleby	-27.68	153.22	04/34590
+Mentone	-37.98	145.07	07/23430
+Campbelltown	-34.07	150.82	02/11500	kyanberutaun
+Forrestfield	-31.98	116.01	08/54200
+Coomera	-27.84	153.34	04/33430
+Redfern	-33.89	151.20	02/17200	rdprn
+Albion Park	-34.57	150.78	02/16900
+Jimboomba	-27.83	153.03	04/34590	Dzhimbumba
+Altona North	-37.83	144.85	07/23110	North Altona
+Southern River	-32.11	115.96	08/53780
+Toorak	-37.84	145.01	07/26350
+Port Augusta	-32.50	137.77	05/46090	Haveno Augusta|Kurdnatta|Port Avgusta|Port Ogasta|Port Onkousta|Port-Agasta|Port-Avgusta|Port-Ogasta|Portogasta|Puerto Augusta|ao gu si ta gang|phxr thx xkas ta
+Fitzroy North	-37.79	144.98	07/27350	North Fitzroy
+Nollamara	-31.88	115.85	08/57910
+Springvale South	-37.97	145.15	07/22670
+Chester Hill	-33.88	151.00	02/11570
+Dalby	-27.18	151.26	04/37310	Dalbi
+Ashgrove	-27.45	152.99	04/31000
+Yokine	-31.90	115.85	08/57910
+Paddington	-33.88	151.23	02/18500	pdyngtwn
+Penshurst	-33.97	151.08	02/12930
+Wynnum	-27.45	153.16	04/31000
+Donvale	-37.79	145.17	07/24210
+Zetland	-33.91	151.21	02/17200
+Raymond Terrace	-32.76	151.75	02/16400
+Belmore	-33.92	151.09	02/11570
+South Perth	-31.98	115.87	08/57840	Perth South
+Woodridge	-27.63	153.10	04/34590
+Maribyrnong	-37.77	144.88	07/24330
+St Kilda East	-37.87	145.00	07/25900
+Broadmeadows	-37.68	144.92	07/23270
+Hallett Cove	-35.08	138.51	05/44060
+Diamond Creek	-37.67	145.15	07/25710
+Green Valley	-33.90	150.87	02/14900
+Minto	-34.03	150.85	02/11500
+Maddington	-32.05	115.98	08/53780
+Nunawading	-37.82	145.17	07/26980
+Kingsgrove	-33.94	151.10	02/11570
+Leopold	-38.19	144.47	07/22750	Leopol'd
+Avondale Heights	-37.76	144.86	07/25060
+Panania	-33.95	151.00	02/11570
+Lane Cove	-33.82	151.17	02/14700
+Wallsend	-32.90	151.66	02/15900
+Box Hill North	-37.80	145.13	07/26980
+Figtree	-28.46	152.89	02/14550	Pigtree
+Lavington	-36.04	146.94	02/10050
+Caulfield South	-37.90	145.03	07/22310	Kolfild-Saut
+Newman	-23.36	119.74	08/53220	Mount Newman|N'jumen
+Parkdale	-37.99	145.08	07/23430
+New Farm	-27.47	153.05	04/31000
+Prahran	-37.85	144.99	07/26350
+Ivanhoe	-37.77	145.04	07/20660	ai ye huo
+Potts Point	-33.87	151.23	02/17200	pwts pwynt
+Wanneroo	-31.75	115.80	08/58760	Wanneru
+Darlinghurst	-33.88	151.22	02/17200	drlynghrst
+Moranbah	-22.00	148.05	04/33980	Moranba
+Crestmead	-27.69	153.08	04/34590
+Wembley	-31.93	115.82	08/51310
+Elanora	-28.14	153.45	04/33430
+Riverwood	-33.95	151.05	02/11570
+Inverell	-29.77	151.11	02/14200
+Wellington Point	-27.48	153.25	04/36250
+Sunshine North	-37.77	144.83	07/21180
+Gracemere	-23.44	150.46	04/36370
+Caringbah South	-34.06	151.12	02/17150
+Wynnum West	-27.46	153.15	04/31000
+Highett	-37.95	145.05	07/23430
+Waikiki	-32.32	115.75	08/57490
+Aspley	-27.37	153.02	04/31000
+Mermaid Waters	-28.05	153.43	04/33430
+High Wycombe	-31.94	116.00	08/54200
+Indooroopilly	-27.50	152.98	04/31000	Introupili
+Woonona	-34.35	150.91	02/18450
+Carrara	-28.02	153.37	04/33430
+Vermont South	-37.86	145.18	07/26980
+Bateau Bay	-33.38	151.47	02/11650
+Ashmore	-27.99	153.38	04/33430
+Smithfield	-33.85	150.93	02/12850
+Drouin	-38.14	145.86	07/20830	drwyyn  astralya
+Caringbah	-34.04	151.12	02/17150
+Nundah	-27.40	153.06	04/31000
+Kingswood Park	-33.77	150.71	02/16350
+Oxenford	-27.89	153.31	04/33430
+Rutherford	-32.72	151.53	02/15050
+Pymble	-33.74	151.14	02/17200
+Somerville	-38.22	145.17	07/25340
+Bondi Beach	-33.89	151.28	02/18050
+West Footscray	-37.80	144.88	07/24330
+Sandy Bay	-42.89	147.32	06/62810
+Charlestown	-32.97	151.69	02/14650
+Manly West	-27.47	153.17	04/31000
+Drummoyne	-33.85	151.15	02/11520
+Kilsyth	-37.80	145.32	07/27450
+South Penrith	-33.77	150.69	02/16350
+Turramurra	-33.73	151.13	02/14500	taramara
+East Perth	-31.96	115.87	08/57080
+Gladesville	-33.83	151.13	02/14100
+Mount Gravatt East	-27.54	153.08	04/31000
+The Ponds	-33.70	150.91	02/10750
+Bayswater	-37.85	145.27	07/23670
+Mount Annan	-34.05	150.76	02/11450
+Toongabbie West	-33.78	150.93	02/10750
+Winston Hills	-33.78	150.98	02/16260
+East Maitland	-32.75	151.58	02/15050
+Secret Harbour	-32.41	115.76	08/57490
+South Melbourne	-37.83	144.97	07/25900	Melbourne South
+Roselands	-33.93	151.07	02/11570
+Glebe	-33.88	151.18	02/17200	glyb
+Condell Park	-33.92	151.01	02/11570
+Shailer Park	-27.65	153.18	04/34590
+Swan Hill	-35.34	143.55	07/26610	Cigna Monteto|Suon Hil|Suon-Hill|Suon-Khill|Svon Gill|Svon Hilis|mdynt swan hyl|si wang xi er|suon-hili|suwanhiru|swan hyl
+Altona	-37.87	144.83	07/23110
+Nambour	-26.63	152.96	04/36720	Nambor|nambueo|nan bo|nanbo
+Mudgee	-32.59	149.59	02/15270	Madzhi
+Fairfield West	-33.87	150.92	02/12850
+Rhodes	-33.83	151.09	02/11520
+Happy Valley	-35.08	138.53	05/44060
+Bowen	-20.01	148.25	04/37340	Bauehn|Bouen|bovena|boweni|boyena|bwyn
+Figtree	-34.44	150.86	02/18450
+Melton South	-37.71	144.57	07/24650
+Hallam	-38.02	145.27	07/21610
+Lane Cove North	-33.81	151.17	02/18250
+Camperdown	-33.89	151.18	02/14170
+Mount Lawley	-31.93	115.87	08/58570	Mt Lawley
+Wentworthville	-33.81	150.97	02/12380
+Hamilton Hill	-32.08	115.78	08/51820
+Woodcroft	-35.10	138.56	05/45340
+Terrigal	-33.45	151.45	02/11650
+Hinchinbrook	-33.92	150.86	02/14900
+Bulleen	-37.77	145.08	07/24210
+Warner	-27.31	152.95	04/35010
+Hillarys	-31.81	115.74	08/54170
+Clyde	-38.13	145.33	07/21610
+Annerley	-27.51	153.03	04/31000
+Tewantin	-26.39	153.03	04/35740
+Hope Island	-27.87	153.35	04/33430
+Mountain Creek	-26.70	153.10	04/36720
+Kempsey	-31.08	152.83	02/14350	Kempsi|kemapase|kempase|ken pu xi|kenpushi|kmpsy|kymbsy|kympsy
+Cremorne	-33.83	151.23	02/15950
+South Hedland	-20.41	118.60	08/57280
+Northmead	-33.78	151.00	02/16260
+Tarragindi	-27.53	153.05	04/31000
+Vermont	-37.84	145.19	07/26980
+Burleigh Heads	-28.10	153.45	04/33430	Burleigh
+Ngunnawal	-35.17	149.11	01
+Nedlands	-31.98	115.81	08/56580	Crawley-Nedlands
+Craigmore	-34.70	138.71	05/45680
+Regents Park	-27.68	153.04	04/34590
+Blackburn South	-37.84	145.16	07/26980
+Canley Heights	-33.88	150.92	02/12850
+Camp Hill	-27.49	153.08	04/31000
+Sandringham	-37.95	145.01	07/20910
+Rivervale	-31.96	115.91	08/50490
+Elsternwick	-37.89	145.00	07/22310
+Leeming	-32.08	115.87	08/55320
+Mona Vale	-33.68	151.30	02/15990	mo na wei er|mwna wyl  nyw sawt wlz
+Casino	-28.86	153.05	02/16610
+Bassendean	-31.91	115.94	08/50350
+Warnbro	-32.34	115.75	08/57490
+North Ryde	-33.80	151.12	02/16700
+Balcatta	-31.88	115.83	08/57910
+Aberfoyle Park	-35.08	138.59	05/45340
+Brookfield	-37.70	144.56	07/24650
+Forest Hill	-37.83	145.18	07/26980
+Toowong	-27.48	152.98	04/31000	Toowoong
+Bowral	-34.48	150.42	02/18350
+Ringwood East	-37.82	145.25	07/24410
+Urangan	-25.29	152.91	04/33220
+Brassall	-27.60	152.75	04/33960
+Botany	-33.95	151.20	02/10500
+Kurunjang	-37.68	144.60	07/24650
+Parkinson	-27.64	153.03	04/31000
+Burwood East	-37.85	145.15	07/26980	East Burwood
+Woy Woy	-33.48	151.32	02/11650
+Sutherland	-34.03	151.06	02/17150
+Edmonton	-17.02	145.74	04/32080
+Glenorchy	-42.83	147.28	06/62610
+Carlton	-33.97	151.12	02/12930
+Bellevue Hill	-33.88	151.25	02/18500
+Harrington Park	-34.02	150.74	02/11450
+Sydenham	-37.70	144.77	07/21180
+Kelmscott	-32.12	116.03	08/50210
+Dapto	-34.50	150.79	02/18450
+Merewether	-32.95	151.74	02/15900
+Ermington	-33.81	151.05	02/16260
+Croydon	-33.88	151.12	02/14170	Krojdon
+Arncliffe	-33.94	151.15	02/10500
+Kingston	-27.67	153.12	04/34590
+Colac	-38.34	143.58	07/21750	Kolak|Kolakas|ke la ke|korakku|kwlak|kwlk  wyktwrya
+Dingley Village	-37.98	145.13	07/23430	Dingley
+Marangaroo	-31.83	115.84	08/58760
+Murrumba Downs	-27.27	153.01	04/35010
+Wishart	-27.55	153.10	04/31000
+Killara	-33.77	151.16	02/14500
+Peakhurst	-33.96	151.05	02/12930
+Goodna	-27.61	152.90	04/33960
+Fitzroy	-37.80	144.98	07/27350
+Sylvania	-34.01	151.10	02/17150
+Kellyville Ridge	-33.70	150.92	02/10750
+Slacks Creek	-27.65	153.15	04/34590
+Hamilton	-37.74	142.02	07/26260	Gamil'ton|Hamiltonium|Khamilton|ha mi lei tun|haemilteon|hamiruton|hmyltwn
+Aldinga Beach	-35.28	138.46	05/45340
+Clayfield	-27.42	153.06	04/31000	ke lai fei qu
+Mortdale	-33.97	151.07	02/12930
+Balmain	-33.85	151.18	02/14170
+Oatley	-33.98	151.07	02/12930
+Kelso	-19.39	146.72	04/37010
+Coombabah	-27.91	153.37	04/33430
+Kingaroy	-26.54	151.84	04/36630	jin ge luo yi
+Neutral Bay	-33.84	151.22	02/15950
+Sans Souci	-33.99	151.13	02/12930
+Seaton	-34.90	138.52	05/41060
+Menai	-34.02	151.02	02/17150
+Morningside	-27.46	153.08	04/31000
+Sippy Downs	-26.72	153.05	04/36720
+Canley Vale	-33.89	150.95	02/12850
+Young	-34.31	148.30	02/13910
+Kingston	-42.98	147.30	06/63610
+Moorooka	-27.53	153.02	04/31000
+Chermside	-27.38	153.03	04/31000	Chermsajd|che mu sai de qu
+Bray Park	-27.29	152.97	04/35010
+Wiley Park	-33.92	151.07	02/11570
+Beverly Hills	-33.95	151.08	02/12930
+Kangaroo Flat	-36.80	144.25	07/22620
+Arundel	-27.94	153.36	04/33430
+Seville Grove	-32.14	115.99	08/50210
+Golden Grove	-34.78	138.73	05/47700
+New Lambton	-32.93	151.71	02/15900	Niou Lampton|nyuramuton|nyw lmbtn  nyw sawt wlz
+Cowra	-33.84	148.70	02/12350	kaula|kaura
+Norman Gardens	-23.33	150.53	04/36370
+West Hoxton	-33.93	150.83	02/14900
+Little Mountain	-26.78	153.09	04/36720
+Aveley	-31.78	115.99	08/58050
+Pascoe Vale South	-37.74	144.95	07/25250
+Heathmont	-37.83	145.25	07/24410
+Malvern	-37.86	145.03	07/26350
+Wyoming	-33.40	151.36	02/11650
+Mount Pritchard	-33.90	150.90	02/12850
+Rose Bay	-33.87	151.27	02/18500	mei gui wan|rwz byy
+Roseville	-33.78	151.18	02/14500
+Success	-32.14	115.85	08/51820
+Macleod	-37.72	145.07	07/20660
+Bondi	-33.89	151.26	02/18050	bang di|bwndyy
+Sebastopol	-37.59	143.84	07/20570
+Keilor Downs	-37.72	144.81	07/21180
+Spearwood	-32.11	115.78	08/51820
+Chapel Hill	-27.50	152.95	04/31000
+East Victoria Park	-31.99	115.90	08/58510
+Oakleigh South	-37.92	145.09	07/24970
+Parkes	-33.14	148.18	02/16200	pa ke si
+Newtown	-38.15	144.34	07/22750
+Noosaville	-26.40	153.07	04/35740
+Moree	-29.46	149.84	02/15300
+Matraville	-33.96	151.23	02/16550	mtrwwyl
+Leumeah	-34.05	150.83	02/11500
+Murrumbeena	-37.90	145.07	07/22310
+Gunnedah	-30.98	150.26	02/13550	Gunnendah
+Edensor Park	-33.88	150.88	02/12850
+Salisbury North	-34.75	138.63	05/47140
+Kensington	-37.79	144.93	07/24600
+Fortitude Valley	-27.46	153.03	04/31000	Fortitjud Vali
+Subiaco	-31.95	115.83	08/57980
+Kippa-Ring	-27.23	153.08	04/35010
+Redlynch	-16.93	145.70	04/32080
+Cairnlea	-37.76	144.79	07/21180
+Bondi Junction	-33.89	151.25	02/18050
+Stirling	-31.88	115.81	08/57910
+Flagstaff Hill	-35.05	138.58	05/45340
+Moorebank	-33.94	150.96	02/14900
+Greenfields	-32.52	115.76	08/55110
+Lindfield	-33.78	151.17	02/14500
+Doveton	-37.99	145.24	07/21610
+Raceview	-27.63	152.78	04/33960
+Nowra	-34.88	150.60	02/16950	Novra|Nowra-Bomaderry|bldt nawra|nao la|naura|nawra  astralya|nwwra|nwwra  yyny gwnyy wlz
+Haymarket	-33.88	151.21	02/17200	hyymrqt|xi shi
+Chirnside Park	-37.74	145.31	07/27450
+Ringwood North	-37.80	145.23	07/24410
+Sunshine	-37.78	144.83	07/21180
+Chadstone	-37.89	145.10	07/24970
+Glenfield	-33.97	150.90	02/11500
+Mooloolaba	-26.68	153.12	04/36720	Alexandra-Mooloolaba|Mululaba
+Newtown	-27.56	151.93	04/36910
+Wavell Heights	-27.39	153.05	04/31000
+Mount Evelyn	-37.78	145.38	07/27450	Evelyn
+Brisbane central business district	-27.47	153.03	04/31000	Brisbane CBD
+Hastings	-38.30	145.18	07/25340
+Rye	-38.39	144.81	07/25340
+Carseldine	-27.35	153.02	04/31000
+Pimpama	-27.82	153.30	04/33430	Pimpana
+Artarmon	-33.82	151.18	02/18250	Artarman
+Maidstone	-37.78	144.87	07/24330
+Moe	-38.18	146.26	07/23810	Moi|Yallourn|moui|mw  wyktwrya
+Portland	-38.35	141.60	07/22410	Portlend
+Armadale	-37.86	145.02	07/26350
+Brighton	-27.30	153.06	04/31000
+Hunters Hill	-33.83	151.15	02/14100	Hunter's Hill
+Strathpine	-27.30	152.99	04/35010
+Coolum Beach	-26.53	153.09	04/36720	Coolum
+Braybrook	-37.79	144.85	07/24330
+Greenwood	-31.83	115.80	08/54170
+Benalla	-36.55	145.98	07/21010	Benala|bei na la|bnala|bynala
+Joondalup	-31.74	115.77	08/54170	jun da le|jwndalwp
+Medowie	-32.74	151.87	02/16400
+Beecroft	-33.75	151.06	02/14000	Bee Croft
+Kings Langley	-33.75	150.94	02/10750
+Lurnea	-33.94	150.90	02/14900
+West End	-27.48	153.01	04/31000	Ouest Ent
+Annandale	-33.88	151.17	02/14170
+Montmorency	-37.72	145.12	07/20660
+Tapping	-31.72	115.80	08/58760
+Jerrabomberra	-35.38	149.20	02/16490
+Bardon	-27.46	152.98	04/31000
+Bass Hill	-33.90	151.00	02/11570
+Five Dock	-33.87	151.13	02/11520
+Mayfield	-32.90	151.74	02/15900
+Plumpton	-33.75	150.84	02/10750
+Vaucluse	-33.86	151.28	02/18500
+Greenslopes	-27.51	153.05	04/31000
+Boondall	-27.35	153.06	04/31000	Crab Tree Station
+Banksia Grove	-31.70	115.81	08/58760
+Collingwood	-37.80	144.99	07/27350
+Upper Mount Gravatt	-27.56	153.08	04/31000
+Springwood	-27.61	153.13	04/34590
+Kirrawee	-34.04	151.07	02/17150
+Kedron	-27.40	153.03	04/31000
+Woodvale	-31.79	115.80	08/54170
+Andergrove	-21.08	149.18	04/34770
+Stanhope Gardens	-33.72	150.93	02/10750
+Macquarie Park	-33.78	151.13	02/16700	mai jue li gong yuan
+Newport	-33.66	151.31	02/15990	nyupoto|nyw pwrt  nyw sawt wlz
+Karrinyup	-31.87	115.78	08/57910
+Currumbin Waters	-28.15	153.47	04/33430
+Tweed Heads	-28.18	153.55	02/17550	Tuid Kheds|Tvid Kheds|Tweed|di wei de jia|twwyd hyds
+Benowa	-28.01	153.39	04/33430
+Alfredton	-37.57	143.82	07/20570
+Georges Hall	-33.91	150.99	02/11570
+Athelstone	-34.87	138.70	05/40910	Atelston|ya bu shi dun
+Chipping Norton	-33.92	150.96	02/14900
+Berala	-33.87	151.03	02/12380
+Runaway Bay	-27.91	153.40	04/33430
+Beaumont Hills	-33.70	150.94	02/17420
+Atwell	-32.14	115.87	08/51820
+North Bondi	-33.89	151.28	02/18050
+Ballina	-28.86	153.57	02/10250	West Ballina
+Beechboro	-31.87	115.94	08/58050
+Harrisdale	-32.11	115.94	08/50210
+Piara Waters	-32.13	115.92	08/50210
+Biggera Waters	-27.93	153.40	04/33430
+Wattle Grove	-33.95	150.94	02/14900
+Zillmere	-27.36	153.04	04/31000
+Wellard	-32.27	115.83	08/54830
+Ayr	-19.57	147.41	04/31900
+Kelso	-33.42	149.60	02/10470	klsw  nyw sawt wlz
+Melton West	-37.68	144.57	07/24650
+Salisbury East	-34.79	138.65	05/47140
+Kenmore	-27.51	152.94	04/31000	Kenmor
+Greenwith	-34.77	138.71	05/47700
+Everton Park	-27.41	152.99	04/31000
+Broadbeach	-28.03	153.43	04/33430
+Bradbury	-34.09	150.82	02/11500
+Gisborne	-37.49	144.59	07/24130	gizubon|gysbwrn  wyktwrya
+Belrose	-33.74	151.21	02/15990
+Dalyellup	-33.41	115.62	08/51400
+Bonnyrigg	-33.89	150.89	02/12850
+Golden Square	-36.77	144.25	07/22620
+Magill	-34.91	138.67	05/40910
+Ingle Farm	-34.83	138.63	05/47140
+Girrawheen	-31.84	115.84	08/58760
+South Brisbane	-27.48	153.02	04/31000
+Parkwood	-27.95	153.36	04/33430
+Bayswater North	-37.83	145.28	07/24410
+Frenchville	-23.35	150.54	04/36370
+Leeton	-34.55	146.40	02/14750	Liton
+Sunnybank	-27.58	153.06	04/31000	sen ni ban ke
+Fremantle	-32.06	115.75	08/53430	Frimantl|frymantl|fu li man te er|furimantoru|peulimaenteul
+Rosanna	-37.74	145.07	07/20660
+Scarborough	-27.20	153.11	04/35010
+Mount Louisa	-19.27	146.75	04/37010
+Mansfield	-27.54	153.10	04/31000
+Mareeba	-16.99	145.42	04/34880
+Freshwater	-33.78	151.29	02/15990	Harbord
+Yanchep	-31.55	115.63	08/58760	Yancher
+Mosman Park	-32.01	115.76	08/55740
+Ferny Hills	-27.40	152.94	04/35010
+Rozelle	-33.86	151.17	02/14170
+Kardinya	-32.07	115.81	08/55320
+Cable Beach	-17.96	122.21	08/50980
+Huntingdale	-32.08	115.97	08/53780
+Douglas	-19.32	146.75	04/37010
+Homebush West	-33.86	151.07	02/17100
+Brighton-Le-Sands	-33.96	151.15	02/10500
+North Perth	-31.93	115.85	08/58570
+Kearneys Spring	-27.60	151.94	04/36910
+Ararat	-37.29	142.93	07/20260	Araratas|Ararato|Butingitch|ararat  wyktwrya|ya la la te
+Petrie	-27.27	152.98	04/35010
+Victoria Park	-31.98	115.91	08/58510
+Lynbrook	-38.06	145.26	07/21610
+Forbes	-33.38	148.01	02/12900	Forbs
+Oakleigh	-37.90	145.09	07/24970
+Quinns Rocks	-31.67	115.70	08/58760
+Moss Vale	-34.55	150.37	02/18350
+Harristown	-27.58	151.93	04/36910
+Annandale	-19.32	146.79	04/37010
+Kangaroo Point	-27.48	153.04	04/31000
+Emu Plains	-33.75	150.67	02/16350
+Thornleigh	-33.73	151.08	02/14000
+Thurgoona	-36.04	147.00	02/10050
+Mitchelton	-27.42	152.97	04/31000
+Springwood	-33.70	150.55	02/10900
+Chelsea	-38.05	145.12	07/23430
+Oxley	-27.55	152.98	04/31000
+Algester	-27.61	153.03	04/31000
+Wollstonecraft	-33.83	151.19	02/15950
+Ormond	-37.90	145.04	07/22310
+Wakerley	-27.48	153.16	04/31000
+Bentley	-32.00	115.92	08/51330
+Howrah	-42.89	147.41	06/61410
+Paddington	-27.46	153.00	04/31000
+Mooroopna	-36.40	145.35	07/22830	Murupna
+Box Hill South	-37.83	145.12	07/26980
+Delahey	-37.72	144.78	07/21180
+Colyton	-33.78	150.80	02/16350
+Darley	-37.66	144.44	07/25150
+Bridgeman Downs	-27.36	152.99	04/31000
+Mango Hill	-27.24	153.02	04/35010
+Katoomba	-33.72	150.31	02/10900	Katumba|katounba|katuba|katwmba
+Gladstone Park	-37.69	144.89	07/23270
+Coolangatta	-28.17	153.53	04/33430
+Strathmore	-37.74	144.92	07/25060
+Hope Valley	-34.83	138.70	05/47700
+Norlane	-38.10	144.35	07/22750
+Gorokan	-33.26	151.51	02/11650
+Tweed Heads South	-28.20	153.54	02/17550
+Clontarf	-27.25	153.08	04/35010
+Derrimut	-37.79	144.77	07/21180
+Berkeley Vale	-33.35	151.43	02/11650
+Forestville	-33.77	151.21	02/15990
+Karabar	-35.38	149.23	02/16490
+Beenleigh	-27.71	153.20	04/34590
+Bargara	-24.81	152.46	04/31820
+Eaton	-33.32	115.71	08/52660
+Doubleview	-31.90	115.78	08/57910
+Taringa	-27.49	152.98	04/31000
+Lesmurdie	-32.00	116.05	08/54200
+Rangeville	-27.58	151.98	04/36910
+Salisbury	-34.77	138.63	05/47140	salysbwry  sawt astralya|shu shi ba li|soruzuberi
+Campbelltown	-34.88	138.67	05/40910	Cambelltown|Kempbeltaun|Rostrevor|jin bao cheng
+Kings Park	-37.73	144.78	07/21180
+Clyde North	-38.12	145.33	07/21610	North Clyde
+Mount Sheridan	-16.99	145.73	04/32080
+Horsley	-34.49	150.78	02/18450
+Skye	-38.11	145.22	07/22170
+Abbotsford	-37.80	145.00	07/27350
+Mirrabooka	-31.86	115.87	08/57910
+Alexandria	-33.90	151.20	02/17200
+West Busselton	-33.66	115.32	08/51260
+South Bunbury	-33.35	115.63	08/51190
+Bella Vista	-33.74	150.95	02/17420
+North Sydney	-33.84	151.21	02/15950	Noard Sydney|Noord Sydney|Pak Sydney|nosushidoni
+Tingalpa	-27.47	153.13	04/31000
+Narrabeen	-33.71	151.30	02/15990
+Charters Towers	-20.08	146.26	04/32310	Charters-Tauehrs
+Petersham	-33.89	151.15	02/14170
+Kuraby	-27.61	153.09	04/31000
+Claremont	-31.98	115.78	08/51750	Klermont|ke lai meng|kureamonto
+Mordialloc	-38.00	145.08	07/23430
+Innaloo	-31.89	115.80	08/57910
+Melton	-37.68	144.59	07/24650
+Holland Park	-27.52	153.07	04/31000
+Aintree	-37.72	144.67	07/24650
+Andrews Farm	-34.68	138.66	05/45680
+Ashburton	-37.87	145.08	07/21110
+Padbury	-31.81	115.77	08/54170
+Canterbury	-37.82	145.08	07/21110
+Cloverdale	-31.96	115.94	08/50490
+Highfields	-27.46	151.95	04/36910
+North Rocks	-33.77	151.02	02/16260
+Kosciuszko National Park	-36.26	148.48	02/17040
+Bentley Park	-17.00	145.74	04/32080
+Thornton	-32.78	151.63	02/15050
+Kingscliff	-28.26	153.58	02/17550
+Rouse Hill	-33.68	150.92	02/17420
+Meadow Springs	-32.50	115.75	08/55110
+Narrabri	-30.32	149.78	02/15750	na la bu lai
+Kilmore	-37.30	144.95	07/24850	jie mo zhen|qi mo zhen
+Erskineville	-33.90	151.19	02/17200
+Noranda	-31.87	115.90	08/50420
+Alexander Heights	-31.83	115.87	08/58760
+Narara	-33.40	151.34	02/11650
+Broadbeach Waters	-28.03	153.43	04/33430
+Maryborough	-37.05	143.74	07/21670	Mehriboro|ma li bo lei|marybwrwh
+Cameron Park	-32.91	151.61	02/14650
+Eatons Hill	-27.34	152.96	04/35010
+Chippendale	-33.89	151.20	02/17200	zypndyyl
+North Adelaide	-34.91	138.59	05/40070
+Deniliquin	-35.53	144.95	02/12730	South Deniliquin
+Patterson Lakes	-38.07	145.14	07/23430
+Mandurah city centre	-32.53	115.73	08/55110
+Boronia Heights	-27.69	153.02	04/34590
+Balgowlah	-33.79	151.26	02/15990
+Kelvin Grove	-27.45	153.01	04/31000
+Rosemeadow	-34.10	150.79	02/11500
+Flemington	-37.79	144.92	07/25060
+Swan View	-31.88	116.05	08/56090
+Collaroy	-33.73	151.30	02/15990	Collaroy Beach
+Irymple	-34.24	142.17	07/24780	arympl  wyktwrya|yi lin pu er
+Floreat	-31.94	115.79	08/51310
+Wagga Wagga	-35.13	147.35	02/17750	Uaga Uaga|Uoaqqa-Uoaqqa|Uogga Uogga|Uogga-Uogga|Vaga Vaga|Vagga-Vagga|Voga Voga|Wagga|uaga-uaga|uogauoga|vagga vagga|waga waga
+Ocean Reef	-31.76	115.74	08/54170
+Marayong	-33.75	150.89	02/10750
+Tamborine Mountain	-27.97	153.20	04/36510	Mount Tamborine
+Croydon North	-37.77	145.29	07/24410
+Bli Bli	-26.62	153.04	04/36720
+Rostrevor	-34.89	138.69	05/40910
+Knoxfield	-37.89	145.25	07/23670
+Lilyfield	-33.87	151.17	02/14170
+Lalor Park	-33.76	150.93	02/10750
+Yarrawonga	-36.02	146.00	07/24900	Jarravonga
+Claremont	-42.78	147.25	06/62610
+Blackburn North	-37.81	145.15	07/26980
+Bull Creek	-32.06	115.86	08/55320
+Stanmore	-33.89	151.16	02/14170
+Wynn Vale	-34.80	138.69	05/47700
+Narre Warren North	-37.98	145.32	07/21610
+Atherton	-17.27	145.48	04/36820	Aterton
+Margaret River	-33.96	115.08	08/50280	Margaret|ma ge li te he
+Gordon	-33.76	151.15	02/14500
+Greenbank	-27.72	152.98	04/34590
+Hughesdale	-37.90	145.08	07/24970
+Coburg North	-37.73	144.96	07/25250
+Berkeley	-34.48	150.85	02/18450
+Harrison	-35.20	149.16	01
+Cromer	-33.73	151.27	02/15990
+Fairfield Heights	-33.86	150.94	02/12850
+Castlemaine	-37.07	144.22	07/25430	Kaslmejn|ka suo man|kstlmayn  wyktwrya|kyassurumein
+Warners Bay	-32.97	151.65	02/14650
+Maryland	-32.88	151.66	02/15900
+Dural	-33.68	151.02	02/17420
+Gymea	-34.04	151.09	02/17150
+Airport West	-37.72	144.88	07/25060
+Gordon	-35.46	149.08	01
+Clarinda	-37.94	145.10	07/23430
+Acacia Ridge	-27.58	153.03	04/31000
+Durack	-27.59	152.99	04/31000
+Torquay	-25.28	152.88	04/33220
+Mermaid Beach	-28.04	153.43	04/33430
+Ultimo	-33.88	151.20	02/17200
+Collie	-33.36	116.16	08/51890
+Noble Park North	-37.95	145.19	07/22670
+Beckenham	-32.02	115.96	08/53780
+Healesville	-37.65	145.52	07/27450	Khilsvill|xi lei shi wei lei
+Heidelberg	-37.75	145.07	07/20660
+Mount Hawthorn	-31.92	115.84	08/58570
+Bruce	-35.24	149.09	01
+Chinchilla	-26.74	150.63	04/37310
+Wanniassa	-35.40	149.09	01
+Margate	-27.25	153.10	04/35010
+Cairns North	-16.90	145.76	04/32080
+Ambarvale	-34.09	150.80	02/11500
+Mindarie	-31.69	115.71	08/58760
+Yangebup	-32.12	115.82	08/51820
+Beacon Hill	-33.75	151.26	02/15990
+Bonnyrigg Heights	-33.89	150.87	02/12850
+Loganlea	-27.68	153.13	04/34590
+Beeliar	-32.13	115.81	08/51820
+Blaxland	-33.75	150.60	02/10900
+Summer Hill	-33.89	151.14	02/14170
+Aspendale	-38.03	145.10	07/23430
+Fairy Meadow	-34.39	150.89	02/18450
+Camira	-27.63	152.92	04/33960
+Woollahra	-33.89	151.24	02/18500
+Windsor	-37.85	144.99	07/26350
+Beaconsfield	-38.05	145.37	07/21450	Bekonsfild
+Warriewood	-33.69	151.30	02/15990
+Clifton Springs	-38.16	144.56	07/22750	Klifton Springs
+Spring Hill	-27.46	153.02	04/31000
+East Fremantle	-32.04	115.77	08/53150	Ist Frimantl|Ist-Frimantl|dong fu li man te er|frmntl alshrqyt|frmntl shrqy  astralyay ghrby
+Illawong	-34.00	151.03	02/17150
+Canterbury	-33.91	151.12	02/11570	kyantaraberi
+Pennant Hills	-33.74	151.07	02/14000
+Riverstone	-33.68	150.87	02/10750
+Cornubia	-27.67	153.22	04/34590	Cornubia Park
+Kalamunda	-31.97	116.06	08/54200	kalamnda|kalamuda|kalamunida|karamunda
+Miami	-28.07	153.44	04/33430
+Narellan Vale	-34.05	150.74	02/11450
+Pooraka	-34.82	138.63	05/47140
+Ashwood	-37.87	145.11	07/24970
+Pendle Hill	-33.80	150.96	02/12380	Pendle Hills
+Sorrento	-31.83	115.75	08/54170
+Hamilton	-27.44	153.06	04/31000
+Cabramatta West	-33.89	150.91	02/12850
+Cottesloe	-31.99	115.76	08/52170	ke te si luo
+Safety Bay	-32.30	115.74	08/57490
+McDowall	-27.38	152.99	04/31000
+Roma	-26.57	148.79	04/34860	luo ma
+Killarney Vale	-33.36	151.46	02/11650
+Rothwell	-27.21	153.05	04/35010
+Kyabram	-36.31	145.05	07/21370
+Mooroobool	-16.93	145.73	04/32080
+Murwillumbah	-28.33	153.39	02/17550
+Kaleen	-35.22	149.11	01
+Belmont	-33.03	151.66	02/14650
+Parkville	-37.78	144.95	07/24600
+Phillip Island	-38.48	145.23	07/20740
+Dunlop	-35.19	149.02	01
+Blakeview	-34.68	138.71	05/45680
+Noosa Heads	-26.39	153.09	04/35740	Noosa|nwsa hdz  kwyynzlnd
+Yeppoon	-23.13	150.74	04/34530	Eppun
+Collingwood Park	-27.61	152.86	04/33960
+Sanctuary Point	-35.10	150.63	02/16950
+Bongaree	-27.08	153.16	04/35010	Bribie
+Merrimac	-28.05	153.37	04/33430
+Gatton	-27.56	152.28	04/34580	jia dun
+Carramar	-31.69	115.77	08/58760
+Urraween	-25.30	152.82	04/33220
+Seaforth	-33.80	151.24	02/15990
+Windsor	-27.44	153.03	04/31000
+Oakhurst	-33.74	150.84	02/10750
+Mount Colah	-33.68	151.12	02/14000
+Kooringal	-35.14	147.38	02/17750
+Darch	-31.81	115.85	08/58760
+Tugun	-28.15	153.50	04/33430
+Bathurst city centre	-33.42	149.58	02/10470
+Gordonvale	-17.10	145.78	04/32080
+Wentworth Point	-33.83	151.07	02/16260
+Middle Ridge	-27.61	151.97	04/36910
+Cecil Hills	-33.89	150.85	02/14900
+Yamba	-29.44	153.36	02/11730
+Nicholls	-35.19	149.10	01
+Kyneton	-37.24	144.45	07/24130	Kajnton|kai en dun (wei duo li ya sheng)|kayntwn|qnyytwn
+Blackmans Bay	-43.00	147.32	06/63610	Blackman Bay
+Peregian Springs	-26.49	153.08	04/36720
+Eastlakes	-33.93	151.21	02/10500
+Tuart Hill	-31.90	115.83	08/57910
+McKinnon	-37.91	145.04	07/22310
+Berserker	-23.36	150.52	04/36370
+Bonbeach	-38.07	145.12	07/23430
+Cammeray	-33.82	151.22	02/15950
+Howard Springs	-12.50	131.04	03/72300
+Allambie Heights	-33.77	151.25	02/15990
+Cairns City	-16.92	145.77	04/32080
+Kiama	-34.67	150.85	02/14400
+Albion Park Rail	-34.57	150.79	02/16900	albywn park ryl  nyw sawt wlz
+Belmont	-31.94	115.93	08/50490	berumonto|blmwnt
+Homebush	-33.87	151.08	02/17100	hompus
+Geelong West	-38.14	144.35	07/22750
+Currambine	-31.73	115.75	08/54170
+Viewbank	-37.74	145.09	07/20660
+Dallas	-37.67	144.94	07/23270
+Whyalla Norrie	-33.03	137.54	05/48540
+Kewdale	-31.98	115.95	08/50490
+Botanic Ridge	-38.14	145.27	07/21610
+Palmyra	-32.05	115.79	08/55320
+Kinross	-31.72	115.74	08/54170
+Keperra	-27.41	152.95	04/31000
+Tullamarine	-37.70	144.88	07/23270	twlhmryn
+Mount Cotton	-27.63	153.23	04/36250	Maunt Kotton
+Carina Heights	-27.51	153.09	04/31000
+Gymea Bay	-34.05	151.09	02/17150
+Eltham North	-37.70	145.15	07/25710	North Eltham
+Beerwah	-26.86	152.96	04/36720
+Springfield	-27.65	152.92	04/33960
+Griffin	-27.27	153.04	04/35010
+Stafford Heights	-27.39	153.01	04/31000
+Paradise	-34.87	138.67	05/40910
+Macgregor	-35.21	149.01	01
+Pottsville	-28.39	153.56	02/17550
+Bonner	-35.16	149.14	01
+Applecross	-32.02	115.83	08/55320
+Arana Hills	-27.40	152.96	04/35010
+Cooloongup	-32.30	115.78	08/57490
+Cambridge Park	-33.75	150.72	02/16350
+Bellbird Park	-27.64	152.89	04/33960
+South Tamworth	-31.11	150.92	02/17310
+Belconnen	-35.24	149.07	01	Belkonnen
+Kew East	-37.80	145.05	07/21110
+Cootamundra	-34.64	148.03	02/13510	Cootamundry|Kutamundra|kwtamwndra
+Wolli Creek	-33.93	151.15	02/10500
+Bulimba	-27.45	153.06	04/31000
+Kialla	-36.45	145.41	07/22830
+Williams Landing	-37.86	144.74	07/27260
+Clifton Hill	-37.79	145.00	07/27350
+Whyalla Stuart	-33.02	137.52	05/48540
+Newborough	-38.17	146.29	07/23810
+Montrose	-37.82	145.35	07/27450
+Reedy Creek	-28.11	153.40	04/33430
+Goondiwindi	-28.55	150.31	04/33610	Gundivindi|gundiuindi
+Modbury Heights	-34.81	138.69	05/47700
+Rydalmere	-33.81	151.04	02/16260
+Lysterfield	-37.93	145.30	07/27450
+Currimundi	-26.77	153.12	04/36720
+Daisy Hill	-27.63	153.16	04/34590
+Flinders	-34.58	150.86	02/16900
+Cooma	-36.24	149.12	02/17040	Comma|Kuma
+Bronte	-33.90	151.27	02/18050
+St Helens Park	-34.10	150.81	02/11500
+Jindabyne	-36.42	148.62	02/17040	Jinderboine|Village of Jindabyne
+Mount Pleasant	-32.04	115.85	08/55320
+Merrylands West	-33.83	150.97	02/12380
+Heathridge	-31.76	115.76	08/54170
+Nambucca Heads	-30.64	153.01	02/15700	Nambucca|Namoucca Heads
+Queens Park	-32.00	115.95	08/51330
+Northam	-31.65	116.67	08/56730
+Kariong	-33.44	151.29	02/11650
+Sheidow Park	-35.08	138.53	05/44060
+Upwey	-37.90	145.33	07/27450
+Bomaderry	-34.85	150.61	02/16950	Bomaderri|bo ma de li|bomaderi|bwmadry  astralya
+Narraweena	-33.76	151.28	02/15990
+South Mackay	-21.16	149.18	04/34770
+Paradise Point	-27.89	153.39	04/33430
+Newnham	-41.39	147.11	06/64010
+Haberfield	-33.88	151.14	02/14170
+Taigum	-27.34	153.04	04/31000
+Para Hills	-34.81	138.66	05/47140
+Ulladulla	-35.36	150.47	02/16950
+Bald Hills	-27.32	153.01	04/31000
+Yass	-34.84	148.91	02/18710	Jass
+Fairfield	-37.78	145.02	07/21890
+Willoughby	-33.80	151.20	02/18250
+City Beach	-31.93	115.76	08/51310
+Highland Park	-28.01	153.33	04/33430
+Yeppoon city centre	-23.13	150.74	04/34530
+Davoren Park	-34.69	138.67	05/45680
+Highbury	-34.85	138.70	05/47700
+Aspendale Gardens	-38.02	145.12	07/23430
+Oak Flats	-34.56	150.82	02/16900
+Roleystone	-32.11	116.07	08/50210
+Corrimal	-34.38	150.90	02/18450	Corrima
+Stafford	-27.41	153.01	04/31000
+Woodcroft	-33.76	150.88	02/10750
+Bicton	-32.03	115.78	08/55320
+Green Point	-33.44	151.37	02/11650
+Glenhaven	-33.70	151.00	02/17420
+Long Jetty	-33.36	151.49	02/11650
+Burpengary East	-27.14	153.00	04/35010
+Erskine Park	-33.81	150.80	02/16350
+Chermside West	-27.38	153.02	04/31000
+Concord West	-33.85	151.09	02/11520
+Wamberal	-33.42	151.45	02/11650
+Warilla	-34.55	150.86	02/16900
+Bundamba	-27.61	152.81	04/33960
+Beaudesert	-27.99	153.00	04/36510
+Yeronga	-27.52	153.02	04/31000
+Strathalbyn	-35.26	138.89	05/40220
+Oakleigh East	-37.90	145.12	07/24970	Eastoakleigh
+St Leonards	-33.82	151.20	02/15950	St. Leonards
+Carine	-31.85	115.78	08/57910
+Waterford West	-27.69	153.13	04/34590
+West Mackay	-21.15	149.16	04/34770
+South Wentworthville	-33.82	150.96	02/12380
+Byron Bay	-28.65	153.61	02/11350	Bajron Behj|Bajron-Bej|bai lun wan|baileonbei|khlyj bayrwn
+Franklin	-35.20	149.14	01
+Molendinar	-27.97	153.36	04/33430
+Sinnamon Park	-27.54	152.95	04/31000
+Bligh Park	-33.64	150.80	02/13800
+Woolloongabba	-27.49	153.04	04/31000
+Lennox Head	-28.79	153.59	02/10250
+Blue Haven	-33.21	151.50	02/11650
+Riverside	-41.42	147.05	06/65810
+Carlisle	-31.98	115.92	08/58510
+Queanbeyan	-35.35	149.23	02/16490	Kouinmpegian|Kuinbejan|Kuinbian|Kvenbejanas|Kvinbejan|Kvinbejana|Kvinbijan|Quenbeyan|khwin be yan|kkiyanpeyan|ku'i'ambayana|ku'inabiyena
+Belfield	-33.90	151.08	02/11570
+Wilson	-32.02	115.91	08/51330
+Underwood	-27.61	153.11	04/34590
+Tuncurry	-32.17	152.50	02/15240
+Holland Park West	-27.53	153.06	04/31000
+Wauchope	-31.46	152.73	02/16380
+Tweed Heads West	-28.19	153.52	02/17550
+Hamlyn Terrace	-33.25	151.48	02/11650
+Burton	-34.73	138.60	05/47140
+Braddon	-35.27	149.14	01	Brehddon
+Glenvale	-27.57	151.89	04/36910
+Seymour	-37.03	145.14	07/24850	Simor|seimoa|symwr|symwr  wyktwrya|xi mo
+Loganholme	-27.68	153.19	04/34590
+Helensburgh	-34.18	151.00	02/18450	Helensbourgh|Khelensburg
+Nuriootpa	-34.47	139.00	05/40310
+Pelican Waters	-26.83	153.10	04/36720
+Toormina	-30.35	153.09	02/11800	twrmyna  nyw sawt wlz
+Hornsby Heights	-33.67	151.09	02/14000
+Salisbury	-27.55	153.03	04/31000
+Attadale	-32.02	115.80	08/55320
+Auchenflower	-27.47	152.99	04/31000
+East Melbourne	-37.82	144.99	07/24600	Melbourne East
+Delacombe	-37.59	143.81	07/20570
+Hillvue	-31.13	150.91	02/17310
+Caloundra West	-26.81	153.11	04/36720
+Ulverstone	-41.16	146.18	06/60810	Ulverston
+Aubin Grove	-32.17	115.86	08/51820
+Northbridge	-33.81	151.22	02/18250
+Findon	-34.90	138.53	05/41060
+Carlton North	-37.79	144.97	07/27350
+Belmont North	-33.02	151.67	02/14650
+Tumut	-35.31	148.22	02/17080	T'jumut
+Glenelg North	-34.97	138.52	05/42600
+Narrabundah	-35.34	149.15	01
+Moama	-36.10	144.76	02/15520	Town of Moama
+South Grafton	-29.71	152.93	02/11730
+Wembley Downs	-31.91	115.77	08/57910
+Northgate	-34.86	138.63	05/45890
+Ropes Crossing	-33.73	150.79	02/10750
+Cobram	-35.92	145.64	07/24900	Kobram
+Hamlyn Heights	-38.12	144.33	07/22750
+Edgeworth	-32.93	151.62	02/14650
+Blakehurst	-33.99	151.11	02/12930
+Nambucca	-30.63	152.98	02/15700
+Oak Park	-37.72	144.92	07/25250
+Alkimos	-31.63	115.69	08/58760
+St Johns Park	-33.88	150.90	02/12850
+Norman Park	-27.48	153.06	04/31000
+Whittlesea	-37.51	145.12	07/27070	Uitlsi
+Biloela	-24.40	150.52	04/30370	Biloila
+Cannonvale	-20.28	148.70	04/37340	Deauville
+Midland	-31.89	116.01	08/58050	Midland Junction
+Wetherill Park	-33.84	150.90	02/12850
+Nelson Bay	-32.72	152.14	02/16400	Nel'son Behj|Nelson's Bay|Nelson’s Bay
+Bertram	-32.24	115.85	08/54830
+Gungahlin	-35.19	149.14	01
+Glen Innes	-29.73	151.74	02/13010
+Golden Beach	-26.82	153.12	04/36720
+Blackwater	-23.58	148.88	04/32270
+Manoora	-16.92	145.74	04/32080
+Highgate Hill	-27.49	153.02	04/31000
+Jannali	-34.02	151.06	02/17150
+Picnic Point	-33.98	151.00	02/11570
+Villawood	-33.88	150.98	02/11570
+Scoresby	-37.90	145.23	07/23670
+Westminster	-31.87	115.84	08/57910
+Manly Vale	-33.78	151.26	02/15990
+Trinity Beach	-16.79	145.70	04/32080
+Winmalee	-33.68	150.61	02/10900
+Fulham Gardens	-34.91	138.51	05/41060
+Kurri Kurri	-32.82	151.48	02/11720
+Albert Park	-37.84	144.95	07/25900	Almpert Park
+Bulli	-34.34	150.91	02/18450
+Klemzig	-34.88	138.64	05/45890	jin lin xi|klmzyg  astralyay jnwby|kuremujigu
+Heidelberg Heights	-37.74	145.06	07/20660
+Valley View	-34.84	138.66	05/47140
+New Town	-42.86	147.31	06/62810
+Dudley Park	-32.55	115.73	08/55110
+Burnside Heights	-37.73	144.75	07/24650
+Lindisfarne	-42.85	147.36	06/61410
+Seaford Rise	-35.19	138.48	05/45340
+Bushland Beach	-19.19	146.68	04/37010
+Centenary Heights	-27.59	151.96	04/36910
+Katherine	-14.47	132.26	03/72200	Kehtrin|kyasarin|qtryn
+East Toowoomba	-27.57	151.97	04/36910
+Black Rock	-37.97	145.02	07/20910
+Madeley	-31.81	115.83	08/58760
+East Albury	-36.08	146.93	02/10050
+Heathcote	-34.08	151.01	02/17150
+Salisbury Downs	-34.77	138.62	05/47140
+Wentworth Falls	-33.71	150.38	02/10900
+Thirroul	-34.32	150.92	02/18450
+Alderley	-27.43	153.00	04/31000
+Banksia Beach	-27.04	153.14	04/35010
+North Albury	-36.06	146.93	02/10050
+Whalan	-33.76	150.80	02/10750
+Lake Albert	-35.17	147.38	02/17750
+Cannington	-32.02	115.94	08/51330
+Wattle Grove	-32.01	116.00	08/54200
+Adamstown	-32.94	151.73	02/15900
+Niddrie	-37.74	144.89	07/25060
+Wilsonton	-27.54	151.92	04/36910
+Logan Central	-27.64	153.11	04/34590
+Emerald	-37.93	145.44	07/21450	Ehmerald
+Stawell	-37.06	142.78	07/25810	Stoehll
+Parmelia	-32.26	115.82	08/54830
+Raby	-34.02	150.82	02/11500
+Geelong city centre	-38.15	144.36	07/22750
+Lenah Valley	-42.87	147.28	06/62810
+Parkwood	-32.05	115.92	08/51330
+Naracoorte	-36.96	140.74	05/45090	Narakort
+Waitara	-33.71	151.10	02/17200
+Warwick Farm	-33.91	150.94	02/14900
+Greenwich	-33.84	151.18	02/14700
+North Narrabeen	-33.71	151.30	02/15990
+South Windsor	-33.62	150.80	02/13800
+Wurtulla	-26.76	153.13	04/36720
+Watson	-35.24	149.15	01
+Henley Beach	-34.92	138.49	05/41060
+Barrack Heights	-34.56	150.86	02/16900	barak hayts  nyw sawt wlz
+Everton Hills	-27.39	152.97	04/35010
+Cranbrook	-19.31	146.75	04/37010
+Moorabbin	-37.94	145.06	07/23430
+Munno Para West	-34.66	138.67	05/45680
+Bellmere	-27.08	152.89	04/35010
+Wynyard	-40.99	145.73	06/65410
+Bendigo city centre	-36.76	144.28	07/22620
+West Hobart	-42.88	147.31	06/62810
+Winthrop	-32.05	115.83	08/55320
+Norwood	-34.93	138.63	05/45290
+Burnside	-37.75	144.75	07/24650
+Mullaloo	-31.78	115.74	08/54170
+Clinton	-23.88	151.22	04/33360
+Hocking	-31.77	115.82	08/58760
+Westmeadows	-37.68	144.89	07/23270
+Eagle Vale	-34.04	150.81	02/11500
+Condon	-19.33	146.72	04/37010
+West Perth	-31.95	115.84	08/57080
+South Lake	-32.11	115.84	08/51820
+Ascot	-27.43	153.06	04/31000
+Naremburn	-33.82	151.20	02/18250
+Holsworthy	-33.98	150.97	02/14900
+Grange	-34.90	138.49	05/41060	grnj  astralyay jnwby|jia yun zhi
+Sefton	-33.89	151.01	02/11570
+Frankston North	-38.12	145.15	07/22170
+Bibra Lake	-32.10	115.82	08/51820
+Macgregor	-27.56	153.07	04/31000
+North Mackay	-21.12	149.18	04/34770
+Newington	-33.83	151.06	02/16260
+Harris Park	-33.82	151.01	02/16260
+East Brisbane	-27.48	153.04	04/31000
+Caulfield	-37.88	145.02	07/22310	Kolfild|kalfyld  wyktwrya|kao fei er de|kofirudo|kwlfyld|qwpyld
+Keilor	-37.72	144.83	07/21180
+Mittagong	-34.45	150.45	02/18350
+Flinders View	-27.65	152.77	04/33960
+Banyo	-27.38	153.08	04/31000
+Craigie	-31.79	115.77	08/54170
+Woodend	-37.35	144.53	07/24130	Uudend|uddoendo|wu deng|wwdnd  wyktwrya
+Alphington	-37.78	145.03	07/27350
+Fairlight	-33.80	151.27	02/15990
+Point Vernon	-25.26	152.82	04/33220
+Kewarra Beach	-16.78	145.68	04/32080
+Mount Warren Park	-27.73	153.21	04/34590
+St Andrews	-34.02	150.83	02/11500
+Edithvale	-38.04	145.11	07/23430
+Ferny Grove	-27.40	152.93	04/31000
+Toronto	-33.01	151.59	02/14650
+Ormiston	-27.52	153.25	04/36250
+Casey	-35.17	149.09	01
+Alstonville	-28.84	153.44	02/10250
+Hebersham	-33.75	150.82	02/10750
+Dromana	-38.33	144.96	07/25340
+Kenwick	-32.03	115.97	08/53780
+Allawah	-33.97	151.11	02/12930
+Main Beach	-27.98	153.43	04/33430
+Manunda	-16.92	145.75	04/32080
+Narwee	-33.95	151.07	02/11570
+Amaroo	-35.17	149.13	01
+Minchinbury	-33.79	150.83	02/10750
+Scone	-32.05	150.87	02/17620
+West Lakes	-34.87	138.49	05/41060
+North Nowra	-34.86	150.57	02/16950
+Hillcrest	-27.67	153.03	04/34590
+Calwell	-35.44	149.11	01
+Oatlands	-33.80	151.03	02/16260
+Worongary	-28.05	153.35	04/33430
+Coopers Plains	-27.56	153.04	04/31000
+Southside	-26.21	152.65	04/33620
+Hadfield	-37.71	144.94	07/25250
+West Melbourne	-37.81	144.95	07/24600	Melbourne West
+East Ballina	-28.86	153.59	02/10250
+Melville	-32.04	115.80	08/55320
+Palmwoods	-26.69	152.96	04/36720	Palmvudz
+Langford	-32.04	115.94	08/53780
+Fitzgibbon	-27.34	153.03	04/31000
+The Range	-23.39	150.50	04/36370
+Lawnton	-27.28	152.98	04/35010
+South Toowoomba	-27.57	151.95	04/36910
+Strathdale	-36.77	144.32	07/22620
+Eleebana	-32.99	151.64	02/14650
+Riverton	-32.03	115.90	08/51330
+Lockleys	-34.93	138.53	05/48410
+Kennington	-36.77	144.30	07/22620
+North Ward	-19.25	146.81	04/37010
+Ballarat Central	-37.56	143.85	07/20570
+Burdell	-19.25	146.70	04/37010
+Girraween	-33.80	150.94	02/12380
+Sarina	-21.42	149.22	04/34770
+Inglewood	-31.92	115.88	08/57910
+Lugarno	-33.98	151.04	02/12930
+Ruse	-34.07	150.84	02/11500
+Eaglehawk	-36.72	144.25	07/22620
+Shell Cove	-34.59	150.86	02/16900
+Heidelberg West	-37.74	145.04	07/20660
+Woolgoolga	-30.11	153.20	02/11800	Woogoolga|wwlgwlga
+Jamisontown	-33.77	150.68	02/16350
+South Granville	-33.86	151.01	02/12380
+Cannon Hill	-27.47	153.09	04/31000
+Brinsmead	-16.90	145.72	04/32080
+Modbury North	-34.83	138.67	05/47700
+Dawesville	-32.63	115.63	08/55110
+Bangor	-34.02	151.03	02/17150
+Ballarat East	-37.57	143.87	07/20570
+Maudsland	-27.95	153.27	04/33430
+Albanvale	-37.75	144.77	07/21180
+North Haven	-34.79	138.49	05/45890
+O'Connor	-35.26	149.11	01
+Bundaberg North	-24.85	152.35	04/31820
+Palmerston	-35.19	149.12	01
+Unanderra	-34.45	150.85	02/18450
+Balgownie	-34.40	150.88	02/18450
+South Coogee	-33.93	151.26	02/16550
+Richmond	-33.60	150.75	02/13800	li qi meng|lichimeondeu|richmondi|ritchimondo|rychmwnd  nyw sawt wlz|rytshmwnd
+Canberra City	-35.28	149.13	01
+Elermore Vale	-32.92	151.68	02/15900
+Kanahooka	-34.49	150.81	02/18450
+Valentine	-33.02	151.64	02/14650
+Telopea	-33.79	151.04	02/16260
+Hillsdale	-33.95	151.23	02/10500
+Leongatha	-38.48	145.95	07/26170	Leongata
+Tinana	-25.55	152.67	04/33220
+Mont Albert North	-37.80	145.11	07/26980
+Red Hill	-20.32	148.50	04/37340
+Booragoon	-32.04	115.83	08/55320
+Christies Beach	-35.14	138.47	05/40070
+Malabar	-33.96	151.25	02/16550
+Chelsea Heights	-38.03	145.13	07/23430
+Balaclava	-37.87	145.00	07/22310
+Red Hill	-27.45	153.00	04/31000
+Kilburn	-34.86	138.59	05/45890
+Mitchell Park	-35.01	138.56	05/44060
+Oyster Bay	-34.00	151.08	02/17150
+Stanthorpe	-28.65	151.93	04/36660	Stehntkhorp
+Cooranbong	-33.08	151.45	02/14650	Coorumbung
+Dundas Valley	-33.79	151.05	02/16260
+Warrandyte	-37.75	145.23	07/24210	fa lang dai tuo
+Bellbowrie	-27.56	152.88	04/31000
+New Norfolk	-42.78	147.06	06/61510	N'ju-Norfolk|nyw nwrfwlk|xin nuo fu ke
+Somerton Park	-35.00	138.52	05/42600
+Watsonia	-37.72	145.08	07/20660
+Woree	-16.95	145.75	04/32080
+East Cannington	-32.01	115.96	08/51330
+Bedford	-31.91	115.89	08/50420
+Wingham	-31.87	152.37	02/15240
+Albury	-36.07	146.92	02/10050	Olberi|Olberis|Town of Albury|aelbeoli|albry|albwry|ao er bo li|aylbry|oruberi
+Corowa	-36.00	146.39	02/12870
+Merriwa	-31.66	115.71	08/58760
+Abbotsford	-33.85	151.13	02/11520
+Moonah	-42.85	147.30	06/62610
+Modbury	-34.83	138.68	05/47700
+Monash	-35.42	149.09	01
+Aberglasslyn	-32.70	151.53	02/15050
+Red Cliffs	-34.31	142.19	07/24780	Red-Klifs
+Gawler East	-34.60	138.76	05/42030
+Enfield	-34.85	138.60	05/45890
+Strathfieldsaye	-36.81	144.35	07/22620
+Caboolture South	-27.09	152.95	04/35010
+North Tamworth	-31.08	150.92	02/17310
+East Tamworth	-31.09	150.94	02/17310
+Elizabeth Bay	-33.87	151.23	02/17200
+Darling Heights	-27.60	151.93	04/36910
+Beaconsfield	-21.09	149.17	04/34770	Bekonsfild
+West Tamworth	-31.10	150.91	02/17310
+Inverloch	-38.63	145.72	07/20740
+Currans Hill	-34.04	150.77	02/11450
+Bennett Springs	-31.86	115.95	08/58050
+Capel Sound	-38.37	144.88	07/25340
+Fairfield East	-33.87	150.97	02/12850
+Redwood Park	-34.81	138.71	05/47700
+Christie Downs	-35.13	138.50	05/45340
+South Hobart	-42.89	147.31	06/62810
+Adamstown Heights	-32.95	151.71	02/15900
+Normanhurst	-33.72	151.10	02/14000
+West Pymble	-33.77	151.13	02/14500	Pymble West
+Coolbellup	-32.08	115.81	08/51820
+Bannockburn	-38.05	144.17	07/22490
+Windsor Gardens	-34.87	138.65	05/45890
+Jindalee	-27.53	152.94	04/31000
+Waurn Ponds	-38.22	144.28	07/22750
+Tannum Sands	-23.95	151.37	04/33360
+Evatt	-35.21	149.07	01
+Glengowrie	-34.99	138.54	05/44060
+Caversham	-31.88	115.97	08/58050
+Middleton Grange	-33.92	150.84	02/14900
+Iluka	-31.74	115.73	08/54170
+Berowra Heights	-33.61	151.14	02/14000
+Curtin	-35.32	149.08	01
+Corlette	-32.72	152.11	02/16400
+Woongarrah	-33.24	151.48	02/11650
+Ocean Shores	-28.51	153.54	02/11350
+Enoggera	-27.43	152.97	04/31000	yi nuo gei la qu
+Glendenning	-33.75	150.85	02/10750
+Lake Munmorah	-33.20	151.58	02/11650
+Lithgow	-33.48	150.15	02/14870	Lightgow|Litgou|Litgova|Lithnkoou|li si ge|likkau|liseugou|lith kow|lithago|lithagu|lithgo|lithgov
+Glenfield Park	-35.14	147.33	02/17750
+Salisbury Heights	-34.76	138.68	05/47140
+Jordan Springs	-33.72	150.73	02/16350
+Bullsbrook	-31.67	116.00	08/58050
+South Hurstville	-33.98	151.11	02/12930
+Warradale	-35.00	138.53	05/44060
+Lyneham	-35.24	149.13	01
+Greenfield Park	-33.87	150.89	02/12850
+Singleton	-32.57	151.17	02/17000	Singlton
+Hampton East	-37.94	145.03	07/20910
+Boambee East	-30.35	153.07	02/11800
+Ainslie	-35.26	149.14	01
+Teneriffe	-27.46	153.05	04/31000
+Calliope	-24.01	151.20	04/33360
+Campbell	-35.29	149.15	01
+Fletcher	-32.87	151.64	02/15900
+Maffra	-37.97	146.98	07/26810	Mafra
+Seddon	-37.81	144.89	07/24330
+Chisholm	-35.41	149.13	01
+Edens Landing	-27.70	153.17	04/34590
+Kallaroo	-31.79	115.75	08/54170
+Lisarow	-33.38	151.37	02/11650
+Elizabeth Downs	-34.70	138.69	05/45680
+East Lismore	-28.83	153.29	02/14850
+Tahmoor	-34.22	150.59	02/18400
+Port Kembla	-34.48	150.90	02/18450
+Carey Park	-33.35	115.65	08/51190
+Laverton	-37.86	144.77	07/23110	lai wo dun|lavertom
+Park Avenue	-23.35	150.52	04/36370
+Glass House Mountains	-26.90	152.95	04/36720
+Bell Park	-38.11	144.34	07/22750
+New Auckland	-23.88	151.24	04/33360
+West Beach	-34.95	138.51	05/48410
+Kenthurst	-33.66	151.01	02/17420
+Dunsborough	-33.61	115.10	08/51260
+Tumbi Vmbi	-33.37	151.45	02/11650
+Campbellfield	-37.66	144.96	07/23270
+Merbein	-34.17	142.07	07/24780
+Conder	-35.46	149.10	01
+Gregory Hills	-34.03	150.77	02/11450
+Forest Lodge	-33.88	151.18	02/17200
+Swansea	-33.09	151.64	02/14650
+Pemulwuy	-33.82	150.92	02/12380
+Robertson	-27.57	153.06	04/31000
+Avoca	-24.88	152.31	04/31820
+Schofields	-33.72	150.87	02/10750
+Worrigee	-34.90	150.63	02/16950
+Prospect Vale	-41.48	147.10	06/64210
+Seabrook	-37.88	144.76	07/23110
+Mont Albert	-37.82	145.11	07/26980
+Glen Huntly	-37.89	145.04	07/22310
+Guildford West	-33.85	150.96	02/12380
+Nairne	-35.03	138.91	05/44550
+Millicent	-37.59	140.35	05/48340
+Falcon	-32.58	115.66	08/55110
+North Richmond	-33.58	150.72	02/13800
+Russell Lea	-33.86	151.14	02/11520
+Corinda	-27.54	152.98	04/31000
+Heritage Park	-27.68	153.06	04/34590
+Glenbrook	-33.77	150.62	02/10900
+Aitkenvale	-19.30	146.77	04/37010
+Regents Park	-33.88	151.02	02/11570
+Redcliffe	-31.94	115.95	08/50490
+Rosebud West	-38.36	144.88	07/25340
+West Kempsey	-31.06	152.83	02/14350
+Karama	-12.40	130.92	03/71000
+Hazelbrook	-33.72	150.46	02/10900
+Maiden Gully	-36.75	144.21	07/22620
+Carnarvon	-24.88	113.66	08/51540
+Gosford	-33.42	151.34	02/11650
+Boulder	-30.78	121.49	08/54280
+Banks	-35.47	149.10	01
+Hamersley	-31.85	115.81	08/57910
+Griffith	-35.33	149.14	01
+Kiama Downs	-34.63	150.85	02/14400
+Beaconsfield	-32.07	115.76	08/53430
+Lakes Entrance	-37.87	148.00	07/22110
+Augustine Heights	-27.66	152.88	04/33960
+South West Rocks	-30.89	153.04	02/14350
+Yamanto	-27.66	152.74	04/33960
+Mansfield	-37.05	146.09	07/24250
+Croydon Hills	-37.77	145.27	07/24410
+Sandhurst	-38.08	145.21	07/22170
+Sandgate	-27.32	153.07	04/31000
+Junee	-34.87	147.58	02/14300
+Cashmere	-27.30	152.91	04/35010
+Lambton	-32.92	151.70	02/15900
+Newmarket	-27.44	153.01	04/31000
+Mount Warrigal	-34.55	150.84	02/16900
+South Kalgoorlie	-30.77	121.47	08/54280
+St James	-32.00	115.91	08/58510
+Bell Post Hill	-38.10	144.32	07/22750
+Leura	-33.72	150.33	02/10900
+Ettalong Beach	-33.51	151.33	02/11650
+Hawthorne	-27.47	153.06	04/31000
+Avenell Heights	-24.89	152.37	04/31820
+Wonthaggi	-38.61	145.59	07/20740
+Salamander Bay	-32.72	152.08	02/16400
+Hammond Park	-32.17	115.85	08/51820
+St Albans Park	-38.19	144.39	07/22750
+Willagee	-32.05	115.81	08/55320
+White Rock	-16.97	145.76	04/32080
+Cowes	-38.45	145.24	07/20740
+Flinders Park	-34.91	138.54	05/41060
+Brooklyn Park	-34.93	138.54	05/48410
+Lethbridge Park	-33.74	150.80	02/10750
+Croydon South	-37.82	145.28	07/24410
+The Vines	-31.75	116.00	08/58050
+Warrawong	-34.48	150.89	02/18450
+Doolandella	-27.61	152.99	04/31000
+West Wollongong	-34.42	150.86	02/18450
+Pinjarra	-32.63	115.87	08/56230
+Wakeley	-33.87	150.91	02/12850
+Picton	-34.17	150.61	02/18400
+Newton	-34.88	138.68	05/40910
+Churchill	-38.31	146.41	07/23810
+Northfield	-34.85	138.63	05/45890
+Claremont Meadows	-33.78	150.75	02/16350
+Oran Park	-34.01	150.74	02/11450
+Oakey	-27.43	151.72	04/36910
+Prospect	-33.80	150.91	02/10750
+Newstead	-41.44	147.16	06/64010
+Kawungan	-25.30	152.85	04/33220
+Collaroy Plateau	-33.73	151.29	02/15990
+Warranwood	-37.77	145.25	07/24410
+Parkside	-34.95	138.61	05/47980
+Tanah Merah	-27.67	153.17	04/34590
+Metford	-32.76	151.61	02/15050
+Joondanna	-31.91	115.84	08/57910
+Florey	-35.23	149.05	01
+West Gladstone	-23.86	151.25	04/33360
+Boyne Island	-23.95	151.35	04/33360
+Bega	-36.67	149.84	02/10550
+Plympton	-34.96	138.55	05/48410
+Waratah	-32.91	151.73	02/15900
+Erina	-33.43	151.39	02/11650
+Reynella	-35.09	138.53	05/45340
+Renmark	-34.18	140.75	05/46670
+Crows Nest	-33.82	151.20	02/15950
+Double Bay	-33.88	151.24	02/18500
+Encounter Bay	-35.57	138.60	05/48050
+Nickol	-20.75	116.80	08/54310
+Clovelly	-33.91	151.26	02/16550
+Hurlstone Park	-33.91	151.13	02/11570
+Beveridge	-37.48	144.98	07/24850
+Ashtonfield	-32.77	151.61	02/15050
+Romsey	-37.35	144.74	07/24130
+Temora	-34.45	147.54	02/17350
+Hendra	-27.42	153.07	04/31000
+Wulguru	-19.33	146.82	04/37010
+Bucasia	-21.03	149.16	04/34770
+Roxby Downs	-30.56	136.90	05/46970
+North Strathfield	-33.86	151.09	02/11520
+Narromine	-32.23	148.24	02/15850
+Ningi	-27.06	153.08	04/35010
+Alexandra Headland	-26.67	153.10	04/36720
+Safety Beach	-38.32	145.00	07/25340
+Berowra	-33.62	151.15	02/14000
+Singleton Heights	-32.54	151.16	02/17000
+Moggill	-27.58	152.87	04/31000
+Chisholm	-32.76	151.63	02/15050
+Blair Athol	-34.86	138.60	05/45890
+Mount Low	-19.23	146.67	04/37010
+Geebung	-27.37	153.05	04/31000
+Baynton	-20.75	116.80	08/54310
+Hillbank	-34.74	138.69	05/45680
+Ingham	-18.65	146.16	04/33800
+Leanyer	-12.37	130.90	03/71000
+Crestwood	-35.35	149.22	02/16490
+Gwelup	-31.87	115.79	08/57910
+Orelia	-32.23	115.82	08/54830
+Mount Claremont	-31.96	115.78	08/56580
+South Launceston	-41.46	147.15	06/64010
+Toukley	-33.26	151.54	02/11650
+Ridgewood	-31.66	115.72	08/58760
+Coogee	-32.12	115.77	08/51820
+Holt	-35.22	149.01	01
+Tanunda	-34.52	138.96	05/40310
+Victor Harbor	-35.55	138.62	05/48050
+Hassall Grove	-33.73	150.84	02/10750
+Graceville	-27.52	152.98	04/31000
+Kununurra	-15.78	128.74	08/59340
+Rural View	-21.06	149.16	04/34770
+Glen Alpine	-34.09	150.79	02/11500
+Shenton Park	-31.96	115.80	08/56580
+Avoca Beach	-33.47	151.43	02/11650
+The Basin	-37.85	145.32	07/23670
+Cordeaux Heights	-34.44	150.84	02/18450
+Whitsundays	-20.12	148.91	04/37340
+North Epping	-33.76	151.09	02/14000
+North Ipswich	-27.60	152.76	04/33960
+Tatura	-36.44	145.23	07/22830
+Drewvale	-27.65	153.05	04/31000
+Monterey	-33.97	151.15	02/10500
+Camden South	-34.08	150.69	02/11450
+Bonogin	-28.14	153.35	04/33430
+Humpty Doo	-12.57	131.10	03/72300
+Elizabeth Vale	-34.75	138.67	05/45680
+Somerville	-30.77	121.45	08/54280
+Shelley	-32.03	115.89	08/51330
+Bundall	-28.01	153.40	04/33430
+Newcomb	-38.17	144.39	07/22750
+Killarney Heights	-33.77	151.22	02/15990
+Crace	-35.20	149.11	01
+Broadwater	-33.66	115.28	08/51260
+Little Bay	-33.98	151.24	02/16550
+Murdoch	-32.07	115.84	08/55320
+Cockatoo	-37.94	145.49	07/21450
+Numurkah	-36.09	145.44	07/24900
+Rasmussen	-19.35	146.72	04/37010
+Narrandera	-34.75	146.55	02/15800
+Weir Views	-37.73	144.58	07/24650
+Erskine	-32.56	115.71	08/55110
+Blackheath	-33.64	150.28	02/10900
+Elizabeth East	-34.73	138.68	05/45680
+Port Augusta West	-32.49	137.76	05/46090
+Meadowbank	-33.82	151.09	02/16700
+Edgewater	-31.77	115.78	08/54170
+Maida Vale	-31.95	116.03	08/54200
+Old Bar	-31.97	152.59	02/15240
+Woody Point	-27.26	153.10	04/35010
+Parrearra	-26.71	153.12	04/36720
+Camillo	-32.11	116.00	08/50210
+Mile End	-34.93	138.57	05/48410
+Trevallyn	-41.44	147.10	06/65810
+Kepnock	-24.88	152.38	04/31820
+Albion	-37.78	144.82	07/21180
+Isabella Plains	-35.43	149.09	01
+Bargo	-34.29	150.58	02/18400
+Westleigh	-33.71	151.07	02/14000
+Hoxton Park	-33.93	150.85	02/14900
+Logan Village	-27.77	153.11	04/34590
+Plumpton	-37.69	144.69	07/24650
+Seaford	-35.19	138.48	05/45340
+Semaphore Park	-34.85	138.48	05/41060
+Munster	-32.14	115.80	08/51820
+San Remo	-33.21	151.52	02/11650
+Wyong	-33.28	151.42	02/11650
+Korumburra	-38.43	145.82	07/26170
+Glenella	-21.12	149.14	04/34770
+Bellerive	-42.88	147.37	06/61410
+Manjimup	-34.24	116.15	08/55180
+Idalia	-19.31	146.81	04/37010
+Belair	-35.00	138.62	05/44340
+Kingston	-35.32	149.15	01
+Elanora Heights	-33.70	151.28	02/15990
+Stretton	-27.62	153.07	04/31000
+Busby	-33.91	150.88	02/14900
+Darra	-27.57	152.95	04/31000
+Epsom	-36.72	144.32	07/22620
+Beechworth	-36.36	146.69	07/23350
+Karalee	-27.56	152.82	04/33960
+Kawana	-23.34	150.50	04/36370
+California Gully	-36.73	144.26	07/22620
+Bidwill	-33.73	150.82	02/10750
+Spring Farm	-34.07	150.71	02/11450
+George Town	-41.11	146.83	06/62210
+Mount Pleasant	-21.12	149.16	04/34770
+Abbotsbury	-33.87	150.86	02/12850
+Elderslie	-34.06	150.71	02/11450
+Fullarton	-34.95	138.63	05/47980
+Westlake	-27.55	152.91	04/31000
+Larrakeyah	-12.46	130.83	03/71000
+Narrogin	-32.93	117.18	08/56460
+Carrum	-38.08	145.13	07/23430
+Barden Ridge	-34.03	151.01	02/17150
+Edwardstown	-34.98	138.57	05/44060
+Broadford	-37.20	145.05	07/24850
+Forde	-35.17	149.15	01
+North Turramurra	-33.71	151.15	02/17200
+Deeragun	-19.25	146.68	04/37010
+Grange	-27.42	153.02	04/31000
+Ettalong	-33.51	151.34	02/11650
+Crawley	-31.98	115.82	08/57080
+Gillen	-23.71	133.87	03/70200
+East Gosford	-33.44	151.35	02/11650
+Ferndale	-32.03	115.92	08/51330
+Murarrie	-27.46	153.10	04/31000
+Stockton	-32.91	151.78	02/15900
+Hamilton	-32.92	151.75	02/15900
+Whitfield	-16.90	145.73	04/32080
+Evanston Park	-34.62	138.74	05/42030
+Mount Coolum	-26.57	153.09	04/36720
+Bayview Heights	-16.96	145.73	04/32080
+Armstrong Creek	-38.23	144.37	07/22750
+Woolloomooloo	-33.87	151.22	02/17200
+Berri	-34.28	140.60	05/40520
+Cobar	-31.50	145.83	02/11750
+Earlville	-16.95	145.73	04/32080
+Garran	-35.34	149.11	01
+Stuart Park	-12.45	130.84	03/71000
+Ardross	-32.03	115.84	08/55320
+Koongal	-23.37	150.55	04/36370
+Yallambie	-37.73	145.09	07/20660
+Darling Point	-33.87	151.24	02/18500
+Upper Caboolture	-27.12	152.88	04/35010
+Dalkeith	-32.00	115.80	08/56580
+Ferryden Park	-34.87	138.56	05/45890
+Mansfield Park	-34.86	138.55	05/45890
+Rosebery	-12.51	130.99	03/72800
+Silverwater	-33.83	151.05	02/16260
+South Plympton	-34.98	138.56	05/44060
+North Willoughby	-33.80	151.20	02/18250
+Drysdale	-38.17	144.57	07/22750
+Flora Hill	-36.78	144.30	07/22620
+West Croydon	-34.89	138.56	05/41060
+Derby	-17.30	123.63	08/52800
+Tenterfield	-29.05	152.02	02/17400
+Lowood	-27.47	152.58	04/36580
+Breakfast Point	-33.84	151.11	02/11520
+Gordon Park	-27.42	153.03	04/31000
+Rosehill	-33.82	151.02	02/16260
+Loftus	-34.04	151.05	02/17150
+Coromandel Valley	-35.05	138.62	05/45340
+Upper Kedron	-27.42	152.92	04/31000
+Clear Island Waters	-28.05	153.40	04/33430
+North Bendigo	-36.74	144.29	07/22620
+Bexley North	-33.94	151.11	02/10500
+Wellington	-32.56	148.95	02/18230
+Kanwal	-33.25	151.49	02/11650
+Blackwood	-35.02	138.61	05/44340
+Farmborough Heights	-34.45	150.81	02/18450
+Bungendore	-35.25	149.44	02/16490
+Broadview	-34.88	138.61	05/45890
+Bridgewater	-42.74	147.23	06/60410
+Putney	-33.83	151.11	02/16700
+Tallai	-28.06	153.33	04/33430
+West Ulverstone	-41.15	146.13	06/60810
+Latrobe	-41.25	146.42	06/63810
+Werrington	-33.76	150.75	02/16350
+North Curl Curl	-33.76	151.30	02/15990
+Beachmere	-27.13	153.05	04/35010
+West Launceston	-41.45	147.13	06/64010
+Bowen Hills	-27.44	153.04	04/31000
+St Agnes	-34.83	138.71	05/47700
+Dysart	-22.59	148.35	04/33980
+Wandina	-28.82	114.63	08/53800
+New Beith	-27.77	152.94	04/34590
+Middle Park	-37.85	144.96	07/25900
+Queanbeyan East	-35.35	149.25	02/16490
+The Entrance	-33.34	151.50	02/11650
+Calala	-31.17	150.98	02/17310
+East Devonport	-41.19	146.39	06/61610
+Largs Bay	-34.83	138.49	05/45890
+Brighton	-42.70	147.24	06/60410
+Manning	-32.02	115.87	08/57840
+Turner	-35.27	149.12	01
+Huntfield Heights	-35.15	138.51	05/45340
+Branyan	-24.91	152.27	04/31820
+Osborne Park	-31.90	115.81	08/57910
+Pialba	-25.29	152.84	04/33220
+Heatley	-19.29	146.75	04/37010
+Riverhills	-27.56	152.91	04/31000
+Merimbula	-36.89	149.91	02/10550
+Hobart city centre	-42.88	147.33	06/62810
+Koondoola	-31.84	115.87	08/58760
+Thirlmere	-34.20	150.57	02/18400
+Swanbourne	-31.97	115.77	08/56580
+Fig Tree Pocket	-27.53	152.96	04/31000
+Milperra	-33.94	150.98	02/11570
+Caves Beach	-33.11	151.64	02/14650
+Loxton	-34.45	140.57	05/43790
+West End	-19.27	146.79	04/37010
+Moruya	-35.91	150.08	02/12750
+Croydon Park	-34.88	138.57	05/45890
+Elimbah	-27.02	152.95	04/35010
+Constitution Hill	-33.79	150.98	02/16260
+Tamborine	-27.88	153.13	04/36510
+Bellambi	-34.37	150.92	02/18450
+Faulconbridge	-33.70	150.53	02/10900
+Westcourt	-16.93	145.75	04/32080
+Torrensville	-34.92	138.56	05/48410
+Unley	-34.95	138.60	05/47980
+Shoalwater	-32.29	115.71	08/57490
+Legana	-41.37	147.05	06/65810
+Ridgehaven	-34.82	138.70	05/47700
+Lismore	-28.81	153.28	02/14850
+Youngtown	-41.48	147.17	06/64010
+Shortland	-32.88	151.69	02/15900
+Tregear	-33.75	150.79	02/10750
+Castletown	-33.83	121.92	08/53290
+Ourimbah	-33.31	151.33	02/11650
+West Leederville	-31.94	115.83	08/51310
+Mount Austin	-35.14	147.35	02/17750
+Scarness	-25.28	152.86	04/33220
+West Moonah	-42.85	147.28	06/62610
+North St Marys	-33.75	150.78	02/16350
+Leichhardt	-27.62	152.73	04/33960
+Como	-34.00	151.06	02/17150
+Woolooware	-34.05	151.14	02/17150
+Hackham	-35.16	138.53	05/45340
+Enmore	-33.90	151.17	02/14170
+Kingsville	-37.81	144.88	07/24330
+Edge Hill	-16.90	145.75	04/32080
+Gerringong	-34.75	150.83	02/14400
+Aberfeldie	-37.76	144.90	07/25060
+Pearcedale	-38.20	145.23	07/21610
+Middle Park	-27.56	152.92	04/31000
+Peregian Beach	-26.48	153.10	04/35740
+Hilton	-32.06	115.78	08/53430
+Beldon	-31.77	115.76	08/54170
+Elizabeth Park	-34.71	138.69	05/45680
+Wooloowin	-27.42	153.04	04/31000
+Belgrave	-37.91	145.35	07/27450
+Margate	-43.03	147.26	06/63610
+Londonderry	-33.65	150.74	02/16350
+Kotara	-32.94	151.70	02/15900
+Whittington	-38.18	144.39	07/22750
+Wandal	-23.37	150.49	04/36370
+Kerang	-35.73	143.92	07/22250
+Landsborough	-26.81	152.96	04/36720
+Lower Plenty	-37.73	145.12	07/20660
+Mackay City	-21.14	149.19	04/34770
+Sandstone Point	-27.08	153.13	04/35010
+Saratoga	-33.48	151.35	02/11650
+Kirribilli	-33.85	151.22	02/15950
+Wacol	-27.58	152.93	04/31000
+Smithton	-40.85	145.12	06/61210
+Ballarat North	-37.54	143.87	07/20570
+Eaglemont	-37.76	145.06	07/20660
+Nightcliff	-12.38	130.85	03/71000
+Watanobbi	-33.27	151.42	02/11650
+Port Pirie South	-33.20	138.01	05/46450
+Wilston	-27.43	153.02	04/31000
+Denistone	-33.80	151.09	02/16700
+Suffolk Park	-28.69	153.61	02/11350
+Bellingen	-30.45	152.90	02/10600
+Coodanup	-32.55	115.75	08/55110
+Sawtell	-30.36	153.10	02/11800
+Launceston city centre	-41.43	147.14	06/64010
+Buddina	-26.70	153.13	04/36720
+Oaklands Park	-35.01	138.54	05/44060
+Dernancourt	-34.86	138.68	05/47700
+Ashmont	-35.12	147.33	02/17750
+Balmoral	-27.45	153.07	04/31000
+Westbrook	-27.62	151.87	04/36910
+Marion	-35.00	138.55	05/44060
+West Albury	-36.08	146.89	02/10050
+Acacia Gardens	-33.73	150.92	02/10750
+Seaford Meadows	-35.17	138.49	05/45340
+Noarlunga Downs	-35.15	138.50	05/45340
+Trafalgar	-38.21	146.15	07/20830
+Somerset	-41.04	145.83	06/65410
+Longford	-41.61	147.12	06/64610
+Pagewood	-33.94	151.21	02/10500
+Dover Heights	-33.87	151.28	02/18050
+Lake Heights	-34.48	150.87	02/18450
+Blacks Beach	-21.05	149.19	04/34770
+Ivanhoe East	-37.77	145.06	07/20660
+East Geelong	-38.16	144.37	07/22750
+Karana Downs	-27.55	152.81	04/31000
+McLaren Vale	-35.22	138.54	05/45340
+Bonython	-35.43	149.08	01
+Cooroy	-26.42	152.91	04/35740
+Theodore	-35.45	149.12	01
+Pearsall	-31.78	115.82	08/58760
+Clearview	-34.86	138.61	05/45890
+East Bunbury	-33.34	115.66	08/51190
+Penguin	-41.12	146.07	06/60810
+North Gosford	-33.41	151.35	02/11650
+Bridgewater	-35.01	138.77	05/40120
+Anna Bay	-32.78	152.09	02/16400
+Mowbray	-41.40	147.15	06/64010
+Park Orchards	-37.78	145.21	07/24210
+Palm Cove	-16.75	145.67	04/32080
+Laidley	-27.63	152.39	04/34580
+Watsonia North	-37.70	145.08	07/20660
+Munno Para	-34.67	138.70	05/45680
+Horningsea Park	-33.94	150.85	02/14900
+Thorneside	-27.49	153.20	04/36250
+Marian	-21.14	148.94	04/34770
+Tranmere	-34.91	138.66	05/40910
+Glenelg East	-34.98	138.53	05/42600
+Maleny	-26.76	152.85	04/36720
+Wonga Park	-37.73	145.27	07/24210
+Exmouth	-21.93	114.12	08/53360
+Risdon Park	-33.20	137.99	05/46450
+Longreach	-23.44	144.25	04/34710
+Meridan Plains	-26.77	153.06	04/36720
+Leederville	-31.94	115.84	08/58570
+Barwon Heads	-38.27	144.49	07/22750
+Point Clare	-33.44	151.33	02/11650
+Warwick	-31.84	115.81	08/54170
+Bateman	-32.06	115.85	08/55320
+Old Beach	-42.78	147.27	06/60410
+Mount Lofty	-27.55	151.97	04/36910
+Eastern Heights	-27.63	152.78	04/33960
+Hectorville	-34.89	138.66	05/40910
+Katanning	-33.69	117.56	08/54340
+West Bathurst	-33.41	149.56	02/10470
+Monbulk	-37.87	145.43	07/27450
+Port Douglas	-16.48	145.47	04/32500
+Belmont	-27.50	153.13	04/31000
+Mardi	-33.29	151.40	02/11650
+Koonawarra	-34.50	150.81	02/18450
+Silverdale	-33.92	150.61	02/18400
+Mullumbimby	-28.55	153.50	02/11350
+Oakden	-34.85	138.64	05/45890
+East Lindfield	-33.77	151.19	02/14500
+Glenelg	-34.98	138.51	05/40070
+Ashcroft	-33.92	150.90	02/14900
+Werrington County	-33.75	150.74	02/16350
+Golden Bay	-32.43	115.76	08/57490
+Proserpine	-20.40	148.58	04/37340
+Tallebudgera	-28.15	153.43	04/33430
+Keiraville	-34.42	150.87	02/18450
+Bittern	-38.33	145.17	07/25340
+Jan Juc	-38.34	144.30	07/26490
+Yarrabilba	-27.81	153.11	04/34590
+Warana	-26.73	153.13	04/36720
+Cobblebank	-37.71	144.60	07/24650
+Ravenswood	-41.42	147.18	06/64010
+Pennington	-34.86	138.53	05/41060
+Oxley Vale	-31.06	150.90	02/17310
+Singleton	-32.44	115.76	08/57490
+Norwood	-41.46	147.18	06/64010
+Connolly	-31.75	115.75	08/54170
+Narellan	-34.04	150.73	02/11450
+North Balgowlah	-33.79	151.25	02/15990
+Kings Meadows	-41.47	147.16	06/64010
+Helena Valley	-31.92	116.04	08/56090
+Gulfview Heights	-34.80	138.67	05/47140
+Latham	-35.22	149.03	01
+Nanango	-26.67	152.00	04/36630
+Buninyong	-37.65	143.88	07/20570
+Mundingburra	-19.30	146.79	04/37010
+Downer	-35.24	149.14	01
+Gilles Plains	-34.85	138.65	05/45890
+Parramatta Park	-16.93	145.77	04/32080
+Carramar	-33.88	150.96	02/12850
+Darlington	-31.92	116.08	08/56090
+Largs North	-34.82	138.49	05/45890
+Shellharbour	-34.58	150.87	02/16900
+Richlands	-27.60	152.95	04/31000
+Strathfield South	-33.89	151.08	02/17100
+Deagon	-27.33	153.06	04/31000
+Wallaroo	-33.94	137.63	05/41560
+Fairview Park	-34.80	138.73	05/47700
+East Mackay	-21.15	149.20	04/34770
+Charleville	-26.41	146.24	04/35600
+Lake Haven	-33.24	151.50	02/11650
+Sussex Inlet	-35.16	150.59	02/16950
+Nudgee	-27.37	153.08	04/31000
+Tempe	-33.92	151.16	02/14170
+Burraneer	-34.06	151.14	02
+Padstow Heights	-33.97	151.04	02/11570
+Portarlington	-38.12	144.66	07/22750
+Dakabin	-27.23	152.99	04/35010
+Durack	-12.47	130.97	03/72800
+Weston	-35.34	149.06	01
+Elizabeth North	-34.71	138.68	05/45680
+Canadian	-37.58	143.88	07/20570
+Woodford	-26.95	152.78	04/35010
+Bonnells Bay	-33.11	151.53	02/14650
+Aldgate	-35.02	138.73	05/40120
+Brighton	-35.02	138.52	05/40070
+Hackham West	-35.14	138.51	05/45340
+Hammondville	-33.95	150.95	02/14900
+Cooks Hill	-32.93	151.77	02/15900
+Mount Hutton	-32.98	151.67	02/14650
+Kingsbury	-37.71	145.04	07/21890
+Parklea	-33.72	150.92	02/10750
+Logan Reserve	-27.72	153.11	04/34590
+Brookfield	-27.50	152.90	04/31000
+Walkley Heights	-34.84	138.64	05/47140
+Condobolin	-33.09	147.15	02/14600
+Prairiewood	-33.86	150.91	02/12850
+Shalvey	-33.73	150.81	02/10750
+Brompton	-34.89	138.58	05/41060
+Leppington	-33.97	150.80	02/11450
+Maddingley	-37.69	144.43	07/25150
+Bilgola Plateau	-33.65	151.31	02/15990
+Glenorie	-33.60	151.01	02/14000
+Geraldton city centre	-28.78	114.61	08/53800
+Silkstone	-27.62	152.79	04/33960
+Kareela	-34.01	151.08	02/17150
+Doonan	-26.44	152.99	04/36720
+Long Gully	-36.74	144.26	07/22620
+Buff Point	-33.22	151.53	02/11650
+Spencer Park	-35.01	117.90	08/50080
+Blackett	-33.74	150.82	02/10750
+Clermont	-22.82	147.64	04/33980
+Lynwood	-32.04	115.93	08/51330
+Kings Park	-33.74	150.91	02/10750
+Lockridge	-31.88	115.95	08/58050
+Redhead	-33.01	151.71	02/14650
+Jane Brook	-31.86	116.05	08/58050
+Sunrise Beach	-26.42	153.10	04/35740
+Eden Hill	-31.89	115.95	08/50350
+Hermit Park	-19.29	146.80	04/37010
+Turvey Park	-35.13	147.36	02/17750
+Lutwyche	-27.42	153.03	04/31000
+Rokeby	-42.90	147.45	06/61410
+Riverview	-33.82	151.16	02/14700
+Wannanup	-32.60	115.64	08/55110
+Herne Hill	-38.13	144.32	07/22750
+Hurstbridge	-37.64	145.19	07/25710
+Quirindi	-31.51	150.68	02/14920
+McKail	-34.99	117.83	08/50080
+Blayney	-33.53	149.25	02/10850
+Windale	-32.99	151.68	02/14650
+Coonabarabran	-31.28	149.28	02/18020
+Nhulunbuy	-12.18	136.78	03/71300
+Old Reynella	-35.10	138.53	05/45340
+Asquith	-33.69	151.12	02/14000
+Banksia	-33.95	151.14	02/10500
+Lake Cathie	-31.55	152.85	02/16380
+Churchlands	-31.92	115.79	08/57910
+Marcoola	-26.58	153.09	04/36720
+Hillcrest	-34.86	138.64	05/45890
+Woodville South	-34.88	138.53	05/41060
+Tolland	-35.15	147.35	02/17750
+East Corrimal	-34.38	150.91	02/18450
+Evans Head	-29.12	153.43	02/16610
+Kidman Park	-34.91	138.53	05/41060
+Tom Price	-22.69	117.79	08/50250
+Mount Clear	-37.60	143.88	07/20570
+Attwood	-37.67	144.89	07/23270
+Rockville	-27.54	151.94	04/36910
+Rapid Creek	-12.38	130.86	03/71000
+Budgewoi	-33.23	151.55	02/11650
+Pottsville Beach	-28.39	153.57	02/17550
+Mount Gravatt	-27.53	153.08	04/31000
+Willaston	-34.59	138.74	05/42030
+North Beach	-31.86	115.76	08/57910
+Eli Waters	-25.28	152.81	04/33220
+Brahma Lodge	-34.78	138.65	05/47140
+Falls Creek	-36.87	147.28	07
+Lathlain	-31.97	115.91	08/58510
+Ashbury	-33.90	151.12	02/11570
+Myrtleford	-36.56	146.72	07/20110
+Paynesville	-37.92	147.72	07/22110
+Port Fairy	-38.39	142.24	07/25490
+Aroona	-26.78	153.12	04/36720
+Blackbutt	-34.57	150.84	02/16900
+Burns Beach	-31.72	115.72	08/54170
+Harvey	-33.08	115.92	08/53990
+Stratton	-31.87	116.04	08/58050
+West Wyalong	-33.92	147.20	02/10800
+Bilambil Heights	-28.22	153.48	02/17550
+Tyabb	-38.25	145.18	07/25340
+Queenscliff	-33.78	151.28	02/15990
+Kings Beach	-26.80	153.14	04/36720
+Gray	-12.49	130.98	03/72800
+Flynn	-35.21	149.04	01
+Emu Heights	-33.73	150.65	02/16350
+Balgowlah Heights	-33.81	151.26	02/15990
+Miller	-33.92	150.88	02/14900
+Rossmoyne	-32.04	115.87	08/51330
+South Guildford	-31.91	115.97	08/58050
+Ascot Park	-34.99	138.56	05/44060
+Richmond	-34.94	138.56	05/48410
+Camperdown	-38.23	143.15	07/21830
+Giralang	-35.21	149.10	01
+Katherine East	-14.47	132.29	03/72200
+Brabham	-31.83	115.97	08/58050
+Colonel Light Gardens	-34.99	138.60	05/44340
+Oberon	-33.70	149.86	02/16100
+Rosewater	-34.85	138.52	05/45890
+Camden	-34.05	150.70	02/11450
+Geographe	-33.64	115.38	08/51260
+Leda	-32.27	115.80	08/54830
+Gateshead	-32.98	151.69	02/14650
+Werrington Downs	-33.74	150.73	02/16350
+Plympton Park	-34.98	138.55	05/44060
+Holden Hill	-34.85	138.67	05/47700
+Macquarie Hills	-32.95	151.64	02/14650
+Woombye	-26.66	152.97	04/36720
+Clare	-33.83	138.61	05/41140
+Bundaberg South	-24.87	152.36	04/31820
+North Fremantle	-32.03	115.75	08/53430
+Briar Hill	-37.71	145.12	07/20660
+North Lambton	-32.91	151.71	02/15900
+South Gladstone	-23.86	151.27	04/33360
+Surrey Downs	-34.80	138.71	05/47700
+Banksia Park	-34.81	138.74	05/47700
+Woodroffe	-12.50	130.98	03/72800
+Fernvale	-27.45	152.65	04/36580
+Dean Park	-33.74	150.86	02/10750
+Bellara	-27.06	153.15	04/35010
+Clifton Beach	-16.76	145.67	04/32080
+Chifley	-33.97	151.24	02/16550
+Clovelly Park	-35.00	138.57	05/44060
+Slade Point	-21.07	149.22	04/34770
+Walkerston	-21.16	149.06	04/34770
+Gooseberry Hill	-31.95	116.05	08/54200
+Meadowbrook	-27.66	153.14	04/34590
+Saint Peters	-33.92	151.18	02/17200
+Pittsworth	-27.72	151.63	04/36910
+Speers Point	-32.96	151.63	02/14650
+Gwandalan	-33.14	151.58	02/11650
+Svensson Heights	-24.89	152.33	04/31820
+Birchgrove	-33.85	151.18	02/14170
+Morphettville	-34.99	138.54	05/44060
+Rochedale	-27.57	153.13	04/31000
+Tea Tree Gully	-34.82	138.73	05/47700
+Coolaroo	-37.66	144.93	07/23270
+Glenroy	-36.05	146.91	02/10050
+New Lambton Heights	-32.92	151.69	02/15900
+Westcourt	-26.80	150.15	04/37310
+Euroa	-36.76	145.57	07/26430
+Morisset	-33.11	151.49	02/14650
+Kealba	-37.74	144.83	07/21180
+Cooktown	-15.47	145.25	04/32500
+Lota	-27.47	153.19	04/31000
+Ooralea	-21.17	149.15	04/34770
+Bohle Plains	-19.31	146.69	04/37010
+Cloncurry	-20.71	140.51	04/32450
+Bogangar	-28.33	153.57	02/17550
+Creswick	-37.42	143.89	07/22910
+Mawson	-35.36	149.10	01
+North Plympton	-34.96	138.55	05/48410
+Hawthorndene	-35.02	138.63	05/44340
+White Hills	-36.73	144.31	07/22620
+Murrumbateman	-34.97	149.03	02/18710
+Vincentia	-35.07	150.67	02/16950
+Para Hills West	-34.80	138.64	05/47140
+East Hills	-33.96	150.99	02/11570
+Wamuran	-27.04	152.87	04/35010
+Mickleham	-37.54	144.90	07/23270
+Bunyip	-38.10	145.72	07/21450
+Galston	-33.65	151.05	02/14000
+Brookvale	-33.76	151.27	02/15990
+North Booval	-27.60	152.79	04/33960
+Sylvania Waters	-34.02	151.11	02/17150
+Embleton	-31.90	115.91	08/50420
+St George	-27.95	148.61	04/30300
+Farrer	-35.38	149.10	01
+Lake Illawarra	-34.55	150.86	02/16900
+St Peters	-34.90	138.62	05/45290
+Eden	-37.07	149.90	02/10550
+Heckenberg	-33.91	150.89	02/14900
+Sadleir	-33.92	150.89	02/14900
+Gillieston Heights	-32.76	151.53	02/15050
+Kurrajong	-33.56	150.67	02/13800
+Lewisham	-33.90	151.15	02/14170
+St Ives Chase	-33.70	151.16	02/14500
+Rivett	-35.35	149.04	01
+Robinvale	-34.58	142.77	07/26610
+Queanbeyan West	-35.35	149.20	02/16490
+Allenstown	-23.39	150.50	04/36370
+Ardeer	-37.78	144.80	07/21180
+Beresfield	-32.80	151.65	02/15900
+Mount Tarcoola	-28.80	114.63	08/53800
+Jesmond	-32.90	151.69	02/15900
+Junortoun	-36.77	144.36	07/22620
+Tanilba Bay	-32.75	152.00	02/16400
+Waverton	-33.84	151.20	02/15950
+Crib Point	-38.35	145.20	07/25340
+Gilgandra	-31.71	148.66	02/12950
+Ormeau Hills	-27.80	153.26	04/33430
+Bay View	-33.66	151.30	02/15990
+Birrong	-33.89	151.02	02/11570
+Mount Helen	-37.62	143.88	07/20570
+Pullenvale	-27.52	152.89	04/31000
+Terry Hills	-33.68	151.23	02/15990
+St Kilda West	-37.86	144.97	07/25900
+Old Toongabbie	-33.79	150.97	02/16260
+Red Hill	-35.33	149.12	01
+Camden Park	-34.97	138.54	05/48410
+Tennant Creek	-19.65	134.19	03/70420
+Wilton	-34.24	150.70	02/18400
+Koo-Wee-Rup	-38.20	145.49	07/21450
+Oxley Park	-33.77	150.80	02/16350
+Phillip	-35.35	149.09	01
+Brown Hill	-37.55	143.92	07/20570
+Urunga	-30.50	153.01	02/10600
+Alfords Point	-33.99	151.03	02/17150
+Grays Point	-34.06	151.09	02/17150
+Mount Nasura	-32.14	116.02	08/50210
+Gwynneville	-34.42	150.89	02/18450
+Towradgi	-34.39	150.90	02/18450
+Woodville West	-34.89	138.53	05/41060
+Mount Helena	-31.88	116.21	08/56090
+North Manly	-33.78	151.27	02/15990
+Glendale	-32.93	151.64	02/14650
+Duffy	-35.33	149.03	01
+Melba	-35.21	149.05	01
+West Lakes Shore	-34.86	138.49	05/41060
+Notting Hill	-37.91	145.14	07/24970
+Trinity Park	-16.81	145.71	04/32080
+Jamboree Heights	-27.56	152.93	04/31000
+North Geelong	-38.11	144.35	07/22750
+South Fremantle	-32.07	115.75	08/53430
+Bakewell	-12.50	130.99	03/72800
+Invermay	-41.42	147.13	06/64010
+Miners Rest	-37.48	143.80	07/20570
+Summerhill	-41.47	147.13	06/64010
+Riverview	-27.60	152.85	04/33960
+Coconut Grove	-12.40	130.85	03/71000
+Eimeo	-21.04	149.18	04/34770
+Taperoo	-34.80	138.50	05/45890
+Bulgarra	-20.73	116.86	08/54310
+South Turramurra	-33.75	151.11	02/14500
+Trott Park	-35.08	138.54	05/44060
+West Ballina	-28.86	153.53	02/10250
+Currumbin	-28.14	153.48	04/33430
+Braitling	-23.68	133.87	03/70200
+Queens Park	-33.90	151.25	02/18050
+Bonny Hills	-31.59	152.84	02/16380
+Samford Valley	-27.37	152.87	04/35010
+Thabeban	-24.90	152.35	04/31820
+Home Hill	-19.66	147.41	04/31900
+Lyons	-35.34	149.07	01
+Hove	-35.01	138.52	05/40070
+Kuranda	-16.82	145.64	04/34880
+Lewiston	-34.60	138.59	05/43920
+Malak	-12.39	130.90	03/71000
+Tura Beach	-36.86	149.93	02/10550
+Shoalhaven Heads	-34.85	150.75	02/16950
+Essendon North	-37.74	144.91	07/25060
+Austral	-33.93	150.81	02/14900
+Airds	-34.09	150.83	02/11500
+Pitt Town	-33.59	150.86	02/13800
+Yowie Bay	-34.05	151.10	02/17150
+Moulden	-12.51	130.97	03/72800
+Mount Riverview	-33.73	150.64	02/10900
+Mundaring	-31.90	116.17	08/56090
+Wilberforce	-33.56	150.84	02/13800
+Rochester	-36.36	144.70	07/21370
+Page	-35.24	149.05	01
+Royal Park	-34.87	138.51	05/41060
+Gowrie	-35.41	149.11	01
+Taroona	-42.95	147.35	06/63610
+Wheeler Heights	-33.73	151.28	02/15990
+Woodberry	-32.79	151.68	02/15050
+Herston	-27.44	153.02	04/31000
+Higgins	-35.23	149.03	01
+Hawker	-35.25	149.04	01
+Seacombe Gardens	-35.02	138.55	05/44060
+Ipswich	-27.62	152.76	04/33960
+Richardson	-35.43	149.11	01
+Tiwi	-12.36	130.88	03/71000
+Barmera	-34.26	140.46	05/40520
+Glandore	-34.96	138.57	05/44060
+North Toowoomba	-27.54	151.96	04/36910
+South Yunderup	-32.59	115.78	08/56230
+East Side	-23.69	133.89	03/70200
+Hunterview	-32.54	151.18	02/17000
+Charnwood	-35.20	149.03	01
+Deakin	-35.32	149.10	01
+Harrington	-31.88	152.66	02/15240
+Warrawee	-33.73	151.12	02/17200
+Brookdale	-32.17	116.00	08/50210
+Geilston Bay	-42.83	147.35	06/61410
+Lake Wendouree	-37.55	143.85	07/20570
+Bundaberg West	-24.87	152.34	04/31820
+Kilsyth South	-37.82	145.32	07/24410
+Wandin North	-37.78	145.43	07/27450
+Yarralumla	-35.30	149.11	01
+Pasadena	-35.00	138.59	05/44340
+East Killara	-33.76	151.18	02/14500
+Parap	-12.43	130.84	03/71000
+Walkervale	-24.88	152.36	04/31820
+Lakelands	-32.47	115.77	08/55110
+Ellen Grove	-27.62	152.94	04/31000
+Bolwarra Heights	-32.70	151.59	02/15050
+Ballan	-37.60	144.23	07/25150
+Glen Eden	-23.90	151.27	04/33360
+Withers	-33.37	115.63	08/51190
+Waratah West	-32.90	151.71	02/15900
+Woodville	-34.88	138.54	05/41060
+Glen Iris	-33.34	115.67	08/51190
+Kapunda	-34.34	138.92	05/43650
+Goodwood	-34.95	138.59	05/47980
+Woori Yallock	-37.78	145.54	07/27450
+Perth	-41.57	147.17	06/64610
+Gaythorne	-27.42	152.98	04/31000
+Fairfield	-27.51	153.02	04/31000
+South Townsville	-19.27	146.83	04/37010
+Two Rocks	-31.50	115.59	08/58760
+Hughes	-35.33	149.09	01
+Chelmer	-27.51	152.98	04/31000
+Bordertown	-36.31	140.77	05/47630
+Hackett	-35.25	149.16	01
+Gloucester	-32.01	151.96	02/15240
+Saint Helena	-37.70	145.13	07/20660
+White Gum Valley	-32.06	115.77	08/53430
+Para Vista	-34.82	138.66	05/47140
+Cardiff	-32.94	151.65	02/14650
+Blair Athol	-34.06	150.80	02/11500
+Castlecrag	-33.80	151.22	02/18250
+Eden Hills	-35.02	138.60	05/44340
+Smithfield Plains	-34.68	138.68	05/45680
+Yorkeys Knob	-16.80	145.72	04/32080
+Chiswick	-33.85	151.14	02/11520
+Terranora	-28.24	153.50	02/17550
+Fisher	-35.36	149.06	01
+North Warrandyte	-37.73	145.22	07/25710
+Risdon Vale	-42.81	147.36	06/61410
+Windradyne	-33.41	149.55	02/10470
+Stirling	-35.00	138.72	05/40120
+Angle Vale	-34.64	138.65	05/45680
+Newport	-27.21	153.10	04/35010
+Djugun	-17.95	122.23	08/50980
+Port Noarlunga	-35.15	138.47	05/40070
+Waroona	-32.84	115.92	08/58820
+Noraville	-33.27	151.55	02/11650
+Redan	-37.58	143.84	07/20570
+Yarra Glen	-37.66	145.37	07/27450
+Merredin	-31.48	118.27	08/55460
+Scullin	-35.23	149.04	01
+Daw Park	-34.99	138.58	05/44340
+Sorell	-42.78	147.56	06/64810
+Twin Waters	-26.63	153.08	04/36720
+Fadden	-35.41	149.12	01
+Tenambit	-32.74	151.61	02/15050
+St Helena	-37.69	145.12	07/20660
+Driver	-12.49	130.98	03/72800
+Middle Swan	-31.85	116.02	08/58050
+Elizabeth South	-34.73	138.66	05/45680
+Greenacres	-34.87	138.63	05/45890
+Wadalba	-33.27	151.46	02/11650
+Enfield	-33.89	151.09	02/11300
+North Wollongong	-34.41	150.90	02/18450
+Weipa	-12.62	141.88	04/37300
+Woronora Heights	-34.04	151.03	02/17150
+Heatherton	-37.97	145.10	07/23430
+Hollywell	-27.90	153.40	04/33430
+Myrtle Bank	-34.96	138.63	05/47980
+Middlemount	-22.81	148.70	04/33980
+Rosewood	-27.63	152.59	04/33960
+Park Holme	-34.99	138.55	05/44060
+Araluen	-23.70	133.85	03/70200
+Pomona	-26.37	152.86	04/35740
+Greta	-32.68	151.39	02/11720
+St. Georges Basin	-35.09	150.60	02/16950
+Tootgarook	-38.38	144.85	07/25340
+Dover Gardens	-35.02	138.54	05/44060
+Glossodia	-33.54	150.77	02/13800
+Connells Point	-33.99	151.09	02/12930
+Thursday Island	-10.58	142.22	04/36950
+Deloraine	-41.52	146.66	06/64210
+Salter Point	-32.02	115.87	08/57840
+Windaroo	-27.75	153.19	04/34590
+Gulliver	-19.29	146.78	04/37010
+Forresters Beach	-33.41	151.48	02/11650
+Elliminyt	-38.37	143.58	07/21750
+Munruben	-27.75	153.03	04/34590
+Railway Estate	-19.28	146.82	04/37010
+Hewett	-34.58	138.75	05/40310
+Tea Gardens	-32.66	152.15	02/15240
+Cardiff South	-32.95	151.66	02/14650
+Culburra Beach	-34.93	150.76	02/16950
+Joyner	-27.28	152.94	04/35010
+Daylesford	-37.34	144.14	07/22910
+Burswood	-31.96	115.90	08/50490
+Midway Point	-42.79	147.53	06/64810
+Dharruk	-33.75	150.82	02/10750
+Heathwood	-27.63	152.99	04/31000
+Bedfordale	-32.17	116.05	08/50210
+Bundaberg East	-24.86	152.38	04/31820
+Diggers Rest	-37.63	144.72	07/24650
+Davidson	-33.74	151.20	02/15990
+Bayonet Head	-34.97	117.93	08/50080
+Leschenault	-33.25	115.73	08/53990
+Wandi	-32.19	115.88	08/54830
+Wollongbar	-28.82	153.40	02/10250
+Kurralta Park	-34.95	138.57	05/48410
+Mangerton	-34.44	150.87	02/18450
+Wright	-35.32	149.03	01
+Dayton	-31.85	115.97	08/58050
+Yakamia	-35.00	117.88	08/50080
+Beaconsfield Upper	-37.99	145.41	07/21450
+Soldiers Hill	-37.55	143.86	07/20570
+Bridgetown	-33.96	116.14	08/50840
+Bourkelands	-35.16	147.35	02/17750
+Cedar Vale	-27.89	153.03	04/34590
+Cook	-35.26	149.07	01
+Gowanbrae	-37.71	144.89	07/25250
+Coonamble	-30.95	148.39	02/12150
+Russell Island	-27.65	153.38	04/36250
+North Wonthaggi	-38.58	145.59	07/20740
+St Marys	-35.00	138.58	05/44340
+Tolga	-17.19	145.48	04/36820
+Brendale	-27.32	152.98	04/35010
+Kadina	-33.96	137.72	05/41560
+Westdale	-31.09	150.86	02/17310
+Semaphore	-34.84	138.48	05/45890
+Woodbine	-34.05	150.82	02/11500
+Hahndorf	-35.03	138.81	05/44550
+Niagara Park	-33.38	151.35	02/11650
+Heathcote	-36.92	144.71	07/22620
+Hobartville	-33.60	150.74	02/13800
+Kearns	-34.02	150.80	02/11500
+Mudjimba	-26.61	153.10	04/36720
+Glen Forrest	-31.92	116.11	08/56090
+Bundanoon	-34.66	150.30	02/18350
+Gilmore	-35.42	149.13	01
+Maclean	-29.46	153.20	02/11730
+Waikerie	-34.18	139.99	05/43790
+Casuarina	-28.30	153.57	02/17550
+Uralla	-30.64	151.50	02/17650
+Howlong	-35.98	146.63	02/12870
+Warrane	-42.86	147.38	06/61410
+Korora	-30.25	153.11	02/11800
+Yarrawarrah	-34.05	151.04	02/17150
+Bedford Park	-35.02	138.57	05/44340
+Williamstown	-34.67	138.89	05/40310
+Fannie Bay	-12.42	130.84	03/71000
+Seventeen Mile Rocks	-27.55	152.96	04/31000
+Rosetta	-42.82	147.25	06/62610
+Mount Barker	-34.63	117.67	08/57210
+Old Guildford	-33.86	150.98	02/12850
+Mannum	-34.92	139.30	05/44210
+Blackalls Park	-33.00	151.58	02/14650
+Ascot	-31.94	115.92	08/50490
+McKellar	-35.22	149.08	01
+Edgecliff	-33.88	151.24	02/18500
+Port Noarlunga South	-35.17	138.47	05/45340
+Burnett Heads	-24.76	152.41	04/31820
+Granville	-25.54	152.73	04/33220
+Huonville	-43.03	147.05	06/63010
+Trigg	-31.87	115.76	08/57910
+Moore Park Beach	-24.71	152.21	04/31820
+Hurstville Grove	-33.98	151.09	02/12930
+Keilor Park	-37.72	144.85	07/21180
+Zilzie	-23.29	150.80	04/34530
+Copacabana	-33.49	151.44	02/11650
+Donnybrook	-33.57	115.82	08/52870
+Wangi Wangi	-33.07	151.60	02/14650
+Gidgegannup	-31.75	116.19	08/58050
+Lawson	-33.72	150.43	02/10900
+Fern Bay	-32.86	151.81	02/16400
+Googong	-35.44	149.21	02/16490
+Kalkie	-24.84	152.39	04/31820
+Berriedale	-42.82	147.25	06/62610
+Berry	-34.78	150.69	02/16950
+Greenmount	-31.90	116.05	08/56090
+Seaview Downs	-35.04	138.54	05/44060
+Lightning Ridge	-29.43	147.98	02/17900
+Fulham	-34.93	138.51	05/48410
+Hill Top	-34.35	150.50	02/18350
+Macleay Island	-27.61	153.36	04/36250
+Narooma	-36.22	150.13	02/12750
+Tocumwal	-35.81	145.57	02/10650
+Garbutt	-19.27	146.78	04/37010
+Currajong	-19.28	146.78	04/37010
+Bungarribee	-33.78	150.87	02/10750
+McCrae	-38.35	144.93	07/25340
+Macquarie	-35.25	149.06	01
+Madora Bay	-32.47	115.75	08/55110
+Windang	-34.53	150.87	02/18450
+Blair Athol	-30.65	150.20	02/15750
+Kanimbla	-16.92	145.72	04/32080
+Macksville	-30.71	152.92	02/15700
+Bright	-36.73	146.96	07/20110
+Lane Cove West	-33.82	151.15	02/14700
+Stirling North	-32.48	137.84	05/46090
+Wooroloo	-31.80	116.31	08/56090
+Denmark	-34.96	117.35	08/52730
+O’Halloran Hill	-35.07	138.55	05/44060	O'Halloran Hill
+Port Pirie West	-33.18	138.00	05/46450
+Toorak Gardens	-34.93	138.64	05/40700
+Wilsonton Heights	-27.53	151.92	04/36910
+Burradoo	-34.50	150.41	02/18350
+Wondunna	-25.32	152.86	04/33220
+Claymore	-34.05	150.81	02/11500
+Kalbarri	-27.71	114.17	08/56790
+Darlington	-33.89	151.20	02/17200
+Wickham	-20.67	117.14	08/54310
+Henley Beach South	-34.93	138.50	05/41060
+Lauderdale	-42.91	147.49	06/61410
+Oakford	-32.20	115.93	08/57700
+Nullagine	-21.89	120.11	08/53220
+Appin	-34.20	150.79	02/18400
+Booval	-27.61	152.79	04/33960
+Gunn	-12.49	130.99	03/72800
+Manifold Heights	-38.14	144.33	07/22750
+Rockbank	-37.73	144.66	07/24650
+Yarrabah	-16.99	145.90	04/37600
+Pimlico	-19.28	146.79	04/37010
+Spotswood	-37.83	144.89	07/23110
+Crookwell	-34.46	149.47	02/17640
+Eschol Park	-34.03	150.81	02/11500
+Alexandra	-37.19	145.71	07/25620
+Moffat Beach	-26.79	153.14	04/36720
+Research	-37.70	145.18	07/25710
+Chapman	-35.36	149.04	01
+Jandakot	-32.10	115.87	08/51820
+Parkhurst	-23.30	150.52	04/36370
+Mount Buller	-37.15	146.44	07
+Sinagra	-31.74	115.81	08/58760
+Sunshine Beach	-26.41	153.11	04/35740
+Bellevue Heights	-35.03	138.58	05/44340
+Molong	-33.09	148.87	02/11400
+Gembrook	-37.95	145.56	07/21450
+Torrens Park	-34.98	138.61	05/44340
+Cooloola Cove	-25.99	152.99	04/33620
+Eynesbury	-37.80	144.57	07/24650
+Whitebridge	-32.97	151.72	02/14650
+Lemon Tree Passage	-32.73	152.04	02/16400
+Dickson	-35.25	149.14	01
+Ashby	-31.73	115.80	08/58760
+Battery Hill	-26.78	153.13	04/36720
+Elizabeth Hills	-33.90	150.85	02/14900
+Moana	-35.19	138.48	05/45340
+Holder	-35.33	149.05	01
+Sellicks Beach	-35.34	138.45	05/45340
+Walcha	-30.98	151.59	02/17850
+Bonville	-30.38	153.06	02/11800
+Lansvale	-33.90	150.95	02/12850
+Menora	-31.92	115.86	08/57910
+Rushcutters Bay	-33.87	151.23	02/17200
+Waramanga	-35.35	149.06	01
+Millbank	-24.88	152.32	04/31820
+Tatton	-35.16	147.36	02/17750
+Minyama	-26.70	153.12	04/36720
+McGraths Hill	-33.62	150.83	02/13800
+Yarra Junction	-37.78	145.61	07/27450
+Agnes Water	-24.21	151.90	04/33360
+Boonah	-28.00	152.68	04/36510
+Malvern	-34.96	138.61	05/47980
+Harlaxton	-27.53	151.97	04/36910
+Kensington Park	-34.92	138.65	05/40700
+Manilla	-30.75	150.72	02/17310
+Palm Island	-18.74	146.58	04/35790
+The Oaks	-34.08	150.57	02/18400
+Whyalla Playford	-33.03	137.56	05/48540
+Two Wells	-34.59	138.51	05/43920
+Gulgong	-32.36	149.53	02/15270
+Millner	-12.39	130.86	03/71000
+Pearce	-31.67	116.02	08/58050
+Charmhaven	-33.23	151.50	02/11650
+Stratford	-37.96	147.08	07/26810
+Beaumont	-34.95	138.66	05/40700
+Woodside	-34.95	138.88	05/40120
+Castle Cove	-33.79	151.21	02/18250
+Spence	-35.20	149.06	01
+North Hobart	-42.87	147.32	06/62810
+Pearce	-35.36	149.08	01
+Turrella	-33.93	151.14	02/10500
+Hannans	-30.72	121.45	08/54280
+Kin Kora	-23.88	151.25	04/33360
+Forestdale	-27.66	153.00	04/34590
+Jindalee	-31.65	115.69	08/58760
+Westbourne Park	-34.97	138.60	05/44340
+Point Lonsdale	-38.28	144.61	07/26080
+Ottoway	-34.85	138.54	05/45890
+Glenside	-34.94	138.63	05/40700
+Grenfell	-33.90	148.16	02/18100
+Clarence Park	-34.96	138.58	05/47980
+Park Ridge	-27.72	153.03	04/34590
+Halekulani	-33.22	151.55	02/11650
+Alfred Cove	-32.03	115.81	08/55320
+Forest Hill	-35.15	147.47	02/17750
+Sutton	-35.17	149.25	02/18710
+Weetangera	-35.25	149.05	01
+Anglesea	-38.41	144.19	07/26490
+Finley	-35.65	145.57	02/10650
+York	-31.89	116.77	08/59370
+Bensville	-33.50	151.38	02/11650
+Bringelly	-33.93	150.73	02/14900
+Henley Brook	-31.81	115.99	08/58050
+Onkaparinga Hills	-35.14	138.57	05/45340
+Leonay	-33.77	150.65	02/16350
+Novar Gardens	-34.97	138.53	05/48410
+Willmot	-33.73	150.79	02/10750
+Mollymook Beach	-35.33	150.47	02/16950
+Austinmer	-34.31	150.93	02/18450
+Gawler South	-34.61	138.74	05/42030
+South Brighton	-35.03	138.53	05/42600
+Lancefield	-37.28	144.74	07/24130
+Longwarry	-38.11	145.77	07/20830
+Tully	-17.93	145.92	04/32260
+Beverley Park	-33.98	151.13	02/12930
+Mannering Park	-33.16	151.53	02/11650
+Cumberland Park	-34.97	138.59	05/44340
+Mount Nelson	-42.92	147.32	06/62810
+East Ryde	-33.81	151.13	02/16700
+Elizabeth Grove	-34.74	138.67	05/45680
+Glendalough	-31.92	115.82	08/57910
+Summerland Point	-33.14	151.57	02/11650
+Waterways	-38.01	145.13	07/23430
+Woodville North	-34.87	138.54	05/41060
+Aberdare	-32.84	151.38	02/11720
+Curl Curl	-33.77	151.29	02/15990
+Smithfield	-34.68	138.68	05/45680
+Warrimoo	-33.72	150.60	02/10900
+Bellamack	-12.52	130.98	03/72800
+Gilston	-28.03	153.30	04/33430
+Rankin Park	-32.93	151.68	02/15900
+Wulagi	-12.38	130.90	03/71000
+Saint Leonards	-38.17	144.72	07/22750
+Woodville Gardens	-34.87	138.55	05/45890
+Kensington Gardens	-34.93	138.66	05/40700
+Kahibah	-32.96	151.71	02/14650
+Cremorne Point	-33.84	151.23	02/15950
+Capel	-33.56	115.56	08/51400
+Yalyalup	-33.67	115.41	08/51260
+Murgon	-26.24	151.94	04/36630
+Seacliff Park	-35.04	138.53	05/42600
+Dodges Ferry	-42.85	147.62	06/64810
+Muirhead	-12.36	130.89	03/71000
+Empire Bay	-33.49	151.36	02/11650
+Norville	-24.89	152.34	04/31820
+Tin Can Bay	-25.92	153.00	04/33620
+Wyee	-33.18	151.49	02/14650
+Holloways Beach	-16.84	145.74	04/32080
+Mount Ommaney	-27.55	152.93	04/31000
+Cartwright	-33.92	150.89	02/14900
+East Ipswich	-27.61	152.77	04/33960
+Kenmore Hills	-27.50	152.93	04/31000
+Lutana	-42.83	147.31	06/62610
+Warracknabeal	-36.25	142.39	07/27630
+Hay	-34.51	144.84	02/13850
+Yandina	-26.56	152.96	04/36720
+Alice River	-19.33	146.61	04/37010
+Chain Valley Bay	-33.17	151.57	02/11650
+Birmingham Gardens	-32.89	151.69	02/15900
+Burnside	-26.63	152.94	04/36720
+Davistown	-33.49	151.36	02/11650
+Chifley	-35.35	149.08	01
+Kuluin	-26.66	153.06	04/36720
+Acton	-35.28	149.12	01
+Jewells	-33.01	151.68	02/14650
+Holmview	-27.72	153.17	04/34590
+Mount Stuart	-42.87	147.30	06/62810
+Hemmant	-27.45	153.13	04/31000
+Cohuna	-35.81	144.22	07/22250
+Craigburn Farm	-35.04	138.60	05/44340
+South Kempsey	-31.12	152.83	02/14350
+New Gisborne	-37.46	144.60	07/24130
+Holtze	-12.45	131.01	03/72300
+Medina	-32.23	115.80	08/54830
+Rutherglen	-36.05	146.46	07/23350
+Waggrakine	-28.72	114.64	08/53800
+Portland	-33.36	149.98	02/14870
+Maningrida	-12.05	134.23	03/74660
+Vasse	-33.69	115.27	08/51260
+Piccadilly	-30.74	121.46	08/54280
+Huntly	-36.66	144.33	07/22620
+Stoneville	-31.88	116.17	08/56090
+Launching Place	-37.78	145.57	07/27450
+North Coogee	-32.10	115.76	08/51820
+Plenty	-37.67	145.12	07/25710
+Seville	-37.80	145.49	07/27450
+Peakhurst Heights	-33.98	151.06	02/12930
+Baranduda	-36.19	146.95	07/27170
+Aranda	-35.26	149.08	01
+Vincent	-19.28	146.76	04/37010
+Anula	-12.39	130.89	03/71000
+Mulwala	-35.99	146.01	02/12870
+Park Grove	-41.05	145.88	06/60610
+Scottsdale	-41.16	147.52	06/61810
+Centennial Park	-33.90	151.23	02/16550
+Dudley	-32.99	151.72	02/14650
+Milton	-27.47	153.00	04/31000
+Bardwell Valley	-33.93	151.14	02/10500
+Millbridge	-33.31	115.73	08/52660
+Chambers Flat	-27.75	153.08	04/34590
+Belgian Gardens	-19.25	146.79	04/37010
+Rossmore	-33.94	150.77	02/14900
+Underdale	-34.92	138.55	05/48410
+Catalina	-35.73	150.18	02/12750
+Panorama	-34.99	138.60	05/44340
+Clarence Gardens	-34.98	138.58	05/44340
+Moonta Bay	-34.05	137.57	05/41560
+Sydney Olympic Park	-33.85	151.07	02/16260
+Telarah	-32.73	151.53	02/15050
+Mornington	-42.86	147.40	06/61410
+Abermain	-32.81	151.43	02/11720
+Emerald Beach	-30.16	153.18	02/11800
+Marden	-34.90	138.64	05/45290
+Tara	-27.28	150.46	04/37310
+Lovely Banks	-38.07	144.33	07/22750
+Quarry Hill	-36.78	144.28	07/22620
+The Gap	-23.71	133.87	03/70200
+Willunga	-35.27	138.55	05/45340
+Serpentine	-32.36	115.98	08/57700
+Isaacs	-35.37	149.12	01
+Waterford	-32.02	115.89	08/57840
+Canowindra	-33.56	148.66	02/11400
+Felixstow	-34.89	138.65	05/45290
+Emu Park	-23.26	150.83	04/34530
+Regency Downs	-27.53	152.44	04/34580
+McMahons Point	-33.84	151.20	02/15950
+Edmondson Park	-33.96	150.86	02/14900
+Kemps Creek	-33.88	150.79	02/14900
+Payneham	-34.90	138.64	05/45290
+Lyons	-12.36	130.89	03/71000
+Evanston	-34.62	138.73	05/42030
+Yulara	-25.24	130.99	03
+Hadspen	-41.50	147.07	06/64210
+Liberty Grove	-33.84	151.08	02/11520
+Innes Park	-24.87	152.48	04/31820
+Rosenthal Heights	-28.24	152.01	04/36660
+Kurnell	-34.01	151.21	02/17150
+Parkerville	-31.87	116.14	08/56090
+Eglinton	-33.38	149.55	02/10470
+Emerton	-33.74	150.81	02/10750
+Marmion	-31.84	115.76	08/54170
+Vale Park	-34.89	138.63	05/48260
+Sandy Beach	-30.15	153.19	02/11800
+West Wallsend	-32.90	151.58	02/14650
+Moura	-24.57	149.97	04/30370
+Goolwa	-35.50	138.78	05/40220
+Burrum Heads	-25.18	152.61	04/33220
+Hotham Heights	-36.99	147.15	07/20110
+Kirkwood	-23.90	151.24	04/33360
+Coniston	-34.45	150.88	02/18450
+Gelorup	-33.42	115.64	08/51400
+Bardwell Park	-33.94	151.13	02/10500
+Golden Point	-37.57	143.87	07/20570
+Jacana	-37.69	144.91	07/23270
+Freeling	-34.45	138.81	05/43650
+Nyngan	-31.56	147.19	02/10950
+Coldstream	-37.72	145.38	07/27450
+Denistone East	-33.80	151.10	02/16700
+Highgate	-31.94	115.87	08/58570
+Estella	-35.07	147.36	02/17750
+Blairgowrie	-38.36	144.78	07/25340
+Eumundi	-26.48	152.95	04/36720
+North Brighton	-35.00	138.52	05/42600
+East Kurrajong	-33.51	150.79	02/13800
+Glenelg South	-34.99	138.51	05/42600
+Terang	-38.24	142.92	07/21830
+Sapphire Beach	-30.23	153.14	02/11800
+Austins Ferry	-42.77	147.25	06/62610
+Jindera	-35.95	146.89	02/13340
+Tuross Head	-36.05	150.13	02/12750
+Galiwinku	-12.03	135.56	03/71300
+Balnarring	-38.37	145.13	07/25340
+Cheltenham	-34.87	138.52	05/41060
+Cringila	-34.47	150.87	02/18450
+Chuwar	-27.57	152.78	04/33960
+Lobethal	-34.90	138.87	05/40120
+Meringandan West	-27.42	151.89	04/36910
+Milsons Point	-33.85	151.21	02/15950
+Bonnet Bay	-34.01	151.05	02/17150
+Melrose Park	-34.98	138.58	05/44340
+Pacific Paradise	-26.62	153.08	04/36720
+Caravonica	-16.87	145.68	04/32080
+Cheltenham	-33.76	151.07	02/14000
+Charters Towers City	-20.08	146.26	04/32310
+Orbost	-37.70	148.46	07/22110
+Sunset	-20.71	139.51	04/35300
+Newstead	-27.45	153.04	04/31000
+Taranganba	-23.14	150.75	04/34530
+Virginia	-27.38	153.07	04/31000
+Crows Nest	-27.26	152.05	04/36910
+Bungalow	-16.94	145.76	04/32080
+Larapinta	-23.69	133.83	03/70200
+Kyogle	-28.62	153.00	02/14550
+Nhill	-36.33	141.65	07/22980
+Birtinya	-26.74	153.12	04/36720
+Seven Hills	-27.48	153.07	04/31000
+Torrens	-35.37	149.09	01
+Battery Point	-42.89	147.33	06/62810
+Salisbury Park	-34.76	138.67	05/47140
+Woronora	-34.02	151.04	02/17150
+Pioneer	-20.72	139.51	04/35300
+Toogoom	-25.26	152.69	04/33220
+Hayborough	-35.53	138.65	05/48050
+Dayboro	-27.20	152.82	04/35010
+Callala Bay	-35.00	150.72	02/16950
+Coolamon	-34.82	147.20	02/12000
+North Avoca	-33.46	151.44	02/11650
+Risdon Park South	-33.21	137.99	05/46450
+Marrara	-12.40	130.89	03/71000
+Mount Pleasant	-37.58	143.87	07/20570
+Laverton	-28.63	122.40	08/54970
+Berkshire Park	-33.67	150.78	02/16350
+Mirboo North	-38.40	146.16	07/26170
+Brookwater	-27.66	152.90	04/33960
+Usher	-33.38	115.63	08/51190
+Stirling	-35.35	149.05	01
+Travancore	-37.78	144.94	07/25060
+Llanarth	-33.40	149.55	02/10470
+Baxter	-38.20	145.15	07/25340
+Walgett	-30.02	148.12	02/17900
+North Brighton	-37.91	145.01	07/20910
+Wagaman	-12.38	130.89	03/71000
+Black Hill	-37.55	143.87	07/20570
+Magnetic Island	-19.16	146.85	04/37010
+Ravenswood	-32.58	115.83	08/56230
+Coober Pedy	-29.01	134.75	05/41330
+Hawthorn	-34.97	138.61	05/44340
+Lismore Heights	-28.80	153.30	02/14850
+Kalinga	-27.41	153.05	04/31000
+Sadadeen	-23.70	133.90	03/70200
+Alawa	-12.38	130.87	03/71000
+Kootingal	-31.06	151.05	02/17310
+Montrose	-42.83	147.25	06/62610
+Athol Park	-34.86	138.54	05/41060
+Ceduna	-32.13	133.67	05/41010
+Nowra Hill	-34.93	150.57	02/16950
+Camden Haven	-31.64	152.79	02/16380
+Marino	-35.04	138.51	05/44060
+Virginia	-12.52	131.03	03/72300
+Millswood	-34.96	138.59	05/47980
+Mossman	-16.46	145.37	04/32500
+East Launceston	-41.44	147.15	06/64010
+Gumdale	-27.49	153.15	04/31000
+Tingira Heights	-33.00	151.67	02/14650
+Willow Vale	-27.84	153.26	04/33430
+Lower Mitcham	-34.98	138.60	05/44340
+Dicky Beach	-26.78	153.14	04/36720
+Wee Waa	-30.23	149.44	02/15750
+Yarram	-38.56	146.68	07/26810
+Townview	-20.73	139.50	04/35300
+Karawara	-32.01	115.88	08/57840
+Nailsworth	-34.88	138.61	05/46510
+Princes Hill	-37.78	144.97	07/27350
+Gowrie Junction	-27.48	151.88	04/36910
+Mackenzie	-27.54	153.12	04/31000
+Lammermoor	-23.16	150.76	04/34530
+Port Elliot	-35.53	138.68	05/40220
+Bowenfels	-33.48	150.13	02/14870
+Littlehampton	-35.04	138.86	05/44550
+Longueville	-33.83	151.17	02/14700
+Eumemmerring	-38.00	145.25	07/21610
+Bolton Point	-33.00	151.61	02/14650
+Angaston	-34.50	139.05	05/40310
+Telina	-23.89	151.25	04/33360
+Cundletown	-31.89	152.52	02/15240
+One Mile	-27.63	152.74	04/33960
+The Rocks	-33.86	151.21	02/17200
+Maitland city centre	-32.73	151.55	02/15050
+Tarrawanna	-34.38	150.89	02/18450
+Lower Chittering	-31.58	116.12	08/51680
+Carnes Hill	-33.94	150.85	02/14900
+Spalding	-28.74	114.64	08/53800
+St Helens	-41.32	148.24	06/60210
+Pegs Creek	-20.74	116.83	08/54310
+Johnston	-12.49	131.01	03/72800
+North Boambee Valley	-30.31	153.07	02/11800
+Tecoma	-37.90	145.34	07/27450
+Brunswick Heads	-28.54	153.55	02/11350
+Kogarah Bay	-33.98	151.12	02/12930
+Balaklava	-34.15	138.41	05/48130
+Cooroibah	-26.36	152.99	04/35740
+Cobbitty	-34.02	150.68	02/11450
+Miles	-26.66	150.19	04/37310
+Bourke	-30.09	145.94	02/11150
+Gayndah	-25.63	151.61	04/35760
+Lamington	-30.73	121.46	08/54280
+Orana	-35.00	117.86	08/50080
+Heddon Greta	-32.80	151.51	02/11720
+Brentwood	-32.04	115.85	08/55320
+East Bendigo	-36.74	144.32	07/22620
+Glen Osmond	-34.96	138.65	05/40700
+Koroit	-38.29	142.37	07/25490
+Sturt	-35.02	138.55	05/44060
+Aberdeen	-32.17	150.89	02/17620
+Acton Park	-42.88	147.48	06/61410
+Dundowran Beach	-25.27	152.76	04/33220
+Freshwater	-16.88	145.72	04/32080
+Shorewell Park	-41.07	145.88	06/60610
+Springdale Heights	-36.03	146.95	02/10050
+Cedar Grove	-27.87	152.98	04/34590
+Jubilee Pocket	-20.29	148.73	04/37340
+Bellbird	-32.86	151.32	02/11720
+Nakara	-12.37	130.88	03/71000
+Dutton Park	-27.50	153.03	04/31000
+Crafers West	-34.99	138.68	05/40120
+Glenunga	-34.95	138.64	05/40700
+Malanda	-17.35	145.60	04/36820
+Banjup	-32.14	115.89	08/51820
+Wyongah	-33.27	151.49	02/11650
+Cambridge Gardens	-33.74	150.72	02/16350
+Bellfield	-37.75	145.04	07/20660
+Greenway	-35.42	149.07	01
+Windsor	-33.61	150.81	02/13800
+Guyra	-30.22	151.67	02/10130
+Warburton	-37.75	145.69	07/27450
+Buxton	-34.26	150.53	02/18400
+Chigwell	-42.81	147.24	06/62610
+Guildford	-31.90	115.97	08/58050
+Calista	-32.24	115.80	08/54830
+Moonee Beach	-30.21	153.15	02/11800
+Mornington	-20.73	139.50	04/35300
+Chittaway Bay	-33.33	151.43	02/11650
+Bangalow	-28.69	153.52	02/11350
+Denham Court	-33.98	150.85	02/11500
+Dungog	-32.40	151.75	02/12700
+North Wahroonga	-33.71	151.12	02/14500
+Deebing Heights	-27.67	152.75	04/33960
+Saint Leonards	-41.46	147.20	06/64010
+Goolwa Beach	-35.52	138.77	05/40220
+Macedon	-37.42	144.56	07/24130
+South Bowenfels	-33.52	150.12	02/14870
+Linden Park	-34.94	138.65	05/40700
+Iluka	-29.40	153.35	02/11730
+Glenning Valley	-33.35	151.43	02/11650
+Lyndoch	-34.60	138.89	05/40310
+Wondai	-26.32	151.87	04/36630
+Fraser	-35.19	149.05	01
+Moil	-12.39	130.88	03/71000
+Freemans Reach	-33.56	150.80	02/13800
+Branxton	-32.66	151.35	02/11720
+Shoal Bay	-32.72	152.17	02/16400
+Gol Gol	-34.18	142.22	02/18200
+Kingston Beach	-42.98	147.32	06/63610
+Desert Springs	-23.72	133.89	03/70200
+Soldiers Hill	-20.71	139.49	04/35300
+Coppabella	-21.95	148.30	04/33980
+Heyfield	-37.98	146.79	07/26810
+Clarence Town	-32.58	151.78	02/12700
+Reynella East	-35.09	138.56	05/45340
+Wallerawang	-33.41	150.06	02/14870
+Wandana Heights	-38.18	144.30	07/22750
+Westbury	-41.53	146.84	06/64210
+Woorim	-27.07	153.20	04/35010
+South Kingsville	-37.83	144.87	07/23110
+Oakville	-33.62	150.88	02/13800
+Colebee	-33.73	150.85	02/10750
+Ascot	-36.70	144.33	07/22620
+Mount Morgan	-23.65	150.39	04/36370
+Barton	-35.30	149.14	01
+Wadeye	-14.24	129.52	03/74680
+Warabrook	-32.89	151.71	02/15900
+Grasmere	-34.05	150.67	02/11450
+Dalmeny	-36.17	150.13	02/12750
+The Gemfields	-23.53	147.80	04/32270
+Kingscote	-35.66	137.64	05/42750
+Myaree	-32.04	115.82	08/55320
+Cabarita	-33.85	151.12	02/11520
+Bilinga	-28.17	153.52	04/33430
+Mount Richon	-32.17	116.02	08/50210
+Phillip	-31.13	150.85	02/17310
+Mayfield West	-32.89	151.73	02/15900
+Crafers	-34.99	138.72	05/40120
+Winchelsea	-38.24	143.98	07/26490
+Wattleglen	-37.67	145.18	07/25710
+Glynde	-34.90	138.65	05/45290
+McCracken	-35.54	138.63	05/48050
+Port Sorell	-41.17	146.55	06/63810
+Osborne	-34.80	138.50	05/45890
+Black Forest	-34.96	138.58	05/47980
+Curra	-26.07	152.58	04/33620
+Largs	-32.70	151.60	02/15050
+Georgetown	-32.91	151.73	02/15900
+Yeerongpilly	-27.53	153.01	04/31000
+Kilcoy	-26.94	152.57	04/36580
+Seacliff	-35.03	138.52	05/40120
+Seaholme	-37.86	144.85	07/23110
+Woodford	-33.73	150.48	02/10900
+Nagambie	-36.79	145.15	07/26430
+Tongala	-36.25	144.96	07/21370
+Balmain East	-33.86	151.19	02/14170
+Garden Suburb	-32.94	151.68	02/14650
+Orchard Hills	-33.78	150.71	02/16350
+Newington	-37.56	143.82	07/20570
+Glenalta	-35.01	138.63	05/44340
+Carrington	-32.92	151.76	02/15900
+Gladstone Central	-23.84	151.25	04/33360
+Bahrs Scrub	-27.73	153.17	04/34590
+Bunya	-27.37	152.94	04/35010
+Gleneagle	-27.93	152.98	04/36510
+Samson	-32.07	115.80	08/53430
+Queenstown	-34.86	138.51	05/45890
+Currumbin Valley	-28.21	153.39	04/33430
+Wanguri	-12.37	130.89	03/71000
+Bundeena	-34.08	151.15	02/17150
+Blackwall	-33.50	151.33	02/11650
+Somers	-38.38	145.16	07/25340
+Whyalla Jenkins	-33.02	137.51	05/48540
+Busselton city centre	-33.65	115.35	08/51260
+Mulgoa	-33.84	150.65	02/16350
+The Hill	-32.93	151.78	02/15900
+East Innisfail	-17.53	146.03	04/32260
+Gailes	-27.61	152.91	04/33960
+Hazelwood Park	-34.94	138.66	05/40700
+Point Frederick	-33.44	151.34	02/11650
+Malua Bay	-35.79	150.23	02/12750
+South Nowra	-34.90	150.60	02/16950
+Dennington	-38.36	142.43	07/26730
+Shorncliffe	-27.33	153.08	04/31000
+Jacobs Well	-27.78	153.36	04/33430
+Allenby Gardens	-34.90	138.55	05/41060
+Floraville	-33.01	151.66	02/14650
+Healy	-20.75	139.50	04/35300
+Rathmines	-33.04	151.58	02/14650
+Sandford	-42.93	147.50	06/61410
+Evanston Gardens	-34.62	138.72	05/42030
+Mitcham	-34.98	138.62	05/44340
+Brooklyn	-37.82	144.84	07/21180
+Nathalia	-36.06	145.20	07/24900
+Rosslea	-19.30	146.80	04/37010
+Forrest	-35.31	149.13	01
+Blacksmiths	-33.07	151.66	02/14650
+Churchill	-27.64	152.75	04/33960
+Huntingdale	-37.91	145.11	07/24970
+Kingsthorpe	-27.48	151.81	04/36910
+Withcott	-27.55	152.02	04/34580
+Horsley Park	-33.84	150.85	02/12850
+South Lismore	-28.82	153.26	02/14850
+Moora	-30.64	116.00	08/55600
+Islington	-32.91	151.75	02/15900
+Marleston	-34.95	138.56	05/48410
+O'Sullivan Beach	-35.12	138.47	05/45340
+Denman	-32.39	150.69	02/15650
+Redbank	-27.60	152.87	04/33960
+Mount Crosby	-27.54	152.81	04/31000
+Rangeway	-28.79	114.63	08/53800
+Oakdale	-34.08	150.51	02/18400
+Barooga	-35.91	145.70	02/10650
+East Branxton	-32.65	151.37	02/11720
+Katherine South	-14.47	132.26	03/72200
+Virginia	-34.67	138.56	05/45680
+Batehaven	-35.74	150.20	02/12750
+Queenstown	-42.08	145.56	06/65610
+Robertson	-34.59	150.59	02/18350
+Kiara	-31.88	115.94	08/58050
+Mitchell	-33.43	149.56	02/10470
+Cowaramup	-33.85	115.10	08/50280
+Tumbarumba	-35.78	148.01	02/17080
+Coombs	-35.32	149.04	01
+Hillman	-32.28	115.76	08/57490
+Millars Well	-20.74	116.82	08/54310
+Alberton	-34.86	138.52	05/45890
+Upper Burnie	-41.07	145.90	06/60610
+Yea	-37.21	145.43	07/25620
+Wayville	-34.94	138.59	05/47980
+Werribee South	-37.95	144.72	07/27260
+Jingili	-12.39	130.87	03/71000
+Marks Point	-33.06	151.65	02/14650
+Miandetta	-41.20	146.35	06/61610
+Chidlow	-31.86	116.27	08/56090
+Fitzroy Crossing	-18.20	125.57	08/52800
+West Rockhampton	-23.38	150.48	04/36370
+Wattle Park	-34.93	138.68	05/40700
+Wyreema	-27.66	151.86	04/36910
+Craignish	-25.28	152.72	04/33220
+Herbert	-12.53	131.16	03/72300
+Luddenham	-33.88	150.69	02/16350
+Willoughby East	-33.80	151.21	02/18250
+Jurien Bay	-30.31	115.04	08/52590
+Olinda	-37.85	145.37	07/27450
+Cobden	-38.33	143.07	07/21830
+Buccan	-27.75	153.13	04/34590
+Yackandandah	-36.31	146.84	07/23350
+Merriwa	-32.14	150.36	02/17620
+Lower King	-34.96	117.94	08/50080
+Corindi Beach	-30.02	153.19	02/11800
+Kambalda West	-31.20	121.63	08/51960
+Netley	-34.95	138.55	05/48410
+Ludmilla	-12.42	130.86	03/71000
+College Grove	-33.38	115.66	08/51190
+Foster	-38.65	146.20	07/26170
+North Haven	-31.64	152.81	02/16380
+Paraburdoo	-23.20	117.67	08/50250
+Garfield	-38.09	145.68	07/21450
+Halls Creek	-18.22	127.67	08/53920
+Park Ridge South	-27.73	153.03	04/34590
+Woodville Park	-34.89	138.55	05/41060
+Highvale	-27.37	152.80	04/35010
+Clunes	-37.29	143.79	07/22910
+Casuarina	-32.24	115.87	08/54830
+Nichols Point	-34.21	142.21	07/24780
+Campbells Creek	-37.09	144.20	07/25430
+Tooradin	-38.21	145.38	07/21610
+Raworth	-32.73	151.62	02/15050
+Esk	-27.24	152.42	04/36580
+Shearwater	-41.16	146.53	06/63810
+Gundagai	-35.06	148.10	02/13510
+Invermay Park	-37.53	143.86	07/20570
+Keilor Lodge	-37.70	144.80	07/21180
+St Clair	-34.87	138.54	05/41060
+Taren Point	-34.02	151.12	02/17150
+Kooralbyn	-28.08	152.84	04/36510
+Barnsley	-32.93	151.58	02/14650
+Kensington Grove	-27.53	152.47	04/34580
+Tumby Bay	-34.38	136.10	05/47910
+Teesdale	-38.03	144.05	07/22490
+Mount Kuring-Gai	-33.64	151.13	02/14000
+Wongaling Beach	-17.91	146.10	04/32260
+Holbrook	-35.72	147.32	02/13340
+Clontarf	-33.81	151.25	02/15990
+Albert Park	-34.87	138.52	05/41060
+Tieri	-23.04	148.34	04/32270
+Clemton Park	-33.93	151.10	02/11570
+Chinderah	-28.25	153.54	02/17550
+Springvale	-35.17	147.33	02/17750
+Murray	-19.32	146.79	04/37010
+Wamboin	-35.25	149.33	02/16490
+Renown Park	-34.89	138.58	05/41060
+Dimboola	-36.46	142.03	07/22980
+Granton	-42.75	147.23	06/62610
+Cossack	-14.46	132.17	03/72200
+Bellevue	-31.90	116.03	08/58050
+Sheldon	-27.58	153.20	04/36250
+Millgrove	-37.76	145.65	07/27450
+Heywood	-38.13	141.63	07/22410
+Maldon	-37.00	144.07	07/25430
+Tathra	-36.73	149.98	02/10550
+Nelly Bay	-19.16	146.85	04/37010
+Revesby Heights	-33.97	151.02	02/11570
+Tailem Bend	-35.25	139.46	05/47800
+Balhannah	-34.99	138.83	05/40120
+Gulmarrad	-29.49	153.23	02/11730
+Romaine	-41.10	145.89	06/60610
+Coolbinia	-31.91	115.85	08/58570
+Tamarama	-33.90	151.27	02/18050
+Voyager Point	-33.96	150.97	02/14900
+Dulwich	-34.94	138.63	05/40700
+Avondale	-34.52	150.75	02/18450
+Birkenhead	-34.84	138.50	05/45890
+Drayton	-27.60	151.90	04/36910
+Tighes Hill	-32.91	151.75	02/15900
+Mira Mar	-35.02	117.90	08/50080
+Nyora	-38.33	145.67	07/26170
+Mayfield East	-32.90	151.75	02/15900
+Ramsgate Beach	-33.99	151.15	02/10500
+Cape Woolamai	-38.54	145.34	07/20740
+Crescent Head	-31.19	152.97	02/14350
+Broulee	-35.85	150.17	02/12750
+Primbee	-34.50	150.88	02/18450
+Tranmere	-42.92	147.42	06/61410
+Barcaldine	-23.55	145.29	04/30410
+Oonoonba	-19.30	146.82	04/37010
+Oxley	-35.41	149.08	01
+Tallebudgera Valley	-28.19	153.35	04/33430
+Fingal Bay	-32.75	152.17	02/16400
+Tarro	-32.80	151.67	02/15900
+Catherine Field	-34.00	150.77	02/11450
+Hyde Park	-34.95	138.60	05/47980
+Wallacia	-33.87	150.64	02/16350
+Kilkenny	-34.88	138.55	05/41060
+Pine Mountain	-27.55	152.70	04/33960
+Boambee	-30.34	153.07	02/11800
+Port Willunga	-35.26	138.46	05/45340
+Boorowa	-34.44	148.72	02/13910
+Girraween	-12.53	131.10	03/72300
+Turners Beach	-41.16	146.23	06/60810
+Jilliby	-33.23	151.42	02/11650
+Yarragon	-38.21	146.06	07/20830
+Rosedale	-38.15	146.79	07/26810
+Dolls Point	-33.99	151.14	02/10500
+Milton	-35.32	150.44	02/16950
+Spreyton	-41.24	146.35	06/61610
+Eglinton	-31.59	115.69	08/58760
+Childers	-25.24	152.28	04/31820
+Dora Creek	-33.08	151.50	02/14650
+Mount Keira	-34.40	150.85	02/18450
+Llandilo	-33.71	150.75	02/16350
+Selby	-37.92	145.38	07/27450
+Cranbourne South	-38.14	145.24	07/21610
+Jamestown	-33.21	138.61	05/45120
+Peppermint Grove	-32.00	115.77	08/56930
+Belgrave South	-37.93	145.33	07/27450
+Yennora	-33.86	150.97	02/12380
+Casterton	-37.58	141.40	07/22410
+Coal Point	-33.04	151.61	02/14650
+Cardwell	-18.27	146.03	04/32260
+Braidwood	-35.44	149.80	02/16490
+Bardia	-33.98	150.86	02/11500
+Highgate	-34.96	138.62	05/47980
+Cooran	-26.34	152.82	04/35740
+Payneham South	-34.90	138.64	05/45290
+Millers Point	-33.86	151.20	02/17200
+Neerim South	-38.02	145.95	07/20830
+Rocklea	-27.54	153.00	04/31000
+Jamberoo	-34.65	150.77	02/14400
+Thomson	-38.17	144.38	07/22750
+Lake Gardens	-37.55	143.82	07/20570
+Clapham	-34.99	138.60	05/44340
+Warialda	-29.54	150.58	02/13660
+Newtown	-27.62	152.78	04/33960
+Reid	-35.29	149.14	01
+Normanville	-35.45	138.32	05/48750
+Garden Island	-32.24	115.70	08/57490
+Roseville Chase	-33.78	151.20	02/14500
+St Georges	-34.95	138.65	05/40700
+Bow Bowing	-34.02	150.84	02/11500
+Tascott	-33.45	151.31	02/11650
+Colo Vale	-34.40	150.49	02/18350
+Teralba	-32.97	151.60	02/14650
+Apollo Bay	-38.76	143.67	07/21750
+Wy Yung	-37.80	147.58	07/22110
+Yaroomba	-26.55	153.10	04/36720
+Dynnyrne	-42.91	147.32	06/62810
+Fennell Bay	-32.99	151.60	02/14650
+Ross	-23.74	133.90	03/70200
+Mapleton	-26.62	152.87	04/36720
+Beulah Park	-34.92	138.65	05/40700
+Devon Meadows	-38.17	145.30	07/21610
+Wurrumiyanga	-11.76	130.63	03/74050
+Plainland	-27.57	152.42	04/34580
+Mount Ousley	-34.40	150.89	02/18450
+Cremorne	-37.83	144.99	07/27350
+Broadmeadow	-32.92	151.73	02/15900
+Chiltern	-36.15	146.61	07/23350
+Wonthella	-28.77	114.63	08/53800
+Angle Park	-34.86	138.56	05/45890
+Caulfield East	-37.88	145.04	07/22310
+Melrose Park	-33.81	151.07	02/16260
+Rainbow Beach	-25.90	153.09	04/33620
+Williamstown North	-37.86	144.88	07/23110
+Bowen Mountain	-33.57	150.63	02/13800
+Mount Duneed	-38.24	144.34	07/22750
+Normanton	-17.67	141.08	04/32250
+Badger Creek	-37.70	145.52	07/27450
+Kleinton	-27.43	151.95	04/36910
+Gaven	-27.96	153.33	04/33430
+Nimbin	-28.60	153.22	02/14850
+Millmerran	-27.88	151.27	04/36910
+Leabrook	-34.93	138.66	05/40700
+Cambooya	-27.71	151.86	04/36910
+Lang Lang	-38.27	145.56	07/21450
+Yarrambat	-37.64	145.13	07/25710
+Wareemba	-33.86	151.13	02/11520
+Jabiru	-12.67	132.84	03/74660
+Rosemount	-26.63	153.00	04/36720
+Walloon	-27.61	152.66	04/33960
+Beaufort	-37.43	143.38	07/25990
+Bermagui	-36.42	150.06	02/10550
+Cygnet	-43.15	147.07	06/63010
+Barham	-35.63	144.13	02/15520
+South Bathurst	-33.44	149.57	02/10470
+King Creek	-31.49	152.76	02/16380
+Ripponlea	-37.88	145.00	07/25900
+Diddillibah	-26.64	153.05	04/36720
+Peterborough	-32.97	138.84	05/45540
+Werris Creek	-31.35	150.65	02/14920
+Callaghan	-32.89	151.71	02/15900
+Grasmere	-35.02	117.76	08/50080
+Sorrento	-38.34	144.74	07/25340
+Martin	-32.08	116.05	08/53780
+Gooburrum	-24.82	152.33	04/31820
+Mundoolun	-27.90	153.07	04/34590
+Hilbert	-32.18	115.98	08/50210
+West Hindmarsh	-34.91	138.56	05/41060
+Woodpark	-33.84	150.96	02/12380
+Hatton Vale	-27.57	152.47	04/34580
+Crystal Brook	-33.35	138.21	05/46450
+North Maclean	-27.77	153.02	04/34590
+Mirani	-21.16	148.86	04/34770
+Parkside	-20.74	139.49	04/35300
+Farrar	-12.48	131.00	03/72800
+Russell Vale	-34.36	150.89	02/18450
+Port Denison	-29.27	114.92	08/54060
+Basin View	-35.09	150.56	02/16950
+Caddens	-33.77	150.73	02/16350
+Cumbalum	-28.82	153.53	02/10250
+Booral	-25.36	152.91	04/33220
+McLaren Flat	-35.22	138.58	05/45340
+Tivoli	-27.59	152.77	04/33960
+Yallourn North	-38.16	146.36	07/23810
+Herne Hill	-31.83	116.02	08/58050
+Sheffield	-41.40	146.34	06/63210
+Yenda	-34.25	146.20	02/13450
+Ferny Creek	-37.88	145.33	07/27450
+River Heads	-25.42	152.91	04/33220
+Black River	-19.23	146.62	04/37010
+Kinglake	-37.53	145.34	07/25620
+Wentworth	-34.11	141.91	02/18200
+Bulahdelah	-32.41	152.21	02/15240
+Jolimont	-37.82	144.98	07/24600
+Allansford	-38.39	142.59	07/26730
+Beverley	-34.90	138.55	05/41060
+Anstead	-27.54	152.86	04/31000
+Richmond	-42.74	147.44	06/61410
+Waverley	-41.44	147.19	06/64010
+St Morris	-34.91	138.65	05/45290
+Chatswood West	-33.79	151.16	02/18250
+Kurraba Point	-33.84	151.22	02/15950
+Midvale	-31.89	116.03	08/56090
+Maroochy River	-26.58	153.02	04/36720
+Donald	-36.37	142.98	07/21270
+South Albury	-36.09	146.91	02/10050
+Doomadgee	-17.94	138.83	04/32770
+Maylands	-34.91	138.64	05/45290
+Solomontown	-33.19	138.02	05/46450
+Sunset Beach	-28.72	114.62	08/53800
+Dampier Peninsula	-16.93	122.87	08/50980
+Mount Saint Thomas	-34.44	150.87	02/18450
+Beresford	-28.76	114.62	08/53800
+Woodgate	-25.11	152.56	04/31820
+Ravenshoe	-17.61	145.48	04/36820
+Palm Beach	-33.60	151.32	02/15990
+Streaky Bay	-32.80	134.21	05/47490
+Hillston	-33.48	145.54	02/11600
+Balranald	-34.64	143.56	02/10300
+Jensen	-19.25	146.65	04/37010
+Lake Cargelligo	-33.30	146.37	02/14600
+Longford	-38.16	147.09	07/26810
+Mayfield	-41.39	147.13	06/64010
+Seacombe Heights	-35.03	138.55	05/44060
+Gilberton	-34.90	138.61	05/48260
+Kingston	-34.23	140.35	05/43790
+Kurwongbah	-27.23	152.98	04/35010
+Gagebrook	-42.75	147.27	06/60410
+The Entrance North	-33.34	151.50	02/11650
+Bridport	-41.00	147.39	06/61810
+Bingara	-29.87	150.57	02/13660
+Ethelton	-34.85	138.49	05/45890
+Northbridge	-31.95	115.86	08/57080
+Burrill Lake	-35.39	150.45	02/16950
+Oakdowns	-42.90	147.46	06/61410
+Wagin	-33.31	117.34	08/58610
+Soldiers Point	-32.71	152.07	02/16400
+Inverleigh	-38.10	144.05	07/22490
+Smythes Creek	-37.60	143.78	07/20570
+Cardiff Heights	-32.94	151.67	02/14650
+Tusmore	-34.94	138.65	05/40700
+Clifton	-27.93	151.91	04/36910
+Culcairn	-35.67	147.04	02/13340
+Kallista	-37.90	145.38	07/27450
+Rosslyn Park	-34.92	138.68	05/40700
+Essendon West	-37.75	144.88	07/25060
+Forest Glen	-26.69	153.00	04/36720
+Drummond Cove	-28.67	114.61	08/53800
+Albany city centre	-35.02	117.88	08/50080
+Hazelwood North	-38.27	146.48	07/23810
+Chandler	-27.51	153.15	04/31000
+Maryville	-32.91	151.76	02/15900
+Thebarton	-34.91	138.57	05/48410
+Old Noarlunga	-35.18	138.50	05/45340
+West Beach	-33.87	121.89	08/53290
+Carwoola	-35.38	149.32	02/16490
+Firle	-34.90	138.65	05/45290
+Little Grove	-35.07	117.87	08/50080
+Beachlands	-28.79	114.60	08/53800
+Macarthur	-35.41	149.13	01
+Unley Park	-34.96	138.61	05/47980
+Stuart	-19.35	146.84	04/37010
+Bilingurr	-17.91	122.23	08/50980
+Daglish	-31.95	115.81	08/57980
+Hyde Park	-19.28	146.80	04/37010
+Black Mountain	-26.40	152.88	04/35740
+Karuah	-32.65	151.96	02/16400
+Mount Compass	-35.35	138.62	05/40220
+Oakhurst	-25.51	152.64	04/33220
+Point Piper	-33.87	151.25	02/18500
+Frederickton	-31.04	152.88	02/14350
+Marong	-36.73	144.13	07/22620
+West Lamington	-30.75	121.45	08/54280
+Cranley	-27.52	151.92	04/36910
+Cowandilla	-34.93	138.56	05/48410
+Dongara	-29.24	114.93	08/54060
+Netherby	-34.97	138.63	05/44340
+West Nowra	-34.89	150.58	02/16950
+Kilaben Bay	-33.02	151.59	02/14650
+Lakelands	-32.96	151.65	02/14650
+Metung	-37.89	147.85	07/22110
+Morpeth	-32.73	151.63	02/15050
+Merewether Heights	-32.95	151.74	02/15900
+Penola	-37.38	140.84	05/48340
+Hampstead Gardens	-34.87	138.63	05/45890
+Eulomogo	-32.27	148.68	02/18230
+Annangrove	-33.66	150.95	02/17420
+Bombala	-36.91	149.24	02/17040
+Table Top	-35.97	147.00	02/10050
+Mount Pleasant	-33.46	151.36	02/11650
+Rodd Point	-33.87	151.14	02/11520
+Blackall	-24.42	145.46	04/30760
+Camp Mountain	-27.40	152.88	04/35010
+Toodyay	-31.55	116.47	08/58330
+West Gosford	-33.43	151.32	02/11650
+Roebuck	-18.17	122.50	08/50980
+Augusta	-34.32	115.16	08/50280
+Barraba	-30.39	150.61	02/17310
+Long Beach	-35.70	150.22	02/12750
+Wallington	-38.23	144.51	07/22750
+Collinsville	-20.55	147.84	04/37340
+Argenton	-32.94	151.63	02/14650
+Macquarie Links	-33.98	150.87	02/11500
+Silver Sands	-32.51	115.74	08/55110
+Lilli Pilli	-34.07	151.12	02/17150
+Stanwell Park	-34.23	150.99	02/18450
+Yungaburra	-17.27	145.58	04/36820
+Sadliers Crossing	-27.61	152.75	04/33960
+Little River	-37.97	144.50	07/27260
+Arcadia	-33.62	151.03	02/14000
+Evandale	-34.91	138.64	05/45290
+Karnup	-32.42	115.79	08/57490
+Rose Park	-34.93	138.63	05/40700
+Buronga	-34.17	142.17	02/18200
+Peachester	-26.85	152.88	04/36720
+Mount Pleasant	-34.40	150.87	02/18450
+Warren	-31.70	147.83	02/17950
+Collinswood	-34.89	138.61	05/46510
+Forestville	-34.95	138.58	05/47980
+Utakarra	-28.78	114.65	08/53800
+Douglas Park	-34.18	150.71	02/18400
+Hodgson Vale	-27.67	151.93	04/36910
+Jolimont	-31.95	115.81	08/57980
+Mundubbera	-25.59	151.30	04/35760
+Macclesfield	-35.17	138.84	05/44550
+Berridale	-36.37	148.83	02/17040
+Meadows	-35.18	138.76	05/44550
+Hindmarsh Island	-35.51	138.87	05/40220
+Innisfail Estate	-17.52	146.04	04/32260
+Surfside	-35.70	150.20	02/12750
+Tarcoola Beach	-28.81	114.62	08/53800
+Alligator Creek	-19.39	146.94	04/37010
+Bagdad	-42.63	147.22	06/65010
+Coes Creek	-26.65	152.95	04/36720
+Bokarina	-26.74	153.13	04/36720
+South Maclean	-27.79	153.02	04/34590
+Arcadia vale	-33.06	151.58	02/14650
+Junction Hill	-29.64	152.92	02/11730
+Valla Beach	-30.59	153.01	02/15700
+Leinster	-27.92	120.70	08/55040
+Mortlake	-38.08	142.81	07/25490
+Yatala	-27.72	153.22	04/33430
+Howard	-25.32	152.56	04/33220
+Seven Mile Beach	-42.86	147.51	06/61410
+Belgrave Heights	-37.93	145.34	07/27450
+Girards Hill	-28.82	153.28	02/14850
+Berrinba	-27.66	153.08	04/34590
+Bluff Point	-28.74	114.62	08/53800
+Wandong	-37.37	145.03	07/24850
+Kurrajong Heights	-33.53	150.63	02/13800
+Waterview Heights	-29.70	152.84	02/11730
+Holmesville	-32.92	151.58	02/14650
+Lake Macdonald	-26.38	152.93	04/35740
+Silvan	-37.82	145.42	07/27450
+East Kempsey	-31.08	152.85	02/14350
+Keith	-36.10	140.35	05/47630
+Moolap	-38.18	144.43	07/22750
+Kent Town	-34.92	138.62	05/45290
+Rushworth	-36.59	145.02	07/21370
+Airlie Beach	-20.27	148.71	04/37340
+Puckapunyal	-36.99	145.04	07/24850
+Benaraby	-24.00	151.33	04/33360
+Chewton	-37.08	144.26	07/25430
+Pokolbin	-32.80	151.28	02/11720
+Babinda	-17.34	145.92	04/32080
+Booker Bay	-33.51	151.35	02/11650
+Kingston South East	-36.83	139.85	05/43360
+Wundowie	-31.76	116.38	08/56730
+Lorn	-32.73	151.57	02/15050
+Mount Macedon	-37.40	144.58	07/24130
+Sharon	-24.88	152.27	04/31820
+Evandale	-41.57	147.25	06/64610
+Manningham	-34.88	138.62	05/45890
+Quindalup	-33.64	115.15	08/51260
+Kandos	-32.86	149.97	02/15270
+Toogoolawah	-27.09	152.38	04/36580
+Hawks Nest	-32.67	152.18	02/15240
+Middle Cove	-33.79	151.21	02/18250
+Ashfield	-31.92	115.94	08/50350
+Coraki	-28.99	153.28	02/16610
+Coral Cove	-24.88	152.48	04/31820
+Bywong	-35.16	149.33	02/16490
+San Remo	-38.53	145.38	07/20740
+Aurukun	-13.36	141.73	04/30250
+Woorree	-28.77	114.66	08/53800
+Tanawha	-26.72	153.03	04/36720
+Shelly Beach	-33.37	151.49	02/11650
+Holroyd	-33.83	151.00	02/12380
+Milingimbi	-12.10	134.92	03/71300
+Queenton	-20.07	146.28	04/32310
+Woodend	-27.61	152.75	04/33960
+Hmas Cerberus	-38.36	145.20	07/25340
+Cherbourg	-26.29	151.95	04/32330
+Coleambally	-34.80	145.88	02/15560
+North Lake	-32.08	115.84	08/51820
+Karumba	-17.49	140.84	04/32250
+Cotswold Hills	-27.52	151.90	04/36910
+Brinkin	-12.37	130.87	03/71000
+Clarendon Vale	-42.89	147.44	06/61410
+Mission Beach	-17.87	146.10	04/33800
+Lockyer	-35.01	117.86	08/50080
+Corryong	-36.20	147.90	07/26670
+Batlow	-35.52	148.15	02/17080
+Leonora	-28.89	121.33	08/55040
+Willowbank	-27.68	152.67	04/33960
+Boggabri	-30.71	150.04	02/15750
+Hay Point	-21.30	149.27	04/34770
+Geeveston	-43.16	146.93	06/63010
+Booragul	-32.97	151.61	02/14650
+Carss Park	-33.99	151.12	02/12930
+Beaconsfield	-41.20	146.82	06/65810
+Canungra	-28.02	153.17	04/36510
+Hughenden	-20.84	144.20	04/33200
+Blind Bight	-38.21	145.34	07/21610
+Cowell	-33.68	136.92	05/41960
+Dunedoo	-32.02	149.39	02/18020
+Wongawallan	-27.88	153.23	04/33430
+Kapooka	-35.16	147.28	02/17750
+Macmasters Beach	-33.50	151.42	02/11650
+Ranelagh	-43.01	147.04	06/63010
+Tuggerawong	-33.28	151.48	02/11650
+Innisfail	-17.52	146.03	04/32260
+Queenscliff	-38.27	144.66	07/26080
+Haven	-36.76	142.19	07/23190
+Winton	-22.38	143.04	04/37400
+Bamaga	-10.89	142.39	04/35780
+Renmark West	-34.17	140.71	05/46670
+Sandringham	-33.99	151.14	02/10500
+St George Ranges	-18.98	125.01	08/52800
+Orangeville	-34.03	150.60	02/18400
+Yoogali	-34.30	146.08	02/13450
+Cunnamulla	-28.07	145.68	04/35800
+Kojonup	-33.83	117.16	08/54550
+Narrawallee	-35.31	150.46	02/16950
+Berrigan	-35.66	145.81	02/10650
+Alton Downs	-23.30	150.35	04/36370
+Coledale	-34.29	150.94	02/18450
+Coolah	-31.83	149.72	02/18020
+Daceyville	-33.93	151.23	02/10500
+Watermans Bay	-31.85	115.76	08/57910
+East Bairnsdale	-37.83	147.66	07/22110
+Hanwood	-34.33	146.04	02/13450
+Lucknow	-37.82	147.65	07/22110
+Sun Valley	-23.88	151.26	04/33360
+Sunshine Bay	-35.75	150.21	02/12750
+Abbey	-33.66	115.26	08/51260
+Grose Vale	-33.58	150.67	02/13800
+Monto	-24.86	151.12	04/35760
+Moorak	-37.86	140.74	05/42250
+Berrimah	-12.44	130.93	03/71000
+Skennars Head	-28.83	153.60	02/10250
+Cambridge	-42.83	147.45	06/61410
+Warragamba	-33.89	150.60	02/18400
+Maitland	-34.37	137.67	05/48830
+Trinity Gardens	-34.91	138.64	05/45290
+Canada Bay	-33.86	151.11	02/11520
+Nabiac	-32.10	152.38	02/15240
+Mount Dandenong	-37.83	145.37	07/27450
+Port Broughton	-33.60	137.94	05/40430
+Minden	-27.56	152.54	04/36580
+Aldavilla	-31.08	152.77	02/14350
+Blackstone Heights	-41.46	147.08	06/64210
+Elliott Heads	-24.92	152.49	04/31820
+Henty	-35.52	147.03	02/13340
+Maraylya	-33.59	150.92	02/17420
+Wulkuraka	-27.61	152.72	04/33960
+Cockburn Central	-32.12	115.85	08/51820
+Millthorpe	-33.45	149.19	02/10850
+Coominya	-27.39	152.50	04/36580
+The Rock	-35.27	147.11	02/14950
+Valley Heights	-33.70	150.58	02/10900
+Binningup	-33.15	115.70	08/53990
+Montello	-41.06	145.90	06/60610
+Millstream	-17.65	145.41	04/36820
+Snug	-43.07	147.25	06/63610
+Waterloo Corner	-34.72	138.58	05/45680
+Kalimna	-37.87	147.97	07/22110
+Mundijong	-32.29	115.99	08/57700
+Witta	-26.70	152.82	04/36720
+Bullaburra	-33.73	150.42	02/10900
+Salisbury Plain	-34.77	138.66	05/47140
+Smiths Lake	-32.38	152.50	02/15240
+Allora	-28.03	151.98	04/36660
+Port Adelaide	-34.85	138.50	05/45890
+Lorne	-38.54	143.98	07/26490
+Vineyard	-33.65	150.85	02/10750
+Saint Andrews	-37.60	145.27	07/25710
+Tennyson Point	-33.83	151.12	02/16700
+Strathalbyn	-28.75	114.65	08/53800
+Glenview	-26.77	153.02	04/36720
+Langwarrin South	-38.19	145.19	07/22170
+Alyangula	-13.85	136.42	03
+D’Aguilar	-26.98	152.80	04/35010	D'Aguilar
+Quorn	-32.35	138.04	05/41830
+Medindie	-34.90	138.60	05/48260
+Sefton Park	-34.87	138.60	05/45890
+Mount Lewis	-33.92	151.05	02/11570
+Mount Vernon	-33.86	150.81	02/16350
+Ouyen	-35.07	142.32	07/24780
+Kalorama	-37.82	145.37	07/27450
+Beauty Point	-41.16	146.82	06/65810
+Carbrook	-27.68	153.25	04/34590
+Nathan	-27.56	153.06	04/31000
+Windsor Downs	-33.66	150.81	02/13800
+Mitchell	-26.48	147.97	04/34860
+Royston Park	-34.90	138.63	05/45290
+Stonyfell	-34.93	138.68	05/40700
+Greenwell Point	-34.91	150.73	02/16950
+Haddon	-37.60	143.72	07/22490
+Raglan	-33.42	149.67	02/10470
+Darling Downs	-32.19	115.99	08/57700
+Dampier	-20.66	116.71	08/54310
+Mount Nathan	-27.96	153.27	04/33430
+Jarrahdale	-32.34	116.06	08/57700
+Avoca	-37.09	143.47	07/25990
+Bar Beach	-32.94	151.77	02/15900
+Eden Park	-37.48	145.08	07/27070
+Boyanup	-33.48	115.73	08/51400
+Erindale	-34.93	138.66	05/40700
+Marulan	-34.71	150.01	02/13310
+Trangie	-32.03	147.98	02/15850
+Mission River	-12.60	141.96	04/32500
+Darlington Point	-34.57	146.00	02/15560
+Timboon	-38.48	142.98	07/21830
+Kambalda East	-31.21	121.67	08/51960
+Onslow	-21.64	115.11	08/50250
+Bindoon	-31.39	116.10	08/51680
+Cambewarra Village	-34.82	150.56	02/16950
+Ravenhall	-37.77	144.75	07/24650
+Ngukurr	-14.73	134.73	03/73600
+Nulsen	-33.86	121.87	08/53290
+Boddington	-32.80	116.48	08/50630
+Woodbridge	-31.89	115.99	08/58050
+Brewarrina	-29.96	146.86	02/11200
+Ardrossan	-34.42	137.92	05/48830
+Canton Beach	-33.27	151.55	02/11650
+Dorrigo	-30.34	152.71	02/10600
+Burra	-33.67	138.93	05/42110
+Aldershot	-25.46	152.66	04/33220
+Castlereagh	-33.69	150.68	02/16350
+Yerrinbool	-34.37	150.54	02/18350
+Gin Gin	-24.99	151.96	04/31820
+Menangle	-34.13	150.74	02/18400
+Cleve	-33.70	136.50	05/41190
+Ashford	-34.95	138.57	05/48410
+East Carnarvon	-24.86	113.68	08/51540
+Jackass Flat	-36.72	144.29	07/22620
+Pakenham Upper	-38.02	145.52	07/21450
+Joslin	-34.90	138.63	05/45290
+Saint Andrews Beach	-38.41	144.82	07/25340
+Bakers Creek	-21.22	149.15	04/34770
+Woodrising	-32.99	151.61	02/14650
+Gundaroo	-35.03	149.25	02/18710
+Wellesley Islands	-16.63	139.40	04/35250
+Zuccoli	-12.51	131.01	03/72800
+Sydenham	-33.92	151.17	02/14170
+Gordon	-37.58	144.11	07/25150
+Lakewood	-31.63	152.76	02/16380
+Paringa	-34.18	140.79	05/46670
+Herdsmans Cove	-42.75	147.26	06/60410
+South Murwillumbah	-28.34	153.40	02/17550
+Ross Creek	-37.65	143.75	07/22490
+Winston	-20.71	139.50	04/35300
+Nanum	-12.65	141.86	04/37300
+Dinner Plain	-37.02	147.24	07/20110
+Kinglake West	-37.47	145.23	07/25620
+Middleton	-35.51	138.70	05/40220
+Tennyson	-34.89	138.49	05/41060
+Gunbalanya	-12.32	133.05	03/74660
+Bluewater	-19.18	146.56	04/37010
+Barellan Point	-27.57	152.84	04/33960
+Eudlo	-26.73	152.95	04/36720
+Kersbrook	-34.78	138.85	05/40120
+Champion Lakes	-32.12	115.99	08/50210
+Maslin Beach	-35.23	138.48	05/45340
+Springsure	-24.11	148.09	04/32270
+Bakers Hill	-31.75	116.46	08/56730
+Barney Point	-23.85	151.27	04/33360
+Kotara South	-32.95	151.69	02/14650
+Ridleyton	-34.89	138.57	05/41060
+Trentham	-37.39	144.32	07/22910
+Kendall	-31.63	152.70	02/16380
+Wandoan	-26.12	149.96	04/37310
+Indented Head	-38.14	144.71	07/22750
+Ramsgate	-33.98	151.14	02/10500
+Carisbrook	-37.05	143.82	07/21670
+Monkland	-26.21	152.68	04/33620
+Shepparton East	-36.40	145.48	07/22830
+Moonbi	-31.02	151.07	02/17310
+Salt Ash	-32.78	151.92	02/16400
+Bowraville	-30.65	152.85	02/15700
+Craiglie	-16.54	145.47	04/32810
+Monash	-34.24	140.56	05/40520
+Peterhead	-34.83	138.50	05/45890
+Robe	-37.16	139.76	05/46860
+Abercrombie	-33.39	149.55	02/10470
+Gnangara	-31.78	115.87	08/58760
+Julatten	-16.61	145.34	04/34880
+Ironbark	-36.75	144.26	07/22620
+Yarravel	-31.04	152.76	02/14350
+Mylor	-35.04	138.76	05/40120
+Petrie Terrace	-27.46	153.01	04/31000
+Williamtown	-32.81	151.84	02/16400
+Belmont South	-33.05	151.66	02/14650
+Ellalong	-32.92	151.31	02/11720
+Razorback	-34.15	150.65	02/18400
+Tomakin	-35.82	150.19	02/12750
+Wattle Ponds	-32.52	151.19	02/17000
+Brunswick	-33.23	115.86	08/53990
+Nebo	-21.68	148.68	04/33980
+Meningie	-35.69	139.34	05/47800
+Mollymook	-35.34	150.47	02/16950
+Rocherlea	-41.38	147.16	06/64010
+Menzies	-20.72	139.50	04/35300
+Darlington	-35.03	138.56	05/44060
+Port Hacking	-34.07	151.13	02/17150
+West Haven	-31.64	152.78	02/16380
+Cardup	-32.26	115.99	08/57700
+Cressy	-41.69	147.08	06/64610
+Tinonee	-31.94	152.41	02/15240
+Wyee Point	-33.15	151.51	02/14650
+Wickham	-32.92	151.76	02/15900
+Brandon	-19.55	147.35	04/31900
+Echunga	-35.10	138.80	05/44550
+Mulambin	-23.19	150.79	04/34530
+One Tree Hill	-34.70	138.77	05/45680
+Wurruk	-38.12	147.03	07/26810
+Kalbar	-27.94	152.62	04/36510
+Montville	-26.68	152.88	04/36720
+Kangaroo Ground	-37.69	145.23	07/25710
+Moorooduc	-38.22	145.12	07/25340
+Mallacoota	-37.56	149.75	07/22110
+St Huberts Island	-33.50	151.35	02/11650
+Franklin	-43.09	147.01	06/63010
+Everard Park	-34.95	138.57	05/47980
+Greenock	-34.46	138.93	05/43650
+Minlaton	-34.77	137.60	05/48830
+Buttaba	-33.05	151.58	02/14650
+Cabarlah	-27.43	152.00	04/36910
+Briagolong	-37.84	147.07	07/26810
+South Kolan	-24.93	152.17	04/31820
+Helidon	-27.55	152.12	04/34580
+Bouldercombe	-23.57	150.47	04/36370
+Wahgunyah	-36.01	146.40	07/23350
+Delaneys Creek	-27.00	152.80	04/35010
+Glengarry	-38.12	146.57	07/23810
+Wesburn	-37.77	145.63	07/27450
+Chatsworth	-26.14	152.62	04/33620
+Hope Vale	-15.30	145.11	04/33830
+Ninderry	-26.54	152.98	04/36720
+Nome	-19.36	146.95	04/37010
+Coutts Crossing	-29.83	152.89	02/11730
+Somersby	-33.37	151.28	02/11650
+Nicholson	-37.82	147.73	07/22110
+Yarraman	-26.84	151.98	04/36910
+Strathmerton	-35.93	145.48	07/24900
+Kew	-31.64	152.73	02/16380
+Tallangatta	-36.22	147.18	07/26670
+Goodwood	-42.83	147.29	06/62610
+Trunding	-12.63	141.87	04/37300
+Brockman	-24.88	113.65	08/51540
+Forrestdale	-32.16	115.93	08/50210
+Machans Beach	-16.86	145.74	04/32080
+Mount Melville	-35.02	117.87	08/50080
+Nana Glen	-30.13	153.02	02/11800
+Lower Beechmont	-28.05	153.25	04/33430
+Dimbulah	-17.15	145.11	04/34880
+Eagle Point	-37.90	147.68	07/22110
+Junction Village	-38.14	145.30	07/21610
+Yallingup	-33.65	115.04	08/51260
+The Junction	-32.94	151.76	02/15900
+Tomerong	-35.05	150.59	02/16950
+Murrurundi	-31.76	150.84	02/17620
+Old Erowal Bay	-35.08	150.65	02/16950
+Lockhart	-35.22	146.72	02/14950
+Capella	-23.09	148.02	04/32270
+Panton Hill	-37.64	145.24	07/25710
+Booie	-26.54	151.94	04/36630
+Exeter	-34.84	138.49	05/45890
+Kamerunga	-16.87	145.70	04/32080
+Depot Hill	-23.39	150.52	04/36370
+Porepunkah	-36.70	146.91	07/20110
+Jerilderie	-35.36	145.73	02/15560
+Mortlake	-33.84	151.11	02/11520
+Viveash	-31.88	116.00	08/58050
+Newcastle East	-32.93	151.79	02/15900
+The Patch	-37.89	145.40	07/27450
+Blue Bay	-33.35	151.50	02/11650
+Charlton	-36.26	143.35	07/21270
+Pemberton	-34.44	116.04	08/55180
+Rangewood	-19.31	146.64	04/37010
+Lawrence	-29.49	153.10	02/11730
+Smythesdale	-37.64	143.69	07/22490
+Semaphore South	-34.85	138.48	05/45890
+Fern Hill	-34.38	150.89	02/18450
+Mount Kembla	-34.43	150.82	02/18450
+Wallalong	-32.70	151.65	02/16400
+Sassafras	-37.87	145.35	07/27450
+Burbank	-27.56	153.15	04/31000
+Pie Creek	-26.23	152.61	04/33620
+Cooee Bay	-23.14	150.76	04/34530
+Kyle Bay	-33.99	151.10	02/12930
+South Carnarvon	-24.89	113.66	08/51540
+West Woombye	-26.67	152.93	04/36720
+Bucca	-24.87	152.10	04/31820
+Avenel	-36.90	145.23	07/26430
+East Jindabyne	-36.40	148.65	02/17040
+Hillcrest	-41.06	145.89	06/60610
+Jandowae	-26.78	151.11	04/37310
+Boolaroo	-32.95	151.63	02/14650
+Blackstone	-27.63	152.81	04/33960
+Venus Bay	-38.70	145.82	07/26170
+Primrose Sands	-42.89	147.67	06/64810
+The Palms	-26.20	152.59	04/33620
+Forest Hill	-27.59	152.36	04/34580
+Carlton	-42.86	147.66	06/64810
+Charles Sturt University	-35.06	147.35	02/17750
+Kurrimine Beach	-17.78	146.11	04/32260
+Nar Nar Goon	-38.08	145.57	07/21450
+Strathmore Heights	-37.71	144.90	07/25060
+Coral Bay	-23.14	113.78	08/51540
+Furnissdale	-32.56	115.76	08/56230
+Lethbridge	-37.97	144.14	07/22490
+Riverton	-34.16	138.75	05/41140
+Coleraine	-37.60	141.69	07/26260
+Elizabeth	-34.72	138.67	05/45680
+South Mission Beach	-17.95	146.08	04/32260
+Tindal	-14.53	132.38	03/72200
+Glossop	-34.28	140.54	05/40520
+Mount Pleasant	-34.77	139.05	05/40310
+Marsden Park	-33.69	150.84	02/10750
+Burwood Heights	-33.89	151.10	02/11300
+Middle Dural	-33.64	151.02	02/17420
+Mount Victoria	-33.59	150.26	02/10900
+Roebourne	-20.77	117.15	08/54310
+Seaham	-32.66	151.73	02/16400
+Yellow Rock	-33.70	150.63	02/10900
+Pelaw Main	-32.84	151.48	02/11720
+Dunbogan	-31.65	152.82	02/16380
+Lucas	-37.55	143.78	07/20570
+Myocum	-28.60	153.51	02/11350
+Katunga	-36.01	145.47	07/24900
+Westrichmond	-34.94	138.55	05/48410
+Haywards Bay	-34.54	150.79	02/18450
+Point Lookout	-27.43	153.54	04/36250
+Campbell Town	-41.93	147.49	06/64610
+Millfield	-32.89	151.26	02/11720
+Thagoona	-27.63	152.63	04/33960
+Ventnor	-38.47	145.17	07/20740
+Breakwater	-38.18	144.37	07/22750
+Royalla	-35.52	149.15	02/16490
+Boggabilla	-28.60	150.36	02/15300
+Gardenvale	-37.90	145.01	07/22310
+Ebenezer	-33.52	150.89	02/13800
+Goombungee	-27.31	151.85	04/36910
+Hamilton East	-32.93	151.75	02/15900
+Toongabbie	-38.05	146.62	07/23810
+Pambula	-36.93	149.87	02/10550
+Koondrook	-35.63	144.12	07/22250
+Cannon Valley	-20.32	148.65	04/37340
+Flaxton	-26.66	152.86	04/36720
+Railton	-41.35	146.42	06/63210
+Church Point	-33.65	151.28	02/15990
+Menzies Creek	-37.92	145.40	07/27450
+Woorabinda	-24.13	149.46	04/37550
+Bluewater Park	-19.21	146.51	04/37010
+Roseworthy	-34.53	138.75	05/43650
+South Geelong	-38.16	144.36	07/22750
+Yanco	-34.60	146.41	02/14750
+Kowanyama	-15.47	141.75	04/34420
+Chum Creek	-37.61	145.49	07/27450
+Fulham	-38.10	146.98	07/26810
+Kellerberrin	-31.63	117.72	08/54410
+Fishing Point	-33.05	151.59	02/14650
+Lake Boga	-35.46	143.63	07/26610
+O'Malley	-35.35	149.11	01
+Koongamia	-31.91	116.04	08/58050
+Beaconsfield	-33.91	151.20	02/17200
+Goolwa South	-35.51	138.78	05/40220
+Glenrowan	-36.46	146.22	07/26700
+Imbil	-26.46	152.68	04/33620
+Borroloola	-16.07	136.31	03/73600
+Sawyers Valley	-31.90	116.20	08/56090
+Tinbeerwah	-26.40	152.98	04/35740
+Toorbul	-27.03	153.10	04/35010
+Goolwa North	-35.49	138.81	05/40220
+Grindelwald	-41.35	147.01	06/65810
+Lockwood South	-36.84	144.16	07/22620
+Pannawonica	-21.64	116.32	08/50250
+Wedderburn	-36.42	143.61	07/23940
+Chittaway Point	-33.32	151.44	02/11650
+Kendenup	-34.48	117.63	08/57210
+Herberton	-17.37	145.38	04/36820
+The Gardens	-12.45	130.84	03/71000
+Eildon	-37.23	145.91	07/25620
+Matcham	-33.42	151.42	02/11650
+Peak Crossing	-27.78	152.73	04/36510
+Cummins	-34.26	135.73	05/43710
+Inglewood	-28.42	151.08	04/33610
+San Remo	-32.49	115.74	08/55110
+Bolwarra	-32.72	151.57	02/15050
+Northwood	-33.83	151.18	02/14700
+Balgal Beach	-19.02	146.41	04/37010
+North Casino	-28.80	153.07	02/16610
+Gawler Belt	-34.58	138.73	05/43650
+Lysterfield South	-37.96	145.27	07/21610
+Batesford	-38.09	144.28	07/22490
+Urrbrae	-34.97	138.64	05/44340
+Wyndham	-15.49	128.12	08/59340
+Gledhow	-35.01	117.83	08/50080
+Balcolyn	-33.10	151.55	02/14650
+Kangaroo Valley	-34.74	150.54	02/16950
+Upper Sturt	-35.02	138.68	05/40120
+Moruya Heads	-35.92	150.15	02/12750
+Yorketown	-35.02	137.60	05/48830
+Glenden	-21.35	148.11	04/33980
+Heathfield	-35.03	138.72	05/40120
+Ingleside	-33.68	151.26	02/15990
+Killarney	-28.33	152.29	04/36660
+Mathoura	-35.82	144.90	02/15520
+Birdwood	-34.82	138.96	05/40120
+Diamond Beach	-32.04	152.53	02/15240
+Boolarra	-38.38	146.28	07/23810
+Gruyere	-37.73	145.45	07/27450
+Nerrina	-37.55	143.88	07/20570
+Boat Harbour	-32.79	152.11	02/16400
+Holgate	-33.40	151.42	02/11650
+Muchea	-31.58	115.97	08/51680
+Vista	-34.84	138.72	05/47700
+Gawler West	-34.60	138.73	05/42030
+Campania	-42.66	147.42	06/65010
+Marble Bar	-21.17	119.74	08/53220
+Hugh	-24.29	133.56	03/72330
+Forcett	-42.80	147.63	06/64810
+Habana	-21.03	149.08	04/34770
+Paxton	-32.91	151.28	02/11720
+Denistone West	-33.80	151.08	02/16700
+Coalfalls	-27.61	152.75	04/33960
+Tuggerah	-33.31	151.43	02/11650
+Kyeemagh	-33.95	151.16	02/10500
+Glenfield	-28.69	114.62	08/53800
+Adelong	-35.30	148.07	02/17080
+Gapuwiyak	-12.50	135.81	03/71300
+Woolner	-12.44	130.85	03/71000
+Exeter	-34.61	150.32	02/18350
+Lavender Bay	-33.84	151.21	02/15950
+Sunshine Acres	-25.36	152.79	04/33220
+Ocean Beach	-35.01	117.29	08/52730
+Stroud	-32.40	151.97	02/15240
+Lapstone	-33.77	150.64	02/10900
+Marrangaroo	-33.43	150.12	02/14870
+Nannup	-33.98	115.76	08/56300
+Edenhope	-37.04	141.30	07/26890
+Mons	-26.69	153.03	04/36720
+Werombi	-33.98	150.58	02/18400
+Bicheno	-41.87	148.30	06/62410
+Williams	-33.03	116.88	08/59170
+Falls Creek	-34.97	150.60	02/16950
+Shoal Point	-21.00	149.15	04/34770
+Goldsborough	-17.15	145.74	04/32080
+Mallabula	-32.73	152.01	02/16400
+Rylstone	-32.80	149.97	02/15270
+Bowden	-34.90	138.58	05/41060
+Seaforth	-20.90	148.97	04/34770
+Toolooa	-23.89	151.27	04/33360
+Ocean View	-27.13	152.81	04/35010
+Berry Springs	-12.70	131.01	03/72300
+North Rothbury	-32.69	151.34	02/11720
+Belvedere	-17.52	145.99	04/32260
+Harcourt	-37.00	144.26	07/25430
+Potts Hill	-33.89	151.03	02/11570
+Agnes Banks	-33.61	150.72	02/13800
+Castle Hill	-19.26	146.80	04/37010
+Chittering	-31.47	116.08	08/51680
+Wongan Hills	-30.89	116.72	08/59310
+Worrolong	-37.81	140.85	05/42250
+Yankalilla	-35.46	138.35	05/48750
+West Swan	-31.85	115.99	08/58050
+Pacific Heights	-23.10	150.74	04/34530
+Robin Hill	-33.42	149.53	02/10470
+Cliftleigh	-32.79	151.52	02/11720
+Murchison	-36.62	145.22	07/22830
+Cunderdin	-31.65	117.23	08/52450
+Mataranka	-14.92	133.06	03/73600
+Pink Lake	-33.85	121.86	08/53290
+Taroom	-25.64	149.80	04/30370
+Blue Mountain Heights	-27.50	151.96	04/36910
+Euston	-34.57	142.74	02/10300
+Lake Wyangan	-34.23	146.02	02/13450
+Marburg	-27.57	152.60	04/33960
+Uranquinty	-35.19	147.25	02/17750
+Barragup	-32.55	115.78	08/56230
+Walliston	-32.00	116.07	08/54200
+Kangarilla	-35.15	138.66	05/45340
+Kinka Beach	-23.22	150.80	04/34530
+Ramingining	-12.33	134.93	03/71300
+Watsons Bay	-33.84	151.28	02/18500
+Torrington	-27.54	151.89	04/36910
+Basin Pocket	-27.60	152.77	04/33960
+Mahogany Creek	-31.91	116.14	08/56090
+Dundowran	-25.29	152.77	04/33220
+Red Hill	-38.35	145.02	07/25340
+Ripley	-27.72	152.83	04/33960
+Glenore Grove	-27.53	152.40	04/34580
+Paterson	-32.61	151.62	02/12700
+Eastern Creek	-33.81	150.86	02/10750
+Boyup Brook	-33.83	116.39	08/50770
+Eastgardens	-33.95	151.23	02/10500
+Kureelpa	-26.61	152.89	04/36720
+Devon Park	-34.89	138.58	05/45890
+Kakadu	-12.87	132.47	03/74660
+Barnawartha	-36.10	146.68	07/23350
+Stepney	-34.91	138.63	05/45290
+Beverley	-32.11	116.93	08/50560
+Dunolly	-36.86	143.73	07/21670
+Ewingsdale	-28.64	153.55	02/11350
+Townsend	-29.47	153.22	02/11730
+Veteran	-26.16	152.69	04/33620
+Koolewong	-33.46	151.32	02/11650
+Biggenden	-25.51	152.04	04/35760
+Frewville	-34.95	138.63	05/40700
+Hazelmere	-31.92	116.01	08/58050
+Mallala	-34.44	138.51	05/43920
+Scotts Head	-30.75	153.00	02/15700
+Bees Creek	-12.58	131.06	03/72300
+Carey Bay	-33.03	151.61	02/14650
+Coolgardie	-30.95	121.16	08/51960
+Hamilton North	-32.91	151.74	02/15900
+Malmsbury	-37.19	144.38	07/24130
+Glenreagh	-30.05	152.98	02/11730
+Yinnar	-38.32	146.33	07/23810
+Glendale	-23.26	150.47	04/34530
+Moore	-30.99	150.91	02/17310
+Tamaree	-26.13	152.66	04/33620
+Walla Walla	-35.76	146.90	02/13340
+Adare	-27.51	152.30	04/34580
+Victory Heights	-30.78	121.47	08/54280
+Clunes	-28.73	153.41	02/14850
+Dinmore	-27.60	152.83	04/33960
+Hastings Point	-28.36	153.57	02/17550
+Jones Hill	-26.23	152.67	04/33620
+Nords Wharf	-33.13	151.61	02/14650
+Armstrong Beach	-21.45	149.29	04/34770
+Conondale	-26.74	152.72	04/36720
+Swansea	-42.12	148.07	06/62410
+Brightwaters	-33.11	151.54	02/14650
+Huskisson	-35.04	150.67	02/16950
+Pelican Point	-33.32	115.69	08/51190
+Palmview	-26.75	153.06	04/36720
+Strathdickie	-20.33	148.62	04/37340
+Inglewood	-36.58	143.87	07/23940
+Middleton Beach	-35.02	117.91	08/50080
+Rippleside	-38.13	144.35	07/22750
+Cudgen	-28.27	153.55	02/17550
+East Warburton	-37.74	145.74	07/27450
+Murtoa	-36.62	142.47	07/27630
+Yirrkala	-12.25	136.89	03/71300
+Pelican	-33.07	151.65	02/14650
+Woombah	-29.36	153.28	02/11730
+Milang	-35.41	138.97	05/40220
+Welland	-34.90	138.56	05/41060
+Cardross	-34.31	142.13	07/24780
+Dover	-43.31	147.01	06/63010
+Cape Paterson	-38.67	145.62	07/20740
+Dunwich	-27.50	153.40	04/36250
+Triabunna	-42.51	147.91	06/62410
+Cootharaba	-26.27	152.97	04/35740
+Kingsford	-24.86	113.70	08/51540
+Wardell	-28.95	153.46	02/10250
+Newcastle West	-32.92	151.76	02/15900
+Leneva	-36.22	146.90	07/27170
+Speewah	-16.89	145.61	04/34880
+Yarramundi	-33.62	150.67	02/13800
+Barmaryee	-23.13	150.72	04/34530
+Bellbrae	-38.33	144.27	07/26490
+Harkaway	-38.00	145.35	07/21610
+Hilton	-34.93	138.56	05/48410
+Sinclair	-33.86	121.87	08/53290
+Wombarra	-34.28	150.95	02/18450
+Boorooma	-35.07	147.36	02/17750
+Boort	-36.12	143.72	07/23940
+Shelly Beach	-26.80	153.15	04/36720
+Toll	-20.05	146.25	04/32310
+Ellis Lane	-34.03	150.68	02/11450
+McMinns Lagoon	-12.55	131.08	03/72300
+Mitchell Park	-37.51	143.78	07/20570
+South Nanango	-26.75	151.97	04/36630
+Beecher	-23.90	151.20	04/33360
+Corindi	-30.03	153.20	02/11800
+Kearsley	-32.85	151.40	02/11720
+Burringbar	-28.44	153.47	02/17550
+Top Camp	-27.64	151.94	04/36910
+Flinders	-38.47	145.02	07/25340
+Milpara	-34.99	117.87	08/50080
+Mahomets Flats	-28.79	114.61	08/53800
+Violet Town	-36.64	145.72	07/26430
+Beechmont	-28.12	153.19	04/36510
+Clifton Grove	-33.25	149.16	02/16150
+Lachlan	-42.83	147.05	06/61510
+Witheren	-28.04	153.19	04/36510
+Lloyd	-35.15	147.34	02/17750
+Cattai	-33.55	150.91	02/17420
+Moresby	-28.74	114.67	08/53800
+Tingha	-29.96	151.21	02/14200
+Upper Orara	-30.28	153.00	02/11800
+Gumeracha	-34.82	138.88	05/40120
+Newstead	-37.11	144.06	07/25430
+Lameroo	-35.33	140.52	05/47290
+Kurmond	-33.55	150.69	02/13800
+Northampton	-28.35	114.64	08/56790
+Deepdale	-28.78	114.68	08/53800
+Highfields	-32.95	151.71	02/14650
+Dalwallinu	-30.28	116.66	08/52520
+Avonsleigh	-37.91	145.48	07/21450
+Birregurra	-38.34	143.78	07/21750
+Eastwood	-34.94	138.62	05/40700
+Grantville	-38.41	145.53	07/20740
+Eudunda	-34.18	139.08	05/42110
+Stanhope	-36.45	144.98	07/21370
+Oakbank	-34.98	138.85	05/40120
+South Gundagai	-35.08	148.10	02/13510
+Cedar Creek	-27.86	153.20	04/33430
+Cawarral	-23.27	150.67	04/34530
+Brightview	-27.50	152.48	04/36580
+Coomealla	-34.10	142.09	02/18200
+Koumala	-21.62	149.25	04/34770
+Mount Beauty	-36.74	147.18	07/20110
+Regentville	-33.78	150.67	02/16350
+Brigadoon	-31.77	116.07	08/58050
+Gingin	-31.35	115.90	08/53570
+Stuarts Point	-30.82	152.99	02/14350
+Blackbutt	-26.89	152.10	04/36630
+Kalgan	-34.88	118.01	08/50080
+Port MacDonnell	-38.05	140.70	05/42250
+Boyland	-27.95	153.13	04/36510
+Tallong	-34.72	150.08	02/13310
+Black Head	-32.07	152.53	02/15240
+Kooyong	-37.95	145.05	07/23430
+Aireys Inlet	-38.46	144.10	07/26490
+Mariginiup	-31.71	115.84	08/58760
+South Golden Beach	-28.50	153.55	02/11350
+Hopetoun	-33.95	120.13	08/57420
+Lockington	-36.27	144.54	07/21370
+Coramba	-30.22	153.01	02/11800
+Hopetoun Park	-37.69	144.50	07/25150
+Placid Hills	-27.56	152.23	04/34580
+Riverglades	-35.10	139.30	05/45040
+Fish Creek	-38.68	146.08	07/26170
+North Yunderup	-32.58	115.79	08/56230
+Woolwich	-33.84	151.17	02/14100
+Ilkley	-26.73	153.00	04/36720
+Macclesfield	-37.88	145.48	07/27450
+Tintenbar	-28.80	153.52	02/10250
+Axedale	-36.80	144.52	07/22620
+South Arm	-43.03	147.42	06/61410
+Kin Kin	-26.27	152.88	04/35740
+Pingelly	-32.53	117.08	08/57140
+Gisborne South	-37.54	144.60	07/24130
+Teringie	-34.91	138.70	05/40120
+Corrigin	-32.33	117.87	08/52100
+Kooyong	-37.84	145.04	07/26350
+Penfield	-34.70	138.64	05/45680
+Roelands	-33.28	115.82	08/53990
+Bray Park	-28.34	153.38	02/17550
+Seville East	-37.77	145.50	07/27450
+Etna Creek	-23.22	150.47	04/34530
+Pallarenda	-19.20	146.77	04/37010
+Gormans Hill	-33.47	149.60	02/10470
+Bouvard	-32.68	115.62	08/55110
+Greenhills Beach	-34.04	151.16	02/17150
+Tyers	-38.15	146.48	07/23810
+Bruthen	-37.71	147.83	07/22110
+Invermay	-37.52	143.88	07/20570
+North Lismore	-28.79	153.28	02/14850
+Pormpuraaw	-14.90	141.62	04/36070
+Corinella	-38.41	145.43	07/20740
+Farleigh	-21.11	149.10	04/34770
+Wilcannia	-31.56	143.38	02/11700
+Mackay Harbour	-21.11	149.21	04/34770
+Ulmarra	-29.63	153.03	02/11730
+Bandiana	-36.15	146.93	07/27170
+Loxton North	-34.42	140.62	05/43790
+Taroomball	-23.17	150.74	04/34530
+Wights Mountain	-27.39	152.86	04/35010
+Guanaba	-27.94	153.24	04/33430
+Torbanlea	-25.35	152.59	04/33220
+Mysterton	-19.29	146.80	04/37010
+Cecil Park	-33.87	150.84	02/12850
+Moriac	-38.24	144.17	07/26490
+Morgantown	-24.88	113.66	08/51540
+Stockleigh	-27.77	153.07	04/34590
+Callala Beach	-35.01	150.70	02/16950
+Coronet Bay	-38.44	145.45	07/20740
+Qunaba	-24.83	152.42	04/31820
+Burekup	-33.31	115.81	08/52660
+College Park	-34.91	138.62	05/45290
+Kiama Heights	-34.70	150.84	02/14400
+Alligator Creek	-21.33	149.20	04/34770
+Lochinvar	-32.70	151.46	02/15050
+Bangholme	-38.04	145.19	07/22670
+Wuuluman	-32.55	149.08	02/18230
+Kettering	-43.13	147.25	06/63610
+Mays Hill	-33.82	150.99	02/16260
+Bellbird Heights	-32.85	151.33	02/11720
+Centennial Park	-35.02	117.88	08/50080
+Peak Hill	-32.72	148.19	02/16200
+Widgee	-26.22	152.43	04/33620
+Baradine	-30.95	149.07	02/18020
+Burra	-35.56	149.22	02/16490
+King Leopold Ranges	-17.11	125.48	08/52800
+Littleton	-33.50	150.14	02/14870
+Ganmain	-34.79	147.04	02/12000
+Daruka	-31.04	150.97	02/17310
+Tiaro	-25.73	152.58	04/33220
+Verrierdale	-26.48	153.00	04/36720
+Cardigan	-37.53	143.75	07/20570
+Elmore	-36.49	144.61	07/22620
+Fitzroy	-34.90	138.59	05/46510
+Huntleys Cove	-33.84	151.14	02/14100
+Burua	-23.95	151.22	04/33360
+Lockhart River	-12.79	143.34	04/34570
+Meredith	-37.85	144.08	07/22490
+Thangool	-24.49	150.57	04/30370
+Beerburrum	-26.96	152.95	04/36720
+Green Hill	-31.06	152.80	02/14350
+Ashfield	-24.87	152.40	04/31820
+Richmond	-20.73	143.14	04/36300
+Marcus Beach	-26.45	153.10	04/35740
+Wongarbon	-32.33	148.76	02/18230
+Upper Brookfield	-27.47	152.87	04/31000
+Curlewis	-31.12	150.27	02/13550
+Invergowrie	-30.51	151.51	02/17650
+Brookton	-32.37	117.01	08/50910
+West Arnhem	-12.24	134.06	03/74660
+Marlow Lagoon	-12.49	130.96	03/72800
+Lockwood	-36.81	144.16	07/22620
+Loch Sport	-38.04	147.59	07/26810
+Rosebery	-41.78	145.54	06/65610
+Zeehan	-41.88	145.34	06/65610
+Manildra	-33.18	148.69	02/11400
+Bonegilla	-36.14	147.01	07/27170
+Meeniyan	-38.58	146.02	07/26170
+Cobargo	-36.39	149.89	02/10550
+Connewarre	-38.27	144.40	07/26490
+Kaniva	-36.38	141.24	07/26890
+Keswick	-34.94	138.57	05/48410
+Pacific Haven	-25.27	152.55	04/33220
+Welby	-34.44	150.43	02/18350
+Bannockburn	-27.76	153.19	04/34590
+Yandina Creek	-26.54	153.04	04/36720
+Wasleys	-34.47	138.69	05/43650
+Burnley	-37.83	145.02	07/27350
+Coochiemudlo Island	-27.57	153.33	04/36250
+Rosny	-42.87	147.36	06/61410
+Windella	-32.70	151.48	02/15050
+Crackenback	-36.44	148.50	02/17040
+Morangup	-31.67	116.29	08/58330
+Toolamba	-36.50	145.35	07/22830
+Camballin	-17.99	124.19	08/52800
+Minnamurra	-34.62	150.85	02/14400
+Wudinna	-33.05	135.46	05/48640
+Gladstone	-33.27	138.36	05/45120
+Minmi	-32.88	151.62	02/15900
+Happy Valley	-20.75	139.49	04/35300
+Nar Nar Goon North	-38.02	145.57	07/21450
+Marmong Point	-32.98	151.62	02/14650
+Merrijig	-37.10	146.25	07/24250
+Carmel	-32.02	116.10	08/54200
+Haynes	-32.15	115.98	08/50210
+Kentlyn	-34.06	150.87	02/11500
+Kilkivan	-26.09	152.23	04/33620
+Morisset Park	-33.12	151.54	02/14650
+Strahan	-42.15	145.33	06/65610
+Darnum	-38.19	146.01	07/20830
+Eugowra	-33.43	148.37	02/11400
+Bodalla	-36.09	150.05	02/12750
+Geurie	-32.40	148.83	02/18230
+Cedar Creek	-27.33	152.82	04/35010
+Kianga	-36.19	150.13	02/12750
+Broadwood	-30.79	121.45	08/54280
+Clareville	-33.64	151.31	02/15990
+Moores Pocket	-27.60	152.78	04/33960
+Lake Tyers Beach	-37.86	148.07	07/22110
+Whiteside	-27.26	152.91	04/35010
+Woodhill	-27.90	152.97	04/34590
+Denham	-25.93	113.53	08/57770
+Kuttabul	-21.03	148.90	04/34770
+Pinnaroo	-35.26	140.91	05/47290
+Hopetoun	-35.73	142.37	07/27630
+Killcare Heights	-33.52	151.37	02/11650
+Mirrabooka	-33.11	151.55	02/14650
+Phillip Bay	-33.98	151.23	02/16550
+Scarsdale	-37.68	143.67	07/22490
+Yabulu	-19.20	146.59	04/37010
+Fern Tree	-42.92	147.26	06/62810
+Snake Valley	-37.61	143.59	07/25990
+Springbrook	-28.19	153.26	04/33430
+Toolern Vale	-37.60	144.60	07/24650
+Woodburn	-29.07	153.35	02/16610
+Brooklyn	-33.55	151.22	02/14000
+Nulkaba	-32.81	151.35	02/11720
+Tallarook	-37.09	145.10	07/24850
+Melbourne Airport	-37.67	144.85	07/23270
+Direk	-34.72	138.60	05/47140
+Horseshoe Bay	-19.12	146.86	04/37010
+Kanmantoo	-35.07	139.01	05/44550
+Swan Reach	-37.83	147.87	07/22110
+Myponga	-35.40	138.47	05/48750
+Burnie city centre	-41.06	145.91	06/60610
+Dromedary	-42.73	147.17	06/60410
+Lagrange	-18.68	121.78	08/50980
+Clear Mountain	-27.31	152.88	04/35010
+Kincumber	-33.48	151.42	02/11650
+Kincumber South	-33.49	151.38	02/11650
+Hamley Bridge	-34.36	138.68	05/48130
+South Ripley	-27.72	152.82	04/33960
+Yuendumu	-22.26	131.79	03/70620
+Grasstree Beach	-21.36	149.31	04/34770
+Southern Cross	-31.23	119.32	08/59360
+Barlows Hill	-23.11	150.75	04/34530
+Darwin River	-12.82	130.97	03/72300
+Mangrove Mountain	-33.30	151.20	02/11650
+Havenview	-41.08	145.91	06/60610
+Geneva	-28.62	152.99	02/14550
+Steiglitz	-27.75	153.35	04/33430
+Mount Hunter	-34.07	150.64	02/18400
+Wallaroo	-35.15	149.01	02/18710
+Sailors Gully	-36.71	144.24	07/22620
+Acacia Hills	-12.79	131.13	03/72300
+Magra	-42.75	147.07	06/61510
+Lancelin	-31.02	115.34	08/53570
+Fountaindale	-33.35	151.40	02/11650
+Berrima	-34.49	150.34	02/18350
+Chandlers Hill	-35.09	138.62	05/45340
+Gilgai	-29.85	151.12	02/14200
+Greenmount	-27.79	151.90	04/36910
+Newlands Arm	-37.93	147.69	07/22110
+The Caves	-23.18	150.47	04/34530
+Warrenheip	-37.57	143.93	07/20570
+Windermere Park	-33.12	151.53	02/14650
+Willow Vale	-34.44	150.47	02/18350
+Birchip	-35.98	142.92	07/21270
+Kirkham	-34.04	150.71	02/11450
+Uki	-28.41	153.34	02/17550
+Mount Torrens	-34.88	138.96	05/40120
+Arrawarra	-30.06	153.19	02/11800
+Bruce Rock	-31.88	118.15	08/51120
+Candelo	-36.77	149.69	02/10550
+Eveleigh	-33.90	151.19	02/17200
+Killingworth	-32.93	151.56	02/14650
+Daleys Point	-33.50	151.36	02/11650
+North Dandalup	-32.52	115.97	08/56230
+Woodstock	-33.74	148.85	02/12350
+Cockatoo Valley	-34.62	138.84	05/40310
+Wallabi Point	-32.00	152.57	02/15240
+Comet	-23.60	148.55	04/32270
+Compton	-37.82	140.68	05/42250
+Forth	-41.21	146.23	06/60810
+Shadforth	-34.96	117.27	08/52730
+Laura	-33.19	138.30	05/45120
+Medlow Bath	-33.67	150.28	02/10900
+Stokers Siding	-28.41	153.41	02/17550
+Broughton	-20.12	146.43	04/32310
+Bawley Point	-35.52	150.39	02/16950
+Stratham	-33.46	115.59	08/51400
+Barrack Point	-34.56	150.87	02/16900
+Goomeri	-26.18	152.07	04/33620
+Meekatharra	-26.60	118.49	08/55250
+Nemingha	-31.12	150.99	02/17310
+Bundarra	-30.17	151.08	02/17650
+Coondle	-31.48	116.43	08/58330
+Derwent Park	-42.84	147.29	06/62610
+Lake Argyle	-16.12	128.74	08/59340
+Dunoon	-28.68	153.32	02/14850
+Wolumla	-36.83	149.81	02/10550
+Yalgoo	-28.34	116.68	08/59350
+Hillier	-34.62	138.68	05/45680
+Nyah West	-35.19	143.35	07/26610
+Summertown	-34.96	138.73	05/40120
+Collarenebri	-29.54	148.58	02/17900
+Kalaru	-36.73	149.93	02/10550
+Oatlands	-42.30	147.37	06/65010
+Draper	-27.35	152.91	04/35010
+Bulla	-37.64	144.81	07/23270
+Julia Creek	-20.66	141.74	04/34800
+Lewisham	-42.83	147.62	06/64810
+Anakie	-37.92	144.25	07/22750
+Caniaba	-28.83	153.20	02/14850
+Kimba	-33.14	136.42	05/43220
+Pheasants Nest	-34.26	150.63	02/18400
+Rainbow Flat	-32.03	152.48	02/15240
+Fingal Head	-28.20	153.57	02/17550
+Saint Marys	-41.58	148.19	06/60210
+Jacka	-35.16	149.13	01
+Kandanga	-26.39	152.68	04/33620
+New Port	-34.84	138.49	05/45890
+Rainbow	-35.90	142.00	07/22980
+Ovingham	-34.90	138.59	05/41060
+Pambula Beach	-36.94	149.90	02/10550
+Batchelor	-13.05	131.03	03/70700
+Federal	-28.65	153.45	02/11350
+Flowerdale	-37.33	145.33	07/25620
+Toora	-38.66	146.33	07/26170
+Gepps Cross	-34.84	138.60	05/45890
+Kiels Mountain	-26.66	153.01	04/36720
+Miniyeri	-15.23	134.08	03/73600
+Mount Magnet	-28.06	117.85	08/55810
+Castaways Beach	-26.43	153.10	04/35740
+Currie	-39.93	143.85	06/63410
+Mount Clarence	-35.02	117.89	08/50080
+Greenleigh	-35.37	149.25	02/16490
+Gunning	-34.78	149.27	02/17640
+Tallwoods Village	-32.06	152.51	02/15240
+Vacy	-32.53	151.57	02/12700
+Yinnar South	-38.38	146.38	07/23810
+Gawler city centre	-34.60	138.74	05/42030
+Nunderi	-28.32	153.46	02/17550
+Telfer	-21.21	123.26	08/53220
+Lake Clifton	-32.81	115.69	08/58820
+Samford	-27.37	152.89	04/35010
+Howden	-43.03	147.29	06/63610
+Dunkeld	-37.65	142.34	07/26260
+Port Wakefield	-34.18	138.15	05/48130
+Trundle	-32.92	147.71	02/16200
+Yanderra	-34.32	150.58	02/18400
+Auburn	-34.03	138.69	05/41140
+Bickley	-32.00	116.11	08/54200
+Bilpin	-33.50	150.53	02/13800
+Cannons Creek	-38.21	145.32	07/21610
+Merrigum	-36.37	145.13	07/22830
+Sandover	-21.96	135.51	03/70420
+Coolalinga	-12.52	131.04	03/72300
+Dondingalong	-31.13	152.75	02/14350
+Glen Huon	-43.03	146.97	06/63010
+North Arm	-26.52	152.96	04/36720
+Cardigan Village	-37.52	143.71	07/20570
+Dudley Park	-34.88	138.58	05/45890
+Gerroa	-34.77	150.81	02/14400
+Brandy Hill	-32.69	151.70	02/16400
+Eppalock	-36.85	144.46	07/22620
+Louth Park	-32.77	151.55	02/15050
+Belli Park	-26.51	152.82	04/36720
+Dardanup West	-33.39	115.73	08/52660
+Eton	-21.26	148.97	04/34770
+Lucinda	-18.53	146.33	04/33800
+Dirranbandi	-28.59	148.23	04/30300
+Warrandyte South	-37.76	145.25	07/24210
+Wyalong	-33.93	147.24	02/10800
+Gabbadah	-31.29	115.51	08/53570
+Repton	-30.44	153.04	02/10600
+Napperby	-33.16	138.12	05/46450
+Glanville	-34.84	138.49	05/45890
+Grahamvale	-36.35	145.44	07/22830
+Kurrajong Hills	-33.53	150.65	02/13800
+Lake Tabourie	-35.44	150.40	02/16950
+Quilpie	-26.61	144.27	04/36150
+South Bingera	-24.97	152.22	04/31820
+Cowan	-33.60	151.17	02/14000
+Karratha Industrial Estate	-20.77	116.87	08/54310
+Nikenbah	-25.32	152.80	04/33220
+Springton	-34.71	139.09	05/40310
+Warrenup	-34.98	117.85	08/50080
+Apple Tree Creek	-25.22	152.23	04/31820
+Bullengarook	-37.52	144.48	07/24130
+Pyalong	-37.11	144.85	07/24850
+Ashford	-29.32	151.09	02/14200
+Delungra	-29.65	150.83	02/14200
+Gulargambone	-31.34	148.47	02/12150
+Summerholm	-27.62	152.45	04/34580
+Norseman	-32.20	121.78	08/53080
+Stansbury	-34.91	137.80	05/48830
+Symonston	-35.35	149.16	01
+Alice Springs city centre	-23.70	133.88	03/70200
+East Deep Creek	-26.20	152.72	04/33620
+Goornong	-36.62	144.51	07/22620
+Wangan	-17.58	146.01	04/32260
+West Strahan	-42.15	145.32	06/65610
+Quairading	-32.01	117.40	08/57350
+Ambleside	-41.20	146.37	06/61610
+Boya	-31.92	116.06	08/56090
+Grose Wold	-33.60	150.69	02/13800
+Hillsborough	-32.97	151.67	02/14650
+Collombatti	-30.98	152.83	02/14350
+Lansdowne	-14.43	132.39	03/72200
+Montagu Bay	-42.86	147.36	06/61410
+Mandurang	-36.82	144.30	07/22620
+McKinlay	-21.27	141.30	04/34800
+Raleigh	-30.44	152.97	02/10600
+Exeter	-41.30	146.95	06/65810
+Glencoe	-37.70	140.62	05/48340
+Stony Rise	-41.20	146.33	06/61610
+Wedderburn	-34.13	150.82	02/11500
+Mitchell	-29.68	152.12	02/13010
+Orroroo	-32.73	138.61	05/45400
+Sea Lake	-35.50	142.85	07/21270
+Donnybrook	-27.01	153.07	04/35010
+Eureka	-37.56	143.88	07/20570
+Grantham	-27.58	152.20	04/34580
+Advancetown	-28.07	153.27	04/33430
+Lovedale	-32.77	151.36	02/11720
+Renmark North	-34.13	140.71	05/46670
+Broadwater	-29.01	153.44	02/16610
+Peeramon	-17.31	145.61	04/36820
+Mowbray	-16.56	145.48	04/32810
+North Maleny	-26.73	152.87	04/36720
+Penshurst	-37.88	142.29	07/26260
+Warnervale	-33.25	151.45	02/11650
+Wycheproof	-36.08	143.23	07/21270
+The Narrows	-12.43	130.86	03/71000
+Bauple	-25.81	152.62	04/33220
+The Leap	-21.08	149.02	04/34770
+Maroota	-33.46	150.98	02/17420
+Poowong	-38.34	145.76	07/26170
+Rowes Bay	-19.24	146.79	04/37010
+Amamoor	-26.35	152.68	04/33620
+Cooee	-41.04	145.87	06/60610
+Hermannsburg	-23.94	132.78	03/72330
+Loch	-38.37	145.71	07/26170
+Redridge	-25.17	152.36	04/31820
+Araluen	-26.16	152.65	04/33620
+Collinsvale	-42.84	147.20	06/62610
+Eerwah Vale	-26.48	152.91	04/36720
+Gawler	-41.19	146.16	06/60810
+Hoddles Creek	-37.83	145.58	07/27450
+Keysbrook	-32.43	115.97	08/57700
+Murphys Creek	-27.46	152.05	04/34580
+Pontville	-42.69	147.27	06/60410
+Wondecla	-17.42	145.40	04/36820
+Orford	-42.56	147.87	06/62410
+Bloomsbury	-20.72	148.60	04/34770
+Kulnura	-33.21	151.18	02/11650
+Loveday	-34.28	140.43	05/40520
+Sarina Beach	-21.39	149.31	04/34770
+Collingwood Heights	-34.99	117.92	08/50080
+Tacoma	-33.29	151.46	02/11650
+Killara	-36.14	146.95	07/27170
+Woodridge	-31.33	115.60	08/53570
+Denhams Beach	-35.75	150.21	02/12750
+Harrisville	-27.81	152.66	04/36510
+Scamander	-41.46	148.26	06/60210
+Birdwoodton	-34.20	142.07	07/24780
+Koah	-16.89	145.55	04/34880
+Kundabung	-31.21	152.83	02/14350
+Sulphur Creek	-41.09	146.02	06/60810
+Moonta	-34.07	137.59	05/41560
+Warburton	-26.13	126.58	08/56620
+Modanville	-28.72	153.30	02/14850
+Wickham	-12.55	130.92	03/72300
+Lajamanu	-18.34	130.64	03/70620
+Oxley	-36.45	146.37	07/26700
+Smoky Bay	-32.38	133.93	05/41010
+Menindee	-32.39	142.42	02/11700
+Woodforde	-34.91	138.69	05/40120
+Eighty Mile Beach	-19.24	121.61	08/50980
+Avondale	-24.74	152.16	04/31820
+Don	-41.17	146.32	06/61610
+Moonbah	-36.48	148.55	02/17040
+Perthville	-33.49	149.55	02/10470
+Sarsfield	-37.75	147.72	07/22110
+Auldana	-34.92	138.69	05/40700
+Hail Creek	-21.57	148.42	04/33980
+Lilli Pilli	-35.78	150.23	02/12750
+Morts Estate	-33.47	150.17	02/14870
+Tapitallee	-34.83	150.54	02/16950
+Beechwood	-31.44	152.68	02/16380
+Eaton	-12.41	130.88	03/71000
+Kensington	-24.92	152.32	04/31820
+North Batemans Bay	-35.69	150.19	02/12750
+Congupna	-36.30	145.43	07/22830
+Ilparpa	-23.75	133.82	03/70200
+North Macksville	-30.69	152.94	02/15700
+Kenilworth	-26.60	152.73	04/36720
+West End	-28.78	114.58	08/53800
+Clarendon	-35.12	138.63	05/45340
+Mount Johns	-23.72	133.91	03/70200
+Orient Point	-34.91	150.75	02/16950
+Dolans Bay	-34.07	151.13	02/17150
+Morawa	-29.21	116.01	08/55670
+Hovea	-31.88	116.10	08/56090
+Ironbark	-27.56	152.67	04/33960
+Murrays Beach	-33.12	151.62	02/14650
+Portland North	-38.31	141.57	07/22410
+Telegraph Point	-31.32	152.80	02/16380
+Coomba Park	-32.24	152.46	02/15240
+Gnowangerup	-33.94	118.01	08/53640
+North Narooma	-36.20	150.12	02/12750
+Swansea Heads	-33.10	151.66	02/14650
+Binnaway	-31.55	149.38	02/18020
+Clagiraba	-27.99	153.24	04/33430
+Milawa	-36.43	146.43	07/26700
+Mount Samson	-27.30	152.85	04/35010
+Goondi Bend	-17.52	146.01	04/32260
+Pinjarra Hills	-27.54	152.91	04/31000
+Coffin Bay	-34.58	135.32	05/43710
+Invergordon	-36.17	145.58	07/24900
+Callington	-35.12	139.04	05/45040
+Erowal Bay	-35.10	150.65	02/16950
+Mungindi	-28.98	148.99	02/15300
+Spring Creek	-27.45	152.33	04/34580
+Allanson	-33.34	116.10	08/51890
+Greendale	-37.56	144.30	07/25150
+Marryatville	-34.93	138.65	05/45290
+Moreton Island	-27.22	153.39	04/31000
+Biboohra	-16.86	145.43	04/34880
+Waldara	-36.32	146.28	07/26700
+Mulbring	-32.90	151.49	02/11720
+Preston	-27.66	151.99	04/36910
+Dwellingup	-32.71	116.06	08/56230
+Injinoo	-11.06	142.26	04/35780
+Red Hill South	-38.38	145.03	07/25340
+Tennyson	-27.53	153.00	04/31000
+Beachport	-37.48	140.01	05/48340
+Captains Flat	-35.59	149.45	02/16490
+Hackney	-34.91	138.62	05/45290
+Smithtown	-31.01	152.95	02/14350
+New Berrima	-34.50	150.34	02/18350
+Cargo	-33.42	148.81	02/11400
+Dugandan	-28.02	152.67	04/36510
+Glebe	-42.87	147.33	06/62810
+Robinson	-35.03	117.83	08/50080
+Clifton Beach	-42.99	147.52	06/61410
+Ridgley	-41.15	145.83	06/60610
+Sumner	-27.57	152.93	04/31000
+Crosslands	-31.44	152.72	02/16380
+Hepburn	-37.32	144.13	07/22910
+Pickering Brook	-32.05	116.20	08/54200
+Southbrook	-27.68	151.72	04/36910
+Arrawarra Headland	-30.07	153.20	02/11800
+Karloo	-28.79	114.64	08/53800
+Mount Cottrell	-37.82	144.58	07/27260
+Santa Teresa	-24.13	134.37	03/72330
+Linton	-37.69	143.56	07/22490
+Lower Portland	-33.45	150.88	02/17420
+Purga	-27.66	152.72	04/33960
+Rosslyn	-23.17	150.78	04/34530
+Samson Vale	-27.27	152.85	04/35010
+Cherry Gardens	-35.06	138.66	05/45340
+New Mapoon	-10.87	142.38	04/35780
+Shoreham	-38.43	145.05	07/25340
+Bolwarra	-38.28	141.62	07/22410
+Mount Egerton	-37.63	144.10	07/25150
+Portland West	-38.35	141.57	07/22410
+Gnarabup	-33.99	115.00	08/50280
+Hillwood	-41.24	146.98	06/62210
+Montefiores	-32.53	148.93	02/18230
+Belimbla Park	-34.08	150.54	02/18400
+Gerogery	-35.83	146.99	02/13340
+Karangi	-30.27	153.05	02/11800
+Lockrose	-27.49	152.46	04/34580
+Renwick	-34.45	150.47	02/18350
+Lilydale	-41.25	147.22	06/64010
+Marrakai	-12.75	131.48	03
+Port Hughes	-34.08	137.55	05/41560
+Winnellie	-12.43	130.89	03/71000
+Attunga	-30.93	150.85	02/17310
+Horn	-10.61	142.28	04/36950
+Skipton	-37.69	143.36	07/21830
+Willow Grove	-38.08	146.20	07/20830
+Willyung	-34.94	117.88	08/50080
+Woolamia	-35.02	150.65	02/16950
+Bemboka	-36.63	149.57	02/10550
+Dalyston	-38.57	145.55	07/20740
+Lansdowne	-31.78	152.53	02/15240
+Parklands	-32.50	115.77	08/55110
+Rottnest Island	-32.00	115.54	08/51820
+Sancrox	-31.43	152.80	02/16380
+Broke	-32.75	151.10	02/17000
+Cottles Bridge	-37.61	145.22	07/25710
+Eidsvold	-25.37	151.12	04/35760
+Palmers Island	-29.42	153.29	02/11730
+Gravelly Beach	-41.29	146.98	06/65810
+Prince Henry Heights	-27.55	151.99	04/36910
+Sandy Creek	-26.85	152.64	04/36580
+South Wharf	-37.83	144.95	07/24600
+Scotland Island	-33.64	151.29	02/15990
+Tallygaroopna	-36.25	145.43	07/22830
+Don Valley	-37.74	145.59	07/27450
+Hampden	-21.07	148.93	04/34770
+Mullaway	-30.08	153.20	02/11800
+North West Cape	-21.93	114.03	08/53360
+Upper Swan	-31.77	116.03	08/58050
+Wilmington	-32.65	138.10	05/44830
+Fassifern	-32.98	151.58	02/14650
+Sutton Town	-37.80	140.78	05/42250
+Alberton	-27.70	153.25	04/33430
+Marybrook	-33.65	115.20	08/51260
+Pyramid Hill	-36.06	144.11	07/23940
+Upper Lansdowne	-31.71	152.47	02/15240
+Walkamin	-17.14	145.42	04/36820
+Port Campbell	-38.62	143.00	07/21830
+Cervantes	-30.50	115.07	08/52590
+Girgarre	-36.40	144.95	07/21370
+Hamilton Valley	-36.04	146.92	02/10050
+Kangaroo Point	-34.00	151.10	02/17150
+Mount Perry	-25.18	151.65	04/35760
+Wingello	-34.69	150.16	02/18350
+Closeburn	-27.33	152.86	04/35010
+Goomalling	-31.30	116.83	08/53710
+Bowning	-34.74	148.81	02/18710
+Fullerton Cove	-32.84	151.84	02/16400
+Mourilyan	-17.58	146.04	04/32260
+Reesville	-26.76	152.79	04/36720
+Sapphire	-23.46	147.72	04/32270
+Bilbul	-34.27	146.14	02/13450
+Maryknoll	-38.04	145.59	07/21450
+Mendooran	-31.82	149.12	02/18020
+Uraidla	-34.96	138.74	05/40120
+Beswick	-14.56	133.12	03/73600
+Heatherbrae	-32.79	151.74	02/16400
+Lockyer Waters	-27.45	152.41	04/34580
+Nobby	-27.86	151.90	04/36910
+Stanford Merthyr	-32.82	151.49	02/11720
+Erakala	-21.13	149.12	04/34770
+Mountain River	-42.95	147.13	06/63010
+Werri Beach	-34.74	150.83	02/14400
+Aldinga	-35.28	138.48	05/45340
+Elphinstone	-37.10	144.33	07/25430
+Lakes Creek	-23.36	150.58	04/36370
+Nyah	-35.18	143.38	07/26610
+Rhyll	-38.46	145.30	07/20740
+Simpson	-38.50	143.25	07/21830
+Dulong	-26.63	152.91	04/36720
+Gunbower	-35.96	144.37	07/21370
+Jervis Bay Village	-35.13	150.70	01
+Lake Grace	-33.10	118.46	08/54900
+North Bourke	-30.05	145.95	02/11150
+Orange Grove	-32.03	116.02	08/53780
+Black Hill	-32.84	151.62	02/15900
+Buln Buln	-38.10	145.93	07/20830
+Carrick	-41.53	147.01	06/64210
+Drumcondra	-38.13	144.35	07/22750
+Kings Park	-34.96	138.59	05/47980
+Kings Point	-35.37	150.43	02/16950
+Leitchville	-35.90	144.30	07/22250
+South Maroota	-33.50	150.96	02/17420
+Theodore	-24.95	150.07	04/30370
+Brooklyn	-41.07	145.91	06/60610
+Tolmans Hill	-42.91	147.31	06/62810
+Ungarie	-33.64	146.98	02/10800
+Aratula	-27.98	152.53	04/36510
+Bonnie Doon	-37.02	145.87	07/24250
+Cadell	-34.04	139.76	05/44210
+Jeeralang Junction	-38.35	146.41	07/23810
+Millchester	-20.09	146.28	04/32310
+Tawonga	-36.69	147.14	07/20110
+Napoleons	-37.67	143.83	07/22490
+North Isis	-25.18	152.26	04/31820
+Taabinga	-26.58	151.83	04/36630
+Camooweal	-19.92	138.12	04/35300
+Inverness	-23.12	150.72	04/34530
+Tangambalanga	-36.25	147.03	07/23350
+Clarenza	-29.70	153.00	02/11730
+Stanley	-40.76	145.30	06/61210
+Cluden	-19.32	146.82	04/37010
+Hallidays Point	-32.07	152.50	02/15240
+Toowoon Bay	-33.36	151.50	02/11650
+Tyalgum	-28.36	153.21	02/17550
+Victory Heights	-26.17	152.69	04/33620
+Low Head	-41.08	146.81	06/62210
+Michelago	-35.72	149.17	02/17040
+Southern Cross	-20.03	146.18	04/32310
+Barellan	-34.28	146.57	02/15800
+Bluff	-23.58	149.07	04/32270
+Maryborough West	-25.51	152.67	04/33220
+Bushfield	-38.33	142.52	07/26730
+Lenswood	-34.92	138.83	05/40120
+Mullion Creek	-33.13	149.13	02/11400
+Bucca	-30.16	153.10	02/11800
+Mothar Mountain	-26.25	152.77	04/33620
+Sedgwick	-36.88	144.32	07/22620
+Cudal	-33.29	148.74	02/11400
+Duns Creek	-32.63	151.63	02/16400
+Kempsey city centre	-31.08	152.84	02/14350
+Thevenard	-32.15	133.65	05/41010
+Traralgon South	-38.29	146.55	07/23810
+Croudace Bay	-33.00	151.65	02/14650
+Yarroweyah	-35.92	145.56	07/24900
+Binalong	-34.67	148.63	02/18710
+Charleston	-34.92	138.90	05/40120
+Horsfield Bay	-33.49	151.30	02/11650
+Mullumbimby Creek	-28.55	153.44	02/11350
+The Dawn	-26.24	152.68	04/33620
+Balingup	-33.80	115.97	08/52870
+Breddan	-19.98	146.29	04/32310
+Dereel	-37.82	143.77	07/22490
+Hunchy	-26.68	152.91	04/36720
+Tanby	-23.23	150.75	04/34530
+Cooya Beach	-16.45	145.41	04/32500
+Enfield	-37.73	143.79	07/22490
+Pleasure Point	-33.97	150.98	02/14900
+Theresa Park	-34.01	150.63	02/18400
+Douglas-Daly	-13.80	131.35	03
+Youngs	-35.02	117.52	08/50080
+Emmaville	-29.44	151.60	02/13010
+Heathpool	-34.93	138.65	05/45290
+Argyle	-33.55	115.77	08/52870
+Poona	-25.72	152.91	04/33220
+Shaw	-19.26	146.70	04/37010
+Broadwater	-28.26	153.50	02/17550
+Brownsville	-34.48	150.81	02/18450
+Coopernook	-31.83	152.61	02/15240
+Lucindale	-36.97	140.37	05/45090
+Millaa Millaa	-17.51	145.61	04/36820
+Mossy Point	-35.84	150.18	02/12750
+Wallaga Lake	-36.39	150.07	02/10550
+Willaura	-37.55	142.74	07/20260
+Woongarra	-24.90	152.42	04/31820
+Tullimbar	-34.58	150.74	02/16900
+Anmatjere	-22.25	133.42	03/70620
+Pearl Beach	-33.54	151.30	02/11650
+Petermann	-24.29	131.52	03/72330
+Bondoola	-23.17	150.68	04/34530
+Otago	-42.81	147.30	06/61410
+Stieglitz	-41.32	148.31	06/60210
+Laura	-15.52	144.20	04/32500
+Marlo	-37.80	148.53	07/22110
+Red Rock	-29.98	153.23	02/11800
+Takura	-25.32	152.70	04/33220
+Truro	-34.41	139.13	05/44210
+Kingston Park	-35.04	138.52	05/42600
+Macarthur	-38.03	142.00	07/25490
+Aloomba	-17.11	145.83	04/32080
+Springfield	-34.98	138.63	05/44340
+Nundle	-31.46	151.13	02/17310
+Tanami	-19.98	129.72	03/70620
+Archerfield	-27.57	153.01	04/31000
+Cooks Gap	-32.36	149.71	02/15270
+Fingal	-38.41	144.85	07/25340
+Green Point	-32.25	152.52	02/15240
+Mullewa	-28.54	115.51	08/53800
+Ravensthorpe	-33.58	120.05	08/57420
+Tylden	-37.33	144.41	07/24130
+Duri	-31.21	150.82	02/17310
+Millendon	-31.81	116.04	08/58050
+Rupanyup	-36.63	142.63	07/27630
+Echuca Village	-36.13	144.82	07/21370
+Hallsville	-31.01	150.87	02/17310
+Nangwarry	-37.55	140.81	05/48340
+Stanwell Tops	-34.22	150.98	02/18450
+Wattle Camp	-26.46	151.96	04/36630
+Dareton	-34.09	142.04	02/18200
+Dilston	-41.33	147.07	06/64010
+Pukatja	-26.28	132.13	05/40250
+Tanjil South	-38.12	146.25	07/20830
+Tharbogang	-34.27	145.99	02/13450
+Forest Reefs	-33.46	149.08	02/10850
+Yellingbo	-37.85	145.53	07/27450
+Cullinane	-17.51	146.02	04/32260
+Houghton	-34.83	138.76	05/40120
+McLeans Ridges	-28.80	153.38	02/10250
+Warneet	-38.22	145.31	07/21610
+Cremorne	-42.96	147.53	06/61410
+Finch Hatton	-21.14	148.63	04/34770
+Norton Summit	-34.92	138.72	05/40120
+Rubyvale	-23.42	147.70	04/32270
+South Spreyton	-41.26	146.35	06/63210
+Failford	-32.09	152.45	02/15240
+Kudla	-34.64	138.70	05/42030
+Mole Creek	-41.58	146.40	06/64210
+Ardlethan	-34.36	146.90	02/12000
+Cookernup	-32.99	115.88	08/53990
+MacDonald Park	-34.66	138.64	05/45680
+Moe South	-38.21	146.25	07/23810
+Farnborough	-23.09	150.74	04/34530
+Bungundarra	-23.05	150.64	04/34530
+Miriam Vale	-24.33	151.56	04/33360
+West Stowe	-23.91	151.13	04/33360
+Karoonda	-35.09	139.89	05/43080
+Arno Bay	-33.90	136.57	05/41190
+Ironbank	-35.05	138.68	05/45340
+North Moonta	-34.05	137.59	05/41560
+Goondi Hill	-17.53	146.02	04/32260
+Loomberah	-31.28	151.02	02/17310
+Manyana	-35.26	150.52	02/16950
+Red Head	-32.06	152.54	02/15240
+Honeywood	-42.73	147.28	06/60410
+West Toodyay	-31.53	116.42	08/58330
+Tintinara	-35.89	140.06	05/47800
+Carrolls Creek	-28.82	152.10	02/17400
+City of Cockburn	-32.10	115.84	08/51820

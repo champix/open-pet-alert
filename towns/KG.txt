@@ -1,0 +1,126 @@
+=01	Bishkek
+=02	Chuy Region
+=02/1528261	Ysyk-Ata
+=03	Jalal-Abad Region
+=03/8139375	Aksy
+=03/9165680	Bazar-Korgon
+=04	Naryn Region
+=04/9165774	At-Bashi
+=06	Talas Region
+=07	Issyk-Kul
+=08	Osh Region
+=08/7910405	Nookat
+=08/8739771	Alay District
+=09	Batken
+=09/1222671	Kadamjaiskiy Raion
+=10	Osh City
+Bishkek	42.87	74.59	01	Bichkek|Biscecum|Bischkek|Bishkek osh|Bisjkek|Biskek|Biskeka|Biskekas|Biskeko|Bisqeq|Bisqueque|Biszkek|Bixkek|Frunze|Mpiskek|Pishkek|Pishpek|bi shen kai ke|bichkhek|bisakeka|bishukeku|biskekk|bisyukekeu|bshkyk|byshkk|byshkyk|bysqq|picukkek
+Osh	40.53	72.80	08	O'sh|Och|Oix|Osa|Osas|Osch|Osj|Osz|ao shen|awsh|oshi|osi|xxch
+Manas	40.94	72.99	03	Celal-Abad|Djalalabad|Dschalalabat|Dzalal Abad|Dzalal Abadas|Dzalal-Abad|Dzalalabad|Dzalalabada|Dzalalabat|Dzhalal Abad|Dzhalal-Abad|Dzjalal-Abad|Dzsalalabad|Jalal-Abad|Jalalabat|Jalolobod|Zalal-Abad|Zalalabad|Zalalabat|Zhalal-Abad|Zhalal-Abad shaary|Zhalalabat|Zhalol-Abod|gu la la ba de|jalala-abada|jalalabada|jallal-abateu|jararabado|jlal abad|jlal-abad
+Karakol	42.49	78.39	07	Karakola|Karakolas|Karakoł|Karakul|Khargol|Prjeval'sk|Prjeval’sk|Przheval'sk|Przheval’sk|Qarakol|Qoraqo'l|ka la ke er
+Tokmok	42.84	75.30	02	To'qmoq|Tokmak|Tokmakas|tkhmaq|tokamoka|tokeumakeu|tokmaki|tokumaku|tuo ke ma ke|twkmwk
+Uzgen	40.77	73.30	08	O'zgan|OEsgoen|OEzcent|OEzgoen|Owzgen|Ozgon|Uzgenas|Uzkend|awzgn|awzknd|wu zi gen|Ösgön
+Kara-Balta	42.81	73.85	02	Imeni Mikoyana|Kara-Balty|Karabalto
+Balykchy	42.46	76.19	07	Balagch|Balikchi|Balikci|Balikcsi|Baliksi|Baliktsi|Baloktso|Balykchi|Balykchy shaary|Balykci|Balykcy|Balykczy
+Naryn	41.43	76.00	04	Narin|Naron|Narın|narina|narini
+Bazar-Korgon	41.04	72.75	03/9165680	Bazar|Bozorqo'rg'on
+Talas	42.52	72.24	06	Dmitriyevka|Dmitriyevskoye|Talass|talasa|talasi|tarasu
+Razzakov	39.84	69.53	09	Isfana|Isfina|asfnh|yi si fa na|yysfana
+Kyzyl-Kyya	40.26	72.13	09	Kizol-Kiva|Kizyl-Kiya|Kyzyl-Kija|Kyzyl-Kiya|Kyzyl-Kyja|Kzyl-Kiya|Qizilqiya
+Suzak	40.90	72.90	03
+Batken	40.06	70.82	09	Batkena|Batkenas|Botken|ba te ken|badknd|basken|batakena|batikini|batkn|batoken
+Kara-Kul’	41.63	72.67	03	Kara-Kul'|Kara-Kel'|Kara-Kol|Kara-Kël’
+Kara Suu	40.70	72.87	08	Kara-Su|Kara-Suu|Qora-Suu
+Iradan	40.27	72.10	09	Radinan|ayradan
+Tash-Kumyr	41.35	72.22	03	Naryn|Tash-Komur|Tashkumor
+Belovodskoye	42.83	74.11	02	Belovodskoe|Stalinskoye
+Kant	42.89	74.85	02
+Lebedinovka	42.88	74.68	02	Lebedinka
+Toktogul	41.87	72.94	03
+Kojomkul	42.87	74.44	02	Kozhomkul|Voenno-Antonovka|Voyenno-Antonovka|Voyenno-Antonovskoye|wwynw-antwnwfka
+Massy	41.06	72.63	03	Lenin-Dzhol|Leninjol
+Nookat	40.27	72.62	08/7910405	Eski-Nookat|Iski-Naukat
+Ivanovka	42.89	75.08	02/1528261	Ivanovna
+Kochkor-Ata	41.04	72.48	03	Kockor Ata|Kockor-Ata|Koczkorata|Kotchkor-Ata|Kotschkor-Ata|Kotskorata|Kuchkar-Ata|Qo`chqor-Ota|ke qi ke er a ta|kochikoruata|qwchqwrata  qrqyzstan
+Kara-Kulja	40.63	73.59	08	Kara Kuldja|Kara-Kul'dzha|Kara-Kul’dzha
+Ala-Buka	41.41	71.49	03	Ola-Bo`ka|Ola-Bo`qa
+Arslanbab	41.34	72.93	03	Arslanbap|Arslanbob|Arslanbop|Arslonbob|Arstanbob|Arstanbop|Aryslanbob|arusuranbobu
+Kyzyl-Suu	42.34	78.01	07	Leninskoye|Nov Pokrovka|Novo-Pokrovskoye|Pokrovka
+Suluktu	39.94	69.57	09	Seluka|Selukta|Suljukta|Sulyukta
+Uch-Korgon	40.23	72.06	09	Molotovabad|Uch-Kurgan|Uchkorgon|Uchqo'rg'on
+At-Bashi	41.17	75.80	04	At-Bashy
+Bokombayevskoye	42.12	76.99	07	Boekoenbaev|Bokombaevskoe|Bokonbayevo|Bokonbayevskoye|Bökönbaev|Kol'tsovka|Kol’tsovka|Kunchigosh|Kunchigysh
+Cholpon-Ata	42.65	77.08	07	Chalpan-Ata|Stanovishche Chalpan-Ata
+Kerben	41.49	71.76	03/8139375	Karavan
+Ak-Suu	42.50	78.53	07	Teplokljuchenka|Teploklyuchenka|Teploklyuchinka
+Gul’cha	40.31	73.44	08	Gul'cha|Guelchoe|Gulcho|Gultscha
+Kyzyl-Adyr	42.62	71.59	06	Aleksandrovka|Aleksandrovskiy|Aleksandrovskoye|Kirov|Kirovskoe|Kirovskoye
+Sovetskoye	41.05	72.74	03	Sovet|Sovetskoe
+Tyup	42.73	78.36	07	Preobrazhenskoye|Tjup|Tuep|Tup
+Aydarken	39.94	71.34	09	Aidarken|Ajdarken|Khaidarkan|Khajdarkan|Khaydarkan|Khaydarken|Xaydarkon
+Kazarman	41.40	74.03	03
+Nizhnyaya Ala-Archa	42.92	74.57	02	Nizhnjaja Ala-Archa
+Baetovo	41.27	74.96	04	Baetov|Bayetovo|Djurbel'dzhin|Durbel'jin|Durbel’jin|Dyurbel'dzhin|Dyurbel'jin|Dyurbel’dzhin|Dyurbel’jin
+Mayevka	42.91	74.57	02	Maevka
+Kemin	42.79	75.69	02	Bostrorechenskoye|Bystrorechenskoye|Bystrovka
+Kaindy	42.82	73.68	02	Kainda|Kayyngdy|Molotovsk|Molotovskiy
+Pokrovka	42.74	71.61	06	Pokrovskoye
+Kulundu	40.11	69.64	09
+Samarkandyk	40.00	70.55	09
+Andarak	39.77	69.46	09
+Kyzyl-Bel’	40.10	70.74	09	Kyzyl-Bel'|Kyzyl-Bel
+Katran	39.84	70.01	09
+Daroot-Korgon	39.55	72.21	08/8739771	Daraut-Korgan|Daraut-Korgon|Daraut-Kurgan|Daroot-Korgan
+Kyzyl-Jol	40.04	70.81	09	Kyzyl-Dzhol|Kyzyl-Zhol
+Khalmion	40.21	71.63	09	Halmion|Kalmion|Xalmion
+Sosnovka	42.64	73.90	02
+Ak-Dzhar	41.17	75.79	04/9165774	Ak-Jar
+Boz-Beshik	42.43	77.95	07	Basbeshik|Bos-Beshik|Peschanoye
+Kanysh-Kyya	41.77	71.09	03
+Kadzhi-Say	42.14	77.18	07
+Chayek	41.93	74.52	04
+Kyzyl-Oktyabr’	41.10	72.79	03	Kyzyl-Oktyabr'
+Karacha	41.09	72.81	03
+Orozbekovo	40.06	71.67	09
+Ak-Jol	41.57	72.19	03
+Pulgon	40.15	71.73	09/1222671
+Akbulun	42.63	78.82	07
+Birbash	42.53	78.36	07
+Ak-Bulung	42.77	78.23	07
+Akbulek	42.62	78.82	07
+Kyzyl-Bulak	40.05	71.74	09
+Korgon	39.89	69.94	09
+Tegizchil	42.57	78.42	07
+Besh-Badam	41.14	72.89	03
+Kyzyl-Tuu	42.19	76.67	07
+Tayan	39.90	71.11	09
+Zyndan	42.64	78.87	07
+Bozbulun	42.58	78.37	07
+Karavan	40.30	72.19	09
+Kyzyl-Eshme	39.57	72.27	08/8739771
+Rot-Front	42.72	75.10	02
+Kyzyl-Korgon	40.15	71.08	09
+Tossor	42.17	77.44	07
+Kyzyl-Asker	42.74	75.33	02
+Ak-Say	39.87	70.52	09
+Ak-Suu	39.90	69.37	09
+Ak-Tatyr	39.96	70.48	09
+Alga	40.24	71.50	09
+Aravan	40.52	72.50	08
+Bakai-Ata	42.49	71.92	06
+Beshkent	40.03	69.82	09
+Boz-Adyr	40.00	71.07	09
+Chek	40.11	70.85	09
+Chuy	42.82	75.28	02
+Ivanovo-Alekseyevka	42.55	72.21	06
+Kara-Bak	40.16	70.82	09
+Kara-Dzhygach	40.12	72.09	09
+Kara-Dëbë	40.24	72.04	09
+Kochkor	42.22	75.76	04
+Kyrgyz-Kyshtak	40.31	71.35	09
+Markaz	40.24	71.90	09
+Ormosh	39.95	71.26	09
+Sokuluk	42.85	74.30	02
+Talas	42.35	72.66	
+Toguz-Bulak	39.84	69.71	09
+Üch-Terek	41.76	73.20	03

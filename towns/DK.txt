@@ -1,0 +1,626 @@
+=17	Capital Region
+=17/101	København
+=17/147	Frederiksberg Kommune
+=17/151	Ballerup Kommune
+=17/153	Brøndby Kommune
+=17/155	Dragør Kommune
+=17/157	Gentofte Kommune
+=17/159	Gladsaxe Municipality
+=17/161	Glostrup Kommune
+=17/163	Herlev Kommune
+=17/165	Albertslund Kommune
+=17/167	Hvidovre Kommune
+=17/169	Høje-Taastrup Kommune
+=17/173	Lyngby-Tårbæk Kommune
+=17/175	Rødovre Kommune
+=17/183	Ishøj Kommune
+=17/185	Tårnby Kommune
+=17/187	Vallensbæk Kommune
+=17/190	Furesø Kommune
+=17/201	Allerød Kommune
+=17/210	Fredensborg Kommune
+=17/217	Helsingør Kommune
+=17/219	Hillerød Kommune
+=17/223	Hørsholm Kommune
+=17/230	Rudersdal Kommune
+=17/240	Egedal Kommune
+=17/250	Frederikssund Kommune
+=17/260	Halsnæs Kommune
+=17/270	Gribskov Kommune
+=17/400	Bornholm Kommune
+=17/411	Christiansø
+=18	Central Jutland
+=18/615	Horsens Kommune
+=18/657	Herning Kommune
+=18/661	Holstebro Kommune
+=18/665	Lemvig Kommune
+=18/671	Struer Kommune
+=18/706	Syddjurs Kommune
+=18/707	Norddjurs Kommune
+=18/710	Favrskov Kommune
+=18/727	Odder Kommune
+=18/730	Randers Kommune
+=18/740	Silkeborg Kommune
+=18/741	Samsø Kommune
+=18/746	Skanderborg Kommune
+=18/751	Aarhus Kommune
+=18/756	Ikast-Brande Kommune
+=18/760	Ringkøbing-Skjern Kommune
+=18/766	Hedensted Kommune
+=18/779	Skive Kommune
+=18/791	Viborg Kommune
+=19	North Denmark
+=19/773	Morsø Kommune
+=19/787	Thisted Kommune
+=19/810	Brønderslev Kommune
+=19/813	Frederikshavn Kommune
+=19/820	Vesthimmerland Kommune
+=19/825	Læso Kommune
+=19/840	Rebild Kommune
+=19/846	Mariagerfjord Kommune
+=19/849	Jammerbugt Kommune
+=19/851	Ålborg Kommune
+=19/860	Hjørring Kommune
+=20	Zealand
+=20/253	Greve Kommune
+=20/259	Køge Kommune
+=20/265	Roskilde Kommune
+=20/269	Solrød Kommune
+=20/306	Odsherred Kommune
+=20/316	Holbæk Kommune
+=20/320	Faxe Kommune
+=20/326	Kalundborg Kommune
+=20/329	Ringsted Kommune
+=20/330	Slagelse Kommune
+=20/336	Stevns Kommune
+=20/340	Sorø Kommune
+=20/350	Lejre Kommune
+=20/360	Lolland Kommune
+=20/370	Næstved Kommune
+=20/376	Guldborgsund Kommune
+=20/390	Vordingborg Kommune
+=21	South Denmark
+=21/410	Middelfart Kommune
+=21/420	Assens Kommune
+=21/430	Faaborg-Midtfyn Kommune
+=21/440	Kerteminde Kommune
+=21/450	Nyborg Kommune
+=21/461	Odense Kommune
+=21/479	Svendborg Kommune
+=21/480	Nordfyns Kommune
+=21/482	Langeland Kommune
+=21/492	Ærø Kommune
+=21/510	Haderslev Kommune
+=21/530	Billund Kommune
+=21/540	Sønderborg Kommune
+=21/550	Tønder Kommune
+=21/561	Esbjerg Kommune
+=21/563	Fanø Kommune
+=21/573	Varde Kommune
+=21/575	Vejen Kommune
+=21/580	Aabenraa Kommune
+=21/607	Fredericia Kommune
+=21/621	Kolding Kommune
+=21/630	Vejle Kommune
+Copenhagen	55.68	12.57	17/101	Cobanhavan|Copenaga|Copenaghen|Copenaguen|Copenhaga|Copenhague|Copenhaguen|Hafnia|Kapehngagen|Kaupmannahoefn|Kaupmannahöfn|Keypmannahavn|Kjobenhavn|Kjopenhamn|Kjøpenhamn|Kobenhamman|Kobenhaven|Kobenhavn|Kodan|Koebenhavn|Koeoepenhamina|Koepenhamn|Kopenage|Kopenchage|Kopengagen|Kopenhaagen|Kopenhag|Kopenhaga|Kopenhage|Kopenhagen|Kopenhagena|Kopenhago|Kopenkhagen|Koppenhaga|Köpenhamn|Kööpenhamina|København|Københámman|ge ben ha gen|khopenheken|kopanahagana|kopenahagena|kopenahegena|kwbnhaghn|kwpnhgn|qwpnhgn
+Århus	56.16	10.21	18/751	Aahusium  Aarhusia  Aarhusiensis  Aarhusium  Aarhusum  Ahusa  Ahusia  Archusia  Archusziensis  Arhusa  Arhusia  Arhusiensis  Arhusium  Arhuszia  Arhusziensis  Arosa  Arosia  Arosiensis  Arusa  Arusensis  Arusia  Arusiensis  Arusium  Arusius  Arussiensis  Arusuensis  Arusziensis  Harusa|Aarhus|Archous|Arhuzo|Arosar|Orhusa|Orkhus|ao hu si|ofusu
+Odense	55.40	10.39	21/461	Odehnseh|Odensa|Odinsve|Ontense|Othania|Ottensee|adnsh|awdnsh|odinse|ou deng sai|xo den se|Óðinsvé
+Aalborg	57.05	9.92	19/851	Alaborg|Alborg|Almpornk|Ol'barg|Ol'borg|Olbor|Olborg|Olborga|Olborgas|aalabaraga|alabarga|alaborga|albrg|albw|albwrg|albwrgh|ao er bao|olboleu|olborgi|orubo|xx lb xr
+Frederiksberg	55.68	12.53	17/147	Frederiksberg Kommune|Frederiksbergin kunta|Frenteriksmpernk|fei te lie si bei|frydryksbrgh|peuledeligseubeleu
+Esbjerg	55.47	8.45	21/561	Ehsb'erg|Esber|Esberg|Esbjaerg|Esbjerga|Esbjergas|Esbjærg|Esbyerq|ai si bi yue|asbjrg|asbyrg|aysbyrgh
+Randers	56.46	10.04	18/730	Randersa|Randersas|Raners|Ranners|Ranters|lan ne si|laneleuseu|ra nex s|ranasu|randrs|ranersi
+Kolding	55.49	9.47	21/621	Kol'ding|Kol'dyng|Koldinga|Koldingas|Koldingo|Kolling|ke ling|khxleng|koringu|kwldngh|kwldyng
+Horsens	55.86	9.85	18/615	Horsensas|Khorsens|h xr sens|holeusenseu|horsensi|hosensu|huo er sen si|hwrsyns|hwrzns
+Vejle	55.71	9.54	21/630	Vaile|Vajle|baille|bhejale|fyly|vejale|vejile|vuaire|wa ai lei|waylh|wile|wyjlh
+Hvidovre	55.64	12.48	17/167	Khvidovre
+Avedøre	55.63	12.46	17/167	Avedore
+Klinteby Frihed	55.20	11.60	20/370	Frihed|Friheden
+Roskilde	55.64	12.08	20/265	Hroarskelda|Roschildia|Roskil'de|Roskile|Roskille|loseukille|luo si ji lei|raskylh|rosukire|rx ski ld
+Herning	56.14	8.98	18/657	Gerning|Herningas|Kherning|Munisipalitas Herning|Munisipaliti Herning|hai ning|heaningu|herningi
+Silkeborg	56.17	9.55	18/740	Sil'keborg|Silkeborgas|shirukebo|silkeboleu|sylkybwrj|xi er ke bao
+Hørsholm	55.88	12.50	17/223	Horsholm|Hiorsholmas|Kherskhol'm|Khjorskhol'm|hersholmi
+Greve Strand	55.58	12.30	20/253	Greve
+Hedensted	55.77	9.70	18/766
+Valby	55.67	12.51	17/101	Val'bju
+Næstved	55.23	11.76	20/370	Naestved|Nestved|Nestvedas|nai si te wei ci|neseuteubedeu|nesutovuezu
+Viborg	56.45	9.40	18/791	Vibor|Viborga|Viborgas|Viburg|Viburgo|Vimpornk|Wibergis|bhiborga|biboleu|fybwrj|viboraga|viborgi
+Fredericia	55.57	9.75	21/607	Fredericija|Frederisija|furezerishia|peuledelisia|prederisia
+Rødovre	55.68	12.45	17/175	Rodovre|Comuna Rodovre|Comuna Rødovre|Kommun Rodovre|Kommun Rødovre|Municipi de Rodovre|Municipi de Rødovre|Munisipalitas Rodovre|Munisipalitas Rødovre|Redovre|Rodovre Chu-ti-chhi|Rodovre Kommune
+Ballerup	55.73	12.36	17/151	Balerup|Balleru|Ballerup Belediyesi|Ballerup Chu-ti-chhi|Ballerup Kommune|Ballerup Komuun|Ballerup Municipality|Ballerup koezseg|Ballerup község|Ballerupin kunta|Comuna Ballerup|Kommun Ballerup
+Charlottenlund	55.75	12.57	17/157
+Køge	55.46	12.18	20/259	Koge|Kege|Keje|Kioge|Kjoge|ke e|koie|kyuge
+Vanløse	55.68	12.49	17/101	Vanlose
+Hillerød	55.93	12.30	17/219	Hillerod|Khillerjod|Khillerod|hilerauda|hileroda|hilerodi|hirerodo|hylrwd|hylyrwd
+Taastrup	55.65	12.30	17/169	Tastrup
+Helsingør	56.04	12.61	17/217	Helsingor|Elseneur|Elsinoer|Elsinor|Elsinore|Gel'singer|Helsingioras|Helsingjaeyri|Helsingoer|Khel'singjor|Khelsinger|he er xin ge
+Holstebro	56.36	8.62	18/661	Khol'stebro|Kholstebro|Kholtesbro|huo er si te bu luo
+Slagelse	55.40	11.35	20/330	Slagel'se|Slagel'seh|si la e er se zi zhi shi
+Viby	56.12	10.15	18/751	Viby J|vibi je
+Albertslund	55.66	12.36	17/165	Al'bertslunn|Albertslun|Albertslund Chu-ti-chhi|Albertslund Komuun|Albertslund koezseg|Albertslund kommune|Albertslund község|Albertslundin kunta|Comuna Albertslund|Gmina Albertslund|Kommun Albertslund|Municipi dAlbertslund
+Holbæk	55.72	11.71	20/316	Holbaek|Holbekas|Hollbaek|Hollbæk|Khol'bek|Kholbek
+Sønderborg	54.91	9.79	21/540	Sonderborg|Munisipalitas Sonderborg|Munisipalitas Sønderborg|Senderborg|Sionderborgas|Sjonnenborg|Sjonnerborg|Soenderborg|Sonderburg|Synneborre|senabo|senerborgi
+Svendborg	55.06	10.61	21/479	Svenborg|Svennborge|svenborgi
+Indre By	55.68	12.57	17/101	Inner City of Copenhagen
+Allerød	55.87	12.36	17/201	Allerod|Aleryod|Allerjod|Allerod Chu-ti-chhi|Allerod Kommune|Allerod Komuun|Allerod Municipality|Allerod koezseg|Allerod kommuna|Allerodin kunta|Allerods kommun|Allerød Chū-tī-chhī
+Hjørring	57.46	9.98	19/860	Hjorring|Hjoerring|Jering|Khjoring|ieringi
+Nørresundby	57.06	9.92	19/851	Norresundby|naaasonbyu|neresunbiu|nuo lei song bi|nwrswndby|nwswnby
+Glostrup	55.67	12.40	17/161	Comuna Glostrup|Glostrup Chu-ti-chhi|Glostrup Kommune|Glostrup Komuun|Glostrup Municipality|Glostrup koezseg|Glostrup kommuna|Glostrup község|Glostrupin kunta|Glostrups kommun|Gmina Glostrup|Kommun Glostrup
+Ringsted	55.44	11.79	20/329	ling si tai ci
+Frederikshavn	57.44	10.54	19/813	Fladstrand|Frederikshaunas|Frederikshavn kommuna|Frederikskhavn|Fredrikshamn|fei te lie gang|furezerikusuhaun|peuledeligseuhaun|prederikshavni
+Haderslev	55.25	9.49	21/510	Hadersleben|Haderslevas|Haderslevo|Khadehrsleu|Khaderslev|haderslevi
+Birkerød	55.85	12.43	17/230	Birkerod|Birkerjod|bi ke lei zhen|biagerezu|byrkryd
+Farum	55.81	12.36	17/190
+Skive	56.57	9.03	18/779
+Brøndbyvester	55.65	12.41	17/153	Brondbyvester|Brondby|Brøndby|West Brondby
+Stenløse	55.77	12.20	17/240	Stenlose
+Nykøbing Falster	54.77	11.87	20/376	Nykobing Falster|Nikebing Falster|Niukiobingas|Njukebing Fal'ster|Njukjobing|Nykjobing|Nykobing F|Nykøbing F
+Ishøj	55.62	12.35	17/183	Ishoj
+Karlebo	55.92	12.41	17/210	Gmina Karlebo
+Hellerup	55.73	12.57	17/157
+Hedehusene	55.65	12.20	17/169
+Vordingborg	55.01	11.91	20/390
+Nyborg	55.31	10.79	21/450	Niborg|Njuborg|ni bao zi zhi shi
+Solrød Strand	55.53	12.22	20/269	Solrod Strand
+Frederikssund	55.84	12.07	17/250	Frederikssunn|Frederiksund
+Lillerød	55.87	12.35	17/201	Lillerod
+Vallensbæk	55.62	12.39	17/187	Vallensbaek
+Aabenraa	55.04	9.42	21/580	Aabenra|Abenra|Abrenra|Apenrade|Obenro|ao ben luo|obenlo
+Tønder	54.93	8.87	21/550	Tonder|Tender|Tjonner|Tondern|Tuner|Tynne|tndr  danmark|toeneleu|touna
+Middelfart	55.51	9.73	21/410	Middel'fart
+Kalundborg	55.68	11.09	20/326	Kallundborg
+Tilst	56.19	10.11	18/751	Tiilst|Til'st|qi er si te
+Virum	55.79	12.45	17/173	fang wei de
+Gammel Virum	55.79	12.47	17/173	Old Virum
+Skovlunde	55.72	12.40	17/151
+Ikast	56.14	9.16	18/756
+Korsør	55.33	11.14	20/330	Korsor|Korser|Korsjor|Krosseyri|ke se|ke xue er|koase|koleusoeleu|kwrswr
+Grenaa	56.42	10.88	18/707	Grena
+Varde	55.62	8.48	21/573
+Rønne	55.10	14.71	17/400	Ronne|Rene|Renne|Rione|Rjonne|Roneh
+Skanderborg	56.03	9.93	18/746
+Thisted	56.96	8.69	19/787	Thystad|Tisted
+Værløse	55.78	12.37	17/190	Vaerlose|Lille Vaerlose|Lille Værløse
+Frederiksværk	55.97	12.02	17/260	Frederiksvaerk
+Brønderslev	57.27	9.94	19/810	Bronderslev
+Odder	55.97	10.15	18/727
+Dragør	55.59	12.67	17/155	Dragor|Dragjor|Dragoer|de la e zi zhi shi
+Løsning	55.80	9.70	18/766	Losning|lei si ning
+Haslev	55.32	11.96	20/320	Khaslev
+Hobro	56.64	9.79	19/846	Khobro|hwbrw
+Nakskov	54.83	11.14	20/360	Nakskovas|na ke si kao|nakskf|nqsqwb
+Brøndby Strand	55.62	12.42	17/183	Brondby Strand
+Tranekær	55.00	10.84	21/482	Tranekaer|Tranekiar|Tranekjaer|Tranekjær
+Espergærde	55.99	12.55	17/217	Espergaerde|Espergjaerde|Espergjærde
+Gjellerup	56.16	10.13	18/751	Gellerup
+Struer	56.49	8.59	18/671	Comuna Struer|Kommun Struer|Municipi de Struer|Munisipalitas Struer|Struehr|Struer Chu-ti-chhi|Struer Kommune|Struer Komuun|Struer Municipality|Struerin kunta|si chu e zi zhi shi
+Fløng	55.66	12.19	17/169	Flong
+Jyllinge	55.75	12.10	20/265
+Kongens Lyngby	55.77	12.50	17/173	Kgs. Lyngby|Konigs Lyngby|Lyngby
+Christianshavn	55.67	12.60	17/101	Kristianskhavn|Kristjanshoefn|Kristjánshöfn|ke li si di an gang|kurisuchanshaon
+Lystrup	56.24	10.24	18/751
+Lystrup	56.50	10.47	18/707
+Mørkhøj	55.73	12.47	17/159	Morkhoj
+Skødstrup	56.26	10.30	18/751	Skodstrup|Skjodstrup
+Tårnby	55.63	12.60	17/185	Taarnby|Tornbju
+Ringkøbing	56.09	8.24	18/760	Ringkobing|Ringkiobingas|Ringkjobing
+Alholm	54.66	11.72	20/376
+Grindsted	55.76	8.93	21/530
+Smørumnedre	55.74	12.30	17/240	Smorumnedre|Smorum|Smørum
+Beder	56.06	10.21	18/751
+Støvring	56.89	9.84	19/840	Stovring
+Nykøbing Mors	56.79	8.85	19/773	Nykobing Mors|Nykjobing|Nykobing|Nykobing M|Nykøbing|Nykøbing M
+Sæby	57.33	10.52	19/813	Saeby
+Humlebæk	55.96	12.53	17/210	Humlebaek
+Fredensborg	55.98	12.40	17/210
+Løkken	57.37	9.71	19/860	Lokken|Lekken|Ljokken
+Måløv	55.76	12.32	17/151	Malov|Maalov|Maaløv
+Hinnerup	56.73	9.06	18/779
+Løgten	56.27	10.31	18/751	Logten
+Helsinge	56.02	12.20	17/270	Khel'singe
+Hundested	55.96	11.85	17/260	Gmina Hundested
+Trørød	55.84	12.54	17/230	Trorod
+Hørning	56.09	10.04	18/746	Horning
+Vejen	55.48	9.14	21/575	Comuna Vejen|Kommun Vejen|Municipi de Vejen|Munisipalitas Vejen|Vayen|Vejen Chu-ti-chhi|Vejen Kommune|Vejen Komuun|Vejen Municipality|Vejenin kunta|wa yi en zi zhi shi
+Aars	56.80	9.51	19/820	Ars|Gmina Aars|asu
+Ribe	55.33	8.77	21/561	Ripar|li bo|libe|rybh
+Hørning	56.41	10.20	18/730	Horning|Noerre Hoerning|Norre Horning|Nørre Hörning
+Hadsten	56.33	10.05	18/710	Hadsten Stationsby|Khadsten
+Hinnerup	56.27	10.06	18/710	Gmina Hinnerup|Hinnerup-Broby|Khinnerup
+Svenstrup	56.60	9.94	19/846	Svendstrup
+Svenstrup	56.97	9.85	19/851	Svenstrup J
+Sorø	55.43	11.56	20/340	Soro|Sora|Sore|Sorey|Sorjo|soloe|suo lei|swrw|swrwa
+Nivå	55.93	12.50	17/210	Nivaa
+Vigerslev	55.66	12.48	17/101
+Vojens	55.25	9.31	21/510
+Billund	55.73	9.11	21/530	Billunda|Billunn|Bilount|Bilundas|Gmina Billund|bi long|billun|bilundi
+Ebeltoft	56.19	10.68	18/706	AEbeltoft|Ebeltoft kommune|Ehbel'toft|Æbeltoft
+Hasselager	56.11	10.10	18/751
+Bjerringbro	56.38	9.66	18/791
+Hammel	56.26	9.86	18/710	Gmina Hammel|funmeru
+Lemvig	56.55	8.31	18/665
+Tranbjerg	56.10	10.14	18/751	Tranb'erg|Tranbjaerg|Tranbjerg J|Tranbjærg
+Brande	55.94	9.13	18/756	Gmina Brande
+Skagen	57.72	10.58	19/813	Skagenas|askagn|si ka en|skajn
+Ry	56.09	9.77	18/746	Rye|Rye Stationsby
+Skjern	55.95	8.50	18/760	Gmina Skjern|Skern|Skerne
+Bramming	55.47	8.70	21/561	Bramminge|Bramminge Stationsby|Gmina Bramming
+Slangerup	55.85	12.18	17/250	Gmina Slangerup
+Faaborg	55.10	10.24	21/430	Fabberg|Faborg|Foborg|Foborga|fabwrg|fu bao|poboleu
+Gilleleje	56.12	12.31	17/270	Gilleje
+Svinninge	55.72	11.47	20/316
+Ringe	55.24	10.48	21/430
+Hornslet	56.32	10.32	18/706
+Skælskør	55.25	11.29	20/330	Skaelskor|Skjelskor
+Åbybro	57.16	9.73	19/849	Aabybro|Gmina Aabybro
+Malling	56.04	10.20	18/751
+Rødekro	55.07	9.34	21/580	Rodekro|Gmina Rodekro|Gmina Rødekro
+Assens	55.27	9.90	21/420
+Bellinge	55.34	10.32	21/461
+Hellebæk	56.07	12.56	17/217	Hellebaek
+Ålsgårde	56.08	12.54	17/217	Aalsgaard|Aalsgaarde
+Kerteminde	55.45	10.66	21/440	Kierteminde|Kjerteminde
+Klarup	57.01	10.06	19/851
+Maribo	54.78	11.50	20/360
+Nibe	56.98	9.64	19/851
+Tune	55.59	12.17	20/253
+Nordborg	55.06	9.74	21/540	Gmina Nordborg|Nordburg
+Stavnsholt	55.81	12.41	17/190
+Neder Holluf	55.36	10.45	21/461
+Munkebo	55.46	10.55	21/440
+Ølstykke	55.80	12.16	17/240	Olstykke
+Strib	55.54	9.77	21/410
+Hirtshals	57.59	9.96	19/860	Khirtskhal's|Lilleheden Hornsnaes|Lilleheden Hornsnæs|xi ci hai er si
+Otterup	55.52	10.40	21/480
+Viby	55.55	12.02	20/265	Viby Sj|Viby Sjaelland|Viby Sjælland
+Give	55.85	9.24	21/630
+Mårslet	56.07	10.16	18/751	Maarslet
+Hadsund	56.71	10.12	19/846	Gmina Hadsund|Hadsundas|Khadsund|Khadsunn|hadsuni|qi xin
+Borup	55.49	11.98	20/259
+Borup	55.69	11.63	20/316	Tingtved-Borup
+Kolt	56.11	10.07	18/751
+Nykøbing Sjælland	55.92	11.67	20/306	Nykobing Sjaelland|Nykiobing|Nykjobing|Nykobing Sj|Nykøbing Sj
+Vamdrup	55.43	9.28	21/621
+Galten	56.16	9.92	18/746
+Solbjerg	56.04	10.09	18/751
+Vodskov	57.11	10.02	19/851
+Havdrup	55.54	12.12	20/269
+Brørup	55.48	9.02	21/575	Brorup
+Sakskøbing	54.80	11.63	20/376	Sakskobing
+Rudkøbing	54.94	10.71	21/482	Rudkobing
+Kjellerup	56.29	9.44	18/740
+Hjallerup	57.16	10.15	19/810
+Langeskov	55.36	10.58	21/440
+Årslev	55.30	10.46	21/430
+Lynge	55.84	12.28	17/201
+Højby	55.33	10.44	21/461	Hojby
+Høng	55.51	11.29	20/326	Hong
+Svogerslev	55.63	12.01	20/265
+Videbæk	56.09	8.63	18/760	Videbaek
+Kirke Hvalsø	55.59	11.86	20/350	Kirke Hvalso
+Gråsten	54.92	9.60	21/540
+Padborg	54.83	9.36	21/580
+Jyderup	55.66	11.42	20/316
+Jyderup	55.84	11.55	20/306
+Faxe	55.26	12.12	20/320
+Fensmark	55.28	11.80	20/370
+Jægerspris	55.85	11.99	17/250	Jaegerspris
+Tarm	55.91	8.53	18/760
+Bogense	55.57	10.09	21/480
+Jelling	55.76	9.43	21/630
+Præstø	55.12	12.04	20/390	Praesto
+Tølløse	55.61	11.77	20/316	Tollose
+Harlev	56.14	10.00	18/751
+Assentoft	56.44	10.15	18/730
+Løgstør	56.96	9.26	19/820	Logstor
+Brædstrup	55.97	9.61	18/615	Braedstrup
+Stege	54.99	12.28	20/390
+Lind	56.11	8.98	18/657
+Vildbjerg	56.20	8.77	18/657
+Dronninglund	57.16	10.29	19/810
+Seden	55.43	10.44	21/461
+Svejbæk	56.13	9.63	18/740	Svejbaek
+Gjellerup	56.15	9.05	18/657
+Ølgod	55.81	8.63	21/573	Olgod
+Gistrup	56.99	9.99	19/851
+Store Heddinge	55.31	12.39	20/336
+Juelsminde	55.71	10.02	18/766
+Stilling	56.06	9.99	18/746
+Nexø	55.06	15.13	17/400	Nexo
+Dianalund	55.53	11.49	20/340
+Hornbæk	56.09	12.46	17/217	Hornbaek
+Græsted	56.07	12.29	17/270	Graested
+Taulov	55.55	9.62	21/607
+Hjortshøj	56.25	10.27	18/751	Hjortshoj
+Sabro	56.21	10.03	18/751
+Børkop	55.64	9.65	21/630	Borkop
+Sunds	56.21	9.01	18/657
+Stavtrup	56.13	10.12	18/751
+Snejbjerg	56.13	8.90	18/657
+Storvorde	57.00	10.10	19/851
+Trige	56.25	10.15	18/751
+Løgumkloster	55.06	8.96	21/550	Logumkloster
+Toftlund	55.19	9.07	21/550
+Lejre	55.60	11.97	20/350
+Auning	56.43	10.38	18/707
+Søndersø	55.49	10.26	21/480	Sonderso
+Thurø By	55.05	10.66	21/479	Thuro By
+Farsø	56.77	9.34	19/820	Farso
+Glamsbjerg	55.27	10.10	21/420
+Fjerritslev	57.09	9.27	19/849
+Bjæverskov	55.46	12.04	20/259	Bjaeverskov
+Vissenbjerg	55.38	10.14	21/420
+Årup	55.37	10.04	21/420
+Sundby	54.77	11.85	20/376
+Avlum	56.27	8.79	18/657
+Vindinge	55.62	12.14	20/265
+Skibby	55.75	11.96	17/250
+Broager	54.89	9.67	21/540
+Rønde	56.30	10.48	18/706	Ronde
+Søften	56.24	10.09	18/710	Soften
+Augustenborg	54.95	9.87	21/540
+Frederiksberg	55.42	11.57	20/340
+Ejby	55.49	12.08	20/259
+Nørre Åby	55.46	9.88	21/410	Norre Aby
+Virklund	56.13	9.56	18/740
+Vinderup	56.48	8.78	18/661
+Vestbjerg	57.13	9.96	19/851
+Framlev	56.16	10.01	18/751
+Skaerbaek	55.16	8.77	21/550
+Frejlev	57.01	9.82	19/851
+Asnæs	55.81	11.50	20/306	Asnaes
+Holsted	55.51	8.92	21/575
+Sindal	57.47	10.20	19/860
+Hammerum	56.13	9.06	18/657
+Blovstrød	55.87	12.39	17/201	Blovstrod
+Snoghøj	55.52	9.72	21/607	Snoghoj
+Bullerup	55.43	10.47	21/461
+Christiansfeld	55.36	9.49	21/621
+Skørping	56.84	9.89	19/840	Skorping
+Skævinge	55.91	12.15	17/219	Skaevinge
+Tjæreborg	55.46	8.58	21/561	Tjaereborg
+Hårlev	55.35	12.23	20/336
+Langå	56.39	9.89	18/730
+Svinninge	55.88	11.61	20/306
+Gundsømagle	55.74	12.15	20/265	Gundsomagle
+Hvide Sande	56.00	8.13	18/760
+Pandrup	57.22	9.68	19/849
+Ganløse	55.79	12.26	17/240	Ganlose
+Oksbøl	55.63	8.29	21/573	Oksbol
+Ryomgård	56.38	10.50	18/706
+Hurup	56.75	8.42	19/787
+Tinglev	54.94	9.26	21/580
+Ålestrup	56.69	9.49	19/820
+Rønnede	55.26	12.02	20/320	Ronnede
+Høruphav	54.91	9.90	21/540	Horuphav
+Rødding	55.37	9.06	21/575	Rodding
+Nordby	55.45	8.40	21/563
+Ullerslev	55.36	10.65	21/450
+Strøby Egede	55.41	12.25	20/336	Stroby Egede
+Lunderskov	55.48	9.30	21/621
+Kibæk	56.03	8.86	18/657	Kibaek
+Brovst	57.10	9.52	19/849
+Vrå	57.35	9.94	19/860
+Mariager	56.65	9.98	19/846
+Østbirk	55.96	9.76	18/615	Ostbirk
+Vester Hassing	57.07	10.13	19/851
+Stoholm	56.48	9.15	18/791
+Strandby	57.49	10.50	19/813
+Tommerup Stationsby	55.35	10.18	21/420
+Arden	56.77	9.86	19/846
+Faxe Ladeplads	55.22	12.17	20/320
+Skovby	56.16	9.95	18/746
+Them	56.09	9.55	18/740
+Gedved	55.93	9.85	18/615
+Gram	55.29	9.05	21/510
+Karise	55.31	12.20	20/320
+Egtved	55.62	9.31	21/630
+Guderup	54.99	9.87	21/540
+Gørlev	55.54	11.23	20/326	Gorlev
+Haarby	55.22	10.12	21/420
+Liseleje	56.01	11.97	17/260
+Hals	57.00	10.31	19/851
+Hørve	55.75	11.45	20/306	Horve
+Tørring	55.85	9.48	18/766	Torring
+Vindeby	55.04	10.61	21/479
+Osted	55.56	11.96	20/350
+Vipperød	55.67	11.74	20/316	Vipperod
+Nørre Alslev	54.90	11.88	20/376	Norre Alslev
+Sønder Bjert	55.45	9.57	21/621	Sonder Bjert
+Fuglebjerg	55.31	11.55	20/370
+Dybbøl	54.91	9.74	21/540	Dybbol
+Glumsø	55.36	11.69	20/370	Glumso
+Nyråd	55.01	11.96	20/390
+Brejning	55.67	9.67	21/630
+Stubbekøbing	54.89	12.04	20/376	Stubbekobing
+Svebølle	55.65	11.29	20/326	Svebolle
+Stige	55.44	10.41	21/461
+Karup	56.31	9.17	18/791
+Spentrup	56.54	10.04	18/730
+Hatting	55.85	9.77	18/615
+Åkirkeby	55.07	14.92	17/400
+Bording Kirkeby	56.17	9.24	18/756
+Hanstholm	57.12	8.62	19/787
+Lisbjerg	56.22	10.17	18/751
+Starup	55.24	9.54	21/510
+Låsby	56.15	9.81	18/746
+Forlev	55.37	11.26	20/330
+Nødebo	55.98	12.35	17/219	Nodebo
+Gadstrup	55.57	12.09	20/265
+Ryslinge	55.24	10.54	21/430
+Solrød	55.54	12.18	20/269	Solrod
+Ejby	55.43	9.93	21/410
+Ulfborg	56.27	8.32	18/661
+Kås	57.20	9.67	19/849
+Marstal	54.86	10.52	21/492
+Ejby	55.69	11.85	20/350
+Vadum	57.12	9.86	19/851
+Løjt Kirkeby	55.09	9.46	21/580	Lojt Kirkeby
+Morud	55.45	10.19	21/480
+Ulstrup	56.39	9.79	18/710
+Ølsted	55.92	12.07	17/260	Olsted
+Rødby	54.69	11.39	20/360	Rodby
+Skårup	55.09	10.69	21/479
+Ans	56.31	9.59	18/740
+Stenlille	55.54	11.59	20/340
+Neder Vindinge	55.03	11.88	20/390
+Bredsten	55.70	9.38	21/630
+Løgstrup	56.51	9.34	18/791	Logstrup
+Mørkøv	55.65	11.50	20/316	Morkov
+Allingåbro	56.46	10.32	18/707
+Tårs	57.38	10.12	19/860
+Ørslev	55.04	11.97	20/390	Orslev
+Veksø	55.75	12.24	17/240	Vekso
+Rødvig	55.26	12.38	20/336	Rodvig
+Gørding	55.47	8.80	21/561	Gording
+Søvang	55.57	12.62	17/155	Sovang
+Skals	56.56	9.40	18/791
+Thorsø	56.30	9.79	18/710	Thorso
+Ørbæk	55.26	10.67	21/450	Orbaek
+Harboøre	56.62	8.18	18/665	Harboore
+Thyborøn	56.70	8.21	18/665	Thyboron
+Lille Skensved	55.51	12.14	20/259
+Tarp	55.53	8.46	21/561
+Gelsted	55.40	9.97	21/410
+Kværndrup	55.18	10.53	21/430	Kvaerndrup
+Ruds-Vedby	55.54	11.38	20/340
+Gevninge	55.65	11.96	20/350
+Hornsyld	55.76	9.86	18/766
+Hasle	55.18	14.71	17/400
+Hjordkær	55.03	9.31	21/580	Hjordkaer
+Gandrup	57.06	10.18	19/851
+Gjern	56.23	9.74	18/740
+Ramløse	56.01	12.12	17/270	Ramlose
+Tommerup	55.32	10.21	21/420
+Kruså	54.85	9.40	21/580
+Ørum	56.48	9.63	18/791	Orum
+Stensved	55.00	12.03	20/390
+Over Holluf	55.36	10.47	21/461
+Andrup	55.50	8.54	21/561
+Sulsted	57.16	9.96	19/851
+Dronningmølle	56.09	12.39	17/270	Dronningmolle
+Allinge	55.28	14.80	17/400
+Rødbyhavn	54.66	11.36	20/360	Rodbyhavn
+Nørre Broby	55.25	10.23	21/430	Norre Broby
+Troense	55.03	10.64	21/479
+Tistrup	55.72	8.61	21/573
+Bredebro	55.05	8.83	21/550
+Assens	56.68	10.06	19/846
+Højby	55.91	11.60	20/306	Hojby
+Ålbæk	55.49	8.64	21/561	Albaek
+Ålbæk	57.59	10.40	19/813	Albaek
+Brenderup	55.48	9.98	21/410
+Uldum	55.85	9.59	18/766
+Holeby	54.71	11.46	20/360
+Nørre Nebel	55.78	8.30	21/573	Norre Nebel
+Søllested	54.81	11.27	20/360	Sollested
+Tisvilde	56.06	12.10	17/270
+Vester-Skerninge	55.07	10.46	21/479
+Klitmøller	57.04	8.49	19/787	Klitmoller
+Væggerløse	54.71	11.93	20/376	Vaeggerlose
+Vorbasse	55.63	9.08	21/530
+Tylstrup	57.19	9.95	19/851
+Nysted	54.67	11.73	20/376
+Kvistgård	55.99	12.50	17/217
+Skodsborg	55.82	12.57	17/230
+Vemb	56.34	8.34	18/661
+Kirke-Esbønderup	56.05	12.35	17/270	Kirke-Esbonderup
+Store Merløse	55.54	11.71	20/316	Store Merlose
+Nørager	56.71	9.63	19/840	Norager
+Agerskov	55.13	9.14	21/550
+Egebæk	55.28	8.73	21/561	Egebaek
+Idestrup	54.74	11.96	20/376
+Knabstrup	55.66	11.55	20/316
+Undløse	55.60	11.59	20/316	Undlose
+Elling	57.48	10.48	19/813
+Svaneke	55.14	15.14	17/400
+Gredstedbro	55.40	8.74	21/561
+Eskilstrup	54.86	11.89	20/376
+Bække	55.57	9.14	21/575	Baekke
+Højer	54.96	8.70	21/550	Hojer
+Outrup	55.72	8.34	21/573
+Vibekevang	55.71	12.56	17/101
+Rørvig	55.94	11.75	20/306	Rorvig
+Nissumby	56.56	8.40	18/665
+Nørre Bindslev	57.54	10.20	19/860	Norre Bindslev
+Mern	55.05	12.06	20/390
+Guldager	55.53	8.40	21/561
+Ærøskøbing	54.89	10.41	21/492	AEroskobing
+Båring	55.49	9.91	21/410
+Ranum	56.90	9.23	19/820
+Store Darum	55.43	8.65	21/561
+Gjøl	57.07	9.72	19/849	Gjol
+Gudme	55.15	10.71	21/479
+Algestrup	55.38	12.08	20/259
+Tim	56.20	8.31	18/760
+Gedsted	56.69	9.34	19/820
+Jystrup	55.52	11.86	20/329
+Christiania	55.67	12.60	17/101
+Herskind	56.18	9.97	18/746
+Tranebjerg	55.83	10.60	18/741
+Studstrup	56.26	10.34	18/751
+Lundby Stationsby	55.11	11.87	20/390
+Store Andst	55.48	9.23	21/575
+Øster Vedsted	55.31	8.74	21/561	Oster Vedsted
+Bruunshåb	56.42	9.44	18/791
+Lumby	55.46	10.38	21/461
+Janderup	55.63	8.37	21/573
+Nørre Vejrup	55.52	8.78	21/561	Norre Vejrup
+Vivild	56.48	10.45	18/707
+Kundby	55.71	11.52	20/316
+Boeslunde	55.30	11.27	20/330
+Særslev	55.51	10.18	21/480	Saerslev
+Tejn	55.25	14.84	17/400
+Bønnerup Strand	56.53	10.72	18/707	Bonnerup Strand
+Marielyst	54.69	11.96	20/376
+Greve	55.60	12.25	20/253
+Gudhjem	55.21	14.97	17/400
+Bælum	56.83	10.12	19/840	Baelum
+Tikøb	56.02	12.45	17/217	Tikob
+Sandved	55.26	11.52	20/370
+Rågeleje	56.10	12.17	17/270
+Snogebæk	55.03	15.12	17/400	Snogebaek
+Nyker	55.14	14.76	17/400
+Knebel	56.21	10.49	18/706
+Kirke Eskilstrup	55.57	11.77	20/316
+Birkende	55.38	10.56	21/440
+Harndrup	55.47	10.02	21/410
+Hvalpsund	56.70	9.20	19/820
+Birkelse	57.15	9.69	19/849
+Isenvad	56.10	9.20	18/756
+Nørre Vorupør	56.95	8.38	19/787	Norre Vorupor
+Toreby	54.75	11.79	20/376
+Gedser	54.58	11.93	20/376
+Klemensker	55.17	14.81	17/400
+Kloster	56.13	8.18	18/760
+Dybvad	57.27	10.36	19/813
+Seem	55.31	8.82	21/561
+Store Damme	54.92	12.16	20/390
+Ravnsnæs	55.86	12.46	17/230	Ravnsnaes
+Lønstrup	57.47	9.80	19/860	Lonstrup
+Horslunde	54.91	11.22	20/360
+Humble	54.83	10.70	21/482
+Grimstrup	55.53	8.66	21/561
+Astrup	57.48	10.10	19/860
+Vestervig	56.76	8.32	19/787
+Vammen	56.53	9.57	18/791
+Blommenslyst	55.39	10.26	21/461
+Vester Hornum	56.83	9.36	19/820
+Blenstrup	56.88	10.01	19/840
+Voerså	57.21	10.49	19/813
+Kettinge	54.70	11.73	20/376
+Jersie	55.53	12.16	20/269
+Horbelev	54.82	12.06	20/376
+Hee	56.14	8.28	18/760
+Ravnsbjerg	55.53	8.44	21/561
+Bækmarksbro	56.42	8.31	18/665	Baekmarksbro
+Nagelsti	54.75	11.84	20/376
+Bryndum	55.54	8.48	21/561
+Jerup	57.53	10.42	19/813
+Reersø	55.52	11.11	20/326	Reerso
+Abild	54.98	8.86	21/550
+Byrum	57.26	11.00	19/825
+Christiansø	55.32	15.19	17/411	Christianso
+Buddinge	55.75	12.50	17/159
+Herlev	55.72	12.44	17/163
+Holte	55.82	12.47	17/230
+Kokkedal	55.91	12.50	17/210

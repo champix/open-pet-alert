@@ -1,0 +1,116 @@
+=01	Hodh Ech Chargi
+=01/9222754	Bassiknou
+=02	Hodh El Gharbi
+=03	Assaba
+=03/9212602	Guerou
+=04	Gorgol
+=04/9212603	Maghama
+=05	Brakna
+=05/7910308	Aleg
+=05/9212619	Bababe
+=06	Trarza
+=06/7910309	Rosso Department
+=06/8051339	Ouad Naga
+=06/8051340	Mederdra
+=06/9212604	R'Kiz
+=07	Adrar
+=07/9212615	Aoujeft
+=08	Dakhlet Nouadhibou
+=08/9212637	Nouadhibou
+=09	Tagant
+=10	Guidimaka
+=11	Tiris Zemmour
+=12	Inchiri
+=13	Nouakchott West
+=14	Nouakchott North
+=14/9212580	Dar Naim
+=15	Nouakchott South
+=15/9212577	Arafat
+Nouakchott	18.09	-15.98		Naevakjut|Nawakshot|Nawakszut|Nouakchat|Nouakchot|Nouaksot|Nouaxot|Nuakchot|Nuakshot|Nuaksjott|Nuaksot|Nuaksota|Nuaksotas|Nuaksoto|Nuaksott|Nuakxot|Nwaqcut|Nävakjut|huo suo|navakasuta|nu wa ke xiao te|nu'akacota|nu'oyakasuta|nuagsyoteu|nuakushotto|nuvakcut|nwakshwt
+Nouadhibou	20.94	-17.04	08	Nawazibu|Nouadibou|Nuadibu|Port Etienne|Port Ettienne|Port-Etienne|nu'adhibu|nuwadibu|nuyadhibu|nwadhybw|nwadybw
+Kiffa	16.62	-11.40	03	Kifa|Kifah|Kiff|ji fa|kipa|kiphpha|kyfa|kyft
+Dar Naim	18.11	-15.93	14/9212580	Dar-Naim|dara na'ima|dara naima|dara nayema
+Néma	16.62	-7.26	01	An Na`mah|En Na`ma|nyma
+Mbera	15.86	-5.79	01/9222754
+Ksar	18.10	-15.96	13
+Kaédi	16.15	-13.51	04	Kaedis|Kaehdi|Kajhajdi|Kayhaydi|Kayhidi|ka ai di|ka'edi|ka-edi|kayadi|kayedi|kyhydy
+Zouérat	22.74	-12.47	11	Az Zuwayrat|Azuwayrat|Zoueiratt|Zouerate|Zouirat|Zuehrat|Zueratas|Zuerate|Zuwirat|alzwyrat|azwyrat|ju'erata
+Tevragh Zeina	18.10	-15.99	13	Tafragh Zaynah|Tevrag-Zejna|tebhraga je'ina|tevaraga jena|tevaragha jena|tfragh zynh|tfrgh zynh
+Bougadoum	15.87	-7.37	01	Bou Gadoum
+Sélibaby	15.16	-12.18	10	Saylibabi|Seliba|Selibabi|seribabi|sylbaby|sylybaby
+Atar	20.52	-13.05	07	Atara|Ataras|a ta er|ataleu|ataru
+Ayoun El Atrous	16.66	-9.61	02	'Ayoun el 'Atrous|Aioun|Aioun el Atrouss|Ajun-ehl'-Atrus|Al `Ayun|Al `Uyun|La`yun|Lu`yun|`Ayun al `Atrus|`Uyun al `Atrus|ayauna ela atrausa|ayuna ela atrusa
+Guerou	17.08	-12.04	03/9212602
+Boutilimitt	17.55	-14.70	06	Boutilimit|Boutillmit
+El ’Ayoûn	15.56	-11.18	03	El 'Ayoun|El Aioun
+Tékane	16.60	-15.35	06/9212604	Tiekane
+Bogué	16.59	-14.26	05	Boghe|Bogue Dow|bwghy|bwky
+Aleg	17.05	-13.91	05	Alak|alega|alyg|aregu
+Tembedgha	16.24	-8.17	01	Timbedgha|Timbedra|Timebedra|tmbdght
+Rosso	16.51	-15.81	06	Al-Quwarib|Roco|Rosa|Rosas|Roso|loso|luo suo|raso|rwsw
+Akjoujt	19.74	-14.39	12	Akdzawadzat|Akdzhudzht|Akjout|Akjujat|Fort Repoux|akajaujata|akjwjt|akujuguto
+Ṭinṭâne	16.39	-10.17	02
+Elghabra	16.65	-12.67	03	El Ghabra|Rhabra
+Magṭa‘ Laḥjar	17.51	-13.09	05	Magta' Lahjar|Magta-lahjar|Magta` Lahjar
+Bouly	15.32	-11.80	10	Bouli
+Maghama	15.51	-12.85	04	Magama
+Tidjikja	18.56	-11.43	09	Fort Cappolani|Tidjikdja|Tidzhdikdzha|Tijikja|tidijikija|tijikaja|tijikuja|tyjykja|tyjykjt
+Dar el Barka	16.68	-14.70	05	Mame Diak
+Basseknou	15.87	-5.95	01	Bacikounou|Bassikounou
+Oualata	17.30	-7.02	01	Ualata|Walata|Walatah
+Lexeiba Un	16.23	-13.14	04	LexeibaUn|El Kseiba|LaksaybahWahid|Lakşaybah Wāḩid|Lekseiba|Leqceiba|lksybh1
+Bagodine	16.24	-13.72	05	Bagoudine
+Ganki Un	16.21	-13.24	04	Ganki|GankiUn|KankiWahid|Kānkī Wāḩid|nganky1
+Vassala	15.56	-5.52	01	Fassala Nere|Fassale
+R'kiz	16.92	-15.24	06
+Kobenni	15.82	-9.37	02	Kobonni
+Bababé	16.34	-13.95	05
+Fondé Elimane	16.32	-13.92	05/9212619	Fonde Dieri
+Ndiago	16.17	-16.51	06	andyakw|anjakw|bldyt andyakw|mntqt andyakw|mntqt anjakw
+Sagné	15.20	-12.79	04
+Bouhdida	16.93	-14.00	05/7910308
+Djiguenni	15.73	-8.67	01	Djigeni|Djigueni|jkny
+Kankossa	15.94	-11.53	03
+Wali Djantang	15.33	-12.87	04/9212603
+Djowol	16.06	-13.37	04	Diovol|Djeol|Djovol|Dyovol
+Bousteila	15.58	-8.09	01	Bou Ctaila|Bousteile
+El Ghayra	17.20	-12.24	09
+Hassi Chegar	15.37	-12.09	10	HassiChegar|Hassi Chaggar|Hassi-Chogar
+Bouanzé	15.82	-12.23	10
+Mederdra	16.92	-15.66	06/8051340
+Mboutt	16.02	-12.58	04	Mbout
+Diaguily	14.85	-12.39	10	Adyakili|Diaguili|adyakyly
+Diogountourou	14.77	-12.25	10	Diogoutourou
+Amourj	16.11	-7.21	01
+Ouad Naga	17.97	-15.52	06/8051339
+Ould Yenjé	15.54	-11.71	10	Ould Yanja
+Çangarâfa	17.59	-12.84	05
+Chingueṭṭi	20.46	-12.36	07
+Ouâd Nâga	17.95	-15.70	06
+Nouâmghâr	19.36	-16.51	08
+Fderîck	22.68	-12.71	11
+Mbagne	16.14	-13.79	05
+Nbeika	17.98	-12.25	09
+El Medda	19.92	-13.32	07/9212615
+Woumpou	15.13	-12.73	10
+Tachott Brana	15.43	-12.27	10
+Barkéwol	16.64	-12.50	03
+Oujeft	19.96	-13.06	07
+Tamchekett	17.24	-10.67	02
+Taguilalett	17.04	-15.52	06/8051340
+KeurMassène	16.54	-16.21	06
+Mônguel	16.42	-13.14	04
+Bir Mogran	25.23	-11.58	11
+Boulenouar	21.29	-16.52	08/9212637
+Moudjeria	17.88	-12.33	09
+El Ghediya	17.83	-11.58	09	ElGhediya
+Ouadane	20.93	-11.62	07
+Bîr Mogreïn	25.22	-11.58	11
+Tîchît	18.44	-9.49	09
+Hamoud	15.64	-11.52	03
+’Elb el Jmel	17.01	-13.97	05	'Elb el Jmel
+Choum	21.30	-13.07	07
+Chkata	15.29	-11.01	03
+Tenaha	15.12	-10.90	03
+Ghouba	16.63	-15.96	06/7910309
+Arafat	18.05	-15.97	15/9212577

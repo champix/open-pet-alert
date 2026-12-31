@@ -1,0 +1,75 @@
+=01	Îles du Vent
+=01/98712	Arue
+=01/98715	Faaa
+=01/98725	Mahina
+=01/98729	Moorea-Maiao
+=01/98733	Paea
+=01/98734	Papara
+=01/98735	Papeete
+=01/98736	Pirae
+=01/98738	Punaauia
+=01/98747	Taiarapu-Est
+=01/98748	Taiarapu-Ouest
+=01/98752	Teva I Uta
+=02	Leeward Islands
+=02/98714	Bora-Bora
+=02/98724	Huahine
+=02/98754	Tumaraa
+=02/98758	Uturoa
+=03	Tuamotu-Gambier Islands
+=03/98711	Anaa
+=03/98719	Gambier
+=03/98720	Hao
+=03/98740	Rangiroa
+=03/98742	Reao
+=04	Marquesas Islands
+=04/98723	Hiva-Oa
+=04/98731	Nuku-Hiva
+=05	Austral Islands
+=05/98744	Rurutu
+=05/98753	Tubuai
+Faaa	-17.56	-149.60	01/98715	Faa'a|Faa’a|Torea
+Papeete	-17.53	-149.57	01/98735	Pape'ete|Papeehte|Papeehteh|Papeiti|Papete|Pape’ete|Papiete|Papiti|Papito|Vaiete|babyty|pa pe xe te
+Punaauia	-17.63	-149.60	01/98738	Punaavia
+Pirae	-17.53	-149.55	01/98736
+Mahina	-17.51	-149.49	01/98725
+Paea	-17.68	-149.58	01/98733	Paca
+Papao	-17.75	-149.55	01/98734	Papara
+Arue	-17.53	-149.53	01/98712	Arve
+Vaitoare	-16.68	-151.46	05	Tahaa
+Afaahiti	-17.74	-149.32	01/98748
+Vaitape	-16.51	-151.75	02/98714
+Otutara	-17.77	-149.41	01/98752
+Paopao	-17.52	-149.82	01/98729
+Taunoa	-17.75	-149.36	01/98752
+Haapiti	-17.56	-149.87	01/98729
+Uturoa	-16.73	-151.44	02/98758
+Afareaitu	-17.55	-149.78	01
+Tohautu	-17.76	-149.32	01/98748
+Tiarei	-17.53	-149.33	00
+Vairao	-17.78	-149.28	01/98748
+Tautira	-17.75	-149.16	01/98747
+Teavaro	-17.50	-149.77	01/98729
+Faanui	-16.49	-151.74	02/98714
+Pueu	-17.74	-149.22	01/98747
+Papetoai	-17.50	-149.87	01/98729
+Tevaitoa	-16.79	-151.49	02/98754
+Hitiaa	-17.60	-149.30	00
+Atuona	-9.80	-139.04	04/98723
+Faone	-17.67	-149.31	01/98747
+Fare	-16.71	-151.03	02/98724
+Teahupoo	-17.85	-149.27	01/98748
+Anau	-16.50	-151.72	02/98714
+Taiohae	-8.91	-140.10	04/98731
+Fitii	-16.74	-151.03	02/98724
+Rikitea	-23.12	-134.97	03/98719
+Moerai	-22.45	-151.34	05/98744
+Otepa	-18.11	-140.91	03/98720
+Mahaena	-17.57	-149.32	00
+Mataura	-23.35	-149.48	05/98753
+Vaiaau	-16.86	-151.48	02/98754
+Avera	-22.48	-151.35	05/98744
+Avatoru	-14.94	-147.70	03/98740
+Haapu	-16.79	-151.01	02/98724
+Tukuhora	-17.35	-145.52	03/98711
+Tapuarava	-18.47	-136.46	03/98742

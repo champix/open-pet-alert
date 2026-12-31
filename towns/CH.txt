@@ -1,0 +1,2076 @@
+=AG	Aargau
+=AG/1901	Bezirk Aarau
+=AG/1902	Bezirk Baden
+=AG/1903	Bezirk Bremgarten
+=AG/1904	Bezirk Brugg
+=AG/1905	Bezirk Kulm
+=AG/1906	Bezirk Laufenburg
+=AG/1907	Bezirk Lenzburg
+=AG/1908	Bezirk Muri
+=AG/1909	Bezirk Rheinfelden
+=AG/1910	Bezirk Zofingen
+=AG/1911	Bezirk Zurzach
+=AI	Appenzell Innerrhoden
+=AI/1600	Appenzell Inner Rhodes
+=AR	Appenzell Ausserrhoden
+=AR/1501	Bezirk Hinterland
+=AR/1502	Bezirk Mittelland
+=AR/1503	Bezirk Vorderland
+=BE	Bern
+=BE/241	Bernese Jura
+=BE/242	Biel/Bienne District
+=BE/243	Seeland District
+=BE/244	Oberaargau
+=BE/245	Emmental District
+=BE/246	Bern-Mittelland District
+=BE/247	Thun District
+=BE/248	Obersimmental-Saanen District
+=BE/249	Frutigen-Niedersimmental District
+=BE/250	Interlaken-Oberhasli District
+=BL	Basel-Landschaft
+=BL/1301	Bezirk Arlesheim
+=BL/1302	Bezirk Laufen
+=BL/1303	Bezirk Liestal
+=BL/1304	Bezirk Sissach
+=BL/1305	Bezirk Waldenburg
+=BS	Basel-City
+=BS/1200	Basel-Stadt
+=FR	Fribourg
+=FR/1001	Broye District
+=FR/1002	Glâne District
+=FR/1003	Gruyère District
+=FR/1004	Sarine District
+=FR/1005	See District
+=FR/1006	Sense District
+=FR/1007	Veveyse District
+=GE	Geneva
+=GE/2500	Geneva
+=GL	Glarus
+=GL/800	Glarus
+=GR	Grisons
+=GR/1841	Region Albula
+=GR/1842	Region Bernina
+=GR/1843	Region Engiadina Bassa / Val Müstair
+=GR/1844	Region Imboden
+=GR/1845	Region Landquart
+=GR/1846	Region Maloja
+=GR/1847	Region Moesa
+=GR/1848	Region Plessur
+=GR/1849	Region Prättigau / Davos
+=GR/1850	Region Surselva
+=GR/1851	Region Viamala
+=JU	Jura
+=JU/2601	Delémont District
+=JU/2602	Franches-Montagnes District
+=JU/2603	Porrentruy District
+=JU/2604	Moutier
+=LU	Lucerne
+=LU/311	Lucerne-Stadt District
+=LU/312	Lucerne-Land District
+=LU/313	Hochdorf District
+=LU/314	Sursee District
+=LU/315	Willisau District
+=LU/316	Entlebuch District
+=NE	Neuchâtel
+=NE/2401	Boudry District
+=NE/2402	La Chaux-de-Fonds District
+=NE/2403	Le Locle District
+=NE/2404	Neuchâtel District
+=NE/2405	Val-de-Ruz District
+=NE/2406	Val-de-Travers District
+=NW	Nidwalden
+=NW/700	Nidwalden
+=OW	Obwalden
+=OW/600	Obwalden
+=SG	Saint Gallen
+=SG/1721	Wahlkreis St. Gallen
+=SG/1722	Wahlkreis Rorschach
+=SG/1723	Wahlkreis Rheintal
+=SG/1724	Wahlkreis Werdenberg
+=SG/1725	Wahlkreis Sarganserland
+=SG/1726	Wahlkreis See-Gaster
+=SG/1727	Wahlkreis Toggenburg
+=SG/1728	Wahlkreis Wil
+=SH	Schaffhausen
+=SH/1401	Bezirk Oberklettgau
+=SH/1402	Bezirk Reiat
+=SH/1403	Bezirk Schaffhausen
+=SH/1404	Bezirk Schleitheim
+=SH/1405	Bezirk Stein
+=SH/1406	Bezirk Unterklettgau
+=SO	Solothurn
+=SO/1101	Bezirk Gäu
+=SO/1102	Bezirk Thal
+=SO/1103	Bezirk Bucheggberg
+=SO/1104	Bezirk Dorneck
+=SO/1105	Bezirk Gösgen
+=SO/1106	Bezirk Wasseramt
+=SO/1107	Bezirk Lebern
+=SO/1108	Bezirk Olten
+=SO/1109	Bezirk Solothurn
+=SO/1110	Bezirk Thierstein
+=SZ	Schwyz
+=SZ/501	Bezirk Einsiedeln
+=SZ/502	Bezirk Gersau
+=SZ/503	Bezirk Höfe
+=SZ/504	Bezirk Küssnacht
+=SZ/505	Bezirk March
+=SZ/506	Bezirk Schwyz
+=TG	Thurgau
+=TG/2011	Bezirk Arbon
+=TG/2012	Bezirk Frauenfeld
+=TG/2013	Bezirk Kreuzlingen
+=TG/2014	Bezirk Münchwilen
+=TG/2015	Bezirk Weinfelden
+=TI	Ticino
+=TI/2101	Bellinzona District
+=TI/2102	Blenio District
+=TI/2103	Leventina District
+=TI/2104	Locarno District
+=TI/2105	Lugano District
+=TI/2106	Mendrisio District
+=TI/2107	Riviera District
+=TI/2108	Vallemaggia District
+=UR	Uri
+=UR/400	Uri
+=VD	Vaud
+=VD/2221	Aigle District
+=VD/2222	Broye-Vully District
+=VD/2223	Gros-de-Vaud District
+=VD/2224	Jura-Nord vaudois District
+=VD/2225	Lausanne District
+=VD/2226	Lavaux-Oron District
+=VD/2227	Morges District
+=VD/2228	Nyon District
+=VD/2229	Ouest Lausannois District
+=VD/2230	Riviera-Pays-d'Enhaut District
+=VS	Valais
+=VS/2301	Brig District
+=VS/2302	Conthey District
+=VS/2303	Entremont District
+=VS/2304	Goms District
+=VS/2305	Hérens District
+=VS/2306	Leuk District
+=VS/2307	Martigny District
+=VS/2308	Monthey District
+=VS/2309	Raron District
+=VS/2310	Saint-Maurice District
+=VS/2311	Sierre District
+=VS/2312	Sion District
+=VS/2313	Visp District
+=ZG	Zug
+=ZG/900	Zug
+=ZH	Zurich
+=ZH/101	Bezirk Affoltern
+=ZH/102	Bezirk Andelfingen
+=ZH/103	Bezirk Bülach
+=ZH/104	Bezirk Dielsdorf
+=ZH/105	Bezirk Hinwil
+=ZH/106	Bezirk Horgen
+=ZH/107	Bezirk Meilen
+=ZH/108	Bezirk Pfäffikon
+=ZH/109	Bezirk Uster
+=ZH/110	Bezirk Winterthur
+=ZH/111	Bezirk Dietikon
+=ZH/112	Bezirk Zürich
+Zürich	47.37	8.55	ZH/112	Zuerich|Cirihe|Cirikh|Ciurichas|Cjurikh|Cjurikh khot|Cjurykh|Cuerih|Curych|Cürih|Lungsod ng Zuerich|Lungsod ng Zürich|Su-la-sie|Suerix|Syurix|Sürix|Tsuerix|Tsurique|Tsürix|Turicum|Turitg|Zeurich|Zirich|Zirik|Zuerigh|Zuerih|Zuric|Zuricu|Zurigh|Zurigo|Zuriko|Zurique|Zurych|Zyriche|Zyrihu|Zürih|churihhi|chwilihi|curikku|jhyurika|jurikha|su li shi|su rik|suricc|tsiurikhi|tsyryk|zi'urikha|zwrykh|zyryk|zyurikha|zywrch|zywrh|zywrkh
+Geneva	46.20	6.15	GE/2500	Cenevre|Cinewra|Genava|Genebe|Genebra|Geneue|Geneve|Genevi|Genevo|Genevra|Genewa|Genf|Genua|Ginebra|Ginevra|Janeva|Jenewa|Jenwe|Xenebra|Zeneva|Zhehneva|Zheneva|Znev|jeneba|jenebha|jeneva|jineva|jnyf|jnywa|junevu|ri nei wa|zhnw|znbh
+Basel	47.56	7.57	BS/1200	Bala|Bale|Basilea|Basileia|Basilej|Basilia|Basle|Baxilea|Baxiłea|Baza|Bazel|Bazel'|Bazel' khot|Bazele|Bazeli|Bazelis|Bazelo|Bazilej|Bazylea|Robur|Vasileia|ba sai er|ba seil|bai cai er|bajel|bajela|basala|bazeru|bazl|besala|byzl|bzl|pecel
+Lausanne	46.52	6.63	VD/2225	Lausana|Lausonium|Lauzano|Losanna|Losena|Lozan|Lozana|Lozane|Lozanna|la'usaina|lajana|lo san|lozani|luo sang|lwzan|rozan'nu
+Bern	46.95	7.45	BE/246	Bann|Beirn|Ben|Bern osh|Berna|Bernas|Berne|Berno|Bundesstadt|atharvaveda|ban he na|barana|barna|beleun|berni|berun|bo en|bo er ni|brn|byrn|pern
+Winterthur	47.51	8.72	ZH/110	Eulachstadt|Vintehrtur|Vintertour|Vintertur|Vintertura|Vinterturas|Vinterturi|Vinterturo|Vitudurum|Winterthour|binteotueo|fyntrtwr|vuintatouru|wen te tu er|wntrtwr
+Luzern	47.05	8.31	LU/311	Canton Lucerne|Liucerna|Ljucehrn|Ljucern|Loukerne|Lucern|Lucerna|Lucerne|Lucerni|Lucerno|Luezerna|Luxerna
+Sankt Gallen	47.42	9.37	SG/1721	Saint Gallen|Saint-Gall|San Gallo|San Gallu|San Galo|Sanctogallum|Sanggale|Sankt Qallen|Sankt-Gallen|Sankt-Galo|Sogn Gagl|Son Gagl
+Lugano	46.01	8.96	TI/2105	Lounkano|Luegan|Lugan|Lugana|Luganas|Luganu|Luganum|lu jia nuo|luganea|lwganw|lwghanw|lwgnw
+Biel/Bienne	47.14	7.25	BE/242	Belna|Biel|Biel-Bienne|Bielo|Bienna|Bienne|Bienne/Biel|Bil|Bil'|Bil/Bjen|Bylis|bi er
+Zürich (Kreis 11)	47.42	8.52	ZH/112	Zuerich (Kreis 11)
+Zürich (Kreis 3)	47.36	8.50	ZH/112	Zuerich (Kreis 3)
+Zürich (Kreis 9)	47.38	8.48	ZH/112	Zuerich (Kreis 9)
+Thun	46.75	7.62	BE/247	Thoune|Timium|Tun|Tunas|Tune|thwn|toun|tu en|tuni|twn
+Bellinzona	46.19	9.02	TI/2101	Belinzona|Bellincona|Bellinzone|Bilitio|belenizona|belinajona|belinazona|berrintsuona|blyntswna|bylnzwna|bylyntswna
+Köniz	46.92	7.41	BE/246	Koeniz|Chunicis|K'onic|Kenic|Kjonic|ke ni ci|kenittsu|kwnyz|kwynz
+Fribourg	46.80	7.15	FR/1004	Freiburg|Freiburg im UEechtland|Freiburg im Üechtland|Friborg|Friborgo|Fribur|Friburas|Friburg|Friburgo|Friburgum|Fryburg|fribaraga
+La Chaux-de-Fonds	47.10	6.83	NE/2402	Chaux-de-Fonds|La Chaux de Fonds|La Sho d'o Fon|La Sho-de-Fon|La-Sho-de-Fon|Sho de Fon|So de Fonas|la shao de feng|la shw dw fwn|la-sho-de-poni|lasyodeupong|lshw dw fwnd
+Schaffhausen	47.70	8.63	SH/1403	Saffxauzen|Safhauzenas|Safhauzene|Safhauzo|Scafusa|Schaffhouse|Schaffusa|Schofhausen|Sciaffusa|Sciafuesa|Sciafüsa|Shaffgauzen
+Zürich (Kreis 10)	47.41	8.50	ZH/112	Zuerich (Kreis 10)
+Chur	46.85	9.53	GR/1848	Ciura|Coira|Coire|Couere|Cuera|Cuira|Curia Raetorum|Khur|Koiro|Kour|Kur|Kura
+Rapperswil	47.23	8.82	SG/1726	Raperswil|Rappersvil'|Rapperswil SG|Rappi|la po si wei er|ryprswl
+Uster	47.35	8.72	ZH/109	awsth|usuta|wu si te shi
+Sitten	46.23	7.36	VS/2312	S'jon|S'on|Sedunum|Siao|Sion|Sion i Sveits|Sionas|Sitten VS|shion|si'ona|siong|sioni
+Zürich (Kreis 7)	47.37	8.58	ZH/112	Zuerich (Kreis 7)
+Neuchâtel	46.99	6.93	NE/2404	N'oshatel|Nesatel|Nesatelis|Neshatel|Neuenburg|Neusatelo|Nevshatel'|Neyshatel|Njoushatehl'|Nochathel|Novicastrum|n'yusaitala
+Emmen	47.08	8.27	LU/313	Ehmmen|ai men|amn|emen
+Zug	47.17	8.52	ZG/900	Cug|Tugium|Zoug|Zugo|juga|tsuku|zuga|zwg|zwgh
+Yverdon-les-Bains	46.78	6.64	VD/2224	Aebura|Eburodunum|Iverdon le Ben|Iverdon-le-Ben|Iverdonas|Yverden|Yverdon|aywrdwn lbn|ibeleudonglebaeng|yafrdwn lyh bayn|yi wei er dong
+Vernier	46.22	6.08	GE/2500	Vernie|Vernije|beleunie|fyrnayr|vuerunie|wei er nie|wrnyh  swyys
+Zürich (Kreis 6)	47.39	8.54	ZH/112	Zuerich (Kreis 6)
+Zürich (Kreis 2)	47.34	8.52	ZH/112	Zuerich (Kreis 2)
+Zürich (Kreis 9) / Altstetten	47.39	8.49	ZH/112	Zuerich (Kreis 9) / Altstetten|Altstetten
+Zürich (Kreis 12)	47.40	8.58	ZH/112	Zuerich (Kreis 12)
+Lancy	46.19	6.11	GE/2500	Lanci|Lanciacus|Lansi|lang xi|lansy|ranshi
+Zürich (Kreis 4) / Aussersihl	47.38	8.52	ZH/112	Zuerich (Kreis 4) / Aussersihl|Aussersihl|Zuerich (Kreis 4)|Zürich (Kreis 4)
+Montreux	46.43	6.91	VD/2230	Montr'o|Montre|Montreux VD|Montrjo|Montroe|Montrö|meng te lei|mongteuloe|montoru|montriyu|mwntrh|mwntrw
+Frauenfeld	47.56	8.90	TG/2012	Frauehnfel'd|Frauenfel'd|Frauenfelda|fra'u'enaphelada|frawnfyld|frwanfld|fu lao en fei er de|furauenferuto|peulauenpelteu|phra'uyenaphelda|phro'enaphelda
+Kriens	47.03	8.29	LU/312	Krienz|Krins|Krynsas|ke lin si|krynz|kryyn
+Wetzikon	47.33	8.80	ZH/105	Vecikon|Vetcikon|Wetzikon ZH|wei qi kong|wtzykwn|wytzykwn
+Wil	47.46	9.05	SG/1728	Vil|Vil'|Vilis|Wil SG|wei er|wyl
+Bulle	46.62	7.06	FR/1003	Bjul'|Bule|Bulle FR|Bulle i Sveits|Butulum|bi lei|bwl  frybwrg|bywl
+Horgen	47.26	8.60	ZH/106	Horga|Khorgen|awrzhan|hao er gen|hwrghn|hwrgn
+Kreuzlingen	47.65	9.18	TG/2013	Krojclingen|ke luo yi ci lin gen|krwzlnzhan|krwzlynghn|qrwyzlyngn
+Opfikon	47.43	8.58	ZH/103	Opfikon-Glattbrugg|ao pu fei kong|awpfykwn
+Aarau	47.39	8.04	AG/1901	Aaraou|Arau|Arauo|Arava|a lao|alau|ara'u|aravia|araw|arw  swyys|xa rea
+Zürich (Kreis 3) / Sihlfeld	47.37	8.51	ZH/112	Zuerich (Kreis 3) / Sihlfeld|Sihlfeld
+Renens	46.54	6.59	VD/2229	Renan|lei nan|rwnan
+Dietikon	47.40	8.40	ZH/111
+Baar	47.20	8.53	ZG/900	Bar
+Bülach	47.52	8.54	ZH/103	Buelach|Bilakh|Bjulakh|Pulacha|bi la he|bwlk|bywlash
+Zürich (Kreis 6) / Unterstrass	47.40	8.54	ZH/112	Zuerich (Kreis 6) / Unterstrass|Unterstrass
+Riehen	47.58	7.65	BS/1200	Riehn|Rien|li en|ryan|ryhyn
+Vevey	46.46	6.84	VD/2230	Lungsod ng Vevey|V'ove|Veve|Vibiscum|beube|fyfy|vuvuei|wo wei|ww wh|wwh
+Dübendorf	47.40	8.62	ZH/109	Duebendorf
+Meyrin	46.23	6.08	GE/2500	Meren|Merin|mei lan|meiran|myrn|myryn
+Carouge	46.18	6.14	GE/2500	Carroge|Karuzas|Karuzh|Quadruvium|ka lu ri|kaluju|karuju|karwj|krwzh|qrwz
+Baden	47.47	8.31	AG/1902	Aquae Helveticae|Baden AG|Baden i Aargau|Badenas|ba deng|badn|bdan  swyys
+Reinach	47.50	7.59	BL/1301	Rajnakh|Reinach BL|lai na he
+Olten	47.35	7.90	SO/1108	Ol'ten|ao er teng|awltan|awltn|oruten
+Martigny-Ville	46.10	7.07	VS/2307	Martigny
+Wettingen	47.47	8.33	AG/1902	Vetingenas|Vetingo|Vettingen|wei ting gen|wtnzhan|wytynghyn
+Allschwil	47.55	7.54	BL/1301	Al'shvil'|a er shi wei er|alsh wyl
+Zürich (Kreis 11) / Oerlikon	47.41	8.54	ZH/112	Zuerich (Kreis 11) / Oerlikon|Oerlikon
+Zürich (Kreis 11) / Seebach	47.42	8.55	ZH/112	Zuerich (Kreis 11) / Seebach|Seebach
+Monthey	46.25	6.95	VS/2308	Monte|meng tai|mongte|mwnth|mwnthy
+Jona	47.23	8.84	SG/1726	Iohanna
+Onex	46.18	6.10	GE/2500	One|ao nei|awnks  swyys|awnyks
+Zürich (Kreis 11) / Affoltern	47.42	8.51	ZH/112	Zuerich (Kreis 11) / Affoltern|Affoltern
+Zürich (Kreis 10) / Höngg	47.40	8.50	ZH/112	Zuerich (Kreis 10) / Hoengg|Hoengg|Höngg
+Gossau	47.42	9.25	SG/1721	Cozesaua|Gosau|Gossau SG|ge shao
+Muttenz	47.52	7.65	BL/1301	Muttenc|mu teng ci|mwtanz
+Nyon	46.38	6.24	VD/2228	Noviodunum|n'on
+Sierre	46.29	7.54	VS/2311	S'erre|Siders|Sierro|Sijer/Ziders|sayr|shieru|syr|xie er
+Solothurn	47.21	7.54	SO/1109	Soletta|Soleura|Soleure|Solloturni|Solodurum|Soloturn|Soloturno|Solura|Suleta|Zalaturn|Zoloturn|Zoloturnas
+Cham	47.18	8.46	ZG/900	Cham ZG|Cham i Sveits|Chama|Hamo|Kham|ka mu|shm  swyys
+Zürich (Kreis 9) / Albisrieden	47.37	8.49	ZH/112	Zuerich (Kreis 9) / Albisrieden|Albisrieden
+Burgdorf	47.06	7.63	BE/245	Berthoud|Burgdorf BE|Burgdorf i Bern|Burgdorfas|brjdwrf|bu ge duo fu|bwrgdwrf  swyys
+Oberwinterthur (Kreis 2)	47.52	8.77	ZH/110
+Kloten	47.45	8.58	ZH/103	Klotene|ke luo teng|klwtyn|kuroten|kwltan
+Pully	46.51	6.66	VD/2226	pi li|pwly
+Stadt Winterthur (Kreis 1)	47.49	8.72	ZH/110
+Littau	47.05	8.26	LU/311	li tao|lytw  lwsrn
+Zürich (Kreis 2) / Wollishofen	47.34	8.53	ZH/112	Zuerich (Kreis 2) / Wollishofen|Wollishofen
+Grenchen	47.19	7.40	SO/1107	Granges|Grenchenas|Grenkhen|ge lun xing|ghrynshyn|granshan
+Einsiedeln	47.13	8.75	SZ/501	Ajnzidel'n|Ajnzideln|ai yin xi de lun
+Locarno	46.17	8.80	TI/2104	Lakarna|Locarn|Locarnu|Locarnum|Lokarnas|Lokarno|lokaleuno|luo jia nuo|lwkarnw|lwqrnw|rokaruno
+Herisau	47.39	9.28	AR/1501	Gerisau|Gerizau|Herisan|Herizava|Kherisau|Kherizau|aryzw|hei li shao|helijau|herisa'o|herisa'u|herizau
+Zürich (Kreis 10) / Wipkingen	47.40	8.53	ZH/112	Zuerich (Kreis 10) / Wipkingen|Wipkingen
+Steffisburg	46.78	7.63	BE/247	Shteffisburg|shi te fei si bao|stfysbwrg
+Morges	46.51	6.50	VD/2227	Morgia|Morzh|mo er ri|moleuju|moruju|mwrjys|mwrzh
+Zürich (Kreis 8)	47.35	8.56	ZH/112	Zuerich (Kreis 8)
+Seen (Kreis 3)	47.48	8.77	ZH/110
+Adliswil	47.31	8.52	ZH/106	Adlisvil'|a de li si wei er|adlyswyl|adlyzwyl
+Schwyz	47.02	8.65	SZ/506	Schwytz|Shvic|Shvits|Suitius|Svico|Svit|Svits|Svitto|Svittu|Sviz|ashwwts|saviza
+Mendrisio	45.87	8.98	TI/2106	Mendris|Mendrium|Mendrizio|mandryzyw|men de li xi ao
+Zürich (Kreis 3) / Alt-Wiedikon	47.36	8.51	ZH/112	Zuerich (Kreis 3) / Alt-Wiedikon|Alt-Wiedikon
+Pratteln	47.52	7.69	BL/1303	Basel-Pratteln|Prattel'n|prtln|pu la te en
+Arbon	47.52	9.43	TG/2011	Arboni|Arbor Felix|a er bang|arbwn|arbwn  swyys
+Freienbach	47.21	8.76	SZ/503	Frajenbakh|Freienbach SZ|frayynbakh|frynbk  shwyyz
+Meilen	47.27	8.65	ZH/107	Majlen|Meilana|mai lun|myan
+Langenthal	47.22	7.80	BE/244	Langental|Langental'|Langenthal BE|lang gen ta er|lanzhantl  swyys
+Binningen	47.54	7.57	BL/1301	Biningenas|Binningen BL|bin ning gen|bynnzhan
+Wohlen	47.35	8.28	AG/1903	Wohlen AG
+Thalwil	47.29	8.56	ZH/106	Tal'vil'|ta er wei er|tl wyl
+Wädenswil	47.23	8.67	ZH/106	Waedenswil|Vedensvil|Vedensvil'|Waedi|Wädi|wdnswyl|wei deng si wei er
+Küssnacht	47.09	8.44	SZ/504	Kuessnacht|Chussenachus|Kjusnakht-am-Rigi|Kuessnacht SZ|Kuessnacht am Rigi|Kussnacht am Rigi|Küssnacht SZ|bkhsh kwsnkt|ksnakht
+Thônex	46.19	6.20	GE/2500	Tone|Toneksas|Tounex|thwnyks|tuo nei|twnks
+Muri	46.93	7.49	BE/246	Muri b. Bern|Muri bei Bern
+Zürich (Kreis 4) / Hard	47.38	8.51	ZH/112	Zuerich (Kreis 4) / Hard|Hard
+Uzwil	47.44	9.13	SG/1728	Ucvil'|Uzvilis|awzwyl|wu ci wei er|ywzwyl
+Liestal	47.48	7.73	BL/1303	Laucostabulum|Listal|Listal'|Listalis|Liztal'|li si ta er|li'esatala|li'estala|liseutal|liyestala|lstl|lystal
+Schlieren	47.40	8.45	ZH/111	Shliren|shi li lun|shylwran  zwrykh
+Delémont	47.36	7.34	JU/2601	D'olemon|Dehlemon|Delemon|Delemonas|Delemons|Delemonto|Delsberg|de lai meng|delemanta|delemauna|delemoni|delemonta
+Wülflingen (Kreis 6)	47.51	8.68	ZH/110	Wuelflingen (Kreis 6)
+Spiez	46.68	7.69	BE/249	Shpic|sbyz|shi pi ci|spyh
+Glarus	47.04	9.07	GL/800	Canton Glarus|Glaris|Glarona|Glaruna|Glaruso|galarasa|ge la lu si|geullaluseu|ghlrws|glarasa|glarusa|glarusi
+Horw	47.02	8.31	LU/312	Khorv|ar  swyys|huo er fu
+Affoltern am Albis	47.28	8.45	ZH/101	Affol'tern-na-Al'bis|Affol'tern-na-Al'bise|Affoltern ce Albis|Afoltern am Albis|a er bi si fu jin a fu er te en|afwltrwn am albys
+Pfäffikon	47.36	8.79	ZH/108	Pfaeffikon|Faffinchova|Pfaeffikon ZH|Pfaeffikon i Zuerich|Pfeffikon|Pfefikon|Pfäffikon ZH|Pfäffikon i Zürich|pu fei fei kong
+Spreitenbach	47.42	8.37	AG/1902	Shprajtenbakh|si pu lai teng ba he|sprh tanbk
+Zürich (Kreis 5)	47.39	8.52	ZH/112	Zuerich (Kreis 5)|Industriequartier
+Wallisellen	47.41	8.60	ZH/103	Vallizellen|wa li sai lun|wlyzwlan
+Zofingen	47.29	7.95	AG/1910	Cofingen|Zofingo|Zofingue|Zofinguen|choping-gen|tsuofingen|zu fen gen|zwfngn|zwfnzhan|zwfynjyn
+Münchenstein	47.52	7.61	BL/1301	Miunchenstainas|Mjunkhenshtajn|ming xing shi tai yin|mwnshanstn|mynshynstayn
+Ittigen	46.97	7.48	BE/246	aytyzhan|yi di gen
+Küsnacht	47.32	8.58	ZH/107	Kuesnacht|Cussenachus|Kjusnakht|Kuesnacht ZH|Küsnacht ZH|kwsnakht|qu si na he te
+Ebikon	47.08	8.34	LU/312	Ehbikon|Marcha Abinchova|abykwn|ai bi kong
+Versoix	46.28	6.16	GE/2500	Versoix-la-Raison|Versouex|Versua|beleusua|fyrswks|vuerusowa|wei er su wa|wrswa zhh aw
+Amriswil	47.55	9.30	TG/2011	Amrisvil'|a mu li si wei er|amry wyl
+Zürich (Kreis 12) / Hirzenbach	47.40	8.59	ZH/112	Zuerich (Kreis 12) / Hirzenbach|Hirzenbach
+Brugg	47.48	8.21	AG/1904	Brug|Bruga|beulugeu|brwg|brwgh|bu lu ge
+Hinwil	47.29	8.84	ZH/105	Hinvilis|Khinvil|Khinvil'|xin wei er
+Worb	46.93	7.56	BE/246	Vorb|wo er bu|wwrb
+Mattenbach (Kreis 7)	47.49	8.75	ZH/110
+Lyss	47.07	7.31	BE/243	Lis|li si|liseu|lys
+Münsingen	46.87	7.56	BE/246
+Davos	46.80	9.84	GR/1849	Davosa|Davosas|Davosi|Tafaas|Tavau|Tavaus|da wo si|dabhosa|daboseu|dabosu|dafws|dww  swyys
+Rheinfelden	47.55	7.79	AG/1909	Rheinfelden  Aargau
+Gland	46.42	6.27	VD/2228	Gland VD|ge lang|ghland|glan  swyys
+Altstätten	47.38	9.55	SG/1723	Al'tshtetten|Altshteten|Altstaetten|Altstaetten SG|Altstätten SG|a er te shi tai teng
+Lenzburg	47.39	8.18	AG/1907	Lencburg|Lencburgo|Lenzbourg|lanzbwrg|lnzbwrg|lun ci bao
+Plan-les-Ouates	46.17	6.12	GE/2500	Plan-les-Ouattes|Plan-lez-Uat|pu lang lai wu te|puran=re=zuuato
+Prilly	46.54	6.60	VD/2229	pry  swyys|pu li yi
+La Tour-de-Peilz	46.45	6.86	VD/2230	la tu er de pei lei|ltwr dw plz
+Chêne-Bougeries	46.20	6.19	GE/2500	Chano-Bugeries|shenu=bujuri|xie ne bu ri li
+Zürich (Kreis 12) / Schwamendingen-Mitte	47.41	8.57	ZH/112	Zuerich (Kreis 12) / Schwamendingen-Mitte|Schwamendingen-Mitte
+Rotkreuz	47.14	8.43	ZG/900
+Uster / Kirch-Uster	47.35	8.72	ZH/109	Kirch-Uster
+Buchs	47.17	9.48	SG/1724	Buchs SG|Bukhs|Buks|Pogius|bu ke si|bywshs sant ghaln
+Oftringen	47.31	7.93	AG/1910	ao fu te lin gen|awftrnzhan|awftrynjyn
+Zürich (Kreis 4) / Langstrasse	47.38	8.53	ZH/112	Zuerich (Kreis 4) / Langstrasse|Langstrasse
+Sarnen	46.90	8.25	OW/600	Sarno|Zarnen|Zarnenas|jaleunen|sa er nen|saranena|sarnena|sarnn|sarnyn|srnan|srnn|srnyn
+Ecublens	46.53	6.56	VD/2229	Ecublens VD|Ekublensas|ai ju bu lang|aykwblyns
+Birsfelden	47.55	7.62	BL/1301	Birsfel'den|bi er si fei er deng|brysfldan
+Crans-Montana	46.31	7.48	VS/2311	Kran-Montana|kranz- mwntana|kuran=montana
+Le Locle	47.06	6.75	NE/2403	Le Lokl|Le-Lokl'|leulokeul|li luo ke|lw lwkl
+Richterswil	47.21	8.70	ZH/106	Richti|Rikhtersvil'|li xi te si wei er|rykth wyl
+Oberwil	47.51	7.56	BL/1301	Obervil'|Oberwil BL|awbrwyl|shang wei er
+Aesch	47.47	7.60	BL/1301	Aesch BL|Aesch i Basel-Landschaft|Ehsh|ai shi
+Aigle	46.32	6.96	VD/2221	Agllo|Aigle VD|Egul|Ehgl'|agl  swyys|ai ge lei|ayghl
+Effretikon	47.43	8.69	ZH/108
+Villars-sur-Glâne	46.79	7.12	FR/1004	Villars ce Glano|ge la ne he pan wei la er
+Neuhausen	47.69	8.61	SH/1403	Neuhausen am Rheinfall
+Sursee	47.17	8.11	LU/314	Surze|Zurze|Zurzee|Zurzehe|su er sai|swrsh
+Payerne	46.82	6.94	VD/2222	Pajern|Payerna|pa ye ne|payeleun|pyrn
+Zürich (Kreis 7) / Hottingen	47.37	8.56	ZH/112	Zuerich (Kreis 7) / Hottingen|Hottingen
+Zürich (Kreis 3) / Friesenberg	47.36	8.50	ZH/112	Zuerich (Kreis 3) / Friesenberg|Friesenberg
+Zürich (Kreis 6) / Oberstrass	47.39	8.55	ZH/112	Zuerich (Kreis 6) / Oberstrass|Oberstrass
+Zürich (Kreis 5) / Gewerbeschule	47.38	8.53	ZH/112	Zuerich (Kreis 5) / Gewerbeschule|Gewerbeschule
+Arth	47.06	8.52	SZ/506	Art|Arta|Arth SZ
+Münchenbuchsee	47.02	7.45	BE/246	Mjunkhenbukhzee|Mjunkhenbukse|ming xing bu he sai
+Veyrier	46.17	6.18	GE/2500	Verier|Veyrier GE|beilie|vueirie|wei li ye
+Le Grand-Saconnex	46.23	6.12	GE/2500	Grand-Saconnex|Saconnex|da sa kong nei
+Bernex	46.18	6.08	GE/2500	Bernex GE|Bernex i Sveits|bei er nei|berune
+Flawil	47.41	9.18	SG/1728	Flavil'|fu la wei er
+Therwil	47.50	7.56	BL/1301	Tervil'|te wei er
+Rüti	47.26	8.86	ZH/105	Rueti|Rjuti|Rueti ZH|Rueti i Zuerich|Rüti ZH|Rüti i Zürich|lu di|rwty  zwrykh
+Weinfelden	47.57	9.10	TG/2015	Vajnfel'den|Vajnfelden|Weinfeld|wei yin fei er deng
+Altdorf	46.88	8.64	UR/400	Al'tdorf|Altdorf UR|Altdorf i Sveits|Altdorfas|Artofe|a er te duo fu|alatadorafa|aldwrf  swyys|altadarpha|altadorpha|altdwrf|alteudoleupeu
+Bruderholz	47.53	7.60	BS/1200
+Möhlin	47.56	7.84	AG/1909	Mjolin|Moehlin AG|Möhlin AG|mo lin
+Suhr	47.37	8.08	AG/1901	Suhr AG
+Belp	46.89	7.50	BE/246	Bel'p|bei er pu
+Arlesheim	47.49	7.62	BL/1301	Arleskhajm|Arlezhaimas|a lei hai mu
+Zuchwil	47.20	7.57	SO/1106	Cukhvil'|chu he wei er
+Hombrechtikon	47.25	8.77	ZH/107	Khombrekhtikon|hong bu lei bu di kong
+Urdorf	47.39	8.43	ZH/111	Ober Urdorf|wu duo fu
+Gstaad	46.47	7.29	BE/248	Gshtad|Gstad|Gstadas|ghshtad|gushutado
+Eschenbach	47.24	8.92	SG/1726	Ehshenbakh|Eschenbach SG|ai shen ba he
+Wohlen	46.97	7.36	BE/246
+Zollikofen	47.00	7.46	BE/246	Colikofen|Collikofen|cuo li ke fen
+Zürich (Kreis 7) / Witikon	47.36	8.59	ZH/112	Zuerich (Kreis 7) / Witikon|Witikon
+Goldach	47.47	9.47	SG/1722	Gol'dakh|Goldach SG|ge da he
+Hünenberg	47.18	8.42	ZG/900	Huenenberg ZG|Hünenberg ZG|Khjunenberg|xiu lun bao
+Rorschach	47.48	9.49	SG/1722	Rorshakh|luo er sha he
+Romanshorn	47.57	9.38	TG/2011	Romanskhorn|luo man si huo en
+Veltheim (Kreis 5)	47.51	8.72	ZH/110	Veltheim
+Landquart	46.95	9.57	GR/1845	Landkvart
+Egg	47.30	8.69	ZH/109	Egg b. Zuerich|Egg b. Zürich
+Conthey	46.22	7.30	VS/2302	Conte|Contesius|kong tai|kwnth
+Langnau	46.94	7.79	BE/245	Langnau im Emmental
+Lutry	46.50	6.69	VD/2226	Ljutri|lu te li|lwtry
+Lachen	47.19	8.85	SZ/505	Lachen SZ|Lakhen|lshan  shwyyz
+Töss (Kreis 4)	47.48	8.70	ZH/110	Toss|Toess (Kreis 4)|Winterthur Toss
+Wittenbach	47.46	9.39	SG/1721	Vittenbakh|Wittenbach SG|wei teng ba he
+Steinhausen	47.20	8.49	ZG/900
+Stans	46.96	8.37	NW/700	Shhans|Shtans|Stansas|Tannis|satanasa|shi tan si|shutansu|sitanisi|stan  swyys|stansa|styansa|syutanseu
+Zürich (Kreis 2) / Enge	47.36	8.53	ZH/112	Zuerich (Kreis 2) / Enge|Enge
+Hochdorf	47.17	8.29	LU/313
+Kirchberg	47.41	9.04	SG/1727	Kirchberg SG|Kirkhberg|ji er he bei ge
+Wattwil	47.30	9.09	SG/1727	Vattvil'|wa te wei er
+Chiasso	45.83	9.03	TI/2106	Chiaso|Chiassu|Ciass|Civasium|K'jasso|Kiaso|Kjasas|Kjasso|ji ya suo|kyasw
+Obersiggenthal	47.49	8.30	AG/1902	Ober-Siggental|Oberziggental'|shang xi gen ta er
+Unterägeri	47.14	8.59	ZG/900	Ageri|Agregia Inferior|Unteraegeri|Unteregeri
+Ingenbohl	47.00	8.62	SZ/506	Ingenbol'
+Hegnau	47.39	8.67	ZH/109
+Chêne-Bourg	46.20	6.19	GE/2500	Quercus|Sen Buras|shenu=buru|xie ne bao
+Neuenhof	47.45	8.33	AG/1902
+Männedorf	47.26	8.70	ZH/107	Maennedorf|Mennedorf|men nei duo fu
+Visp	46.29	7.88	VS/2313	Fisp|Viege|Visp i Sveits|Vispo|fei si pu|wysp
+Biberist	47.18	7.56	SO/1106	bi bo li si te
+Reinach	47.26	8.18	AG/1905	Reinach AG
+Willisau	47.12	7.99	LU/315	Villizau|Willisau Stadt|wei li shao|wyl lyzw
+Giubiasco	46.17	9.01	TI/2101	Cibiascum|Giuebiasch|Giübiasch|zhu bi ya si ke
+Schübelbach	47.17	8.93	SZ/505	Shjubel'bakh
+Moutier	47.28	7.37	JU/2604	Monasterium Grandis Vallis|Mut'e|mu jie|mwtyh
+Epalinges	46.55	6.67	VD/2225	ai pa lan ri
+Oberriet	47.32	9.57	SG/1723	Oberried|Oberriet SG|Oberrit|oberurito|shang li te
+Marly	46.78	7.16	FR/1004
+Aadorf	47.49	8.90	TG/2014	Adorf|a duo fu
+Oberentfelden	47.36	8.05	AG/1901	Entfelden|Oberentfel'den|shang en te fei er deng
+Naters	46.33	7.99	VS/2301	Nares|na te|nateleuseu|nateoseu|neiteoseu
+Pregassona	46.02	8.97	TI/2105
+Regensdorf	47.43	8.47	ZH/104	lei gen si duo fu|rwzhanzdwrf
+Rothrist	47.31	7.89	AG/1910	Rothrist-Dorf|Rotrist|luo te li si te
+Bussigny	46.55	6.56	VD/2229	Bussigny-pres-Lausanne
+Lengnau	47.18	7.37	BE/242	Lengnau BE|Lengnau bei Biel|Lengnau i Bern|Longeau|lun nao
+Pfäffikon	47.20	8.78	SZ/503	Pfaeffikon|Pfaeffikon SZ|Pfeffikon|Pfäffikon SZ
+Düdingen	46.85	7.19	FR/1006	Duedingen|Guin
+Siebnen	47.17	8.90	SZ/505
+Embrach	47.51	8.59	ZH/103	Ehmbrakh|Imbriagua|Unter Embrach|en bu la he
+Bassersdorf	47.44	8.63	ZH/103	ba se si duo fu
+Zürich (Kreis 7) / Fluntern	47.38	8.56	ZH/112	Zuerich (Kreis 7) / Fluntern|Fluntern
+Langnau am Albis	47.29	8.54	ZH/106	Langnau ce Albis|Langnau-na-Al'bise|a er bi si fu jin lang nao
+Wollerau	47.19	8.72	SZ/503	Vollerau|fwlraw|wwlraw
+Thalwil / Dorfkern	47.29	8.57	ZH/106	Dorfkern
+Aarburg	47.32	7.90	AG/1910	Aarmpournk|Arburg|Arburgo|a er bao|arbwrg|arbywrgh
+Igis	46.95	9.57	GR/1845	Eigias|Ovinae|yi ji si
+Domat	46.83	9.45	GR/1844	Domat Ems|Domat/Ems|Ems
+Zürich (Kreis 7) / Hirslanden	47.36	8.57	ZH/112	Zuerich (Kreis 7) / Hirslanden|Hirslanden
+Nidau	47.13	7.24	BE/242	ni dao|nydw
+Windisch	47.48	8.22	AG/1904
+Porrentruy	47.42	7.08	JU/2603	Porentru|Pruntrut|Purrentrum|bo lang te lu|bwryntry|pwrantrwyy
+Au	47.43	9.63	SG/1723	Au SG
+Frutigen	46.59	7.65	BE/249	fu lu di gen
+Ollon	46.30	6.99	VD/2221	Ollon VD|ou long
+Minusio	46.18	8.81	TI/2104	Menuxius|Minues|Minuzio|Minüs|mi nu xiao
+Zermatt	46.02	7.75	VS/2313	Cermat|Cermatt|Prat-Borgno|Pratobornum|cai er ma te|cheleumateu|tsuerumatto|zrmat|zrmt|zyrmat
+Bagnes	46.08	7.22	VS/2303	ba nie
+Saanen	46.49	7.26	BE/248	Saanen-Gstaad|Zanen|sa nen
+Cologny	46.22	6.18	GE/2500	Colonia Allobrogum|ke luo ni|koroni
+Crissier	46.55	6.58	VD/2229	ke li xi ye
+Buchs	47.39	8.08	AG/1901	Buchs AG|Buchs i Aargau|Buks|bu ke si
+Gränichen	47.36	8.10	AG/1901	Graenichen|Grenikhen|ge lei ni xing
+Bremgarten	47.35	8.34	AG/1903	Bremgarten AG|Bremogartum
+Meggen	47.05	8.37	LU/312
+Blécherette	46.54	6.62	VD/2225
+Kilchberg	47.32	8.55	ZH/106	Kil'khberg|Kilchberg ZH|Kilchberg i Zuerich|Kilchberg i Zürich|ji xi bo ge
+Muri	47.27	8.34	AG/1908	Muri AG
+Sirnach	47.46	9.00	TG/2014	Zirnakh|xi na he
+Dornach	47.48	7.62	SO/1104	Dornach SO|Dornakh|duo er na he
+Thal	47.47	9.57	SG/1722	Altenrhein|Tal'|Thal SG|Thal i Sveits|ta er
+Ruswil	47.08	8.13	LU/314	Rusvil'|lu si wei er
+Grabs	47.18	9.44	SG/1724	Quaravedes|ge la bu si
+Viganello	46.01	8.97	TI/2105
+Untersiggenthal	47.50	8.26	AG/1902	Unter-Siggental|Unterziggental'|antrsyghyntal|xia xi gen ta er
+Trimbach	47.37	7.89	SO/1105	Trimbach SO|Trimbach i Sveits|Trimbakh|te lin ba he|trymbakh
+Zürich (Kreis 1)	47.37	8.54	ZH/112	Zuerich (Kreis 1)|Altstadt
+Malters	47.04	8.18	LU/312	Mal'ters|ma er te si
+Frenkendorf	47.51	7.72	BL/1303	fu lun ken duo fu
+Dietlikon / Dietlikon (Dorf)	47.42	8.62	ZH/103	Dietlikon|Dietlikon (Dorf)
+Horgen / Horgen (Dorfkern)	47.26	8.60	ZH/106	Horgen (Dorfkern)
+Sargans	47.05	9.44	SG/1725	Senegaunis|Zargans|sa gan si|srgan
+Derendingen	47.20	7.59	SO/1106	Derendingen SO|Derendingen i Sveits|de lun ding gen
+Bolligen	46.98	7.50	BE/246	Bollaigues|Bolligen-Dorf|bo li gen
+Losone	46.17	8.76	TI/2104	Loson|luo suo nei|lwzwn  swyys
+Neuenkirch	47.10	8.20	LU/314	Nojenkirkh|nuo yi en ji er he
+Bex	46.25	7.01	VD/2221	bei cheng
+Mattenbach (Kreis 7) / Deutweg	47.49	8.74	ZH/110	Deutweg
+Collombey	46.27	6.95	VS/2308
+Fully	46.14	7.11	VS/2307	Fuliacum|fei li
+Bottmingen	47.52	7.57	BL/1301	Botmingenas|bo te ming gen|bwtmynjyn
+Biasca	46.36	8.97	TI/2107	Aviasca|bi ya si ka|byska
+Sissach	47.46	7.81	BL/1304	Zissakh|xi sa he
+Balsthal	47.32	7.69	SO/1102	Bal'stal'|Balstal|ba er si ta er
+Zollikon	47.34	8.57	ZH/107	Collikon|Zollikon Dorf|cuo li kong|zwlykwn
+Oberengstringen	47.41	8.47	ZH/111
+Murten/Morat	46.93	7.12	FR/1005	Morat|Morato|Muratum|Murten|mu er teng|mwrtan
+Massagno	46.01	8.94	TI/2105	Massagn|Maxanius|ma sa ni ao
+Echallens	46.64	6.63	VD/2223	ai sha lang|ashlan
+Stäfa	47.24	8.72	ZH/107	Shtefa|shi tai fa|stfa
+Les Avanchets	46.22	6.11	GE/2500
+Peseux	46.99	6.89	NE/2404
+Gelterkinden	47.46	7.85	BL/1304	Gel'terkinden|gai te jin deng
+Teufen	47.39	9.39	AR/1502	Teufen AR|Tojfen
+Uetendorf	46.77	7.57	BE/247	Itendorf|Utendorf|yu he duo fu
+Appenzell	47.33	9.41	AI/1600	Apencelo|Appencell'|Appentsel|abntsl|apenjela|apntsl|apnzyl|appenjela|appentsueru|aypnzyl
+Münchwilen	47.48	9.00	TG/2014	Muenchwilen|Mjunkhvilen|Muenchwilen TG|Muenchwilen i Thurgau|Münchwilen TG|Münchwilen i Thurgau|ming bu wei lun
+Laufen	47.42	7.50	BL/1302	Laufen BL|Laufon|lao fen
+Oberuzwil	47.43	9.13	SG/1728	Oberucvil'|shang wu zi wei er
+Pfäffikon / Pfäffikon (Dorfkern)	47.37	8.78	ZH/108	Pfaeffikon / Pfaeffikon (Dorfkern)|Pfaeffikon (Dorfkern)|Pfäffikon (Dorfkern)
+Adligenswil	47.07	8.36	LU/312	Adligensvil'|a de li gen si wei er
+Savièse	46.25	7.35	VS/2312	sa wei ye si
+Zürich (Kreis 8) / Mühlebach	47.36	8.56	ZH/112	Zuerich (Kreis 8) / Muehlebach|Muehlebach|Mühlebach
+Uznach	47.22	8.98	SG/1726	Ucnakh|awznk|wu ci na he
+Buochs	46.97	8.42	NW/700	Buoks
+Herzogenbuchsee	47.19	7.71	BE/244	Khercogenbukhze|Khercogenbukse|he zuo gen bu he sai
+Heimberg	46.79	7.60	BE/247	Heimberg BE|Khajmberg|hai mu bei ge
+Würenlos	47.44	8.36	AG/1902	Vjurenlos|wei lun luo si
+Villmergen	47.35	8.25	AG/1903	Fil'mergen|fei er mo gen
+Chavannes	46.53	6.57	VD/2229	Chavannes-pres-Renens
+Hergiswil	46.98	8.31	NW/700	Hergensvilis|Hergiswil NW|Khergisvil'
+Menziken	47.24	8.19	AG/1905	Menciken
+Basse-Nendaz	46.19	7.31	VS/2302	Nendaz
+Diepoldsau	47.39	9.66	SG/1723
+Sankt Margrethen	47.45	9.64	SG/1723	St. Margrethen|St. Margrethen SG
+Oberwinterthur (Kreis 2) / Guggenbühl	47.51	8.76	ZH/110	Oberwinterthur (Kreis 2) / Guggenbuehl|Guggenbuehl|Guggenbühl
+Oberwinterthur (Kreis 2) / Talacker	47.51	8.75	ZH/110	Talacker
+Buchrain	47.10	8.35	LU/312
+Kirchberg	47.09	7.58	BE/245	Kirchberg BE|Kirchberg i Bern|Kirkhberg|ji er he bei ge
+Goldau	47.05	8.55	SZ/506
+Altendorf	47.19	8.84	SZ/505
+Romont	46.70	6.92	FR/1002	Romont FR|Romont i Fribourg|Rotundus Mons|luo meng|rwmwn  frybwrg
+Le Mont-sur-Lausanne	46.56	6.63	VD/2225	Le Mont|luo sang shang lei meng
+Urtenen	47.03	7.50	BE/246
+Blonay	46.47	6.90	VD/2230	Blone|bu luo nai
+Küttigen	47.41	8.05	AG/1901	Kjuttigen|Kuettigen|qu di gen
+Saint-Imier	47.15	7.00	BE/241	Sankt Immer|Sent-Im'e|sheng yi mi ye
+Alpnach	46.94	8.27	OW/600	Al'pnakh|Alpenachus
+Kerns	46.90	8.28	OW/600
+Zürich (Kreis 12) / Saatlen	47.41	8.56	ZH/112	Zuerich (Kreis 12) / Saatlen|Saatlen
+Sumiswald	47.03	7.75	BE/245	Zumisval'd|su mi si wa er de
+Unterseen	46.69	7.85	BE/250	Unterzeen|Unterzen|antrsyan|untazen|xia sen
+Rümlang	47.45	8.53	ZH/104	Rjumlang|lu mu lang
+Orbe	46.73	6.53	VD/2224
+Uster / Ober-Uster	47.35	8.73	ZH/109	Ober-Uster
+Châtel-Saint-Denis	46.53	6.90	FR/1007	Chatel-St-Denis|Chathel|sha tai lei sheng dan ni
+Ascona	46.15	8.77	TI/2104	Askona|Scona|a si ke na|aseukona|asukona|azkwna
+Interlaken	46.68	7.87	BE/250	Entrelagos|Interlacus|antrlakn|ayntrlakn|intaraken|intarlaken|inteolaken|yin te la ken
+Bad Ragaz	47.01	9.50	SG/1725	Bad Ragacas|Bad-Ragac|Ragaces|Ragaz|ba de la jia zi|bad rakaz
+Estavayer-le-Lac	46.85	6.85	FR/1001	Estavayer|ai si ta wa ye
+Greifensee	47.37	8.68	ZH/109
+Wallisellen / Wallisellen-Ost	47.41	8.60	ZH/103	Wallisellen-Ost
+Herrliberg	47.29	8.61	ZH/107	Kherliberg|hei li bo ge
+Brig	46.32	7.98	VS/2301	Briga-Glis|Brigue|Brigue-Glis|buriku
+Walenstadt	47.12	9.31	SG/1725	Valenshtadt|Valenurbo|Wallendstadt|Wallenstadt|wa lun shi ta te|wlanstdt
+Zürich (Kreis 8) / Seefeld	47.35	8.56	ZH/112	Zuerich (Kreis 8) / Seefeld
+Ettingen	47.48	7.55	BL/1301
+St. Moritz	46.50	9.84	GR/1846
+Zürich (Kreis 8) / Weinegg	47.35	8.57	ZH/112	Zuerich (Kreis 8) / Weinegg
+Oetwil	47.27	8.72	ZH/107	Oetwil am See
+Flamatt	46.89	7.32	FR/1006
+Männedorf / Dorfkern	47.26	8.69	ZH/107	Maennedorf / Dorfkern
+Lausen	47.47	7.76	BL/1303
+Boudry	46.95	6.84	NE/2401
+Gerlafingen	47.17	7.57	SO/1106
+Schattdorf	46.87	8.65	UR/400
+Ebnat-Kappel	47.26	9.12	SG/1727
+Flums	47.09	9.34	SG/1725
+Au	47.24	8.64	ZH/106
+Bettlach	47.20	7.42	SO/1107
+Birmensdorf	47.36	8.44	ZH/111
+Sennwald	47.26	9.50	SG/1724
+Veltheim (Kreis 5) / Rosenberg	47.51	8.72	ZH/110
+Langnau / Langnau (Dorf)	47.29	8.54	ZH/106
+Schönenwerd	47.37	8.00	SO/1108
+Préverenges	46.52	6.53	VD/2227
+Wangen	47.34	7.87	SO/1108
+Dielsdorf	47.48	8.46	ZH/104
+Rüschlikon	47.31	8.55	ZH/106
+Meiringen	46.73	8.19	BE/250
+Huttwil	47.12	7.86	BE/244
+Vechigen	46.95	7.56	BE/246
+Stadt Winterthur (Kreis 1) / Lind	47.51	8.73	ZH/110
+Oensingen	47.29	7.72	SO/1101
+Frick	47.51	8.02	AG/1906
+Konolfingen	46.88	7.62	BE/246
+Bubendorf	47.45	7.74	BL/1303
+Berikon	47.35	8.37	AG/1903
+Ehrendingen	47.50	8.35	AG/1902
+Erlenbach	47.30	8.60	ZH/107
+Sachseln	46.87	8.23	OW/600
+Bronschhofen	47.48	9.03	SG/1728
+Stansstad	46.98	8.34	NW/700
+Saint-Prex	46.48	6.46	VD/2227
+Kerzers	46.98	7.20	FR/1005
+Füllinsdorf	47.51	7.73	BL/1303
+Rolle	46.46	6.33	VD/2228
+Zumikon	47.33	8.62	ZH/107
+Oberrieden	47.27	8.58	ZH/106
+Cortaillod	46.94	6.84	NE/2401
+Seon	47.35	8.16	AG/1907
+Sevelen	47.12	9.49	SG/1724
+Wetzikon / Kempten	47.33	8.81	ZH/105
+Strengelbach	47.28	7.93	AG/1910
+Villeneuve	46.40	6.93	VD/2221
+Bad Zurzach	47.59	8.29	AG/1911
+Moudon	46.67	6.80	VD/2222
+Sigriswil	46.72	7.71	BE/247
+Hägendorf	47.33	7.84	SO/1108
+Morbio Inferiore	45.85	9.02	TI/2106
+Winkeln	47.40	9.30	SG/1721
+Wülflingen (Kreis 6) / Oberfeld	47.50	8.70	ZH/110	Wuelflingen (Kreis 6) / Oberfeld
+Gossau	47.31	8.76	ZH/105
+Le Landeron	47.06	7.07	NE/2404
+Riviera	46.13	8.72	TI/2104
+Ennetbürgen	46.98	8.41	NW/700
+Zuzwil	47.47	9.11	SG/1728
+Mellingen	47.42	8.27	AG/1902
+Sainte-Croix	46.82	6.50	VD/2224
+Feusisberg	47.19	8.75	SZ/503
+Triengen	47.24	8.08	LU/314
+Zollikerberg	47.35	8.60	ZH/107
+Tramelan	47.22	7.10	BE/241
+Engelberg	46.82	8.40	OW/600
+Schwerzenbach	47.38	8.66	ZH/109
+Egnach	47.54	9.38	TG/2011
+Aarwangen	47.24	7.77	BE/244
+Rebstein	47.40	9.59	SG/1723
+Dietikon / Oberdorf	47.40	8.39	ZH/111
+Rupperswil	47.40	8.13	AG/1904
+Vétroz	46.22	7.28	VS/2302
+Veltheim (Kreis 5) / Blumenau	47.51	8.72	ZH/110
+Uster / Nieder-Uster	47.35	8.70	ZH/109
+Thayngen	47.75	8.71	SH/1402
+Gebenstorf	47.48	8.24	AG/1902
+Seen (Kreis 3) / Waser	47.49	8.76	ZH/110
+Marin-Epagnier	47.01	7.00	NE/2404
+Le Chenit	46.61	6.23	VD/2224
+Kölliken	47.33	8.02	AG/1910
+Wängi	47.50	8.95	TG/2014
+Wolhusen	47.06	8.07	LU/316
+Klosters Serneus	46.89	9.84	GR/1849
+Schmitten	46.86	7.25	FR/1006
+Obfelden	47.26	8.42	ZH/101
+Lützelflüh	47.01	7.69	BE/245
+Jegenstorf	47.05	7.51	BE/246
+Niederlenz	47.40	8.18	AG/1907
+Balgach	47.41	9.61	SG/1723
+Oberrohrdorf	47.42	8.32	AG/1902
+Heiden	47.44	9.53	AR/1503
+Bürglen	46.88	8.67	UR/400
+Speicher	47.41	9.44	AR/1502
+Näfels	47.10	9.06	GL/800
+Gordola	46.18	8.87	TI/2104
+Seuzach Dorf	47.54	8.73	ZH/110
+Cheseaux	46.59	6.61	VD/2225
+Reiden	47.25	7.97	LU/315
+Stabio	45.85	8.94	TI/2106
+Aarberg	47.04	7.28	BE/243
+Zürich (Kreis 4) / Werd	47.37	8.53	ZH/112	Zuerich (Kreis 4) / Werd
+Root	47.11	8.39	LU/312
+Birr	47.43	8.21	AG/1904
+Menzingen	47.18	8.59	ZG/900
+Erstfeld	46.82	8.65	UR/400
+Troistorrents	46.23	6.92	VS/2308
+Brügg	47.12	7.28	BE/242
+Bevaix	46.93	6.81	NE/2401
+Weggis	47.03	8.43	LU/312
+Niederbipp	47.27	7.70	BE/244
+Wetzikon / Ober-Wetzikon	47.33	8.80	ZH/105
+Niedergösgen	47.37	7.99	SO/1108
+Wichtrach	46.85	7.58	BE/246
+Hilterfingen	46.74	7.66	BE/247
+Horgen / Allmend	47.25	8.61	ZH/106
+Kaltbrunn	47.21	9.03	SG/1726
+Degersheim	47.37	9.20	SG/1728
+Rudolfstetten	47.37	8.38	AG/1903
+Fehraltorf	47.39	8.75	ZH/108
+Sempach	47.14	8.19	LU/314
+Lostorf	47.38	7.95	SO/1105
+Würenlingen	47.53	8.26	AG/1902
+Brittnau	47.26	7.95	AG/1910
+Feldmeilen	47.28	8.62	ZH/107
+Grindelwald	46.62	8.04	BE/250
+Schüpfheim	46.95	8.02	LU/316	Schuepfheim
+Saint-Maurice	46.22	7.00	VS/2310
+Brüttisellen	47.42	8.63	ZH/109
+La Tour-de-Trême	46.61	7.06	FR/1003
+Fleurier	46.90	6.58	NE/2406
+Geroldswil	47.42	8.41	ZH/111
+Matten	46.68	7.87	BE/250
+Bellevue	46.26	6.15	GE/2500
+Roggwil	47.24	7.82	BE/244
+Niederurnen	47.13	9.05	GL/800
+Caslano	45.97	8.88	TI/2105
+Agno	46.00	8.90	TI/2105
+Kehrsatz	46.91	7.47	BE/246
+Laufenburg	47.56	8.06	AG/1906
+Niederglatt	47.49	8.50	ZH/104
+Töss (Kreis 4) / Eichliacker	47.49	8.71	ZH/110	Toess (Kreis 4) / Eichliacker
+Utzenstorf	47.13	7.55	BE/245
+Rüti / Dorfzentrum, Südl. Teil	47.25	8.86	ZH/105	Rueti / Dorfzentrum, Suedl. Teil
+Wettswil / Wettswil (Dorf)	47.34	8.47	ZH/101
+Kaiseraugst	47.54	7.73	AG/1909
+Sins	47.19	8.39	AG/1908
+Oberglatt	47.48	8.52	ZH/104
+Giswil	46.83	8.18	OW/600
+Muotathal	46.98	8.76	SZ/506
+Adelboden	46.49	7.56	BE/249
+Rümlang / Rümlang (Dorfkern)	47.45	8.53	ZH/104	Ruemlang / Ruemlang (Dorfkern)
+Langendorf	47.22	7.51	SO/1107
+Wallisellen / Wallisellen-West	47.42	8.59	ZH/103
+Dättwil	47.46	8.28	AG/1902	Daettwil
+Ibach	47.01	8.65	SZ/506
+Lens	46.28	7.45	VS/2311
+Mörschwil	47.47	9.42	SG/1722
+La Neuveville	47.07	7.10	BE/241
+Saxon	46.15	7.18	VS/2307
+Balerna	45.85	9.01	TI/2106
+Savigny	46.54	6.73	VD/2226
+Magden	47.53	7.81	AG/1909
+Uetikon	47.26	8.68	ZH/107
+Poschiavo	46.32	10.06	GR/1842
+Confignon	46.17	6.08	GE/2500
+Eschlikon	47.46	8.96	TG/2014
+Muhen	47.34	8.06	AG/1901
+Tägerwilen	47.66	9.14	TG/2013
+Schänis	47.16	9.05	SG/1726
+Bütschwil	47.36	9.07	SG/1727	Buetschwil
+Leuk	46.32	7.63	VS/2306
+Sulgen	47.54	9.19	TG/2015
+Tavannes	47.22	7.20	BE/241
+Zürich (Kreis 10) / Rütihof	47.41	8.48	ZH/112	Zuerich (Kreis 10) / Ruetihof
+Pieterlen	47.18	7.34	BE/242
+Schöftland	47.31	8.05	AG/1905
+Schmerikon	47.23	8.95	SG/1726
+Bassecourt	47.34	7.24	JU/2601
+Dagmersellen	47.21	7.99	LU/315
+Rheineck	47.47	9.59	SG/1723
+Vouvry	46.34	6.89	VS/2308
+Entlebuch	47.00	8.06	LU/316
+Luterbach	47.21	7.58	SO/1106
+Richterswil / Richterswil (Dorfkern)	47.20	8.71	ZH/106
+Seengen	47.33	8.21	AG/1907
+Elgg	47.50	8.87	ZH/110
+Uitikon	47.37	8.46	ZH/111
+Walchwil	47.10	8.52	ZG/900
+Hausen am Albis / Hausen (Dorf)	47.24	8.53	ZH/101
+Hegnau / Sunnebüel-Eich	47.39	8.68	ZH/109	Hegnau / Sunnebueel-Eich
+Schüpfen	47.04	7.38	BE/243
+Ayent	46.28	7.41	VS/2305
+Breitenbach	47.41	7.55	SO/1110
+Gachnang	47.54	8.85	TG/2012
+Rafz	47.60	8.54	ZH/103
+Schötz	47.17	7.99	LU/315	Schoetz
+Steckborn	47.67	8.98	TG/2012
+Küsnacht / Heslibach	47.31	8.59	ZH/107	Kuesnacht / Heslibach
+Oberkirch	47.16	8.12	LU/314
+Stein am Rhein	47.66	8.86	SH/1405
+Jonschwil	47.42	9.09	SG/1728
+Beringen	47.70	8.57	SH/1403
+Safenwil	47.32	7.98	AG/1910
+Escholzmatt	46.91	7.93	LU/316
+Schindellegi	47.17	8.71	SZ/503
+Prangins	46.40	6.25	VD/2228
+Neftenbach / Dorf Neftenbach	47.53	8.66	ZH/110
+Samstagern	47.19	8.68	ZH/106
+Randogne	46.31	7.50	VS/2311
+Hermiswil	46.83	7.48	BE/246
+Bürglen	47.55	9.15	TG/2015
+Stadt Winterthur (Kreis 1) / Neuwiesen	47.50	8.72	ZH/110
+Waldkirch	47.47	9.29	SG/1721
+Dottikon	47.38	8.24	AG/1903
+Romanel-sur-Lausanne	46.56	6.61	VD/2225
+Bösingen	46.89	7.23	FR/1006
+Turbenthal	47.44	8.85	ZH/110
+Gipf-Oberfrick	47.50	8.00	AG/1906
+Unterkulm	47.31	8.11	AG/1905
+Vallorbe	46.71	6.38	VD/2224
+Zürich (Kreis 1) / Rathaus	47.37	8.55	ZH/112	Zuerich (Kreis 1) / Rathaus
+Brienz	46.75	8.04	BE/250
+Saint-Blaise	47.02	6.99	NE/2404
+Courroux	47.36	7.37	JU/2601
+Rüti / Westlicher Dorfteil	47.26	8.84	ZH/105	Rueti / Westlicher Dorfteil
+Klingnau	47.58	8.25	AG/1911
+Leysin	46.34	7.01	VD/2221
+Wald	47.28	8.91	ZH/105
+Erlen	47.55	9.23	TG/2015
+Satigny	46.21	6.04	GE/2500
+Beckenried	46.97	8.48	NW/700
+Murgenthal	47.27	7.84	AG/1910
+Steinen	47.05	8.61	SZ/506
+Château-d'Oex	46.47	7.13	VD/2230
+Stadt Winterthur (Kreis 1) / Heiligberg	47.49	8.72	ZH/110
+Tann	47.27	8.85	ZH/105
+Mollis	47.09	9.07	GL/800
+Givisiez	46.81	7.13	FR/1004
+Zizers	46.94	9.56	GR/1845
+Belmont-sur-Lausanne	46.52	6.68	VD/2226
+Bachenbülach	47.50	8.55	ZH/103
+Turgi	47.49	8.25	AG/1902
+Gams	47.20	9.44	SG/1724
+Illnau	47.41	8.72	ZH/108
+Embrach / Embrach (Dorfkern)	47.50	8.59	ZH/103
+Berg	47.58	9.17	TG/2015
+Grosswangen	47.13	8.05	LU/314
+Mosnang	47.36	9.04	SG/1727
+Egerkingen	47.32	7.78	SO/1101
+Mattenbach (Kreis 7) / Gutschick	47.49	8.75	ZH/110
+Seedorf	47.03	7.31	BE/243
+Nottwil	47.13	8.14	LU/314
+Oberburg	47.04	7.63	BE/245
+Netstal	47.06	9.06	GL/800
+Selzach	47.21	7.46	SO/1107
+Buttisholz	47.11	8.09	LU/314
+Stettlen	46.96	7.53	BE/246
+Hausen	47.46	8.21	AG/1904
+Beromünster	47.21	8.19	LU/314	Beromuenster
+Reichenburg	47.17	8.98	SZ/505
+Rüti / Oberdorf	47.26	8.87	ZH/105	Rueti / Oberdorf
+Obermeilen	47.27	8.66	ZH/107
+Oberdiessbach	46.84	7.62	BE/246
+Subingen	47.20	7.62	SO/1106
+Rohr	47.41	7.95	SO/1105
+Niederhasli	47.48	8.49	ZH/104
+Chavornay	46.70	6.57	VD/2224
+Hedingen	47.30	8.45	ZH/101
+Tafers	46.81	7.22	FR/1006
+Trimmis	46.90	9.56	GR/1845
+Dietikon / Hofacker	47.40	8.42	ZH/111
+Ins	47.01	7.11	BE/243
+Vandœuvres	46.22	6.20	GE/2500	Vandoeuvres
+Signau	46.92	7.72	BE/245
+Muralto	46.17	8.80	TI/2104
+Hegnau / Dammboden-Grindel	47.39	8.67	ZH/109
+Zweisimmen	46.56	7.37	BE/248
+Couvet	46.93	6.63	NE/2406
+Grossaffoltern	47.07	7.36	BE/243
+Mettmenstetten	47.25	8.46	ZH/101
+Cossonay	46.61	6.51	VD/2227
+Wattenwil	46.77	7.51	BE/247
+Niederrohrdorf	47.42	8.30	AG/1902
+Gommiswald	47.23	9.02	SG/1726
+Mönchaltorf	47.31	8.72	ZH/109
+Gais	47.36	9.45	AR/1502
+Zürich (Kreis 2) / Unter-Leimbach	47.33	8.51	ZH/112	Zuerich (Kreis 2) / Unter-Leimbach
+Laupen	46.90	7.24	BE/246
+Chermignon-d'en Haut	46.29	7.47	VS/2311
+Töss (Kreis 4) / Schlosstal	47.49	8.70	ZH/110	Toess (Kreis 4) / Schlosstal
+Avenches	46.88	7.04	VD/2222
+Schafisheim	47.38	8.14	AG/1907
+Bätterkinden	47.13	7.54	BE/245
+Mühleberg	46.95	7.26	BE/246
+Grandson	46.81	6.65	VD/2224
+Orsières	46.03	7.14	VS/2303
+Volketswil / Volketswil (Dorf)	47.39	8.69	ZH/109
+Quarten	47.11	9.24	SG/1725
+Rickenbach bei Wil	47.45	9.05	TG/2014
+Wädenswil / Büelen	47.23	8.66	ZH/106	Waedenswil / Bueelen
+Anières	46.28	6.22	GE/2500
+Aubonne	46.50	6.39	VD/2227
+Lauperswil	46.97	7.74	BE/245
+Samedan	46.53	9.87	GR/1846
+Ennenda	47.03	9.08	GL/800
+Sementina	46.18	8.99	TI/2101
+Horgen / Scheller-Stockerstrasse	47.27	8.59	ZH/106
+Unterengstringen	47.41	8.45	ZH/111
+Tuggen	47.20	8.95	SZ/505
+Niederhelfenschwil	47.47	9.19	SG/1728
+Chalais	46.27	7.51	VS/2311
+Chardonne	46.48	6.83	VD/2230
+Bonaduz	46.81	9.40	GR/1844
+Lauterbrunnen	46.59	7.91	BE/250
+Glattbrugg	47.43	8.56	ZH/103
+Effretikon / Watt	47.43	8.70	ZH/108
+Seen (Kreis 3) / Büelwiesen	47.48	8.77	ZH/110	Seen (Kreis 3) / Bueelwiesen
+Zunzgen	47.45	7.81	BL/1304
+Chamoson	46.20	7.22	VS/2302
+Menznau	47.08	8.04	LU/315
+Dietikon / Vorstadt	47.41	8.40	ZH/111
+Schenkon	47.18	8.13	LU/314
+Lenzerheide	46.72	9.56	GR/1841
+Küsnacht / Goldbach	47.33	8.58	ZH/107	Kuesnacht / Goldbach
+Wülflingen (Kreis 6) / Härti	47.51	8.68	ZH/110	Wuelflingen (Kreis 6) / Haerti
+Märstetten-Dorf	47.59	9.07	TG/2015	Maerstetten-Dorf
+Schlieren / Spital	47.39	8.43	ZH/111
+Glattfelden	47.56	8.50	ZH/103
+Thusis	46.70	9.44	GR/1851
+Au / Mittel-Dorf	47.24	8.65	ZH/106
+Eggiwil	46.88	7.80	BE/245
+Wädenswil / Dorf (Wädenswil)	47.23	8.67	ZH/106	Waedenswil / Dorf (Waedenswil)
+Wülflingen (Kreis 6) / Lindenplatz	47.51	8.69	ZH/110	Wuelflingen (Kreis 6) / Lindenplatz
+Kirchlindach	47.00	7.42	BE/246
+Fischingen	47.41	8.97	TG/2014
+Schwanden	47.00	9.07	GL/800
+Adliswil / Adliswil (Stadtkern)	47.31	8.53	ZH/106
+Flims	46.84	9.28	GR/1844
+Horgen / Oberdorf	47.26	8.59	ZH/106
+Wetzikon / Unter-Wetzikon	47.32	8.79	ZH/105
+Ringgenberg	46.70	7.89	BE/250
+Kloten / Rütlen	47.45	8.59	ZH/103	Kloten / Ruetlen
+Stein	47.54	7.95	AG/1909
+Roggwil	47.50	9.40	TG/2011
+Villars-sur-Ollon	46.30	7.06	VD/2221
+Müllheim	47.60	9.00	TG/2012
+Täuffelen	47.07	7.20	BE/243
+Orpund	47.14	7.31	BE/242
+Merenschwand	47.26	8.38	AG/1908
+Saint-Aubin-Sauges	46.89	6.77	NE/2401
+Birmenstorf	47.46	8.25	AG/1902
+Meisterschwanden	47.29	8.23	AG/1907
+Münsterlingen	47.63	9.23	TG/2013
+Ermatingen	47.67	9.09	TG/2013
+Maienfeld	47.00	9.53	GR/1845
+Rubigen	46.90	7.54	BE/246
+Staufen	47.38	8.17	AG/1907
+Schiers	46.97	9.69	GR/1849
+Benken	47.20	9.01	SG/1726
+Russikon	47.40	8.78	ZH/108
+Wolfhausen	47.26	8.80	ZH/105
+Yvonand	46.80	6.74	VD/2224
+Rütihof	47.44	8.27	AG/1902	Ruetihof
+Matzingen	47.52	8.93	TG/2012
+Puidoux	46.50	6.78	VD/2226
+Küsnacht / Itschnach	47.33	8.60	ZH/107	Kuesnacht / Itschnach
+Novazzano	45.84	8.98	TI/2106
+Lotzwil	47.19	7.79	BE/244
+Riva San Vitale	45.90	8.97	TI/2106
+Attalens	46.51	6.85	FR/1007
+Pfungen	47.51	8.64	ZH/110
+Seen (Kreis 3) / Ganzenbühl	47.48	8.76	ZH/110	Seen (Kreis 3) / Ganzenbuehl
+Camorino	46.16	9.01	TI/2101
+Domdidier	46.87	7.01	FR/1001
+Sankt Niklaus	46.18	7.80	VS/2313
+Elgg / Städtchen und Umgebung	47.49	8.87	ZH/110	Elgg / Staedtchen und Umgebung
+Krauchthal	47.01	7.57	BE/245
+Monte Carasso	46.19	9.00	TI/2101
+Grimisuat	46.26	7.38	VS/2312
+Rüderswil	46.98	7.72	BE/245
+Evilard	47.15	7.24	BE/242
+Sarmenstorf	47.31	8.25	AG/1903
+Ilanz	46.77	9.20	GR/1850
+Courrendlin	47.34	7.37	JU/2601
+Nürensdorf	47.45	8.65	ZH/103
+Arosa	46.78	9.68	GR/1848
+Unteriberg	47.06	8.81	SZ/506
+Ardon	46.21	7.26	VS/2302
+Urnäsch	47.32	9.28	AR/1501
+Untervaz	46.93	9.53	GR/1845
+Wilderswil	46.66	7.86	BE/250
+Montana	46.31	7.49	VS/2311
+Montagnola	45.98	8.92	TI/2105
+Claro	46.26	9.02	TI/2101
+Reconvilier	47.23	7.22	BE/241
+Neunkirch	47.69	8.50	SH/1401
+Belfaux	46.82	7.11	FR/1004
+Ballwil	47.15	8.32	LU/313
+Ebmatingen	47.35	8.64	ZH/109
+Toffen	46.86	7.49	BE/246
+Horn	47.49	9.46	TG/2011
+Lenk	46.46	7.44	BE/248
+Othmarsingen	47.40	8.21	AG/1907
+Wallisellen / Rieden	47.42	8.60	ZH/103
+Bonstetten	47.32	8.47	ZH/101
+Erlinsbach	47.40	8.01	SO/1105
+Founex	46.33	6.19	VD/2228
+Udligenswil	47.09	8.40	LU/312
+Hölstein	47.42	7.77	BL/1305
+Courtételle	47.34	7.32	JU/2601
+Oberdorf	47.39	7.75	BL/1305
+Kilchberg / Kilchberg (Dorfkern)	47.32	8.54	ZH/106
+Silenen	46.79	8.67	UR/400
+Nebikon	47.19	7.98	LU/315
+Penthalaz	46.61	6.53	VD/2223
+Kloten / Holberg	47.45	8.58	ZH/103
+Wimmis	46.68	7.64	BE/249
+Bönigen	46.69	7.89	BE/250
+Hettlingen	47.55	8.71	ZH/110
+Mogelsberg	47.36	9.14	SG/1727
+Riddes	46.17	7.22	VS/2307
+Wetzikon / Robenhausen	47.33	8.79	ZH/105
+Wiedlisbach	47.25	7.65	BE/244
+Eggersriet	47.44	9.47	SG/1721
+Stadt Winterthur (Kreis 1) / Tössfeld	47.49	8.72	ZH/110	Stadt Winterthur (Kreis 1) / Toessfeld
+Pfeffingen	47.46	7.59	BL/1301
+Leytron	46.19	7.21	VS/2307
+Saignelégier	47.26	7.00	JU/2602
+Disentis	46.70	8.85	GR/1850
+Wilchingen	47.67	8.47	SH/1406
+Lucens	46.71	6.84	VD/2222
+Troinex	46.16	6.15	GE/2500
+Waltenschwil	47.33	8.30	AG/1908
+Scuol	46.80	10.30	GR/1843
+Hägglingen	47.39	8.25	AG/1903
+Bülach / Seematt	47.52	8.55	ZH/103	Buelach / Seematt
+Mattenbach (Kreis 7) / Endliker	47.49	8.75	ZH/110
+Geuensee	47.20	8.11	LU/314
+Feuerthalen	47.69	8.64	ZH/102
+Hitzkirch	47.22	8.26	LU/313
+Inwil	47.13	8.35	LU/313
+Puplinge	46.21	6.23	GE/2500
+Zwingen	47.44	7.53	BL/1302
+Castel San Pietro	45.86	9.01	TI/2106
+Broc	46.61	7.10	FR/1003
+Gattikon	47.28	8.55	ZH/106
+Kaisten	47.54	8.04	AG/1906
+Affeltrangen	47.53	9.03	TG/2015
+Deitingen	47.22	7.62	SO/1106
+Chexbres	46.48	6.78	VD/2226
+Seen (Kreis 3) / Oberseen	47.48	8.77	ZH/110
+Ueberstorf	46.87	7.31	FR/1006
+Coppet	46.32	6.19	VD/2228
+Walzenhausen	47.45	9.60	AR/1503
+Dietikon / Almend	47.40	8.39	ZH/111
+Courgenay	47.40	7.13	JU/2603
+Fällanden	47.37	8.64	ZH/109
+Rothenthurm	47.10	8.68	SZ/506
+Hohenrain	47.18	8.32	LU/313
+Wynigen	47.11	7.67	BE/245
+Felsberg	46.85	9.48	GR/1844
+Cernier	47.06	6.90	NE/2405
+Tann / Tann (Dorfkern)	47.26	8.85	ZH/105
+Wolfenschiessen	46.90	8.39	NW/700
+Wolfwil	47.27	7.80	SO/1101
+Obergösgen	47.37	7.95	SO/1108
+Gontenschwil	47.27	8.14	AG/1905
+Bubikon	47.27	8.82	ZH/105
+Malans	46.98	9.58	GR/1845
+Pfaffnau	47.23	7.90	LU/315
+Worben	47.10	7.30	BE/243
+Thierachern	46.75	7.57	BE/247
+Wigoltingen	47.60	9.03	TG/2015
+Grône	46.25	7.46	VS/2311
+Ottenbach	47.28	8.40	ZH/101
+Pfäffikon / Irgenhausen	47.36	8.79	ZH/108	Pfaeffikon / Irgenhausen
+Diemtigen	46.65	7.56	BE/249
+Wangen	47.41	8.65	ZH/109
+Seftigen	46.79	7.54	BE/247
+Bilten	47.15	9.03	GL/800
+Illnau / Unter-Illnau	47.41	8.73	ZH/108
+Riggisberg	46.81	7.48	BE/246
+Aeschi b. Spiez	46.66	7.70	BE/249
+Caux	46.43	6.94	VD/2230
+Flüelen	46.90	8.62	UR/400	Flueelen
+Hallau	47.70	8.46	SH/1406
+Lauffohr (Brugg)	47.50	8.23	AG/1904
+Verbier	46.10	7.23	VS/2303
+Hindelbank	47.04	7.54	BE/245
+Madiswil	47.16	7.80	BE/244
+Affoltern / Unterdorf	47.28	8.45	ZH/101
+Sonnhalde	47.45	8.46	ZH/104
+Gersau	46.99	8.53	SZ/502
+Koppigen	47.13	7.61	BE/245
+Wädenswil / Untermosen-Fuhr	47.23	8.66	ZH/106	Waedenswil / Untermosen-Fuhr
+Weisslingen	47.43	8.77	ZH/108
+Bas-Vully	46.96	7.11	FR/1005
+Oberrieden / Berg	47.28	8.57	ZH/106
+Dietikon / Kreuzacker	47.40	8.40	ZH/111
+Büron	47.21	8.09	LU/314	Bueron
+Rüthi	47.29	9.54	SG/1723
+Raron	46.31	7.80	VS/2309
+Wangen an der Aare	47.23	7.65	BE/244
+Zell	47.14	7.92	LU/315
+Kloten / Geissberg	47.45	8.59	ZH/103
+Nunningen	47.39	7.62	SO/1110
+Plaffeien	46.74	7.29	FR/1006
+Benglen	47.36	8.64	ZH/109
+Flühli	46.88	8.02	LU/316	Fluehli
+Saint-Léonard	46.25	7.42	VS/2312
+Endingen	47.54	8.29	AG/1911
+Rüeggisberg	46.82	7.44	BE/246
+Oberurnen	47.11	9.06	GL/800
+Gunzwil	47.21	8.18	LU/314
+Eiken	47.53	7.99	AG/1906
+Lungern	46.79	8.16	OW/600
+Arzier	46.46	6.21	VD/2228
+Malleray	47.24	7.27	BE/241
+Cressier	47.05	7.03	NE/2404
+Werthenstein	47.06	8.10	LU/316
+Cadenazzo	46.15	8.95	TI/2101
+Riaz	46.64	7.06	FR/1003
+Thalwil / See	47.29	8.57	ZH/106
+Zürich (Kreis 2) / Mittel-Leimbach	47.33	8.51	ZH/112	Zuerich (Kreis 2) / Mittel-Leimbach
+Altnau	47.61	9.26	TG/2013
+Bottighofen	47.64	9.21	TG/2013
+Hildisrieden	47.15	8.23	LU/314
+Römerswil	47.17	8.25	LU/313	Roemerswil
+Oberlunkhofen	47.31	8.39	AG/1903
+Schlieren / Engstringerquartier	47.40	8.44	ZH/111
+Lichtensteig	47.32	9.09	SG/1727
+Canobbio	46.04	8.97	TI/2105
+Bülach / Gstückt	47.52	8.55	ZH/103	Buelach / Gstueckt
+Büsserach	47.39	7.54	SO/1110
+Pontresina	46.50	9.90	GR/1846
+Binzikon	47.28	8.76	ZH/105
+Alterswil	46.80	7.26	FR/1006
+Sankt Antoni	46.82	7.26	FR/1006
+Kollbrunn	47.46	8.78	ZH/110
+Zürich (Kreis 5) / Escher-Wyss	47.39	8.51	ZH/112	Zuerich (Kreis 5) / Escher-Wyss
+Cevio	46.31	8.60	TI/2108
+Oberwinterthur (Kreis 2) / Zinzikon	47.52	8.76	ZH/110
+Urdorf / Bodenfeld	47.39	8.42	ZH/111
+Pfyn	47.60	8.95	TG/2012
+Vuadens	46.62	7.02	FR/1003
+Gorgier	46.90	6.78	NE/2401
+Brissago	46.12	8.71	TI/2104
+Wädenswil / Leihof-Mühlebach	47.22	8.67	ZH/106	Waedenswil / Leihof-Muehlebach
+Oberegg	47.43	9.55	AI/1600
+Walkringen	46.95	7.62	BE/246
+Saint-Cergue	46.45	6.16	VD/2228
+Meinier	46.25	6.23	GE/2500
+Sankt Gallenkappel	47.24	8.96	SG/1726
+Acquarossa	46.45	8.94	TI/2102
+Otelfingen	47.46	8.39	ZH/104
+Oberbuchsiten	47.31	7.77	SO/1101
+Oberrieden / Mitte	47.27	8.58	ZH/106
+Ormalingen	47.47	7.87	BL/1304
+Ettiswil	47.15	8.02	LU/315
+Rorbas	47.53	8.58	ZH/103
+Uerikon	47.24	8.76	ZH/107
+Cully	46.49	6.73	VD/2226
+Bioggio	46.01	8.91	TI/2105
+Killwangen	47.43	8.35	AG/1902
+Glattbrugg / Rohr/Platten-Balsberg	47.44	8.57	ZH/103
+Rehetobel	47.43	9.48	AR/1503
+Grellingen	47.44	7.59	BL/1302
+Uster / Gschwader	47.36	8.71	ZH/109
+Affoltern / Oberdorf	47.28	8.46	ZH/101
+Biglen	46.93	7.63	BE/246
+Effretikon / Rappenhalde-Bannhalde	47.42	8.70	ZH/108
+Avully	46.17	6.00	GE/2500
+Röschenz	47.42	7.48	BL/1302
+Weiningen	47.42	8.44	ZH/111
+Thalwil / Nord	47.30	8.56	ZH/106
+Itingen	47.47	7.79	BL/1304
+Vicques	47.35	7.41	JU/2601
+Dallenwil	46.92	8.39	NW/700
+Andwil	47.44	9.27	SG/1721
+Bévilard	47.24	7.28	BE/241
+Schinznach Dorf	47.45	8.14	AG/1904
+La Sarraz	46.66	6.51	VD/2227
+Künten	47.39	8.33	AG/1902
+Martigny-Combe	46.08	7.05	VS/2307
+Erlenbach im Simmental	46.66	7.55	BE/249
+Comano	46.04	8.96	TI/2105
+Hasle	46.98	8.05	LU/316
+Schleitheim	47.75	8.48	SH/1404
+Knutwil	47.20	8.07	LU/314
+Waldstatt	47.36	9.28	AR/1501
+Vionnaz	46.31	6.90	VS/2308
+Aesch	47.33	8.65	ZH/109
+Charmey	46.62	7.16	FR/1003
+Erlenbach / links des Dorfbachs oberhalb Bahnlinie	47.30	8.60	ZH/107
+Corminboeuf	46.81	7.11	FR/1004
+Corsier	46.26	6.22	GE/2500
+Rüschegg	46.78	7.39	BE/246
+Alle	47.43	7.13	JU/2603
+Affoltern / Hasenbüel	47.27	8.45	ZH/101	Affoltern / Hasenbueel
+Pfaffhausen	47.36	8.62	ZH/109
+Jonen	47.30	8.39	AG/1903
+Dänikon	47.45	8.41	ZH/104	Daenikon
+Kloten / Kloten (Zentrum)	47.45	8.59	ZH/103
+Sisseln	47.55	7.99	AG/1906
+Uttigen	46.79	7.58	BE/247
+Laupersdorf	47.31	7.65	SO/1102
+Stadt Winterthur (Kreis 1) / Altstadt	47.50	8.73	ZH/110
+Teufenthal	47.33	8.12	AG/1905
+Vordemwald	47.28	7.90	AG/1910
+Dombresson	47.07	6.96	NE/2405
+Wauwil	47.18	8.02	LU/315
+Chézard-Saint-Martin	47.07	6.93	NE/2405
+Chancy	46.15	5.97	GE/2500
+Koblenz	47.61	8.24	AG/1911
+Wiesendangen / Wiesendangen (Dorf)	47.52	8.79	ZH/110
+Fontainemelon	47.05	6.89	NE/2405
+Gruyères	46.58	7.08	FR/1003
+Cazis	46.72	9.43	GR/1851
+Diegten	47.41	7.81	BL/1305
+Sorengo	46.00	8.94	TI/2105
+Guggisberg	46.77	7.33	BE/246
+Eich	47.15	8.17	LU/314
+Trogen	47.41	9.46	AR/1502
+Freienstein	47.53	8.58	ZH/103
+Le Noirmont	47.22	6.96	JU/2602
+Fraubrunnen	47.09	7.53	BE/246
+Bühler	47.37	9.43	AR/1502
+Vernayaz	46.14	7.04	VS/2310
+Saas-Fee	46.11	7.93	VS/2313
+Auw	47.21	8.37	AG/1908
+Wynau	47.26	7.82	BE/244
+Tagelswangen	47.43	8.67	ZH/108
+Gunzgen	47.31	7.83	SO/1108
+Binz	47.36	8.63	ZH/109
+Saillon	46.17	7.19	VS/2307
+Sattel	47.08	8.64	SZ/506
+Cadro	46.05	8.99	TI/2105
+Schwarzenberg	47.02	8.17	LU/312
+Kloten / Freienberg (Chanzler-Chlini Chaseren)	47.47	8.58	ZH/103
+Dällikon / Dällikon (Dorf)	47.44	8.44	ZH/104	Daellikon / Daellikon (Dorf)
+Melide	45.95	8.95	TI/2105
+Riedholz	47.23	7.57	SO/1107
+Grolley	46.83	7.07	FR/1004
+Arch	47.17	7.43	BE/243
+Henggart	47.56	8.68	ZH/102
+Küsnacht / Dorf	47.32	8.58	ZH/107	Kuesnacht / Dorf
+Sellenbüren	47.34	8.48	ZH/101	Sellenbueren
+Marsens	46.66	7.06	FR/1003
+Heimiswil	47.07	7.67	BE/245
+Thalwil / Berg	47.29	8.56	ZH/106
+Marthalen	47.63	8.65	ZH/102
+Giffers	46.76	7.21	FR/1006
+Grüt	47.31	8.78	ZH/105	Gruet
+Nänikon	47.37	8.69	ZH/109
+Airolo	46.53	8.61	TI/2103
+Amden	47.15	9.14	SG/1726
+Cornaux	47.04	7.02	NE/2404
+Evolène	46.11	7.49	VS/2305
+Brütten	47.47	8.68	ZH/110
+Chippis	46.28	7.54	VS/2311
+Auvernier	46.98	6.88	NE/2401
+Adliswil / Hündli-Zopf	47.32	8.52	ZH/106	Adliswil / Huendli-Zopf
+Glattbrugg / Wydacker/Bettacker/Lättenwiesen	47.43	8.57	ZH/103	Glattbrugg / Wydacker/Bettacker/Laettenwiesen
+Kallnach	47.02	7.24	BE/243
+Oberwinterthur (Kreis 2) / Hegi	47.51	8.77	ZH/110
+Arisdorf	47.51	7.77	BL/1303
+Magadino	46.15	8.86	TI/2104
+Wädenswil / Boller-Giessen	47.22	8.68	ZH/106	Waedenswil / Boller-Giessen
+Zäziwil	46.90	7.66	BE/246
+Tesserete	46.07	8.97	TI/2105
+Trubschachen	46.92	7.85	BE/245
+Fulenbach	47.27	7.83	SO/1108
+Lodrino	46.30	8.98	TI/2107
+Ligornetto	45.86	8.95	TI/2106
+Wagenhausen	47.66	8.85	TG/2012
+Cugy	46.81	6.89	FR/1001
+Seedorf	46.88	8.62	UR/400
+Froideville	46.60	6.68	VD/2223
+Schwellbrunn	47.35	9.25	AR/1501
+Attinghausen	46.86	8.63	UR/400
+Faido	46.48	8.80	TI/2103
+Reigoldswil	47.40	7.69	BL/1305
+Courfaivre	47.33	7.28	JU/2601
+Eschenz	47.65	8.87	TG/2012
+Ersigen	47.09	7.60	BE/245
+Corgémont	47.19	7.15	BE/241
+Trub	46.94	7.88	BE/245
+Hittnau / Hittnau (Dorf)	47.36	8.82	ZH/108
+Buchholterberg	46.81	7.67	BE/247
+Genolier	46.44	6.22	VD/2228
+Vitznau	47.01	8.48	LU/312
+Adliswil / Sood	47.32	8.52	ZH/106
+Brislach	47.42	7.54	BL/1302
+Uttwil	47.58	9.34	TG/2011
+Bäch	47.20	8.73	SZ/503	Baech
+Oberengstringen / Sonnenberg	47.41	8.46	ZH/111
+Lütisburg	47.39	9.08	SG/1727
+Stadt Winterthur (Kreis 1) / Brühlberg	47.50	8.71	ZH/110	Stadt Winterthur (Kreis 1) / Bruehlberg
+Töss (Kreis 4) / Vorder-Dättnau	47.48	8.70	ZH/110	Toess (Kreis 4) / Vorder-Daettnau
+Villnachern	47.47	8.16	AG/1904
+Dachsen	47.67	8.62	ZH/102
+Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie	47.31	8.60	ZH/107
+Embrach / Kellersacker	47.51	8.59	ZH/103
+Melchnau	47.18	7.85	BE/244
+Montagny	46.79	6.61	VD/2224
+Les Geneveys-sur-Coffrane	47.02	6.85	NE/2405
+Gimel	46.51	6.31	VD/2227
+Krummenau	47.25	9.17	SG/1727
+Boltigen	46.63	7.39	BE/248
+Hochfelden	47.52	8.52	ZH/103
+Oberbipp	47.26	7.66	BE/244
+Visperterminen	46.26	7.90	VS/2313
+Steinmaur	47.50	8.45	ZH/104
+Wettswil / Ausser-Dorf	47.33	8.48	ZH/101
+Boniswil	47.32	8.19	AG/1907
+Neerach	47.51	8.47	ZH/104
+Bülach / Soligänter	47.53	8.54	ZH/103	Buelach / Soligaenter
+Uster / Nossikon	47.34	8.73	ZH/109
+Bière	46.54	6.33	VD/2227
+Leukerbad	46.38	7.63	VS/2306
+Mumpf	47.55	7.92	AG/1909
+Jongny	46.48	6.84	VD/2230
+Seuzach / Seuzach (Dorf)	47.54	8.74	ZH/110
+Vex	46.21	7.40	VS/2305
+Niederbüren	47.47	9.21	SG/1728
+Bowil	46.89	7.70	BE/246
+Eriswil	47.08	7.85	BE/244
+Seltisberg	47.46	7.72	BL/1303
+Adliswil / Oberleimbach	47.32	8.52	ZH/106
+Gockhausen	47.38	8.60	ZH/109
+Wädenswil / Hangenmoos	47.23	8.65	ZH/106	Waedenswil / Hangenmoos
+Gonten	47.33	9.35	AI/1600
+Homburg	47.63	9.01	TG/2012
+Oberglatt / Oberglatt (Dorfkern)	47.48	8.52	ZH/104
+La Roche	46.70	7.14	FR/1003
+Weesen	47.13	9.10	SG/1726
+Egliswil	47.35	8.19	AG/1907
+Elsau-Räterschen	47.50	8.80	ZH/110	Elsau-Raeterschen
+Luthern	47.06	7.92	LU/315
+Dübendorf / Vogelquartier	47.40	8.61	ZH/109	Duebendorf / Vogelquartier
+Kloten / Horainli	47.45	8.58	ZH/103
+Attiswil	47.25	7.61	BE/244
+Kloten / Balsberg	47.44	8.57	ZH/103
+Wila	47.42	8.85	ZH/108
+Dietlikon / Eichwiesen	47.42	8.62	ZH/103
+Gampel	46.32	7.74	VS/2306
+Rohrbach	47.14	7.81	BE/244
+Wahlen	47.40	7.52	BL/1302
+Hüttwilen	47.61	8.87	TG/2012
+Villigen	47.53	8.21	AG/1904
+Lyssach	47.06	7.58	BE/245
+Veltheim	47.44	8.15	AG/1904
+Altishofen	47.20	7.97	LU/315
+Grächen	46.20	7.84	VS/2313
+Jussy	46.24	6.27	GE/2500
+Paudex	46.51	6.67	VD/2226
+Sankt Stephan	46.51	7.40	BE/248
+Cadempino	46.04	8.93	TI/2105
+Treyvaux	46.73	7.14	FR/1004
+Breíl	46.77	9.06	GR/1850
+Péry	47.19	7.25	BE/241
+Rodersdorf	47.48	7.46	SO/1104
+Güttingen	47.60	9.29	TG/2013
+Müntschemier	47.00	7.15	BE/243	Muentschemier
+Oberglatt / Bahnhofquartier	47.47	8.51	ZH/104
+Hérémence	46.18	7.40	VS/2305
+Dardagny	46.20	5.99	GE/2500
+Andelfingen	47.59	8.68	ZH/102
+Court	47.24	7.34	BE/241
+Schinznach Bad	47.45	8.17	AG/1904
+Avry-sur-Matran	46.79	7.07	FR/1004
+Sâles	46.63	6.97	FR/1003
+Begnins	46.44	6.25	VD/2228
+Hadlikon	47.29	8.86	ZH/105
+Seeberg	47.16	7.67	BE/244
+Oberhelfenschwil	47.36	9.11	SG/1727
+Ramsen	47.71	8.81	SH/1405
+Linden	46.85	7.68	BE/246
+Perroy	46.47	6.35	VD/2228
+Aristau	47.29	8.36	AG/1908
+Bäretswil	47.34	8.86	ZH/105
+Schönenbuch	47.54	7.51	BL/1301
+Dietikon / Guggenbühl	47.40	8.41	ZH/111	Dietikon / Guggenbuehl
+Bellmund	47.11	7.25	BE/242
+Ferenbalm	46.95	7.21	BE/246
+Boncourt	47.49	7.01	JU/2603
+Uerkheim	47.30	8.02	AG/1910
+Zürich (Kreis 1) / Lindenhof	47.37	8.54	ZH/112	Zuerich (Kreis 1) / Lindenhof
+Kleinlützel	47.43	7.42	SO/1110
+Salmsach	47.55	9.37	TG/2011
+Malvaglia	46.41	8.98	TI/2102
+Fontenais	47.40	7.08	JU/2603
+Leibstadt	47.59	8.18	AG/1911
+Dübendorf / Kunklerstrasse	47.40	8.63	ZH/109	Duebendorf / Kunklerstrasse
+Adliswil / Sonnenberg	47.31	8.52	ZH/106
+Matzendorf	47.30	7.63	SO/1102
+Frauenkappelen	46.95	7.34	BE/246
+Les Ponts-de-Martel	47.00	6.73	NE/2403
+Schachen	47.32	8.47	ZH/101
+Les Breuleux	47.21	7.01	JU/2602
+Läufelfingen	47.39	7.86	BL/1304
+Oberengstringen / Zentrum	47.41	8.46	ZH/111
+Oberrüti	47.17	8.39	AG/1908
+Urdorf / Moos	47.39	8.43	ZH/111
+Mühlethurnen	46.81	7.51	BE/246	Muehlethurnen
+Unterlunkhofen	47.32	8.38	AG/1903
+Affoltern / Sonnenberg	47.28	8.46	ZH/101
+Mesocco	46.39	9.23	GR/1847
+Eichberg	47.34	9.53	SG/1723
+Andermatt	46.64	8.59	UR/400
+Rhäzüns	46.80	9.40	GR/1844	Rhaezuens
+Thalwil / Süd	47.28	8.57	ZH/106	Thalwil / Sued
+Hochwald	47.45	7.64	SO/1104
+Laax	46.80	9.26	GR/1850
+Wädenswil / Eichweid	47.22	8.67	ZH/106	Waedenswil / Eichweid
+Wyssachen	47.08	7.83	BE/244
+Au / Unter-Dorf	47.25	8.63	ZH/106
+Sulz	47.54	8.79	ZH/110
+Grüsch	46.98	9.65	GR/1849	Gruesch
+Trun	46.74	8.99	GR/1850
+Celerina	46.51	9.86	GR/1846
+Schlieren / Boden	47.40	8.46	ZH/111
+Salgesch	46.31	7.57	VS/2306
+Travers	46.94	6.68	NE/2406
+Emmetten	46.96	8.51	NW/700
+Stalden	46.23	7.87	VS/2313
+Wülflingen (Kreis 6) / Niederfeld	47.51	8.68	ZH/110	Wuelflingen (Kreis 6) / Niederfeld
+Dorf	47.24	8.74	ZH/107
+Praroman	46.75	7.18	FR/1004
+Flurlingen	47.68	8.63	ZH/102
+Wildhaus	47.21	9.35	SG/1727
+Mühlehalde	47.28	8.53	ZH/106	Muehlehalde
+Merlischachen	47.07	8.41	SZ/504
+Dietikon / Schönenwerd	47.40	8.43	ZH/111	Dietikon / Schoenenwerd
+Radelfingen	47.02	7.27	BE/243
+Wikon	47.26	7.97	LU/315
+Häggenschwil	47.49	9.34	SG/1721
+Richterswil / Dorfkern	47.21	8.71	ZH/106
+Sulz	47.54	8.10	AG/1906
+Churwalden	46.78	9.54	GR/1848
+Schlieren / Freiestrasse	47.40	8.44	ZH/111
+Liesberg	47.40	7.43	BL/1302
+Palézieux	46.54	6.84	VD/2226
+Zuoz	46.60	9.96	GR/1846
+Sankt Peterzell	47.32	9.18	SG/1727
+Schlieren / Zentrum	47.40	8.45	ZH/111
+Esslingen	47.28	8.71	ZH/109
+Varen	46.32	7.61	VS/2306
+Cugnasco	46.17	8.92	TI/2104
+Apples	46.55	6.43	VD/2227
+Glovelier	47.34	7.21	JU/2601
+Mauensee	47.17	8.07	LU/314
+Meinisberg	47.16	7.35	BE/242
+Oron-la-Ville	46.57	6.83	VD/2226
+Champéry	46.18	6.87	VS/2308
+Lumino	46.23	9.06	TI/2101
+Bettingen	47.57	7.66	BS/1200
+Arzo	45.88	8.94	TI/2106
+Beatenberg	46.70	7.79	BE/250
+Gutenswil	47.38	8.72	ZH/109
+Dürrenäsch	47.32	8.16	AG/1907
+Buttwil	47.27	8.31	AG/1908
+Seen (Kreis 3) / Waldegg	47.48	8.76	ZH/110
+Choulex	46.22	6.23	GE/2500
+Orvin	47.16	7.21	BE/241
+Haag (Rheintal)	47.21	9.49	SG/1724
+Thundorf	47.55	8.96	TG/2012
+Welschenrohr	47.28	7.53	SO/1102
+Nänikon / Nänikon (Dorfkern)	47.37	8.69	ZH/109	Naenikon / Naenikon (Dorfkern)
+Männedorf / Ausserfeld	47.25	8.71	ZH/107	Maennedorf / Ausserfeld
+Les Brenets	47.07	6.70	NE/2403
+Lavertezzo	46.26	8.84	TI/2104
+Leuzigen	47.17	7.46	BE/243
+Courtelary	47.18	7.07	BE/241
+Langnau / Vitaquartier	47.29	8.54	ZH/106
+Tamins	46.83	9.41	GR/1844
+Baltschieder	46.31	7.87	VS/2313
+Charrat	46.12	7.13	VS/2307
+Blumenstein	46.74	7.52	BE/247
+Kloten / Spitz	47.44	8.59	ZH/103
+Luzein	46.92	9.76	GR/1849
+Brusio	46.26	10.12	GR/1842
+Kilchberg / Bächler-Stocken	47.33	8.54	ZH/106	Kilchberg / Baechler-Stocken
+Niederglatt / Niederglatt (Dorfkern)	47.49	8.50	ZH/104
+Obfelden / Toussen	47.27	8.43	ZH/101
+Ganterschwil	47.38	9.09	SG/1727
+Zürich (Kreis 11) / Schwandenholz	47.42	8.52	ZH/112	Zuerich (Kreis 11) / Schwandenholz
+Seglingen	47.57	8.52	ZH/103
+Zürich (Kreis 12) / Auzelg	47.42	8.57	ZH/112	Zuerich (Kreis 12) / Auzelg
+Uhwiesen	47.67	8.64	ZH/102
+Richterswil / Burghalde	47.21	8.69	ZH/106
+Greifensee / Pfisterhölzli	47.36	8.69	ZH/109	Greifensee / Pfisterhoelzli
+Melano	45.92	8.98	TI/2105
+Jenaz	46.93	9.71	GR/1849
+Schlieren / Kamp	47.39	8.44	ZH/111
+Meierskappel	47.12	8.44	LU/312
+Salvan	46.12	7.02	VS/2310
+Oberengstringen / Rauchacher	47.41	8.46	ZH/111
+Adliswil / Tal	47.31	8.53	ZH/106
+Löhningen	47.70	8.55	SH/1401	Loehningen
+Tanay	46.35	6.83	VS/2308
+Kandersteg	46.49	7.67	BE/249
+Gryon	46.27	7.06	VD/2221
+Regensdorf / Feldblumen-Riedthofstrasse	47.44	8.47	ZH/104
+Effretikon / Rikon	47.43	8.69	ZH/110
+Luchsingen	46.97	9.04	GL/800
+Muolen	47.52	9.32	SG/1721
+Grand-Savagnier	47.05	6.95	NE/2405
+Kriegstetten	47.17	7.60	SO/1106
+Saas-Grund	46.12	7.94	VS/2313
+Hofstetten	47.48	8.51	ZH/104
+Erlach	47.04	7.10	BE/243
+Rue	46.62	6.82	FR/1002
+Hinteregg	47.31	8.68	ZH/109
+Kindhausen / Kindhausen (Dorf)	47.41	8.68	ZH/109
+Heitenried	46.83	7.30	FR/1006
+Le Vaud	46.48	6.24	VD/2228
+Les Bois	47.18	6.90	JU/2602
+Obfelden / Oberlunnern	47.26	8.42	ZH/101
+Aire-la-Ville	46.19	6.04	GE/2500
+Oberschrot	46.74	7.28	FR/1006
+Kleinandelfingen	47.60	8.68	ZH/102
+Villaz-Saint-Pierre	46.72	6.96	FR/1002
+Trélex	46.42	6.21	VD/2228
+Regensdorf / Obstgarten	47.43	8.47	ZH/104
+Zürich (Kreis 1) / City	47.37	8.54	ZH/112	Zuerich (Kreis 1) / City
+Waldenburg	47.38	7.75	BL/1305
+Linthal	46.92	9.00	GL/800
+Wegenstetten	47.50	7.93	AG/1909
+Schwerzenbach / Blatten	47.38	8.65	ZH/109
+Knonau	47.22	8.46	ZH/101
+Mönchaltorf / Dorf	47.30	8.72	ZH/109	Moenchaltorf / Dorf
+Grossacker/Opfikon	47.43	8.58	ZH/103
+Kappelen	47.06	7.27	BE/243
+Elsau-Räterschen / Räterschen	47.50	8.80	ZH/110	Elsau-Raeterschen / Raeterschen
+Pura	45.99	8.87	TI/2105
+Neudorf	47.18	8.21	LU/314
+Trachselwald	47.02	7.74	BE/245
+Birchwil	47.45	8.63	ZH/103
+Stetten	47.74	8.66	SH/1402
+Greifensee / Müllerwis / Seilerwis	47.37	8.68	ZH/109	Greifensee / Muellerwis / Seilerwis
+Cartigny	46.17	6.02	GE/2500
+Gravesano	46.04	8.92	TI/2105
+Wittnau	47.48	7.98	AG/1906
+Dübendorf / Wasserfurren	47.39	8.61	ZH/109	Duebendorf / Wasserfurren
+Mézières	46.68	6.93	FR/1002
+Staffelbach	47.28	8.04	AG/1910
+Burgistein	46.78	7.50	BE/247
+Rechthalten	46.77	7.24	FR/1006
+Courgevaux	46.91	7.11	FR/1005
+Zernez	46.70	10.09	GR/1843
+Langenbruck	47.35	7.77	BL/1305
+Stettfurt	47.53	8.95	TG/2012
+Höri	47.51	8.51	ZH/103	Hoeri
+Kollbrunn / Kollbrunn (Dorfkern)	47.46	8.77	ZH/110
+Tegerfelden	47.56	8.29	AG/1911
+Uetikon / Grossdorf	47.27	8.68	ZH/107
+Regensdorf / Hofacher-Geeren	47.44	8.46	ZH/104
+Dürrenroth	47.09	7.79	BE/245
+Bäriswil	47.02	7.53	BE/246
+Küsnacht / Schiedhalden	47.32	8.59	ZH/107	Kuesnacht / Schiedhalden
+Dürnten	47.28	8.84	ZH/105
+Langrickenbach	47.59	9.25	TG/2013
+Bottens	46.62	6.66	VD/2223
+Bauma	47.37	8.88	ZH/108
+Turtmann	46.30	7.70	VS/2306
+Schwerzenbach / Chimli	47.39	8.66	ZH/109
+Dübendorf / Sonnenberg	47.39	8.63	ZH/109	Duebendorf / Sonnenberg
+Messen	47.09	7.45	SO/1103
+Seuzach Dorf / Breite-Weid	47.53	8.73	ZH/110
+Goldingen	47.26	8.96	SG/1726
+Kloten / Hostrass	47.45	8.59	ZH/103
+Verscio	46.18	8.73	TI/2104
+Urdorf / Oberurdorf	47.38	8.42	ZH/111
+Ependes	46.75	7.15	FR/1004
+Vals Platz	46.62	9.18	GR/1850
+Vorderthal	47.12	8.90	SZ/505
+Buus	47.51	7.86	BL/1304
+Fiesch	46.40	8.14	VS/2304
+Himmelried	47.42	7.60	SO/1110
+Bodio	46.38	8.91	TI/2103
+Evionnaz	46.18	7.02	VS/2307
+Morgins	46.24	6.85	VS/2308
+Yens	46.52	6.42	VD/2227
+Cudrefin	46.96	7.02	VD/2222
+Geroldswil / Huebwiesen	47.42	8.41	ZH/111
+Kandergrund	46.56	7.66	BE/249
+Osogna	46.31	8.99	TI/2107
+Zeihen	47.48	8.09	AG/1906
+Lommis	47.52	9.00	TG/2014
+La Sagne	47.05	6.81	NE/2402
+Semsales	46.57	6.93	FR/1007
+Seuzach Dorf / Hochgrüt-Scheidweg	47.53	8.73	ZH/110	Seuzach Dorf / Hochgruet-Scheidweg
+Büren an der Aare	47.14	7.37	BE/243
+Kloten / Bramen	47.44	8.58	ZH/103
+Lignières	47.08	7.07	NE/2404
+Greifensee / Ocht	47.37	8.68	ZH/109
+Au / Ober-Ort/Gwad	47.24	8.66	ZH/106
+Affoltern / Butzen	47.28	8.46	ZH/101
+Aeugst / Aeugst (Dorf)	47.27	8.49	ZH/101
+Hundwil	47.36	9.32	AR/1501
+Eglisau	47.58	8.52	ZH/103
+Plasselb	46.73	7.25	FR/1006
+Silvaplana	46.46	9.80	GR/1846
+Spiringen	46.87	8.73	UR/400
+Morschach	46.98	8.62	SZ/506
+Adlikon	47.45	8.47	ZH/104
+Reutigen	46.69	7.62	BE/247
+Arogno	45.96	8.98	TI/2105
+Mühlau	47.23	8.39	AG/1908
+Dietikon / Fondli	47.41	8.39	ZH/111
+Gettnau	47.14	7.97	LU/315
+Giornico	46.40	8.87	TI/2103
+Arni	46.94	7.66	BE/246
+Gerzensee	46.84	7.55	BE/246
+Savognin	46.60	9.60	GR/1841
+Ossingen	47.61	8.73	ZH/102
+Gingins	46.41	6.18	VD/2228
+Schnottwil	47.11	7.39	SO/1103
+Beinwil	47.26	8.21	AG/1905
+Wuppenau	47.50	9.11	TG/2015
+Wäldi	47.63	9.10	TG/2013
+Hermance	46.30	6.24	GE/2500
+Birrwil	47.29	8.20	AG/1905
+Illnau / Ober-Illnau	47.41	8.72	ZH/108
+Wülflingen (Kreis 6) / Weinberg	47.51	8.70	ZH/110	Wuelflingen (Kreis 6) / Weinberg
+Dietwil	47.15	8.39	AG/1908
+Oberengstringen / Kirchweg	47.41	8.47	ZH/111
+Niederbuchsiten	47.30	7.77	SO/1101
+Adliswil / Wacht	47.31	8.53	ZH/106
+Gsteig	46.67	7.87	BE/250
+Flaach	47.58	8.61	ZH/102
+Haldenstein	46.88	9.53	GR/1848
+Hegnau / Im Zentrum	47.39	8.68	ZH/109
+Elgg / Neu-Elgg	47.50	8.86	ZH/110
+Affoltern / Goldiger Berg	47.28	8.45	ZH/101
+Maisprach	47.52	7.85	BL/1304
+Baulmes	46.79	6.52	VD/2224
+Hendschiken	47.39	8.22	AG/1907
+Kesswil	47.59	9.32	TG/2011
+Erschwil	47.37	7.54	SO/1110
+Gilly	46.46	6.30	VD/2228
+Miège	46.31	7.55	VS/2311
+Siviriez	46.66	6.88	FR/1002
+Hemberg	47.30	9.18	SG/1727
+Oberweningen	47.50	8.41	ZH/104
+Bärschwil	47.38	7.47	SO/1110
+Iserables	46.16	7.24	VS/2307
+Vaulruz	46.62	6.99	FR/1003
+Villeret	47.16	7.02	BE/241
+Dübendorf / Im Zwinggarten	47.40	8.62	ZH/109	Duebendorf / Im Zwinggarten
+Dübendorf / Eglishölzli	47.41	8.63	ZH/109	Duebendorf / Eglishoelzli
+Lauerz	47.03	8.58	SZ/506
+Urdorf / Zentrum	47.39	8.42	ZH/111
+Brunnadern	47.34	9.13	SG/1727
+Schangnau	46.83	7.86	BE/245
+Aesch	47.26	8.24	LU/313
+Cheyres	46.81	6.79	FR/1001
+Seen (Kreis 3) / Sennhof	47.47	8.76	ZH/110
+Wölflinswil	47.46	8.00	AG/1906	Woelflinswil
+Rougemont	46.49	7.21	VD/2230
+Augst	47.54	7.71	BL/1303
+Herdern	47.60	8.91	TG/2012
+Urdorf / Baumgarten	47.38	8.42	ZH/111
+Wallisellen / Hof	47.41	8.60	ZH/103
+Hausen / Heisch	47.25	8.53	ZH/101
+Bercher	46.69	6.71	VD/2223
+Greppen	47.05	8.43	LU/312
+Oberkempten	47.33	8.82	ZH/105
+Steinerberg	47.05	8.59	SZ/506
+Hombrechtikon / Tobel	47.25	8.78	ZH/107
+Rebwies	47.35	8.59	ZH/107
+Weiach	47.56	8.43	ZH/104
+Adliswil / Wanneten	47.30	8.52	ZH/106
+Grono	46.25	9.15	GR/1847
+Urdorf / Fadmatt	47.38	8.43	ZH/111
+Cornol	47.41	7.16	JU/2603
+Boppelsen	47.47	8.41	ZH/104
+Krattigen	46.66	7.73	BE/249
+Dörflingen	47.71	8.72	SH/1402	Doerflingen
+Assens	46.61	6.62	VD/2223
+Ursenbach	47.14	7.77	BE/244
+Yvorne	46.33	6.96	VD/2221
+Niederglatt / Nöschikon	47.50	8.49	ZH/104	Niederglatt / Noeschikon
+Ufhusen	47.12	7.90	LU/315
+Aesch	47.34	8.44	ZH/111
+Oberönz	47.18	7.69	BE/244
+Sand	47.44	8.48	ZH/104
+Genestrerio	45.85	8.96	TI/2106
+Stadel	47.53	8.46	ZH/104
+Leissigen	46.65	7.78	BE/250
+Roche	46.36	6.93	VD/2221
+Winkel	47.49	8.55	ZH/103
+Glattbrugg / Zentrum Müllacker	47.43	8.57	ZH/103	Glattbrugg / Zentrum Muellacker
+Scharans	46.72	9.46	GR/1851
+Intragna	46.18	8.70	TI/2104
+Oberstammheim	47.63	8.80	ZH/102
+Zuzgen	47.53	7.90	AG/1909
+Arbaz	46.28	7.39	VS/2312
+Dällikon / Sytenacher	47.44	8.44	ZH/104	Daellikon / Sytenacher
+Därstetten	46.66	7.49	BE/249
+Oberhasli / Birch	47.47	8.50	ZH/104
+Rekingen	47.57	8.32	AG/1911
+Tecknau	47.45	7.88	BL/1304
+Adliswil / Büchel	47.30	8.52	ZH/106	Adliswil / Buechel
+Kilchberg / Schwanden	47.32	8.55	ZH/106
+Dübendorf / Birchlen	47.40	8.61	ZH/109	Duebendorf / Birchlen
+Rikon / Rikon (Dorfkern)	47.45	8.80	ZH/110
+Uitikon / Waldegg	47.36	8.46	ZH/111
+Ballaigues	46.73	6.41	VD/2224
+Bülach / Chröpfli	47.53	8.55	ZH/103	Buelach / Chroepfli
+Oberbalm	46.87	7.40	BE/246
+Schlossrued	47.29	8.09	AG/1910
+Sent	46.82	10.34	GR/1843
+Hüttlingen	47.58	8.98	TG/2012
+Hornussen	47.50	8.06	AG/1906
+Twann	47.09	7.16	BE/242
+Oberengstringen / Eggbühl	47.41	8.47	ZH/111	Oberengstringen / Eggbuehl
+Pampigny	46.58	6.43	VD/2227
+Cordast	46.88	7.15	FR/1005
+Sorens	46.67	7.05	FR/1003
+Küblis	46.91	9.78	GR/1849	Kueblis
+Schibler	47.49	8.45	ZH/104
+Sils im Domleschg	46.70	9.45	GR/1851
+Borex	46.38	6.18	VD/2228
+Eysins	46.38	6.21	VD/2228
+Täsch	46.07	7.78	VS/2313
+Weiach / Weiach (Dorfkern)	47.56	8.44	ZH/104
+Oberglatt / Bellen-Grafschaft	47.48	8.52	ZH/104
+Mörigen	47.09	7.21	BE/242
+Fahrweid (nördl. Teil)	47.41	8.41	ZH/111	Fahrweid (noerdl. Teil)
+Oberwinterthur (Kreis 2) / Hegmatten	47.51	8.76	ZH/110
+Gordevio	46.23	8.74	TI/2108
+Uetikon / Chlidorf	47.26	8.68	ZH/107
+Dübendorf / Stägenbuck	47.40	8.62	ZH/109	Duebendorf / Staegenbuck
+Hettlingen / Dorfkern	47.55	8.71	ZH/110
+Môtiers	46.91	6.61	NE/2406
+Riedt	47.50	8.47	ZH/104
+Horgen / Käpfnach	47.25	8.61	ZH/106	Horgen / Kaepfnach
+Bülach / Herti	47.52	8.54	ZH/103	Buelach / Herti
+Zimmerwald	46.88	7.48	BE/246
+Gelfingen	47.21	8.27	LU/313
+Thalheim	47.44	8.10	AG/1904
+Bitsch	46.34	8.01	VS/2301
+Andeer	46.60	9.43	GR/1851
+Bottenwil	47.28	8.01	AG/1910
+Le Bouveret	46.38	6.86	VS/2308
+Dübendorf / Heugatterstrasse	47.40	8.61	ZH/109	Duebendorf / Heugatterstrasse
+Müstair	46.63	10.45	GR/1843	Muestair
+Novaggio	46.01	8.86	TI/2105
+Effretikon / Brandenriet / Vogelsang	47.42	8.69	ZH/108
+Termen	46.33	8.02	VS/2301
+Contone	46.15	8.93	TI/2104
+Dübendorf / Zelgli	47.39	8.61	ZH/109	Duebendorf / Zelgli
+Sembrancher	46.08	7.15	VS/2303
+Oberiberg	47.04	8.78	SZ/506
+Wil	47.60	8.51	ZH/103
+Ebmatingen / Bachtobel	47.35	8.64	ZH/109
+Adliswil / Buttenau	47.30	8.53	ZH/106
+Buchberg	47.57	8.56	SH/1403
+Effretikon / Moosburg	47.42	8.69	ZH/108
+Amsoldingen	46.73	7.58	BE/247
+Kirchdorf	46.82	7.55	BE/246
+Wermatswil	47.36	8.74	ZH/109
+Ecuvillens	46.76	7.08	FR/1004
+Crassier	46.37	6.16	VD/2228
+Richenthal	47.22	7.94	LU/315
+Samnaun	46.94	10.36	GR/1843
+Rümlang / Säntisstrasse-Aegler	47.45	8.53	ZH/104	Ruemlang / Saentisstrasse-Aegler
+Seuzach Dorf / Brandbüel	47.54	8.74	ZH/110	Seuzach Dorf / Brandbueel
+Rünenberg	47.43	7.88	BL/1304
+Montricher	46.60	6.38	VD/2227
+Rietgrabenhang	47.42	8.58	ZH/103
+Gondiswil	47.15	7.87	BE/244
+Unterschächen	46.86	8.77	UR/400
+Langwiesen	47.68	8.66	ZH/102
+Densbüren	47.45	8.05	AG/1901	Densbueren
+Hagenbuch	47.52	8.89	ZH/110
+Obersaxen	46.75	9.10	GR/1850
+Boudevilliers	47.03	6.89	NE/2405
+Dänikon / Bifang	47.45	8.41	ZH/104	Daenikon / Bifang
+Grandcour	46.87	6.93	VD/2222
+Agarn	46.30	7.66	VS/2306
+Dübendorf / Frickenbuck	47.39	8.63	ZH/109	Duebendorf / Frickenbuck
+Kiesen	46.82	7.58	BE/246
+Illgau	46.99	8.73	SZ/506
+Buchs / Zürcherstrasse	47.46	8.44	ZH/104	Buchs / Zuercherstrasse
+Dietikon / Rütematt	47.39	8.40	ZH/111	Dietikon / Ruetematt
+Saint-Martin	46.17	7.44	VS/2305
+Adliswil / Lebern	47.32	8.53	ZH/106
+Urdorf / Nieder-Urdorf	47.39	8.42	ZH/111
+Dietikon / Unterdorf	47.41	8.41	ZH/111
+Leutwil	47.31	8.17	AG/1905
+Veytaux	46.42	6.93	VD/2230
+Bretzwil	47.40	7.65	BL/1305
+Courtedoux	47.41	7.04	JU/2603
+Jenins	47.00	9.56	GR/1845
+Töss (Kreis 4) / Steig	47.47	8.70	ZH/110	Toess (Kreis 4) / Steig
+Regensdorf / Hubacher	47.43	8.46	ZH/104
+Seen (Kreis 3) / Sonnenberg	47.49	8.77	ZH/110
+Urdorf / Heidenkeller	47.38	8.43	ZH/111
+Gächlingen	47.70	8.50	SH/1401
+Lully VD	46.51	6.46	VD/2227
+Les Verrières	46.90	6.48	NE/2406
+Sils-Segl Maria	46.43	9.76	GR/1846
+Embrach / Bächli	47.51	8.60	ZH/103	Embrach / Baechli
+Niederweningen	47.51	8.38	ZH/104
+Obfelden / Bickwil	47.27	8.42	ZH/101
+San Vittore	46.24	9.11	GR/1847
+Bubikon / Station	47.27	8.82	ZH/105
+Dübendorf / Aesch	47.39	8.63	ZH/109	Duebendorf / Aesch
+Gampelen	47.01	7.06	BE/243
+Elm	46.92	9.17	GL/800
+Erlenbach / links des Dorfbachs unterhalb Bahnlinie	47.30	8.59	ZH/107
+Rovio	45.93	8.99	TI/2105
+Liddes	45.99	7.19	VS/2303
+Schönholzerswilen	47.52	9.14	TG/2015
+Schwaderloch	47.59	8.14	AG/1906
+Saas im Prättigau	46.91	9.81	GR/1849	Saas im Praettigau
+La Brévine	46.98	6.61	NE/2403
+Fahrni	46.79	7.66	BE/247
+Gempen	47.48	7.66	SO/1104
+Concise	46.85	6.72	VD/2224
+Saint-Gingolph	46.39	6.81	VS/2308
+Dübendorf / Gfenn	47.39	8.65	ZH/109	Duebendorf / Gfenn
+Maggia	46.25	8.71	TI/2108
+Bülach / Grossstein	47.52	8.53	ZH/103	Buelach / Grossstein
+Abtwil	47.42	9.32	SG/1721
+Oetwil / Zelgliacker	47.27	8.72	ZH/107
+Adetswil	47.34	8.84	ZH/105
+Lully	46.83	6.85	FR/1001
+Rümlang / Huebacher	47.45	8.53	ZH/104	Ruemlang / Huebacher
+Laconnex	46.16	6.03	GE/2500
+Lindau	47.44	8.67	ZH/108
+Malix	46.81	9.53	GR/1848
+Kilchberg / Hornhalden	47.33	8.54	ZH/106
+Courtemaîche	47.46	7.05	JU/2603
+Scheuren	47.32	8.66	ZH/109
+Zürich (Kreis 1) / Hochschulen	47.37	8.55	ZH/112	Zuerich (Kreis 1) / Hochschulen
+Morcote	45.92	8.92	TI/2105
+Bürchen	46.28	7.82	VS/2309
+Hüntwangen	47.60	8.49	ZH/103
+Rickenbach	47.55	8.80	ZH/110
+Widum	47.33	8.79	ZH/105
+Hombrechtikon / Bochslen	47.25	8.78	ZH/107
+Schlieren / Pflugstrasse	47.40	8.44	ZH/111
+Hegnau / Alt-Hegnau	47.39	8.67	ZH/109
+Morbio Superiore	45.86	9.02	TI/2106
+Bursins	46.45	6.29	VD/2228
+Scanfs	46.61	9.98	GR/1846
+Bogis-Bossey	46.35	6.17	VD/2228
+Ober-Ohringen	47.53	8.71	ZH/110
+Vufflens-le-Château	46.53	6.47	VD/2227
+Schwerzenbach / Chropfacher	47.38	8.66	ZH/109
+Unterstammheim	47.64	8.79	ZH/102
+Gletterens	46.89	6.94	FR/1001
+Hombrechtikon / Grossacher	47.25	8.78	ZH/107
+Lalden	46.30	7.90	VS/2313
+Oberembrach	47.49	8.62	ZH/103
+Winterberg	47.46	8.69	ZH/108
+Holderbank	47.33	7.75	SO/1102
+Lostallo	46.31	9.20	GR/1847
+Capolago	45.90	8.98	TI/2106
+Doppleschwand	47.02	8.06	LU/316
+Uffikon	47.21	8.02	LU/315
+Dompierre	46.85	6.99	FR/1001
+Küsnacht / Allmend	47.31	8.60	ZH/107	Kuesnacht / Allmend
+Unterwasser	47.20	9.31	SG/1727
+Winikon	47.24	8.05	LU/314
+Nods	47.11	7.08	BE/241
+Saint-Ursanne	47.36	7.15	JU/2603
+Céligny	46.35	6.20	GE/2500
+Ayer	46.18	7.60	VS/2311
+Champagne	46.83	6.66	VD/2224
+Gollion	46.59	6.51	VD/2227
+Pfeffikon	47.25	8.18	LU/314
+Soral	46.14	6.04	GE/2500
+Blauen	47.45	7.52	BL/1302
+Rümikon	47.50	8.79	ZH/110	Ruemikon
+Gals	47.03	7.05	BE/243
+Heiligenschwendi	46.75	7.68	BE/247
+Gorduno	46.22	9.03	TI/2101
+Ronco sopra Ascona	46.15	8.73	TI/2104
+Arconciel	46.75	7.12	FR/1004
+Birmensdorf / Haslen	47.36	8.46	ZH/111
+Lajoux	47.28	7.14	JU/2602
+Merishausen	47.76	8.61	SH/1403
+Daillens	46.62	6.55	VD/2223
+Gurtnellen	46.74	8.63	UR/400
+Habkern	46.73	7.86	BE/250
+Coeuve	47.45	7.10	JU/2603
+Hettlingen / Gübel	47.55	8.72	ZH/110	Hettlingen / Guebel
+Bavois	46.68	6.57	VD/2224
+Engi	46.98	9.15	GL/800
+Buckten	47.41	7.84	BL/1304
+Fahrweid (nördl. Teil) / Fahrweid	47.41	8.42	ZH/111	Fahrweid (noerdl. Teil) / Fahrweid
+Liebistorf	46.91	7.20	FR/1005
+Schottikon	47.50	8.82	ZH/110
+San Nazzaro	46.13	8.80	TI/2104
+Bannwil	47.24	7.74	BE/244
+Landiswil	46.96	7.68	BE/246
+Breitenmatt	47.28	8.88	ZH/105
+Regensdorf / Zentrum	47.43	8.47	ZH/104
+Lohn	47.76	8.67	SH/1402
+Dorénaz	46.15	7.04	VS/2310
+Vira	46.14	8.84	TI/2104
+Oberrieden / See	47.27	8.58	ZH/106
+Sessa	46.00	8.82	TI/2105
+Ochlenberg	47.15	7.74	BE/244
+Autigny	46.74	7.02	FR/1004
+Uitikon / Uitikon (Dorfkern)	47.37	8.45	ZH/111
+Walterswil	47.11	7.78	BE/244
+Haslen	47.37	9.37	AI/1600
+Uitikon / Halde	47.37	8.46	ZH/111
+Buchs / Ringstrasse	47.45	8.44	ZH/104
+Fahrweid (südl. Teil)	47.41	8.41	ZH/111	Fahrweid (suedl. Teil)
+Buttes	46.89	6.55	NE/2406
+Seelisberg	46.97	8.59	UR/400
+Faoug	46.91	7.08	VD/2222
+Fläsch	47.03	9.51	GR/1845	Flaesch
+Presinge	46.22	6.26	GE/2500
+Brüttelen	47.02	7.15	BE/243
+Colla	46.09	9.05	TI/2105
+Cresciano	46.28	9.00	TI/2107
+Mammern	47.65	8.92	TG/2012
+Siselen	47.03	7.19	BE/243
+Zwillikon	47.29	8.43	ZH/101
+Bonfol	47.48	7.15	JU/2603
+Galmiz	46.95	7.16	FR/1005
+Granges	46.76	6.89	VD/2222
+Lamboing	47.12	7.13	BE/241
+Laubisser	47.45	8.48	ZH/104
+Grandvillard	46.54	7.09	FR/1003
+Jaun	46.61	7.28	FR/1003
+Niedergesteln	46.31	7.78	VS/2309
+Barberêche	46.86	7.16	FR/1005
+Erlenbach / rechts des Dorfbachs unterhalb Bahnlinie	47.31	8.59	ZH/107
+Goumoens-la-Ville	46.66	6.60	VD/2223
+Bözen	47.50	8.08	AG/1906
+Rifferswil	47.24	8.50	ZH/101
+Effingen	47.49	8.10	AG/1904
+Marthalen / Dorfkern	47.63	8.65	ZH/102
+Benken	47.65	8.65	ZH/102
+Geroldswil / Haslern	47.42	8.42	ZH/111
+Steinmaur / Nieder-Steinmaur	47.49	8.45	ZH/104
+Bellerive	46.92	7.02	VD/2222
+Oetwil / Vogelsang	47.27	8.73	ZH/107
+Thierrens	46.70	6.76	VD/2223
+Wiesendangen / Steinegg	47.53	8.78	ZH/110
+Gockhausen / Meisenrain	47.38	8.60	ZH/109
+Bülach / Altstadt	47.52	8.54	ZH/103	Buelach / Altstadt
+Kehlhof	47.23	8.74	ZH/107
+Bullet	46.83	6.55	VD/2224
+Saint-Sulpice	46.91	6.56	NE/2406
+Bückler-Dörnler	47.51	8.52	ZH/103	Bueckler-Doernler
+Albeuve	46.52	7.06	FR/1003
+Staldenried	46.23	7.88	VS/2313
+Geroldswil / Bergacker	47.43	8.41	ZH/111
+Stampa	46.34	9.59	GR/1846
+Zullwil	47.39	7.60	SO/1110
+Adliswil / Sihlhof	47.32	8.52	ZH/106
+Chevenez	47.39	7.00	JU/2603
+Dübendorf / Meiershofstrasse	47.40	8.61	ZH/109	Duebendorf / Meiershofstrasse
+Maracon	46.55	6.87	VD/2226
+Herbetswil	47.30	7.59	SO/1102
+Brienzwiler	46.75	8.10	BE/250
+Mund	46.32	7.94	VS/2301
+Fideris	46.92	9.74	GR/1849
+Wengi	47.08	7.40	BE/243
+Vendlincourt	47.45	7.15	JU/2603
+Weid (bei Adetswil)	47.34	8.85	ZH/105
+Oberwinterthur (Kreis 2) / Grüze	47.50	8.76	ZH/110	Oberwinterthur (Kreis 2) / Grueze
+Laupen	47.27	8.93	ZH/105
+Magglingen	47.14	7.21	BE/242
+Saicourt	47.24	7.21	BE/241
+Léchelles	46.83	7.02	FR/1001
+Trüllikon	47.64	8.69	ZH/102
+Ebmatingen / Lebern	47.35	8.64	ZH/109
+Gnosca	46.23	9.02	TI/2101
+Hombrechtikon / Eichberg	47.25	8.77	ZH/107
+Wernetshausen	47.30	8.86	ZH/105
+Schlieren / Halde	47.40	8.46	ZH/111
+Siglistorf	47.54	8.38	AG/1911
+Saint-Livres	46.51	6.39	VD/2227
+Villars-Burquin	46.85	6.63	VD/2224
+Neu-Rheinau	47.63	8.61	ZH/102
+Alpthal	47.07	8.72	SZ/506
+Falera	46.80	9.23	GR/1850
+Mastrils	46.97	9.54	GR/1845
+Cagiallo	46.07	8.97	TI/2105
+Dübendorf / Neuhausstrasse	47.40	8.62	ZH/109	Duebendorf / Neuhausstrasse
+Isenthal	46.91	8.56	UR/400
+Trasadingen	47.67	8.43	SH/1406
+Mervelier	47.34	7.50	JU/2601
+Alberswil	47.15	8.00	LU/315
+Hemmental	47.73	8.59	SH/1403
+Embrach / Ebnet	47.52	8.59	ZH/103
+Kilchberg / Bendlikon	47.32	8.55	ZH/106
+Pilgerhof	47.27	8.87	ZH/105
+Oberhittnau	47.36	8.82	ZH/108
+Aedermannsdorf	47.30	7.61	SO/1102
+Crémines	47.28	7.44	BE/241
+Seen (Kreis 3) / Iberg	47.46	8.78	ZH/110
+Rüschlikon / Alte Landstrasse	47.30	8.55	ZH/106	Rueschlikon / Alte Landstrasse
+Embrach / Wildbach	47.51	8.59	ZH/103
+Filzbach	47.12	9.13	GL/800
+Wiler	46.40	7.78	VS/2309
+Enney	46.57	7.08	FR/1003
+Pianezzo	46.17	9.03	TI/2101
+Dübendorf / Grüzenstrasse	47.39	8.62	ZH/109	Duebendorf / Gruezenstrasse
+Mex	46.19	7.00	VS/2310
+Bironico	46.11	8.93	TI/2105
+Bertschikon	47.32	8.76	ZH/105
+Mönchaltorf / Hohfurren	47.32	8.72	ZH/109	Moenchaltorf / Hohfurren
+Oberdürnten	47.28	8.86	ZH/105	Oberduernten
+Ponthaux	46.82	7.04	FR/1004
+Niederglatt / Grafschaft	47.49	8.50	ZH/104
+Dorf	47.57	8.65	ZH/102
+Hauteville	46.67	7.11	FR/1003
+Alchenstorf	47.12	7.64	BE/245
+Rossinière	46.47	7.08	VD/2230
+Adliswil / Sihlau	47.30	8.53	ZH/106
+Bergün	46.63	9.75	GR/1841	Berguen
+Saland	47.39	8.85	ZH/108
+Zeglingen	47.42	7.91	BL/1304
+Zumikon / Fröschgüllen	47.34	8.62	ZH/107	Zumikon / Froeschguellen
+Ligerz	47.08	7.13	BE/242
+Noiraigue	46.96	6.72	NE/2406
+Ober-Höri	47.50	8.50	ZH/103	Ober-Hoeri
+Colombier	46.56	6.47	VD/2227
+Dinhard	47.56	8.77	ZH/110
+Wasterkingen	47.59	8.47	ZH/103
+Avegno	46.21	8.75	TI/2104
+Zimikon / Rütiwies	47.38	8.67	ZH/109	Zimikon / Ruetiwies
+Altlandenberg	47.37	8.87	ZH/108
+Iragna	46.33	8.97	TI/2107
+Riedikon	47.33	8.71	ZH/109
+Perrefitte	47.28	7.34	BE/241
+Eischoll	46.29	7.78	VS/2309
+Oetwil / Oetwil an der Limmat	47.43	8.39	ZH/111
+Urdorf / Ob der Bahn	47.39	8.43	ZH/111
+Buchs / Buchs (Nord)	47.46	8.44	ZH/104
+Kleindietwil	47.15	7.79	BE/244
+La Côte-aux-Fées	46.87	6.49	NE/2406
+Törbel	46.24	7.85	VS/2313
+Beggingen	47.77	8.54	SH/1404
+Arboldswil	47.41	7.72	BL/1305
+Zürich (Kreis 7) / Looren	47.36	8.59	ZH/112	Zuerich (Kreis 7) / Looren
+Meilen / Halten	47.27	8.66	ZH/107
+Regensdorf / Watterstrasse	47.43	8.47	ZH/104
+Schlieren / Industrie Ost	47.40	8.46	ZH/111
+Jeuss	46.90	7.16	FR/1005
+Rueun	46.78	9.15	GR/1850
+Rämismühle	47.44	8.82	ZH/110
+Eriz	46.79	7.77	BE/247
+Rain	47.44	8.41	LU/313
+Schwerzenbach / Widacher	47.38	8.66	ZH/109
+Seuzach Dorf / Pünten-Ifang	47.54	8.73	ZH/110	Seuzach Dorf / Puenten-Ifang
+Seglingen / Ober-Seglingen	47.57	8.53	ZH/103
+Filisur	46.67	9.69	GR/1841
+Grafstal	47.44	8.70	ZH/108
+Noréaz	46.80	7.03	FR/1004
+Pailly	46.70	6.68	VD/2223
+Därligen	46.66	7.81	BE/250
+Ballens	46.55	6.37	VD/2227
+Saubraz	46.52	6.33	VD/2227
+Grancy	46.59	6.46	VD/2227
+Gottlieben	47.66	9.13	TG/2013
+Mollens	46.58	6.36	VD/2227
+Tiefencastel	46.66	9.58	GR/1841
+Sottens	46.66	6.74	VD/2223
+Bauen	46.94	8.58	UR/400
+Arvigo	46.30	9.11	GR/1847
+Buseno	46.27	9.11	GR/1847
+Hinterrhein	46.53	9.20	GR/1851
+Cauco	46.34	9.12	GR/1847
+Aeugst am Albis	47.27	8.49	ZH/101
+Auswil	47.14	7.83	BE/244
+Bedigliora	46.00	8.84	TI/2105
+Berolle	46.56	6.34	VD/2227
+Besenbüren	47.31	8.35	AG/1908	Besenbueren
+Biberstein	47.42	8.09	AG/1901
+Braggio	46.30	9.12	GR/1847
+Busswil bei Melchnau	47.19	7.83	BE/244
+Bünzen	47.31	8.32	AG/1908	Buenzen
+Chavannes-le-Veyron	46.61	6.45	VD/2227
+Cheseaux-Noréaz	46.78	6.67	VD/2224
+Chevilly	46.64	6.48	VD/2227
+Chéserex	46.40	6.18	VD/2228
+Corcelles-le-Jorat	46.61	6.74	VD/2222
+Cuarnens	46.63	6.44	VD/2227
+Diessenhofen	47.69	8.75	TG/2012
+Donat	46.63	9.43	GR/1851
+Ferreyres	46.66	6.49	VD/2227
+Gansingen	47.54	8.14	AG/1906
+Hohentannen	47.51	9.22	TG/2015
+Kirchleerau	47.28	8.07	AG/1910
+Kleinbösingen	46.89	7.21	FR/1005	Kleinboesingen
+Känerkinden	47.41	7.84	BL/1304	Kaenerkinden
+L'Abbaye	46.65	6.32	VD/2224
+La Chaux	46.62	6.47	VD/2227
+La Punt Chamues-ch	46.58	9.92	GR/1846
+Les Clées	46.73	6.46	VD/2224
+Matran	46.79	7.10	FR/1004
+Mauraz	46.61	6.42	VD/2227
+Moiry	46.65	6.45	VD/2227
+Münchenwiler	46.91	7.13	BE/246	Muenchenwiler
+Niedermuhlern	46.86	7.47	BE/246
+Oberhof	47.45	8.00	AG/1906
+Oberhünigen	46.88	7.66	BE/246	Oberhuenigen
+Oberkulm	47.30	8.12	AG/1905
+Orny	46.67	6.53	VD/2227
+Ostermundigen	46.96	7.49	BE/246
+Penthéréaz	46.68	6.60	VD/2223
+Pompaples	46.67	6.51	VD/2227
+Pont-la-Ville	46.70	7.11	FR/1003
+Promontogno	46.34	9.56	GR/1846
+Rochefort	46.98	6.81	NE/2401
+Rottenschwil	47.31	8.36	AG/1908
+Rueyres	46.69	6.69	VD/2223
+Röfels	47.01	9.54	GR/1845	Roefels
+Rüegsau	47.02	7.67	BE/245	Rueegsau
+Rümligen	46.83	7.50	BE/246	Ruemligen
+Rüti bei Lyssach	47.06	7.58	BE/245	Rueti bei Lyssach
+Saint Saphorin	46.47	6.80	VD/2226
+Saint-George	46.51	6.26	VD/2228
+Santa Maria in Calanca	46.26	9.14	GR/1847
+Savosa	46.02	8.94	TI/2105
+Servion	46.57	6.78	VD/2226
+St-Légier-La Chiésaz	46.47	6.87	VD/2230
+Surpierre	46.75	6.86	FR/1001
+Tenniken	47.44	7.81	BL/1304
+Tägertschi	46.88	7.59	BE/246	Taegertschi
+Uebeschi	46.74	7.56	BE/247
+Valeyres-sous-Montagny	46.80	6.61	VD/2224
+Veyras	46.30	7.54	VS/2311
+Vuarrens	46.69	6.65	VD/2223
+Vuisternens-devant-Romont	46.65	6.93	FR/1002
+Walliswil bei Niederbipp	47.24	7.69	BE/244
+Wettswil	47.34	8.48	ZH/101

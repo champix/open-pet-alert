@@ -1,0 +1,1013 @@
+=01	Uusimaa
+=01/011	Helsinki sub-region
+=01/014	Raaseporin
+=01/015	Porvoo
+=01/016	Loviisa
+=02	Southwest Finland
+=02/021	Åboland-Turunmaa
+=02/022	Salo
+=02/023	Turku
+=02/024	Vakka-Suomi
+=02/025	Loimaa
+=04	Satakunta
+=04/041	Rauma
+=04/043	Pori
+=04/044	Pohjois-Satakunta
+=05	Kanta-Häme
+=05/051	Hämeenlinna
+=05/052	Riihimäki
+=05/053	Forssa
+=06	Pirkanmaa
+=06/061	Luoteis-Pirkanmaa
+=06/063	Etelä-Pirkanmaa
+=06/064	Tampere
+=06/068	Lounais-Pirkanmaa
+=06/069	Ylä-Pirkanmaa
+=07	Paijat-Hame
+=07/071	Lahti
+=08	Kymenlaakso
+=08/081	Kouvola
+=08/082	Kotka-Hamina
+=09	South Karelia
+=09/091	Lappeenranta
+=09/093	Imatra
+=10	South Savo
+=10/101	Mikkeli
+=10/103	Savonlinna
+=10/105	Pieksämäki
+=11	North Savo
+=11/111	Ylä-Savo
+=11/112	Kuopio
+=11/113	Koillis-Savo
+=11/114	Varkaus
+=11/115	Sisä-Savo
+=12	North Karelia
+=12/122	Joensuu
+=12/124	Keski-Karjala
+=12/125	Pielisen Karjala
+=13	Central Finland
+=13/131	Jyväskylä
+=13/132	Joutsa
+=13/133	Keuruu
+=13/134	Jämsä
+=13/135	Äänekoski
+=13/138	Saarijärvi-Viitasaari
+=14	South Ostrobothnia
+=14/141	Suupohja
+=14/142	Seinäjoki
+=14/144	Kuusiokunnat
+=14/146	Järviseutu
+=15	Ostrobothnia
+=15/152	Vaasa
+=15/153	Sydösterbotten
+=15/154	Jakobstadsregionen
+=16	Central Ostrobothnia
+=16/161	Kaustinen
+=16/162	Kokkola
+=17	North Ostrobothnia
+=17/171	Oulu
+=17/173	Oulunkaari
+=17/174	Raahe
+=17/175	Haapavesi-Siikalatva
+=17/176	Nivala-Haapajärvi
+=17/177	Ylivieska
+=17/178	Koillismaa
+=18	Kainuu
+=18/181	Kehys-Kainuu
+=18/182	Kajaani
+=19	Lapland
+=19/191	Rovaniemi
+=19/192	Kemi-Tornio
+=19/193	Torniolaakso
+=19/194	Itä-Lappi
+=19/196	Tunturi-Lappi
+=19/197	Pohjois-Lappi
+Helsinki	60.17	24.94	01/011	Elsin'ki|Elsinki|Elzinki|Gel'sinki|Heilsinci|Hel'sinki|Helsenkis|Helsingfors|Helsingi|Helsingia|Helsinkis|Helsinkium|Helsinko|Helsinky|Helsinqui|Helsinquia|Helsset|Khel'sinki|Khel'sinki osh|Khelsinki|Khelzinki|Lungsod ng Helsinki|Stadi|Xelsinki|elcinki|hailasiki|he er xin ji|helasinki|helsingki|herushinki|hlsnky|hlsnqy|hlsynky|hlsynqy|hylsynky|Ħelsinki
+Espoo	60.21	24.65	01/011	Ehspoo|Esbo|Espo|ai si bo|esupo
+Tampere	61.50	23.79	06/064	Tammerfors|Tammerforsia|Tampereh|amabere|tambyry|tampele|tamprh|tan pei lei|tanpere|tmprh
+Vantaa	60.29	25.04	01/011	Vanda|Vanta|Vantania|banta|fanta|vhanta|vuanta|wan ta|wanta|wnth
+Oulu	65.01	25.47	17/171	Ooulou|Oulo|Oulu linn|Ovlu|Uleaborg|Uleoborg|Uloa|ao lu|awlu|awlw|awlw  fnland|awwlw|oullu|ouru|xow lu
+Turku	60.45	22.27	02/023	Abo|Aboa|Tourkou|Turcu|Turu|touruku|trkw|tu er ku|tu rku|tuleuku|twrkw|twrqw
+East Helsinki	60.21	25.08	01/011	Itae-Helsinki|Itja-Khelsinki|Itä-Helsinki|OEstra Helsingfors|Östra Helsingfors
+Jyväskylä	62.24	25.72	13/131	Jyvaeskylae|Granivicus|Gyvaskyla|Jiveskile|Jjuvjaskjulja|Juevaeskuelae|Juvaskula|Juveskiule|Juvjaskjulja|Jyvaeskylae linn|Jyväskylä linn|iwibeseukwille|jywaskyla|yu wei si qu lai|yuvuasukyura|ywaskwla|ywfaskwla|yybsqylh|yywaskyla
+Kuopio	62.89	27.68	11/112	Kouopio|Kuopijas|Kuopio linn|ko peiyw|ku ao pi ao|kwwbyw|kwwpyw|qwpyw
+Lahti	60.98	25.66	07/071	Lachti|Laht|Lahtis|Lakhti|Lakhty|Laxti|la he di|lah ti|lahty|lati|rahati
+Pori	61.48	21.79	04/043	Arctopolis|Berneborg|Bjoerneborg|Björneborg|Poris|Pory|bo li|bwry|poli|pwry
+Joensuu	62.60	29.76	12/122	Joehnsu|Joehnsu osh|Joehnsuu|Joensu|Joensuu linn|Jogensu|Jovensuu|Ostia Carelorum|Yoensu|jwynsw|yue en su|ywynsw
+Kouvola	60.87	26.70	08/081	Kouvol|Kouvola linn|Kovvola|ke wo la|koubolla|kouvuora|kwfwla|kwwla|kwwwwla
+Lappeenranta	61.06	28.19	09/091	Lapeehnranta|Lapeenranta|Lapenrand|Lapenranta|Lappeehnranta|Lappeenranta linn|Lappenranta|VIllmanstrand|la peng lan ta|la pu lan da|labynrnta|lapenlanta
+Vaasa	63.10	21.62	15/152	Nikolainkaupunki|Nikolaistad|Vas|Vasa|Wasa|basa|fasa|vuasa|wa sa
+Hämeenlinna	61.00	24.46	05/051	Haemeenlinna|Gjameenlinna|Haemenlidn|Hemenlina|Hämenlidn|Khameehnlinna|Khamenlinna|Khemenlina|Khjameehnlinna|Khjamenlinna|Tavastehus|Tavastum
+Seinäjoki	62.79	22.83	14/142	Seinaejoki|OEstermyra|Seinaejoki linn|Seinejokis|Seinjogi|Seinäjoki linn|Sejnejoki|Sejnjajoki|sai yi nai yue ji|seinayoki|seineyoki|synajwky
+Rovaniemi	66.50	25.69	19/191	Roavvenjarga|Robaniemi|Ronianemi|Rovanem|Rovaniehmi|Rovaniemi linn|Rovaniemis|Rovanieni|Rovanijemi|lobaniemi|luo wa nie mi|rovuaniemi
+Porvoo	60.39	25.67	01/015	Borga|Borgo|Borgoa|Porva|Porvas|Porvo|bo er wo|bwrfw|poleubo|poruvuo|pwrww
+Mikkeli	61.69	27.27	10/101	S:t Michel|Sankt Michel|St. Michel|mi kai li|mikkeri
+Salo	60.38	23.13	02/022	Sala|Salo Kapell|Salo linn|sa luo|sallo|salw|saro
+Kotka	60.47	26.95	08/082	Kotk|Kotka linn|Kotko|Ruotsinsalmi|Svensksund|ke te ka|koska|kotoka|kwtka|qwtqh
+Kokkola	63.84	23.13	16/162	Carolina Vetus|Gamla-Kargabyu|Gamla-Karlabyu|Gamla-Kergabyu|Gamlakarleby|Karleby|Kokkol|Kokkola linn|Kokola|ke ke la|kokkora|kokolla
+Järvenpää	60.47	25.09	01/011	Jaervenpaeae|Jarvenpjaa|Jarvenpjaja|Jervenpe|Traeskaenda|Träskända|jarwynpaa|yaleubenpa|yarfnba|yaruvuenpa|ye er wen pei
+Lohja	60.25	24.07	01/011	Logja|Lohja linn|Lojo|Lokh'ja|Lokhja|loheuya|luo he ya|lwhya|rohoya
+Nurmijärvi	60.46	24.81	01/011	Nurmijaervi|Nurmijaervi vald|Nurmijervi|Nurmijärvi vald|nu er mi ye er wei|nuleumiyaeleubi|nurumiyaruvui|nwrmyarfy|nwrmyawy
+Hyvinge	60.63	24.87	01/011	Hyvinkaa|Hyvinkaeae|Khjuvinkjaja
+Tuusula	60.40	25.03	01/011	Thusby|Tusby|Tusula|Tuusula vald|tousura|tu su la|tusulla|twswla
+Kirkkonummi	60.12	24.44	01/011	Kirkkonummi vald|Kirkonumi|Kyrkslaett|Kyrkslatt|ji er ke nu mi|kileukonummi|kirukkonunmi|kyrkwnwmy
+Vuosaari	60.21	25.14	01/011	Nordsjoe|Nordsjö|Vuki|Vuokki|Vuokkis|Vuosis|Vuosku|Vusa
+Rauma	61.13	21.51	04/041	Raum|Rauma linn|Raumo|Ravma|lao ma|lauma|rawma
+Kerava	60.40	25.11	01/011	Kervo|kai la wa|kelaba|keravua|krawa|kyrafa|kyrawa
+Kaarina	60.41	22.37	02/023	S:t Karins|Saint Karin|Sankt Karins|St Karins
+Nokia	61.47	23.50	06/064	Nokia by|Nokia stad|Nokija|nuo ji ya|nwkya|nwkya  fnland|nwqyh
+Kajaani	64.23	27.73	18/182	Caianeburgum|Kajaani linn|Kajana|Kajani|Kajanis|Kajauni|Kayani|Kjana|Knyaaani|Knyaani|ka ya ni|kajany
+Mellunkylä	60.23	25.10	01/011	Mellunkylae|Mellungsby|Mellunkjulja
+Kangasala	61.46	24.08	06/064	Kangasala vald|kan jia sa la|knasala
+Ylöjärvi	61.56	23.60	06/064	Yloejaervi|Juljojarvi|Ylajarvi
+Savonlinna	61.87	28.88	10/103	Nyslott|Savonlina|sa weng lin na|sabonlinna|safwnlyna|savuonrin'na
+Vartiokylä	60.22	25.10	01/011	Vartiokylae|Botby|Vartiokjulja
+Vihti	60.42	24.32	01/011	Vichtis|Vihti vald|Vikhti|fyhty|wei he di
+Riihimäki	60.74	24.78	05/052	Riihimaeki|Regimaegi|Regimägi|Rijgimjaki|Rijkhimjaki|Rikhimeki|li xi mai ji|lihimaeki|rihimaki|ryhy maky|ryhymaky
+Leppävaara	60.21	24.81	01/011	Leppaevaara|Alberga|Lebuski|Leppis|Lepuski
+Haaga	60.22	24.90	01/011	Haagis|Haga
+Kallio	60.18	24.95	01/011	Berghaell|Berghall|Kaltsi
+Raseborg	59.98	23.44	01/014	Raasepori|Raseborgs|la sai bo ge|rasepori|rasybwry
+Kaarela	60.25	24.88	01/011	Karboele|Karbole
+Herttoniemi	60.19	25.04	01/011	Hartonas|Hertonaes|Hertonas|Hertsu|Herttuaniemi|Hertunes
+Raisio	60.49	22.17	02/023	Rajsio|Reso|la yi xi ao|laisio|raishio|raysyw|rayysyw
+Hervanta	61.45	23.85	06/064	Khervanta
+Lempäälä	61.32	23.75	06/064	Lempaeaelae|Lembois|Lempaeaelae vald|Lempjaalja|Lempäälä vald|lmbala|lun pai lai
+Imatra	61.17	28.75	09/093	Imatra linn|aymatra|imateula|imatora|yi ma te la
+Sastamala	61.35	22.91	06/068
+Oulunkylä	60.23	24.96	01/011	Oulunkylae|Aggelby|Ogeli
+Raahe	64.68	24.48	17/174	Brahestad|Raache|Raage|Raahe linn|Raakhe|Rahe|Rakhe|la he|rahy
+Sibbo	60.38	25.27	01/011	Sibba|Sipoo
+Karhula	60.52	26.93	08/082	Karkhula
+Hollola	61.00	25.50	07/071	Khollola
+Matinkylä	60.16	24.74	01/011	Matinkylae|Alue 21|Masa|Mattari|Mattby
+Laajasalo	60.18	25.03	01/011	Degero|Degeroe|Degeroegard|Degerogard
+Siilinjärvi	63.08	27.67	11/112	Siilinjaervi|Sijlinujarvi|Silinjarvi|Silinjervi|sylnyarfy|sylynyarwy|xi lin ye er wei
+Pirkkala	61.46	23.63	06/064	Birkala
+Klaukkala	60.38	24.75	01/011	Klaukala|Klaukkalla|Kloevskog|Klövskog|ke lao ka la|klawkala|klawkkala|klwkala|kulaukala|kuraukara
+Mäntsälä	60.63	25.32	01/011	Maentsaelae|Maentsaelae vald|Mentsele|Mjantsjalja|Mäntsälä vald|man cai lai|mantsla
+Tornio	65.85	24.15	19/192	Duortnus|Tornea|Tornia|Tornijas|Tornijes|Tornio linn|toleunio|torunio|tuo er ni ao|twrnyw
+Valkeakoski	61.26	24.03	06/063	Valkeakoski linn|Valkeakoskis|falkyakwsky|wa er kai a ke si ji|walkyakwsky
+Lieto	60.51	22.46	02/023	Lundo
+Iisalmi	63.56	27.19	11/111	Idensalmi|Iisalmi linn|Iisalmo|Ijsalmi|Isal'mi|Isalmi|ay salmy|ayslmy|yi sa er mi
+Naantali	60.47	22.02	02/023	Nadendal|Nantali|Nodendal'|Vallis Gratiae
+Lauttasaari	60.16	24.87	01/011	Drumso|Drumsoe
+Suutarila	60.28	25.02	01/011	Skomakarboele|Skomakarböle
+Jakobstad	63.67	22.70	15/154	Jakobstadas|Pietarsaari|Pietasaari|Yakobstad|jkwbstad|ya ge bu si ta de|yakobseutadeu|yakobusutado
+Varkaus	62.32	27.87	11/114	Varghuz|farkaws|vuarukausu|wa er kao si|wrkaws|wrkws
+Kurikka	62.62	22.42	14/142
+Kemi	65.74	24.56	19/192	Giepma|Kemis|ji mi|kai mi|kymy
+Hamina	60.57	27.20	08/082	Fredericia|Fredrikshamn|Gamina|Khamina|ha mi na|hamyna
+Jämsä	61.86	25.19	13/134	Jaemsae|Jamsja|Jemse|Jjamsja|Yamsya|yamsa|yamusa|ye mu sai
+Laukaa	62.41	25.95	13/131	Lauka|Laukaa vald|Laukas|lao ka|lawka
+Myyrmäki	60.27	24.85	01/011	Myyrmaeki|Myrbacka
+Pitäjänmäki	60.22	24.86	01/011	Pitaejaenmaeki|Pitsku|Sockenbacka
+Heinola	61.21	26.04	07/071	Khejnola|Kheynola
+Espoonlahti	60.15	24.65	01/011	Esboviken|Espoonlakhti
+Äänekoski	62.60	25.73	13/135	AEaenekoski|AEaenekoski linn|Eenekoski|Ehehnekoski|Enekoski|ai nei ke si ji|anakoski|anykwsky|Äänekoski linn
+Munkkiniemi	60.20	24.88	01/011	Munkka|Munksnaes|Munksnas
+Haukipudas	65.18	25.35	17/171	Chaoukipountas|Khaukipudas|hao ji pu da si|haywkypwdas
+Pieksämäki	62.30	27.13	10/105	Pieksaemaeki|Pieksaemaeki linn|Pieksama|Pieksjamjaki|Pieksyamyaki|Pieksämäki linn|Pijeksemeki|pi ye ke sai mai ji|py ayksa maky
+Korsholm	63.11	21.68	15/152	Korsgol'm|Mustasaari
+Olari	60.17	24.73	01/011	Lari|Olars|Oltsi|Oltsu
+Anjala	60.68	26.83	08/081	Anujala
+Vammala	61.33	22.90	06/068	Vamala|Vammala linn|famla|wa ma la|wamala
+Suurmetsä	60.27	25.05	01/011	Suurmetsae|Storskog|Suurmetsja
+Forssa	60.81	23.62	05/053	Forsa|Forss|fu er sa|fwrsa
+Pohjois-Hervanta	61.45	23.85	06/064	Hervanta pohjoinen|Khervanta Pokhjoinen
+Janakkala	60.90	24.60	05/051	Janakkala vald|jnakkala|ya wei ka la
+Orimattila	60.80	25.73	07/071	Orimattila linn|ao li ma di la|awry mtyla
+Väståboland	60.30	22.30	02/021	Vaestaboland|Laensi-Turunmaa|Ljansi-Turunmaa|Länsi-Turunmaa|Parainen|Pargas
+Ylivieska	64.08	24.55	17/177	Ilivieska
+Taka-Töölö	60.18	24.92	01/011	Taka-Toeoeloe|Bortre Toeloe|Bortre Tölö
+Loimaa	60.85	23.06	02/025	Loimaa linn|Loimijoki|Lojma|Lojmaa|luo yi ma|lwyyma
+Viikki	60.22	25.02	01/011	Vik
+Kontiolahti	62.76	29.85	12/122	Kontiolagti|Kontiolahti vald|Kontiolakhti|Kontiolax|kong di ao la he di
+Kauhava	63.10	23.07	14/142	Kaugava|Kauhava linn|Kaukhava|kao ha wa
+Sörnäinen	60.19	24.97	01/011	Soernaeinen|Soerkka|Soernaes|Sörkka|Sörnäs
+Nastola	60.95	25.93	07/071
+Kuusamo	65.96	29.19	17/178	Guossan|Kouousamo|Kusamo|Kuusamo linn|ku sa mo|kwsamw|kwwsamw
+Uusikaupunki	60.80	21.41	02/024	Neostadium|Nystad|Nyustad|Usikaupunki|Usikavpunki|Uusikaupunki linn|Vasaborg|awsy kawpnky|awsykawbwnky|ushikaupunki|usikaupungki|xin kao peng ji
+Etu-Töölö	60.17	24.93	01/011	Etu-Toeoeloe|Fraemre Toeloe|Främre Tölö
+Jätkäsaari	60.16	24.92	01/011	Jaetkaesaari|Busholmen|Busis|Jaetkis|Jätkis
+Länsisatama	60.16	24.91	01/011	Laensisatama|Ljansisatama|Vaestra Hamnen|Västra Hamnen
+Ekenäs	59.97	23.43	01/014	Ekenaes|Ehkenes|Tammisaari|Tammisari
+Lovisa	60.46	26.23	01/016	Loviisa|Loviisa linn|Lovijsa|Svartkhol'm
+Tapaninkylä	60.26	25.00	01/011	Tapaninkylae|Staffansby|Tapaninkjulja
+Kempele	64.91	25.50	17/171	Kempelen
+Kontula	60.24	25.08	01/011	Gardsbacka|Kontsa
+Lapua	62.97	23.01	14/142	Lappo|la pu a|lapwa
+Martinlaakso	60.27	24.85	01/011	Martensdal
+Tapiola	60.18	24.81	01/011	Hagalund|Hagis|Taoskala|Tapla|Tappiola|Tapsa|Tapsala|Tapska|Tapsku|Tapsu|Tapsula|Tasala
+Yliskylä	60.18	25.05	01/011	Yliskylae|Juliskjulja|Uppby
+Kannelmäki	60.24	24.89	01/011	Kannelmaeki|Gamlas|Kaekimaeki|Kantsu|Käkimäki
+Pasila	60.20	24.93	01/011	Boele|Böle|Fredriksberg
+Myllypuro	60.22	25.07	01/011	Kvarnbaecken|Kvarnbäcken|Pyllymuro
+Kaukajärvi	61.47	23.88	06/064	Kaukajaervi
+Kankaanpää	61.80	22.42	04/044	Kankaanpaeae|Kankaanpjaa|kan kang pei|knkan pa
+Etelä-Haaga	60.21	24.90	01/011	Etelae-Haaga|Soedra Haga|Södra Haga
+Kauhajoki	62.43	22.18	14/141	Kaugajoki|Kauhajokis|Kaukha-Yoki|Kaukhajoki|kao ha yue ji|kauhayoki
+Ilmajoki	62.73	22.57	14/142	Il'majoki|Ilmola
+Hakunila	60.28	25.10	01/011	Hakansboele|Håkansböle|Khakunila
+Ulvila	61.43	21.87	04/043	Ulfsby|Ulfsbyu|Ulvsby|alwyla|wu er wei la
+Kalajoki	64.25	23.95	17/177	Kalagioki|Kalajoki linn|ka la yue ji|kalaywky|karayoki
+Kamppi	60.17	24.93	01/011	Kampen|Kampi
+Kiiminki	65.13	25.80	17/171	Kiminki
+Pargas	60.31	22.30	02/021	Parainen
+Liperi	62.53	29.37	12/122	Libelits|Liperi vald|li pei li
+Alppiharju	60.19	24.95	01/011	Alppikharju|Ashoejden|Åshöjden
+Hervanta luode	61.45	23.84	06/064	Khervanta Luode
+Pedersöre	63.65	22.68	15/154	Pedersoere|Pedersoere vald|Pedersoeren kunta|Pedersöre vald|Pedersören kunta|Pietarsaaren Pitaejae|Pietarsaaren Pitäjä|Pietarsaari|pei dai er se lei
+Laaksolahti	60.24	24.76	01/011	Dalsvik|Laksolakhti|Lasari
+Paimio	60.46	22.69	02/023	Pajmio|Pemar|pa yi mi ao|payymyw
+Kivistö	60.33	24.84	01/011	Kivistoe|Kiveste
+Saunalahti	60.16	24.62	01/011	Bastvik|Saunalakhti
+Eura	61.13	22.13	04/041	Ehura
+Nöykkiö	60.16	24.67	01/011	Noeykkioe|Noekae|Noeykis|Nökä|Nöykis
+Ullanlinna	60.16	24.95	01/011	Ullis|Ulrikasborg
+Pakila	60.24	24.95	01/011	Baegis|Baggboele|Baggbole|Bägis|Pakinkyla|Pakutkyla
+Alavus	62.58	23.62	14/144	Alavo
+Muurame	62.13	25.67	13/131
+Joutseno	61.12	28.51	09/091
+Kilo	60.22	24.78	01/011
+Lintuvaara	60.23	24.81	01/011	Fagelberga|Fogeli|Lindari|Lintis|Linttis
+Nivala	63.92	24.97	17/176
+Vallila	60.19	24.96	01/011	Valkka|Vallgard
+Patola	60.23	24.95	01/011	Dammen
+Hämeenkyrö	61.64	23.20	06/064	Haemeenkyroe|Haemeenkyroe vald|Hämeenkyrö vald|Khjameehnkjurjo|Tavastkyro|Tavastkyroe|hai men qu lei
+Älajärvi	63.00	23.82	14/146	AElajaervi
+Runosmäki	60.49	22.25	02/023	Runosmaeki
+Kauniainen	60.21	24.73	01/011	Grani|Grankulla|Kauniainenas|Kauniajnen|kao ni ai ning|kawny ayynn
+Liminka	64.81	25.42	17/171	Limingo
+Sotkamo	64.13	28.42	18/182	Sotkamo vald|sotokamo|suo te ka mo|swtkamw
+Pakkala	60.29	24.96	01/011
+Lieksa	63.32	30.02	12/125	Lieksa linn|lie ke sa|ly ayska|riekusa
+Hanko	59.83	22.95	01/014	Ganko|Hango|Hangoe|Khanko|han ke|hangko
+Ii	65.32	25.37	17/173	Ii vald|Iio|Ijo|yi zhen
+Pohjois-Haaga	60.23	24.90	01/011
+Masku	60.57	22.10	02/023	Masko
+Huittinen	61.18	22.70	04/043	Gujttinen|Huittineni linn|Vittis|hu yi di ning|hwytynn
+Latokartano	60.23	25.03	01/011	Ladugarden
+Linjat	60.18	24.95	01/011	112|Linjerna
+Närpes	62.47	21.34	15/153	Naerpes|Naerpesi linn|Naerpioe|Narpio|Nerpes|Nerpesos|Njarpes|Närpesi linn|nai er po si|narps
+Oulunsalo	64.93	25.41	17/171	Olulunsalo|Uleasalo|Uleasaloe
+Kitee	62.10	30.15	12/124	Kides|Kite|Kiteeh|Kiteh|ji tai
+Herttoniemenranta	60.19	25.04	01/011	Hertonaes strand|Hertonäs strand|Kherttoniemenranta
+Halikko	60.40	23.08	02/022
+Mellunmäki	60.24	25.12	01/011	Mellunmaeki|Mellungsbacka
+Vanha munkkiniemi	60.20	24.88	01/011	301|Gamla munksnaes|Gamla munksnäs|Vankha Munkkiniemi
+Punavuori	60.16	24.94	01/011	Roedbergen|Roeoeperi|Rödbergen|Rööperi
+Etelä-Hervanta	61.44	23.86	06/064	Etelae-Hervanta|Hervanta etelae|Hervanta etelä|Khervanta Etelja
+Keuruu	62.27	24.70	13/133	Keuru|Keuruu linn|kai wu lu|kywrw
+Eurajoki	61.20	21.73	04/041	Euraaminne
+Saarenkylä	66.52	25.77	19/191	Saarenkylae
+Leppävirta	62.49	27.78	11/114	Leppaevirta|Leppjavirta
+Niittykumpu	60.17	24.76	01/011	AEngskulla|Niittari|Ängskulla
+Nurmes	63.54	29.14	12/125	nrms|nu er mei si
+Lapinlahti	63.37	27.40	11/111	Lapinlakhti
+Karis	60.07	23.66	01/014	Kar'jaa|Karja|Karjaa|ka li si|karys
+Orivesi	61.68	24.36	06/064	Orihvesi|Orivesi linn|ao li wei xi|awrywysy
+Saarijärvi	62.70	25.25	13/138	Saarijaervi|Saaijarvi|Saarijaervi linn|Saarijärvi linn|Sariyarvi|sa li ye er wei|saryjrwy
+Tikkurila	60.29	25.04	01/011	Dickursby|Tikurila|di ku li la
+Alajärvi	63.00	23.82	14/146	Alajaervi|Alajaervi linn|Alajärvi linn|Alayarvi|a la ye er wei|alajarwy|alayarwy
+Varissuo	60.45	22.36	02/023	Krakkarret
+Elimäki	60.72	26.47	08/081	Elimaeki|Ehlimjaki|Elima|Elimae
+Toukola	60.21	24.97	01/011	Majstad
+Tapulikaupunki	60.28	25.02	01/011	Stapelstaden|tapwlykaawpwnky
+Jalasjärvi	62.49	22.76	14/142	Jalasjaervi|Yalas'yarvi|Yalas’yarvi
+Länsi-Herttoniemi	60.21	25.04	01/011	Laensi-Herttoniemi|Ljansi-Kherttoniemi|Vaestra Hertonaes|Vatra Hertonas|Västra Hertonäs
+Tuomarinkylä	60.26	24.97	01/011	Tuomarinkylae|Domarby|Dumi
+Havukoski	60.32	25.07	01/011
+Pukinmäki	60.24	24.99	01/011	Pukinmaeki|Bocksbacka|Puksu
+Vattuniemi	60.15	24.88	01/011	Hallonnaes|Hallonnäs
+Malminkartano	60.25	24.86	01/011	Malmgard|malmynkartanw|maruminkarutano
+Laitila	60.88	21.70	02/024	Lajtila|Letala
+Mankkaa	60.19	24.77	01/011	Mankaa|Mankas|Vaster Mankans
+Hämeenkylä	60.27	24.80	01/011	Haemeenkylae|Tavastby
+Somero	60.62	23.53	02/022	Somero linn|suo mei luo
+Kivenlahti	60.15	24.63	01/011	Kivis|Stansvik|Stena|Stenari|Stenis|Stensvik|Stenulahti|Stone bay
+Karkkila	60.53	24.21	01/011	Hoegfors|Högfors|Karkkila linn|ka er ji la|kaleukilla|karkyla
+Toijala	61.17	23.84	06/063
+Akaa	61.17	23.87	06/063	Ackas
+Siltamäki	60.28	24.98	01/011	Siltamaeki|Brobacka|Siltamjaki|syltamky
+Muhos	64.81	25.99	17/171	Mukhos
+Simonkylä	60.31	25.03	01/011	Simonkylae|Simonkjulja
+I kaupunginosa	60.45	22.28	02/023	I District|I stadsdel
+Käpylä	60.21	24.95	01/011	Kaepylae|Kaepis|Kottby|Käpis
+Soukka	60.14	24.67	01/011	Soko
+Sodankylä	67.42	26.60	19/197	Sodankylae|Soadegilli|Soađegilli|Sodankjulja|Sodankylae vald|Sodankylä vald|Sodankyulya|sodankwille|sodankyura|suo dan qu lai
+Aurinkolahti	60.20	25.15	01/011	Solvik
+Laihia	62.98	22.01	15/152	Laihela|Laikhia
+Pöytyä	60.77	22.67	02/025	Poeytyae
+Viertola	60.30	25.02	01/011	Baeckby|Bäckby
+Tapaninvainio	60.26	24.98	01/011	Staffansslaetten|Staffansslätten
+Hausjärvi	60.78	24.93	05/052	Hausjaervi|Khausujarvi
+Asikkala	61.22	25.50	07/071
+Roihuvuori	60.20	25.06	01/011	Kasberget
+Nurmijärven kirkonkylä	60.46	24.81	01/011	Nurmijaerven kirkonkylae|Nurmijaervi|Nurmijarvi
+Tuira	65.03	25.47	17/171
+Henttaa	60.19	24.73	01/011	Hemtans|Khenttaa
+Kotkavuori	60.16	24.88	01/011	OErnberget|Örnberget
+Toppila	65.04	25.44	17/171
+Loppi	60.72	24.45	05/052
+Maunula	60.23	24.93	01/011	Mansas
+Keminmaa	65.80	24.54	19/192	Kemi
+Vesala	60.24	25.10	01/011	AErvings|Ärvings
+VI kaupunginosa	60.45	22.27	02/023	VI District|VI stadsdelen
+Nykarleby	63.52	22.53	15/154	Carolina Nova|Njukarlebju|Nyukarlebyu|Usikarlepyu|Uusikaarlepjuu|Uusikaarlepyy|Uusikarlepuu|xin ka lei bi
+Vuores	61.43	23.81	06/064	wwrs
+Jämsänkoski	61.92	25.17	13/134	Jaemsaenkoski|Jjamsjankoski
+Kuhmo	64.13	29.52	18/181	Kugmo|Kuhmo linn|Kuhmoniemi|Kukhmo|ku he mo|kufumo
+Pihlajamäki	60.24	25.01	01/011	Pihlajamaeki|Ronnbacka
+Korso	60.35	25.08	01/011
+Kiuruvesi	63.65	26.62	11/111
+Hervanta lounas	61.44	23.84	06/064	Khervanta Lounas
+Arabianranta	60.21	24.98	01/011	Arabiastranden
+Pudasjärvi	65.38	26.92	17/173	Pudasjaervi|Pountasgiarvi|Pudasjaervi linn|Pudasjärvi linn|Pudasujarvi|pu da si ye er wei|pudasuyaruvui
+Kruununhaka	60.17	24.96	01/011	Kronohagen|Kruna|Kruunuhaka|Kruununkhaka
+Pyhäselkä	62.43	29.97	12/122	Pyhaeselkae|Pjukhjaselkja
+Mäntyharju	61.42	26.88	10/101	Maentyharju|Mjantjukhar'ju
+Inari	68.91	27.03	19/197	Aanaar|Anar|Enare
+Pohjois-Tapiola	60.19	24.80	01/011	Norra Hagalund|Pohjis|Pokhjis
+Nummi	60.46	22.31	02/023	Nummis
+Länsi-Pakila	60.24	24.93	01/011	Laensi-Pakila|Vastra Baggbole
+Suomussalmi	64.89	28.91	18/181	Suomusal'mi|Suomussahni|Suomussalmi vald|su ao mu si sa er mi|suomusalmi|suomussarumi
+Ruskeasuo	60.20	24.91	01/011	Brunakaerr|Brunakärr|Rusis
+Kemijärvi	66.71	27.43	19/194	Kemijaervi|Giemajavri|Kemijaervi linn|Kemijärvi linn|kai mi ye er wei|kymy yarwy
+Kaitaa	60.15	24.69	01/011	Kaitans|Kaitis
+Eno	62.81	30.15	12/122	Ehno
+Oulainen	64.27	24.80	17/177	Oulais|Oulajnen
+Kallahti	60.19	25.14	01	Kallakhti|Kallvik
+Puistola	60.27	25.05	01/011	Parkstad
+Ikaalinen	61.77	23.07	06/061	Ikaalineni linn|Ikalis|aykalynn|yi ka li ning
+Pikku-Huopalahti	60.20	24.90	01/011	Lillhoplax|Pikku Huopalahti|Pikku Khuopalakhti
+Kokemäki	61.26	22.36	04/043	Kokemaeki|Kokemaeki linn|Kokemjaki|Kokemäki linn|Kumo|ke kai mai ji
+Kittilä	67.66	24.89	19/196	Kittilae|Gihttel|Kittilae vald|Kittilja|Kittilä vald|ji di lai|kitillae
+Ylä-Malmi	60.25	25.01	01/011	Ylae-Malmi|Julja-Malmi|OEvre Malm|ira=marumi|malmy shmaly|Övre Malm
+Suonenjoki	62.62	27.13	11/115
+Harjavalta	61.32	22.13	04/043	Khar'javalta
+Kaakkuri	64.96	25.53	17/171
+Piikkiö	60.42	22.52	02/023	Piikkioe|Piikkijo|Piikkis|Pikis
+Hermanni	60.19	24.97	01/011	Hermanstad|Khermanni
+Tyrnävä	64.76	25.65	17/171	Tyrnaevae
+Jokela	60.55	24.96	01/011	Dzhokela|Tzokela|yue kai la|ywkla
+Haapajärvi	63.75	25.33	17/176	Haapajaervi|Aspsjoe|Aspsjö|Haapavesi|Khapajarvi|Khapayarvi
+Nilsiä	63.21	28.08	11/112	Nilsiae|Nil'sija
+Mänttä	62.03	24.63	06/069	Maenttae|Mjanttja
+Linnainmaa	61.50	23.89	06/064
+Konala	60.24	24.84	01/011	Kanala
+Port Arthur	60.45	22.24	02/023	Portsa|VIII District|VIII Stadsdel|VIII kaupunginosa
+Iitti	60.89	26.34	07/071	Ijtti
+Outokumpu	62.73	29.02	12/122	Outakumpy|ou tuo kun pu
+Rusko	60.53	22.22	02/023
+Jokiniemi	60.57	26.46	01/016	Anaes|Ånäs
+Haapavesi	64.13	25.37	17/175	Chaapavesi|Gaapavesi|Haapavesi linn|Khaapavesi|Khapavesi|ha pa wei xi
+Kronoby	63.73	23.03	15/154	Kronobyu|Kruununkyla|Kruunupjuu|Kruunupyy|ke luo nuo bi
+Mynämäki	60.68	21.99	02/023	Mynaemaeki|Mjunjamjaki|Virmo
+Vörå	63.14	22.25	15/152	Voera|Voeyri|Vöyri
+Siuntio	60.14	24.23	01/011	Shundeo|Siunlia|Sjundea
+Säkylä	61.03	22.33	04/041	Saekylae|Sjakjulja
+Pälkäne	61.33	24.27	06/064	Paelkaene|Paelkaene vald|Pjal'kjane|Pälkäne vald|pai er kai nei
+Tapanila	60.26	25.02	01/011	Mosabacka|Mosapaska|Mosis|Muusimaeki|Muusimäki|StafMosabacka
+Vuokatti	64.14	28.28	18/182
+Virrat	62.25	23.78	06/069	Virats|Virdois|Virrati linn|Virtois|Wirrat|wei la te|wrat
+Metsola	60.35	25.09	01/011	Skogsbrinken
+Kristinestad	62.27	21.38	15/153	Kristiina|Kristiinankaupunki|ke li si di na cheng|kurisuchinesutaddo
+Kauklahti	60.19	24.60	01/011	Koklaks|Koklax
+Pyhäjärvi	67.07	27.22	19/194	Pyhaejaervi|Pjukhjajarvi
+Parkano	62.02	23.02	06/061	Parkano linn|pa er ka nuo|parkanw
+Noormarkku	61.59	21.87	04/043	Norrmark
+Kello	65.13	25.36	17/171	Kiviniemi|Virpiniemi
+Vartioharju	60.22	25.11	01/011	Botbyasen
+Kaivoksela	60.27	24.87	01/011	Gruvsta
+Tammela	61.50	23.78	06/064
+Larsmo	63.75	22.75	15/154	Luoto
+Paloheinä	60.25	24.93	01/011	Paloheinae|Palho|Palis|Palkkis|Paltsari|Paltsi|Paltsu|Paltti|Svedaengen|Svedängen
+Haukilahti	60.16	24.77	01/011	Gaddvik|Haukilahti-Westend|Jeda|Khaukilakhti
+Länsimäki	60.25	25.12	01/011	Laensimaeki|Vaesterkulla|Västerkulla
+Kerimäki	61.91	29.28	10/103	Kerimaeki|Kerimjaki
+Tammela	60.81	23.77	05/053
+Perniö	60.20	23.13	02/022	Pernioe|Bjaerna|Bjernaa|Bjerno|Bjärnå|Pernijo
+Viitasaari	63.07	25.87	13/138	Vijtasaari|wei ta sa li|wytasary
+Koivukylä	60.32	25.06	01/011	Koivukylae|Bjoerkby|Björkby|Koivis
+Ala-Malmi	60.25	25.01	01/011	Nedre Malm|Nedre-Malm|ala-malmy
+Kalasatama	60.19	24.98	01/011
+Karakallio	60.23	24.76	01/011	Karabacka|Kartsi
+Lammi	61.08	25.02	05/051
+Juva	61.90	27.85	10/105	Jockas|Yuva|you wa|yuvua
+Jakomäki	60.26	25.08	01/011	Jakomaeki|Jakobacka|Jakomjaki|Splitthill|yakmky
+Tampella	61.50	23.77	06/064	Naistenlahti
+Asola	60.33	25.05	01/011
+Malax	62.94	21.57	15/152	Maahlahti|Maalahti|Maalalahti|Malaks|Mallax
+Juankoski	63.06	28.33	11/112	Juankoski linn|Stroemsdal|Strömsdal|you an ke si ji|ywankwsky|ywn kho ski
+Ylästö	60.28	24.91	01/011	Ylaestoe|OEvitsboele|Övitsböle
+Viiala	61.21	23.77	06/063
+Lentävänniemi	61.53	23.71	06/064	Lentaevaenniemi|Lentjavjanniemi
+Vilppula	62.02	24.50	06/069	Val'ppu|Vil'ppula
+Ingå	60.05	24.00	01/014	Inga vald|Ingo|Inkoo|yin jia
+Länsi-Pasila	60.20	24.92	01/011	Laensi-Pasila|Ljansi-Pasila|Vaestra Boele|Västra Böle
+Suolahti	62.56	25.85	13/135	Suolakhti
+Espoonlahden keskus	60.15	24.66	01/011	Espoonlakhden Keskus
+Amuri	61.50	23.74	06/064
+Hiekkaharju	60.30	25.04	01/011	Hiekkis|Khiekkis|Sandkulla
+Meri-Rastila	60.20	25.12	01/011	Havs-Rastboele|Havs-Rastböle|mry-rastyla
+Pojo	60.10	23.53	01/014	Pohja
+Kannus	63.90	23.90	16/162
+Meilahti	60.19	24.90	01/011	Meikku|Mejlans
+Viherlaakso	60.23	24.74	01/011	Groendal|Gröndal|Viheri|Vikheri|Vikherlakso
+Ähtäri	62.55	24.06	14/144	AEhtaeri|AEhtaeri linn|Atsari|Egtjari|Ehkhtjari|Eteyari|Etseri|ai he tai li|Ähtäri linn
+Ristiina	61.51	27.25	10/101	Kristina|Ristina
+Kaleva	61.50	23.81	06/064
+Vanhatulli	65.01	25.47	17/171	Vankhatulli
+Kangasniemi	61.99	26.65	10/101
+Korpilahti	62.02	25.55	13/131	Korpilakhti
+Munkkivuori	60.21	24.88	01/011	Munkshojden
+Kivikko	60.23	25.06	01/011	Stensbole
+Jääli	65.09	25.69	17/171	Jaeaeli|Jaalinkyla|Jajali
+Katajanokka	60.17	24.97	01/011
+Pornainen	60.48	25.37	01/011
+Pyhtää	60.49	26.54	08/082	Pyhtaeae
+Puotila	60.21	25.11	01/011
+Äetsä	61.29	22.70	06/068	AEetsae
+Latokaski	60.18	24.66	01/011
+Ilola	60.33	25.01	01/011
+Alahärmä	63.25	22.85	14/142	Alahaermae
+Nakkila	61.37	22.00	04/043
+Skinnarila	61.06	28.10	09/091
+Kärkölä	60.61	23.94	01/011	Kaerkoelae
+Jokioinen	60.80	23.48	05/053
+Reimarla	60.23	24.85	01/011
+Kaukovainio	64.99	25.52	17/171
+Tervakoski	60.81	24.63	05/051
+Rastila	60.21	25.12	01/011
+Itäkeskus	60.21	25.08	01/011	Itaekeskus
+Järvenperä	60.24	24.71	01/011	Jaervenperae
+Ruokolahti	61.28	28.83	09/093
+Hietalahti	63.08	21.62	15/152
+Nousiainen	60.60	22.08	02/023
+Vanha-Mankkaa	60.19	24.78	01/011
+Atala	61.50	23.91	06/064
+Sievi	63.90	24.50	17/177
+Lassila	60.23	24.88	01/011
+Pyhäjärvi	63.68	25.98	17/176	Pyhaejaervi
+Vähäkyrö	63.06	22.11	15/152	Vaehaekyroe
+Teuva	62.48	21.74	14/141
+Hervanta koillinen	61.46	23.86	06/064
+Taipalsaari	61.15	28.05	09/091
+Otaniemi	60.18	24.83	01/011
+Vesilahti	61.32	23.62	06/064
+Joroinen	62.18	27.83	11/114
+Lippajärvi	60.23	24.72	01/011	Lippajaervi
+Askola	60.53	25.60	01/015
+Martti	60.44	22.25	02/023
+Urjala	61.08	23.53	06/063
+Pääskyvuori	60.45	22.33	02/023	Paeaeskyvuori
+Alppila	60.19	24.94	01/011
+Luolavuori	60.43	22.28	02/023
+Pateniemi	65.08	25.41	17/171
+Hankasalmi	62.38	26.43	13/131
+Kuivasjärvi	65.07	25.50	17/171	Kuivasjaervi
+Jurva	62.68	21.98	14/142
+Kälviä	63.86	23.45	16/162	Kaelviae
+Pahaniemi	60.45	22.20	02/023
+Ruukki	64.67	25.10	17/174
+VII kaupunginosa	60.45	22.26	02/023
+Ikuri	61.51	23.59	06/064
+Ilomantsi	62.67	30.93	12/122
+Luumäki	60.93	27.58	09/091	Luumaeki
+Rautjärvi	61.43	29.37	09/093	Rautjaervi
+Nikinmäki	60.34	25.14	01/011	Nikinmaeki
+Kumpula	60.21	24.96	01/011
+Kellokoski	60.53	25.11	01/011
+Isokyrö	63.01	22.33	14/142	Isokyroe
+Oulunsuu	65.01	25.53	17/171
+Linnanmaa	65.06	25.47	17/171
+Parikkala	61.55	29.50	09/093
+Ruskeasanta	60.31	25.01	01/011
+Rajakylä	60.25	25.10	01/011	Rajakylae
+Juuka	63.23	29.25	12/122
+Kaustinen	63.55	23.69	16/161
+Joutsa	61.73	26.12	13/132
+Puotinharju	60.21	25.08	01/011
+Ruovesi	61.99	24.06	06/069
+Ivalo	68.66	27.54	19/197
+Vapaala	60.26	24.83	01/011
+Punkaharju	61.76	29.39	10/103
+Kulosaari	60.19	25.01	01/011
+Aura	60.65	22.59	02/025
+Polvijärvi	62.85	29.37	12/122	Polvijaervi
+Kolari	67.33	23.78	19/196
+Vasaramäki	60.44	22.31	02/023	Vasaramaeki
+Koria	60.85	26.61	08/081
+Pielavesi	63.23	26.75	11/111
+Laurinlahti	60.15	24.64	01/011
+Pernå	60.45	26.03	01/016
+Tohmajärvi	62.18	30.38	12/124	Tohmajaervi
+Kurttila	60.18	24.60	01/011
+Kaijonharju	65.06	25.48	17/171
+Pitäjänmäen yritysalue	60.22	24.87	01/011	Pitaejaenmaeen yritysalue
+Rahola	61.50	23.64	06/064
+Rajakylä	65.07	25.42	17/171	Rajakylae
+Harittu	60.41	22.31	02/023
+Talvikangas	65.04	25.60	17/171
+Päiväkumpu	60.33	25.10	01/011	Paeivaekumpu
+Karjasilta	65.00	25.49	17/171
+Veikkari	60.61	24.81	01/011
+Pappila	61.50	23.87	06/064
+Hauho	61.17	24.56	05/051
+Pertteli	60.43	23.27	02/022
+Kalevanrinne	61.49	23.81	06/064
+Hyhky	61.51	23.69	06/064
+Pihtipudas	63.38	25.57	13/138
+Ylitornio	66.31	23.68	19/193
+Itäranta	60.44	22.24	02/023	Itaeranta
+Itä-Pasila	60.20	24.94	01/011	Itae-Pasila
+Uurainen	62.50	25.45	13/131
+Maaninka	63.16	27.30	11/112
+Uittamo	60.42	22.26	02/023
+Taivalkoski	65.57	28.25	17/178
+Koivuhaka	60.30	25.00	01/011
+Korvensuora	65.04	25.58	17/171
+Herukka	65.10	25.40	17/171
+Laajalahti	60.20	24.80	01/011
+Ranua	65.92	26.53	19/191
+Teräsrautela	60.48	22.24	02/023	Teraesrautela
+Sonkajärvi	63.67	27.52	11/111	Sonkajaervi
+Koivistonkylä	61.47	23.79	06/064	Koivistonkylae
+Petäjävesi	62.25	25.20	13/131	Petaejaevesi
+Petsamo	61.51	23.80	06/064
+Nalkala	61.50	23.76	06/064
+Karstula	62.87	24.78	13/138
+Halinen	60.47	22.31	02/023
+III kaupunginosa	60.44	22.27	02/023
+Maikkula	64.98	25.57	17/171
+Tammisto	60.27	24.96	01/011
+Peltolammi	61.45	23.75	06/064
+Koskela	65.05	25.45	17/171
+Kalvola	61.10	24.12	05/051
+Lidmalmen	60.27	25.00	01
+Lauste	60.44	22.35	02/023
+Kyttälä	61.50	23.77	06/064	Kyttaelae
+Tammela A	61.50	23.78	06/064
+Liisankallio	61.50	23.79	06/064
+Sysmä	61.50	25.68	07/071	Sysmae
+Ylikiiminki	65.08	26.25	17/171
+Karttula	62.90	26.97	11/112
+Itä-Pakila	60.25	24.96	01/011	Itae-Pakila
+Kiukainen	61.22	22.08	04/041
+Vieremä	63.75	27.02	11/111	Vieremae
+Koskela	60.22	24.97	01/011
+Niemenranta	61.52	23.69	06/064
+Kuortane	62.80	23.50	14/144
+Westend	60.16	24.80	01/011
+Säynätsalo	62.14	25.77	13/131	Saeynaetsalo
+Dragsfjärd	60.07	22.48	02/021	Dragsfjaerd
+Kalkku	61.50	23.58	06/064
+Kimito	60.16	22.73	02/021
+Ristinarkku	61.49	23.85	06/064
+Vihanti	64.48	24.99	17/174
+Luvia	61.36	21.63	04/041
+Rantasalmi	62.07	28.30	10/103
+Salla	66.83	28.67	19/194
+Niipperi	60.28	24.75	01/011
+Lappi	61.10	21.83	04/041
+Pello	66.77	23.96	19/193
+Savitaipale	61.20	27.70	09/091
+Töysä	62.63	23.82	14/144	Toeysae
+Himanka	64.06	23.65	17/177
+Vartiovuori	60.45	22.28	02/023
+Jollas	60.16	25.07	01/011
+Hiukkavaara	65.01	25.59	17/171
+Vaarala	60.26	25.09	01/011
+Amuri A	61.50	23.74	06/064
+Mikkola	60.34	25.10	01/011
+Myllytulli	65.02	25.48	17/171
+Välivainio	65.03	25.48	17/171	Vaelivainio
+Muurala	60.21	24.64	01/011
+Lohtaja	64.02	23.50	16/162
+Yli-maaria	60.55	22.31	02/023
+Varpaisjärvi	63.36	27.76	11/111	Varpaisjaervi
+Heikinlaakso	60.27	25.07	01/011
+Vätti	60.47	22.25	02/023	Vaetti
+Vaara	65.01	25.48	17/171
+Paltamo	64.42	27.83	18/182
+Pyhäjoki	64.47	24.23	17/174	Pyhaejoki
+Kuninkaala	60.28	25.05	01/011
+Rekola	60.33	25.07	01/011
+Sauvo	60.34	22.70	02/023
+Mouhijärvi	61.50	23.02	06/068	Mouhijaervi
+Veräjämäki	60.23	24.97	01/011	Veraejaemaeki
+Kurala	60.46	22.33	02/023
+Rautalampi	62.63	26.83	11/115
+Itäharju	60.45	22.31	02/023	Itaeharju
+Lapinjärvi	60.62	26.20	01/016	Lapinjaervi
+Veteli	63.48	23.78	16/161
+Kaakinmaa	61.49	23.75	06/064
+Heinävesi	62.43	28.60	12/122	Heinaevesi
+Köyliö	61.12	22.31	04/041	Koeylioe
+Hatanpää	61.48	23.76	06/064	Hatanpaeae
+Kruunuvuorenranta	60.17	25.02	01
+Ilpoinen	60.42	22.28	02/023
+Vantaanlaakso	60.29	24.88	01/011
+Pitkämäki	60.46	22.23	02/023	Pitkaemaeki
+Lemi	61.06	27.81	09/091
+Merikarvia	61.86	21.50	04/043
+Posio	66.11	28.17	19/194
+Kuninkaantammi	60.26	24.89	01/011
+Ruoholahti	60.16	24.92	01/011
+Lukonmäki	61.47	23.85	06/064	Lukonmaeki
+Ruotsinpyhtää	60.53	26.46	01/016	Ruotsinpyhtaeae
+Ylihärmä	63.15	22.78	14/142	Ylihaermae
+Tervola	66.08	24.80	19/192
+Pansio	60.45	22.16	02/023
+Vanha Ruskeasuo	60.20	24.91	01/011
+Virolahti	60.52	27.68	08/082
+Toholampi	63.77	24.25	16/161
+Tykki	61.05	28.19	09/091
+Lamminpää	61.52	23.63	06/064	Lamminpaeae
+Simo	65.67	25.05	19/192
+Pispala	61.50	23.71	06/064
+Kurkimäki	60.23	25.07	01/011	Kurkimaeki
+Kissanmaa	61.50	23.82	06/064
+Torpparinmäki	60.26	24.95	01/011	Torpparinmaeki
+Kiihtelysvaara	62.50	30.25	12/122
+Itä-Hakkila	60.29	25.11	01/011	Itae-Hakkila
+Karhusuo	60.23	24.62	01/011
+Hollihaka	65.01	25.46	17/171
+Leveri	65.00	25.46	17/171
+Lappajärvi	63.20	23.63	14/146	Lappajaervi
+Hakuninmaa	60.25	24.89	01/011
+Kuru	61.88	23.72	06/064
+Puumala	61.53	28.17	10/101
+Grundbacka	60.29	24.73	01/011
+Padasjoki	61.35	25.28	07/071
+Kesälahti	61.90	29.83	12/124	Kesaelahti
+Rantaperkiö	61.47	23.76	06/064	Rantaperkioe
+Martinniemi	65.21	25.31	17/171
+Kylmäkoski	61.15	23.69	06/063	Kylmaekoski
+Kalajärvi	60.30	24.74	01/011	Kalajaervi
+Vimpeli	63.16	23.82	14/146
+Maununneva	60.25	24.91	01/011
+Punkalaidun	61.12	23.10	06/068
+Alppila	65.04	25.46	17/171
+Kaavi	62.98	28.50	11/113
+Perho	63.22	24.42	16/161
+Vaala	64.57	26.83	18/182
+Tammela B	61.50	23.78	06/064
+Vuolijoki	64.19	27.00	18/182
+Ristimäki	61.50	23.64	06/064	Ristimaeki
+Hallila	61.46	23.83	06/064
+Reisjärvi	63.62	24.90	17/176	Reisjaervi
+Konepaja	60.19	24.94	01/011
+Karinaisten Kirkonkylä	60.67	22.77	02/025
+Intiö	65.02	25.50	17/171	Intioe
+Pokkinen	65.01	25.47	17/171
+Puolivälinkangas	65.04	25.48	17/171	Puolivaelinkangas
+Voisalmi	61.08	28.15	09/091
+Hartola	61.58	26.02	07/071
+Uus-Lavola	61.04	28.10	09/091
+Utajärvi	64.76	26.42	17/173	Utajaervi
+Leppäkorpi	60.36	25.09	01/011	Leppaekorpi
+Paattinen	60.60	22.39	02/023
+Konnevesi	62.62	26.32	13/135
+Höyhtyä	65.00	25.50	17/171	Hoeyhtyae
+Keimola	60.33	24.81	01/011
+Lintulampi	61.53	23.67	06/064
+Pihlajisto	60.23	25.00	01/011
+Alavieska	64.17	24.30	17/177
+Kortesjärvi	63.30	23.17	14/142	Kortesjaervi
+Luopioinen	61.36	24.67	06/064
+Renko	60.90	24.29	05/051
+Ruohonpää	60.47	22.22	02/023	Ruohonpaeae
+Multisilta	61.44	23.75	06/064
+Samppalinna	60.44	22.27	02/023
+Kärsämäki	63.97	25.77	17/176	Kaersaemaeki
+Matari	60.34	25.09	01/011
+Puolanka	64.87	27.67	18/181
+Myllyoja	65.02	25.55	17/171
+Takahuhti	61.50	23.85	06/064
+Holvasti	61.48	23.93	06/064
+Toivakka	62.10	26.08	13/131
+Sulkava	61.79	28.37	10/103
+Muonio	67.96	23.68	19/196
+Länsiranta	60.44	22.24	02/023	Laensiranta
+Vanttila	60.19	24.62	01/011
+Tuusniemi	62.82	28.50	11/113
+Varisto	60.27	24.82	01/011
+Kalevanharju	61.49	23.78	06/064
+Amuri B	61.50	23.75	06/064
+Evijärvi	63.37	23.48	14/146	Evijaervi
+Vehmaa	60.68	21.67	02/024
+Leiri	61.06	28.18	09/091
+Haukivuori	62.02	27.22	10/101
+Yli-Ii	65.37	25.85	17/171
+Tammisalo	60.19	25.07	01/011
+Tohloppi	61.51	23.63	06/064
+Ypäjä	60.80	23.28	05/053	Ypaejae
+Kaerla	60.48	22.27	02/023
+Koski Tl	60.65	23.15	02/025
+Jokipohja	61.48	23.81	06/064
+Peltola	61.05	28.19	09/091
+Hakali	61.07	28.28	09/091
+Karvia	62.13	22.57	04/044
+Laakso	60.19	24.91	01/011
+Malmin lentokenttä	60.25	25.04	01/011	Malmin lentokenttae
+Hämeenkoski	61.02	25.15	07/071	Haemeenkoski
+Yläne	60.88	22.42	02/025	Ylaene
+Oravais	63.30	22.38	15/152
+Sahalahti	61.47	24.33	06/064
+Valtimo	63.67	28.80	12/125
+Marttila	60.58	22.90	02/025
+Viljakkala	61.71	23.27	06/064
+Lavia	61.60	22.59	04/043
+Pallo	61.07	28.17	09/091
+Replot	63.23	21.42	15/152
+Leinola	61.49	23.92	06/064
+Vehmainen	61.48	23.92	06/064
+Pertunmaa	61.50	26.48	10/101
+Osmonmäki	61.51	23.78	06/064	Osmonmaeki
+Humppila	60.93	23.37	05/053
+Tuupovaara	62.48	30.63	12/122
+Espoon Keskus	60.20	24.65	01/011
+Kuurinniitty	60.20	24.70	01/011
+Hiironen	64.98	25.52	17/171
+Haukiluoma	61.52	23.60	06/064
+Karhuvuori	61.04	28.24	09/091
+Rantsila	64.51	25.66	17/175
+Hirvensalmi	61.63	26.80	10/101
+Lauritsala	61.07	28.26	09/091
+Kärsämäki	60.49	22.29	02/023	Kaersaemaeki
+Kuhmoinen	61.57	25.18	06/064
+Lumijoki	64.84	25.19	17/171
+Kourula	61.05	28.13	09/091
+Tammerkoski	61.50	23.76	06/064
+Kastu	60.47	22.28	02/023
+Hyrynsalmi	64.67	28.53	18/181
+Sandsund	63.65	22.73	15/154
+Tirilä	61.06	28.24	09/091	Tirilae
+Veromies	60.30	24.96	01/011
+Marjaniemi	60.20	25.08	01/011
+Rymättylä	60.38	21.94	02/023	Rymaettylae
+Korsnäs	62.78	21.20	15/152	Korsnaes
+Kuivaniemi	65.58	25.19	17/173
+Keitele	63.18	26.37	11/111
+Oitti	60.78	25.03	05/052
+Tarvasjoki	60.58	22.73	02/023
+Kisko	60.23	23.48	02/022
+Kämmenniemi	61.63	23.84	06/064	Kaemmenniemi
+Mäntylä	64.98	25.50	17/171	Maentylae
+Limingantulli	65.00	25.46	17/171
+Räntämäki	60.47	22.30	02/023	Raentaemaeki
+Pomarkku	61.69	22.01	04/043
+Sammonlahti	61.05	28.12	09/091
+Vahto	60.60	22.30	02/023
+Pyhäranta	60.95	21.45	02/024	Pyhaeranta
+Iso-Heikkilä	60.45	22.22	02/023	Iso-Heikkilae
+Jaala	61.05	26.48	08/081
+Hervanta kaakko	61.45	23.87	06/064
+Vehmersalmi	62.76	28.03	11/112
+Pajamäki	60.22	24.86	01/011	Pajamaeki
+Moikoinen	60.42	22.23	02/023
+Kivisalmi	61.09	28.15	09/091
+Rääkkylä	62.32	29.62	12/124	Raeaekkylae
+Olkahinen	61.53	23.94	06/064
+Askisto	60.28	24.78	01/011
+Hervantajärvi	61.44	23.87	06/064	Hervantajaervi
+Vesanto	62.93	26.42	11/115
+Soini	62.87	24.22	14/146
+Mietoinen	60.63	21.93	02/023
+Muotiala	61.48	23.82	06/064
+Kuusjoki	60.52	23.20	02/022
+Isojoki	62.11	21.96	14/141
+Kiikala	60.47	23.57	02/022
+Raksila	65.01	25.49	17/171
+Alakylä	61.06	28.21	09/091	Alakylae
+Pyynikinrinne	61.50	23.74	06/064
+Enontekiö	68.39	23.63	19/196	Enontekioe
+Koivula	60.42	22.31	02/023
+Ytteresse	63.62	22.99	15/154
+Vampula	61.02	22.70	04/043
+Lemu	60.57	21.97	02/023
+Pukkila	60.64	25.58	01/015
+Etelä-Kyttälä	61.50	23.77	06/064	Etelae-Kyttaelae
+Taivassalo	60.56	21.62	02/024
+Hämevaara	60.25	24.81	01/011	Haemevaara
+Herttoniemen yritysalue	60.19	25.04	01/011
+Myrskylä	60.67	25.85	01/015	Myrskylae
+Lautiosaari	65.80	24.58	19/192
+Kihniö	62.20	23.18	06/061	Kihnioe
+Miehikkälä	60.67	27.70	08/082	Miehikkaelae
+Ylä-Pispala	61.50	23.72	06/064	Ylae-Pispala
+Hevossalmi	60.17	25.05	01
+Kynsilehto	65.03	25.54	17/171
+Peltola	65.01	25.51	17/171
+Pyhäntä	64.10	26.32	17/175	Pyhaentae
+Pohjois-Kyttälä	61.50	23.77	06/064	Pohjois-Kyttaelae
+Sepänkylä	60.20	24.73	01/011	Sepaenkylae
+Pulkkila	64.27	25.87	17/175
+Jämijärvi	61.82	22.70	04/044	Jaemijaervi
+Juupajoki	61.80	24.37	06/069
+Karjalohja	60.24	23.72	01/011
+Kaupunginkallio	60.20	24.65	01/011
+Vallinoja	60.37	25.07	01/011
+Längelmäki	61.65	22.10	04/043	Laengelmaeki
+Röykkä	60.49	24.65	01/011	Roeykkae
+Mälikkälä	60.47	22.22	02/023	Maelikkaelae
+Kangaslampi	62.30	28.25	11/114
+Honkajoki	61.98	22.27	04/044
+Kestilä	64.35	26.28	17/175	Kestilae
+Pohjola	60.46	22.25	02/023
+Turun satama	60.44	22.22	02/023
+Finlayson	61.50	23.75	06/064
+Kiviniemi	64.97	25.50	17/171
+Merimasku	60.48	21.87	02/023
+Korvenkylä	61.18	28.70	09/091	Korvenkylae
+Viiala	61.48	23.86	06/064
+Santalahti	61.51	23.71	06/064
+Kuusimäki	61.05	28.14	09/091	Kuusimaeki
+Laanila	65.02	25.51	17/171
+Jäppilä	62.38	27.43	10/105	Jaeppilae
+Ristinummi	63.09	21.72	15/152
+Teeriniemi	63.10	21.70	15/152
+Kullaa	61.47	22.16	04/043
+Kinnula	63.38	24.95	13/138
+Mäntymäki	60.44	22.27	02/023	Maentymaeki
+Kukola	60.41	22.23	02/023
+Muurla	60.35	23.28	02/022
+Veisu	61.47	23.81	06/064
+Lapinniemi	61.51	23.78	06/064
+Alppikylä	60.26	25.07	01/011	Alppikylae
+Kaarila	61.50	23.66	06/064
+Tuulos	61.15	24.80	05/051
+Liljendal	60.57	26.05	01/016
+Tesomajärvi	61.51	23.62	06/064	Tesomajaervi
+Monninkylä	60.50	25.54	01/015	Monninkylae
+Raunistula	60.46	22.28	02/023
+Epilä	61.51	23.67	06/064	Epilae
+Ojakkala	60.37	24.38	01/011
+Pyykösjärvi	65.04	25.50	17/171	Pyykoesjaervi
+Ruotula	61.50	23.84	06/064
+Tullisaari	60.18	25.04	01/011
+Ylämaa	60.80	28.00	09/091	Ylaemaa
+Artjärvi	60.75	26.07	07/071	Artjaervi
+Nagu	60.19	21.91	02/021
+Pohtola	61.54	23.68	06/064
+Rautavaara	63.48	28.30	11/113
+Vierumäki	60.36	25.04	01/011	Vierumaeki
+Tervo	62.95	26.75	11/115
+Heikkilänkangas	64.97	25.61	17/171	Heikkilaenkangas
+Tasanne	61.52	23.93	06/064
+Linnoitus	61.07	28.18	09/091
+Multia	62.42	24.78	13/133
+Lapinkylä	60.22	24.45	01/011	Lapinkylae
+Grinddal	60.23	24.98	01/011
+Ryydynpohja	61.53	23.66	06/064
+Järvensivu	61.49	23.80	06/064	Jaervensivu
+Jokiniemi	60.30	25.06	01/011
+Värttö	65.02	25.52	17/171	Vaerttoe
+Niemenmäki	60.20	24.88	01/011	Niemenmaeki
+Vanhakartano	60.26	24.74	01/011
+Virojoki	60.58	27.70	08/082
+Saarenkylä	61.65	29.75	09/093
+Haarla	60.39	22.22	02/023
+Suomusjärvi	60.35	23.65	02/022	Suomusjaervi
+Kaartinkaupunki	60.17	24.95	01/011
+Ratina	61.49	23.77	06/064
+Hakkila	60.29	25.07	01/011
+Viikinranta	60.22	24.99	01/011
+Auttoinen	61.30	25.09	07/071
+Oripää	60.85	22.68	02/025	Oripaeae
+Siikajoki	64.81	24.76	17/174
+Viikin Tiedepuisto	60.22	25.01	01
+Viinikka	61.49	23.78	06/064
+Enonkoski	62.08	28.93	10/103
+Katariina	60.42	22.28	02/023
+Kaskinen	62.38	21.22	15/153
+Suodenniemi	61.56	22.79	06/068
+Myllymäki	60.96	28.03	09/091	Myllymaeki
+Vanha-Nuuksio-Nupuri	60.24	24.60	01/011
+Tulli	61.50	23.78	06/064
+Uusikylä	61.50	23.83	06/064	Uusikylae
+Savonranta	62.18	29.20	10/103
+Sumiainen	62.66	26.05	13/135
+Kiikoinen	61.45	22.58	06/068
+Kimpinen	61.06	28.20	09/091
+Siikainen	61.88	21.82	04/044
+Lehtisaari	60.18	24.85	01
+Gumböle	60.22	24.62	01/011	Gumboele
+Kohmo	60.46	22.34	02/023
+Niemi	61.53	23.69	06/064
+Laihia	61.09	28.32	09/091
+Nuijamaa	60.96	28.55	09/091
+Nivavaara	66.53	25.83	19/191
+Munkkisaari	60.16	24.93	01/011
+Juhannuskylä	61.50	23.77	06/064	Juhannuskylae
+Kannonkoski	62.97	25.25	13/138
+Sammatti	60.32	23.82	01/011
+Taskila	65.05	25.43	17/171
+Huikas	61.50	23.84	06/064
+Ristijärvi	64.50	28.22	18/182	Ristijaervi
+Vähäheikkilä	60.43	22.26	02/023	Vaehaeheikkilae
+Kuhmalahden Kirkonkylä	61.50	24.56	06/064
+Mellilä	60.77	22.95	02/025	Mellilae
+Kylpylä	61.06	28.19	09/091	Kylpylae
+Pihlajaniemi	60.43	22.24	02/023
+Kyyjärvi	63.03	24.57	13/138	Kyyjaervi
+Leivonmäki	61.91	26.13	13/132	Leivonmaeki
+Karijoki	62.31	21.71	14/141
+Urheilupuisto	60.44	22.26	02/023
+Utsjoki	69.91	27.03	19/197
+Virtasalmi	62.13	27.46	10/105
+Talinranta	60.21	24.86	01/011
+Korkinmäki	61.47	23.83	06/064	Korkinmaeki
+Kållby	63.63	22.90	15/154
+Metsälä	60.22	24.94	01/011	Metsaelae
+Ala-Pispala	61.50	23.70	06/064
+Eira	60.16	24.94	01/011
+Harapainen	61.05	28.21	09/091
+Ullava	63.60	24.08	16/162
+Villilä	61.49	23.62	06/064	Villilae
+Koukkuniemi	60.15	24.76	01/011
+Merijärvi	64.30	24.45	17/177	Merijaervi
+Nekala	61.48	23.79	06/064
+Box	60.31	25.40	01/011
+Kivijärvi	63.12	25.08	13/138	Kivijaervi
+Askainen	60.57	21.87	02/023
+Painiitty	60.23	24.83	01/011
+Tali	60.21	24.86	01/011
+Halsua	63.47	24.17	16/161
+Taatala	61.47	23.78	06/064
+Nokela	64.99	25.48	17/171
+Huhkola	60.43	22.34	02/023
+Savukoski	67.29	28.16	19/194
+Pylkönmäki	62.67	24.80	13/138	Pylkoenmaeki
+Vaala	60.43	22.36	02/023
+Turtola	61.48	23.84	06/064
+Kustavi	60.55	21.36	02/024
+Tahmela	61.50	23.71	06/064
+Kähäri	60.46	22.26	02/023	Kaehaeri
+Hailuoto	65.01	24.71	17/171
+Esse	63.59	23.06	15/154
+Pelkosenniemi	67.11	27.51	19/194
+Pyynikki	61.49	23.72	06/064
+Suomenlinna	60.15	24.99	01/011
+Kaipola	61.82	25.24	13/134
+Epilänharju	61.51	23.66	06/064	Epilaenharju
+Kontinkangas	65.01	25.52	17/171
+Korpo	60.16	21.56	02/021
+Särkänniemi	61.50	23.74	06/064	Saerkaenniemi
+Lintula	64.99	25.49	17/171
+Suomenniemi	61.33	27.45	10/101
+Vanhakaupunki	60.22	24.98	01/011
+Hakametsä	61.49	23.84	06/064	Hakametsae
+Västanfjärd	60.05	22.68	02/021	Vaestanfjaerd
+Satava	60.37	22.17	02/023
+Tuuri	62.60	23.74	14/144
+Peltola	60.42	22.30	02/023
+Puistomäki	60.43	22.26	02/023	Puistomaeki
+Katariina	60.45	26.94	08/082
+Lappi	61.51	23.78	06/064
+Lielahti	61.52	23.67	06/064
+Luhanka	61.80	25.70	13/132
+Kluuvi	60.17	24.95	01/011
+Messukylä	61.49	23.84	06/064	Messukylae
+Kurjenmäki	60.44	22.28	02/023	Kurjenmaeki
+Purmo	63.52	22.96	15/154
+Lestijärvi	63.53	24.65	16/161	Lestijaervi
+Lepplax	63.67	22.89	15/154
+Kakskerta	60.36	22.22	02/023
+Kaistarniemi	60.40	22.25	02/023
+Kumpula	61.51	23.93	06/064
+Houtskär	60.22	21.37	02/021	Houtskaer
+Kuusisaari	60.19	24.86	01/011
+Vuohenoja	61.48	23.82	06/064
+Levi	67.81	24.80	19/196
+Piippola	64.17	25.97	17/175
+Uukuniemi	61.79	30.01	09/093
+Östersundom	60.26	25.19	01/011	OEstersundom
+Aakkula	61.48	23.84	06/064
+Saramäki	60.51	22.31	02/023	Saramaeki
+Kodisjoki	61.03	21.70	04/041
+Edsevö	63.64	22.86	15/154	Edsevoe
+Iniö	60.40	21.40	02/021	Inioe
+Velkua	60.47	21.67	02/023
+Alastaro	60.95	22.85	02/025
+Bennäs	63.60	22.80	15/154	Bennaes
+Broby	60.50	26.72	08/082
+Järvelä	60.87	25.28	07/071	Jaervelae
+Karvia	62.20	22.65	04/044
+Kinnula	63.37	24.97	13/138
+Kyrö	60.70	22.75	02/025	Kyroe
+Kärkölä	60.92	25.25	07/071	Kaerkoelae
+Muhos	64.77	26.10	17/171
+Nickby	60.38	25.28	01/011
+Parola	61.05	24.35	05/051
+Pyhäsalmi	63.68	25.98	17/176	Pyhaesalmi
+Saukkola	60.38	23.98	01/011
+Siikajoki	64.66	25.10	17/174
+Simpele	61.43	29.37	09/093
+Smedsby	63.12	21.70	15/152
+Särkisalo	60.11	22.95	02/022	Saerkisalo
+Taavetti	60.92	27.57	09/091
+Turenki	60.92	24.63	05/051
+Vinkkilä	60.68	21.72	02/024	Vinkkilae

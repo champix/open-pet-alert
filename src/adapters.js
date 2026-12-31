@@ -5,8 +5,9 @@ import { render } from './browser.js';
 import { get, JSON_ONLY, publicUrl } from './net.js';
 import { allowed, guard } from './robots.js';
 import { bare, decode, hasWord, parse, recipes, validRecipe } from './recipes.js';
-import { fromData, paging, proposals, roads } from './guess.js';
-import { farFrom, isPlace } from './places.js';
+import { fromData, paging, promise, proposals, roads, state } from './guess.js';
+import { lexicon } from './lexicon.js';
+import { arePlaces, farFrom, townIn, towns } from './places.js';
 import { search, SPOKEN } from './web.js';
 import { sharedRecipes } from './shared.js';
 import { log, read, write } from './store.js';
@@ -184,7 +185,7 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   // Data, a page finished by a browser, or a plain page.
   const fetchList = n => load(page(n), recipe.format === 'json' ? 'data' : recipe.browser ? 'page' : undefined);
   let read1;
-  try { read1 = await parse(await fetchList(1), recipe, cfg.species); } catch (e) {
+  try { read1 = await parse(await fetchList(1), recipe, cfg.species, cfg.country); } catch (e) {
     throw new Error(e.message === 'unexpected page' ? `"item" matched, but fields.url gave no usable link` : `${page(1)}: ${e.message}`);
   }
   const { count, raw } = read1;
@@ -227,13 +228,14 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   // Lists of found pets that are really adoption ads, or that nobody looks after any more.
   const days = listings.map(l => l.date).filter(Boolean).sort().reverse(), before = n => new Date(Date.now() - n * DAY).toISOString().slice(0, 10);
   if (days.length > 2 && (days[0] < before(180) || days[Math.floor(days.length / 2)] < before(365))) throw new Error(`most of these listings are too old (the newest is of ${days[0]}). If fields.date reads the wrong date, fix it; else use a more recent list of the website, or answer {"no":"old listings"}`);
+  if (listings.length > 1 && listings.filter(l => ADOPTION.test(bare(`${l.title} ${new URL(l.url).pathname.replace(/[^\p{L}]+/gu, ' ')}`))).length > listings.length / 2) throw new Error('most of these animals are offered for adoption. Use another list of the website, or answer {"no":"adoption ads"}');
   const some = [...new Set([0, 1, 2, 3, 4, 5].map(i => listings[Math.floor(i * listings.length / 6)]))], read2 = [];
   for (const l of some) read2.push(await animal(l.url).catch(() => ''));
   const readable = read2.filter(Boolean), ads = adoptionAds(readable).filter(Boolean).length;
   if (readable.length > 3 && ads > readable.length / 2) throw new Error(`${ads} of the ${readable.length} animals opened are offered for adoption, not found and looking for their owner. Use another list of the website, or answer {"no":"adoption ads"}`);
   if (recipe.pages > 1) {
     // A second page that is refused, missing or the same as the first one: read only the first.
-    const second = await permitted(page(2)) ? await fetchList(2).then(b => parse(b, recipe, cfg.species)).catch(() => null) : null;
+    const second = await permitted(page(2)) ? await fetchList(2).then(b => parse(b, recipe, cfg.species, cfg.country)).catch(() => null) : null;
     if (!second?.listings.some(l => !listings.some(x => x.url === l.url))) recipe = { ...recipe, pages: 1, search: page(1) };
   }
   return { recipe, listings };
@@ -292,25 +294,31 @@ export async function writeRecipe(site, cfg, { question: put, load, permitted, l
 
 const MAX_PAGES = 6, MAX_LOOKS = 2;
 /** Writes a recipe without any AI (see guess.js): from page to page of the website, as long as it looks like a list may be there. */
-export async function writeAlone(site, cfg, { load: download, permitted, look, step = () => {}, spoken = 'en', far = farFrom, place = isPlace }) {
+export async function writeAlone(site, cfg, { load: download, permitted, look, step = () => {}, spoken = 'en', far = farFrom, places: known = arePlaces }) {
   // Each page is downloaded once, even if several recipes are tried on it.
   const kept = new Map(), load = (url, type) => { const k = `${type} ${url}`; if (!kept.has(k)) { const p = download(url, type); p.catch(() => {}); kept.set(k, p); } return kept.get(k); };
-  const todo = [{ url: site.url, score: 9 }], seen = new Set(); let why = 'no list', looks = 0, sure = -1;
+  const words = lexicon([spoken, 'en']), rate = url => promise(url, '', words, cfg);
+  const todo = [site.url, ...site.others ?? []].map((url, i) => ({ url, score: rate(url) + (i ? 0 : 1) })), seen = new Set(); let why = 'no list', looks = 0, sure = -1, best = null;
   const because = (text, weight) => { if (weight > sure) { why = text; sure = weight; } };
   const here = cfg.place?.split(',').map(p => bare(p).trim()).slice(0, -1).filter(p => p.length > 2) ?? [];
-  const attempt = async ({ recipe, places }, about) => {
+  const land = await towns(cfg.country);
+  const attempt = async ({ recipe, places, texts = [] }, about) => {
     let found, where;
-    const { listings, raw } = await parse(await load(recipe.search, recipe.format === 'json' ? 'data' : recipe.browser ? 'page' : undefined), recipe, cfg.species);
+    const { listings, raw } = await parse(await load(recipe.search, recipe.format === 'json' ? 'data' : recipe.browser ? 'page' : undefined), recipe, cfg.species, cfg.country);
     
     for (const p of places) {
-      const values = [...new Set(p.values.filter(Boolean))], label = values.length > 1 && values[0].match(/^[\p{L} ]{2,25}:\s*/u)?.[0], f = recipe.format === 'json' ? { path: [p.key] } : { select: p.key };
-      if (label && values.every(v => v.startsWith(label))) f.replace = [label, ''];
-      const read = await parse(await load(recipe.search, recipe.format === 'json' ? 'data' : recipe.browser ? 'page' : undefined), { ...recipe, titleWords: undefined, foundWords: undefined, species: { [cfg.species]: ['all'] }, fields: { url: recipe.fields.url, place: f } }, cfg.species).catch(() => null);
-      const names = [...new Set((read?.listings ?? []).map(l => l.place).filter(Boolean))], some = [0, 1, 2, 3].map(i => names[Math.floor(i * names.length / 4)]).filter((n, i, l) => n && l.indexOf(n) === i);
+      const values = [...new Set(p.values.filter(Boolean))], label = values.length > 1 && values[0].match(/^[\p{L} ]{2,25}:\s*/u)?.[0], f = { ...(recipe.format === 'json' ? { path: [p.key] } : p.key ? { select: p.key } : {}), ...(p.after ? { after: p.after } : {}), ...(p.until ? { until: p.until } : {}) };
+      if (!p.after && label && values.every(v => v.startsWith(label))) f.after = [label.trim()];
+      const read = await parse(await load(recipe.search, recipe.format === 'json' ? 'data' : recipe.browser ? 'page' : undefined), { ...recipe, titleWords: undefined, foundWords: undefined, species: { [cfg.species]: ['all'] }, fields: { url: recipe.fields.url, place: f } }, cfg.species, cfg.country).catch(() => null);
+      const names = [...new Set((read?.listings ?? []).map(l => l.place).filter(Boolean))], some = names.slice(0, 12);
       if (!some.length) continue;
       step({ doing: 'town' });
-      let good = 0; for (const n of some) if (await place(n, cfg.country)) good++;
-      if (good >= some.length / 2) { found = f; where = names; break; }
+      if (await known(some, cfg.country) >= 0.5) { found = f; where = names; break; }
+    }
+    // No line of its own for the town: maybe inside a sentence, or in the address of the animal.
+    if (!found) for (const t of texts) if (t.values.filter(v => townIn(v, land)).length > t.values.filter(Boolean).length * 0.6) {
+      const [select, attr] = t.key.split('@');
+      found = { ...(recipe.format === 'json' ? { path: [t.key] } : { ...(select ? { select } : {}), ...(attr ? { attr } : {}) }), find: true }; where = [...new Set(t.values.map(v => townIn(v, land)).filter(Boolean))]; break;
     }
     const local = here.some(h => bare(about).includes(h));
     if (!found && !local) throw new Error('nothing tells where the animals were found');
@@ -319,10 +327,24 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
     const full = { ...recipe, ...(wide ? { wide: true } : {}), fields: { ...recipe.fields, ...(found ? { place: found } : {}) } };
     step({ doing: 'test' });
 
-    return tryRecipe(full, cfg, { load, permitted });
+    const sure = r => {
+      // No AI has looked at this page: more proof is asked, or articles about found animals would pass for a list.
+      const half = r.listings.length / 2, told = !!recipe.foundWords || r.listings.filter(l => state(`${l.title} ${new URL(l.url).pathname.replace(/[^\p{L}]+/gu, ' ')}`, words) === 'found').length >= half;
+      if (!r.listings.length) throw new Error('no animal of this kind there today');
+      if (r.listings.filter(l => l.date).length < half && !told) throw new Error('no date, and nothing says that each one was found');
+      if (r.listings.length < 2 && !told) throw new Error('only one animal, and nothing says it was found');
+      return r;
+    };
+    try { return sure(await tryRecipe(full, cfg, { load, permitted })); } catch (e) {
+      if (!/is not a photo/.test(e.message)) throw e;
+      const { photo, ...fields } = full.fields; // the photo may be on the page of the animal
+      return sure(await tryRecipe({ ...full, fields }, cfg, { load, permitted }));
+    }
   };
   while (todo.length && seen.size < MAX_PAGES) {
-    const { url } = todo.sort((a, b) => b.score - a.score).shift();
+    const { url, score } = todo.sort((a, b) => b.score - a.score).shift();
+    // Something works already: only a list closer to the place, or a fuller one, is worth more visits.
+    if (best && (best.worth >= 12 || score <= Math.max(2.5, best.score))) break;
     if (seen.has(url)) continue;
     seen.add(url);
     step({ doing: 'open' });
@@ -348,17 +370,18 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
         const next = recipe.format === 'html' && !recipe.browser && paging(p.root, url);
         if (next) {
           // More pages, if the second one really brings others.
-          const at = n => next.replace('{page}', n), more = async n => (await permitted(at(n)) ? parse(await load(at(n)), recipe, cfg.species).catch(() => null) : null);
+          const at = n => next.replace('{page}', n), more = async n => (await permitted(at(n)) ? parse(await load(at(n)), recipe, cfg.species, cfg.country).catch(() => null) : null);
           const [one, two] = [await more(1).catch(() => null), await more(2).catch(() => null)];
           if (one?.count && two?.listings.some(l => !listings.some(x => x.url === l.url))) recipe = { ...recipe, search: next, pages: 4 };
         }
-        return { recipe, listings };
+        const worth = (recipe.wide ? 0 : 8) + Math.min(listings.length, 20) / 4 + (here.some(h => bare(about).includes(h)) ? 4 : 0);
+        if (!best || worth > best.worth) best = { recipe, listings, worth, score };
+        break;
       } catch (e) { because(e.message, 2); log(`${site.name}: ${cut(e.message, 200)}`); }
     }
     for (const r of roads(p.root, url, p.words, cfg).slice(0, 5)) if (r.score > 1) todo.push(r);
-    if (seen.size === 1) for (const o of site.others ?? []) todo.push({ url: o, score: 2 });
   }
-  return { no: cut(why, 160) };
+  return best ? { recipe: best.recipe, listings: best.listings } : { no: cut(why, 160) };
 }
 
 const keyOf = cfg => JSON.stringify([cfg.species, cfg.lat.toFixed(2), cfg.lng.toFixed(2)]);

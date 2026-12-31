@@ -1,0 +1,69 @@
+=05	Bimini
+=06	Cat Island
+=10	Exuma
+=13	Inagua
+=15	Long Island
+=16	Mayaguana
+=18	Ragged Island
+=22	Harbour Island
+=23	New Providence
+=24	Acklins
+=25	Freeport
+=32	Berry Islands
+=35	San Salvador
+=36	Black Point
+=37	Central Abaco
+=38	Central Andros
+=39	Central Eleuthera
+=40	Crooked Island and Long Cay
+=41	East Grand Bahama
+=42	Grand Cay
+=43	Hope Town
+=44	Mangrove Cay
+=45	Moore’s Island
+=46	North Abaco
+=47	North Andros
+=48	North Eleuthera
+=49	Rum Cay
+=50	South Abaco
+=51	South Andros
+=52	South Eleuthera
+=53	Spanish Wells
+=54	West Grand Bahama
+Nassau	25.06	-77.34	23	City of Nassau|Nasau|Nasauo|Naso|Nassaou|Nassau City|Nassau pa Bahamas|na sao|nasa'u|nasaw|nasayw|nasea|nasso|neco|nsaw
+Lucaya	26.53	-78.67	25
+Freeport	26.53	-78.70	25	Azad Limani|Azad Limanı|Bandari Ozod|Ehrkin Port|Erkin Liman|Erkin Port|Freeport City|Friport|Pelabuhan Bebas|Pelabuhan Mardika|azad bndr|bndr azad
+Killarney	25.05	-77.42	23
+West End	26.69	-78.98	54	Bati Ucu|Batysh Chokusu|Batı Ucu|Vest-Ehnd|West End Settlement|oyesta enda|uesutoendo|vaisata ainda|vesta enda|wst and|wyst and
+Eight Mile Rock	26.52	-78.78	54
+Cooper’s Town	26.87	-77.51	46	Cooper's Town
+San Andros	25.07	-78.05	47	San Andros Bahama Village|San-Andros|saina androsa|saina endrosa|san andrws|san'andorosu
+George Town	23.52	-75.79	10	Bandar George|Dzhordzh Shaary|Dzhordzh-Taun|Jorj Shahri|Kota George|Kutha George|jarja ta'una|jojitaun|joraja ta'una|joriji ketema|jorja ta'una|mdynt jwrj
+Marsh Harbour	26.54	-77.06	37	Bandari Marsh|Marsh Bandari|Marsh Limani|Marsh Limany|Marsh Limanı|Marsh Portusu|Marsh-Kharbor|Pelabuhan Marsh|bndr marsh|marasa harabara|marishi hharibori|marsa harbara
+High Rock	26.63	-78.28	41
+Freetown	24.78	-76.28	52
+Andros Town	24.71	-77.77	47
+Clarence Town	23.10	-74.98	15
+Dunmore Town	25.50	-76.64	22
+Spanish Wells	25.55	-76.76	53
+Treasure Cay	26.68	-77.29	46
+Arthur’s Town	24.62	-75.67	06	Arthur's Town
+Rock Sound	24.87	-76.16	52
+Alice Town	25.73	-79.30	05
+Cockburn Town	24.05	-74.53	35
+Sandy Point	26.02	-77.39	50
+Hope Town	26.54	-76.96	43
+Matthew Town	20.95	-73.67	13
+Black Point	24.09	-76.39	36
+Grand Cay	27.22	-78.33	42
+Bullocks Harbour	25.75	-77.87	32
+Kemps Bay	24.03	-77.53	51
+Colonel Hill	22.75	-74.20	40
+Abraham’s Bay	22.37	-72.97	16	Abraham's Bay
+Upper Bogue	25.45	-76.67	48
+Port Nelson	23.65	-74.84	49
+Duncan Town	22.19	-75.73	18
+Governor’s Harbour	25.17	-76.23	39	Governor's Harbour
+Hard Bargain	26.32	-77.57	45
+Mangrove Cay	24.26	-77.66	44
+Masons Bay	22.54	-73.88	24

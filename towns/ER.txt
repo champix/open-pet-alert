@@ -1,0 +1,42 @@
+=01	Anseba
+=01/404	Keren Subregion
+=02	Debub
+=02/601	Dbarwa
+=02/602	Areza Subregion
+=02/603	Mendefera Subregion
+=02/604	Dekemhare Subregion
+=02/606	Adi Keyh
+=02/611	Mai-Mne Subregion
+=03	Southern Red Sea
+=03/102	Central Denkalya Subregion
+=03/104	Asseb
+=04	Gash-Barka
+=04/503	Akurdet Subregion
+=04/506	Shambuko Subregion
+=04/507	Barentu Subregion
+=04/512	Omhajer
+=04/513	Teseney Subregion
+=05	Maekel
+=05/201	Serejaka
+=05/206	South Western Subregion
+=06	Northern Red Sea
+=06/304	Massawa Subregion
+Asmara	15.34	38.93	05/206	Asmar|Asmaro|Asmehra|Asmera|Aszmara|a si ma la|asamara|aseumala|asmrh|asmrt|asumara
+Keren	15.78	38.45	01/404	Cheren|Hamelmalo|Kehrehn|Kerenas|Kereno|karan|ke lun|kelen|krn|kyryn  artrya|qrn
+Himora	14.30	36.61	04/512	Himora (2)|Khimora-2
+Af’abet	16.19	38.69	02	Af'abet|Af Abeb|Af Abed
+Massawa	15.61	39.47	06/304	MIts'Iwwa|Macua|Masaoua|Masava|Masawa|Massaoua|Massau|Massaua|Massava|Massawah|Massowa|Massowah
+Assab	13.01	42.74	03/104	Aseb|Baia di Assab|`Aseb|a sa bu
+Mendefera	14.89	38.82	02/603	Addi Ugri|Adi Ugri|Mehndehfehra|`Adi Wegri|mndfra|mndyfyra
+Barentu	15.11	37.59	04/507	Barehntu|Mai Tsada|barntw
+Adi Keyh	14.84	39.38	02/606	Addi Caieh|Addi Kaye|Addicaie|Adi Caieh|Adi K'eyih|Adi Keih|Adi Keyeh|Ādī K’eyih
+Edd	13.93	41.69	03/102	Adi|Edi|Ehdd|Eid|Iddi|`Idi|ady|ai de|idi
+Dek’emhāre	15.07	39.05	02/604	Dek'emhare|Decamere|Dekamere|Dekemehare|Dekemehre|dqmhry
+Ak’ordat	15.55	37.88	04/503	Ak'ordat|Agordat|Agordatas|Ak' Wirdet|Ak'irdat|Ak'urdet|Akordat|Figordat|a ke da te|aghwrdat|agorudato|agwrdat
+Dbarwa	15.10	38.83	02/601
+Āreza	14.93	38.57	02/602
+Teseney	15.11	36.66	04/513
+Dehalak’ Kebīr	15.68	40.02	06	Dehalak' Kebir
+Badme	14.73	37.80	04/506
+Quandeba	15.51	38.88	05/201
+Mai-Mne	14.55	38.50	02/611

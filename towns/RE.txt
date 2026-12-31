@@ -1,0 +1,30 @@
+=RE	Reunion
+=RE/974	Réunion
+Saint-Denis	-20.88	55.45	RE/974	Saint-Denis (Reunion)|Saint-Denis de la Reunion|Sen-Deni|St. Denis|saengdeuni|snt dnys
+Saint-Paul	-21.01	55.27	RE/974	Sen-Pol'
+Saint-Pierre	-21.34	55.48	RE/974	Sent-P'er
+Le Tampon	-21.28	55.52	RE/974	Le-Tampon|Tampon|Village du Tampon|lw tampwn
+Saint-André	-20.96	55.65	RE/974	Sankt-Andre
+Saint-Louis	-21.29	55.41	RE/974	Sen-Lui
+Saint-Joseph	-21.38	55.62	RE/974	Sent-Dzhozef
+Saint-Benoît	-21.04	55.72	RE/974	Sankt-Benua
+La Possession	-20.93	55.33	RE/974	La Posesion|La-Posses'jon|Possession|la pwsysywn|lpwssywn
+Saint-Leu	-21.17	55.29	RE/974	Sankt-Leu|saengloe
+Sainte-Marie	-20.90	55.55	RE/974	Sent-Mari
+Le Port	-20.94	55.29	RE/974	La Point-aux-galets|Le Port des Galets|Port|Port de la Pointe des Galets|Port des Galets
+Piton Saint-Leu	-21.22	55.32	RE/974
+Sainte-Suzanne	-20.91	55.61	RE/974
+L'Étang-Salé	-21.25	55.38	RE/974	Etan-Sale-les-Hauts
+Bras-Panon	-21.00	55.68	RE/974	Bra-Panon
+Petite-Île	-21.35	55.56	RE/974	Petit-Il'|Petite Ile|Village de la Petite Ile
+La Montagne	-20.89	55.42	RE/974	Montagne
+Les Avirons	-21.24	55.34	RE/974	Avirons|Lez-Aviron
+Salazie	-21.03	55.54	RE/974	Salazi|Salazie Village
+Les Trois-Bassins	-21.10	55.30	RE/974
+Entre-Deux	-21.23	55.47	RE/974
+Sainte-Rose	-21.13	55.80	RE/974
+La Plaine-des-Palmistes	-21.13	55.63	RE/974	La Plaine des Palmistes|La-Plen-de-Pal'mist|Plaine des Palmistes
+Cilaos	-21.14	55.47	RE/974	Silao
+Saint-Philippe	-21.36	55.77	RE/974	Saint Phillippe
+Vincendo	-21.37	55.67	RE/974
+La Mare	-20.90	55.53	RE/974

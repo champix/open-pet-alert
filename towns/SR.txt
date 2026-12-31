@@ -1,0 +1,47 @@
+=10	Brokopondo District
+=11	Commewijne District
+=12	Coronie District
+=13	Marowijne District
+=13/12088702	Albina
+=14	Nickerie District
+=15	Para District
+=16	Paramaribo District
+=16/12088714	Blauwgrond
+=17	Saramacca District
+=18	Sipaliwini District
+=19	Wanica District
+Paramaribo	5.87	-55.17	16	Paramaribas|Paramarimpo|Paramaryba|ba la ma li bo|baramarybw|pa la ma li bo|pa rama ri bo|palamalibo|paramaripo|paramarybw|prmrybw
+Blauwgrond	5.84	-55.12	16/12088714
+Latour	5.80	-55.21	16
+Pontbuiten	5.79	-55.21	19
+Rainville	5.83	-55.14	16
+Flora	5.80	-55.20	16
+Welgelegen	5.84	-55.22	16
+Lelydorp	5.70	-55.23	19	Lelidorp|lelidarpa|lelidorapa|lelidorpa|lylydwrb|lylydwrp|reridorupu
+Munder Buiten	5.84	-55.18	16	Munder
+Beekhuizen	5.81	-55.17	16
+Weg naar Zee	5.87	-55.21	16
+Tammenga	5.83	-55.20	16
+Brokopondo	5.06	-54.98	10	brokopando|brwkwbwndw|brwkwpwndw|burokopondo
+Nieuw Nickerie	5.93	-56.97	14	Neu-Nickerie|New Nickerie|Nickerie|Nivju-Nikkerija|Nova Nickerie|Nueva Nicaria|Sabuwar Nickerie|Yeni Nickerie|Yeni Nikeri|n'yu nikeri|ni'u nikeri|nyunikkeri
+Meerzorg	5.81	-55.14	11
+Moengo	5.61	-54.40	13
+Livorno	5.78	-55.18	16
+Tamanredjo	5.79	-55.02	11	Tamanridjo
+Jarikaba	5.81	-55.33	17
+Alkmaar	5.85	-55.02	11
+Nieuw Amsterdam	5.89	-55.09	11
+Brownsweg	5.00	-55.15	10
+Mariënburg	5.88	-55.04	11
+Albina	5.50	-54.06	13/12088702
+Groningen	5.80	-55.47	17
+Wageningen	5.76	-56.67	14
+Kampong Baroe	5.75	-55.40	17
+Totness	5.88	-56.33	12
+Onverwacht	5.59	-55.19	15
+Powakka	5.45	-55.08	15
+Calcutta	5.84	-55.67	17
+Paradijs	5.90	-56.90	14
+Van Pettenpolder	5.93	-56.99	14
+Glasgow	5.92	-56.92	14
+Benzdorp (Monte Hermon)	3.67	-54.10	18

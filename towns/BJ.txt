@@ -1,0 +1,151 @@
+=07	Alibori
+=07/10344468	Ségbana
+=07/10344469	Gogounou
+=07/7668935	Commune of Banikoara
+=07/7874170	Malanville
+=07/7911056	Kandi
+=08	Atakora
+=08/10344466	Cobly
+=08/10344467	Boukoumbé
+=08/7668910	Kouande
+=08/7668916	Pehonko
+=08/7668918	Kerou
+=08/7874156	Tanguieta
+=08/7874157	Toucountouna
+=08/7874158	Materi
+=09	Atlantique
+=09/7668936	Commune of Ouidah
+=09/7668937	Commune of Kpomasse
+=09/7668938	Commune of Tori-Bossito
+=09/7874152	Commune of Abomey-Calavi
+=09/7874154	Commune of So-Ava
+=09/8260655	Commune of Allada
+=09/8260656	Commune of Toffo
+=09/8260657	Commune of Ze
+=10	Borgou
+=10/7669265	Commune of Tchaourou
+=10/7669269	Ndali
+=10/7669270	Bembereke
+=10/7669349	Kalalè
+=10/7669352	Pèrèrè
+=10/7669355	Nikki
+=10/7669357	Sinendé
+=11	Collines
+=11/7874167	Commune of Glazoue
+=11/8260649	Commune of Ouesse
+=12	Kouffo
+=12/10344472	Aplahoué
+=12/10344474	Klouékanmè
+=12/10344475	Lalo
+=12/10344476	Toviklin
+=12/2391090	Dogbo Tota
+=13	Donga
+=13/10344470	Bassila
+=13/7669263	Ouake
+=13/7669275	Copargo
+=14	Littoral
+=15	Mono
+=15/7668924	Lokossa
+=15/7668926	Commune of Athieme
+=15/9166075	Grand-Popo
+=16	Ouémé
+=16/7668892	Commune of Adjohoun
+=16/7668941	Seme-Kpodji
+=16/9063966	Avrankou
+=17	Plateau
+=17/7670840	Commune of Ketou
+=17/7670841	Commune of Pobe
+=17/9063970	Ifangni
+=18	Zou
+=18/7668908	Commune of Ouinhi
+=18/7668909	Commune of Zangnanado
+=18/7668931	Commune of Bohicon
+=18/7668932	Commune of Za-Kpota
+=18/8260654	Commune of Djidja
+Cotonou	6.37	2.42	14	Appi|Catonou|Cotonu|Katanu|Kotonou|Kotonu|Kotonuo|Kutonu|ji da nu|ke tuo nu|kottonau|kwtwnw|qwtwnw
+Abomey-Calavi	6.45	2.36	09/7874152	Abome Calavi|Abomei Kalavi|Abomei Kalavis|Abomej-Kalavi|Kalavi
+Porto-Novo	6.50	2.60	16	Borto-Novo|Porta-Nova|Porto Neuvo|Porto Nobo|Porto Novas|Porto Novo|Portonovo|Portus Novus|Poto-Novo|bo duo nuo fu|bo tu nu bu|bwrtw nwfw|poleutonobo|porato-novo|porto-novho|porutonobo|pwrtw nwbw|pwrtw nwww|pxr to-no wo|xin gang
+Parakou	9.34	2.63	10	Paraku|barakw|pa la ku|palaku|parakw|parakw  bnyn
+Godomè	6.39	2.35	09/7874152	Godomey
+Abomey	7.18	1.99	18	Abome|Abomei|Abomej|Palacios Reais de Abomei|abomaya|abwmy|abwmyy
+Djougou	9.71	1.67	13	Dzhugu|Jugu|jjugu|jwgw|jwjw
+Bohicon	7.18	2.07	18/7668931
+Ekpé	6.39	2.54	16
+Nikki	9.94	3.21	10/7669355
+Malanville	11.87	3.38	07/7874170	Malanvilem|Mallanville
+Kandi	11.13	2.94	07	Kandis|kandy|kandy  bynn|kang di|kanidi|kndy|kndy  bnyn
+Kérou	10.83	2.10	08/7668918
+Natitingou	10.30	1.38	08	Natitingu|natitigu|natitinigu|natytngw|natytynghw|natytyngw
+Pobé	6.98	2.66	17/7670841	Ipobe
+Ouidah	6.36	2.09	09	Fortaleza de Sao Joao Baptista de Ajuda|Sao Joao Baptista de Ajuda|Vidy|Whydah|Wida|sheng yue han bao
+Lokossa	6.64	1.72	15/7668924	Locossa|lokosa|lokwesa|lwkwsa|rokossa
+Bassila	9.01	1.67	13/10344470	basyla  bnyn
+Tchaourou	8.89	2.60	10/7669265	Chauru
+Cové	7.22	2.34	18	Kove
+Sakété	6.74	2.66	17
+Comé	6.41	1.88	11	Kome
+Missérété	6.56	2.59	16
+Dogbo	6.80	1.78	12/2391090
+Kétou	7.36	2.60	17/7670840	Ketu
+Savalou	7.93	1.98	11	Savalu
+Banikoara	11.30	2.44	07/7668935
+Péhonko	10.23	2.00	08/7668916	Ouassa-Pehunco|Pchumko|Pehonco|Pehumko|Pehunco|Pehunko|Peounko|Pshumko
+Kalalé	10.29	3.38	10/7669349	Kalele
+Sinendé	10.35	2.38	10/7669357	Sinande|Sininde
+Banigbé	6.65	2.71	17/9063970	Banibe
+Savé	8.03	2.49	11
+Bembèrèkè	10.23	2.66	10/7669270	Bimbereke
+Dassa-Zoumè	7.75	2.18	11	Dassa Zume|Dassa-Zume|das'sa-jume|dasa-jume|dasa-zume|dasa-zwmh|dsa-zwmt
+Kopargo	9.84	1.54	13/7669275	Copargo
+Kouandé	6.40	2.07	09	Kwade|Kwande
+Tanguiéta	10.62	1.27	08/7874156	Tangoueita|Tangueita
+Kpozoun	7.23	2.21	18/7668932
+Sé	6.51	1.83	15
+Ségbana	10.93	3.69	07/10344468
+Aplahoué	6.93	1.68	12/10344472	Apladu|Parahoue|Parahue|ablahw|apalaho|aplaho|aplahu|aplahw|apuraue
+Cobly	10.49	1.00	08/10344466
+Matéri	10.70	1.06	08/7874158
+Adjarra	6.53	2.67	16	Adjara|Ajara|Ajarra
+Djidja	7.34	1.93	18/8260654	Jiga
+Klouékanmè	6.98	1.84	12/10344474
+Semi	6.37	2.62	16/7668941	Sami|Seme
+Allada	6.67	2.15	09/8260655	alada|arada
+Ndali	9.86	2.72	10/7669269	N'dali|N’dali
+Boukoumbé	10.18	1.11	08/10344467	Boukombe|Boukomoe|Bukombe
+Adjaouèrè	7.00	2.61	17
+Toviklin	6.89	1.84	12/10344476	Touiklin
+Avrankou	6.56	2.65	16/9063966	Avlanku
+Glazoué	7.97	2.22	11/7874167	Glasoue
+Ganvié	6.46	2.39	09	Canvie
+Djakotomé	6.90	1.72	12	Djakatome
+Zinvié	6.62	2.36	09/7874152	Zivie|Zivie-Zounme
+Banté	8.41	1.89	11
+Ouaké	9.66	1.38	13/7669263
+Ouinhi	7.08	2.48	18/7668908
+Tobré	10.19	2.13	08/7668916	Tobr
+Zé	6.78	2.30	09/8260657
+Toukountouna	10.50	1.37	08/7874157	Toucountouna|Tukuntuma
+Pèrèrè	9.80	2.98	10/7669352
+Ouessé	8.49	2.43	11/8260649	Ouece|Wesse|Wessi
+Athiémé	6.58	1.67	15/7668926	Atieme|Attieme
+Tori-Bossito	6.50	2.14	09/7668938	Toki|Tori
+Gogounou	10.84	2.83	07/10344469	Gogonou
+Lalo	6.93	1.89	12/10344475
+Hévié	6.42	2.25	09/7874152
+Bétérou	9.20	2.26	10/7669265
+Sam	11.03	2.73	07/7911056
+Grand-Popo	6.28	1.82	15/9166075	Ghola|Great Popo|Kpla
+Zounké	6.62	2.53	16	Zoungue
+Guilmaro	10.57	1.72	08/7668910
+Agoué	6.25	1.68	15/9166075	Adjigo|Ague|Agueh|Agwe|Agweh|Ajigo
+Hinvi	6.77	2.17	09/8260655
+Adjohon	6.72	2.48	16/7668892
+Angara-Débou	11.32	3.06	07/7911056
+Avakpa	6.66	2.04	09/8260655
+Goumori	11.18	2.29	07/7668935
+Houinvigue	6.89	2.48	16
+Kpomassè	6.46	1.99	09/7668937
+Pahou	6.39	2.21	09/7668936
+So-Ava	6.49	2.40	09/7874154
+Sé	6.75	2.10	09/8260656
+Zagnanado	7.22	2.38	18/7668909

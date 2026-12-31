@@ -1,0 +1,188 @@
+=01	Banjul
+=01/2413107	Kanifing
+=02	Lower River
+=03	Central River
+=03/10299957	Janjanbureh
+=04	Upper River
+=05	Western
+=07	North Bank
+Serekunda	13.44	-16.68	01	Jeswang|Sere Kunda|Serrekunda|syrykwnda
+Brikama	13.27	-16.65	05	Brikame|beulikama|brykama|bu li ka ma|burikama
+Bununka Kunda	13.43	-16.69	01
+Sukuta	13.41	-16.71	05	Dembadu|Sabiji|Sukuto|Sukutta|su ku ta|swkwta  gambya
+Talinding	13.43	-16.67	01
+Faji Kunda	13.42	-16.67	05
+Bakau	13.48	-16.68	01	ba kao|bakaw
+Banjul	13.45	-16.58	01	Bandzhul|Bandzul|Bandzula|Bandzulis|Banjoul|Banjulo|Banyul|Banzhul|Bathurst|Bathurstopolis|Mpanzoul|bajula
+Nema Kunku	13.25	-15.88	05
+Farafenni	13.57	-15.60	07	Farafenis|fa la fen ni|farafeni|palapeni
+Bakau New Town	13.47	-16.69	01
+Busumbala	13.34	-16.69	05	Old-Busumbala
+Lamin	13.35	-16.43	07
+Welingara	13.40	-16.67	05	Wellingara|Willingara
+Brufut	13.39	-16.75	05	brwfwt|bu lu fu te
+Ibo Town	13.44	-16.68	01	Eboe Town
+Sanchaba	13.42	-16.71	05
+Latri Kunda	13.45	-16.69	01	Latra Kunda|Latri Kundal
+Gunjur	13.20	-16.73	05
+Manjai Kunda	13.45	-16.70	01	Manjal Kunda
+Dippa Kunda	13.44	-16.69	01	Dipa Kunda
+New Jeshwang	13.45	-16.66	01/2413107
+Bakoti	13.43	-16.70	05	Bakoteh|Bakotti
+Kunkujang	13.39	-16.67	05	Kunkujang Keita
+Sinchu Alagi	13.37	-16.68	05
+Kotu	13.46	-16.71	01
+Abuko	13.40	-16.66	05	abwkw
+Latri Sabiji	13.41	-16.68	05	Latra Sabiji|Latra Sibige|Latri|Latrikunda Sabiji
+Tanji	13.35	-16.79	05	Tanje|Tanjen|tan ji|tanjy  gambya
+Kanifing	13.45	-16.67	01
+Soma	13.43	-15.53	02	suo ma
+Sanyang	13.27	-16.76	05	Saniang
+Farato	13.40	-14.22	04
+Basse Santa Su	13.31	-14.21	04	Bas Santa Su|Basse|ba sai sheng su|basesantasu
+Gambissar	13.32	-13.95	04	Gembissara
+Yundum	13.35	-16.67	05	Yundum Kuta
+Old Yundum	13.36	-16.69	05	Yumdum|Yundum|Yundum Koto|Yundun
+Essau	13.48	-16.53	07	Esau|ai shao
+Kerr Serign	13.43	-16.72	05	Kerr Sering Njaga
+Garawol	13.42	-13.95	04	Charnum|Karaoli
+Mandinari	13.37	-16.60	05
+Jamisa	13.42	-16.72	05
+Bansang	13.43	-14.65	03	Bansang Tenda|Barsangsang|ban sang|bansangh|bansanj
+Kaimbujae NDing	13.29	-16.62	05	Kembuje|New Kembuji
+Old Jeswang	13.46	-16.66	01	Old Jeshwang
+Tujering	13.32	-16.79	05	Tujereng|Tujurei
+Kololi	13.45	-16.72	05	ke luo li|klwly  gambya
+Bijilo	13.42	-16.73	05
+Djalabango	13.28	-16.68	05	Jalambang
+Sinchu Balla	13.60	-15.03	03
+Sabi	13.23	-14.20	04
+Sinchu Sorry	13.39	-16.69	05
+Koina	13.48	-13.87	04
+Badja Kunda	13.47	-14.05	04
+Kulari	13.40	-14.08	04
+Banjul NDing	13.37	-16.66	05	Little Banjul
+Alohungari	13.32	-14.23	04
+Jambanjali	13.28	-16.73	05	Jambanjeli
+Madiana	13.52	-14.53	03
+Barra	13.48	-16.55	07
+Sifoe	13.18	-16.70	05	Sifa|Sito
+Kerewan	13.49	-16.09	07	Kerevane
+Kartung	13.09	-16.76	05
+Brikama Ba	13.53	-14.93	03	Brekana|Brikama|brykama ba|bu li ka ma ba
+Demba Kunda	13.25	-14.27	04
+Janjanbureh	13.54	-14.76	03/10299957
+Bakau Wasulun	13.48	-16.67	
+Bwiam	13.24	-16.09	05
+Diabugu	13.38	-14.40	04
+Salikene	13.48	-15.97	07
+Kalagi	13.25	-15.84	05
+Sami	13.58	-15.20	03
+Jarreng	13.62	-15.18	03
+Sutukoba	13.50	-14.02	04
+Somita	13.21	-16.31	05
+Pakali Nding	13.47	-15.55	02
+Kuntaur	13.67	-14.89	03
+Bulok	13.18	-16.42	05
+Nyamanari	13.33	-13.87	04
+Baro Kunda	13.48	-15.27	02
+Bakadagy	13.30	-14.38	04
+Mansa Konko	13.44	-15.54	02
+Saba	13.52	-16.05	07
+Saruja	13.55	-14.92	03
+No Kunda	13.57	-15.83	07
+Galleh Manda	13.43	-14.78	03
+Sankwia	13.47	-15.52	02
+Albadarr	13.33	-16.39	07
+Kaiaf	13.40	-15.62	02
+Jakhaly	13.55	-14.97	03
+Keneba	13.33	-16.02	02
+Kumbija	13.27	-14.18	04
+Toniataba	13.43	-15.58	02
+Karantaba	13.67	-15.03	03
+Nioro	13.35	-15.75	02
+Katchang	13.50	-15.75	07
+Denton	13.50	-14.93	03
+Dankunku	13.57	-15.32	03
+Gunjur Kuta	13.53	-14.12	04
+Sutukung	13.47	-15.27	02
+Sudowol	13.37	-13.97	04
+Ghana Town	13.38	-16.77	05
+Wellingara Ba	13.42	-15.40	02
+Bureng	13.42	-15.28	02
+Wassu	13.69	-14.88	03
+Karantaba	13.43	-15.52	02
+Sukuta	13.62	-14.92	03
+Si Kunda	13.43	-15.57	02
+Gunjur	13.52	-16.03	07
+Sara Kunda	13.53	-15.42	07
+Sun Kunda	13.38	-13.85	04
+Daba Kunda	13.32	-14.30	04
+Brifu	13.50	-13.93	04
+Bambali	13.48	-15.33	07
+Jenoi	13.48	-15.57	02
+Chilla	13.55	-16.28	07
+Amdalai	13.43	-16.72	05
+Kunting	13.53	-14.67	03
+Diabugu Basilla	13.33	-13.95	04
+Pateh Sam	13.62	-15.07	03
+Kass Wollof	13.78	-14.93	03
+Brikama Nding	13.53	-14.93	03
+Daru Rilwan	13.55	-15.98	07
+Jifarong	13.30	-15.87	02
+Perai	13.38	-14.03	04
+Jali	13.35	-15.97	02
+Banto Nding	13.47	-14.08	04
+Sintet	13.23	-15.82	05
+Sanunding	13.28	-14.12	04
+Massembe	13.42	-15.63	02
+Tankular	13.42	-16.04	02
+Bajana	13.32	-15.88	02
+Sambang	13.53	-15.33	03
+Jakaba	13.65	-14.88	03
+Konti Kunda Niji	13.57	-15.78	07
+Fass	13.80	-15.07	03
+Dumbutu	13.35	-15.83	02
+Bati Ndar	13.70	-15.20	03
+Madina Tunjang	13.43	-14.75	03
+Janneh Kunda	13.38	-16.14	02
+Bantang Killing	13.58	-15.70	07
+Jarrol	13.24	-15.85	05
+Sulolor	13.45	-14.67	03
+Tambana	13.51	-16.17	07
+Buniadu	13.55	-15.33	03
+Madina	13.70	-14.88	03
+Medina Kanuma	13.49	-16.52	07
+Jassong	13.40	-15.32	02
+Jiffin	13.42	-15.58	02
+Dobbo	13.47	-14.63	03
+Mara Magai	13.52	-14.92	03
+Diganteh	13.37	-15.43	02
+Cha Kunda	13.38	-14.53	03
+Tuba-Wuli	13.43	-14.25	04
+Sibito	13.38	-15.73	02
+Tuba Koto	13.63	-14.90	03
+Walliba Kunda	13.37	-14.02	04
+Dongoro Ba	13.38	-15.28	02
+Kumbijae	13.53	-15.43	07
+Jiroff	13.42	-15.70	02
+Jeriko	13.58	-15.67	07
+Badari	13.33	-14.10	04
+Kinteh Kunda	13.51	-16.07	07
+Madina	13.50	-15.25	02
+Kerewan	13.37	-14.22	04
+Tuba	13.47	-14.68	03
+Sankandi	13.30	-15.83	02
+Katamina	13.55	-15.28	03
+Kuli Kunda	13.33	-15.92	02
+Sukuta	13.53	-15.20	02
+Jababa	13.37	-14.37	04
+Dobo	13.55	-15.97	07
+Wurokang	13.38	-15.82	02
+India	13.57	-15.75	07
+Mayork	13.23	-15.97	05
+Bani	13.55	-14.73	03
+Giroba Kunda	13.30	-14.20	04
+Dingirie	13.77	-14.92	03
+Yallal	13.55	-15.70	07
+Buiba Mandinka	13.43	-15.45	02

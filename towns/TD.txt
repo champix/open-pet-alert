@@ -1,0 +1,98 @@
+=01	Batha
+=02	Wadi Fira
+=05	Guéra
+=06	Kanem
+=07	Lac
+=08	Logone Occidental
+=09	Logone Oriental
+=12	Ouadaï
+=13	Salamat
+=13/243701	Harazé Mangueigne
+=14	Tandjilé
+=15	Chari-Baguirmi
+=16	Mayo-Kebbi Est
+=17	Moyen-Chari
+=18	Hadjer-Lamis
+=19	Mandoul
+=20	Mayo-Kebbi Ouest
+=21	N’Djaména
+=22	Barh el Gazel
+=23	Borkou
+=25	Sila
+=26	Tibesti
+=27	Ennedi-Est
+=28	Ennedi-Ouest
+N'Djamena	12.11	15.04	21	Fort-Lamy|Indschamina|Ingamina|Injamina|Lamy|Ndjamena|Ndjemena|Ndzamena|Ndzhamena|Ngameno|Nigamina|N’Djamena|N’Dj·amèna|Tzamena|Yamena|anjamna|anjamyna|anjmyna|en jia mei na|eunjamena|fwr lamy|ng'mnh|njamena|njamyna|njmyna
+Moundou	8.57	16.08	08	Mondou|Mondu|Moundu|Mundju|Mundu|mawndw|meng du|mndw|mun du|mundou|munidu|mwndw|mwwndww
+Abéché	13.83	20.83	12	Abacher|Abecher|Abese|Abeshe|Abesheh|a bei xie|abesye|abshy|abyshy
+Sarh	9.15	18.38	17	Archambault|Fort-Archambault|Sagh|Sahr|Sarkh|Shar|fwr arshambw|sar|sara|sari|sart|saru
+Kelo	9.31	15.81	14	Kel
+Am Timan	11.04	20.28	13	Am Timane|Am Timmane|Am-Timan|Umm Timman|am altyman|am tyman|ama timana
+Doba	8.66	16.85	09	dwba
+Pala	9.36	14.91	20	Palla|bala|para
+Bongor	10.28	15.37	16	bnqwr|bongara|bongora|bongoru|bonigori|bwngwr
+Goz Beida	12.23	21.41	25	Goz-Beida|Goz-Bejda|goja be'ida|goza be'ida|gwz byda|qwz albyd|qwz byda|qwz bydt|qwzbydt
+Koumra	8.92	17.55	19	Koumbra|ko'umara|komara|kumra|kumura|kwmra
+Mongo	12.19	18.69	05	Munqu|mango|mnqw|monigo|mwngw|mwnjw|mwnkw|mwnqw
+Bol	13.47	14.71	07	Bol I|Bol'|bola|boru|bwl
+Mao	14.12	15.31	06	ma'o|maw
+Déressia	9.76	16.27	14	Deresia
+Iriba	15.12	22.25	02	aryba|hryba
+Faya-Largeau	17.93	19.10	23	Faja Larzo|Faja-Larzho|Fajja-Larzho|Faya|Faya Largeau|Largeau|fa ya-la ruo|faya larjw|faya-largyaw|pha'i'a-larajo|phaya-larju|phayala-largo
+Bitkine	11.98	18.21	05	Bitkin|bitakina|bitokin|btkyn
+Bébédja	8.68	16.57	09	Bebedjia|Bebeidja|Bebeidjia|Bebiya
+Massakory	13.00	15.73	18	Dagana|Massakori|mas'sakori|masakori|masisakweri|maskwry|mskwry
+Umm Hājar	13.30	19.70	01	Oum Hadjer|Umm Hadschar|Umm Hagar|am hajr
+Moussoro	13.64	16.49	22	Bahr el Ghazal|Musoro|mus'soro|mussoro|mwswrw
+Biltine	14.53	20.93	02	Biltin|bilatina|biltina|birutinu|bltn|bltyn|byltyn
+Léré	9.64	14.22	20	lyry
+Fianga	9.91	15.14	16	fei ang jia|fyanga|fyanka
+Goré	8.65	16.52	09	ghwry|jwry
+Ati	13.21	18.34	01	aty|atya
+Amdjarass	16.07	22.84	27	Am Djarass|Amdzharass|am jrs|amajarasa|amjras|amujarasu
+Gounou Gaya	9.63	15.51	16	Gounou|Gounou Foursoum
+Massaguet	12.48	15.44	18	Masaqit|Massa Gueit|Massaguete|Massaguette|Massaquet|msaqt
+Laï	9.40	16.30	14	Behagie|Behagle|la'i|lay|layi|layy|rai
+Bokoro	12.38	17.06	18	bo ke luo|bwkwrw
+Guelendeng	10.92	15.55	16	Gelengdeng|Guelengdeng
+Kyabé	9.45	18.94	17	Kiyabe|Kiyabi
+Adré	13.47	22.20	12	adry
+Maro	9.22	17.71	19
+Mandelia	11.73	15.24	15
+Dourbali	11.81	15.87	15	Ndourbali
+Benoy	8.98	16.32	08	Benoye
+Moïssala	8.34	17.77	19	Moisala|Moissaia|ma'isala|maw sakh|mo ai sa la|mo'isala|mo'islala|moisalsa|moisara|mos'sala|moycala|moyis'sala
+Fada	17.19	21.58	28	Fort de Fada|fda|phada
+Mboursou Léré	9.76	14.15	20	ambwrsw lyry
+Bousso	10.48	16.71	15	Bouso|Buso|Fort Bretonnet|bu suo|bwsw
+Mangalmé	12.35	19.61	05
+Bédiondo	8.63	17.19	19	Bedjondo|Bedjoudo
+Béré	9.32	16.16	14
+Baïbokoum	7.74	15.69	09	Baibokoun|Baibokun
+Ngama	11.79	17.16	18	Gama|Ngama Yakoud
+Melfi	11.06	17.94	05
+Beïnamar	8.67	15.38	08
+Ngama	11.78	17.17	15	Ngama Yakoud
+Krim Krim	8.97	15.80	08
+Abou Déïa	11.45	19.28	13	Abou Dem|Aboudela|Abu Deia
+Goundi	9.36	17.37	19	Gundi
+Ngouri	8.51	16.01	08	Ngoun
+Ounianga Kébir	19.05	20.49	28	Ounianga-Kebir|Unianga-Kebir|awnyanga kbyr|awnyanqa kbyr|unianga
+Bodo	11.79	15.71	15
+Kirdimi	18.15	18.54	23
+Béboto	8.27	16.94	09
+Abdi	12.80	21.30	12
+Haraze	9.94	20.91	13/243701
+Nokou	14.58	14.78	06
+Am Dam	12.77	20.48	25
+Yao	12.85	17.56	01
+Salal	14.84	17.23	22
+Guéréda	14.52	22.08	02
+Massenya	11.40	16.17	15
+Bardaï	21.35	17.00	26
+Aozou	21.84	17.43	26
+Mondo	13.78	15.54	06
+Goz Béïda	13.95	20.55	12
+Zouar	20.46	16.53	26
+Vadanakallu	14.18	14.18	07
+Rig-Rig	14.26	14.35	06

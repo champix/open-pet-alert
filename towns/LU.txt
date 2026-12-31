@@ -1,0 +1,347 @@
+=CA	Capellen
+=CA/0101	Dippach
+=CA/0102	Garnich
+=CA/0103	Habscht
+=CA/0104	Käerjeng
+=CA/0105	Kehlen
+=CA/0106	Koerich
+=CA/0107	Kopstal
+=CA/0108	Mamer
+=CA/0110	Steinfort
+=CL	Clervaux
+=CL/0501	Clervaux
+=CL/0502	Wincrange
+=CL/0503	Parc Hosingen
+=CL/0504	Troisvierges
+=CL/0505	Weiswampach
+=DI	Diekirch
+=DI/0601	Bettendorf
+=DI/0602	Bourscheid
+=DI/0603	Diekirch
+=DI/0604	Erpeldange-sur-Sûre
+=DI/0605	Ettelbruck
+=DI/0606	Feulen
+=DI/0607	Mertzig
+=DI/0608	Reisdorf
+=DI/0609	Schieren
+=DI/0610	Vallée de l'Ernz
+=EC	Echternach
+=EC/1001	Beaufort
+=EC/1002	Bech
+=EC/1003	Berdorf
+=EC/1004	Consdorf
+=EC/1005	Echternach
+=EC/1006	Rosport-Mompach
+=EC/1008	Waldbillig
+=ES	Esch-sur-Alzette
+=ES/0201	Bettembourg
+=ES/0202	Differdange
+=ES/0203	Dudelange
+=ES/0204	Esch-sur-Alzette
+=ES/0205	Frisange
+=ES/0206	Kayl
+=ES/0207	Leudelange
+=ES/0208	Mondercange
+=ES/0209	Pétange
+=ES/0210	Reckange-sur-Mess
+=ES/0211	Roeser
+=ES/0212	Rumelange
+=ES/0213	Sanem
+=ES/0214	Schifflange
+=GR	Grevenmacher
+=GR/1101	Betzdorf
+=GR/1102	Biwer
+=GR/1103	Flaxweiler
+=GR/1104	Grevenmacher
+=GR/1105	Junglinster
+=GR/1106	Manternach
+=GR/1107	Mertert
+=GR/1108	Wormeldange
+=LU	Luxembourg
+=LU/0301	Bertrange
+=LU/0302	Contern
+=LU/0303	Hesperange
+=LU/0304	Ville de Luxembourg
+=LU/0305	Niederanven
+=LU/0306	Sandweiler
+=LU/0307	Schuttrange
+=LU/0308	Steinsel
+=LU/0309	Strassen
+=LU/0310	Walferdange
+=LU/0311	Weiler-la-Tour
+=ME	Mersch
+=ME/0401	Colmar-Berg
+=ME/0402	Bissen
+=ME/0403	Helperknapp
+=ME/0404	Fischbach
+=ME/0405	Heffingen
+=ME/0406	Larochette
+=ME/0407	Lintgen
+=ME/0408	Lorentzweiler
+=ME/0409	Mersch
+=ME/0410	Nommern
+=RD	Redange
+=RD/0701	Beckerich
+=RD/0702	Préizerdaul
+=RD/0703	Ell
+=RD/0704	Rambrouch
+=RD/0706	Redange-sur-Attert
+=RD/0707	Saeul
+=RD/0708	Useldange
+=RD/0709	Vichten
+=RD/0711	Groussbus-Wal
+=RM	Remich
+=RM/1202	Dalheim
+=RM/1203	Lenningen
+=RM/1204	Mondorf-les-Bains
+=RM/1205	Remich
+=RM/1206	Schengen
+=RM/1207	Stadtbredimus
+=RM/1209	Bous-Waldbredimus
+=VD	Vianden
+=VD/0901	Tandel
+=VD/0902	Putscheid
+=VD/0903	Vianden
+=WI	Wiltz
+=WI/0801	Boulaide
+=WI/0802	Esch-sur-Sûre
+=WI/0804	Goesdorf
+=WI/0805	Kiischpelt
+=WI/0806	Lac de la Haute-Sûre
+=WI/0807	Wiltz
+=WI/0808	Winseler
+Luxembourg	49.61	6.13	LU/0304	Bandar Luxembourg|Ciudad de Luxemburgo|Ciutat de Luxemburg|Dinas Lwcsembwrg|Letzebuerg|Letzeburg|Liksanbou|Liuksemburgas|Ljuksemburg|Louxemvourgo|Lucemburk|Lucilinburhuc
+Esch-sur-Alzette	49.50	5.98	ES/0204	Ehsh-sjur-Al'zet|Ehsh-sjur-Al'zett|Ehsh-sjur-Alzette|Es-syr-Alzet|Esas prie Alzeto|Esch|Esch an der Alzette|Esch-Uelzecht|Esch-an-der-Alzette|Esch-an-der-Alzig|Esh sir Alzet|Esh-sjur-Al'zett
+Dudelange	49.48	6.09	ES/0203	Diddeleng|Didelanzh|Diudelanzas|Djudelanzh|Dudelingen|Duedelingen|Dzjudzelanzh|Gemeng Diddeleng|dwdlanzh
+Bonnevoie-Sud	49.60	6.15	LU/0304	Bonneweg Sued|Bonneweg Süd|Bouneweg-Sued|Bouneweg-Süd|South Bonnevoie
+Belair	49.61	6.11	LU/0304	Neumerl
+Limpertsberg	49.62	6.12	LU/0304	Lampertsberg|Lampertsbierg
+Gare	49.60	6.13	LU/0304	Garer Quartier
+Kirchberg	49.62	6.15	LU/0304	Kierchbierg|Kirchberg-Plateau|Kirkhberg|Kirxbtrg|Luxembourg-Kirchberg|ji xi bei ge|kirushuberugu
+Gasperich	49.59	6.12	LU/0304	Gaasperech|Nkasperich|jia si pei li xi
+Belvaux	49.51	5.92	ES/0213	Beles|Belvo|Bieles|beruvuo
+Schifflange	49.51	6.01	ES/0214	Scheffleng
+Walferdange	49.66	6.13	LU/0310	Walfer|Walferdingen
+Hollerich	49.60	6.11	LU/0304	Hollerech
+Rodange	49.55	5.84	ES/0209
+Bettembourg	49.52	6.10	ES/0201	Beetebuerg|Betehmbur|Betemburas|Bettambur|Bettemburg|Gemeng Beetebuerg|btmbwrg
+Diekirch	49.87	6.15	DI/0603	Diekirch  chef-lieu de district et d'arrondissement judiciaire.|Diekirk|Diekirkh|Dikirkh|Dikrech|District de Diekirch|Dykirchas|Dzikirkh|dayekirca|di ji xi|di'ekiraca|di'ekirka
+Pétange	49.56	5.88	ES/0209	Gemeng Peiteng|Peiteng|Petanzas|Petanzh|Petingen|ptanzh
+Neudorf-Weimershof	49.63	6.17	LU/0304	Neiduerf-Weimeschhaff
+Merl	49.60	6.10	LU/0304	Maerel|Märel
+Cents	49.62	6.16	LU/0304	Zens
+Soleuvre	49.52	5.94	ES/0213	Zolver|Zolwer
+Ettelbruck	49.85	6.10	DI/0605	Ehtehl'bruk|Ehttel'brjuk|Etelbrek|Etelbriukas|Ettel'brjuk|Ettelbreck|Ettelbrueck|Ettlebruk|Gemeng Ettelbreck|atl brwk|aytlbrwk
+Strassen	49.62	6.07	LU/0309
+Howald	49.58	6.14	LU/0303
+Bertrange	49.61	6.05	LU/0301
+Differdange	49.52	5.89	ES/0202	Deifferdeng|Diferdanzas|Differdanzh|Differdingen|Dziferdanzh|Gemeng Deifferdeng|di fu dang ri|dyfrdanzh
+Schengen	49.47	6.36	RM/1206	Convenio de Schengen|Gemeng Schengen|Sengen|Sengenas|Shengen|shen gen|shengeni|shngn lwkzambwrg|shynjn|sngn|syeng-gen
+Cessange	49.59	6.11	LU/0304	Cessingen|Zeisseng|Zessingen|tsueisengu
+Grevenmacher	49.68	6.44	GR/1104	Grehvenmakher|Greivemaacher|Greiwemaacher|Grevenmacheris|Grevenmakher|Grevenmaxer|ge lei wen ma he|geulebenmaheo|ghryfnmakhr|grbnmkr|grebhenamakara|grevenamakara
+Mamer	49.63	6.02	CA/0108	Gemeng Mamer|Mameris|ma mo|mamr
+Rollingergrund-Belair-Nord	49.63	6.09	LU/0304
+Wiltz	49.97	5.93	WI/0807
+Echternach	49.81	6.42	EC/1005
+Obercorn	49.51	5.90	ES/0202
+Béreldange	49.66	6.12	LU/0310
+Bascharage	49.57	5.91	CA/0104
+Bonnevoie-Nord-Verlorenkost	49.60	6.14	LU/0304
+Kayl	49.49	6.04	ES/0206
+Tétange	49.48	6.04	ES/0206
+Remich	49.55	6.37	RM/1205
+Beggen	49.65	6.13	LU/0304
+Wasserbillig	49.72	6.50	GR/1107
+Mersch	49.75	6.11	ME/0409
+Bridel	49.66	6.08	CA/0107
+Ville Haute	49.61	6.13	LU/0304
+Mondercange	49.53	5.99	ES/0208
+Lamadelaine	49.55	5.86	ES/0209
+Niedercorn	49.54	5.89	ES/0202
+Helmsange	49.65	6.14	LU/0310
+Mondorf-les-Bains	49.51	6.28	RM/1204
+Dommeldange	49.63	6.14	LU/0304
+Alzingen	49.56	6.16	LU/0303
+Eich	49.63	6.13	LU/0304
+Fentange	49.56	6.15	LU/0303
+Bissen	49.79	6.07	ME/0402
+Sandweiler	49.61	6.22	LU/0306
+Muhlenbach	49.63	6.12	LU/0304
+Sanem	49.55	5.93	ES/0213
+Weimerskirch	49.63	6.14	LU/0304
+Itzig	49.59	6.17	LU/0303
+Capellen	49.65	5.99	CA/0108
+Junglinster	49.71	6.25	GR/1105
+Rollingen	49.74	6.11	ME/0409
+Steinfort	49.66	5.92	CA/0110
+Eischen	49.69	5.88	CA/0103
+Vianden	49.94	6.21	VD/0903
+Roodt-sur-Syre	49.67	6.30	GR/1101
+Gonderange	49.70	6.25	GR/1105
+Hautcharage	49.57	5.91	CA/0104
+Hesperange	49.57	6.15	LU/0303
+Leudelange	49.57	6.07	ES/0207
+Steinsel	49.68	6.12	LU/0308
+Senningerberg	49.65	6.23	LU/0305
+Clemency	49.60	5.88	CA/0104
+Colmar	49.81	6.10	ME/0401
+Olm	49.66	6.00	LU
+Lintgen	49.72	6.13	ME/0407
+Canach	49.61	6.33	RM/1203
+Aspelt	49.52	6.22	ES/0205
+Kehlen	49.67	6.04	CA/0105
+Crauthem	49.54	6.15	ES/0211
+Schouweiler	49.58	5.96	CA/0101
+Hagen	49.65	5.93	CA/0110
+Heisdorf	49.67	6.14	LU/0308
+Bergem	49.52	6.04	ES/0208
+Hamm	49.61	6.17	LU/0304
+Warken	49.86	6.08	DI/0605
+Moutfort	49.59	6.26	LU/0302
+Niederanven	49.65	6.26	LU/0305
+Mertzig	49.83	6.01	DI/0607
+Troisvierges	50.12	6.00	CL/0504
+Beaufort	49.84	6.29	EC/1001
+Larochette	49.78	6.22	ME/0406
+Schieren	49.83	6.10	DI/0609
+Bettange-sur-Mess	49.58	5.98	CA/0101
+Dalheim	49.54	6.26	RM/1202
+Frisange	49.52	6.19	ES/0205
+Pfaffenthal	49.62	6.13	LU/0304
+Consdorf	49.78	6.34	EC/1004
+Nospelt	49.68	6.01	CA/0105
+Müllendorf	49.68	6.13	LU/0308	Muellendorf
+Beringen	49.76	6.12	ME/0409
+Redange-sur-Attert	49.76	5.89	RD/0706
+Kleinbettingen	49.65	5.92	CA/0110
+Mertert	49.70	6.48	GR/1107
+Bofferdange	49.69	6.14	ME/0408
+Gilsdorf	49.86	6.18	DI/0601
+Pontpierre	49.54	6.03	ES/0208
+Niederfeulen	49.86	6.05	DI/0606
+Bivange	49.54	6.14	ES/0211
+Clervaux	50.05	6.03	CL/0501
+Contern	49.58	6.23	LU/0302
+Bettendorf	49.88	6.22	DI/0601
+Noertzange	49.51	6.06	ES/0201
+Koerich	49.67	5.95	CA/0106
+Clausen	49.61	6.14	LU/0304
+Hobscheid	49.69	5.91	CA/0103
+Reckange	49.75	6.08	ME/0409
+Brouch	49.74	6.02	ME/0403
+Oetrange	49.60	6.26	LU/0302
+Grund	49.61	6.14	LU/0304
+Eschdorf	49.89	5.93	WI/0802
+Greiveldange	49.58	6.36	RM/1207
+Mensdorf	49.65	6.30	GR/1101
+Ehnen	49.60	6.39	GR/1108
+Peppange	49.52	6.13	ES/0211
+Medernach	49.81	6.22	DI/0610
+Berdorf	49.82	6.35	EC/1003
+Rameldange	49.66	6.23	LU/0305
+Hellange	49.51	6.15	ES/0205
+Berchem	49.54	6.13	ES/0211
+Schrassig	49.61	6.26	LU/0307
+Erpeldange	49.86	6.11	DI/0604
+Schuttrange	49.62	6.27	LU/0307
+Garnich	49.62	5.95	CA/0102
+Ingeldorf	49.85	6.13	DI/0604
+Hosingen	50.01	6.09	CL/0503
+Dippach	49.59	5.98	CA/0101
+Oberanven	49.66	6.24	LU/0305
+Weidingen	49.97	5.94	WI/0807
+Wormeldange	49.61	6.41	GR/1108
+Keispelt	49.69	6.07	CA/0105
+Bourglinster	49.70	6.22	GR/1105
+Lorentzweiler	49.70	6.14	ME/0408
+Uebersyren	49.63	6.28	LU/0307
+Helmdange	49.69	6.14	ME/0408
+Vichten	49.80	6.00	RD/0709
+Münsbach	49.63	6.26	LU/0307	Muensbach
+Remerschen	49.49	6.35	RM/1206
+Marnach	50.05	6.06	CL/0501
+Ehlerange	49.52	5.97	ES/0213
+Senningen	49.65	6.24	LU/0305
+Stadtbredimus	49.56	6.36	RM/1207
+Hassel	49.55	6.21	LU/0311
+Wecker	49.69	6.39	GR/1102
+Holzem	49.62	5.99	CA/0108
+Gosseldange	49.73	6.12	ME/0407
+Goeblange	49.67	5.97	CA/0106
+Elvange	49.51	6.32	RM/1206
+Roeser	49.54	6.15	ES/0211
+Syren	49.56	6.22	LU/0311
+Huncherange	49.52	6.07	ES/0201
+Erpeldange	49.54	6.33	RM/1209
+Weiswampach	50.14	6.08	CL/0505
+Heiderscheid	49.89	5.98	WI/0802
+Bech-Kleinmacher	49.53	6.36	RM/1206
+Wellenstein	49.52	6.34	RM/1206
+Rosport	49.80	6.51	EC/1006
+Heinerscheid	50.10	6.09	CL/0501
+Beckerich	49.73	5.88	RD/0701
+Berbourg	49.73	6.39	GR/1106
+Kopstal	49.66	6.07	CA/0107
+Useldange	49.77	5.98	RD/0708
+Grosbous	49.83	5.97	RD/0711
+Steinheim	49.82	6.48	EC/1006
+Biwer	49.71	6.37	GR/1102
+Perlé	49.81	5.77	RD/0704
+Bastendorf	49.89	6.17	VD/0901
+Linger	49.57	5.89	CA/0104
+Godbrange	49.73	6.23	GR/1105
+Heffingen	49.77	6.24	ME/0405
+Altwies	49.51	6.26	RM/1204
+Noerdange	49.74	5.93	RD/0701
+Tuntange	49.72	6.01	ME/0403
+Buschdorf	49.75	6.01	ME/0403
+Hunsdorf	49.70	6.13	ME/0408
+Machtum	49.66	6.44	GR/1108
+Harlange	49.93	5.79	WI/0806
+Boevange-sur-Attert	49.77	6.02	ME/0403
+Reckange-sur-Mess	49.56	6.01	ES/0210
+Sprinkange	49.58	5.96	CA/0101
+Bous	49.55	6.33	RM/1209
+Hostert	49.66	6.23	LU/0305
+Filsdorf	49.53	6.25	RM/1202
+Goetzingen	49.66	5.98	CA/0106
+Pratz	49.80	5.94	RD/0702
+Platen	49.79	5.93	RD/0702
+Hollenfels	49.71	6.05	ME/0403
+Moestroff	49.87	6.24	DI/0601
+Gostingen	49.62	6.35	GR/1103
+Blaschette	49.70	6.17	ME/0408
+Wolwelange	49.83	5.76	RD/0704
+Fingig	49.60	5.90	CA/0104
+Scheidgen	49.78	6.36	EC/1004
+Eselborn	50.06	6.00	CL/0501
+Olingen	49.68	6.31	GR/1101
+Reisdorf	49.87	6.27	DI/0608
+Weiler-la-Tour	49.54	6.20	LU/0311
+Manternach	49.70	6.43	GR/1106
+Waldbredimus	49.56	6.29	RM/1209
+Waldbillig	49.80	6.28	EC/1008
+Rambrouch	49.83	5.84	RD/0704
+Boulaide	49.89	5.82	WI/0801
+Bech	49.75	6.36	EC/1002
+Septfontaines	49.70	5.97	CA/0103
+Ell	49.76	5.86	RD/0703
+Flaxweiler	49.67	6.34	GR/1103
+Lenningen	49.60	6.37	RM/1203
+Esch-sur-Sûre	49.91	5.94	WI/0802
+Saeul	49.73	5.99	RD/0707
+Bourscheid	49.91	6.07	DI/0602
+Nommern	49.79	6.17	ME/0410
+Goesdorf	49.92	5.97	WI/0804
+Wilwerwiltz	49.99	6.00	WI/0805
+Betzdorf	49.68	6.35	GR/1101
+Wahl	49.84	5.91	RD/0711
+Bettborn	49.80	5.94	RD/0702
+Wincrange	50.05	5.92	CL/0502
+Fischbach	49.75	6.19	ME/0404
+Bavigne	49.92	5.85	WI/0806
+Winseler	49.97	5.89	WI/0808
+Mompach	49.75	6.46	EC/1006
+Tandel	49.90	6.18	VD/0901
+Putscheid	49.96	6.14	VD/0902
+Rumelange	49.46	6.03	ES/0212

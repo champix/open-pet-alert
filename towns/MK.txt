@@ -1,0 +1,384 @@
+=01	Arachinovo
+=04	Berovo
+=06	Bitola
+=08	Bogdanci
+=11	Bosilovo
+=12	Brvenica
+=18	Centar Zhupa
+=19	Češinovo-Obleševo
+=20	Chucher Sandevo
+=22	Delchevo
+=25	Demir Kapija
+=28	Dolneni
+=33	Gevgelija
+=35	Gradsko
+=36	Ilinden
+=40	Karbinci
+=43	Kichevo
+=46	Kochani
+=47	Konche
+=51	Kratovo
+=52	Kriva Palanka
+=53	Krivogashtani
+=54	Krushevo
+=59	Lipkovo
+=60	Lozovo
+=62	Makedonska Kamenica
+=69	Negotino
+=72	Novo Selo
+=78	Pehchevo
+=79	Petrovec
+=80	Plasnica
+=83	Probishtip
+=84	Radovish
+=85	Rankovce
+=86	Resen
+=87	Rosoman
+=92	Sopište
+=97	Staro Nagorichane
+=98	Shtip
+=A2	Studenichani
+=A4	Sveti Nikole
+=A5	Tearce
+=A9	Vasilevo
+=B3	Vevchani
+=B4	Vinica
+=B7	Vrapchishte
+=C2	Zelenikovo
+=C3	Zhelino
+=C6	Zrnovci
+=C7	Bogovinje
+=C9	Chashka
+=D2	Debar
+=D3	Demir Hisar
+=D4	Gostivar
+=D5	Jegunovce
+=D6	Kavadarci
+=D7	Kumanovo
+=D8	Makedonski Brod
+=D9	Mogila
+=E1	Novaci
+=E2	Ohrid
+=E3	Prilep
+=E4	Mavrovo and Rostuša
+=E5	Dojran
+=E6	Struga
+=E7	Strumica
+=E8	Tetovo
+=E9	Valandovo
+=F1	Veles
+=F5	Debarca
+=F6	Grad Skopje
+=F6/29	Opstina Gjorce Petrov
+=F6/32	Gazi Baba
+=F6/44	Kisela Voda
+=F6/90	Saraj
+=F6/A3	Šuto Orizari
+=F6/C8	Čair
+=F6/D1	Opština Centar
+=F6/F3	Aerodrom
+=F6/F4	Butel
+Skopje	42.00	21.43	F6	Escopia|Scopia|Scupi|Shkup|Shkupi|Skop'e|Skope|Skopeia|Skopia|Skopie|Skopiye|Skopjo|Skople|Skoplie|Skoplje|Skopye|Szkopje|UEskuep|Uskub|askwbyt|askwpyh|s ko peiy|sakopi'e|seukope|si ke pu li|skwbyh|sqwpyh|sukopie|Üsküp
+Kumanovo	42.13	21.72	D7	Koumanovo|Kumakovo|Kumanava|Kumanova|Kumanovas|Kumanove|Kumanowo|ku ma nuo wo|kumanobho|kumanobo|kumanovuo|kwmanwfw
+Prilep	41.35	21.55	E3	Perlepe|Perlepes|Prilepa|Prilepas|brylyb|pirlepe|prylp|purirepu
+Bitola	41.03	21.34	06	Bitol|Bitolj|Bitolja|Bitolya|Manastir|Manastiri|Manastır|Monasterium|Monasteron|Monastir|Monastiri|Monastirion
+Čair	42.02	21.44	F6/C8	Chair
+Tetovo	42.01	20.97	E8	Cetava|Kalkandelen|Qalqan Delen|Tetobo|Tetova|Tetovas|Tetowo|tai tuo wo|tetobho|tetovuo|ttwbw|ttwfw
+Kisela Voda	41.95	21.50	F6/44
+Veles	41.72	21.77	F1	Koprulu|Titov Veles|Velesa|Velesas|Velesi|Velessa|Velesu|Weles|Wełes|belleseu|bhelesa|fylys
+Gostivar	41.80	20.91	D4	Gostivar'|Gostivara|Gostivaras|Gostivari|Gostiwar|Gosztivar|Kostovon|Nkostivar|ge si di wa er|ghwstyfar|gosativara|goseutibaleu
+Shtip	41.75	22.20	98	Ishtib|Istip|Shhip|Stip|Stiplia|satipa|shtyb|shtyp|shutipu|stipa
+Centar Župa	41.48	20.56	18	Centar Zhupa|Centar Zsupa|Merkez Jupa|Qendra Zhupa|Tsentar Joupa|Vapa|saintara zupa|sentara jupa|sentara zupa|sntar zhwpa|syntar zwba
+Ohrid	41.12	20.80	E2	Akhris|Ochrid|Ochrida|Ochridas|Ochryda|Ocrida|Ohri|Ohrida|Okhri|Okhrid|Okhridu|Okhryd
+Gjorče Petro	42.01	21.35	F6/29	Djorce Petrov|Dolce Petrov|Gjorce Petrov|Gjorche Petrov|Gorc Petrov|Gorce Petrov
+Kavadarci	41.43	22.01	D6	Kavadar|Kavadarchi|Kavadarcis|Kavadari|Kavadartsi|Kavantartsi|Kawadarci|Tikves|ka wa da er qi|kabadaleuchi|kabhadarci|kafadarchy
+Struga	41.18	20.68	E6	Strouga|Ustrugha|astrwga|satruga|seuteuluga|si te lu jia|sitiruga|strwgh|strwgha|sutoruga
+Butel	42.03	21.45	F6/F4	Butelj
+Kochani	41.92	22.41	46	Kocane|Kocani|kwchany|kwecani|kwtshany
+Strumica	41.44	22.64	E7	Stromitza|Stromnitsa|Stromnitza|Stroumitsa|Strumitsa|Strumitza|Ustrumcha|astrwmytsa|satrumika|sitirumika|strumika|strwmytsa
+Kičevo	41.51	20.96	43	Kercova|Kicevas|Kichevo|Kicsevo|Kiczewo|Kircova|Kitchevo|Kitsevo|Kırçova|ji qie wo|kchywww|kicebho
+Lipkovo	42.16	21.59	59	Lipkove|lipakobho|lipakovo|lpkwww|lybkwfw|lypkwww|ripukobo
+Zelino	41.98	21.06	C3	Zeljino|Zheline|Zhelino|jelino|zerino|zlynw|zylynw
+Saraj	42.00	21.33	F6
+Radovis	41.64	22.46	84	Radovish|Radoviste|Rodovis|radobhisa|radovisa|radovisi|radovuisu|radwfys|radwwys|redovisa
+Tearce	42.08	21.05	A5	te'arase|tearutsue|teyarse|tiyarse|tyartsh|tyartsy
+Kriva Palanka	42.20	22.33	52	Palangha|kribha palanka|kriva palanaka|kryfa balanka|krywa palanka|kuribaparanka
+Šuto Orizare	42.04	21.43	F6/A3	Shuto Orizari
+Gevgelija	41.14	22.50	33	Devdelijad|Gevegeli|Gevgeli|Gevgelia|Gevgeliya|Gewgelija|Gjevgjelia|Guevgueliya|Gyevgyelija|gai fu gai li ya|gbglyh|gebeugelliya
+Negotino	41.48	22.09	69	Negotin|Negotin Vardarski|Negotina|Negotinas|nei ge di nuo|ngwtynw|nyghwtynw
+Studeničani	41.92	21.53	A2	Studenichani|astwdnykany|satudenikani|situdenikani|studenikani|stwdynytsany|sutsudenikani
+Vinica	41.88	22.51	B4	bhinika|fynytsa|vinika|vuinitsua|wynytsa|wysyka
+Debar	41.52	20.52	D2	Bebar|Debara|Debaras|Debaru|Debre|Debur|Dibra|Dibre-i-Bala|Divri|dbar|de ba er|debaleu
+Negotino	41.88	20.88	B7	Negotin|Negotino-Poloshko|Negotino-Polosko
+Delcevo	41.97	22.77	22	Carevo Selo|Delchevo|delacevo|delatcebho|deruchebo|dlchywww|dyltshyfw
+Resen	41.09	21.01	86	Resna|resana|resena|reseni|rsn|rysn|rysyn
+Ilinden	41.99	21.58	36	Belimbegovo|alndn|aylyndn|ilidena|ilindena|irinden
+Brvenica	41.97	20.98	12	Bervenice|Brvence|Brvenitsa|birivenika|brabhenitsa|bravenika|bravenitasa|brwfynytsa|brwyntsa|buruvuenitsua
+Kamenjane	41.95	20.93	C7	Kamenane|Kamenjan
+Bogovinje	41.92	20.92	C7	Bogovin'e|Bogovina|Bogovine|Bogovino|bogobhinaje|bogovije|bogovinije|bogovuinje|bwghwfynjy|bwgwwnjh
+Berovo	41.70	22.86	04	berobho|berovuo|byrwfw|byrww
+Sveti Nikole	41.87	21.95	A4	Kilisseli|Sveti Nikola|Svjatoj Nikole|saveti nikole|sbheti nikole|sfyty nykwly|siveti nikwele|swty nykwlh
+Арачиново	42.03	21.56	01	Arachinovo|Aracine|Aracinovo|Arakhinovo|arachinovuo|arachnww|arachynww|aracinobho|aratshynwfw
+Probishtip	42.00	22.18	83	Probistip|brwbyshtyb|probisatipa|probistipa|prwbyshtyp|purobishutipu
+Cegrane	41.84	20.98	D4	Cegran|Chegrane
+Bosilovo	41.44	22.73	11	Bosiljovo|boshirovuo|bosi ilovo|bosilobho|bwsylwfw|bwsylww
+Vasilevo	41.47	22.65	A9	bhasilebho|fasylyfw|vuashirevuo|wasylyww
+Zajas	41.61	20.94	43	Zajac|Zajasz|Zajazi|zaiasi
+Novo Selo	41.42	22.88	72	Jenikej|Jenikoj|Yenikoey|Yenikoj|Yeniköy|nobho selo|nobosero|nwfw sylw|nww slw|nww sylw|nwww sylw
+Kondovo	42.01	21.31	F6/90	Kondove
+Dolneni	41.42	21.45	28	Dolnjane|Dolnjani|dolaneni|doruneni|dwlnyny
+Dračevo	41.94	21.52	F6	Draceve|Drachevo|Naselba Dracevo|Selo Dracevo
+Kratovo	42.08	22.18	51	Kratova|kiratovo|kratobho|kratwfw|kratwww|kuratobo
+Dolna Banjica	41.79	20.91	D4	Dolna Banica
+Sopište	41.96	21.43	92	Sopishte|sopisate|sopishite|swbyshty|swpyshth
+Rostusa	41.61	20.60	E4	Radostusha|Rostoucha|Rostusha|Rostusja|rosatusa|rositusa|rosutousa|rwstwsa
+Radishani	42.06	21.45	F6/F4
+Labunista	41.27	20.60	E6	Labunishta|Labuniste
+Vrapčište	41.83	20.89	B7	Vrapchishte|Vrapcicshte|Vrapcista|bhrapaciste|burapuchishite|frapchyshth|vrapacisate|vrapaciste|wrapchshth
+Chucher-Sandevo	42.10	21.38	20	Chucher|Chucher - Sandevo|Cucer|Cucer-Sandevo|chucherusandebo|chwchr-sanddwww|cucara-sandebho|cucara-sandevo|cuceri-sanidevo|tshwtshyr-sandfw
+Velesta	41.24	20.64	E6	Veleshta|Veleste
+Bogdanci	41.20	22.58	08	bogadanaci|bogadanci|bwgdanchy|bwghdantsy
+Delogožda	41.26	20.72	E6	Delagozde|Delogozdi|Delogozhda|Delogozhdi
+Петровец	41.94	21.61	79	Petrovec|Ibraimovo|Petrovac|bytrwftsy|petorovuetsu|petrobhetasa|petrovetasa|petrovetsa|ptrwwyts
+Šipkovica	42.03	20.92	E8	Mezefovica|Shipkovica|Shipkovice|Siikovica
+Džepčište	42.03	21.00	E8	Dzepchishte|Dzepiste
+Makedonska Kamenica	42.02	22.59	62	Kamenica|Makedonska Kamenitsa|maikedonasaka kamenitasa|makedonaska kamenitsa|makedonisika kamenika|makedonsukakamenitsua|mekedonska kamenika|mqdwnska kamnytsa|mqdwnska kamyntsa|mqdwnya kamyntsa
+Jegunovce	42.07	21.12	D5	Egunovce|Egunovche|Jegunovtse|iegunofutsue|jegunobhatse|jegunovatase|jegunovise|jyghwnwftsh|jygwnwftsh
+Volkovo	42.04	21.35	F6	Vuci Dol
+Vrutok	41.77	20.84	D4	Vrutog
+Krivogashtani	41.34	21.33	53	Krivogastane|Krivogastani|kirivogashitani|kribhogasatani|krivogasatani|kryfwghashtany|krywgashtany|krywwgashtany|kuribogashutani
+Makedonski Brod	41.51	21.22	D8	Brod|Brod Makedonski|Brodi|Juzni Brod|Makedon'sku Brodu|Makedons'ki-Brod|Makedonska Broda|Makedonski Brodas|Makedonski-Brod|brwd|ma qi dun bu luo de|maikedonasaki brauda
+Krusevo	41.37	21.25	54	Kruesevo|Krushevo|Krusovo|kirusevo|krusebho|krwsyfw|krwsywww|kurushebo
+Oblesevo	41.88	22.33	19
+Bistrica	40.98	21.37	06
+Čelopek	41.93	21.01	12
+Plasnica	41.47	21.12	80
+Demir Kapija	41.41	22.24	25
+Mogila	41.11	21.38	D9
+Kuklis	41.41	22.67	E7
+Orizari	41.92	22.45	F6/A3
+Dobri Dol	41.87	20.89	B7
+Старо Нагоричане	42.20	21.83	97	Staro Nagorichane
+Rosoman	41.52	21.95	87
+Rankovce	42.17	22.12	85
+Zelenikovo	41.88	21.59	C2
+Karbinci	41.82	22.23	40
+Pirok	41.91	20.91	E8
+Valandovo	41.32	22.56	E9
+Oraovica	41.63	22.51	84
+Podareš	41.61	22.54	84
+Gradec	41.90	20.90	B7
+Vizbegovo	42.04	21.41	F6/D1
+Gradsko	41.58	21.94	35
+Vratnica	42.14	21.12	D5
+Forino	41.82	20.96	D4
+Srbinovo	41.71	20.96	D4
+Konče	41.50	22.39	47
+Slatino	42.07	21.04	A5
+Star Dojran	41.19	22.72	E5
+Zletovo	41.99	22.24	83
+Dobrošte	42.10	21.08	E8
+Batinci	41.92	21.48	A2
+Zrnovci	41.86	22.44	C6
+Markov Grad	41.36	21.53	E3
+Drugovo	41.48	20.93	43
+Golema Rečica	41.99	20.95	E8
+Nerašte	42.11	21.11	A5
+Čaška	41.65	21.66	C9
+Lozovo	41.78	21.91	60
+Radolista	41.16	20.62	E6
+Belčišta	41.30	20.83	F5
+Vataša	41.42	22.02	D6
+Matejce	42.13	21.60	59
+Topolčani	41.23	21.43	E3
+Oktisi	41.23	20.61	E6
+Слупчане	42.17	21.63	59	Slupchane
+Miravci	41.31	22.44	33
+Marino	41.99	21.59	36
+Romanovci	42.09	21.69	D7
+Mešeišta	41.24	20.77	F5
+Pehčevo	41.76	22.89	78
+Vevčani	41.24	20.59	B3
+Bansko	41.38	22.74	E7
+Dolno Palčište	41.97	20.93	C7
+Kukurečani	41.10	21.32	06
+Češinovo	41.87	22.29	19
+Poroj	42.03	20.99	E8
+Novaci	41.04	21.46	E1
+Otlja	42.14	21.59	59
+Идризово	41.96	21.58	F6	Idrizovo
+Demir Hisar	41.22	21.20	D3
+Bedinje	42.14	21.70	D7
+Lojane	42.23	21.67	59
+Murtino	41.42	22.73	E7
+Rusinovo	41.69	22.81	04
+Žitoše	41.42	21.29	28
+Stojakovo	41.16	22.58	08
+Sopotnica	41.30	21.15	D3
+Dobruševo	41.17	21.48	D9
+Vaksince	42.21	21.66	59
+Gorno Orizari	41.05	21.35	06
+Јурумлери	41.97	21.56	F6	Jurumleri
+Ilovica	41.47	22.80	11
+Blatec	41.84	22.58	B4
+Gorno Orizari	41.69	21.73	F1
+Pršovce	42.08	21.06	A5
+Selce	42.03	20.94	E8
+Mislesevo	41.19	20.71	E6
+Lažani	41.44	21.32	28
+Sušica	41.44	22.84	72
+Strimnica	41.97	21.04	C3
+Miletino	41.91	21.02	12
+Veljusa	41.48	22.57	E7
+Pirava	41.32	22.53	E9
+Bojane	42.00	21.19	F6
+Strelci	41.54	21.01	43
+Srbica	41.59	21.03	43
+Larce	41.93	21.13	C3
+Cresevo	42.05	21.51	F6/32
+Kadino	41.97	21.60	36
+Dolno Srpci	41.17	21.36	D9
+Samokov	41.68	21.15	D8
+Lukovo	41.35	20.61	E6
+Tuin	41.62	21.05	43
+Monospitovo	41.42	22.75	11
+Desovo	41.46	21.49	28
+Grčec	41.99	21.33	F6/90
+Miladinovci	41.98	21.65	36
+Capari	41.06	21.18	06
+Dobarce	41.96	21.09	C3
+Crnilište	41.53	21.41	28
+Jankovec	41.11	21.01	86
+Vladimirovo	41.71	22.79	04
+Kosel	41.17	20.84	E2
+Krušopek	42.00	21.34	F6/90
+Dolno Količani	41.89	21.49	A2
+Logovardi	41.03	21.41	06
+Sedlarevo	41.88	21.13	C3
+Vraneštica	41.44	21.03	43
+Beranci	41.16	21.36	D9
+Bukovik	41.97	21.24	F6/90
+Gradec	41.85	22.51	B4
+Bučin	41.27	21.32	54
+Dolno Orizari	41.05	21.38	06
+Ljubin	42.00	21.31	F6
+Bogomila	41.59	21.47	C9
+Sekirnik	41.44	22.80	11
+Grnčari	41.02	21.05	86
+Lisičani	41.46	21.05	80
+Orashac	42.06	21.80	75
+Gurgurnica	41.85	21.11	12
+Ognjaci	41.92	21.58	00
+Obršani	41.28	21.36	53
+Jakimovo	41.90	22.51	B4
+Morani	41.91	21.55	A2
+Sredno Konjari	41.96	21.71	79
+Krani	40.94	21.11	86
+Gorobinci	41.88	21.88	A4
+Usje	41.96	21.46	F6
+Kanatlarci	41.21	21.50	E3
+Bulacani	42.07	21.50	F6/F3
+Slepče	41.23	21.18	D3
+Izvor	42.20	21.58	59
+Ivankovci	41.85	21.82	F1
+Zelenikovo	41.87	21.60	C2
+Laskarci	41.98	21.21	F6
+Pašino Ruvci	41.27	21.37	53
+Горно Јаболчиште	41.72	21.49	00	Gorno Jabolchishte
+Ivanjevci	41.21	21.36	D9
+Preglovo	41.47	21.12	80
+Ljubojno	40.89	21.14	86
+Мирковци	42.09	21.41	00	Mirkovci
+Buzalkovo	41.74	21.68	F1
+Saračino	41.98	21.04	E8
+Gorno Strogomište	41.61	20.97	43
+Mavrovi Anovi	41.70	20.76	E4
+Smolari	41.37	22.90	72
+Golemo Konjari	41.34	21.44	E3
+Drenovo	41.42	21.89	D6
+Staro Konjarevo	41.37	22.96	72
+Korito	41.81	21.03	D4
+Podmočani	41.02	21.05	86
+Dorfulija	41.77	21.89	60
+Vozarci	41.43	21.92	D6
+Čiflik	41.95	21.12	C3
+Krušeani	41.31	21.35	53
+Crnobuki	41.12	21.32	06
+Malo Konjari	41.34	21.46	E3
+Jargulica	41.59	22.56	84
+Katlanovo	41.89	21.68	79
+Bela Crkva	41.28	21.35	53
+Merovo	41.94	21.17	C3
+Никиштане	42.07	21.34	00	Nikishtane
+Brusnik	41.02	21.29	06
+’Ržaničino	41.93	21.63	79	'Rzanicino
+Ropotovo	41.45	21.37	28
+Sirkovo	41.51	21.89	87
+Crn Vrv	41.81	21.38	A2
+Šutovo	41.55	21.02	43
+Brajčino	40.91	21.16	86
+Grupčin	41.97	21.13	C3
+Trnovci	41.25	21.33	D9
+Kopačin Dol	41.96	21.14	C3
+Krklino	41.07	21.33	06
+Melnica	41.64	21.59	C9
+Мралино	41.96	21.60	00	Mralino
+Arnakija	41.99	21.29	F6
+Žvan	41.29	21.12	D3
+Извор	41.55	21.70	37	Izvor
+Bač	40.93	21.56	E1
+Smilevo	41.15	21.11	D3
+Gradešnica	41.08	21.76	E1
+Erekovci	41.21	21.48	E3
+Bašino Selo	41.75	21.76	F1
+Lopatica	41.16	21.25	06
+Dolno Konjari	41.94	21.71	79
+Gorno Količani	41.88	21.47	A2
+Dihovo	41.03	21.26	06
+Viničani	41.60	21.90	35
+Draževo	41.37	22.92	72
+Nakolec	40.89	21.11	86
+Prevalec	41.70	21.75	F1
+Patiška Reka	41.80	21.32	92
+Dolno Sonje	41.94	21.38	92
+Sveto Mitrani	41.32	21.31	54
+Star Karaorman	41.78	22.20	98
+Cvetovo	41.86	21.41	A2
+Кучково	42.06	21.30	00	Kuchkovo
+Gorna Bela Crkva	41.05	21.03	86
+Sveta	41.27	21.27	D3
+Sveta Petka	41.94	21.33	92
+Dračevica	41.88	21.44	A2
+Rakotinci	41.94	21.41	92
+Amzabegovo	41.81	21.99	A4
+Crnovec	41.16	21.22	06
+Gorni Dlapkin Dol	41.56	20.94	43
+Karatmanovo	41.76	21.87	60
+Klečevce	42.12	21.85	D7
+Suvodol	41.21	21.22	D3
+Dobromiri	41.07	21.46	E1
+Dolno Dupeni	40.88	21.12	86
+Oreše	41.62	21.42	C9
+Presil	41.30	21.31	54
+Voǵani	41.28	21.34	53
+Arangel	41.60	21.02	43
+Edinakovci	41.26	21.25	D3
+Novo Selo	41.96	21.16	C3
+Lisolaj	41.15	21.30	06
+Srpci	41.09	21.21	06
+Dolna Lešnica	41.96	21.06	C3
+Nošpal	41.18	21.45	D9
+Strajane	41.72	21.00	D4
+Sloeštica	41.27	21.08	D3
+Strugovo	41.20	21.18	D3
+Karamani	41.06	21.39	06
+Žurče	41.28	21.23	D3
+Ǵavato	41.08	21.14	06
+Lavci	41.01	21.30	06
+Rotino	41.06	21.21	06
+Fališe	41.98	21.01	E8
+Čajlane	41.96	21.26	F6/90
+Loznani	41.21	21.40	D9
+Arvati	40.94	21.12	86
+Dolna Čarlija	41.14	21.44	D9
+Nižepole	41.01	21.25	06

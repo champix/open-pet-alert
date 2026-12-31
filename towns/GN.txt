@@ -1,0 +1,125 @@
+=04	Conakry
+=04/8335012	Conakry Special Zone
+=B	Boké Region
+=B/02	Boffa
+=B/03	Boke Prefecture
+=B/11	Fria
+=B/12	Gaoual Prefecture
+=B/18	Koundara Prefecture
+=D	Kindia
+=D/10	Préfecture de Forécariah
+=D/16	Kindia
+=D/27	Telimele Prefecture
+=D/30	Coyah
+=D/31	Préfecture de Dubréka
+=F	Faranah
+=F/05	Dabola
+=F/07	Dinguiraye Prefecture
+=F/09	Faranah Prefecture
+=F/17	Kissidougou
+=K	Kankan Region
+=K/15	Kerouane Prefecture
+=K/19	Kouroussa
+=K/32	Kankan Prefecture
+=K/37	Mandiana Prefecture
+=K/39	Siguiri Prefecture
+=L	Labé Region
+=L/22	Mali Prefecture
+=L/28	Tougue Prefecture
+=L/33	Koubia
+=L/34	Labe Prefecture
+=L/35	Lelouma Prefecture
+=M	Mamou Region
+=M/06	Dalaba
+=M/23	Mamou Prefecture
+=M/25	Pita
+=N	Nzérékoré Region
+=N/01	Beyla Prefecture
+=N/13	Préfecture de Guékédou
+=N/21	Macenta
+=N/29	Yomou
+=N/36	Lola
+=N/38	Nzerekore Prefecture
+Conakry	9.54	-13.68	04/8335012	Conacri|Konakri|Konakrio|Konakris|Konakry|ke na ke li|konakeuli|konakuri
+Camayenne	9.54	-13.69	04	Camayen|Kamaenne
+Nzérékoré	7.76	-8.82	N/38	eunjelekole
+Kankan	10.39	-9.31	K/32	Kankanas|kangkan
+Manéah	9.73	-13.42	D/30	Manea|Maneakh
+Dixinn	9.55	-13.67	04	Diksinn
+Dubréka	9.79	-13.52	D/31	Debreeka
+Kindia	10.06	-12.87	D/16	Kindla
+Siguiri	11.42	-9.17	K/39	Sigiri
+Kamsar	10.65	-14.62	B/03	Bagataye|Dougofissa|Dougoufissa|Dougouiffissa|Dougouifissa|Kakande|Komsar|Port-Kakande|Port-Kamsar
+Kissidougou	9.18	-10.10	F/17	Kisidugu|Kissidugu
+Labé	11.32	-12.28	L/34	Laba
+Gueckedou	8.57	-10.13	N/13	Guekedou
+Mamou	10.38	-12.09	M/23
+Coyah	9.71	-13.38	D/30	Coya|Koyah
+Faranah	10.04	-10.74	F/09
+Macenta	8.54	-9.47	N/21	Magenta|Masenta
+Fria	10.37	-13.58	B/11	Firiya
+Boké	10.93	-14.29	B/03	Boque
+Kolaboui	10.80	-14.40	B/03
+Sangarédi	11.10	-13.77	B/03	Sangarehedi|Sangaridi
+Koumbia	11.80	-13.50	B/12
+Kouroussa	10.65	-9.88	K/19	Kurussa
+Lola	7.80	-8.53	N/36
+Kolenté	10.29	-12.44	D/16	Kolenten
+Télimélé	10.90	-13.03	D/27
+Dabola	10.74	-11.11	F/05
+Bissikrima	10.85	-10.93	F/05	Bissikrinia
+Kintinian	11.60	-9.38	K/39	Kentinian|Kintiniou
+Dogomet	10.59	-11.18	F/05
+Kérouané	9.27	-9.02	K/15
+Tougué	11.45	-11.66	L/28	Tongue
+Pita	11.06	-12.39	M/25
+Donghol-Sigon	11.80	-12.22	L/22	Donghol Sigon
+Wendou Borou	11.43	-13.88	B/12	Borou
+Banko	10.72	-10.72	F/05
+Douako	9.73	-10.18	K/19	Duako
+Forécariah	9.43	-13.09	D/10	Forecaria|Forikaria
+Koundara	12.48	-13.30	B/18
+Dinguiraye	11.29	-10.71	F/07	Dinguiray
+Yende Millimou	8.89	-10.17	F/17	Millimou|Yende
+Beyla	8.69	-8.65	N/01
+Tomba kanssa	11.72	-10.19	K/39
+Mandiana	10.63	-8.69	K/37
+Albadéria	9.55	-10.10	F/17	Albadaria
+Moussadou	8.77	-8.62	N/01	Moussadougou|Mussadugu
+Arfa Moussaïa	10.77	-11.37	F/05	Arfan
+Kamabi	12.40	-13.42	B/18
+Nongoa	9.98	-10.15	K/19	Nonkoyo
+Timbo	10.63	-11.83	M/23	ting mu bo|tymbw
+Selouma	11.12	-10.98	F/07
+Tondon	10.37	-13.35	D/31	Tendon
+Boffa	10.17	-14.03	B/02	Bomma
+Dalaba	10.69	-12.25	M/06
+Koubia	11.59	-11.89	L/33
+Kimbo	10.40	-13.55	B/11
+Yomou	7.57	-9.26	N/29
+Sanguéya	10.70	-14.37	B/03	Sanguea
+Youkounkoun	12.53	-13.12	B/18
+Gaoual	11.75	-13.20	B/12
+Tokonou	9.65	-9.78	K/32
+Mali	12.08	-12.30	L/22	Meli
+Lélouma	11.42	-12.68	L/35
+Samoé	7.81	-8.87	N/38
+Siguirini	11.83	-10.05	K/39
+Norassouba	10.92	-9.48	K/39
+Kalinko	11.12	-11.18	F/07
+Lansanaya	11.38	-10.88	F/07
+Banora	11.60	-10.30	F/07
+Bate Nafadji	10.67	-9.27	K/32
+Dialakoro	11.44	-8.89	K/37
+Diomabana	11.26	-9.13	K/39
+Doko	11.78	-8.97	K/39
+Fidako	12.10	-9.18	K/39
+Foula Mori	12.17	-13.85	B/12
+Karfamoria	10.42	-9.27	K/32
+Koumandjanbougou	11.45	-8.98	K/39
+Mignada	11.63	-9.63	K/39
+Nabou	11.98	-9.53	K/39
+Niandan Koro	11.08	-9.25	K/39
+Nyagassola	12.32	-9.12	K/39
+Sansando	11.08	-9.20	K/37
+Touba	11.60	-13.03	B/12

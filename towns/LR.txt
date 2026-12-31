@@ -1,0 +1,42 @@
+=01	Bong County
+=09	Nimba
+=10	Sinoe County
+=11	Grand Bassa County
+=12	Grand Cape Mount County
+=13	Maryland County
+=14	Montserrado County
+=15	Bomi County
+=16	Grand Kru County
+=17	Margibi County
+=18	River Cess County
+=19	Grand Gedeh County
+=20	Lofa County
+=21	Gbarpolu County
+=22	River Gee County
+Monrovia	6.30	-10.80	14	Manrovija|Monrobia|Monrofia|Monrovi|Monrovii|Monrovija|Monrovio|Monroviya|Monrowia|manarobhiya|manroweiy|manrwwya|meng luo wei ya|monarovi'a|monlobia|monrovhiya|mwnrwbyh|mwnrwfya|mwnrwwya
+Gbarnga	7.00	-9.47	01	Gbanga|Gbanka|Gbarnga City|Gbarnge|Gbarnka|gabaranaga|gbaranga|gbarnaga|ghbarngha|gubarunga
+Buchanan	5.88	-10.05	11	B'jukanan|B'jukenen|Biukenenas|Bjukanan|Bjukenen|Byukenen|Fish Town|Grand Bassa|Lower Buchanan|bu kan nan|bukanana|bukyanan
+Ganta	7.24	-8.98	09	Gahnpa
+Kakata	6.53	-10.35	17	Kakata City|Kakta
+Zwedru	6.07	-8.14	19	Tchien|Zvedru|Zwadhru|jbedru|jvedru|zavedaru|zuuedouru|zwdrw|zwydrw
+Harbel	6.25	-10.36	17
+Harper	4.38	-7.71	13	Cape Palmas|Harper City|Kharper|hapa|harapara|harbr|harpara|harpr
+Pleebo City	4.59	-7.67	13	Plebo|Pleebo|Plibo|blybw|plybw|pu li bo|purebo
+Foya Kamara	8.36	-10.21	20	Foya Kamala Number 2|Foya Kamara Number 2|Foya Kamara Number Two
+New Yekepa	7.58	-8.54	09	Jekepa|Lamco|Lamco Community|Yekepa|iekepa|ye kai pa|ykypa|yqph
+Voinjama	8.42	-9.75	20	Voindzhama|Voinyamai|Voinzhama|Vonjama|bho'inajama|fwynjama|vo'inajama|vo'injama|voyinijama|vuoinjama|wwynjama|wynjama
+Tubmanburg	6.87	-10.82	15	Bomi Hills|Vai Tieda|Vaitown|tabamanabarga|tabamyanabarga|tabmnbrg|tabumanbagu|tubamanabaraga|twbmanbrj
+Saclepea	6.96	-8.84	09	Sacleipie|Sagleipie|Sakalapie|Saklape|Sakripie|Sakriple
+Greenville	5.01	-9.04	10	Greenville City|Grinvill|Sino|Sinoe|Sinu|Sinu Village|grinabhila|grinavila|gryn wyl|gurinbiru|jrynfyl
+Sanniquellie	7.36	-8.71	09	Sanaquelli|Sangbui|Saniquellie|Sanniguellie|Sannijkelli|Sanniquellie City|Sanokole|Sanokwele|Sanokwelle|Sanoquelli|Sanquilly|Senbui
+Ganta	7.30	-8.53	09
+Karnplay	7.27	-8.50	09	Kahnpie|Kahnple|Kamplay|Kaple
+Zorzor	7.78	-9.43	20	zuo er zuo er|zwrzwr
+River Gbeh	5.21	-7.67	22	River Gbe
+Fish Town	5.20	-7.88	22	Balyk Shakhary|Datoda|Fish Town City|Fish-Taun|Gida Gida|Tendekehn|fisshutaun|fysh tawn|phisa ta'una
+Robertsport	6.75	-11.37	12	Port Robert|Robert Port|Roberts Port|Robertson|Robertstown|rabaratasaporata|rabartasaporta|rabrtspwrt|robartsaporta|robatsupoto|rwbrtsbwrt
+Barclayville	4.67	-8.23	16
+Bopolu	7.07	-10.49	21
+River Cess	5.46	-9.58	18
+Bensonville	6.45	-10.61	14
+Buutuo	6.83	-8.34	09

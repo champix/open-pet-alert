@@ -1,0 +1,33 @@
+=01	Central Equatoria
+=02	Eastern Equatoria
+=03	Jonglei
+=04	Lakes
+=05	Northern Bahr al Ghazal
+=06	Unity
+=07	Upper Nile
+=08	Warrap
+=09	Western Bahr al Ghazal
+=10	Western Equatoria
+Juba	4.85	31.58	01	Djouba|Dschuba|Dzhuba|Goba|Uula|g'wbh|jwba
+Winejok	9.01	27.57	05	Vinejok|Wanyjok
+Yei	4.09	30.68	01	Jej|Jejus|Yey|iei|yay|ye yi
+Malakal	9.53	31.66	07	Malakal'|Malakalis|ma la ka er|malakala|mallakal|marakaru|mlakal|mlkal
+Wau	7.70	27.99	09	Uau|Vau|Vav|Waw|oya'u|va'u|wa wu
+Kuacjok	8.30	27.98	08	Kajok|Kuadzhok|Kuajok|Kwacjok|Kwajok|ku'acajoka|kuajjoku|kuyacajoka|kwachjwk|kwajwk|kwych jwk
+Pajok	3.87	32.48	02	Farajok|Parajok|Parjok
+Gogrial	8.53	28.10	08	Gogriale|Gogrijal|Nkonkrial|Qaqriyal|ge ge li ya lei|goguriaru|gwgryal|jwqryal|qwqryal
+Yambio	4.57	28.39	10	Jambio|Yambiyo|iyambi'o|yamabi'o|yambyw|yanbio|ymbyw
+Aweil	8.76	27.39	05	Avejl|Awel|Eweil|Uwayl|a'oye'ila|aueiru|ave'ila|avela|awyl
+Rumbek	6.81	29.68	04	Rumbekas|Rumbeke|Rumbik|lumbekeu|lun bei ke|rmbk|rmbyk|rumabeka|rumbeka|runbeku|rwmbk|rwmbq
+Bor	6.21	31.56	03	Boras|bo er|boleu|bora|bori|boru|bwr
+Torit	4.41	32.57	02	tarita|torita|toriti|toritto|tuo li te|twryt
+Leer	8.30	30.14	06	Ler|Lir|Lira|Lyras|leiy r|lieo|lyyr|nan  nan su dan|ria
+Tonj	7.27	28.68	08	At Tonj|Ibba|Ton'gh|Tondz|Tondza|Tondzas|Tondzh|Tonz|Ton’gh|tanj|tanja|thxn ce
+Kafia Kingi	9.27	24.42	09	Cafia Quingi|Kafija Kingi|Kafija-Kingi|Kafiya Kinji|ka fei ya jin ji|kafya knjy
+Maridi	4.92	29.47	10	Meridi|Merridi|ma li di|marydy
+Yirol	6.55	30.50	04	yyrwl
+Tambura	5.60	27.47	10	Tembura|Tumbura
+Kodok	9.89	32.11	07	Fashoda|Kodak
+Bentiu	9.26	29.80	06	Bantiyo|Bentiju|Kilwal|Meshra` Bentiu|ban ti wu|bantyw|benitiyu|benti'u|bntyw
+Kapoeta	4.77	33.59	02	Kabuyta
+Raja	8.47	25.68	09

@@ -1,0 +1,29 @@
+=01	Aiwo District
+=02	Anabar District
+=03	Anetan District
+=04	Anibare District
+=05	Baiti District
+=06	Boe District
+=07	Buada District
+=08	Denigomodu District
+=09	Ewa District
+=10	Ijuw District
+=11	Meneng District
+=12	Nibok District
+=13	Uaboe District
+=14	Yaren District
+Arijejen	-0.53	166.91	01
+Denigomodu	-0.53	166.91	08
+Menen	-0.55	166.95	11
+Yangor	-0.54	166.91	01
+Yaren	-0.55	166.93	14
+Boe	-0.54	166.91	06
+Arenibek	-0.53	166.92	07
+Baiti	-0.51	166.93	05
+Ronave	-0.50	166.94	03
+Nibok	-0.52	166.92	12
+Arubo	-0.50	166.93	09
+Anabar	-0.51	166.95	02
+Anibare	-0.53	166.95	04
+Uaboe	-0.51	166.92	13
+Ijuw	-0.52	166.96	10

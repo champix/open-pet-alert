@@ -1,0 +1,1402 @@
+=02	Aveiro
+=02/0101	Águeda
+=02/0102	Albergaria-A-Velha
+=02/0103	Anadia
+=02/0104	Arouca
+=02/0105	Aveiro
+=02/0106	Castelo de Paiva
+=02/0107	Espinho
+=02/0108	Estarreja
+=02/0109	Santa Maria da Feira
+=02/0110	Ílhavo
+=02/0111	Mealhada
+=02/0112	Murtosa
+=02/0113	Oliveira de Azeméis
+=02/0114	Oliveira do Bairro
+=02/0115	Ovar
+=02/0116	São João da Madeira
+=02/0117	Sever do Vouga
+=02/0118	Vagos
+=02/0119	Vale de Cambra
+=03	Beja
+=03/0201	Aljustrel
+=03/0202	Almodôvar
+=03/0203	Alvito
+=03/0204	Barrancos
+=03/0205	Beja
+=03/0206	Castro Verde
+=03/0207	Cuba
+=03/0208	Ferreira do Alentejo
+=03/0209	Mértola
+=03/0210	Moura
+=03/0211	Odemira
+=03/0212	Ourique
+=03/0213	Serpa
+=03/0214	Vidigueira
+=04	Braga
+=04/0301	Amares
+=04/0302	Barcelos
+=04/0303	Braga
+=04/0304	Cabeceiras de Basto
+=04/0305	Celorico de Basto
+=04/0306	Esposende
+=04/0307	Fafe
+=04/0308	Guimarães
+=04/0309	Póvoa de Lanhoso
+=04/0310	Terras de Bouro
+=04/0311	Vieira do Minho
+=04/0312	Vila Nova de Famalicão
+=04/0313	Vila Verde
+=04/0314	Vizela
+=05	Bragança
+=05/0401	Alfândega da Fé
+=05/0402	Bragança Municipality
+=05/0403	Carrazeda de Ansiães
+=05/0404	Freixo de Espada À Cinta
+=05/0405	Macedo de Cavaleiros
+=05/0406	Miranda do Douro
+=05/0407	Mirandela
+=05/0408	Mogadouro
+=05/0409	Torre de Moncorvo
+=05/0410	Vila Flor
+=05/0411	Vimioso
+=05/0412	Vinhais
+=06	Castelo Branco
+=06/0501	Belmonte
+=06/0502	Castelo Branco
+=06/0503	Covilhã
+=06/0504	Fundão
+=06/0505	Idanha-A-Nova
+=06/0506	Oleiros
+=06/0507	Penamacor
+=06/0508	Proença-A-Nova
+=06/0509	Sertã
+=06/0510	Vila de Rei
+=06/0511	Vila Velha de Ródão
+=07	Coimbra
+=07/0601	Arganil
+=07/0602	Cantanhede
+=07/0603	Coimbra
+=07/0604	Condeixa-A-Nova
+=07/0605	Figueira da Foz
+=07/0606	Góis
+=07/0607	Lousã
+=07/0608	Mira
+=07/0609	Miranda do Corvo
+=07/0610	Montemor-O-Velho
+=07/0611	Oliveira do Hospital
+=07/0612	Pampilhosa da Serra
+=07/0613	Penacova
+=07/0614	Penela
+=07/0615	Soure
+=07/0616	Tábua
+=07/0617	Vila Nova de Poiares
+=08	Évora
+=08/0701	Alandroal
+=08/0702	Arraiolos
+=08/0703	Borba
+=08/0704	Estremoz
+=08/0705	Évora
+=08/0706	Montemor-O-Novo
+=08/0707	Mora
+=08/0708	Mourão
+=08/0709	Portel
+=08/0710	Redondo
+=08/0711	Reguengos de Monsaraz
+=08/0712	Vendas Novas
+=08/0713	Viana do Alentejo
+=08/0714	Vila Viçosa
+=09	Faro
+=09/0801	Albufeira
+=09/0802	Alcoutim
+=09/0803	Aljezur
+=09/0804	Castro Marim
+=09/0805	Faro
+=09/0806	Lagoa
+=09/0807	Lagos
+=09/0808	Loulé
+=09/0809	Monchique
+=09/0810	Olhão
+=09/0811	Portimão
+=09/0812	São Brás de Alportel
+=09/0813	Silves
+=09/0814	Tavira
+=09/0815	Vila do Bispo
+=09/0816	Vila Real de Santo António
+=10	Madeira
+=10/3101	Calheta
+=10/3102	Câmara de Lobos
+=10/3103	Funchal
+=10/3104	Machico
+=10/3105	Ponta do Sol
+=10/3106	Porto Moniz
+=10/3107	Ribeira Brava
+=10/3108	Santa Cruz
+=10/3109	Santana
+=10/3110	São Vicente
+=10/3201	Porto Santo
+=11	Guarda
+=11/0901	Aguiar da Beira
+=11/0903	Celorico da Beira
+=11/0904	Figueira de Castelo Rodrigo
+=11/0905	Fornos de Algodres
+=11/0907	Guarda
+=11/0908	Manteigas
+=11/0909	Mêda
+=11/0910	Pinhel
+=11/0911	Sabugal
+=11/0912	Seia
+=11/0913	Trancoso
+=11/0914	Vila Nova de Foz Côa
+=13	Leiria
+=13/1001	Alcobaça
+=13/1002	Alvaiázere
+=13/1003	Ansião
+=13/1004	Batalha
+=13/1005	Bombarral
+=13/1006	Caldas da Rainha
+=13/1007	Castanheira de Pera
+=13/1008	Figueiró Dos Vinhos
+=13/1009	Leiria
+=13/1010	Marinha Grande
+=13/1011	Nazaré
+=13/1012	Óbidos
+=13/1013	Pedrógão Grande
+=13/1014	Peniche
+=13/1015	Pombal
+=13/1016	Porto de Mós
+=14	Lisbon
+=14/1101	Alenquer
+=14/1102	Arruda Dos Vinhos
+=14/1103	Azambuja
+=14/1104	Cadaval
+=14/1105	Cascais
+=14/1106	Lisbon
+=14/1107	Loures
+=14/1108	Lourinhã
+=14/1109	Mafra
+=14/1110	Oeiras
+=14/1111	Sintra
+=14/1112	Sobral de Monte Agraço
+=14/1113	Torres Vedras
+=14/1114	Vila Franca de Xira
+=14/1115	Amadora
+=14/1116	Odivelas
+=16	Portalegre
+=16/1201	Alter do Chão
+=16/1202	Arronches
+=16/1203	Avis
+=16/1204	Campo Maior
+=16/1205	Castelo de Vide
+=16/1206	Crato
+=16/1207	Elvas
+=16/1208	Fronteira
+=16/1209	Gavião
+=16/1210	Marvão
+=16/1211	Monforte
+=16/1212	Nisa
+=16/1213	Ponte de Sor
+=16/1214	Portalegre
+=16/1215	Sousel
+=17	Porto
+=17/1301	Amarante
+=17/1302	Baião
+=17/1303	Felgueiras
+=17/1304	Gondomar
+=17/1305	Lousada
+=17/1306	Maia
+=17/1307	Marco de Canaveses
+=17/1308	Matosinhos
+=17/1309	Paços de Ferreira
+=17/1310	Paredes
+=17/1311	Penafiel
+=17/1312	Porto
+=17/1313	Póvoa de Varzim
+=17/1314	Santo Tirso
+=17/1315	Valongo
+=17/1316	Vila do Conde
+=17/1317	Vila Nova de Gaia
+=17/1318	Trofa
+=18	Santarém
+=18/1401	Abrantes
+=18/1402	Alcanena
+=18/1403	Almeirim
+=18/1404	Alpiarça
+=18/1405	Benavente
+=18/1406	Cartaxo
+=18/1407	Chamusca
+=18/1408	Constância
+=18/1409	Coruche
+=18/1410	Entroncamento
+=18/1411	Ferreira do Zêzere
+=18/1412	Golegã
+=18/1413	Mação
+=18/1414	Rio Maior
+=18/1415	Salvaterra de Magos
+=18/1416	Santarém
+=18/1417	Sardoal
+=18/1418	Tomar
+=18/1419	Torres Novas
+=18/1420	Vila Nova da Barquinha
+=18/1421	Ourém
+=19	Setúbal
+=19/1501	Alcácer do Sal
+=19/1502	Alcochete
+=19/1503	Almada
+=19/1504	Barreiro
+=19/1505	Grândola
+=19/1506	Moita
+=19/1507	Montijo
+=19/1508	Palmela
+=19/1509	Santiago do Cacém
+=19/1510	Seixal
+=19/1511	Sesimbra
+=19/1512	Setúbal
+=19/1513	Sines
+=20	Viana do Castelo
+=20/1601	Arcos de Valdevez
+=20/1602	Caminha
+=20/1603	Melgaço
+=20/1604	Monção
+=20/1605	Paredes de Coura
+=20/1606	Ponte da Barca
+=20/1607	Ponte de Lima
+=20/1608	Valença
+=20/1609	Viana do Castelo
+=20/1610	Vila Nova de Cerveira
+=21	Vila Real
+=21/1701	Alijó
+=21/1702	Boticas
+=21/1703	Chaves
+=21/1704	Mesão Frio
+=21/1705	Mondim de Basto
+=21/1706	Montalegre
+=21/1707	Murça
+=21/1708	Peso da Régua
+=21/1709	Ribeira de Pena
+=21/1710	Sabrosa
+=21/1711	Santa Marta de Penaguião
+=21/1712	Valpaços
+=21/1713	Vila Pouca de Aguiar
+=21/1714	Vila Real
+=22	Viseu
+=22/1801	Armamar
+=22/1802	Carregal do Sal
+=22/1803	Castro Daire
+=22/1804	Cinfães
+=22/1805	Lamego
+=22/1806	Mangualde
+=22/1807	Moimenta da Beira
+=22/1808	Mortágua
+=22/1809	Nelas
+=22/1810	Oliveira de Frades
+=22/1812	Penedono
+=22/1813	Resende
+=22/1814	Santa Comba Dão
+=22/1815	São João da Pesqueira
+=22/1816	São Pedro do Sul
+=22/1817	Sátão
+=22/1818	Sernancelhe
+=22/1819	Tabuaço
+=22/1820	Tarouca
+=22/1821	Tondela
+=22/1822	Vila Nova de Paiva
+=22/1823	Viseu
+=22/1824	Vouzela
+=23	Azores
+=23/4101	Vila do Porto
+=23/4201	Lagoa
+=23/4202	Nordeste
+=23/4203	Ponta Delgada
+=23/4204	Povoação
+=23/4205	Ribeira Grande
+=23/4206	Vila Franca do Campo
+=23/4301	Angra do Heroísmo
+=23/4302	Praia da Vitória
+=23/4401	Santa Cruz da Graciosa
+=23/4501	Calheta de São Jorge
+=23/4502	Velas
+=23/4601	Lajes do Pico
+=23/4602	Madalena
+=23/4603	São Roque do Pico
+=23/4701	Horta
+=23/4801	Lajes Das Flores
+=23/4802	Santa Cruz Das Flores
+Lisbon	38.73	-9.15	14/1106	Felicitas Julia|Felicitas Julia Olissipo|Liospoin|Lisabon|Lisabona|Lisboa|Lisbona|Lisbonne|Lisbono|Lisbonum|Lisimba|Lissabon|Lisszabon|Lizboa|Lizbon|Lizbona|Lizpon|Olisipo|Olissipo|li si ben|lisabana|lisaboni|lisbana|lisbxn|liseubon|lshbwnt|lysabwn|lysbwn|risubon
+Porto	41.15	-8.61	17/1312	Oporto|Portu|Portus Cale|bo tu|bwrtw|porato|poruto|pwrtw
+Braga	41.55	-8.42	04/0303	Bracara Augusta|Mpranka|biraga|bragha|buraga
+Amadora	38.75	-9.23	14/1115
+Coimbra	40.21	-8.42	07/0603	Koimbra|Koimbro|Koimpra|ke ying bu la|ko'imabara|ko'imbra|koinbura|kwymbra
+Leiria	39.74	-8.81	13/1009	Lejrija|Vieira de Leiria|le'iriya|leri'a|leriya|lyrya|lyyrya|lyyryh|reiria
+Setúbal	38.52	-8.89	19/1512	Caetobriga|Setoumpal|Setubala|Setubalis|sai tu ba er|setoubaru|stwbal|stwbl|sux tu bal|sytwbal
+Funchal	32.67	-16.93	10/3103	Funsala|Funsalis|Funshal|Phountsal|feng sha er|fnchal  prtgal|fnchl|fung chal|funsharu|fwnchal|fwnshal|phanasala|phucala|phuncala|phunkala|punshali|punsyal|pwnsl
+Viseu	40.66	-7.91	22/1823	Vizeu|Vizeu Celorico|bhisi'u|fysyw|vise'u|visi'u|vuiseu|wysyw|wyzyw
+Queluz	38.76	-9.25	14/1111	Kelouz|Kelusas|Kelush|Keluzh|Queluz i Portugal|ke lu shen|kerushu|kwylwz|kywylz  prtghal
+Cacém	38.77	-9.30	14/1111
+Aveiro	40.65	-8.65	02/0105	Abeiro|Avejro|Avejru|afyrw|ave'iro|avueiro|awyrw|ebhe'iro
+Vila Nova de Gaia	41.12	-8.61	17/1317	Bila Noba nte Nkaia|Gaia|Portus Cale|Vila-Nova-de-Gajja
+Faro	37.02	-7.93	09/0805	Faru|farw|pharo
+Algueirão	38.80	-9.34	14/1111
+Loures	38.83	-9.17	14/1107	Loyres
+Felgueiras	41.37	-8.19	17/1303	Phelnkeiras
+Rio de Mouro	38.77	-9.33	14/1111
+Odivelas	38.79	-9.18	14/1116	awdywlas
+Évora	38.57	-7.90	08/0705	Aebura|Ebora|Ehvora|Elbora|Erbora|Yabura/Yabora/Yabra|awwa|ayfwra|aywwara|ebhora|evuora|ivora
+Amora	38.63	-9.12	19/1510
+Corroios	38.64	-9.15	19/1510
+Barreiro	38.66	-9.07	19/1504	Barrejru|ba lei lu
+Monsanto	39.46	-8.71	18/1402
+Rio Tinto	41.18	-8.56	17/1304	Rio Tinto i Portugal|Riu-Tintu|li ao ting tuo|ryw tyntw
+São Domingos de Rana	38.70	-9.34	14/1105	Domingos De Rana|Sao Domingos
+Figueira da Foz	40.15	-8.86	07/0605	Figeira da Fosas|Figejra da Fosh|Figejra-da-Fosh|Figueira da Foz Municipality|Figueira de la Foc|Phinkeira nta Phous|fei gai la-da fu shen|fygwyra dafwsh|pigeiladaposeu|pigeira-da-poshi
+Lumiar	38.77	-9.16	14/1106
+Paranhos	41.17	-8.60	17/1312	Paran'jush|Paranho|pa la niu shen
+Ponte de Lima	41.77	-8.58	20/1607	Ponte do Lima
+Olival	38.77	-9.25	14/1115
+Santo António dos Olivais	40.22	-8.41	07/0603
+Sesimbra	38.44	-9.10	19/1511	Cezimbra
+Guimarães	41.44	-8.30	04/0308	Gimarajnsh|Gimarajsh|Guimarais|Nkimaraes
+Guarda	40.54	-7.27	11/0907	garida|ghwrda|gu'arada|gu'arda|guaruda|guyarda|gward
+Ermesinde	41.22	-8.55	17/1315	Ehrmezinde|Ermezinde
+Santo Ovídio	41.11	-8.60	17/1317	Santo Oviedo
+Portimão	37.14	-8.54	09/0811	Portiman|Vila Nova de Portimao
+Damaia	38.75	-9.21	14/1115
+Cidade Universitária	38.75	-9.16	14/1106
+Benfica	38.75	-9.20	14/1106
+Cascais	38.70	-9.42	14/1105	Cascaes|Kashkajsh|Kaskais|Kaskaisas|ka si kai shen|kasukaisu
+Maia	41.24	-8.62	17/1306	Majja
+Viana do Castelo	41.69	-8.83	20/1609	Viana-du-Kashtelu|Vianna do Castello|Vjana do Kashtelo|bhiyana do kastelo|fyana dw kastylw|vi'ana du kaisatelo|vi'ana du kastelo|viyana du kasitelo|wyana dw kastlw
+Marvila	38.74	-9.10	14/1106
+Bragança	41.81	-6.76	05/0402	Bragan'|Bragance|Braganza|biraganisa|braganasa|braganka|bragansa|braghansa|buragansa
+Oeiras	38.69	-9.31	14/1110
+Beja	38.01	-7.86	03/0205	Bekha|Conistorgis|byja
+Esposende	41.54	-8.78	04/0306	Espozende
+Afurada de Baixo	41.14	-8.65	17/1317	Afurada|Sao Pedro da Afurada
+Almada	38.68	-9.16	19/1503	Almanta
+Olivais	38.77	-9.11	14/1106	Olivaes|Santa Maria dos Olivais|Santa-Marija-dush-Olivajsh|Santa-Marija-duz-Olivajsh
+Lagos	37.10	-8.67	09/0807	Lacobriga|Lagos (Distrito de Faro)|Lagosh
+Castelo Branco	39.82	-7.49	06/0502	Kashtelo Branko|Kashtelu-Branku|Kastelu-Branku|kaisatelo branko|kasitelo biranikwe|kastelo branko|kastlw brankw|kastylw brankw|kyastelo branko
+Alcabideche	38.73	-9.41	14/1105	Alkabideshe|Aloabideche
+Bairro Novo	41.54	-8.41	04/0303
+Espinho	41.01	-8.64	02/0107	Ehshpin'ju|Espinio|Espinjas|esupinyo
+Câmara de Lobos	32.65	-16.98	10/3102	Kamara nte Lompos|Kamara-de-Lobos|Kamara-de-Lobush|Kamara-di-Lobush|ka ma la-de luo bu shen|kamara dlwbws|kamara dy lwbws
+Alvalade	38.75	-9.14	14/1106
+Arrentela	38.62	-9.10	19/1510	Arrentella
+Montijo	38.71	-8.97	19/1507	Montikho
+Charneca de Caparica	38.62	-9.19	19/1503	Charneca|Sharneka
+Campanhã	41.16	-8.57	17/1312	Kampan'jan|kan pa ni yang
+Santarém	39.23	-8.69	18/1416	Santaren|Scalabis|santarema|santarm|santaryn|satarema
+Olhão	37.03	-7.84	09/0810
+Aldoar	41.17	-8.67	17/1312
+Póvoa de Varzim	41.38	-8.76	17/1313	Poboa nte Barzim|Povua de Varzinas|Povua-di-Varzin|Villa Euracini|bo wa-di wa er jin|pwwa dwarzym
+Senhora da Hora	41.19	-8.65	17/1308
+Marinha Grande	39.75	-8.93	13/1010
+Póvoa de Santa Iria	38.86	-9.06	14/1114	Povoa|Povoa Santa Iria|Povoa de Martinho|Povoa do Tojal|Povua-de-Santa-Irija
+Sequeira	40.55	-7.23	11/0907
+Massamá	38.75	-9.28	14/1111
+Matosinhos	41.18	-8.69	17/1308	Matosinhos Municipality|Matozin'jush|Matozinhos|Matozinjosas|matwsynws
+Gondomar	41.14	-8.53	17/1304
+Águas Santas	41.21	-8.58	17/1306
+Vila do Conde	41.35	-8.75	17/1316	Bila nto Konte|Vila do Conde Municipality|Vila do Konde|Vila-du-Konde|Vila-du-Kondi|kong di zhen|wyla dw kndh
+Caldas da Rainha	39.40	-9.14	13/1006	Caldad da Rainha|Kaldash da Rajna|Kaldash-da-Rain'ja|kaldas daraynya
+Alfornelos	38.76	-9.21	14/1115
+São Martinho	32.64	-16.94	10/3103
+Canidelo	41.12	-8.65	17/1317	Canidello
+Sintra	38.48	-9.39	14/1111	Cintra|shintora|sing tra|sinteula|syntra|syntrh|xin te la
+Paço de Arcos	38.70	-9.29	14/1110	Paco d'Arcos
+Santo António	32.66	-16.93	10/3103
+São Mamede de Infesta	41.19	-8.61	17/1308	San-Mamed-de-Infeshta|Santo Mamede de Infesta|Sao Mamede|Sao Mamede da Infesta
+Quinta Do Conde	38.57	-9.04	19/1510
+Torres Vedras	39.09	-9.26	14/1113	Lapangan Terbang Santa Cruz|Tores Vedrasas|Torresh|Torresh-Vedrash|Torrish-Vedrash|Turres Veteres|tuo lei si wei de la shen|twrs wdras
+Quarteira	37.07	-8.10	09/0808
+Oliveira do Douro	41.12	-8.58	17/1317
+Fânzeres	41.17	-8.53	17/1304
+Estoril	38.71	-9.40	14/1105	Ehshtoril|Eshhoril|Eshtoril|Eshturil|Estorilis|Estoris|Estroil|ashtwryl|astwryl|esutoriru|iseutolil
+Carnaxide	38.73	-9.25	14/1110	Karnashide
+Porto de Mós	37.09	-8.68	09/0807	Porto Moz|Porto de Moz
+Pinhal Novo	38.63	-8.91	19/1508
+Monte Estoril	38.71	-9.41	14/1105
+Caniço	32.65	-16.84	10/3108
+Sete Rios	38.74	-9.16	14/1106
+Pontinha	38.77	-9.20	14/1116
+São Jorge de Arroios	38.73	-9.14	14/1106
+Bomfim	41.15	-8.59	17/1312	Bonfim
+Arcos de Valdevez	41.85	-8.42	20/1601	Arcos de Vale de Vez|Arcos de Valle de Vez
+Moscavide e Portela	38.78	-9.10	14/1107
+Parque das Nações	38.77	-9.10	14/1106
+Portalegre	39.29	-7.43	16/1214	Portalegri|bwrtalyghry|bwrtalyjry|poratalegre|porutaregure|prtalgrh|pwrtalygry
+Valadares	41.09	-8.63	17/1317	Lavadoras|Lavadoures
+Lordelo do Ouro	41.15	-8.65	17/1312	Lordello|Lordelo|Lordelu-du-Oru|Ouro
+Campo De Ourique	38.72	-9.17	14/1106
+São João da Madeira	40.90	-8.49	02/0116	San-Zhuan-da-Madejra|Santo Joao da Madeira|Sao Joao da Madeiro|Sao Joao de Madeira
+Lavradio	38.67	-9.05	19/1504
+Bougado	41.34	-8.55	17/1318
+Azambuja	39.07	-8.87	14/1103	Azambuzha|a zan bu ya
+Valongo	41.19	-8.50	17/1315	Valonga|Valongu
+Vilar	40.63	-8.63	02/0105
+Caparica	38.66	-9.20	19/1503
+Areeiro	38.74	-9.14	14/1106
+Arouca	40.93	-8.24	02/0104
+Belas	38.78	-9.26	14/1111
+Laranjeiro	38.66	-9.15	19/1503
+Linda-a-Velha	38.71	-9.24	14/1110	Linda a Velha
+Falagueira	38.76	-9.23	14/1115
+Trofa	41.34	-8.56	17/1318
+Baião	41.16	-8.03	17/1302
+Laranjeiro	37.07	-7.81	09/0810
+Carcavelos	38.69	-9.32	14/1110
+Alcântara	38.70	-9.17	14/1106
+Camarate	38.80	-9.13	14/1107	Camrate|Kamarate
+Ponta Delgada	37.74	-25.67	23/4203	Ponta Delgada (Azores)|Ponta Ntelgada|Ponta-Dehlgada|Ponta-Delgada|Pontae-Delgadae|bwnta dylghada|peng ta de er jia da|ponta dailagada|ponta delagada|pontadelgada|pwnta dlgada|pwnth dlgdh
+Entroncamento	39.47	-8.47	18/1410	Entrocamento
+Paredes	41.20	-8.33	17/1310
+Monção	42.08	-8.48	20/1604	Monsao
+Piedade	38.67	-9.16	19/1503	Cova da Piedade
+Custoias	41.11	-7.32	11/0914
+Algés	38.70	-9.23	14/1110
+Tomar	39.60	-8.41	18/1418	Sellium|tomara|tomaru|tuo ma er|twmar
+Barcelos	41.53	-8.62	04/0302	Barselos|Barselosas|Barselush|ba sai lu shen|barselosa|barselushi|barslws|barsylws|baruserosu
+São Tiago de Custoias	41.20	-8.63	17/1308	Custoias
+Pedroso	41.41	-8.75	17/1313
+Vilar de Andorinho	41.11	-8.59	17/1317	Andorinho|Vilar de Andorinha|Villar d'Andorinha|Villar d'Andorinho|Villar d’Andorinha|Villar d’Andorinho
+São João da Talha	38.82	-9.10	14/1107
+Azeitão	38.52	-9.01	19/1512
+Santa Iria da Azóia	38.84	-9.10	14/1107	Santa Iria|Santa Iria de Azoia
+Ovar	40.86	-8.63	02/0115
+Vila Franca de Xira	38.96	-8.99	14/1114
+Carnide	38.77	-9.18	14/1106
+Leça da Palmeira	41.19	-8.70	17/1308	Leca|Leca de Palmeira
+Loulé	37.14	-8.02	09/0808	Lola|Lovle
+Moita	38.65	-8.99	19/1506
+Sacavém	38.79	-9.11	14/1107	Sacaben|Sacabis|Sakavain|Sakavem|Sakaven|Sakaven'|Sakavena|Sakavenas|sa ka wen|sakavuen|sakawm|shqban
+Covilhã	40.28	-7.51	06/0503	Kovil'jan
+Chaves	41.74	-7.47	21/1703
+Ramada	38.80	-9.19	14/1116
+Pombal	39.92	-8.63	13/1015
+Quelfes	37.06	-7.82	09/0810
+Ílhavo	40.60	-8.67	02/0110
+Parede	38.69	-9.35	14/1105
+Eiras	40.25	-8.42	07/0603
+São Paulo de Frades	40.25	-8.39	07/0603
+Condeixa-a-Nova	40.11	-8.50	07/0604	Condeixa
+Alfragide	38.73	-9.22	14/1115
+São Pedro da Cova	41.14	-8.50	17/1304
+Vila Real	41.30	-7.74	21/1714	Bila Real|Bila Rial|Vila Realas|Vila-Real|bhila riyala|fyla ryal|lei a er cheng|vila ri'ala|vila ri'ola|vila-reali|wyla ryal
+Palmela	38.57	-8.90	19/1508
+Fafe	41.45	-8.17	04/0307
+Cabeceiras de Basto	41.51	-7.99	04/0304	Kabesejrash-di-Bashtu|ka bei sai la shen de ba shen tu
+Belém	38.70	-9.19	14/1106	Belem Tower|Belem torony|Belemin torni|Betlehemsturninn|Torre de Belem|Tour de Belem|Tuerm vu Belem|bei lun ta
+Feira	40.93	-8.54	02/0109	Santa Maria da Feira
+Leça do Bailio	41.21	-8.63	17/1308	Leca do Balio|Leca do Belio
+Vialonga	38.87	-9.08	14/1114
+Buraca	38.73	-9.20	14/1106
+Albufeira	37.09	-8.25	09/0801	Albufejra|albwfyra
+Baguim do Monte	41.19	-8.54	17/1304	Baguim
+Alcobaça	39.55	-8.98	13/1001	Alkobasa|a er ke ba sa|alakobaka|alkwbaka|alkwbasa
+Vermoim	41.24	-8.61	17/1306
+Peniche	39.36	-9.38	13/1014
+Campo Grande	38.75	-9.17	14/1106
+Ribeira de Frades	40.21	-8.48	07/0603
+São Martinho do Bispo	40.21	-8.46	07/0603
+Alfena	41.24	-8.52	17/1315
+Tavira	37.13	-7.65	09/0814	Tabira|Tavira Municipality|ta wei la|tavuira|tawyra
+Torres Novas	39.48	-8.54	18/1419
+Póvoa de Santo Adrião	38.80	-9.17	14/1116
+Gafanha	40.64	-8.71	02/0110	Gafanha da Nazare
+Campolide	38.73	-9.16	14/1106	Kampolide
+Vilar do Paraíso	41.09	-8.62	17/1317
+Areosa	41.18	-8.59	17/1306
+Valbom	41.13	-8.56	17/1304
+Lagoa	37.74	-25.57	23/4201	Alagoa|la gu a
+Arcozelo	41.06	-8.63	17/1317	Arcozello|Argaselo
+Ajuda	38.70	-9.21	14/1106
+Canelas	41.08	-8.60	17/1317
+Costa de Caparica	38.64	-9.24	19/1503
+Cadaval	39.24	-9.10	14/1104
+Valenza	42.02	-8.63	20/1608	Valenca|Valensa
+Samora Correia	38.94	-8.87	18/1405
+Santo Tirso	41.34	-8.48	17/1314
+Azevedo	41.15	-8.57	17/1312	Azevedo Meiral
+Contumil	41.17	-8.58	17/1312	Cantomil
+Costa da Caparica	38.64	-9.23	19/1503	Costa de Caparica
+Graça	38.72	-9.13	14/1106
+Porto Salvo	38.72	-9.30	14/1110
+Abrantes	39.47	-8.20	18/1401	Abrantesh|Abrantish|Abrantysh|a bu lan te shen|abrants|aburantesu
+Esgueira	40.65	-8.63	02/0105
+Alhos Vedros	38.65	-9.02	19/1506
+Olhos de Água	37.09	-8.19	09/0801	Olhos d'Agua
+Moreira	41.25	-8.65	17/1306
+Montemor-o-Novo	38.65	-8.21	08/0706
+Sines	37.96	-8.87	19/1513	Sines Municipality|Sinesh|Sinish|sayns  prtghal|shinesu|sinesi|xi ni shen
+Baixa	38.71	-9.14	14/1106
+Beato António	38.73	-9.10	14/1106	Beato
+Ourém	39.64	-8.59	18/1421
+Machico	32.72	-16.77	10/3104
+Pedrouços	41.19	-8.59	17/1306
+Perafita	41.18	-8.25	17/1311
+Mirandela	41.49	-7.19	05/0407	Mirandella
+Azenha	41.08	-8.62	17/1317
+Mafra	38.94	-9.33	14/1109
+Bairro da Madre de Deus	38.74	-9.12	14/1106
+Aldeia de Paio Pires	38.62	-9.08	19/1510	Aldea de Paio Pires|Paio Pires
+Tábua	40.36	-8.03	07/0616	Taboa
+Rio Maior	39.34	-8.94	18/1414
+Angra do Heroísmo	38.65	-27.22	23/4301	Angra|Angra do Eroizmo|Angra do Heroismas|Angra du Ehroizhmu|Angra-du-Ehroishmu|Ankra nto Eroismo|angra dw hrwyysmw|angra-du-eroizhmu|ying xiong gang
+Barcarena	38.73	-9.28	14/1110
+Gueifães	41.22	-8.60	17/1306	Guinfaes|Guinfais
+Alijó	41.28	-7.47	21/1701	Alizho
+Águeda	40.58	-8.44	02/0101	Ageda|Agueda Municipality|a ge da|agwyda
+Castelo Viegas	40.16	-8.41	07/0603
+Fátima	39.62	-8.65	18/1421	Fatimae|Phatima|fatmt|fatyma|hua de ma|patima|phattima
+Oliveira de Azemeis	40.84	-8.48	02/0113	Olivejra-di-Azemejsh
+Santa Maria Maior	32.65	-16.89	10/3103
+Real	41.56	-8.44	04/0303
+Semelhe	41.55	-8.46	04/0303
+São Félix da Marinha	41.04	-8.62	17/1317	Marinha
+Santa Comba Dão	40.40	-8.13	22/1814
+Arganil	40.22	-8.05	07/0601	a jia ni er
+Avintes	41.11	-8.55	17/1317
+Vila Real de Santo António	37.20	-7.42	09/0816	Bila Real nte Santo Antonio|Vila Real de San Antonio
+Almeirim	39.21	-8.63	18/1403
+Rebordosa	41.22	-8.41	17/1310	Rebordoza
+Lousã	40.12	-8.25	07/0607	Louza
+Esmoriz	40.96	-8.63	02/0115	Esmoris
+Calendário	41.40	-8.53	04/0312
+Moreira	41.06	-8.39	17/1304
+Almancil	37.09	-8.03	09/0808	Almansil
+Vendas Novas	38.68	-8.46	08/0712
+Santo André	39.06	-8.24	16/1213
+Óbidos	39.36	-9.16	13/1012	Obidush|Ompidos|ao bi du shen|obiduseu|xxbi duch
+São Brás de Alportel	37.15	-7.89	09/0812	Alportel|San-Brash-de-Alportel|San-Brash-di-Alportel|Sao Braz|Sao Braz d'Alportel|Sao Braz de Aportel|São Braz d’Alportel|sheng bu la shen di a er bo te er
+Sobreda	38.65	-9.19	19/1503
+Santo António da Charneca	38.63	-9.03	19/1504
+Cucujães	40.87	-8.51	02/0113	Couto de Cocujaes
+Ponte de Sôr	39.25	-8.01	16/1213
+Senhora do Porto	41.17	-8.63	17/1312	Senhora
+Foz do Douro	41.15	-8.67	17/1312	Foz|Foz de Douro|Sao Joao da Foz
+Caneças	38.81	-9.23	14/1116
+Anta	41.27	-8.63	17/1306
+Lamego	41.10	-7.81	22/1805
+Silves	37.19	-8.44	09/0813	Cilpes|Shilb|Silvesh
+Grijó	41.03	-8.58	17/1317
+Vale da Amoreira	39.07	-7.70	16/1208
+Grândola	38.18	-8.57	19/1505	ge lan du la
+Unhos	38.82	-9.12	14/1107
+Gulpilhares	41.08	-8.64	17/1317
+Margaride	41.36	-8.20	17/1303
+Santo André	38.06	-8.78	19/1509	Santo Andre (Setubal)
+Madalena	41.10	-8.65	17/1317
+Charneca	38.78	-9.14	14/1106
+Cartaxo	39.16	-8.79	18/1406
+Aver-o-Mar	41.41	-8.78	17/1313	A ver-o-mar|Abre Mar
+São João das Lampas	38.87	-9.40	14/1111
+Carregado	39.02	-8.98	14/1101
+Melres	41.07	-8.40	17/1304
+Caldas de Vizela	41.38	-8.31	04/0314	Sao Miguel
+Selho	41.42	-8.35	04/0308	Sao Cristovao
+Moimenta da Beira	40.98	-7.62	22/1807	Moimenta do Beira
+Carvoeiro	37.10	-8.47	09/0806	Karvoejro
+Sardão	41.12	-8.59	17/1317	Quinta do Sardao
+Aradas	40.62	-8.64	02/0105
+Lordelo	41.23	-8.40	17/1310
+Venda do Pinheiro	38.92	-9.23	14/1109
+Meadela	41.71	-8.80	20/1609
+Elvas	38.88	-7.16	16/1207
+Maceira	39.69	-8.89	13/1009
+Ameal	41.17	-8.60	17/1312
+Fundão	40.14	-7.50	06/0504
+Alcochete	38.76	-8.96	19/1502
+Francos	41.17	-8.64	17/1312
+Bairro Alto	38.71	-9.14	14/1106	Bajrru-Altu|Barrio Alto de Lisboa|li si ben shang cheng
+Principe Real	38.72	-9.15	14/1106
+Malveira	38.93	-9.26	14/1109
+Santa Clara	40.20	-8.44	07/0603
+Lavra	41.26	-8.72	17/1308
+Alenquer	39.05	-9.01	14/1101
+Lourosa	40.98	-8.55	02/0109	Louroza
+Madalena	41.22	-8.33	17/1310
+São João de Ver	40.96	-8.55	02/0109
+Rio de Loba	40.67	-7.88	22/1823
+Vila Nova de Famalicão	41.41	-8.52	04/0312	Famalicao|Vila Nova de Tamalicao
+Famões	38.79	-9.21	14/1116
+São Roque	32.67	-16.92	10/3103
+Anjos	38.73	-9.14	14/1106
+Moura	38.14	-7.45	03/0210	Mora|Movra|mo la
+Estremoz	38.84	-7.59	08/0704	Eshtremozh
+Estreito de Câmara de Lobos	32.66	-17.00	10/3102
+Abraveses	40.68	-7.92	22/1823
+Fuzeta	37.05	-7.75	09/0810	Fuseta
+Valadares	41.15	-7.98	17/1302
+Guifões	41.20	-8.67	17/1308
+Alcácer do Sal	38.37	-8.51	19/1501	Alcacer da Sal|Alkaser-du-Sal|Beuibum|Beuipum|Bevipo|Cantnipo|Eviam|Evion|Keition|Ketivion|Ketouibon|Ketovibon
+Lourinhã	39.24	-9.31	14/1108
+Gondizalves	41.54	-8.46	04/0303
+Quinta do Anjo	38.57	-8.94	19/1508	Quinta da Anjo
+Vinhais	41.84	-7.01	05/0412	Vin'jajsh|Vinhaes|wei ni ai shen
+Marco de Canavezes	41.18	-8.15	17/1307	Marco de Cana|Marco de Canaveses
+Caxias	38.70	-9.28	14/1110
+Campo Pequeno	38.74	-9.14	14/1106	Campo Pequeno  Lisboa|Campo Pequeno  Lisbon  Portugal
+Mem Martins	38.79	-9.34	14/1111	Mem Martim
+Nazaré	39.60	-9.07	13/1011	na zha lei|najale
+Benavente	38.98	-8.81	18/1405
+Campo	41.19	-8.46	17/1315
+Mangualde	40.60	-7.76	22/1806	Mangualdi|mangwlad
+Queijas	38.72	-9.26	14/1110
+Santana	32.80	-16.88	10/3109
+Tondela	40.52	-8.08	22/1821	tong de la|twndla
+Coruche	38.96	-8.53	18/1409
+Argoncilhe	41.03	-8.54	02/0109
+Ribeirão	41.36	-8.57	04/0312
+Fiães	40.99	-8.53	02/0109	Fiais
+Coronado	41.29	-8.56	17/1318	Sao Romao do Coronado
+Estômbar	37.15	-8.49	09/0806
+Tavarede	40.17	-8.85	07/0605
+Torre de Moncorvo	41.17	-7.05	05/0409	Moncorvo
+Benedita	39.42	-8.97	13/1001	Benedito
+Moncarapacho	37.08	-7.79	09/0810
+Santa Maria de Belém	38.70	-9.20	14/1106
+Aves	41.37	-8.41	17/1314
+Alpendurada	41.09	-8.25	17/1307
+Soure	40.06	-8.63	07/0615	Perbandaran Soure|Sori|Soure Municipality|Sovre|saure
+Bobadela	38.81	-9.10	14/1107
+São Bartolomeu de Messines	37.26	-8.29	09/0813	Messines|Sao Bartolomeo de Messines
+Silva Escura	41.26	-8.58	17/1306
+Estói	37.10	-7.89	09/0805
+Castelões de Cepeda	41.20	-8.34	17/1310
+Vila Viçosa	38.78	-7.42	08/0714
+Atouguia da Baleia	39.34	-9.33	13/1014	Atouguia
+Murtosa	40.74	-8.64	02/0112
+Almargem	38.84	-9.27	14/1111	Almargem do Bispo
+Campo Maior	39.02	-7.06	16/1204
+Beduido	40.76	-8.56	02/0108
+Prazeres	38.71	-9.17	14/1106
+Darque	41.68	-8.80	20/1609
+Penafiel	41.21	-8.28	17/1311	Arrifana de Sousa|Penafjelis|Penaphiel|pei na fei ye er
+Quinta do Gato	40.63	-8.62	02/0105
+Sol Posto	40.63	-8.62	02/0105
+Serzedo	41.41	-8.23	04/0308
+Camacha	32.68	-16.84	10/3108	Kamasha
+Freamunde	41.29	-8.34	17/1309
+Albergaria-a-Velha	40.69	-8.48	02/0102	Albergaria
+Chelas	38.74	-9.12	14/1106	Chellas
+Alpiarça	39.26	-8.58	18/1404
+Batalha	39.66	-8.82	13/1004	Batal'ja|Batalja|Mpatalia|ba ta li ya|batalaha|batarya
+Colares	38.80	-9.45	14/1111
+Serzedo	41.05	-8.62	17/1317
+Rosto de Cão	37.74	-25.64	23/4203	Rosto do Cao
+São João da Pesqueira	41.15	-7.40	22/1815
+Ferreiros	41.35	-8.55	04/0312
+Joane	41.44	-8.41	04/0312
+Buarcos	40.17	-8.88	07/0605
+Miranda do Corvo	40.09	-8.33	07/0609	Miranta nto Korbo
+Santiago do Cacém	38.02	-8.69	19/1509	Sao Tiago de Cacem|Sao Tiago do Cacem
+Sande	41.70	-8.39	04/0313
+Pragal	38.67	-9.17	19/1503
+Mira	40.43	-8.74	07/0608	Dunas de Mira
+Rabo de Peixe	37.81	-25.58	23/4205	Ribo de Peixe
+Castanheira do Ribatejo	38.99	-8.97	14/1114	Castanheira
+Vale de Cambra	40.85	-8.39	02/0119	Vila de Vale de Cambra
+Ericeira	38.96	-9.42	14/1109
+Bonjoia	41.15	-8.58	17/1312
+Mondim de Basto	41.41	-7.95	21/1705	Mondim
+Miranda do Douro	41.50	-6.27	05/0406	Miranda|Miranda de l Douro|Miranda del Douro|Miranda del Duero|Miranda do Doras|Miranda l Douro|Miranda-du-Doru|myranda dwdwywrw
+Nisa	39.51	-7.65	16/1212	Niza
+Almodôvar	37.51	-8.06	03/0202
+Nossa Senhora do Monte	32.67	-16.90	10/3103	Monte
+Cantanhede	40.35	-8.59	07/0602
+Vila Nova da Barquinha	39.46	-8.44	18/1420	Barquinha
+Vila Nova de Foz Côa	41.08	-7.14	11/0914	Villa Nova de Foscoa
+Restelo	38.70	-9.21	14/1106
+Mértola	37.64	-7.66	03/0209	martlt|mei er tu la|merutora
+Ferreiras	37.13	-8.24	09/0801
+Mozelos	41.87	-8.40	20/1601
+Alhandra	38.93	-9.01	14/1114
+Reguengos de Monsaraz	38.43	-7.53	08/0711	Regengosh De Monsarazh|Reguengos
+Silvalde	40.99	-8.63	02/0107
+Apelação	38.81	-9.13	14/1107
+Oiã	40.54	-8.54	02/0114
+Seia	40.42	-7.71	11/0912
+Jovim	41.11	-8.52	17/1304	Juvim
+Ponte	41.47	-8.33	04/0308
+Válega	40.84	-8.58	02/0115
+Arrifes	37.77	-25.70	23/4203	Arrafes
+Silveira	39.11	-9.36	14/1113
+Arrifana	40.92	-8.50	02/0109
+Pinheiro Manso	41.16	-8.65	17/1312
+Ramalde do Meio	41.18	-8.64	17/1312
+Tunes	37.17	-8.26	09/0813
+Cacia	40.68	-8.60	02/0105
+Arcos	41.52	-8.42	04/0303
+Massarelos	41.15	-8.63	17/1312
+Amarante	41.27	-8.08	17/1301
+Paços de Ferreira	41.28	-8.38	17/1309	Pasos nte Phereira
+São João	40.87	-8.61	02/0115
+Gualtar	41.57	-8.39	04/0303
+Arcos	40.45	-8.44	02/0103
+Sobrado	41.21	-8.45	17/1315
+Aveleda	41.52	-8.47	04/0303
+Negrelos	41.35	-8.40	17/1314	Sao Tome
+Fazendas de Almeirim	39.18	-8.57	18/1403
+A dos Cunhados	39.15	-9.30	14/1113	Aldeia dos Cunhados
+Serpa	37.95	-7.60	03/0213
+Horta	38.54	-28.63	23/4701	Orta|ao er ta|awrta|hwrth|oleuta
+Macedo de Cavaleiros	41.54	-6.96	05/0405
+Avanca	40.81	-8.57	02/0108
+Pereiro	41.17	-8.65	17/1312	Pereira
+Prior Velho	38.79	-9.12	14/1107
+São Romão	40.40	-7.71	11/0912
+Cacilhas	38.69	-9.15	19/1503
+Sandim	41.04	-8.51	17/1317
+Carrazeda de Anciães	41.24	-7.31	05/0403
+São Sebastião da Pedreira	38.73	-9.15	14/1106	San-Sebashtian-da-Pedrejra
+Sabrosa	41.27	-7.58	21/1710
+Tabuaço	41.12	-7.57	22/1819	Taboaco
+Foz do Sousa	41.10	-8.50	17/1304
+Lagoa	37.14	-8.45	09/0806
+Pedras Rubras	41.24	-8.67	17/1306
+Perozinho	41.07	-8.59	17/1317	Perosinho
+Oliveira do Bairro	40.51	-8.49	02/0114	Oliveira de Bairro
+Santa Cruz do Bispo	41.21	-8.67	17/1308
+Oliveira	41.48	-8.47	04/0303
+Eirol	40.61	-8.54	02/0105
+Arruda dos Vinhos	38.98	-9.08	14/1102	Arruda
+Aljubarrota	39.57	-8.93	13/1001
+Madalena	38.54	-28.53	23/4602	Magdalena
+Noeda	41.15	-8.58	17/1312
+Vila Cova	41.32	-8.16	17/1303
+São Vicente	32.80	-17.04	10/3110	San-Visente|San-Visenti|sheng wei sen te
+Praia da Vitória	38.73	-27.07	23/4302	Praia|Praia da Victoria|Vila da Praia da Victoria|Vila da Praia da Vitoria
+Marinhas	41.56	-8.78	04/0306
+Lobão	40.99	-8.49	02/0109
+Gandra	41.20	-8.43	17/1310
+Porto de Mós	39.60	-8.82	13/1016
+Santa Cruz	32.69	-16.79	10/3108	Santa Cruz (Madeira)|Santa Krouz|Santa-Krush|Santa-Kruzh|santa krwz  madyra|santakeuluseu|sheng ke lu si
+Vila Nova da Telha	41.26	-8.67	17/1306
+Armação de Pêra	37.10	-8.36	09/0813
+Fontanelas	38.85	-9.44	14/1111
+Cova da Moura	39.06	-9.35	14/1113
+Vila da Lixa	41.32	-8.15	17/1303
+Eixo	40.63	-8.57	02/0105
+Olival Basto	38.79	-9.17	14/1116
+Milharado	38.95	-9.20	14/1109
+Ribeira Brava	32.67	-17.06	10/3107	Ribeira Mpraba
+Vidigueira	38.21	-7.80	03/0214
+Arazede	40.29	-8.65	07/0610	Araxede
+Ribeira de Pena	41.52	-7.80	21/1709	Ribeira da Pena
+Aljezur	37.32	-8.80	09/0803
+Bombarral	39.27	-9.16	13/1005	Rombarral
+Vila Nova da Telha	41.07	-8.64	17/1317
+Redondo	38.65	-7.55	08/0710
+Odemira	37.60	-8.64	03/0211
+Vieira de Leiria	39.87	-8.93	13/1010	Vieira
+São Gonçalo	32.66	-16.87	10/3103
+Marinhais	39.05	-8.70	18/1415
+Monte Real	39.85	-8.86	13/1009
+Boticas	41.69	-7.67	21/1702
+Caldelas	41.67	-8.38	04/0301
+Taipas	41.48	-8.35	04/0308	Caldas das Taipas
+Oleiros	39.92	-7.91	06/0506
+Vila do Bispo	37.08	-8.91	09/0815	Vila-du-Bishpu|Villa do Bispo
+Olival	41.05	-8.54	17/1317
+Palmeira	41.59	-8.43	04/0303
+Bairro do Loreto	40.23	-8.45	07/0603
+Sernancelhe	40.90	-7.49	22/1818
+Sertã	39.80	-8.10	06/0509
+Branca	40.77	-8.48	02/0102
+Lamas	40.99	-8.57	02/0109
+Corujeira de Dentro	32.67	-16.92	10/3103
+Moreira de Conegos	41.39	-8.34	04/0308
+Trafaria	38.67	-9.23	19/1503
+Carregal do Sal	40.43	-8.00	22/1802
+São Roque	40.87	-8.47	02/0113
+Barrosas	41.36	-8.30	17	Santa Eulalia
+Vilela	41.23	-7.60	21/1710
+Poiares	40.21	-8.26	07/0617	Vila Nova de Poiares
+Santa Maria de Avioso	41.27	-8.61	17/1306
+Pataias	39.67	-9.00	13/1001
+Bairro Silva Braga	41.17	-8.63	17/1312
+São Pedro do Sul	40.76	-8.07	22/1816	Santo Pedro do Sul
+Santa Luzia	32.66	-16.91	10/3103
+Aguiar da Beira	40.82	-7.54	11/0901	Agiar-da-Bejra|Aguiar da Beira Municipality
+Nogueira	41.24	-8.59	17/1306
+Riachos	39.44	-8.51	18/1419
+Urgeses	41.43	-8.30	04/0308
+Monchique	37.32	-8.56	09/0809
+São Mamede	38.71	-9.14	14/1106	San-Mamede
+São Miguel do Couto	41.33	-8.46	17/1314
+Galegos	41.56	-8.57	04/0302	Santa Maria
+Intendente	38.72	-9.14	14/1106
+Merelim	41.59	-8.47	04/0303	Sao Paio
+Miramar	41.07	-8.65	17/1317	Miro
+Macieira de Cambra	40.86	-8.37	02/0119
+Aljustrel	37.88	-8.17	03/0201
+Nogueira da Regedoura	41.01	-8.59	02/0109	Nogueira
+Assafarge	40.16	-8.43	07/0603
+Cabo Ruivo	38.76	-9.10	14/1106
+Vidago	41.64	-7.57	21/1703
+Gemunde	41.27	-8.65	17/1306
+Barro	40.62	-8.62	02/0105
+Marco da Oliveirinha	40.61	-8.62	02/0105
+Alvor	37.13	-8.59	09/0811
+Caranguejeira	39.75	-8.71	13/1009
+Ventosa	39.13	-9.08	14/1101
+Mêda	40.97	-7.26	11/0909
+Bela Vista	41.16	-8.59	17/1312
+Ribeira Grande	38.52	-28.70	23
+Árvore	41.34	-8.72	17/1316
+Vila Nova de Paiva	40.85	-7.73	22/1822	Barrellas
+Salvaterra de Magos	39.03	-8.79	18/1415
+Quinta de Santo António	38.65	-9.24	19/1503
+Camacha	33.09	-16.34	10/3201
+Cruz	41.17	-8.58	17/1312
+Antanhol	40.17	-8.46	07/0603
+Castro Marim	37.22	-7.44	09/0804
+Louriçal	40.00	-8.74	13/1015
+Valongo	40.62	-8.45	02/0101
+Brito	41.46	-8.36	04/0308
+Peso da Régua	41.16	-7.79	21/1708	Peso da Regua Municipality|Peso de la Regua|Pezu-da-Regua|Regoa|Regua|psw da rgwa
+Refojos de Basto	41.51	-8.00	04/0304
+Vila Franca do Campo	37.72	-25.43	23/4206	Villa Franca do Campo
+Angeiras	41.27	-8.71	17/1308
+Alcanede	39.42	-8.82	18/1416
+Parchal	37.14	-8.52	09/0806	Parshal
+Nevogilde	41.17	-8.68	17/1312
+Póvoa de Lanhoso	41.58	-8.27	04/0309
+Azinhaga	39.05	-9.35	14/1113
+Nine	41.46	-8.55	04/0312
+Paços	41.16	-8.67	17/1312
+Vila Meã	41.25	-8.18	17/1301	Vila Mea de Cima
+Vila Praia de Âncora	41.81	-8.85	20/1602
+Alcantarilha	37.13	-8.35	09/0813
+Oliveirinha	40.61	-8.59	02/0105
+Nordeste	37.83	-25.15	23/4202
+São Teotónio	37.51	-8.71	03/0211
+São Roque	37.75	-25.64	23/4203
+Baltar	41.19	-8.39	17/1310
+Souto	40.98	-8.62	02/0107
+Godim	41.17	-7.80	21/1708
+Fajã de Baixo	37.75	-25.65	23/4203
+Gafanha da Encarnação	40.62	-8.73	02/0110
+Ronfe	41.44	-8.38	04/0308
+São Miguel de Rio Torto	39.43	-8.22	18/1401
+Cuba	38.17	-7.89	03/0207
+Amor	39.80	-8.86	13/1009
+Castro Verde	37.70	-8.09	03/0206
+Recarei	41.15	-8.41	17/1310
+Arões	41.46	-8.21	04/0307
+Rio Meão	40.96	-8.58	02/0109
+Pero Pinheiro	38.86	-9.32	14/1111
+São João dos Montes	38.94	-9.02	14/1114
+Alto da Maia	41.21	-8.57	17/1306
+Castro Daire	40.90	-7.93	22/1803
+Lajes	38.40	-28.25	23/4601
+Oliveira do Hospital	40.36	-7.86	07/0611
+Teixoso	40.31	-7.46	06/0503
+Terrugem	38.71	-9.29	14/1110
+Ferreira do Alentejo	38.06	-8.11	03/0208
+Lustosa	41.34	-8.32	17/1305
+Telões	41.31	-8.11	17/1301
+Godim	41.15	-8.59	17/1312
+Paços de Brandão	40.98	-8.58	02/0109
+Areosa	41.72	-8.86	20/1609
+Alcains	39.92	-7.46	06/0502
+Aveiras de Cima	39.14	-8.90	14/1103
+Bucelas	38.90	-9.12	14/1107
+Proença-a-Nova	39.75	-7.92	06/0508
+Borba	38.81	-7.45	08/0703
+Figueiró	41.30	-8.17	17/1301
+Valpaços	41.61	-7.31	21/1712
+Avis	39.05	-7.89	16/1203
+Lordelo	41.37	-8.38	04/0308
+Campo	40.71	-7.91	22/1823
+Vagos	40.56	-8.68	02/0118
+Aguçadoura	41.43	-8.78	17/1313
+Prado	41.60	-8.46	04/0313
+Sangalhos	40.49	-8.47	02/0103
+Pampilhosa	40.34	-8.43	02/0111
+Carvalhosa	41.30	-8.36	17/1309
+Boliqueime	37.14	-8.16	09/0808
+Monte Redondo	39.90	-8.83	13/1009
+Sobralinho	38.92	-9.03	14/1114
+São Pedro da Cadeira	39.07	-9.37	14/1113
+Mealhada	40.38	-8.45	02/0111
+Pontével	39.15	-8.84	18/1406
+Azueira	39.01	-9.29	14/1109
+Turquel	39.46	-8.98	13/1001
+Mesão Frio	41.16	-7.89	21/1704
+Meinedo	41.25	-8.26	17/1305
+Alcanena	39.46	-8.67	18/1402
+Santa Catarina da Serra	39.68	-8.69	13/1009
+Apúlia	41.49	-8.76	04/0306
+Vila Nova de Milfontes	37.72	-8.78	03/0211
+Vila Verde	41.65	-8.44	04/0313
+Aguada de Cima	40.52	-8.43	02/0101
+Ponte da Barca	41.80	-8.42	20/1606
+Milheirós	41.21	-8.59	17/1306
+Milheirós de Poiares	40.92	-8.47	02/0109
+Frazão	41.26	-8.40	17/1309
+Vila Chã	40.87	-8.47	02/0113
+Monte Gordo	37.18	-7.45	09/0816
+Ponta do Sol	32.68	-17.10	10/3105
+Poceirão	38.83	-8.79	18/1405
+Sobreira	41.52	-7.80	21/1709
+Ferreira	41.27	-8.34	17/1309
+Alvide	38.71	-9.42	14/1105
+Corujeira	41.16	-8.58	17/1312
+Nelas	40.53	-7.85	22/1809
+Vilarinho	41.36	-8.33	17/1314
+Guia	37.13	-8.30	09/0801
+Pardilhó	40.80	-8.63	02/0108
+Lavos	40.09	-8.83	07/0605
+Lorvão	40.26	-8.32	07/0613
+Santo Antão do Tojal	38.85	-9.14	14/1107
+Salreu	40.74	-8.56	02/0108
+Cortegaça	40.95	-8.62	02/0115
+Gavião	39.46	-7.93	16/1209
+Souto da Carpalhosa	39.85	-8.84	13/1009
+Santa Bárbara de Nexe	37.11	-7.97	09/0805
+Vizela	41.38	-8.25	17/1303
+Aldeia Nova	37.93	-7.41	03/0213
+Seroa	41.27	-8.43	17/1309
+Sátão	40.74	-7.73	22/1817
+Mexilhoeira Grande	37.16	-8.61	09/0811
+Serzedelo	41.40	-8.37	04/0308
+Vila Frescainha	41.54	-8.64	04/0302
+Santos-o-Velho	38.71	-9.16	14/1106
+Tocha	40.31	-8.75	07/0602
+Campanário	32.67	-17.04	10/3107
+Ribeira Grande	37.82	-25.52	23/4205
+Sardoal	39.53	-8.16	18/1417
+Mogadouro	41.34	-6.71	05/0408
+Alcoentre	39.21	-8.96	14/1103
+Pedrógão Grande	39.92	-8.15	13/1013
+Lajes das Flores	39.38	-31.18	23/4801
+Vila Nova De Cacela	37.17	-7.53	09/0816
+Manteigas	40.40	-7.54	11/0908
+Candoso	41.43	-8.32	04/0308
+Caniçal	32.74	-16.74	10/3104
+Alfeizerão	39.50	-9.10	13/1001
+Adaúfe	41.59	-8.40	04/0303
+São Julião do Tojal	38.86	-9.13	14/1107
+Golegã	39.40	-8.49	18/1412
+Tramagal	39.45	-8.25	18/1401
+Santo Isidoro	39.00	-9.40	14/1109
+Castelo de Vide	39.42	-7.46	16/1205
+Freixo de Espada à Cinta	41.09	-6.81	05/0404
+Mira	39.54	-8.72	13/1016
+Calheta	38.60	-28.02	23/4501
+Cercal	37.80	-8.67	19/1509
+Canhas	32.69	-17.11	10/3105
+Alhadas	40.19	-8.79	07/0605
+São Mateus	38.66	-27.27	23/4301
+Lajes	38.76	-27.10	23/4302
+Marvão	39.39	-7.38	16/1210
+Frossos	41.57	-8.45	04/0303
+São Roque do Pico	38.52	-28.31	23/4603
+Campelos	39.20	-9.24	14/1113
+Alferrarede	39.48	-8.17	18/1401
+Luz	37.09	-7.70	09/0814
+Ponta Garça	37.72	-25.37	23/4206
+Senhora da Luz	37.09	-8.73	09/0807
+Vila Velha de Ródão	39.66	-7.68	06/0511
+Canas de Senhorim	40.50	-7.90	22/1809
+Mindelo	41.32	-8.72	17/1316
+Madalena	39.57	-8.45	18/1418
+Vila de Rei	39.68	-8.15	06/0510
+Santa Cruz	41.76	-7.47	21/1703
+Riba de Ave	41.40	-8.39	04/0312
+Abrigada	39.14	-9.02	14/1101
+Fronteira	39.06	-7.65	16/1208
+Sobral de Monte Agraço	39.02	-9.15	14/1112
+Bairro do Alto da Boavista	38.74	-9.21	14/1106
+Tarouca	41.02	-7.78	22/1820
+Cais do Pico	38.53	-28.32	23/4603
+Rebordões	41.36	-8.42	17/1314
+Castanheira de Pera	40.01	-8.21	13/1007
+Monforte	39.05	-7.44	16/1211
+Paderne	37.18	-8.20	09/0801
+Minde	39.52	-8.69	18/1402
+Cela	39.54	-9.03	13/1001
+Penacova	40.27	-8.28	07/0613
+Arco da Calheta	32.72	-17.15	10/3101
+Beiriz de Baixo	41.40	-8.72	17/1313
+Ferreiros	41.63	-8.36	04/0301
+Resende	41.11	-7.97	22/1813
+Arronches	39.12	-7.29	16/1202
+Montemor-o-Velho	40.17	-8.69	07/0610
+Samouco	38.72	-9.00	19/1502
+Valado de Frades	39.58	-9.02	13/1011
+Bemfica	39.14	-8.69	18/1403
+Água de Pau	37.72	-25.51	23/4201
+Relva	37.75	-25.72	23/4203
+Alvorninha	39.38	-9.04	13/1006
+Penedono	40.99	-7.39	22/1812
+Ribeira Seca	37.82	-25.53	23/4205
+Algoz	37.16	-8.30	09/0813
+Vale de Santarém	39.19	-8.73	18/1416
+São Vicente do Paul	39.35	-8.62	18/1416
+Carapinheira	40.21	-8.65	07/0610
+São Martinho do Porto	39.51	-9.13	13/1001
+Amorim	41.41	-8.75	17/1313
+Vilamoura	37.09	-8.12	09/0808
+Lever	41.07	-8.48	17/1317
+Seixal	38.64	-9.10	19/1510
+Vila Chã de Ourique	39.17	-8.77	18/1406
+Porto Moniz	32.87	-17.17	10/3106
+São Paulo	38.71	-9.14	14/1106
+Ribeirinha	38.66	-27.18	23/4301
+Rio Mau	41.40	-8.68	17/1316
+Palhaça	40.53	-8.60	02/0114
+Ferrel	39.36	-9.32	13/1014
+Vairão	41.33	-8.67	17/1316
+Fanhões	38.88	-9.15	14/1107
+Ançã	40.27	-8.52	07/0602
+Crestuma	41.07	-8.50	17/1317
+Alter do Chão	39.20	-7.66	16/1201
+Paialvo	39.56	-8.47	18/1419
+Porto da Cruz	32.77	-16.83	10/3104
+Luso	40.38	-8.38	02/0111
+Salir de Matos	39.43	-9.09	13/1006
+Gueral	41.46	-8.63	04/0302
+Vila Cova	41.55	-8.72	04/0302
+Alcoitão	38.73	-9.39	14/1105
+Balazar	41.40	-8.62	17/1313
+Arranhó	38.95	-9.13	14/1102
+Conceição	37.15	-7.60	09/0814
+Alvito	38.26	-7.99	03/0203
+Porto Judeu	38.65	-27.12	23/4301
+Falcão	41.16	-8.58	17/1312
+Minas de São Domingos	37.67	-7.50	03/0209
+Macieira da Maia	41.34	-8.67	17/1316
+Alfama	38.71	-9.13	14/1106
+Água de Pena	32.70	-16.78	10/3108
+Pego	39.46	-8.15	18/1401
+Angústias	38.53	-28.63	23/4701
+Rosairinho	38.68	-9.01	19/1506
+Chavão	41.45	-8.60	04/0302
+Negreiros	41.44	-8.61	04/0302
+Gaeiras	39.37	-9.13	13/1012
+São Vicente	37.82	-25.67	23/4203
+Mire de Tibães	41.56	-8.48	04/0303
+Neiral	41.15	-8.58	17/1312
+Montargil	39.08	-8.17	16/1213
+Estela	41.45	-8.75	17/1313
+Azoia	38.78	-9.48	14/1111
+Água Longa	41.25	-8.49	17/1314
+Altura	37.18	-7.50	09/0804
+Argivai	41.38	-8.73	17/1313
+Góis	40.16	-8.11	07/0606
+Lousada	41.28	-8.28	17/1305
+Povoação	37.75	-25.25	23/4204
+São Sebastião	38.67	-27.09	23/4301
+Macieira de Rates	41.44	-8.63	04/0302
+Faria	41.48	-8.67	04/0302
+Vilar de Figos	41.48	-8.65	04/0302
+Sarilhos Pequenos	38.68	-8.98	19/1506
+Mosteirô	40.90	-8.53	02/0109
+Ermidas	38.00	-8.38	19/1509
+Porches	37.13	-8.40	09/0806
+Zambujeira do Mar	37.53	-8.78	03/0211
+Fenais da Luz	37.82	-25.64	23/4203
+Bensafrim	37.16	-8.74	09/0807
+Vale de Figueira	39.31	-8.63	18/1416
+São Bartolomeu	38.67	-27.29	23/4301
+Velas	38.68	-28.21	23/4502
+Ferragudo	37.12	-8.52	09/0806
+Sanfins	40.93	-8.53	02/0109
+Barqueiros	41.49	-8.73	04/0302
+Pêra	37.12	-8.34	09/0813
+Sagres	37.01	-8.94	09/0815
+São João de Areias	40.39	-8.07	22/1814
+Cabouco	37.77	-25.57	23/4201
+Lago	41.62	-8.41	04/0301
+Nadadouro	39.42	-9.19	13/1006
+Várzea	41.52	-8.58	04/0302
+Maia	37.83	-25.39	23/4205
+Cristelo	41.48	-8.70	04/0302
+Amiães de Baixo	39.44	-8.73	18/1416
+São Pedro de Alva	40.30	-8.17	07/0613
+Olhalvo	39.10	-9.07	14/1101
+Santa Margarida da Coutada	39.45	-8.32	18/1408
+Santa Cruz da Graciosa	39.09	-28.01	23/4401
+Perelhal	41.53	-8.69	04/0302
+Atalaia	39.46	-7.87	16/1209
+Neves	38.02	-7.81	03/0205
+Famalicão	39.54	-9.08	13/1011
+Moita dos Ferreiros	39.25	-9.22	14/1108
+Santa Cruz das Flores	39.46	-31.13	23/4802
+Meca	39.08	-9.03	14/1101
+Seixezelo	41.03	-8.55	17/1317
+Esporões	41.51	-8.42	04/0303
+Praia do Ribatejo	39.47	-8.35	18/1420
+A dos Francos	39.32	-9.05	13/1006
+Cadafais	39.00	-9.00	14/1101
+Vieira do Minho	41.63	-8.14	04/0311
+Curral das Freiras	32.72	-16.97	10/3102
+Meia Via	39.47	-8.50	18/1419
+Boavista dos Pinheiros	37.58	-8.66	03/0211
+Estreito da Calheta	32.74	-17.19	10/3101
+Azinhaga	39.35	-8.53	18/1412
+Calheta	32.73	-17.18	10/3101
+Furnas	37.78	-25.31	23/4204
+Fradelos	41.37	-8.60	04/0312
+Vilaça	41.52	-8.48	04/0303
+Faial	32.78	-16.85	10/3109
+Figueiró dos Vinhos	39.90	-8.28	13/1008
+Cabanas de Viriato	40.48	-7.97	22/1802
+Santo Izidoro	41.21	-8.14	17/1307
+Linhó	38.77	-9.38	14/1111
+Sendim	41.39	-6.43	05/0406
+Campo de Besteiros	40.56	-8.13	22/1821
+São Jorge	32.82	-16.90	10/3109
+Vimeiro	39.18	-9.32	14/1108
+Alcanhões	39.30	-8.66	18/1416
+Avelar	39.92	-8.36	13/1003
+Santa Luzia	37.10	-7.66	09/0814
+Alfarelos	40.15	-8.65	07/0615
+Biscoitos	38.78	-27.25	23/4302
+Juncal	39.60	-8.90	13/1016
+Nariz	40.54	-8.59	02/0105
+Rio Mau	41.06	-8.37	17/1311
+Serra de El-Rei	39.33	-9.27	13/1014
+Ulgueira	38.79	-9.48	14/1111
+Porto Covo	37.85	-8.79	19/1513
+Pampilhosa da Serra	40.05	-7.95	07/0612
+Cabeça Gorda	37.92	-7.79	03/0205
+Sermonde	41.05	-8.58	17/1317
+Ansião	39.91	-8.44	13/1003
+Almograve	37.66	-8.79	03/0211
+Salvada	37.94	-7.77	03/0205
+São Marcos da Serra	37.36	-8.38	09/0813
+Cobre	38.71	-9.44	14/1105
+Foz do Arelho	39.44	-9.21	13/1006
+Aldeia de Joanes	40.14	-7.52	06/0504
+Gandra	41.52	-8.76	04/0306
+Castelo Branco	38.52	-28.71	23/4701
+Espargo	40.92	-8.57	02/0109
+Beringel	38.06	-7.98	03/0205
+Ervedosa do Douro	41.17	-7.47	22/1815
+Ota	39.11	-8.99	14/1101
+Fonte Bastardo	38.69	-27.08	23/4302
+Montalvinho	39.48	-8.31	18/1408
+Montalvo	39.48	-8.30	18/1408
+Santa Bárbara	38.70	-27.34	23/4301
+Comporta	38.38	-8.79	19/1501
+Sobreposta	41.55	-8.34	04/0303
+Tadim	41.51	-8.49	04/0303
+Vestiaria	39.55	-9.00	13/1001
+Samil	41.78	-6.76	05/0402
+Feteira	38.65	-27.15	23/4301
+Boaventura	32.82	-16.97	10/3110
+Alqueidão da Serra	39.62	-8.78	13/1016
+Mariz	41.53	-8.67	04/0302
+Campinas	41.17	-8.65	17/1312
+Manta Rota	37.17	-7.52	09/0816
+Vila Seca	41.50	-8.69	04/0302
+Cabanas de Tavira	37.14	-7.60	09/0814
+Boa Vista	39.78	-8.75	13/1009
+Penedo Gordo	37.98	-7.92	03/0205
+Vila Verde dos Francos	39.15	-9.12	14/1101
+Carreira	39.87	-8.85	13/1009
+Olho Marinho	39.33	-9.23	13/1012
+Vidais	39.37	-9.05	13/1006
+Fenais da Ajuda	37.85	-25.32	23/4205
+Tebosa	41.48	-8.48	04/0303
+Rendufe	41.63	-8.41	04/0301
+Mosteiros	37.89	-25.82	23/4203
+Ribeira Seca	37.72	-25.42	23/4206
+Treixedo	40.43	-8.09	22/1814
+Belver	41.25	-7.28	05/0403
+Maceirinha	39.67	-8.90	13/1009
+Marmelete	37.31	-8.67	09/0809
+Oliveira do Mondego	40.32	-8.22	07/0613
+Travanca	40.32	-8.19	07/0613
+Favaios	41.27	-7.50	21/1701
+Cano	38.96	-7.76	16/1215
+Espinho	41.55	-8.36	04/0303
+Guisande	41.48	-8.45	04/0303
+Loriga	40.33	-7.69	11/0912
+Pinheiro Grande	39.39	-8.43	18/1407
+São Bartolomeu	39.28	-9.28	14/1108
+Ribeira Seca	38.60	-27.98	23/4501
+Loureira	39.66	-8.69	13/1009
+Cabanas de Torres	39.16	-9.07	14/1101
+Fajã da Ovelha	32.77	-17.23	10/3101
+Granja	41.15	-8.57	17/1312
+Milagres	39.79	-8.79	13/1009
+São Luis	37.72	-8.66	03/0211
+Porto Martins	38.68	-27.06	23/4302
+Constância	39.48	-8.34	18/1408
+São Jacinto	40.66	-8.73	02/0105
+Aboim da Nóbrega	41.75	-8.39	04/0313
+Lugar de Baixo	32.68	-17.09	10/3107
+Mombeja	38.02	-8.04	03/0205
+Santa Vitória	37.97	-8.03	03/0205
+Alvito	41.50	-8.00	04/0304
+Odeceixe	37.43	-8.77	09/0803
+Vale do Paraíso	39.12	-8.89	14/1103
+Mesquitela	40.59	-7.75	22/1806
+Lamelas	41.29	-8.47	17/1314
+Santa Ovaia	40.31	-7.89	07/0611
+Santo da Serra	32.72	-16.82	10/3108
+Britiande	41.06	-7.79	22/1805
+Vila Nova de Ceira	40.18	-8.15	07/0606
+Calvaria de Cima	39.64	-8.86	13/1016
+Colmeias	39.80	-8.71	13/1009
+Cedros	38.64	-28.69	23/4701
+Urzelina	38.65	-28.13	23/4502
+Barão de São João	37.14	-8.78	09/0807
+Alburitel	39.65	-8.52	18/1421
+Comenda	39.40	-7.78	16/1209
+Paul do Mar	32.76	-17.23	10/3101
+Barco	40.17	-7.61	06/0503
+Friumes	40.27	-8.22	07/0613
+Moitas Venda	39.49	-8.66	18/1402
+Santa Clara de Louredo	37.97	-7.87	03/0205
+Sete Cidades	37.86	-25.79	23/4203
+Gáfete	39.41	-7.68	16/1206
+Corredoura	39.60	-8.83	13/1016
+Nadrupe	39.24	-9.28	14/1108
+Paradela	41.46	-8.68	04/0302
+Azoia	39.71	-8.83	13/1009
+Lamas	41.50	-8.43	04/0303
+Praia	39.05	-27.97	23/4401
+Alguber	39.28	-9.02	14/1104
+Monsanto	40.04	-7.11	06/0505
+Arcos	41.40	-8.67	17/1316
+Fornelos	41.52	-8.68	04/0302
+Azenhas do Mar	38.84	-9.46	14/1111
+Carvide	39.86	-8.89	13/1009
+Salir do Porto	39.50	-9.16	13/1006
+Carvoeiro	39.62	-7.92	18/1413
+Coimbrão	39.90	-8.88	13/1009
+Cortes	39.70	-8.79	13/1009
+Mondim da Beira	41.02	-7.75	22/1820
+Chainça	39.67	-8.71	13/1009
+Ribeira Quente	37.74	-25.30	23/4204
+Ponta do Pargo	32.81	-17.25	10/3101
+Vide	40.30	-7.78	11/0912
+Lapa do Lobo	40.48	-7.92	22/1809
+Parada de Gonta	40.58	-7.99	22/1821
+Santo Antão	38.55	-27.80	23/4501
+Rosais	38.72	-28.25	23/4502
+Carvoeira	39.72	-8.54	18/1421
+Lagoa do Furadouro	39.62	-8.55	18/1421
+Lalim	41.04	-7.82	22/1805
+Moinhos	39.85	-8.91	13/1009
+Barreiros	39.79	-8.85	13/1009
+Cabo da Praia	38.71	-27.06	23/4302
+Reixida	39.68	-8.78	13/1009
+Pedrógão	39.52	-8.59	18/1419
+Ribeira das Tainhas	37.72	-25.41	23/4206
+Serra do Bouro	39.45	-9.18	13/1006
+São Jorge da Beira	40.17	-7.76	06/0503
+Bairro	39.58	-8.59	18/1421
+Moleanos	39.50	-8.78	13/1016
+Vales do Rio	40.20	-7.55	06/0503
+Prazeres	32.75	-17.20	10/3101
+Seixal	32.82	-17.11	10/3106
+Porto Carro	39.64	-8.89	13/1009
+Pinhão	41.19	-7.55	21/1701
+Cunha	41.49	-8.51	04/0303
+Fontelo	41.12	-7.73	22/1801
+Unhais-o-Velho	40.13	-7.81	07/0612
+Cavalinhos	39.71	-8.88	13/1009
+Fontes	39.61	-8.23	18/1401
+Bandeiras	38.54	-28.46	23/4602
+Caldelas	39.73	-8.70	13/1009
+Soutocico	39.70	-8.74	13/1009
+Lagoaça	41.19	-6.73	05/0404
+Famalicão	40.44	-7.38	11/0907
+Jardoeira	39.67	-8.83	13/1004
+Cruz da Légua	39.60	-8.88	13/1016
+Freixo de Numão	41.07	-7.22	11/0914
+Martinchel	39.54	-8.31	18/1401
+Golpilheira	39.69	-8.82	13/1004
+Rua	40.95	-7.58	22/1807
+Barroca Grande	40.15	-7.75	06/0503
+Almagreira	36.97	-25.11	23/4101
+Belazaima do Chão	40.53	-8.37	02/0101
+Mata	39.81	-8.77	13/1009
+Avô	40.29	-7.90	07/0611
+Brancas de Cima	39.65	-8.82	13/1004
+Zibreira	39.48	-8.61	18/1419
+Faro do Alentejo	38.15	-7.94	03/0207
+Pereiro da Palhacana	39.04	-9.11	14/1101
+Reguengo do Fetal	39.64	-8.76	13/1004
+Sismaria	39.88	-8.87	13/1009
+Lamarosa	39.52	-8.47	18/1419
+São Brissos	38.07	-7.95	03/0205
+Trigaches	38.09	-7.97	03/0205
+Faniqueira	39.68	-8.83	13/1004
+São Matias	38.11	-7.86	03/0205
+São Jorge	39.64	-8.85	13/1016
+Évora	39.52	-8.97	13/1001
+Lamas	41.15	-8.57	17/1312
+Telheiro	39.71	-8.91	13/1009
+Goães	41.66	-8.31	04/0301
+Ulmeiro	39.67	-8.66	13/1009
+Rubiãis	41.90	-8.63	20/1605
+Fontainhas	39.66	-8.51	18/1421
+Trevões	41.08	-7.44	22/1815
+Achadinha	37.85	-25.28	23/4202
+Moinhos	39.75	-8.84	13/1009
+Arrimal	39.49	-8.88	13/1016
+Madalena do Mar	32.70	-17.14	10/3105
+Évora Monte	38.76	-7.72	08/0704
+Famalicão	39.71	-8.77	13/1009
+Alagoa	39.36	-7.54	16/1214
+Alandroal	38.70	-7.40	08/0701
+Alcoutim	37.47	-7.47	09/0802
+Alegrete	39.24	-7.32	16/1214
+Alfândega da Fé	41.34	-6.96	05/0401
+Alvaiázere	39.82	-8.38	13/1002
+Amares	41.63	-8.35	04/0301
+Anadia	40.44	-8.43	02/0103
+Armamar	41.11	-7.69	22/1801
+Arraiolos	38.72	-7.98	08/0702
+Barrancos	38.13	-6.98	03/0204
+Belmonte	40.36	-7.35	06/0501
+Castelo de Paiva	41.06	-8.26	02/0106
+Celorico da Beira	40.64	-7.39	11/0903
+Celorico de Basto	41.39	-8.00	04/0305
+Cinfães	41.07	-8.09	22/1804
+Estarreja	40.76	-8.57	02/0108
+Ferreira do Zêzere	39.69	-8.29	18/1411
+Figueira de Castelo Rodrigo	40.89	-6.96	11/0904
+Fornos de Algodres	40.63	-7.54	11/0905
+Fortios	39.32	-7.50	16/1214
+Idanha-a-Nova	39.92	-7.24	06/0505
+Mação	39.56	-7.99	18/1413
+Montalegre	41.82	-7.79	21/1706
+Mora	38.94	-8.16	08/0707
+Mortágua	40.40	-8.23	22/1808
+Mourão	38.38	-7.34	08/0708
+Murça	41.41	-7.45	21/1707
+Oliveira de Frades	40.73	-8.17	22/1810
+Ourique	37.65	-8.23	03/0212
+Paredes de Coura	41.91	-8.56	20/1605
+Penamacor	40.17	-7.17	06/0507
+Penela	40.03	-8.38	07/0614
+Pinhel	40.77	-7.07	11/0910
+Portel	38.31	-7.70	08/0709
+Póvoa e Meadas	39.51	-7.52	16/1205
+Reguengo	39.30	-7.39	16/1214
+Sabugal	40.35	-7.09	11/0911
+Santa Marta de Penaguião	41.21	-7.78	21/1711
+Senhora da Graça dos Padrões	37.56	-7.97	03/0202
+Sever do Vouga	40.73	-8.37	02/0117
+São Julião	39.32	-7.31	16/1214
+Terras de Bouro	41.72	-8.31	04/0310
+Trancoso	40.78	-7.35	11/0913
+Urra	39.23	-7.40	16/1214
+Valença	42.03	-8.65	20/1608
+Viana do Alentejo	38.33	-8.00	08/0713
+Vila	42.03	-8.16	20/1603
+Vila Baleira	33.06	-16.33	10/3201
+Vila Flor	41.31	-7.15	05/0410
+Vila Nova de Cerveira	41.94	-8.74	20/1610
+Vila Pouca de Aguiar	41.50	-7.64	21/1713
+Vimioso	41.58	-6.53	05/0411
+Vizela	41.39	-8.26	04/0314
+Vouzela	40.72	-8.11	22/1824

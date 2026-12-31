@@ -1,0 +1,773 @@
+=01	Amazonas
+=01/0201	Municipio Autónomo Alto Orinoco
+=01/0202	Municipio Autónomo Atabapo
+=01/0203	Municipio Autónomo Atures
+=01/0204	Municipio Autónomo Autana
+=01/0205	Municipio Autónomo Maroa
+=01/0206	Municipio Autónomo Manapiare
+=01/0207	Municipio Autónomo Río Negro
+=02	Anzoátegui
+=02/0301	Municipio Anaco
+=02/0302	Municipio Aragua
+=02/0303	Municipio Fernando de Peñalver
+=02/0304	Municipio Francisco del Carmen Carvajal
+=02/0305	Municipio Francisco de Miranda
+=02/0306	Municipio Guanta
+=02/0307	Municipio Independencia
+=02/0308	Municipio Juan Antonio Sotillo
+=02/0309	Municipio Juan Manuel Cajigal
+=02/0310	Municipio José Gregorio Monagas
+=02/0311	Municipio Libertad
+=02/0312	Municipio Manuel Ezequiel Bruzual
+=02/0313	Municipio Pedro María Freites
+=02/0314	Municipio Píritu
+=02/0315	Municipio San José de Guanipa
+=02/0316	Municipio San Juan de Capistrano
+=02/0317	Municipio Santa Ana
+=02/0318	Municipio Simón Bolívar
+=02/0319	Municipio Simón Rodríguez
+=02/0320	Municipio Sir Arthur Mc Gregor
+=02/0321	Municipio Turistico Diego Bautista Urbaneja
+=03	Apure
+=03/0401	Municipio Achaguas
+=03/0402	Municipio Biruaca
+=03/0403	Municipio Muñoz
+=03/0404	Municipio Páez
+=03/0405	Municipio Pedro Camejo
+=03/0406	Municipio Rómulo Gallegos
+=03/0407	Municipio San Fernando
+=04	Aragua
+=04/0501	Municipio Bolívar
+=04/0502	Municipio Camatagua
+=04/0503	Municipio Girardot
+=04/0504	Municipio José Angel Lamas
+=04/0505	Municipio José Félix Ribas
+=04/0506	Municipio José Rafael Revenga
+=04/0507	Municipio Libertador
+=04/0508	Municipio Mario Briceño Iragorry
+=04/0509	Municipio San Casimiro
+=04/0510	Municipio San Sebastián
+=04/0511	Municipio Santiago Mariño
+=04/0512	Municipio Santos Michelena
+=04/0513	Municipio Sucre
+=04/0515	Municipio Urdaneta
+=04/0516	Municipio Zamora
+=04/0517	Municipio Francisco Linares Alcántara
+=04/0518	Municipio Ocumare de La Costa de Oro
+=05	Barinas
+=05/0601	Municipio Alberto Arvelo Torrealba
+=05/0602	Municipio Antonio José de Sucre
+=05/0603	Municipio Arismendi
+=05/0604	Municipio Barinas
+=05/0605	Municipio Bolívar
+=05/0606	Municipio Cruz Paredes
+=05/0607	Municipio Ezequiel Zamora
+=05/0608	Municipio Obispos
+=05/0609	Municipio Pedraza
+=05/0610	Municipio Rojas
+=05/0611	Municipio Sosa
+=05/0612	Municipio Andrés Eloy Blanco
+=06	Bolívar
+=06/0701	Municipio Caroní
+=06/0702	Municipio Cedeño
+=06/0703	Municipio El Callao
+=06/0704	Municipio Gran Sabana
+=06/0705	Municipio Heres
+=06/0706	Municipio Piar
+=06/0707	Bolivariano Angostura
+=06/0708	Municipio Roscio
+=06/0709	Municipio Sifontes
+=06/0710	Municipio Sucre
+=06/0711	Municipio Padre Pedro Chien
+=07	Carabobo
+=07/0801	Municipio Bejuma
+=07/0802	Municipio Carlos Arvelo
+=07/0803	Municipio Diego Ibarra
+=07/0804	Municipio Guacara
+=07/0805	Municipio Juan José Mora
+=07/0806	Municipio Libertador
+=07/0807	Municipio Los Guayos
+=07/0808	Municipio Miranda
+=07/0809	Municipio Montalbán
+=07/0810	Municipio Naguanagua
+=07/0811	Municipio Puerto Cabello
+=07/0812	Municipio San Diego
+=07/0813	Municipio San Joaquín
+=07/0814	Municipio Valencia
+=08	Cojedes
+=08/0901	Municipio Anzoátegui
+=08/0902	Municipio Tinaquillo
+=08/0903	Municipio Girardot
+=08/0904	Municipio Lima Blanco
+=08/0905	Municipio Pao de San Juan Bautista
+=08/0906	Municipio Ricaurte
+=08/0907	Municipio Rómulo Gallegos
+=08/0908	Municipio San Carlos
+=08/0909	Municipio Tinaco
+=09	Delta Amacuro
+=09/1001	Municipio Antonio Díaz
+=09/1002	Municipio Casacoima
+=09/1003	Municipio Pedernales
+=09/1004	Municipio Tucupita
+=11	Falcón
+=11/1101	Municipio Acosta
+=11/1102	Municipio Bolívar
+=11/1103	Municipio Buchivacoa
+=11/1104	Municipio Cacique Manaure
+=11/1105	Municipio Carirubana
+=11/1106	Municipio Colina
+=11/1107	Municipio Dabajuro
+=11/1108	Municipio Democracia
+=11/1109	Municipio Falcón
+=11/1110	Municipio Federación
+=11/1111	Municipio Jacura
+=11/1112	Municipio Los Taques
+=11/1113	Municipio Mauroa
+=11/1114	Municipio Miranda
+=11/1115	Municipio Monseñor Iturriza
+=11/1116	Municipio Palmasola
+=11/1117	Municipio Petit
+=11/1118	Municipio Píritu
+=11/1119	Municipio San Francisco
+=11/1120	Municipio Silva
+=11/1121	Municipio Sucre
+=11/1122	Municipio Tocópero
+=11/1123	Municipio Unión
+=11/1124	Municipio Urumaco
+=11/1125	Municipio Zamora
+=12	Guárico
+=12/1201	Municipio Camaguán
+=12/1202	Municipio Chaguaramas
+=12/1203	Municipio El Socorro
+=12/1204	Municipio San Gerónimo de Guayabal
+=12/1205	Municipio Leonardo Infante
+=12/1206	Municipio Las Mercedes
+=12/1207	Municipio Julián Mellado
+=12/1208	Municipio Francisco de Miranda
+=12/1209	Municipio José Tadeo Monagas
+=12/1210	Municipio Ortiz
+=12/1211	Municipio José Félix Ribas
+=12/1212	Municipio Juan Germán Roscio
+=12/1213	Municipio San José de Guaribe
+=12/1214	Municipio Santa María de Ipire
+=12/1215	Municipio Pedro Zaraza
+=13	Lara
+=13/1301	Municipio Andrés Eloy Blanco
+=13/1302	Municipio Crespo
+=13/1303	Municipio Iribarren
+=13/1304	Municipio Jiménez
+=13/1305	Municipio Morán
+=13/1306	Municipio Palavecino
+=13/1307	Municipio Simón Planas
+=13/1308	Municipio Torres
+=13/1309	Municipio Urdaneta
+=14	Mérida
+=14/1401	Municipio Alberto Adriani
+=14/1402	Municipio Andrés Bello
+=14/1403	Municipio Antonio Pinto Salinas
+=14/1404	Municipio Aricagua
+=14/1405	Municipio Arzobispo Chacón
+=14/1406	Municipio Campo Elías
+=14/1407	Municipio Caracciolo Parra Olmedo
+=14/1408	Municipio Cardenal Quintero
+=14/1409	Municipio Guaraque
+=14/1410	Municipio Julio César Salas
+=14/1411	Municipio Justo Briceño
+=14/1412	Municipio Libertador
+=14/1413	Municipio Miranda
+=14/1414	Municipio Obispo Ramos de Lora
+=14/1415	Municipio Padre Noguera
+=14/1416	Municipio Pueblo Llano
+=14/1417	Municipio Rangel
+=14/1418	Municipio Rivas Dávila
+=14/1419	Municipio Santos Marquina
+=14/1420	Municipio Sucre
+=14/1421	Municipio Tovar
+=14/1422	Municipio Tulio Febres Cordero
+=14/1423	Municipio Zea
+=15	Miranda
+=15/1501	Municipio Acevedo
+=15/1502	Municipio Andrés Bello
+=15/1503	Municipio Baruta
+=15/1504	Municipio Brión
+=15/1505	Municipio Buroz
+=15/1506	Municipio Carrizal
+=15/1507	Municipio Chacao
+=15/1508	Municipio Cristóbal Rojas
+=15/1509	Municipio El Hatillo
+=15/1510	Municipio Guaicaipuro
+=15/1511	Municipio Independencia
+=15/1512	Municipio Lander
+=15/1513	Municipio Los Salias
+=15/1514	Municipio Páez
+=15/1515	Municipio Paz Castillo
+=15/1516	Municipio Pedro Gual
+=15/1517	Municipio Plaza
+=15/1518	Municipio Simón Bolívar
+=15/1519	Municipio Sucre
+=15/1520	Municipio Urdaneta
+=15/1521	Municipio Zamora
+=16	Monagas
+=16/1601	Municipio Acosta
+=16/1602	Municipio Aguasay
+=16/1603	Municipio Bolívar
+=16/1604	Municipio Caripe
+=16/1605	Municipio Cedeño
+=16/1606	Municipio Ezequiel Zamora
+=16/1607	Municipio Libertador
+=16/1608	Municipio Maturín
+=16/1609	Municipio Piar
+=16/1610	Municipio Punceres
+=16/1611	Municipio Santa Bárbara
+=16/1612	Municipio Sotillo
+=16/1613	Municipio Uracoa
+=17	Nueva Esparta
+=17/1701	Municipio Antolín del Campo
+=17/1702	Municipio Arismendi
+=17/1703	Municipio Díaz
+=17/1704	Municipio García
+=17/1705	Municipio Gómez
+=17/1706	Municipio Maneiro
+=17/1707	Municipio Marcano
+=17/1708	Municipio Mariño
+=17/1709	Municipio Península de Macanao
+=17/1710	Municipio Tubores
+=17/1711	Municipio Villalba
+=18	Portuguesa
+=18/1801	Municipio Agua Blanca
+=18/1802	Municipio Araure
+=18/1803	Municipio Esteller
+=18/1804	Municipio Guanare
+=18/1805	Municipio Guanarito
+=18/1806	Municipio Monseñor José Vicente de Unda
+=18/1807	Municipio Ospino
+=18/1808	Municipio Páez
+=18/1809	Municipio Papelón
+=18/1810	Municipio San Genaro de Boconoito
+=18/1811	Municipio San Rafael de Onoto
+=18/1812	Municipio Santa Rosalía
+=18/1813	Municipio Sucre
+=18/1814	Municipio Turén
+=19	Sucre
+=19/1901	Municipio Andrés Eloy Blanco
+=19/1902	Municipio Andrés Mata
+=19/1903	Municipio Arismendi
+=19/1904	Municipio Benítez
+=19/1905	Municipio Bermúdez
+=19/1906	Municipio Bolívar
+=19/1907	Municipio Cajigal
+=19/1908	Municipio Cruz Salmerón Acosta
+=19/1909	Municipio Libertador
+=19/1910	Municipio Mariño
+=19/1911	Municipio Mejía
+=19/1912	Municipio Montes
+=19/1913	Municipio Ribero
+=19/1914	Municipio Sucre
+=19/1915	Municipio Valdez
+=20	Táchira
+=20/2001	Municipio Andrés Bello
+=20/2002	Municipio Antonio Rómulo Costa
+=20/2003	Municipio Ayacucho
+=20/2004	Municipio Bolívar
+=20/2005	Municipio Cárdenas
+=20/2006	Municipio Córdoba
+=20/2007	Municipio Fernández Feo
+=20/2008	Municipio Francisco de Miranda
+=20/2009	Municipio García de Hevia
+=20/2010	Municipio Guásimos
+=20/2011	Municipio Independencia
+=20/2012	Municipio Jáuregui
+=20/2013	Municipio José María Vargas
+=20/2014	Municipio Junín
+=20/2015	Municipio Libertad
+=20/2016	Municipio Libertador
+=20/2017	Municipio Lobatera
+=20/2018	Municipio Michelena
+=20/2019	Municipio Panamericano
+=20/2020	Municipio Pedro María Ureña
+=20/2021	Municipio Rafael Urdaneta
+=20/2022	Municipio Samuel Darío Maldonado
+=20/2023	Municipio San Cristóbal
+=20/2024	Municipio Seboruco
+=20/2025	Municipio Simón Rodríguez
+=20/2026	Municipio Sucre
+=20/2027	Municipio Torbes
+=20/2028	Municipio Uribante
+=20/2029	Municipio San Judas Tadeo
+=21	Trujillo
+=21/2101	Municipio Andrés Bello
+=21/2102	Municipio Boconó
+=21/2103	Municipio Bolívar
+=21/2104	Municipio Candelaria
+=21/2105	Municipio Carache
+=21/2106	Municipio Escuque
+=21/2107	Municipio José Felipe Márquez Cañizales
+=21/2108	Municipio Juan Vicente Campo Elías
+=21/2109	Municipio La Ceiba
+=21/2110	Municipio Miranda
+=21/2111	Municipio Monte Carmelo
+=21/2112	Municipio Motatán
+=21/2113	Municipio Pampán
+=21/2114	Municipio Pampanito
+=21/2115	Municipio Rafael Rangel
+=21/2116	Municipio San Rafael de Carvajal
+=21/2117	Municipio Sucre
+=21/2118	Municipio Trujillo
+=21/2119	Municipio Urdaneta
+=21/2120	Municipio Valera
+=22	Yaracuy
+=22/2201	Municipio Arístides Bastidas
+=22/2202	Municipio Bolívar
+=22/2203	Municipio Bruzual
+=22/2204	Municipio Cocorote
+=22/2205	Municipio Independencia
+=22/2206	Municipio José Antonio Páez
+=22/2207	Municipio La Trinidad
+=22/2208	Municipio Manuel Monge
+=22/2209	Municipio Nirgua
+=22/2210	Municipio Peña
+=22/2211	Municipio San Felipe
+=22/2212	Municipio Sucre
+=22/2213	Municipio Urachiche
+=22/2214	Municipio Veroes
+=23	Zulia
+=23/2301	Municipio Almirante Padilla
+=23/2302	Municipio Baralt
+=23/2303	Municipio Cabimas
+=23/2304	Municipio Catatumbo
+=23/2305	Municipio Colón
+=23/2306	Municipio Francisco Javier Pulgar
+=23/2307	Municipio Jesús Enrique Lossada
+=23/2308	Municipio Jesús María Semprún
+=23/2309	Municipio La Cañada de Urdaneta
+=23/2310	Municipio Lagunillas
+=23/2311	Municipio Machiques de Perijá
+=23/2312	Municipio Mara
+=23/2313	Municipio Maracaibo
+=23/2314	Municipio Miranda
+=23/2315	Municipio Guajira
+=23/2316	Municipio Rosario de Perijá
+=23/2317	Municipio San Francisco
+=23/2318	Municipio Santa Rita
+=23/2319	Municipio Simón Bolívar
+=23/2320	Municipio Sucre
+=23/2321	Municipio Valmore Rodríguez
+=24	Dependencias Federales
+=25	Distrito Federal
+=25/0101	Municipio Libertador
+=26	Vargas
+=26/2401	Municipio Vargas
+Caracas	10.49	-66.88	25/0101	Caracae|Caraques|Karakas|Karakasa|Karakasas|Karakaso|Santiago de Leon de Caracas|ka la ka si|ka raka s|kalakaseu|karakasu|karakkas|kraks
+Maracaibo	10.64	-71.61	23/2313	Marakaaya|Marakaibas|Marakaibo|Marakaimpo|Marakajba|Marakajbo|Marakaybo|Marakaypu|ma la kai bo|ma ra ki bo|malakaibo|maraka'ibo|marakayabo|marakaybw|marakayibo|marakayybw
+Valencia	10.16	-68.00	07/0814	Balenzia|Valencio|Valens|Valensi|Valensia|Valensii|Valensija|Valensiya|Valentia|Valentzia|Valincia|ba lun xi ya|balainsi'a|ballensia|barenshia|bhyalensiya|blnsyt|valenisiya|velensiya|walnsya|walnsya  wnzwyla|wlnsyh
+Barquisimeto	10.06	-69.36	13/1303	Barkisimeta|Barkisimetas|Barkisimeto|Barkizimeto|Barquisimetum|Barquisimito|ba ji xi mei tuo|baleukisimeto|barakisimeto|barikisimeto|barkysymtw|barkysymytw|barukishimeto|brqysymtw
+Ciudad Guayana	8.35	-62.64	06/0701	Cidade Guaiana|Ciudad Guiana|Ciudat Guayana|Guayana|Guayana City|S'judad-Guajana|San Felix de Guayana|San Tome|San Tome de Guayana|Santo Tome de Guayana|Santo Tomo|Sijudad Gvajana|Siudad Guajana|Sjudad Guajan|gui ya na cheng|shiudaguayana|siudad-guaiana|siudadeugwayana
+Barcelona	10.14	-64.69	02/0318	Barcelono|Barselona|Varkeloni|ba sai luo na|baleusellona|barasilona|bariselona|barsilona|barslwna  wnzwyla|barslwna  wynyzwyla|baruserona|brshlwnt
+Maturín	9.75	-63.18	16/1608	Maturinas|ma tu lin|maiturina|matourin|matulin|maturini|matwryn|mecurina|myaturina
+Maracay	10.25	-67.59	04/0503	Marakai|Marakaj|Marakajo|Marakajus|Marakay|ma la kai|malakai|maraka'i|marakaya|marakayi
+Ciudad Bolívar	8.12	-63.55	06/0705	Angostura|Bolivar|Bolivar llaqta|S'judad-Balivar|S'judad-Bolivar|Siudad Bolivar|Siudad Bolivaras|Syudad Bolivar|Syudad-Bolivar|Ziuda Bolivar|bo li wa er cheng|si'udada balibhara|si'udada bolivara|siudad-bolivari|siudadeubollibaleu|siwadadi bolivari|sywdad bwlyfar|sywdad bwlywar
+Cumaná	10.46	-64.18	19/1914	Kumana|ku ma na|kwmana
+Barinas	8.62	-70.23	05/0604	Barina|Barinas llaqta|Barinasas|Ijoloti Barinas|ba li na si|balinaseu|barinasi|baryna|barynas|barynas  barynas
+Puerto La Cruz	10.21	-64.63	02/0308	Puehrto La Kruz|Puehrto-la-Krus|Puerto Cruz|Puerto La Krus|Puerto de La Cruz|Puerto la Krusas|bwyrtw la krwz|la ke lu si gang
+Petare	10.48	-66.81	15/1519	pei ta lei|petale
+Cabimas	10.40	-71.45	23/2303	Caramas|Kabimas|Kabimasas|ka wei ma si|kabymas
+Turmero	10.23	-67.47	04/0511	Turmeras|trmrw|tu er mei luo
+Mérida	8.58	-71.17	14/1412	Emerita|Meria|Meridae|Merido|Meryda|Santiago de los Caballeros de Merida|mardt|mei li da shi|melida|mryda|mrydh|myryda|myryda  myryda
+San Cristóbal	7.77	-72.24	20/2023	San Kristobal|San Kristobalis|San-Kristobal|San-Kristobal'|San-Krystobal'|saina krisatobala|saina kristobala|san krystwbal|san krystwbal  tachyra|sana kristobala|sankeuliseutobal|sheng ke li si tuo wa er
+Alto Barinas	8.59	-70.23	05/0604
+Santa Teresa del Tuy	10.23	-66.66	15/1511	Santa Teresa|Santa-Tereza-del'-Tuj
+Los Teques	10.35	-67.04	15/1510	Los Tekes|Los Tekesas|Los-Tekes|lasa tekesa|losa tekasa|losa tekesa|loseutekeseu|losi tekesi|luo si te ke si|lws tks|lws tykys
+Guarenas	10.47	-66.62	15/1517
+Coro	11.41	-69.68	11/1114	Corum|Koro|Koro shaary|Santa Ana de Coro|Santa Ana de Koras|Santa-Ana-de-Koro|kolo|kwero|kwrw|qwrw|santa ana dy kwrw|sheng an na de ke luo
+Valera	9.32	-70.60	21/2120	ba lai la
+Baruta	10.43	-66.88	15/1503	Nuestra Senora del Rosario de Baruta
+Ciudad Ojeda	10.20	-71.31	23/2310	Ciudat Ojeda|S'judad-Okheda|Siudad Ocheda|ao he da cheng|siudad-okheda
+San Fernando de Apure	7.89	-67.47	03/0407	San Fernando|San Fernando Apure|San-Fernando-de-Apure|saina pharanando di apure|saina pharnando di apure|san frnandw dy abwry|san frnandw dy apwrh
+Guatire	10.47	-66.54	15/1521	gua di lei|gwatile
+El Tigre	8.89	-64.25	02/0319	Ehl'-Tigre|ai er di ge lei|eltigeule|xel ti ker
+Porlamar	10.96	-63.87	17/1708	Porlamaras|bo la ma er
+San Felipe	10.34	-68.74	22/2211	San-Felipe|saina phelipe|san flyph|san fylyb|sana phelipe|sanpellipe|sheng fei li pei
+Guacara	10.23	-67.88	07/0804	Guakara
+Acarigua	9.55	-69.20	18/1808	Akarigua|Akarigva|a ka li gua|akaligwa|akarygwa
+Cúa	10.16	-66.88	15/1520	Kua
+Araure	9.58	-69.24	18/1802
+Lander	10.18	-66.70	15/1518
+Puerto Cabello	10.47	-68.01	07/0811	Portus Cabellensis|Puehrto-Kabel'o|Puerto Kabeljas|Puerto Kabello|Puerto-Kabel'jo|ka bei e gang|pueleutokabeyo
+Calabozo	8.92	-67.43	12/1208	Kalabosas|Kalaboso|ka la wo suo
+Carúpano	10.67	-63.25	19/1905	Karupanas|Karupano|ka lu pa nuo
+Ocumare del Tuy	10.12	-66.78	15/1512	Ocumare|Okumare-del'-Tuj
+El Vigía	8.61	-71.66	14/1401	Ehl'-Vikhija
+San Juan de los Morros	9.91	-67.35	12/1212	San Juan de los Moros|San-Juan-de-los-Morros|San-Khuan-de-los-Morros|saina ju'ana de losa morosa|saina ju'ana di losa morosa|san khwan dy lws mwrws|sana juyana di lasa morosa|sani wani di losi morosi
+Valle de La Pascua	9.22	-66.01	12/1205	Val'e-de-La-Paskua|Valle de Pascua
+El Limón	10.31	-67.63	04/0508	Ehl'-Limon|El Limonas|ai er li meng|el-limoni
+Punto Fijo	11.69	-70.20	11/1105	Punto-Fikho|peng tuo fei huo
+Anaco	9.43	-64.46	02/0301	Anako
+Táriba	7.82	-72.22	20/2005
+Machiques	10.06	-72.55	23/2311	Machikes
+Charallave	10.24	-66.86	15/1508	Charal'jave
+Palo Negro	10.17	-67.54	04/0507
+La Victoria	10.23	-67.33	04/0505	La Viktorija|La-Viktorija|la wei duo li ya|la wyktwrya  aragwa
+San Carlos del Zulia	9.00	-71.93	23/2305	Del Zulia|San Carlos|San Karlos Del Zulia
+Puerto Ayacucho	5.66	-67.58	01/0203	Pouerto Agiakoutso|Puehrto-Ajakucho|Puerto Ajakucas|Puerto-Ayakucho|a ya ku qiao gang|bwyrtw ayakwtshw|pu'erato ayakuco|pu'erto ayakuco|pueleutoayakucho|puyerto ayakuco|pwyr to xi xa kucho|pwyrtw ajakwchw|pwyrtw ayakwchw
+Carora	10.17	-70.08	13/1308	Karora
+Ejido	8.55	-71.24	14/1406	Egido|Ehkhido
+La Concepción	10.62	-71.84	23/2307	La Konkepkion
+San Carlos	9.66	-68.59	08/0908	San Karlosas|San-Karlos|saina karalosa|saina karlosa|san karlws|san karlws  kwkhydys|sana karlosa|sani karilosi|sankaleulloseu|sheng ka luo si
+Cagua	10.19	-67.46	04/0513	Kagua
+Mariara	10.30	-67.72	07/0803
+Tinaquillo	9.92	-68.30	08/0902	Tinakil'o|di na ji yue
+Punta Cardón	11.66	-70.22	11/1105	Cardon|Cordon|El Cardon|Puerto Cardon|Punta-Kardon
+Yaritagua	10.08	-69.12	22/2210	Jaritagua
+Upata	8.02	-62.41	06/0706
+Guanare	9.04	-69.73	18/1804	Gvanare|ghwanar|gu'anare|gua na lei|guyanare|gwanale|gwanara|gwanare
+Catia La Mar	10.61	-67.03	26/2401	Catia de la Mar|Katija-La-Mar
+Cabudare	10.03	-69.26	13/1306	Kabudare
+Los Puertos de Altagracia	10.71	-71.52	23/2314	Altagracia|Los Puertos De Altagrakia
+Los Rastrojos	10.03	-69.24	13/1306	Los Rastrokhos|Rastrojo|Rastrojos
+Tucupita	9.06	-62.05	09/1004	Tukupita|tokupita|twkwbyta|twkwpyta
+Villa de Cura	10.04	-67.49	04/0516
+Rubio	7.70	-72.36	20/2014
+Concepción	10.41	-71.69	23/2309	La Concepcion
+San Juan Bautista	11.01	-63.94	17/1703	San Juan
+San José de Guanipa	8.89	-64.17	02/0315	El Tigrito
+La Villa del Rosario	10.33	-72.31	23/2316	Rosario|Villa del Rosario
+San Timoteo	9.79	-71.07	23/2302
+Güigüe	10.08	-67.78	07/0802	Gueiguee
+El Cafetal	10.47	-66.83	15/1503
+Biruaca	7.84	-67.52	03/0402
+El Tocuyo	9.79	-69.79	13/1305	Ehl'-Tokujo|El'-Tokujo|Tocuyo|ai er tuo ku yue
+Zaraza	9.35	-65.32	12/1215	sa la sa
+Socopó	8.23	-70.82	05/0602
+Trujillo	9.37	-70.44	21/2118	Truchiljas|Trukhil'o|Truxillo|tarujilo|te lu xi e|teuluhiyo|tiruhilo|toruhiryo|trujilo|trwkhyllw|trwkhyw  trwkhyw
+Chivacoa	10.16	-68.89	22/2203
+San Joaquín	10.26	-67.79	07/0813
+Santa Cruz de Mara	10.79	-71.69	23/2312	Santa Cruz
+Tacarigua	10.09	-67.92	07/0802	Central Tacarigua|Central Tacariqua
+Boconó	9.25	-70.25	21/2102	bo ke nuo
+Cantaura	9.31	-64.36	02/0313	Cantura
+Altagracia de Orituco	9.86	-66.38	12/1209
+Morón	10.49	-68.20	07/0805
+Caicara del Orinoco	7.64	-66.17	06/0702	Caicara|Caicara de Orinoco
+San Antonio del Táchira	7.81	-72.44	20/2004	San Antonio|San Antonio de Tachira
+Pampatar	11.00	-63.79	17/1706	Panpatar|Pompatar
+Chacao	10.50	-66.85	15/1507	Municipio Chacao|cha kao shi|chakao shi|chakao si
+Guasdualito	7.24	-70.73	03/0404	Guasdalito
+San Antonio de Los Altos	10.39	-66.95	15/1513
+Colón	8.03	-72.26	20/2003	San Juan De Colon
+La Fría	8.22	-72.25	20/2009
+Punta de Mata	9.69	-63.61	16/1606	Punta de Mota
+Mene Grande	9.85	-70.93	23/2302
+Pampán	9.45	-70.48	21/2113
+Los Dos Caminos	10.49	-66.83	15/1519	Dos Caminos
+El Hatillo	10.42	-66.83	15/1509	El Hatillo Municipality|Municipio El Hatillo|Pueblo el Hatillo|ai er a di yue shi|el-atiyo si|eruatijo shi
+La Dolorita	10.49	-66.79	15/1519
+Ureña	7.92	-72.44	20/2020
+San Rafael	10.96	-71.73	23/2312	El Mojan|Mojan|San Rafael de Mojan|San Rafael de el Mojan|San Rafael del Mejan|San Rafael del Mojan
+Villa Bruzual	9.33	-69.12	18/1814	Turen
+San Josecito	7.66	-72.22	20/2027	San Josesito
+Nirgua	10.15	-68.56	22/2209
+Cocorote	10.32	-68.78	22/2204
+Maiquetía	10.59	-66.96	26/2401
+Caucagüito	10.49	-66.74	15/1519	Caucagueito|Caucaguita
+Ciudad Bolivia	8.35	-70.57	05/0609
+Ciudad Piar	7.45	-63.32	06/0707	Cidade Pilar
+Barinitas	8.76	-70.41	05/0605
+Quíbor	9.93	-69.62	13/1304
+San Mateo	10.21	-67.42	04/0501
+Tovar	8.33	-71.75	14/1421	Municipio Tovar|Tovar Municipality|tuo wa er shi
+Palmira	7.84	-72.23	20/2010
+Lecherías	10.19	-64.69	02/0321	El Morro de Barcelona|La Lecheria|Lecheria
+Santa Bárbara	7.81	-71.18	05/0607
+Achaguas	7.78	-68.22	03/0401
+Lagunillas	10.13	-71.26	23/2310
+Píritu	9.37	-69.21	18/1803
+Caripito	10.11	-63.10	16/1603	Carapito
+Las Tejerías	10.25	-67.17	04/0512	Tejerias
+Tucupido	9.27	-65.77	12/1211
+Pueblo Nuevo El Chivo	8.96	-71.61	23/2306	El Chivo|Pueblo Nuevo
+Cariaco	10.50	-63.55	19/1913
+Higuerote	10.48	-66.10	15/1504
+Pariaguán	8.84	-64.71	02/0305
+Carrizal	10.35	-66.99	15/1506	Carrizales|Karrisal'
+Capacho Nuevo	7.82	-72.31	20/2011	Independencia
+Güiria	10.58	-62.30	19/1915	Gueiria
+Duaca	10.29	-69.16	13/1302
+Sabaneta	8.75	-69.93	05/0601
+Tinaco	9.70	-68.43	08/0909
+Caraballeda	10.61	-66.85	26/2401
+Puerto Píritu	10.06	-65.04	02/0303
+Tumeremo	7.30	-61.50	06/0709
+La Grita	8.13	-71.98	20/2012	la ge li ta|la gryta
+Guanarito	8.70	-69.21	18/1805
+Temblador	9.01	-62.64	16/1607	El Temblador|Morichal Temblador
+Sanare	9.75	-69.65	13/1301
+Pampanito	9.41	-70.50	21/2114
+Aroa	10.44	-68.89	22/2202
+Santa Ana	7.64	-72.28	20/2006	Santa Ana del Tachira
+La Asunción	11.03	-63.86	17/1702	La-Asuns'on|La-Asunsion|la asunasi'ona|la asunasiyana|la asunsi'ona|la aswnsywn
+Sabana de Mendoza	9.43	-70.77	21/2117
+La Guardia	11.00	-64.02	17/1703
+La Vela de Coro	11.46	-69.57	11/1106
+Bejuma	10.17	-68.26	07/0801
+Tucacas	10.79	-68.33	11/1120
+Caja Seca	9.14	-71.07	23/2320
+Aragua de Barcelona	9.46	-64.83	02/0302	Aragua
+Ospino	9.30	-69.45	18/1807
+Miranda	10.15	-68.39	07/0808
+Punta de Piedras	10.90	-64.10	17/1710	Punta de las Piedras
+Santa Rita	10.54	-71.51	23/2318
+Caucagua	10.28	-66.38	15/1501
+El Sombrero	9.39	-67.06	12/1207
+Puerto Cumarebo	11.49	-69.35	11/1125	Cumarebo
+Mamporal	10.37	-66.13	15/1505	Manporal
+Santa Elena de Uairén	4.60	-61.11	06/0704	Santa Elena|Santa Elena de Guairen|Santa-Elena-de-Uajren
+Soledad	8.16	-63.57	02/0307	La Soledad
+Montalbán	10.21	-68.33	07/0809
+Juan Griego	11.08	-63.97	17/1707
+Lagunillas	8.50	-71.39	14/1420
+Dabajuro	11.02	-70.68	11/1107
+Guasipati	7.48	-61.90	06/0708
+Elorza	7.06	-69.50	03/0406	Paso del Viento
+Urachiche	10.16	-69.01	22/2213
+Encontrados	9.06	-72.23	23/2304
+Cumanacoa	10.25	-63.92	19/1912
+Motatán	9.39	-70.59	21/2112
+Coloncito	8.33	-72.09	20/2019
+La Guaira	10.60	-66.93	26/2401	La Guayra|La Gvaira|La-Guajra|La-Guayra|la ghwyra|la gu'a'ira|la gua yi la|la guya'ira|la gwayira|la gwayra|la gwyyra|la-guaira
+Santa Cruz de los Taques	11.82	-70.26	11/1112
+Casigua El Cubo	8.75	-72.52	23/2308	Casigua|Casigua-El Cubo|Colina|ka xi gua-ai er ku wo
+Guama	10.27	-68.82	22/2212
+Barrancas	8.77	-70.11	05/0606
+Sabana de Parra	10.12	-69.04	22/2206
+Tucaní	8.97	-71.27	14/1407
+Tía Juana	10.26	-71.36	23/2319
+Araya	10.58	-64.26	19/1908
+Caicara	9.82	-63.61	16/1605	Caicara de Maturin
+Tabay	8.63	-71.08	14/1419	Tabai|Tabaj
+Judibana	11.76	-70.18	11/1112	Judivana
+Río Chico	10.32	-65.98	15/1514
+San José de Barlovento	10.30	-65.99	15/1502	San Jose
+Boraure	10.25	-68.77	22/2207	Boruare
+Clarines	9.94	-65.17	02/0312
+Santa Cruz de Mora	8.40	-71.64	14/1403	Santa Cruz|Santa Cruz de Tovar
+Camaguán	8.11	-67.61	12/1201
+Casanay	10.50	-63.42	19/1901
+Michelena	7.96	-72.24	20/2018
+Las Vegas	9.54	-68.63	08/0907
+Bailadores	8.25	-71.83	14/1418	Bajladores|bai la duo lei si
+Timotes	8.98	-70.74	14/1413
+Nueva Bolivia	9.14	-71.09	14/1422
+Barrancas	8.70	-62.20	16/1612	San Rafael de Barrancas
+El Dividive	9.48	-70.73	21/2110	Dividive|Dividivi
+Santa Ana	11.07	-63.92	17/1705
+Mene de Mauroa	10.68	-71.04	11/1113	El Mene|Mene Mauroa|Mene de Maurua
+La Paragua	6.83	-63.33	06/0707
+Pueblo Nuevo	11.95	-69.92	11/1109
+El Pao	9.64	-68.13	08/0905	Pao
+Escuque	9.30	-70.67	21/2106
+Boconoito	8.85	-69.98	18/1810
+Chaguaramas	9.34	-66.25	12/1202	Chaguaramos
+Obispos	8.61	-70.10	05/0608
+San Rafael de Onoto	9.68	-68.97	18/1811	San Rafael
+Chiquinquirá	10.44	-71.65	23/2309
+La Azulita	8.71	-71.44	14/1402
+El Dorado	6.72	-61.64	06/0709
+Yumare	10.60	-68.67	22/2208
+Valle de Guanape	9.91	-65.67	02/0304	El Valle de Guanape
+Punta Gorda	10.33	-71.41	23/2303
+Lobatera	7.93	-72.25	20/2017
+Yaguaraparo	10.57	-62.83	19/1907
+Libertad	8.33	-69.63	05/0610
+San Antonio	10.12	-63.73	16/1601	San Antonio de Maturin
+Chichiriviche	10.93	-68.27	11/1115
+San Fernando de Atabapo	4.05	-67.70	01/0202	San Fernando Atabapo
+San Mateo	9.74	-64.55	02/0311
+Boca de Uchire	10.13	-65.42	02/0316	Uchire
+El Baúl	8.96	-68.30	08/0903
+Boca de Aroa	10.68	-68.30	11/1120	Boca Aroa
+Tocuyo de La Costa	11.04	-68.37	11/1115
+Aricagua	10.24	-63.90	19/1912	Acarigua
+Mucuchíes	8.75	-70.92	14/1417	Mucuhies
+Zea	8.38	-71.78	14/1423
+San Lorenzo	10.22	-63.92	19/1912
+Bobures	9.24	-71.18	23/2320
+La Aguada	11.28	-67.46	11
+San Pedro de Coche	10.78	-64.00	17/1711	San Pedro
+Arenas	10.28	-63.94	19/1912
+Urica	9.71	-64.01	02/0313
+Aragüita	9.91	-65.19	02/0312	Aragueita
+San Simón	8.35	-71.85	20/2025
+Kanavayén	5.63	-61.80	06/0704
+Los Roques	11.95	-66.68	24
+Abejales	7.62	-71.51	20/2016
+Agua Blanca	9.66	-69.11	18/1801
+Aguasay	9.42	-63.73	16/1602
+Altamira	8.82	-70.50	05/0605
+Aragua	9.97	-63.49	16/1609
+Arapuey	9.26	-70.95	14/1410
+Arauquita	8.71	-69.66	05/0610
+Aricagua	8.22	-71.14	14/1404
+Arismendi	8.48	-68.37	05/0603
+Bachaquero	9.96	-71.12	23/2321
+Barbacoas	9.48	-66.97	04/0515
+Betijoque	9.38	-70.73	21/2115
+Biscucuy	9.36	-69.98	18/1813
+Boca de Río	10.97	-64.18	17/1709
+Bruzual	8.05	-69.33	03/0403
+Bum Bum	8.28	-70.77	05/0602
+Cabure	11.15	-69.61	11/1117
+Calderas	8.91	-70.45	05/0605
+Camatagua	9.79	-66.91	04/0502
+Campo Elías	9.39	-70.06	21/2108
+Canaguá	8.12	-71.46	14/1405
+Canape Capatárida	11.18	-70.62	11/1103
+Capacho Viejo	7.83	-72.32	20/2015
+Capitanejo	8.01	-71.00	05/0607
+Carache	9.63	-70.23	21/2105
+Caramuca	8.60	-70.32	05/0604
+Caricuao	10.43	-66.98	25/0101
+Caripe	10.17	-63.50	16/1604
+Carvajal	9.31	-70.59	21/2116
+Chameta	8.10	-70.91	05/0602
+Chejendé	9.62	-70.36	21/2104
+Churuguara	10.81	-69.54	11/1110
+Ciudad De Nutrias	8.10	-69.31	05/0611
+Cojedes	9.62	-68.92	08/0901
+Concepción	10.80	-71.77	23/2309
+Cordero	7.86	-72.18	20/2001
+Curbatí	8.45	-70.55	05/0609
+Curiapo	8.58	-61.00	09/1001
+Cúpira	10.16	-65.70	15/1516
+Delicias	7.57	-72.45	20/2021
+Dolores	8.29	-69.57	05/0610
+El Callao	7.35	-61.83	06/0703
+El Cantón	7.48	-71.30	05/0612
+El Chaparro	9.15	-65.02	02/0320
+El Cobre	8.03	-72.06	20/2013
+El Consejo	10.24	-67.27	04/0506
+El Corozo	10.12	-71.04	23/2321
+El Corozo	8.57	-70.36	05/0604
+El Junko	10.47	-67.08	26/2401
+El Palmar	8.01	-61.91	06/0711
+El Palmer	8.03	-61.88	06/0711
+El Paradero	9.77	-70.62	21/2107
+El Pilar	10.55	-63.15	19/1904
+El Playón	9.10	-69.05	18/1812
+El Real	8.44	-70.00	05/0608
+El Regalo	8.43	-69.18	05/0611
+El Socorro	8.99	-65.74	12/1203
+El Toro	10.95	-71.65	23/2301
+El Valle del Espíritu Santo	10.98	-63.88	17/1704
+Farriar	10.47	-68.56	22/2214
+Garcia de Hevia Municipality	8.32	-72.25	20/2009
+Guadarrama	8.54	-68.05	05/0603
+Guanta	10.23	-64.60	02/0306
+Guaraque	8.15	-71.74	14/1409
+Guayabal	8.00	-67.40	12/1204
+Independencia	10.33	-68.76	22/2205
+Irapa	10.57	-62.58	19/1910
+Isla Ratón	5.07	-67.81	01/0204
+Jacura	11.07	-68.86	11/1111
+La Cruz de Taratara	11.06	-69.71	11/1121
+La Esmeralda	3.17	-65.55	01/0201
+La Luz	8.39	-69.82	05/0608
+La Mula	8.57	-70.38	05/0604
+La Plata	10.32	-71.27	23/2319
+La Plaza Paraguachi	11.11	-63.86	17/1701
+La Quebrada	9.16	-70.58	21/2119
+La Sabana	10.62	-66.38	26/2401
+La Tendida	8.51	-71.83	20/2022
+La Unión	8.22	-67.77	05/0603
+La Yuca	8.73	-70.18	05/0606
+Las Casitas del Vegon de Nutrias	8.24	-69.42	05/0611
+Las Mercedes	9.11	-66.40	12/1206
+Las Mesas	8.17	-72.16	20/2002
+Libertad	9.36	-68.69	08/0906
+Los Guasimitos	8.66	-70.23	05/0608
+Los Guayos	10.19	-67.94	07/0807
+Macapo	9.83	-68.44	08/0904
+Macuto	10.61	-66.90	26/2401
+Mapire	7.74	-64.71	02/0310
+Maporal	7.64	-70.42	05/0609
+Marigüitar	10.45	-63.90	19/1906
+Maripa	7.42	-65.19	06/0710
+Maroa	2.72	-67.56	01/0205
+Masparrito	9.00	-70.30	05/0606
+Mirimire	11.16	-68.73	11/1119
+Monte Carmelo	9.19	-70.81	21/2111
+Naguanagua	10.26	-68.02	07/0810
+Naiguatá	10.62	-66.74	26/2401
+Ocumare de la Costa	10.46	-67.77	04/0518
+Onoto	9.60	-65.19	02/0309
+Ortiz	9.62	-67.29	12/1210
+Palmasola	10.59	-68.54	11/1116
+Palmasola	9.23	-66.72	12/1207
+Papelón	8.94	-69.46	18/1809
+Paraíso de Chabasquén	9.43	-69.95	18/1806
+Pedernales	9.97	-62.25	09/1003
+Pedraza La Vieja	7.92	-71.06	05/0607
+Pedregal	11.02	-70.12	11/1108
+Pregonero	8.02	-71.77	20/2028
+Pueblo Llano	8.92	-70.66	14/1416
+Puerto Vivas	7.50	-71.84	05/0612
+Puerto de Nutrias	8.07	-69.30	05/0611
+Punta de Piedra	7.62	-71.49	05/0607
+Píritu	10.04	-65.03	02/0314
+Píritu	11.37	-69.14	11/1118
+Quebrada Seca	8.70	-70.32	05/0604
+Queniquea	7.92	-72.02	20/2026
+Quiriquire	9.98	-63.22	16/1610
+Río Caribe	10.70	-63.11	19/1903
+Sabana Grande	9.40	-70.80	21/2103
+San Antonio	7.96	-68.43	05/0603
+San Antonio del Golfo	10.44	-63.79	19/1911
+San Carlos de Río Negro	1.92	-67.06	01/0207
+San Casimiro	10.00	-67.01	04/0509
+San Diego	10.26	-67.95	07/0812
+San Francisco	10.55	-71.70	23/2317
+San Francisco de Yare	10.18	-66.75	15/1518
+San José de Aerocuar	10.60	-63.33	19/1902
+San José de Bolívar	7.91	-71.97	20/2008
+San José de Guaribe	9.86	-65.81	12/1213
+San Juan de Manapiare	5.33	-66.05	01/0206
+San Juan de Payara	7.65	-67.61	03/0405
+San Juan de los Cayos	11.17	-68.41	11/1101
+San Luis	11.12	-69.68	11/1102
+San Pablo	10.25	-68.84	22/2201
+San Rafael de Canaguá	8.03	-70.01	05/0609
+San Rafael del Piñal	7.53	-71.96	20/2007
+San Sebastián	9.94	-67.17	04/0510
+San Silvestre	8.28	-70.11	05/0604
+Santa Ana	8.12	-72.02	20/2006
+Santa Ana	9.31	-64.65	02/0317
+Santa Apolonia	9.47	-71.01	21/2109
+Santa Bárbara	9.61	-63.61	16/1611
+Santa Catalina	7.92	-68.92	05/0611
+Santa Cruz	10.18	-67.51	04/0504
+Santa Cruz de Bucaral	10.82	-69.28	11/1123
+Santa Cruz de Guacas	7.44	-71.30	05/0612
+Santa Elena de Arenales	8.82	-71.47	14/1414
+Santa Inés	8.26	-69.90	05/0604
+Santa Isabel	9.63	-70.81	21/2101
+Santa Lucía	10.30	-66.66	15/1515
+Santa Lucía	8.10	-69.78	05/0604
+Santa María de Caparo	7.71	-71.46	14/1415
+Santa María de Ipire	8.82	-65.32	12/1214
+Santa Rita	10.21	-67.56	04/0517
+Santa Rosa	8.44	-69.70	05/0610
+Santo Domingo	8.86	-70.69	14/1408
+Sarare	9.78	-69.16	13/1307
+Seboruco	8.15	-72.07	20/2024
+Sierra Imataca	8.39	-62.45	09/1002
+Sinamaica	11.09	-71.86	23/2315
+Siquisique	10.57	-69.70	13/1309
+Tocuyito	10.11	-68.07	07/0806
+Tocópero	11.50	-69.26	11/1122
+Torondoy	9.03	-71.01	14/1411
+Torunos	8.50	-70.08	05/0604
+Tunapuy	10.57	-63.11	19/1909
+Umuquena	8.27	-72.06	20/2029
+Uracoa	8.99	-62.35	16/1613
+Urumaco	11.20	-70.26	11/1124
+Veguitas	8.82	-70.00	05/0601
+Yaracal	10.97	-68.55	11/1104

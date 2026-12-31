@@ -1,0 +1,14 @@
+=085	Northern Islands
+=100	Rota
+=110	Saipan
+=120	Tinian
+Saipan	15.21	145.75	110	Sajpan
+San Jose Village	14.97	145.62	120	Desa San Jose|Gandaa San Jose|Kampung San Jose|Kijiji cha San Jose|Pueblo San Jose|San Jose|San Jose CDP|San Jose Gida|San Jose Koeyue|San Jose Köyü|San Jose qishlog'i|San Khose
+Garapan	15.21	145.72	110
+Chalan Piao village	15.14	145.70	110
+Fananganan village	15.21	145.73	110
+Chalan Laulau Village	15.18	145.71	110
+China Town Village	15.20	145.72	110
+Capitol Hill Village	15.21	145.75	110
+I Liyang	15.19	145.72	110
+Songsong	14.14	145.14	100

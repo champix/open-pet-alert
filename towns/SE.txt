@@ -1,0 +1,1639 @@
+=02	Blekinge
+=02/1060	Olofströms Kommun
+=02/1080	Karlskrona Kommun
+=02/1081	Ronneby Kommun
+=02/1082	Karlshamns kommun
+=02/1083	Sölvesborgs kommun
+=03	Gävleborg
+=03/2101	Ockelbo Kommun
+=03/2104	Hofors Kommun
+=03/2121	Ovanåkers Kommun
+=03/2132	Nordanstigs kommun
+=03/2161	Ljusdals Kommun
+=03/2180	Gävle Kommun
+=03/2181	Sandvikens Kommun
+=03/2182	Söderhamns Kommun
+=03/2183	Bollnäs Kommun
+=03/2184	Hudiksvalls Kommun
+=05	Gotland
+=05/0980	Gotland
+=06	Halland
+=06/1315	Hylte Kommun
+=06/1380	Halmstads Kommun
+=06/1381	Laholms Kommun
+=06/1382	Falkenbergs Kommun
+=06/1383	Varbergs Kommun
+=06/1384	Kungsbacka Kommun
+=07	Jämtland
+=07/2303	Ragunda Kommun
+=07/2305	Bräcke Kommun
+=07/2309	Krokoms Kommun
+=07/2313	Strömsunds kommun
+=07/2321	Åre kommun
+=07/2326	Bergs Kommun
+=07/2361	Härjedalens kommun
+=07/2380	Östersunds Kommun
+=08	Jönköping
+=08/0604	Aneby Kommun
+=08/0617	Gnosjö Kommun
+=08/0642	Mullsjö kommun
+=08/0643	Habo Kommun
+=08/0662	Gislaveds Kommun
+=08/0665	Vaggeryds Kommun
+=08/0680	Jönköpings Kommun
+=08/0682	Nässjö Kommun
+=08/0683	Värnamo Kommun
+=08/0684	Sävsjö Kommun
+=08/0685	Vetlanda kommun
+=08/0686	Eksjö Kommun
+=08/0687	Tranås Kommun
+=09	Kalmar
+=09/0821	Högsby Kommun
+=09/0834	Torsås Kommun
+=09/0840	Mörbylånga Kommun
+=09/0860	Hultsfreds Kommun
+=09/0861	Mönsterås Kommun
+=09/0862	Emmaboda Kommun
+=09/0880	Kalmar Kommun
+=09/0881	Nybro Kommun
+=09/0882	Oskarshamns Kommun
+=09/0883	Västerviks Kommun
+=09/0884	Vimmerby Kommun
+=09/0885	Borgholms Kommun
+=10	Dalarna
+=10/2021	Vansbro Kommun
+=10/2023	Malung-Sälens kommun
+=10/2026	Gagnefs Kommun
+=10/2029	Leksands kommun
+=10/2031	Rättviks Kommun
+=10/2034	Orsa Kommun
+=10/2039	Älvdalens kommun
+=10/2061	Smedjebackens Kommun
+=10/2062	Mora Kommun
+=10/2080	Falu kommun
+=10/2081	Borlänge Kommun
+=10/2082	Säters Kommun
+=10/2083	Hedemora Kommun
+=10/2084	Avesta Kommun
+=10/2085	Ludvika Kommun
+=12	Kronoberg
+=12/0760	Uppvidinge Kommun
+=12/0761	Lessebo Kommun
+=12/0763	Tingsryds Kommun
+=12/0764	Alvesta Kommun
+=12/0765	Älmhults Kommun
+=12/0767	Markaryds Kommun
+=12/0780	Växjö Kommun
+=12/0781	Ljungby Kommun
+=14	Norrbotten
+=14/2505	Arvidsjaurs Kommun
+=14/2506	Arjeplogs Kommun
+=14/2510	Jokkmokks Kommun
+=14/2513	Överkalix Kommun
+=14/2514	Kalix Kommun
+=14/2518	Övertorneå Kommun
+=14/2521	Pajala Kommun
+=14/2523	Gällivare kommun
+=14/2560	Älvsbyns Kommun
+=14/2580	Luleå kommun
+=14/2581	Piteå Kommun
+=14/2582	Bodens Kommun
+=14/2583	Haparanda Kommun
+=14/2584	Kiruna Kommun
+=15	Örebro
+=15/1814	Lekebergs Kommun
+=15/1860	Laxå Kommun
+=15/1861	Hallsbergs Kommun
+=15/1862	Degerfors Kommun
+=15/1863	Hällefors Kommun
+=15/1864	Ljusnarsbergs Kommun
+=15/1880	Örebro Kommun
+=15/1881	Kumla Kommun
+=15/1882	Askersunds Kommun
+=15/1883	Karlskoga Kommun
+=15/1884	Nora Kommun
+=15/1885	Lindesbergs Kommun
+=16	Östergötland
+=16/0509	Ödeshögs Kommun
+=16/0512	Ydre Kommun
+=16/0513	Kinda Kommun
+=16/0560	Boxholms Kommun
+=16/0561	Åtvidabergs Kommun
+=16/0562	Finspångs Kommun
+=16/0563	Valdemarsviks Kommun
+=16/0580	Linköpings Kommun
+=16/0581	Norrköpings Kommun
+=16/0582	Söderköpings Kommun
+=16/0583	Motala Kommun
+=16/0584	Vadstena Kommun
+=16/0586	Mjölby Kommun
+=18	Södermanland
+=18/0428	Vingåkers Kommun
+=18/0461	Gnesta Kommun
+=18/0480	Nyköpings Kommun
+=18/0481	Oxelösunds Kommun
+=18/0482	Flens Kommun
+=18/0483	Katrineholms Kommun
+=18/0484	Eskilstuna Kommun
+=18/0486	Strängnäs Kommun
+=18/0488	Trosa Kommun
+=21	Uppsala
+=21/0305	Håbo kommun
+=21/0319	Älvkarleby Kommun
+=21/0330	Knivsta kommun
+=21/0331	Heby kommun
+=21/0360	Tierps kommun
+=21/0380	Uppsala Kommun
+=21/0381	Enköpings Kommun
+=21/0382	Östhammars Kommun
+=22	Värmland
+=22/1715	Kils Kommun
+=22/1730	Eda kommun
+=22/1737	Torsby Kommun
+=22/1760	Storfors Kommun
+=22/1761	Hammarö Kommun
+=22/1762	Munkfors Kommun
+=22/1763	Forshaga Kommun
+=22/1764	Grums Kommun
+=22/1765	Årjängs Kommun
+=22/1766	Sunne Kommun
+=22/1780	Karlstads Kommun
+=22/1781	Kristinehamns Kommun
+=22/1782	Filipstads Kommun
+=22/1783	Hagfors Kommun
+=22/1784	Arvika Kommun
+=22/1785	Säffle Kommun
+=23	Västerbotten
+=23/2401	Nordmalings Kommun
+=23/2403	Bjurholms Kommun
+=23/2404	Vindelns Kommun
+=23/2409	Robertsfors Kommun
+=23/2417	Norsjö Kommun
+=23/2418	Malå Kommun
+=23/2421	Storumans kommun
+=23/2422	Sorsele kommun
+=23/2425	Dorotea Kommun
+=23/2460	Vännäs Kommun
+=23/2462	Vilhelmina Kommun
+=23/2463	Åsele Kommun
+=23/2480	Umeå Kommun
+=23/2481	Lycksele kommun
+=23/2482	Skellefteå Kommun
+=24	Västernorrland
+=24/2260	Ånge kommun
+=24/2262	Timrå Kommun
+=24/2280	Härnösands Kommun
+=24/2281	Sundsvalls Kommun
+=24/2282	Kramfors Kommun
+=24/2283	Sollefteå Kommun
+=24/2284	Örnsköldsviks Kommun
+=25	Västmanland
+=25/1904	Skinnskattebergs Kommun
+=25/1907	Surahammars Kommun
+=25/1960	Kungsörs kommun
+=25/1961	Hallstahammars Kommun
+=25/1962	Norbergs Kommun
+=25/1980	Västerås
+=25/1981	Sala kommun
+=25/1982	Fagersta Kommun
+=25/1983	Köpings Kommun
+=25/1984	Arboga Kommun
+=26	Stockholm
+=26/0114	Upplands Väsby kommun
+=26/0115	Vallentuna Kommun
+=26/0117	Österåkers Kommun
+=26/0120	Värmdö Kommun
+=26/0123	Järfälla kommun
+=26/0125	Ekerö Kommun
+=26/0126	Huddinge Kommun
+=26/0127	Botkyrka Kommun
+=26/0128	Salems Kommun
+=26/0136	Haninge Kommun
+=26/0138	Tyresö Kommun
+=26/0139	Upplands-Bro Kommun
+=26/0140	Nykvarns Kommun
+=26/0160	Täby Kommun
+=26/0162	Danderyds Kommun
+=26/0163	Sollentuna Kommun
+=26/0180	Stockholms Kommun
+=26/0181	Södertälje Kommun
+=26/0182	Nacka Kommun
+=26/0183	Sundbybergs Kommun
+=26/0184	Solna Kommun
+=26/0186	Lidingö
+=26/0187	Vaxholms Kommun
+=26/0188	Norrtälje Kommun
+=26/0191	Sigtuna Kommun
+=26/0192	Nynäshamns kommun
+=27	Skåne
+=27/1214	Svalövs Kommun
+=27/1230	Staffanstorps Kommun
+=27/1231	Burlövs Kommun
+=27/1233	Vellinge Kommun
+=27/1256	Östra Göinge Kommun
+=27/1257	Örkelljunga Kommun
+=27/1260	Bjuvs Kommun
+=27/1261	Kävlinge Kommun
+=27/1262	Lomma Kommun
+=27/1263	Svedala Kommun
+=27/1264	Skurups Kommun
+=27/1265	Sjöbo Kommun
+=27/1266	Hörby Kommun
+=27/1267	Höörs Kommun
+=27/1270	Tomelilla Kommun
+=27/1272	Bromölla Kommun
+=27/1273	Osby kommun
+=27/1275	Perstorps Kommun
+=27/1276	Klippans Kommun
+=27/1277	Åstorps Kommun
+=27/1278	Båstads Kommun
+=27/1280	Malmö
+=27/1281	Lunds Kommun
+=27/1282	Landskrona
+=27/1283	Helsingborg
+=27/1284	Höganäs Kommun
+=27/1285	Eslövs Kommun
+=27/1286	Ystads Kommun
+=27/1287	Trelleborgs Kommun
+=27/1290	Kristianstads kommun
+=27/1291	Simrishamns kommun
+=27/1292	Ängelholms Kommun
+=27/1293	Hässleholms Kommun
+=28	Västra Götaland
+=28/1401	Härryda Kommun
+=28/1402	Partille Kommun
+=28/1407	Öckerö Kommun
+=28/1415	Stenungsunds Kommun
+=28/1419	Tjörns Kommun
+=28/1421	Orust
+=28/1427	Sotenäs Kommun
+=28/1430	Munkedals Kommun
+=28/1435	Tanums Kommun
+=28/1438	Dals-Ed Kommun
+=28/1439	Färgelanda Kommun
+=28/1440	Ale Kommun
+=28/1441	Lerums Kommun
+=28/1442	Vårgårda Kommun
+=28/1443	Bollebygds Kommun
+=28/1444	Grästorps Kommun
+=28/1445	Essunga Kommun
+=28/1446	Karlsborgs Kommun
+=28/1447	Gullspångs Kommun
+=28/1452	Tranemo Kommun
+=28/1460	Bengtsfors Kommun
+=28/1461	Melleruds Kommun
+=28/1462	Lilla Edets Kommun
+=28/1463	Marks Kommun
+=28/1465	Svenljunga Kommun
+=28/1466	Herrljunga Kommun
+=28/1470	Vara Kommun
+=28/1471	Götene Kommun
+=28/1472	Tibro Kommun
+=28/1473	Töreboda Kommun
+=28/1480	Göteborgs stad
+=28/1481	Mölndals kommun
+=28/1482	Kungälvs Kommun
+=28/1484	Lysekils Kommun
+=28/1485	Uddevalla Kommun
+=28/1486	Strömstads Kommun
+=28/1487	Vänersborgs Kommun
+=28/1488	Trollhättan
+=28/1489	Alingsås Kommun
+=28/1490	Borås
+=28/1491	Ulricehamns Kommun
+=28/1492	Åmåls Kommun
+=28/1493	Mariestads Kommun
+=28/1494	Lidköpings Kommun
+=28/1495	Skara Kommun
+=28/1496	Skövde Kommun
+=28/1497	Hjo Kommun
+=28/1498	Tidaholms kommun
+=28/1499	Falköpings Kommun
+Stockholm	59.33	18.07	26/0180	Estocolm|Estocolme|Estocolmo|Estocolmu|Estokolma|Estokolmo|Holmia|Stakgol'm|Stjokolna|Stoccholm|Stoccolma|Stockholbma|Stockolm|Stocolm|Stocolma|Stokcholme|Stokgol'm|Stokgol'm osh|Stokgolm|Stokhol'm|Stokholm|Stokholma|Stokholmas|Stokholmi|Stokholmo|Stokkholm|Stokkholmur|Stokkolma|Stokol'ma|Stokolm|Stuculma|Stuokhuolms|Sztokholm|Tukholma|astkhlm|satakahoma|seutogholleum|si de ge er mo|stak'hom|stakahoma|stokahoma|stwkhwlm|stwqhwlm|stxkholm|sutokkuhorumu
+Gothenburg	57.71	11.97	28/1480	G'oteborg|Gautaborg|Geteborg|Geteborga|Geteborgas|Geuteborgo|Gjoteborg|Gjotehbarg|Goeteborg|Goeteborq|Goteborg|Goteburg|Gotemburgo|Gotenburg|Gothembourg|Gothoburgum|Gotnburg|Gottenborg|Göteborq|Gøteborg|Nketempornk|ge de bao|getebarga|ghwtnbrgh|gothenabarga|gtbwrg|guthenabaraga|jwtnbrj|kx then beirk|yeteboli|yohateborya|yotebori|ywtbry
+Malmö	55.61	13.00	27/1280	Malmoe|Mal'mjo|Malm'o|Malme|Malmey|Malmogia|Malmø|ma er mo|malamo|malmw|marume|myalamo
+Uppsala	59.86	17.64	21/0380	Oupsala|Ubsala|Upfala|Uppsal|Uppsalae|Uppsalir|Upsala|Upsalia|Upsalo|apsala|awbsala|awpsala|ubsalla|upasala|upcala|upusara|wu pu sa la|xup sx la
+Linköping	58.41	15.62	16/0580	Linkoeping|Lin'kopin'nk|Linchehping|Lincheping|Linchjoping|Lincopia|Linkøping|Linsepinga|Linsh'oping|Linsheping|Linsiopingas|likopiga|lin chex ping|lin xue ping|linkopim|linkopinga|linsyeping|lnkwmng|lnkwpng|lnshwpng|lynshwbyngh|lynshwpyng|rinshepingu
+Örebro	59.27	15.21	15/1880	OErebro|Ehrebru|Ehrehbru|Erebro|Erebru|Erempro|Jorebru|OErebro kommuna|OErebro  Isvec|Orebrogia|arybrw|awrbrw|awrybrw|e lei bu lu|erebre|ereburu|oelebeulo|xex re bru|Örebro kommuna|Örebro  İsveç|Ørebro
+Sollentuna	59.43	17.95	26/0163
+Umeå	63.83	20.26	23/2480	Oumeo|Owmeo|Ubmi|Uma|Umeo|Uumaja|awmyw|ume'o|ume-o|umi'o|xu me xo|yu mo ao|ywmya
+Västerås	59.62	16.55	25/1980	Vaesteras|Arosia|Vestehros|Vesteros|Vesterosa|Vesterosas|beseuteloseu|bhesterasa|fystyrws|vaisatarasa|vesiterasi|vestarasa|vuesuterosu|wei si te luo si|wes te ros|wstrws|wystyrws
+Södermalm	59.31	18.08	26/0180	Soedermalm|Katarina-Sofia|Maria gamla stan|Maria-Gamlastan|Soeder|Sofia gamla stan|Söder|Sødermalm
+Jönköping	57.78	14.16	08/0680	Joenkoeping|Encheping|Iunecopia|Jensepinga|Jensheping|Jjonchjoping|Joenkoepings kommuna|Jonchehping|Jonsh'oping|Jonsiopingas|Jönköpings kommuna|Jønkøping|janakopiga|janakopim|jnkwpng|jonakopinga|jwnkwmng|yan xue ping|yein chex ping|yensyeping|yonshopingu shi|ywnshwbyngh|ywnshwpng|ywnshwpyn|ywnshwpyng
+Helsingborg	56.05	12.69	27/1283	Chelsin'nkmpornk|Gel'sinborg|Haelsingborg|Helsingborgas|Helsingborja|Helsingjaborg|Helsingoburgum|Hälsingborg|Khel'sinborg|Khel'singbarg|Khel'singborg|Khelsingborg|Khelsingbori|he er xin bao|hel si ngb xry|helsingboli|helsingborgi|herushinbori|hlsyngbwrg|hlsynghbwrgh|xi xing bao
+Norrköping	58.59	16.18	16/0581	Norrkoeping|Norchehping|Norcopia|Norrcheping|Norrchjoping|Norrkøping|Norrshjopin|Norsepinga|Norsh'oping|Norsheping|Norsiopingas|bei xue ping
+Huddinge	59.24	17.98	26/0126
+Lund	55.71	13.19	27/1281	Lount|Lunda|Lundas|Lundur|long de|lundeu|lundi|lunt|lwnd|rundo
+Luleå	65.58	22.15	14/2580	Liuleo|Ljuleo|Lula|Luleju|Luleo|Luulaja|lu lei ao|lule'o|luli'a|luli'o|lulle-o|lwlya
+Haninge	59.17	18.14	26/0136
+Gävle	60.67	17.14	03/2180	Gaevle|Eule|Evle|Gaefle|Gefle|Gevalia|Gevle|Gäfle|Jevle|gabhale|gevale|gevile
+Bromma	59.34	17.94	26/0180	Bromma stadsdelsomrade
+Borås	57.72	12.94	28/1490	Boerosia|Boros|Buras|Buros|Burosa|Burosas|Celfsborg|boloseu|borosu|bu luo si|bu ros|burosi
+Växjö	56.88	14.81	12/0780	Vaexjoe|Veks'o|Vekse|Veksh'o|Vekshe|Veksheh|Vekshjo|Vexioe|Vexionia|Vexiö|begsye|bekusho
+Södertälje	59.20	17.63	26/0181	Soedertaelje|S'odertale|S'odertele|S'odertelie|Sedertel'e|Sedertele|Sedertelje|Siodertelje|Sjodehrtehl'e|Sjodertel'e|Telga australis|nan tai li ye
+Halmstad	56.67	12.86	06/1380	Gal'mstad|Halmostadium|Halmstadas|Hamstad|Khal'mstad|Khalmstad|ha er mu si ta de|halamasatada|halamastada|halleumseutadeu|halmastada|halms ta
+Kungsholmen	59.33	18.04	26/0180
+Eskilstuna	59.37	16.51	18/0484	Ehskil'stuna|Eshilstruna|Eskil'stuna|Eskilstiuna|Eskilstjuna|Eskilstouna|ai si ji er si di na|asklstwna|askylstwna|eseukilseutuna|eshirusutouna
+Solna	59.36	18.00	26/0184	Sol'na
+Karlskrona	56.16	15.59	02/1080	Caroli Corona|Karl'skruna|Karlskruna|ka er si ke lu na|kalseukeulona|karalasakrona|karlaskrona|karlsakrona|karlskrwna|karusukuruna|kharl sk ru na|klskrwna
+Karlstad	59.38	13.50	22/1780	Carolostadium|Karl'stad|Karlstadas|Karlstade|ka er si ta de|kalseutadeu|karalasatada|karlastada|karlshth|karlsta|karusutado|qrlstd
+Mölndal	57.66	12.01	28/1481	Moelndal|M'olndal|Melndal|Melndala|Miolndalas|Mjol'ndal'|Mjol'ndal'skaja kommuna|Mølndal
+Vasastaden	59.35	18.03	26/0180	Vasastan
+Täby	59.44	18.07	26/0160
+Sundsvall	62.39	17.31	24/2281	Sountsval|Sundsval|Sundsval FA|Sundsval'|Sundsvalis|Sundsvall'|sndsfal|sndswal|song zi wa er|sundsvali|sunseubal|suntsuvuaru
+Östersund	63.18	14.64	07/2380	OEstersund|Ehstehrsund|Ehstersund|Estersount|Estersund|Estesunda|Estesundas|Jostershund|astarasanda|awstrshwnd|awstrswnd|awstshwnd
+Trollhättan	58.28	12.29	28/1488	Trollhaettan|Trol'khetan|Trolem Excudia|Trolhetanas|Trolkhetan|Troll'gettan|Troll'khettan|t rxl het tan|te luo er hai tan|teulolhetan|tororuhettan|trwlhatn
+Lidingö	59.37	18.13	26/0186	Lidingoe|Lidingo Villastad|Lidingø
+Borlänge	60.49	15.44	10/2081	Borlaenge|Borlenge|Burlange|Burlenge|bolleng-e|bwrlanj|bwrlnyh
+Tumba	59.20	17.83	26/0127	tmba|twmba
+Kristianstad	56.03	14.15	27/1290	Christianostadium|Christiansstad|Krishanstad|Krisianstad|Kristianstadas|Kristijanstad|Krystyjanstad|ke li si di an si ta de|keuliseutianseutadeu|khristeiyn s tad|krytmsth|kurishansutado
+Nyköping	58.75	17.01	18/0480	Nykoeping|Nicheping|Nisheping|Nisiopingas|Njuchehping|Njuchjoping|Njush'oping|Nykøping|n'yakopinga|ni xue ping|nikopiga|nikopim
+Kalmar	56.66	16.36	09/0880	Calmaria|Kal'mar|Kalmar kommuna|Kalmar stad|Kalmara|Kalmaras|Kalmari|Municipalita di Kalmar|ka er ma|kalamara|kalmaleu|karumaru shi
+Falun	60.60	15.63	10/2080	Fahlun|Faliunas|Faluna|Falunga|fa lun|faln|falwn|farun|pallun|paluni|phaluna
+Skövde	58.39	13.85	28/1496	Skoevde|Schedvia|Sh'ovde|Shevde|Shjovde|Siovde|Skofde|Skovd|Skøvde|kwdh|she fu de|syebeude
+Upplands Väsby	59.52	17.91	26/0114	Upplands Vaesby|Uplands Vasby|Uplands Vesbi|Uplands Vesbis|Uplands Vesbju|Vasby|Vasby Villastad|awplndz wzbh
+Östermalm	59.34	18.08	26/0180	OEstermalm|Ehstermal'm|Stockholm kerueletei|Stockholm kerületei|Østermalm
+Skellefteå	64.75	20.95	23/2482	Heletti|Selefteo|Shelefteo|Shellefteo|chellef te xo|kkhlftya|sherefuteo|syellepeute-o|xie lai fu te ao
+Uddevalla	58.35	11.94	28/1485	Uddevala|Udevala|adwala|awdwala|udeballa|wu de wa la
+Sundbyberg	59.36	17.97	26/0183	Sundyberg
+Varberg	57.11	12.25	06/1383	Varbergas|Varberi|Varburg|Varburgum|baleubeli|varbergi|vuaruberi|wa er bei li|warbrh|wrbrg
+Åkersberga	59.48	18.30	26/0117	Okersberga|Okershberja|awkshbqya
+Örnsköldsvik	63.29	18.72	24/2284	OErnskoeldsvik|Ehrnshehl'dsvik|Ehrnshjol'dsvik|Ernseldsvika|Ernshel'dsvik|Ernsheldsvik|Ernsioldsvikas|Jornsh'oldsvik|OEvik|Ornskolntsvik|anshldswyk|awrnshwldsfyk
+Danderyd	59.40	18.02	26/0162
+Landskrona	55.87	12.83	27/1282	Coronia|Landscrone|Landskruna|lan si ke lu na|landskrwna|lanseukeulona|ranzukuruna
+Vallentuna	59.53	18.08	26/0115	Valentiuna|Valentjuna|Valentuna|Vallentunan kunta|wlntwna
+Motala	58.54	15.04	16/0583	Mutala|mwtla|mwtlh
+Trelleborg	55.38	13.16	27/1287	Tralleborg|Treleborg|Treleborgas|Trelebori|Trileoburgum|te lei lei bao|teulelleboli|trlbwrg
+Majorna	57.69	11.92	28/1480
+Partille	57.74	12.11	28/1402
+Karlskoga	59.33	14.52	15/1883	Kariskoga|Karlskuga|ka er si ku jia|kalseukoga|karlskwgha|klskwga
+Märsta	59.62	17.85	26/0191	Maersta|Mershha|Mersta|mai shen ta|mashta
+Lerum	57.77	12.27	28/1441
+Alingsås	57.93	12.53	28/1489	Alingsos|Alingsosas|Alingsosia|a ling suo si|alingsosi|alynsaws
+Nacka	59.31	18.16	26/0182	Nak|Naka
+Härnösand	62.63	17.94	24/2280	Haernoesand|Herniosandas|Hernosandia|Hernusando|Kharnjosand|Khern'osand|Khernesand|Khernjosand|hai ne sang de|haranosainda|harinosanidi|harnosainda
+Sandviken	60.62	16.77	03/2181	Sandviken i Sverige|Sandvikenas|Santviken|sandeubiken|sandwykn|sang de wei ken
+Kungälv	57.87	11.98	28/1482	Kungaelv|Konghelle|Kungahaella|Kungahälla|Kungehl'v|Kungelv|Kungelva|Kungelvas|Kunglev|kong ai er fu|kungaelpeu|kwnlw
+Falkenberg	56.91	12.49	06/1382	Fal'kenberg|Falkenbergas|Falkenbergs|Falkenberi|fa er ken bei li|falknbrgh|farukenberi|flknby|palkenbeli
+Boo	59.33	18.28	26/0182
+Jakobsberg	59.42	17.84	26/0123	Jakobsberi
+Visby	57.64	18.30	05/0980	Rosornas och ruinernas stad|Visbi|Visbija|Visbis|Visbju|Visbue|Visbü|Vismpy|Wisbia|bhisabi|bhisbi|biseubwi
+Katrineholm	59.00	16.21	18/0483	Cathrineholm|Katrineholmas|Katrinekhol'm|Katrinekholm|ka te lin na huo er mu|kateulineholleum|katorinehorumu|katrynhwlm
+Ängelholm	56.24	12.86	27/1292	AEngelholm|AEngelholms|Engelholm|Engelkholm|Ängelholms
+Vänersborg	58.38	12.32	28/1487	Vaenersborg|Venersborg|Venersburgum|Venershbori|Venesborgas|wei na shen bao|wnshbwy
+Trångsund	59.23	18.13	26/0126
+Björlanda	57.77	11.83	28/1480	Bjoerlanda|Bjørlanda
+Piteå	65.32	21.48	14/2581	Piitime|Pita|Pitejas|Piteo|pi te ao
+Lidköping	58.51	13.16	28/1494	Lidkoeping|Lidchjoping|Lidecopia|Lidkøping|Lidsh'oping|Lidsheping|Lidsiopingas|li de xue ping|lydshwpyng
+Enköping	59.64	17.08	21/0381	Enkoeping|Ehnchjoping|Enecopia|Enkøping|Ensh'oping|Ensheping|Ensiopingas|anshwpyng|enshepingu
+Huskvarna	57.79	14.30	08/0680	Guskvarna|Khuskvarna|hwskfarna|hwskwarna|hyusukuvuana
+Västervik	57.76	16.64	09/0883	Vaestervik|Vestervik|Vestervikas|Vestrovicum|wstwyk
+Gustavsberg	59.33	18.39	26/0120	Gustarsberg|Gustavsberi|gwstawzby  wrmdw
+Karlshamn	56.17	14.86	02/1082	Karlshamnas|Karlskhamn|ka er si gang|kalshhmn
+Limhamn	55.58	12.95	27/1280
+Norrtälje	59.76	18.70	26/0188	Norrtaelje|Norrtaeljen kunta|Norrtel'e|Norrtelge|Norrtelje|Norrtäljen kunta|Nortele|Nortelje|Telga borealis|nuo er tai li ye|nwrtlyh
+Rinkeby	59.39	17.93	26/0180
+Hässleholm	56.16	13.77	27/1293	Haessleholm|Hesleholmas|Khehslekhal'm|Kheslekhol'm|Kheslekholm|hai si lei huo er mu|heseulleholleum|hslhwlm
+Värnamo	57.19	14.04	08/0683	Vaernamo|Vernamo|Vernamu|wrnmw
+Hässelby Villastad	59.38	17.81	26/0180	Haesselby Villastad|Hasselby
+Ystad	55.43	13.82	27/1286	Istad|Istadas|Justad|Ystadium|Ystao|aystd|isutaddo|wiseutadeu|yu si ta de
+Kungsbacka	57.49	12.08	06/1384	Kungsbacka Skene|Kungsbaka|Kungsbakka|kong si ba ka|kwngzbkka
+Eslöv	55.84	13.30	27/1285	Esloev|Ehsljov|Esl'ov|Eslev|Esliovas|Esløv|aslw|eseulloebeu
+Kristinehamn	59.31	14.11	22/1781	Bro|Kristinehamnas|Kristinekhamn|ke li si di na gang|krystynh hamn|krystynhamn
+Köping	59.51	15.99	25/1983	Koeping|Køping|Sheping
+Oskarshamn	57.26	16.45	09/0882	Doederhultsvik|Döderhultsvik|Oskarsgamn|Oskarshamnas|Oskarshkhamn|Oskarskhamn|ao si ka gang|awskrshhm
+Gamla Uppsala	59.90	17.63	21/0380	Alt-Uppsala|Gamle Uppsala|Staraja Uppsala|Staraja Upsala|Vanha Uppsala|jmla awbsala
+Nässjö	57.65	14.70	08/0682	Naessjoe|Neshe|Nesse|Nessh'o|Nesshjo|nai she|nkkhw
+Mölnlycke	57.66	12.12	28/1401	Moelnlycke|M'olnljuke|Mel'nlike|Melnlike|Miolnlike|Miolnliuke|Mjol'nljukke|Molnlica|Mølnlycke|menrikke|moelleunlwike|mwlnlykkh
+Falköping	58.17	13.55	28/1499	Falkoeping|Fal'chjoping|Falcopia|Falkøping|Falsh'oping|Falsheping|Falsiopingas|fa er xue ping|falkwpyng|falshwpyng|farushepingu
+Tensta	59.39	17.90	26/0180
+Kiruna	67.86	20.23	14/2584	Giron|Kiiruna|Kirun|ji lu na|kiluna|kyrwna|qyrwnh
+Råsunda	59.37	18.00	26/0184
+Boden	65.83	21.69	14/2582	Puuti|Suttes
+Årsta	59.30	18.05	26/0180
+Kumla	59.13	15.14	15/1881	kwmla|kwmlh
+Mariestad	58.71	13.82	28/1493	Mariaestadium|Mariestadas|Marijestad|ma li si ta de|mrystad
+Hudiksvall	61.73	17.11	03/2184	Gudiksvall'|Hiudiksvalis|Hudicsovaldum|Khjudiksval|Khudiksval|Khudiksvall'|hu di ke si wa er|hudigseubal|hwdykswl
+Tullinge	59.20	17.90	26/0127	Tulinge
+Västra Frölunda	57.65	11.93	28/1480	Vaestra Froelunda
+Ljungby	56.83	13.94	12/0781	Jungbi|Jungbis|Jungbju|lywnbh|yong bi
+Staffanstorp	55.64	13.21	27/1230	Stafanstorp|Stafanstorpas|stfnstwl
+Ludvika	60.15	15.19	10/2085	Liudvika|Ludovica|Ludviki|lu de wei ka|lwdwykh
+Kinna	57.51	12.69	28/1463	Kina|Shina|Sina|shyna
+Höllviken	55.41	12.96	27/1233	Hoellviken|Hollviksnas|Høllviken|Kh'olviken|Khelviken|Khjoll'viken|hwlwykn
+Billdal	57.57	11.93	28/1480
+Höganäs	56.20	12.56	27/1284	Hoeganaes|Hioganesas|Kh'oganes|Kheganes|Khjoganes|hwgans
+Tranås	58.04	14.98	08/0687	Tranos|Tranosas|tranaws
+Nynäshamn	58.90	17.95	26/0192	Nynaeshamn|Nineshamnas|Nineskhamn|Njuneskhamn|Nynashamm|ni nai si gang|nyns hamn|nynshm
+Arvika	59.66	12.59	22/1784	Oscarsstad|a er wei ka|arwyka
+Bollnäs	61.35	16.39	03/2183	Bollnaes|Boll'nes|Bolnes|Bolnesas|bo er nai si|borunesu|bwlns
+Strängnäs	59.38	17.03	18/0486	Straengnaes|Strangnass|Stregnesia|Strengnes|Strengnesas|si te lan nai si|strnys|sutorengunesu
+Skoghall	59.32	13.47	22/1761	Skoghalis|Skogkhal|Skugkhal|skwghl
+Vetlanda	57.43	15.08	08/0685	Vitlanda|wtlanda
+Bålsta	59.57	17.53	21/0305	Bolsta|bwlsta
+Stenungsund	58.07	11.82	28/1415	stnwnswnd
+Sala	59.92	16.61	25/1981
+Bunkeflostrand	55.54	12.92	27/1280	bung kexflust ran d|bwnkflwstrnd
+Nybro	56.74	15.91	09/0881	Nibro|Nibru|Njubru|nybrw
+Mjölby	58.33	15.12	16/0586	Mjoelby|M'jol'bju|M'olbju|Miolbis|Mjelbi|Mjølby|mywnbh
+Finspång	58.71	15.77	16/0562	Finspong|Finspongas|fynspang
+Oxie	55.54	13.10	27/1280	awksy
+Ronneby	56.21	15.28	02/1081	Ronebi|Ronebis|Ronebju|Ronnebju|long ne bi|rwnybh
+Mora	61.01	14.54	10/2062
+Lomma	55.67	13.07	27/1262	Loma|Lomma i Sverige|lwma
+Onsala	57.43	12.03	06/1384	awnsalh|onsara
+Söderhamn	61.30	17.06	03/2182	Soederhamn|S'oderkhamn|Sederkhamn|Sioderhamnas|Sjoderkhamn|Søderhamn|se de gang|soedeleuham
+Höör	55.93	13.54	27/1267	Hoeoer|Høør|Kh'ojor|hwywr
+Avesta	60.14	16.16	10/2084
+Fagersta	60.00	15.79	25/1982	Fagershha|Fagersta Bruk|Fagesta|fgshth
+Svedala	55.51	13.24	27/1263	swdala
+Handen	59.17	18.14	26/0136	Khanden
+Ekerö	59.29	17.81	26/0125	Ekeroe|Ekerø
+Skara	58.39	13.44	28/1495	Scara|si ka la|skwra
+Alby	59.23	17.85	26/0127
+Oxelösund	58.67	17.10	18/0481	Oxeloesund|Oksel'osund|Okselesund|Okseljosund|Oxeløsund|Ukseljosund
+Lindome	57.57	12.08	28/1481	Lindume|lin du mo|lin duo mu|lyndwmh
+Arboga	59.39	15.84	25/1984	Arbuga|a er bo jia|arbwga|arbwgha
+Hallstahammar	59.61	16.23	25/1961	Khalstakhamar|hlstwymmr
+Jordbro	59.15	18.12	26/0136	Jurdbru|ywrbrw
+Ulricehamn	57.79	13.41	28/1491	Bogesund|awlshmn
+Bjuv	56.08	12.92	27/1260
+Segeltorp	59.28	17.93	26/0126
+Timrå	62.49	17.33	24/2262	Timro|tymrwa
+Gällivare	67.13	20.65	14/2523	Gaellivare|Ellivare|Jaellivaara|Jelivare|Jellivaara|Jiehllevarri|Jiellevari gielda|Jiellevarre|Jiellevarri|Jällivaara|Vahcir|Vahtjer
+Kista	59.40	17.94	26/0180	Chista|kisuta|kysta|siseuta|xi si ta
+Gislaved	57.30	13.54	08/0662	Islaved|Jislaved|gyzlwyd
+Eksjö	57.67	14.97	08/0686	Eksjoe|Eksjø
+Kungsängen	59.48	17.75	26/0139	Kungsaengen|Kungsengen|kwngsngn
+Torslanda	57.72	11.77	28/1480
+Vårby	59.27	17.88	26/0126
+Sätra	60.69	17.11	03/2180	Saetra
+Bjärred	55.72	13.02	27/1262	Bjaerred|B'erred|byaareddo|byryd
+Åhus	55.92	14.28	27/1290	Okhus|ao hu si|awhws
+Sävja	59.82	17.70	21/0380	Saevja
+Lindesberg	59.59	15.23	15/1885	Lindesberga|Lindesberi|lin de si bei li|lyndsby
+Älmhult	56.55	14.14	12/0765	AElmhult|Elmkhult|almhwlt|erumufuruto
+Saltsjöbaden	59.28	18.30	26/0182	Saltsjoebaden|Sal'tshjobaden|Saltsh'obaden|Saltsjobadenas|Saltsjøbaden|Saltsyobaden|sa er te she ba deng|salteusyebaden|saltsjwbadn|sarutoshobaden|shao shi ba dun|sltshwbdn
+Åmål	59.05	12.70	28/1492	Amalia|Omol|Omol'|ao mo er|awmwl
+Kävlinge	55.79	13.11	27/1261	Kaevlinge|Shevlinge|shwlynyh
+Älta	59.27	18.18	26/0182	Elta
+Åstorp	56.14	12.94	27/1277	Ostorp|awstwlp
+Säffle	59.13	12.93	22/1785	Saeffle|Sefle|sefure|sflh
+Arlöv	55.63	13.07	27/1231	Arloev|Arl'ov|Arløv
+Sigtuna	59.62	17.72	26/0191	Sigtjuna|Sigtuna jaras|Sigtunae|Sinktouna|sigeutuna|syghtwna|sygtwna|xi ge di na
+Sölvesborg	56.05	14.58	02/1083	Soelvesborg|S'olvesbori|Selvesborg|Sjol'vesborg|Sølvesborg|se er wo si bao|swlwsbwrh
+Torshälla	59.42	16.47	18/0484	Torshaella|Torshkhela|Toschela|tuo shen hai la|twrshhla|twrshyla
+Djursholm	59.40	18.06	26/0162	Jurshkholm
+Landvetter	57.69	12.21	28/1401	Landveter|Lantveter|lan de wei te|landwttr
+Kvissleby	62.29	17.38	24/2281	Kvislebj|Kvissle|Kvisslebi|Kvitsle
+Alvesta	56.90	14.56	12/0764	Al'vesta|alwsta
+Lycksele	64.60	18.67	23/2481	Liksele|Ljuksele|Lyoksele|lu ke se lei|lyksylh
+Bankeryd	57.86	14.12	08/0680	Bankerid|Bankerjud|bankryd
+Klippan	56.14	13.13	27/1276
+Tibro	58.42	14.16	28/1472
+Bro	59.52	17.63	26/0139
+Tidaholm	58.18	13.96	28/1498	Tidagol'm|Tidakhol'm|tdhwlm
+Akalla	59.41	17.91	26/0180
+Hallsberg	59.06	15.11	15/1861	Khall'sberg|Khalsberi|hlzbryh
+Fisksätra	59.29	18.25	26/0182	Fisksaetra|Fisksetra|fysksytra
+Skurup	55.48	13.50	27/1264	Skjurup|skrwp
+Vimmerby	57.67	15.86	09/0884	Vemmaria|Vimerbis|Vimerbju|Vimmerbju|fymrby|vuinmerubyu|wei mo bi|wymrbh
+Gårdsten	57.80	12.03	28/1480
+Brevik	59.35	18.20	26/0186
+Knivsta	59.73	17.79	21/0330	knywsta
+Hammarkullen	57.78	12.04	28/1480
+Sjöbo	55.63	13.71	27/1265	Sjoebo|Sh'obu|Sjøbo|kkhbw
+Bromölla	56.08	14.47	27/1272	Bromoella|Bromølla|Brum'ola|Brumjolla|brwmwlla
+Habo	57.91	14.07	08/0643	Khabu|habw
+Lysekil	58.27	11.44	28/1484	Ljuseshil|lysshyl
+Kil	59.50	13.31	22/1715
+Osby	56.38	13.99	27/1273	Osbju|awzbh
+Olofström	56.28	14.53	02/1060	Olofstroem|Olofstrøm|Ulofstr'om|Ulufstrjom|awlwfstrwm
+Fittja	59.25	17.86	26/0127
+Kalix	65.85	23.16	14/2514	Kaihnuu|Kainuu|Kaliks|klyks
+Mariastaden	56.08	12.69	27/1283
+Hörby	55.85	13.66	27/1266	Hoerby|Hørby|Kh'orbju|hwrbh
+Söderköping	58.48	16.32	16/0582	Soederkoeping|S'odersh'oping|Sedersheping|Sjoderchjoping|Søderkøping|nan xue ping|swdrshwpyng
+Sollefteå	63.17	17.27	24/2283	Solefteo|Sollefteo|swlftyw
+Hedemora	60.28	15.99	10/2083	Hedemora gielda|Khedemura
+Nykvarn	59.18	17.43	26/0140
+Bergshamra	59.38	18.03	26/0184
+Ljusdal	61.83	16.09	03/2161	Jusdal|Jusdal'|ywsdal
+Degerfors	59.24	14.43	15/1862	Degerforsh|Degerfosas|dghrfwsh|dgrfwsh
+Strömstad	58.94	11.17	28/1486	Stroemstad|Str'omstad|Strjomstad|Strømstad|si te lun si ta de|strwmstd
+Valbo	60.65	17.03	03/2180
+Lövgärdet	57.82	12.04	28/1480	Loevgaerdet
+Flogsta	59.85	17.60	21/0380
+Skanör med Falsterbo	55.40	12.85	27/1233	Skanoer med Falsterbo|Skan'or med Falsterbu|Skaner-Falsterbo|Skanoer - Falsterbo|Skanoer og Falsterbo|Skanoer-Falsterbo|Skanor-Falsterbo|Skanör - Falsterbo|Skanör og Falsterbo|Skanør med Falsterbo|Skanør-Falsterbo|skanr md flstrbw
+Åtvidaberg	58.20	16.00	16/0561	Atvid|Otvidabergas|Otvidaberi|awtwydbryh
+Åby	58.67	16.18	16/0581	Aby i OEstergoetland|Obju|ao bi|Åby i Östergötland
+Tomelilla	55.54	13.95	27/1270
+Kållered	57.61	12.05	28/1481
+Simrishamn	55.56	14.35	27/1291	Cimbrishamn|Cimbrorum portus|Simrishavn|Simriskhamn|Simryskhamn|shimurisuhamun|symyryshmn
+Ljungsbro	58.52	15.50	16/0580	Ljugsbro
+Haparanda	65.84	24.14	14/2583	Gaparanda|Haaparanta|Khaparanda|ha pa lan da|hapalanda
+Nora	59.52	15.04	15/1884
+Flen	59.06	16.59	18/0482	fln
+Kramfors	62.93	17.78	24/2282	Kramforsh|kramfwsh
+Or	59.37	17.98	26/0183	OEr
+Laholm	56.51	13.04	06/1381	Lacholmas|Lagaholmia|Laholmo|Lakhol'm|Lakholm|lhwlm
+Vellinge	55.47	13.02	27/1233	Vallinge|Velinge|wlynyh
+Löddeköpinge	55.77	13.02	27/1261	Loeddekoepinge|Løddekøpinge
+Forshaga	59.53	13.48	22/1763
+Storvreta	59.96	17.71	21/0380	Storvreld|stwrwrta
+Södra Sandby	55.72	13.35	27/1281	Soedra Sandby|Sødra Sandby|swdra sndbh
+Dalby	55.67	13.35	27/1281
+Skutskär	60.63	17.42	21/0319	Skutskaer|Skutsher|Stutskar|skwchkhwarh
+Surahammar	59.71	16.22	25/1907	Sjurakhamar|swrhmr
+Hjo	58.30	14.29	28/1497	Hiovia|ywa
+Filipstad	59.71	14.17	22/1782	Filipstad i Sverige|fei li pu si ta de|fylypstad
+Leksand	60.73	15.00	10/2029	lksnd|rekusando
+Hofors	60.55	16.29	03/2104	Khuforsh|hwfwsh
+Åsa	57.35	12.12	06/1384
+Järna	59.09	17.57	26/0181	Jaerna
+Nykvarn	59.80	18.30	26/0188
+Gråbo	57.84	12.30	28/1441	Grobu|grwbw
+Malmberget	67.18	20.65	14/2523	Mal'mberge|Mal'mberger|Mal'mberget|Malmberiet|Malmivaara|Malmmavarre|ma er mu bei li ye|malmbyryt|mlmbqyt
+Surte	57.83	12.02	28/1440
+Holmsund	63.71	20.36	23/2480	Khol'msund|Kholmsund|horumusundo|huo er mu song de|hwlmswnd
+Åkarp	55.65	13.11	27/1231	Okarp|awkrp|ukarupu
+Södra Sandby	56.57	16.62	09/0840	Soedra Sandby|Sødra Sandby
+Rydebäck	55.97	12.77	27/1283	Rydebaeck|Rjudebjok
+Kungsör	59.42	16.10	25/1960	Kungsoer|Kungs'or|Kungsør|Rungsor|kwngzwr
+Perstorp	56.14	13.39	27/1275
+Vi	62.43	17.42	24/2281
+Trosa	58.90	17.55	18/0488	Trusa|te lu sa|trwsa
+Tierp	60.34	17.52	21/0360	tyrp
+Gnesta	59.05	17.31	18/0461
+Lindsdal	56.73	16.30	09/0880	Lindsdal'|lyndsdal
+Vadstena	58.45	14.89	16/0584	Vadstehna|Vadstenium|fadstynt|wa si tai na|wstyna
+Färjestaden	56.65	16.47	09/0840	Faerjestaden|Ferestaden|faystadn
+Viken	56.15	12.57	27/1284
+Mullsjö	57.92	13.88	08/0642	Mullsjoe|Mullsjø
+Hultsfred	57.49	15.84	09/0860	Khultsfred|hwltsfrd
+Skåre	59.43	13.43	22/1780
+Fristad	57.82	13.01	28/1490
+Åkarp	58.23	13.65	28/1499
+Vårgårda	58.04	12.81	28/1442	Vargarda gielda
+Sävsjö	57.40	14.66	08/0684	Saevsjoe|Sevsh'o|swkhw
+Orsa	61.12	14.62	10/2034	Orsha|awrsha
+Hönö	57.69	11.65	28/1407	Hoenoe|Hono Klava|Hønø
+Smedjebacken	60.14	15.41	10/2061	Smedebaken
+Ödåkra	56.10	12.75	27/1283	OEdakra|Ødåkra
+Örkelljunga	56.28	13.28	27/1257	OErkelljunga|Jorkeljunga|Ørkelljunga
+Skåre	55.38	13.05	27/1287	Skarelage
+Rättvik	60.89	15.12	10/2031	Raettvik
+Båstad	56.43	12.85	27/1278	Bostad|bashtad|bo si ta de
+Vaggeryd	57.50	14.15	08/0665	Vagerjud
+Anderstorp	57.28	13.63	08/0662
+Malmslätt	58.41	15.52	16/0580	Malmslaett|Malmen|Malmslet|mamusuratto|mlwmslt
+Krokek	58.67	16.37	16/0581
+Grums	59.35	13.11	22/1764	grwmz
+Götene	58.53	13.49	28/1471	Goetene|Gøtene|Jjotene|Jotene
+Sunne	59.84	13.14	22/1766
+Enebyberg	59.43	18.05	26/0160	Enebybergs|Enebybergs Villastad|enebibergi
+Mönsterås	57.04	16.44	09/0861	Moensteras
+Anderstorp	58.88	14.28	28/1447
+Vargön	58.36	12.39	28/1487
+Älvsbyn	65.68	21.00	14/2560	AElvsbyn
+Malung	60.68	13.72	10/2023
+Gammelstad	65.64	22.01	14/2580
+Rimbo	59.75	18.37	26/0188
+Hagfors	60.02	13.67	22/1783
+Veberöd	55.63	13.48	27/1281	Veberoed
+Vaxholm	59.40	18.35	26/0187
+Emmaboda	56.63	15.54	09/0862
+Lindö	58.62	16.25	16/0581	Lindoe
+Älvängen	57.96	12.12	28/1440	AElvaengen
+Vi	62.30	17.17	24/2281
+Hjärup	55.67	13.14	27/1230	Hjaerup
+Östhammar	60.26	18.37	21/0382	OEsthammar
+Tyringe	56.16	13.60	27/1293
+Kallinge	56.25	15.29	02/1081
+Markaryd	56.46	13.60	12/0767
+Arvidsjaur	65.59	19.17	14/2505
+Norberg	60.07	15.92	25/1962
+Töreboda	58.71	14.13	28/1473	Toereboda
+Säter	60.35	15.75	10/2082	Saeter
+Hemmesta	59.32	18.49	26/0120
+Smålandsstenar	57.16	13.41	08/0662
+Vingåker	59.04	15.87	18/0428
+Hittarp	56.10	12.63	27/1283
+Hallstavik	60.05	18.60	26/0188
+Gnosjö	57.36	13.74	08/0617	Gnosjoe
+Taberg	57.68	14.09	08/0680
+Hällefors	59.78	14.52	15/1863	Haellefors
+Torsby	60.14	13.01	22/1737
+Öjersjö	57.70	12.13	28/1402	OEjersjoe
+Björkskatan	65.61	22.18	14/2580	Bjoerkskatan
+Vännäs	63.91	19.76	23/2460	Vaennaes
+Rannebergen	57.80	12.07	28/1480
+Furulund	55.77	13.09	27/1261
+Borgholm	56.88	16.66	09/0885
+Sålanda	57.98	12.22	28/1440
+Edsbyn	61.38	15.82	03/2121
+Oskarström	56.80	12.97	06/1380	Oskarstroem
+Arnö	58.73	17.02	18/0480	Arnoe
+Krylbo	60.13	16.22	10/2084
+Vara	58.26	12.95	28/1470
+Skärblacka	58.57	15.90	16/0581	Skaerblacka
+Askersund	58.88	14.90	15/1882
+Hyltebruk	57.00	13.24	06/1315
+Vinslöv	56.10	13.92	27/1293	Vinsloev
+Herrljunga	58.08	13.03	28/1466
+Skillingaryd	57.43	14.09	08/0665
+Brunna	59.52	17.75	26/0139
+Vallda	57.48	12.00	06/1384
+Arnö	60.12	18.63	26/0188
+Brunflo	63.08	14.83	07/2380
+Ursviken	64.71	21.17	23/2482
+Mariefred	59.26	17.22	18/0486
+Munkedal	58.47	11.67	28/1430
+Mörrum	56.19	14.75	02/1082	Moerrum
+Furulund	57.72	12.13	28/1402
+Bollebygd	57.67	12.57	28/1443
+Ösmo	58.98	17.90	26/0192	OEsmo
+Brunna	60.26	16.01	10/2083
+Svalöv	55.91	13.11	27/1214	Svaloev
+Hittarp	56.28	14.12	27/1256
+Alsike	59.75	17.77	21/0380
+Hofterup	55.80	12.98	27/1261
+Mellerud	58.70	12.45	28/1461
+Mantorp	58.35	15.28	16/0586
+Kisa	57.99	15.63	16/0513
+Lilla Edet	58.13	12.13	28/1462
+Hjuvik	57.70	11.72	28/1480
+Viken	64.73	20.92	23/2482
+Olofstorp	57.80	12.17	28/1480
+Bara	55.58	13.18	27/1263
+Viskafors	57.63	12.85	28/1490
+Strömsund	63.85	15.56	07/2313	Stroemsund
+Ljungskile	58.22	11.92	28/1485
+Kungshamn	58.36	11.26	28/1427
+Skultorp	58.35	13.83	28/1496
+Karlsborg	58.54	14.50	28/1446
+Smedby	56.67	16.24	09/0880
+Dalsjöfors	57.72	13.08	28/1490	Dalsjoefors
+Bergnäset	65.58	22.11	14/2580	Bergnaeset
+Svenljunga	57.50	13.11	28/1465
+Stenhamra	59.33	17.69	26/0125
+Vilhelmina	64.62	16.66	23/2462
+Öckerö	57.71	11.66	28/1407	OEckeroe
+Åre	63.40	13.08	07/2321
+Smedby	60.70	15.05	10/2029
+Rödeby	56.26	15.62	02/1080	Roedeby
+Aneby	57.84	14.81	08/0604
+Skärhamn	57.99	11.56	28/1419	Skaerhamn
+Matfors	62.35	17.03	24/2281
+Tygelsjö	55.52	13.00	27/1280	Tygelsjoe
+Iggesund	61.64	17.07	03/2184
+Mellbystrand	56.49	12.94	06/1381
+Tollarp	55.93	13.98	27/1290
+Vagnhärad	58.95	17.49	18/0488	Vagnhaerad
+Skultuna	59.72	16.42	25/1980
+Kummelnäs	59.35	18.28	26/0182
+Skänninge	58.39	15.09	16/0586	Skaenninge
+Svärtinge	58.66	16.03	16/0581	Svaertinge
+Hällbybrunn	59.39	16.42	18/0484	Haellbybrunn
+Hammar	56.02	14.22	27/1290
+Tallboda	58.43	15.68	16/0580
+Årjäng	59.39	12.13	22/1765	Arjaeng
+Ekeby	56.00	12.97	27/1260
+Råtorp	59.40	13.49	22/1780
+Nättraby	56.20	15.52	02/1080	Naettraby
+Bara	58.68	17.07	18/0481
+Boxholm	58.20	15.05	16/0560
+Resarö	59.43	18.33	26/0187	Resaroe
+Skänninge	59.93	18.48	26/0188
+Tranemo	57.48	13.35	28/1452
+Eriksberg	59.24	17.82	26/0127
+Björklinge	60.03	17.55	21/0382
+Tollarp1	56.17	14.28	27/1290
+Södra Sunderbyn	65.66	21.94	14/2580	Soedra Sunderbyn
+Munka-Ljungby	56.25	12.97	27/1292
+Knislinge	56.18	14.08	27/1256
+Häljarp	55.85	12.92	27/1282	Haeljarp
+Bengtsfors	59.03	12.23	28/1460
+Laxå	58.99	14.62	15/1860
+Tenhult	57.71	14.32	08/0680
+Broby	56.26	14.08	27/1256
+Sävast	65.77	21.73	14/2582	Saevast
+Tingsryd	56.52	14.98	12/0763
+Hovmantorp	56.79	15.14	12/0761
+Skelleftehamn	64.68	21.23	23/2482
+Kopparberg	59.88	14.99	15/1864
+Gamla Stan	59.33	18.07	26/0180
+Hovslätt	57.73	14.12	08/0680	Hovslaett
+Ed	58.91	11.93	28/1438
+Sandared	57.71	12.79	28/1490
+Hökåsen	59.67	16.58	25/1980	Hoekasen
+Särö	57.51	11.93	06/1384
+Sävar	63.90	20.55	23/2480	Saevar
+Genarp	55.60	13.40	27/1281
+Grästorp	58.33	12.68	28/1444	Graestorp
+Borensberg	58.57	15.28	16/0583
+Påarp	56.03	12.82	27/1283
+Hindås	57.70	12.45	28/1401
+Ånge	62.52	15.66	24/2260
+Ockelbo	60.89	16.72	03/2101
+Lessebo	56.75	15.27	12/0761
+Linghem	58.43	15.78	16/0580
+Vålberg	59.39	13.19	22/1780
+Stora Höga	58.02	11.83	28/1415	Stora Hoega
+Munkfors	59.84	13.54	22/1762
+Frillesås	57.32	12.17	06/1384
+Hovsta	59.35	15.22	15/1880
+Fyllinge	56.65	12.92	06/1380
+Irsta	59.60	16.70	25/1980
+Billesholm	56.05	13.00	27/1260
+Jokkmokk	66.61	19.82	14/2510
+Olofstorp	58.25	14.00	28/1498
+Vejbystrand	56.32	12.77	27/1292
+Gamleby	57.89	16.41	09/0883
+Bjärnum	56.29	13.71	27/1293	Bjaernum
+Bårslöv	56.01	12.81	27/1283	Barsloev
+Åkers Styckebruk	59.25	17.08	18/0486
+Gränna	58.02	14.47	08/0680	Graenna
+Heby	59.94	16.86	21/0331
+Deje	59.60	13.47	22/1763
+Gimo	60.17	18.19	21/0382
+Valdemarsvik	58.20	16.60	16/0563
+Nordmaling	63.57	19.50	23/2401
+Odensjö	57.72	14.17	08/0680	Odensjoe
+Tvååker	57.04	12.40	06/1383
+Jämjö	56.19	15.84	02/1080	Jaemjoe
+Sjömarken	57.72	12.83	28/1490
+Johannedal	62.43	17.37	24/2281
+Eriksbo	57.77	12.04	28/1480
+Åseda	57.17	15.34	12/0760
+Ödeshög	58.23	14.65	16/0509	OEdeshoeg
+Sveg	62.03	14.37	07/2361
+Irsta	59.70	16.93	21/0381
+Bureå	64.62	21.20	23/2482
+Gånghester	57.70	13.02	28/1490
+Stockvik	62.34	17.37	24/2281
+Hörnefors	63.62	19.91	23/2480	Hoernefors
+Alunda	60.07	18.08	21/0382
+Ekängen	58.47	15.63	16/0580	Ekaengen
+Frövi	59.47	15.37	15/1885	Froevi
+Vårsta	59.17	17.80	26/0127
+Strömma	59.28	18.53	26/0120	Stroemma
+Röbäck	63.81	20.19	23/2480	Roebaeck
+Ljunghusen	55.40	12.92	27/1233
+Kolsva	59.60	15.83	25/1983
+Herrestad	58.38	14.80	16/0584
+Bälinge	59.95	17.53	21/0380	Baelinge
+Vindeln	64.20	19.72	23/2404
+Rottne	57.02	14.90	12/0780
+Förslöv	56.35	12.82	27/1278	Foersloev
+Fjärås kyrkby	57.46	12.18	06/1384	Fjaeras kyrkby
+Skinnskatteberg	59.83	15.69	25/1904
+Blomstermåla	56.98	16.33	09/0861
+Kåge	64.84	20.98	23/2482
+Söråker	62.51	17.51	24/2262	Soeraker
+Charlottenberg	59.88	12.30	22/1730
+Alfta	61.35	16.07	03/2121
+Vikingstad	58.38	15.43	16/0580
+Österbybruk	60.20	17.90	21/0382	OEsterbybruk
+Fritsla	57.56	12.78	28/1463
+Frösakull	56.68	12.73	06/1380	Froesakull
+Brastad	58.38	11.48	28/1484
+Hyllinge	56.10	12.85	27/1283
+Vintrosa	59.25	14.95	15/1880
+Kopparmora	59.33	18.58	26/0120
+Veddige	57.27	12.33	06/1383
+Rimforsa	58.14	15.69	16/0513
+Bergsviken	65.30	21.38	14/2581
+Storvik	65.15	20.73	23/2482
+Strömsnäsbruk	56.55	13.72	12/0767	Stroemsnaesbruk
+Henån	58.24	11.68	28/1421
+Pershagen	59.15	17.65	26/0181
+Sturefors	58.33	15.73	16/0580
+Alunda	60.27	18.40	21/0382
+Storfors	59.53	14.27	22/1760
+Sjuntorp	58.20	12.22	28/1488
+Storvik	60.58	16.53	03/2181
+Storuman	65.10	17.12	23/2421
+Delsbo	61.80	16.56	03/2184
+Skogstorp	59.32	16.48	18/0484
+Kvicksund	59.45	16.32	18/0484
+Obbola	63.70	20.32	23/2480
+Fjugesta	59.17	14.87	15/1814
+Tillberga	59.68	16.62	25/1980
+Insjön	64.40	17.48	23/2463
+Grängesberg	60.07	15.01	10/2085	Graengesberg
+Insjön	60.68	15.09	10/2029	Insjoen
+Djurås	60.56	15.13	10/2026
+Ljungbyhed	56.07	13.24	27/1276
+Malmköping	59.13	16.73	18/0482	Malmkoeping
+Sundsbruk	62.46	17.35	24/2281
+Glumslöv	55.94	12.81	27/1283	Glumsloev
+Forserum	57.70	14.47	08/0682
+Fränsta	62.50	16.17	24/2260	Fraensta
+Norsjö	64.91	19.48	23/2417	Norsjoe
+Hunnebostrand	58.44	11.30	28/1427
+Malå	65.19	18.74	23/2418
+Vansbro	60.51	14.22	10/2021
+Kolbäck	59.57	16.23	25/1961	Kolbaeck
+Pajala	67.21	23.37	14/2521
+Robertsfors	64.19	20.85	23/2409
+Örbyhus	60.22	17.70	21/0360	OErbyhus
+Stenkullen	57.79	12.32	28/1441
+Torsås	56.41	16.00	09/0834
+Färgelanda	58.57	11.99	28/1439	Faergelanda
+Lönsboda	56.40	14.32	27/1273	Loensboda
+Träslövsläge	57.05	12.28	06/1383
+Skattkärr	59.41	13.67	22/1780	Skattkaerr
+Jonstorp	56.23	12.67	27/1284
+Bjursås	60.74	15.45	10/2080
+Storå	59.71	15.13	15/1885
+Råneå	65.85	22.29	14/2580
+Anderslöv	55.44	13.32	27/1287	Andersloev
+Arbrå	61.47	16.38	03/2183
+Njurundabommen	62.26	17.38	24/2281
+Bodafors	57.50	14.70	08/0682
+Krokom	63.33	14.45	07/2309
+Stigtomta	58.80	16.78	18/0480
+Ljusne	61.21	17.13	03/2182
+Svanesund	58.14	11.82	28/1421
+Stångby	55.75	13.20	27/1281
+Klågerup	55.59	13.25	27/1263
+Mörarp	56.06	12.88	27/1283	Moerarp
+Högsby	57.17	16.03	09/0821	Hoegsby
+Mockfjärd	60.50	14.97	10/2026	Mockfjaerd
+Getinge	56.82	12.73	06/1380
+Övertorneå	66.39	23.65	14/2518	OEvertornea
+Svängsta	56.27	14.77	02/1082	Svaengsta
+Enbacka	60.41	15.60	10/2082
+Andalen	57.70	11.76	28/1480
+Molkom	59.60	13.72	22/1780
+Nossebro	58.19	12.72	28/1445
+Bollstabruk	63.00	17.67	24/2282
+Moheda	57.00	14.57	12/0764
+Grebbestad	58.70	11.26	28/1435
+Grycksbo	60.69	15.49	10/2080
+Älvdalen	61.23	14.04	10/2039	AElvdalen
+Dalarö	59.13	18.41	26/0136	Dalaroe
+Rosvik	65.43	21.70	14/2581
+Skrea	56.88	12.57	06/1382
+Bjästa	63.20	18.50	24/2284	Bjaesta
+Fjälkinge	56.04	14.28	27/1290	Fjaelkinge
+Mörbylånga	56.52	16.38	09/0840	Moerbylanga
+Kvidinge	56.13	13.05	27/1277
+Stenstorp	58.27	13.71	28/1499
+Arjeplog	66.05	17.89	14/2506
+Skepplanda	57.98	12.20	28/1440
+Brevik	59.22	18.38	26/0138
+Abborrberget	60.15	14.80	10/2085
+Järbo	60.72	16.60	03/2181	Jaerbo
+Vislanda	56.78	14.45	12/0764
+Sösdala	56.04	13.68	27/1293	Soesdala
+Hällabrottet	59.12	15.20	15/1881
+Bua	57.24	12.12	06/1383
+Bergeforsen	62.53	17.38	24/2262
+Vittsjö	56.34	13.66	27/1293	Vittsjoe
+Byske	64.95	21.21	23/2482
+Stavsnäs	59.28	18.68	26/0120	Stavsnaes
+Tanumshede	58.72	11.33	28/1435
+Jonstorp	58.00	12.72	28/1442
+Virserum	57.32	15.58	09/0860
+Rosersberg	59.58	17.88	26/0191
+Ingelstad	56.75	14.92	12/0780
+Lenhovda	57.00	15.28	12/0760
+Forsbacka	60.62	16.88	03/2180
+Höviksnäs	58.03	11.77	28/1419	Hoeviksnaes
+Forsbacka	64.77	20.50	23/2482
+Hillerstorp	57.31	13.88	08/0617
+Östra Ljungby	56.20	13.09	27/1276	OEstra Ljungby
+Källby	58.51	13.31	28/1471	Kaellby
+Romme	60.43	15.50	10/2081
+Marielund	65.85	24.10	14/2583
+Järna	60.53	14.37	10/2021	Jaerna
+Ljungbyholm	56.63	16.17	09/0880
+Vibble	57.60	18.26	05/0980
+Bräkne-Hoby	56.23	15.12	02/1081	Braekne-Hoby
+Åsele	64.16	17.35	23/2463
+Söderfors	60.38	17.23	21/0360	Soederfors
+Ingared	57.86	12.45	28/1489
+Teckomatorp	55.87	13.08	27/1214
+Östervåla	60.18	17.18	21/0331	OEstervala
+Lammhult	57.17	14.58	12/0780
+Hästveda	56.28	13.94	27/1293	Haestveda
+Braås	57.07	15.05	12/0780
+Åled	56.75	12.93	06/1380
+Haverdal	56.72	12.67	06/1380
+Sandarne	61.26	17.15	03/2182
+Stallarholmen	59.37	17.20	18/0486
+Hemse	57.24	18.37	05/0980
+Boliden	64.87	20.38	23/2482
+Ersmark	63.88	20.32	23/2480
+Jursla	58.65	16.16	16/0581
+Gullbrandstorp	56.70	12.73	06/1380
+Långsele	63.18	17.07	24/2283
+Rinkabyholm	56.65	16.27	09/0880
+Stenstorp	58.48	15.07	16/0583
+Hälleforsnäs	59.15	16.50	18/0482	Haelleforsnaes
+Långsele	64.82	20.25	23/2482
+Garphyttan	59.30	14.95	15/1880
+Jämshög	56.23	14.52	02/1060	Jaemshoeg
+Pålsboda	59.07	15.34	15/1861
+Långshyttan	60.45	16.04	10/2083
+Hasslö	56.12	15.48	02/1080	Hassloe
+Kode	57.94	11.85	28/1482
+Marieholm	55.87	13.15	27/1285
+Trekanten	56.70	16.12	09/0880
+Söderfors	64.82	18.05	23/2481
+Öregrund	60.33	18.43	21/0382	OEregrund
+Rydaholm	56.98	14.31	08/0683
+Valla	63.55	13.80	07/2309
+Sörforsa	61.73	16.98	03/2184	Soerforsa
+Vännäsby	63.92	19.82	23/2460	Vaennaesby
+Marieholm	57.38	13.85	08/0617
+Burträsk	64.52	20.65	23/2482	Burtraesk
+Ås	63.25	14.57	07/2309
+Trönninge	56.62	12.93	06/1380	Troenninge
+Gullspång	58.99	14.10	28/1447
+Asmundtorp	55.88	12.93	27/1282
+Ekenässjön	57.49	15.02	08/0685	Ekenaessjoen
+Husum	63.33	19.17	24/2284
+Floby	58.13	13.33	28/1499
+Norrfjärden	65.42	21.50	14/2581	Norrfjaerden
+Kaxholmen	57.85	14.30	08/0680
+Bräcke	62.75	15.42	07/2305	Braecke
+Järvsö	61.72	16.17	03/2161	Jaervsoe
+Rönnäng	57.93	11.58	28/1419	Roennaeng
+Lagan	56.92	13.98	12/0781
+Bergby	60.93	17.04	03/2180
+Bredaryd	57.17	13.74	08/0683
+Hällevik	56.02	14.70	02/1083	Haellevik
+Lödöse	58.03	12.16	28/1462	Loedoese
+Järpen	63.35	13.47	07/2321	Jaerpen
+Ekeby-Almby	59.26	15.33	15/1880
+Rävlanda	57.65	12.50	28/1401	Raevlanda
+Brålanda	58.56	12.35	28/1487
+Älvkarleby	60.57	17.45	21/0319	AElvkarleby
+Backa	64.98	21.07	23/2482
+Kågeröd	56.00	13.09	27/1214	Kageroed
+Forsheda	57.16	13.83	08/0683
+Mariannelund	57.62	15.57	08/0686
+Nåntuna	59.82	17.68	21/0380
+Harplinge	56.74	12.73	06/1380
+Björkö	57.73	11.68	28/1407	Bjoerkoe
+Dorotea	64.26	16.41	23/2425
+Klintehamn	57.39	18.20	05/0980
+Valla	59.02	16.38	18/0483
+Sollebrunn	58.12	12.53	28/1489
+Hölö	59.02	17.53	26/0181	Hoeloe
+Fellingsbro	59.43	15.58	15/1885
+Ryd	56.47	14.68	12/0763
+Kimstad	58.55	15.96	16/0581
+Glimåkra	56.30	14.13	27/1256
+Jörlanda	57.99	11.83	28/1415	Joerlanda
+Gemla	56.87	14.64	12/0780
+Vrigstad	57.35	14.47	08/0684
+Myggenäs	58.06	11.75	28/1419	Myggenaes
+Blentarp	55.58	13.60	27/1265
+Donsö	57.60	11.80	28/1480	Donsoe
+Ryd	58.67	15.08	16/0583
+Djurö	59.33	18.71	26/0120	Djuroe
+Morgongåva	59.93	16.96	21/0331
+Landsbro	57.37	14.90	08/0685
+Limmared	57.54	13.36	28/1452
+Sibbhult	56.27	14.20	27/1256
+Veinge	56.55	13.07	06/1381
+Ödsmål	58.10	11.85	28/1415	OEdsmal
+Vattholma	60.02	17.73	21/0380
+Dals Långed	58.93	12.31	28/1460
+Barkarö	59.55	16.51	25/1980	Barkaroe
+Lövstalöt	59.96	17.58	21/0380	Loevstaloet
+Anneberg	60.24	18.42	21/0382
+Färila	61.80	15.84	03/2161	Faerila
+Önnestad	56.06	14.02	27/1290	OEnnestad
+Hanaskog	56.16	14.09	27/1256
+Rydsgård	55.47	13.59	27/1264
+Odensbacken	59.17	15.53	15/1880
+Älmsta	59.97	18.80	26/0188	AElmsta
+Nolvik	57.77	11.83	28/1480
+Stöpen	58.48	13.87	28/1496	Stoepen
+Timmernabben	56.97	16.43	09/0861
+Målilla	57.39	15.81	09/0860
+Åmotfors	59.76	12.36	22/1730
+Svärdsjö	60.74	15.90	10/2080	Svaerdsjoe
+Ramnäs	59.77	16.20	25/1907	Ramnaes
+Degeberga	55.83	14.08	27/1290
+Diseröd	57.93	12.03	28/1482	Diseroed
+Hestra	57.44	13.60	08/0662
+Hestra	57.92	14.58	08/0604
+Sturkö	56.08	15.70	02/1080	Sturkoe
+Styrsö	57.62	11.79	28/1480	Styrsoe
+Gantofta	55.99	12.80	27/1283
+Åsbro	59.00	15.05	15/1882
+Mjällby	56.05	14.68	02/1083	Mjaellby
+Västra Hagen	57.42	11.94	06/1384	Vaestra Hagen
+Näsum	56.18	14.50	27/1272	Naesum
+Täfteå	63.84	20.48	23/2480	Taeftea
+Örsundsbro	59.73	17.30	21/0381	OErsundsbro
+Smygehamn	55.34	13.37	27/1287
+Bergsjö	61.98	17.06	03/2132	Bergsjoe
+Smögen	58.36	11.22	28/1427	Smoegen
+Mörtnäs	59.32	18.44	26/0120
+Reftele	57.17	13.59	08/0662
+Kvänum	58.30	13.18	28/1470	Kvaenum
+Siljansnäs	60.78	14.85	10/2029	Siljansnaes
+Mjällby	56.68	12.77	06/1380
+Ärla	59.28	16.68	18/0484	AErla
+Bor	57.12	14.17	08/0683
+Roknäs	65.35	21.20	14/2581	Roknaes
+Skivarp	55.42	13.57	27/1264
+Hova	58.85	14.22	28/1447
+Köpingebro	55.46	13.93	27/1286	Koepingebro
+Löberöd	55.78	13.52	27/1267	Loeberoed
+Norra Åsum	55.98	14.15	27/1290
+Torup	56.96	13.08	06/1315
+Björneborg	59.24	14.25	22/1781	Bjoerneborg
+Ankarsrum	57.70	16.33	09/0883
+Berg	58.49	15.53	16/0580
+Annelund	57.99	13.07	28/1466
+Gustav Adolf	56.02	14.25	27/1290
+Töcksfors	59.51	11.84	22/1765	Toecksfors
+Knäred	56.52	13.32	06/1381	Knaered
+Sätila	57.54	12.43	28/1463	Saetila
+Strövelstorp	56.17	12.84	27/1292	Stroevelstorp
+Långvik	59.25	18.52	26/0120
+Horred	57.35	12.48	28/1463
+Bredbyn	63.45	18.11	24/2284
+Nolby	62.29	17.37	24/2281
+Gagnef	60.60	15.08	10/2026
+Gnarp	62.05	17.26	03/2132
+Hölö	59.28	18.67	26/0120
+Kilafors	61.23	16.57	03/2183
+Köpmanholmen	63.17	18.57	24/2284	Koepmanholmen
+Karlholmsbruk	60.52	17.63	21/0360
+Vikarbyn	60.92	15.02	10/2031
+Stehag	55.90	13.40	27/1285
+Marieberg	60.23	18.50	21/0382
+Brunn	59.28	18.43	26/0120
+Sorsele	65.53	17.54	23/2422
+Saxtorpsskogen	55.83	12.94	27/1282
+Tärnsjö	60.15	16.93	21/0331	Taernsjoe
+Överum	57.99	16.31	09/0883	OEverum
+Axvall	58.38	13.57	28/1495
+Hököpinge	55.49	13.01	27/1233	Hoekoepinge
+Blidö	59.62	18.89	26/0188	Blidoe
+Sätofta	55.92	13.55	27/1267
+Skegrie	55.41	13.08	27/1287
+Gusum	58.27	16.50	16/0563
+Lindholmen	59.58	18.10	26/0115
+Södra Vi	57.74	15.79	09/0884	Soedra Vi
+Hortlax	65.28	21.41	14/2581
+Horndal	60.30	16.42	10/2084
+Lit	63.32	14.85	07/2380
+Hammarstrand	63.11	16.35	07/2303
+Steninge	56.77	12.63	06/1380
+Billingsfors	58.98	12.25	28/1460
+Rindö	59.40	18.39	26/0187	Rindoe
+Påskallavik	57.17	16.45	09/0882
+Ås	63.37	16.58	24/2283
+Hjärnarp	56.32	12.92	27/1292	Hjaernarp
+Svalsta	58.74	16.87	18/0480
+Gärsnäs	55.55	14.18	27/1291	Gaersnaes
+Enhagen-Ekbacken	59.57	16.53	25/1980
+Mölnbo	59.05	17.42	26/0181	Moelnbo
+Malmbäck	57.58	14.46	08/0682	Malmbaeck
+Länghem	57.60	13.23	28/1452	Laenghem
+Ornäs	60.51	15.54	10/2081	Ornaes
+Glommen	56.93	12.35	06
+Sköllersta	59.14	15.34	15/1861	Skoellersta
+Torekov	56.42	12.63	27/1278
+Hedesunda	60.40	17.00	03/2180
+Valje	56.06	14.54	27/1272
+Angered	57.79	12.10	28/1480
+Nyhammar	60.28	14.97	10/2085
+Skottsund	62.29	17.39	24/2281
+Töre	65.91	22.65	14/2514	Toere
+Billeberga	55.88	13.00	27/1214
+Grebo	58.30	15.87	16/0561
+Mölltorp	58.50	14.40	28/1446	Moelltorp
+Hammerdal	63.58	15.37	07/2313
+Tormestorp	56.11	13.75	27/1293
+Björboholm	57.87	12.33	28/1441	Bjoerboholm
+Ellös	58.18	11.47	28/1421	Elloes
+Överkalix	66.33	22.84	14/2513	OEverkalix
+Vinninga	58.45	13.27	28/1494
+Grillby	59.63	17.26	21/0381
+Gunnebo	57.72	16.53	09/0883
+Bergkvara	56.39	16.07	09/0834
+Dingtuna	59.57	16.39	25/1980
+Ekshärad	60.17	13.50	22/1783	Ekshaerad
+Stockaryd	57.32	14.59	08/0684
+Olstorp	57.82	12.28	28/1441
+Olstorp	58.82	16.63	18/0480
+Färlöv	56.07	14.08	27/1290	Faerloev
+Kristdala	57.40	16.20	09/0882
+Tjuvkil	57.90	11.73	28/1482
+Årsunda	60.52	16.73	03/2181
+Storebro	57.58	15.85	09/0884
+Slottsbron	59.32	13.10	22/1764
+Göta	58.11	12.15	28/1462	Goeta
+Rolfs	65.85	23.12	14/2514
+Bjurholm	63.93	19.21	23/2403
+Svaneholm	57.62	12.82	28/1490
+Kyrkhult	56.55	13.27	06/1381
+Kungsgården	63.00	17.83	24/2282
+Hummelsta	59.63	16.94	21/0381
+Rydboholm	57.65	12.88	28/1490
+Flyinge	55.75	13.37	27/1285
+Slöinge	56.85	12.68	06/1382	Sloeinge
+Svartvik	62.59	17.91	24/2280
+Alvik	59.33	17.98	26/0180
+Ekeby	59.25	17.52	26/0181
+Tidan	58.57	14.00	28/1496
+Nolvik	57.78	11.82	28/1480
+Våxtorp	56.42	13.12	06/1381
+Ankarsvik	62.37	17.41	24/2281
+Nälden	63.35	14.25	07/2309	Naelden
+Kosta	56.84	15.40	12/0761
+Kyrkhult	56.35	14.58	02/1060
+Tuolluvaara	67.85	20.33	14/2584
+Borrby	55.46	14.18	27/1291
+Skillinge	55.47	14.28	27/1291
+Söderbärke	60.07	15.56	10/2061	Soederbaerke
+Listerby	56.20	15.40	02/1081
+Norrsundet	60.95	17.13	03/2180
+Tångaberg	57.17	12.23	06/1383
+Ramsele	64.07	19.55	23/2404
+Kinnarp	58.08	13.52	28/1499
+Söderala	61.28	16.97	03/2182
+Vedum	58.17	12.98	28/1470
+Färnäs	61.00	14.63	10/2062
+Funäsdalen	62.55	12.54	07/2361	Funaesdalen
+Gärsnäs	59.42	12.90	22/1785
+Väckelsång	56.63	14.92	12/0763	Vaeckelsang
+Everöd	55.90	14.10	27/1290	Everoed
+Åbyggeby	60.73	17.12	03/2180
+Indal	62.58	17.10	24/2281
+Kvibille	56.78	12.83	06/1380
+Lesjöfors	59.98	14.18	22/1782	Lesjoefors
+Skogsby	56.64	16.52	09/0840
+Slite	57.70	18.80	05/0980
+Nyland	64.82	20.77	23/2482
+Parksidan	59.28	17.85	26/0125
+Söderåkra	56.45	16.07	09/0834	Soederakra
+Urshult	56.53	14.78	12/0763
+Grevie	56.39	12.78	27/1278
+Viby	60.10	17.20	21/0331
+Burseryd	57.20	13.28	08/0662
+Jonsered	57.75	12.17	28/1402
+Sjövik	57.92	12.37	28/1441	Sjoevik
+Älandsbro	62.68	17.84	24/2280	AElandsbro
+Gärds Köpinge	55.93	14.15	27/1290	Gaerds Koepinge
+Råby	59.53	17.50	21/0305
+Sundborn	60.65	15.77	10/2080
+Svarte	55.43	13.71	27/1286
+Tollered	57.82	12.42	28/1441
+Brännö	57.65	11.78	28/1480	Braennoe
+Hållsta	59.29	16.45	18/0484
+Ljungaverk	62.49	16.04	24/2260
+Svenstavik	62.77	14.44	07/2326
+Kjulaås	59.38	16.67	18/0484
+Varekil	58.12	11.71	28/1421
+Målsryd	57.68	13.05	28/1490
+Näsviken	61.77	16.87	03/2184	Naesviken
+Lundsbrunn	58.47	13.45	28/1471
+Fjärdhundra	59.78	16.92	21/0381	Fjaerdhundra
+Dingersjö	62.27	17.38	24/2281
+Diö	56.63	14.22	12/0765	Dioe
+Roma	57.50	18.46	05/0980
+Dingle	58.53	11.58	28/1430
+Mosås	59.20	15.13	15/1880
+Rockneby	56.80	16.35	09/0880
+Österbymo	57.82	15.27	16/0512	OEsterbymo
+Rutvik	65.67	22.09	14/2580
+Kivik	55.69	14.22	27/1291
+Timmersdala	58.53	13.75	28/1496
+Nyland	63.01	17.76	24/2282
+Sjövik	60.15	16.32	10/2084
+Antnäs	65.55	21.84	14/2580	Antnaes
+Rejmyre	58.83	15.92	16/0562
+Ullervad	58.67	13.87	28/1493
+Frufällan	57.78	12.97	28/1490
+Dals Rostock	58.72	12.35	28/1461
+Norra Bro	59.22	15.25	15/1880
+Hammenhög	55.50	14.15	27/1291	Hammenhoeg
+Råby	60.10	16.37	10/2084
+Ersmark	64.85	20.90	23/2482
+Tällberg	60.82	15.00	10/2029	Taellberg
+Bredsand	59.58	17.07	21/0381
+Röstånga	56.00	13.28	27/1214	Roestanga
+Aröd	57.97	11.78	28/1482	Aroed
+Junsele	63.70	16.88	24/2283
+Torsåker	63.07	17.75	24/2282
+Lilla Tjärby	56.53	13.06	06/1381	Lilla Tjaerby
+Hagby	56.55	16.19	09/0880
+Kåhög	57.75	12.15	28/1402	Kahoeg
+Gimåt	63.32	18.72	24/2284
+Tystberga	58.85	17.23	18/0480
+Östansjö	59.05	14.98	15/1861	OEstansjoe
+Östra Husby	58.58	16.55	16/0581	OEstra Husby
+Dösjebro	55.82	13.03	27/1261	Doesjebro
+Tollered	57.95	12.10	28/1440
+Algutsrum	56.68	16.53	09/0840
+Östansjö	66.09	17.52	14/2506
+Härryda	57.65	12.36	28/1401	Haerryda
+Sollerön	60.92	14.62	10/2062	Solleroen
+Burseryd	57.37	14.78	08/0684
+Bönan	60.74	17.31	03/2180	Boenan
+Grythyttan	59.71	14.53	15/1863
+Viksäter	59.24	17.61	26/0181	Viksaeter
+Ramsele	63.54	16.47	24/2283
+Mörlunda	57.32	15.85	09/0860	Moerlunda
+Karby	59.56	18.22	26/0115
+Vretstorp	59.03	14.87	15/1861
+Fjällbacka	58.60	11.28	28/1435	Fjaellbacka
+Ransta	59.81	16.64	25/1981
+Njutånger	61.61	17.06	03/2184
+Torsåker	60.51	16.47	03/2104
+Trönninge	57.14	12.29	06/1383
+Fors	63.42	18.58	24/2284
+Karby	60.15	17.58	21/0360
+Skillinge	59.42	16.12	25/1960
+Enviken	60.80	15.78	10/2080
+Vikmanshyttan	60.30	15.83	10/2083
+Björnlunda	59.06	17.16	18/0461	Bjoernlunda
+Hede	62.41	13.51	07/2361
+Alstermo	56.97	15.65	12/0760
+Anneberg	57.72	14.81	08/0682
+Våmhus	61.11	14.47	10/2062
+Fårösund	57.86	19.06	05/0980	Faroesund
+Tjörnarp	56.00	13.63	27/1267	Tjoernarp
+Mellansel	63.43	18.32	24/2284
+Västra Ingelstad	55.49	13.11	27/1233	Vaestra Ingelstad
+Nyborg	65.78	23.20	14/2514
+Unnaryd	56.95	13.52	06/1315
+Essvik	62.32	17.39	24/2281
+Koskullskulle	67.18	20.75	14/2523
+Almunge	59.88	18.05	21/0380
+Hällevadsholm	58.58	11.54	28/1430	Haellevadsholm
+Arkelstorp	56.17	14.29	27/1290
+Norje	56.12	14.67	02/1083
+Vollsjö	55.70	13.79	27/1265	Vollsjoe
+Fjällbacka	59.05	12.57	28/1492
+Åbytorp	59.13	15.07	15/1881
+Lövånger	64.37	21.30	23/2482	Loevanger
+Rundvik	63.53	19.43	23/2401
+Stora Levene	58.32	12.93	28/1470
+Björnås	56.12	12.97	27/1260	Bjoernas
+Hållsta	63.00	14.97	07/2380
+Hörvik	56.04	14.76	02/1083	Hoervik
+Sexdrega	57.58	13.12	28/1465
+Bergshammar	58.74	16.91	18/0480
+Stora Mellösa	59.22	15.50	15/1880	Stora Melloesa
+Vallåkra	55.96	12.86	27/1283
+Tureholm	59.32	17.72	26/0125
+Mora	60.40	15.60	10/2082
+Ålem	56.95	16.38	09/0861
+Vittangi	67.68	21.64	14/2584
+Järpås	58.38	12.97	28/1494	Jaerpas
+Sommen	58.13	14.97	08/0687
+Östra Karup	56.43	12.94	27/1278	OEstra Karup
+Lekeryd	57.77	14.40	08/0680
+Nykroppa	59.62	14.30	22/1782
+Timmele	57.86	13.43	28/1491
+Ölmanäs	57.36	12.09	06/1384
+Skavkulla	56.18	15.52	02/1080
+Holsbybrunn	57.43	15.20	08/0685
+Mörsil	63.31	13.66	07/2321	Moersil
+Harlösa	55.72	13.53	27/1285	Harloesa
+Högsjö	62.52	17.09	24/2281
+Nävekvarn	58.63	16.80	18/0480	Naevekvarn
+Glanshammar	59.32	15.40	15/1880
+Villshärad	56.69	12.70	06/1380	Villshaerad
+Jörn	65.06	20.04	23/2482	Joern
+Vintrie	55.55	12.97	27/1280
+Åbyggeby	60.92	16.65	03/2101
+Kungsgården	60.60	16.62	03/2181
+Ytternäs	59.78	17.60	21/0380	Ytternaes
+Säve	57.80	11.92	28/1480
+Vessigebro	56.98	12.65	06/1382
+Arkelstorp	56.20	13.82	27/1293
+Fors	60.21	16.31	10/2084
+Alvik	65.52	21.77	14/2580
+Grevie	56.37	12.80	27/1278
+Steninge	59.60	17.80	26/0191
+Sälen	61.15	13.27	10/2023	Saelen
+Rinkaby	55.98	14.27	27/1290
+Johannishus	56.22	15.42	02/1081
+Orrefors	56.84	15.75	09/0881
+Väröbacka	57.25	12.18	06/1383	Vaeroebacka
+Holm	56.74	12.85	06/1380
+Sylta	59.48	17.72	26/0139
+Sylta	59.53	15.98	25/1983
+Östra Grevie	55.47	13.13	27/1233	OEstra Grevie
+Abbekås	55.40	13.60	27/1264
+Gällö	62.91	15.23	07/2305	Gaelloe
+Segersäng	59.03	17.93	26/0192	Segersaeng
+Alster	59.40	13.61	22/1780
+Vedevåg	59.53	15.29	15/1885
+Älvnäs	59.28	17.77	26/0125	AElvnaes
+Ronnebyhamn	56.18	15.30	02/1081
+Ramvik	62.82	17.85	24/2280
+Åsensbruk	58.80	12.42	28/1461
+Ardala	58.36	13.34	28/1495
+Dvärsätt	63.32	14.47	07/2309	Dvaersaett
+Högsäter	59.90	11.98	22/1730	Hoegsaeter
+Ludvigsborg	55.90	13.60	27/1266
+Trönningenäs	57.14	12.23	06/1383	Troenningenaes
+Nusnäs	60.97	14.63	10/2062	Nusnaes
+Tomtebo	63.80	20.37	23/2480
+Vidja	59.20	18.07	26/0126
+Idala	55.62	13.50	27/1281
+Åsljunga	56.32	13.37	27/1257
+Skee	58.93	11.27	28/1486
+Dalstorp	57.60	13.52	28/1452
+Sparreholm	59.07	16.82	18/0482
+Kattarp	56.14	12.78	27/1283
+Oskar-Fredriksborg	59.40	18.43	26/0187
+Korsberga	57.30	15.13	08/0685
+Figeholm	57.37	16.55	09/0882
+Stidsvig	56.20	13.13	27/1276
+Stoby	56.18	13.83	27/1293
+Myresjö	57.39	14.96	08/0685	Myresjoe
+Latorpsbruk	59.27	14.98	15/1880
+Ljung	57.99	13.06	28/1466
+Barnarp	57.70	14.18	08/0680
+Allerum	56.12	12.69	27/1283
+Ljunga	58.52	16.35	16/0581
+Edsvalla	59.43	13.21	22/1780
+Skärplinge	60.47	17.77	21/0360	Skaerplinge
+Bergvik	61.25	16.83	03/2182
+Brösarp	55.72	14.10	27/1270	Broesarp
+Sörvik	64.13	15.72	07/2313
+Bottnaryd	57.77	13.83	08/0680
+Fredriksberg	60.13	14.38	10/2085
+Fliseryd	57.13	16.27	09/0861
+Harbo	60.10	17.20	21/0331
+Arild	56.27	12.57	27/1284
+Berga	57.22	16.03	09/0821
+Torsång	60.47	15.57	10/2081
+Jössefors	59.67	12.50	22/1784	Joessefors
+Bäckefors	58.80	12.16	28/1460	Baeckefors
+Fridlevstad	56.27	15.53	02/1080
+Kungsberga	59.40	17.63	26/0125
+Hamburgsund	58.55	11.27	28/1435
+Idre	61.86	12.71	10/2039
+Sandhem	58.02	13.48	28/1499
+Knutby	59.91	18.27	21/0380
+Skepparkroken	56.29	12.80	27
+Stöde	62.42	16.59	24/2281	Stoede
+Floda	60.51	14.79	10/2026
+Länna	59.87	17.95	21/0380	Laenna
+Rinkaby	59.47	15.58	15/1885
+Sörvik	60.18	15.16	10/2085	Soervik
+Ullared	57.13	12.72	06/1382
+Furuvik	60.65	17.33	03/2180
+Häradsbygden	60.70	15.03	10/2029	Haeradsbygden
+Stora Vika	58.96	17.79	26/0192
+Grimsås	57.48	13.55	28/1452
+Valskog	59.44	15.94	25/1960
+Högsjö	59.03	15.67	18/0428	Hoegsjoe
+Ryssby	56.87	14.17	12/0781
+Barsebäck	55.77	12.95	27/1261	Barsebaeck
+Djurmo	60.55	15.18	10/2026
+Filsbäck	58.49	13.25	28/1494	Filsbaeck
+Ryssby	57.72	14.65	08/0682
+Sandskogen	55.76	12.98	27/1261
+Glommen	57.93	12.35	06
+Åryd	56.83	14.98	12/0780
+Otterbäcken	58.95	14.03	28/1447	Otterbaecken
+Lotorp	58.73	15.83	16/0562
+Sköldinge	59.03	16.45	18/0483	Skoeldinge
+Fagersanna	58.47	14.30	28/1472
+Hällekis	58.63	13.44	28/1471	Haellekis
+Vuollerim	66.43	20.62	14/2510
+Silverdalen	57.54	15.75	09/0860
+Eldsberga	56.60	13.00	06/1380
+Frånö	62.91	17.85	24/2282
+Årnäs	57.21	12.21	06/1383	Arnaes
+Strömsholm	59.53	16.24	25/1961	Stroemsholm
+Särna	61.69	13.14	10/2039	Saerna
+Hällaryd	56.20	14.95	02/1082	Haellaryd
+Sandhem	57.98	13.77	08/0642
+Sjörröd	56.28	13.92	27/1293
+Gyttorp	59.51	14.97	15/1884
+Månkarbo	60.23	17.46	21/0360
+Koppom	59.70	12.15	22/1730
+Gullbranna	56.59	12.95	06/1380
+Edane	59.63	12.83	22/1784
+Sankt Olof	55.63	14.13	27/1291
+Hyssna	57.56	12.54	28/1463
+Lidhult	56.83	13.43	12/0781
+Påryd	56.57	15.92	09/0880
+Stensjön	64.98	21.10	23/2482	Stensjoen
+Rot	61.25	14.03	10/2039
+Varnhem	58.38	13.65	28/1495
+Björke	60.77	17.20	03/2180	Bjoerke
+Väjern	58.38	11.27	28/1427
+Björbo	60.46	14.72	10/2026	Bjoerbo
+Hok	57.52	14.28	08/0665
+Vissefjärda	56.53	15.58	09/0862	Vissefjaerda
+Bäsna	60.53	15.20	10/2026	Baesna
+Traryd	56.58	13.75	12/0767
+Vallberga	56.47	13.02	06/1381
+Genevad	56.57	13.03	06/1381
+Ruda	57.11	16.11	09/0821
+Ölsta	59.40	17.65	26/0125	OElsta
+Dalum	57.90	13.46	28/1491
+Hagby	59.80	17.37	21/0380
+Hoting	64.11	16.21	07/2313
+Igelstorp	58.40	13.97	28/1496
+Simlångsdalen	56.72	13.13	06/1380
+Vallargärdet	59.48	13.59	22/1780	Vallargaerdet
+Grundsund	58.21	11.42	28/1484
+Moholm	58.61	14.04	28/1473
+Forsby	60.72	17.13	03/2180
+Öbonäs	58.54	16.19	16/0581	OEbonaes
+Enånger	61.55	17.01	03/2184
+Hökerum	57.84	13.28	28/1491	Hoekerum
+Lugnås	58.64	13.70	28/1493
+Väring	58.50	13.97	28/1496	Vaering
+Frändefors	58.50	12.28	28/1487	Fraendefors
+Hillared	57.63	13.15	28/1465
+Duved	63.40	12.87	07/2321
+Lucksta	62.30	17.05	24/2281
+Tällberg	64.98	20.80	23/2482
+Lövestad	55.65	13.89	27/1265	Loevestad
+Skyttorp	60.08	17.73	21/0380
+Skällinge	57.18	12.47	06/1383	Skaellinge
+Lidhult	57.95	15.40	16/0512
+Mölle	56.28	12.50	27/1284	Moelle
+Tomtebo	60.42	15.72	10/2082
+Björnänge	63.38	13.13	07/2321	Bjoernaenge
+Fotö	57.67	11.66	28	Fotoe
+Vrena	58.86	16.70	18/0480
+Raksta	59.22	18.30	26/0138
+Tofta	57.49	18.13	05/0980
+Domsten	56.12	12.61	27/1283
+Kläppa	57.36	12.16	06/1384	Klaeppa
+Tumlehed	57.73	11.74	28/1480
+Grimslöv	56.73	14.53	12/0764	Grimsloev
+Ånäset	65.45	20.88	14/2581
+Saxdalen	60.15	14.99	10/2085
+Uddeholm	60.02	13.62	22/1783
+Hällberga	59.32	16.60	18/0484	Haellberga
+Olsfors	57.69	12.70	28/1490
+Finja	56.17	13.68	27/1293
+Värsås	58.35	14.05	28/1496	Vaersas
+Löderup	55.43	14.12	27/1286	Loederup
+Sunnansjö	60.22	14.95	10/2085	Sunnansjoe
+Gunsta	59.85	17.83	21/0380
+Tobo	60.26	17.66	21/0360
+Timsfors	56.48	13.58	12/0767
+Åsarp	58.02	13.57	28/1499
+Ruda	58.63	15.77	16/0581
+Tallåsen	64.30	18.83	23/2481
+Jukkasjärvi	67.85	20.62	14/2584	Jukkasjaervi
+Vinberg	56.95	12.54	06/1382
+Ringarum	58.33	16.45	16/0563
+Kärna	57.85	11.78	28/1482	Kaerna
+Ånäset	64.27	21.05	23/2409	Anaeset
+Bensbyn	65.64	22.24	14/2580
+Överhörnäs	63.29	18.58	24/2284
+Fanbyn	62.41	16.59	24/2281
+Stugun	63.17	15.60	07/2303
+Jönåker	58.74	16.72	18/0480	Joenaker
+Rydbo	59.46	18.19	26/0117
+Killeberg	56.48	14.10	27/1273
+Guojkkasuoluoj	65.65	18.10	14/2506
+Risögrund	65.81	23.24	14/2514	Risoegrund
+Slaka	58.37	15.55	16/0580
+Harmånger	61.93	17.22	03/2132
+Svartå	65.03	20.77	23/2482
+Velanda	58.23	12.31	28/1488
+Måttsund	65.55	21.90	14/2580
+Sunningen	58.33	11.83	28/1485
+Ödeborg	58.55	11.97	28/1439	OEdeborg
+Hammarslund	56.02	14.19	27/1290
+Hälsö	57.73	11.66	28/1407	Haelsoe
+Kvisljungeby	57.75	11.83	28/1480
+Skruv	56.68	15.37	12/0761
+Tallåsen	61.87	16.02	03/2161
+Rörvik	57.24	14.58	08/0684	Roervik
+Vika	60.51	15.72	10/2080
+Piperskärr	57.78	16.63	09/0883	Piperskaerr
+Edsbro	59.89	18.49	26/0188
+Boda	60.25	18.38	21/0382
+Innertavle	63.81	20.41	23/2480
+Backa	60.92	15.10	10/2031
+Finnerödja	58.93	14.43	15/1860	Finneroedja
+Vegby	57.68	13.38	28/1491
+Jävre	65.15	21.48	14/2581	Jaevre
+Malungsfors	60.73	13.55	10/2023
+Undersåker	63.32	13.25	07/2321
+Väderstad	58.32	14.92	16/0586	Vaederstad
+Bergshamra	59.63	18.63	26/0188
+Upphärad	58.16	12.30	28/1488	Upphaerad
+Fanbyn	63.37	19.20	24/2284
+Klövedal	58.03	11.58	28/1419	Kloevedal
+Norsholm	58.51	15.97	16/0581
+Vittinge	59.90	17.07	21/0331
+Yngsjö	55.88	14.24	27/1290	Yngsjoe
+Ammenäs	58.31	11.83	28/1485	Ammenaes
+Sandhult	57.77	12.82	28/1490
+Vattjom	62.37	17.00	24/2281
+Velanda	59.20	15.07	15/1880
+Löttorp	57.17	16.98	09/0885	Loettorp
+Kurland	55.38	13.08	27/1287
+Torhamn	56.10	15.83	02/1080
+Lerdala	58.48	13.71	28/1496
+Sunnansjö	64.09	19.35	23/2404
+Ödsmål	58.72	11.48	28/1435
+Gräddö	59.77	19.03	26/0188	Graeddoe
+Rörvik	59.90	18.90	26/0188
+Stjärnhov	59.08	17.00	18/0461	Stjaernhov
+Hällaryd	57.47	15.17	08/0685
+Överhärde	60.62	16.97	03/2180	OEverhaerde
+Sågmyra	60.72	15.28	10/2029
+Västra Karup	56.42	12.75	27/1278	Vaestra Karup
+Grödby	59.05	17.88	26/0192	Groedby
+Mellösa	59.20	15.50	15/1880
+Sjötorp	59.48	14.25	22/1760
+Mohed	61.30	16.81	03/2182
+Vemdalen	62.45	13.87	07/2361
+Klagstorp	55.39	13.37	27/1287
+Tving	56.31	15.47	02/1080
+Horn	59.50	16.28	25/1980
+Klingsta	62.33	17.22	24/2281
+Kyrkesund	58.02	11.52	28/1419
+Selja	61.02	14.47	10/2062
+Hamrångefjärden	60.90	17.07	03/2180
+Öxeryd	57.74	12.28	28/1441	OExeryd
+Horn	57.90	15.83	16/0513
+Medle	64.74	20.73	23/2482
+Sangis	65.86	23.50	14/2514
+Ölmbrotorp	59.39	15.24	15/1880	OElmbrotorp
+Hasslarp	56.13	12.82	27/1283
+Linneryd	57.40	14.15	08/0665
+Blidsberg	57.93	13.48	28/1491
+Överlida	57.35	12.90	28/1465	OEverlida
+Gessie Villastad	55.50	12.96	27/1233
+Gåvsta	59.94	17.88	21/0380
+Korpilombolo	66.85	23.06	14/2521
+Långås	56.98	12.45	06/1382
+Bengtsheden	60.71	15.87	10/2080
+Ostvik	64.88	21.07	23/2482
+Rolfstorp	57.15	12.45	06/1383
+Gällstad	57.67	13.43	28/1491	Gaellstad
+Långvik	66.12	22.23	14/2580
+Backe	63.82	16.40	07/2313
+Åshammar	60.64	16.56	03/2181
+Mullhyttan	59.15	14.68	15/1814
+Ytterhogdal	62.17	14.94	07/2361
+Hammarby	60.54	16.57	03/2181
+Västerfärnebo	59.95	16.28	25/1981	Vaesterfaernebo
+Marielund	59.25	17.18	18/0486
+Nogersund	56.00	14.73	02
+Hackås	62.92	14.52	07/2326
+Liatorp	56.67	14.27	12/0765
+Ucklum	58.08	11.95	28/1415
+Friggesund	61.90	16.55	03/2184
+Linghed	60.78	15.85	10/2080
+Vartofta	58.10	13.63	28/1499
+Boda	61.02	15.22	10/2031
+Österby	57.72	18.80	05/0980	OEsterby
+Näsåker	63.44	16.90	24/2283	Naesaker
+Vidsel	65.84	20.52	14/2560
+Forssjö	58.95	16.29	18/0483	Forssjoe
+Strömsfors	58.68	16.33	16/0581	Stroemsfors
+Onslunda	55.60	14.05	27/1270
+Svanberga	59.84	18.67	26/0188
+Vassmolösa	56.60	16.17	09/0880	Vassmoloesa
+Östnor	61.03	14.48	10/2062
+Baggetorp	59.15	14.63	15/1814
+Väse	59.38	13.85	22/1780	Vaese
+Tjällmo	58.72	15.35	16/0583	Tjaellmo
+Gualöv	56.05	14.42	27/1272	Gualoev
+Lögdeå	63.55	19.39	23/2401	Loegdea
+Skruv	57.15	15.17	12/0760
+Strömma	59.71	19.00	26/0188
+Garpenberg	60.32	16.20	10/2083
+Järlåsa	59.88	17.20	21/0380	Jaerlasa
+Björketorp	57.43	12.53	28/1463	Bjoerketorp
+Bygdeå	64.06	20.86	23/2409
+Kortebo	57.82	14.15	08/0680
+Skottorp	56.45	12.96	06/1381
+Björkvik	65.50	15.57	23/2421
+Föllinge	63.67	14.62	07/2309	Foellinge
+Bestorp	58.23	15.73	16/0580
+Bie	59.09	16.21	18/0483
+Järnforsen	57.42	15.62	09/0860	Jaernforsen
+Härad	59.36	16.90	18/0486	Haerad
+Mellösa	59.10	16.55	18/0482	Melloesa
+Annelund	60.00	16.03	25/1962
+Askeby	58.41	15.85	16/0580
+Gullringen	57.80	15.70	09/0884
+Kårsta	59.66	18.27	26/0115
+Hoverberg	62.81	14.45	07/2326
+Alafors	57.93	12.08	28/1440
+Bollmora	59.24	18.23	26/0138
+Rönninge	59.20	17.73	26/0128
+St Lars	55.69	13.18	27/1281

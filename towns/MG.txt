@@ -1,0 +1,268 @@
+=11	Analamanga
+=11/11103	Ambohidratrimo District
+=11/11104	Ankazobe District
+=11/11106	Manjakandriana
+=11/11107	Anjozorobe
+=11/11115	Andramasina District
+=12	Vakinankaratra
+=12/12108	Antsirabe I District
+=12/12109	Betafo District
+=12/12110	Ambatolampy
+=12/12114	Antanifotsy
+=12/12116	Faratsiho
+=12/12118	Antsirabe II
+=13	Itasy
+=13/13105	Arivonimamo
+=13/13112	Miarinarivo
+=13/13113	Soavinandriana
+=14	Bongolava
+=14/14111	Tsiroanomandidy
+=14/14119	Fenoarivobe
+=21	Upper Matsiatra
+=21/21201	Fianarantsoa I
+=21/21205	Ambalavao
+=21/21208	Ambohimahasoa
+=21/21219	Ikalamavony
+=21/21220	Lalangina
+=22	Amoron'i Mania
+=22/22202	Ambatofinandrahana District
+=22/22203	Ambositra District
+=22/22204	Fandriana District
+=24	Ihorombe
+=24/24216	Ihosy
+=24/24218	Ivohibe
+=25	Atsimo-Atsinanana
+=25/25213	Farafangana District
+=25/25214	Vangaindrano District
+=25/25217	Vondrozo
+=26	Fitovinany Region
+=26/23210	Manakara
+=26/23211	Ikongo
+=26/23212	Vohipeno
+=27	Vatovavy Region
+=27/23206	Ifanadiana
+=27/23207	Nosy-Varika
+=27/23209	Mananjary
+=31	Atsinanana
+=31/31301	Toamasina I
+=31/31306	Brickaville
+=31/31307	Vatomandry
+=31/31308	Mahanoro
+=31/31309	Marolambo
+=31/31310	Toamasina II
+=32	Analanjirofo
+=32/32303	Maroantsetra District
+=32/32304	Mananara Nord District
+=32/32305	Fenerive Est
+=32/32315	Vavatenina District
+=32/32318	Soanierana Ivongo
+=33	Alaotra Mangoro
+=33/33312	Amparafaravola District
+=33/33313	Ambatondrazaka District
+=33/33314	Moramanga District
+=33/33316	Andilamena District
+=41	Boeny
+=41/41401	Mahajanga I
+=41/41403	Soalala
+=41/41405	Ambato Boeni
+=41/41406	Marovoay District
+=42	Sofia
+=42/42409	Port-Berge (Boriziny-Vaovao)
+=42/42410	Mandritsara
+=42/42411	Analalava
+=42/42412	Befandriana Nord
+=42/42413	Antsohihy
+=42/42414	Bealanana District
+=42/42423	Mampikony
+=43	Betsiboka
+=43/43404	Maevatanana
+=43/43408	Tsaratanana
+=44	Melaky
+=44/44402	Besalampy
+=44/44420	Antsalova
+=44/44421	Maintirano
+=51	Atsimo-Andrefana
+=51/51501	Toliara I District
+=51/51503	Beroroha District
+=51/51504	Morombe District
+=51/51505	Ankazoabo District
+=51/51506	Betioky District
+=51/51507	Ampanihy District
+=51/51512	Sakaraha District
+=51/51520	Toliara II District
+=52	Androy
+=52/52513	Beloha District
+=52/52514	Tsihombe
+=52/52516	Ambovombe District
+=52/52518	Bekily District
+=53	Anosy
+=53/53515	Taolagnaro
+=53/53517	Betroka District
+=53/53519	Amboasary District
+=54	Menabe
+=54/54502	Manja District
+=54/54508	Morondava District
+=54/54510	Belo Sur Tsiribihina
+=54/54511	Miandrivazo District
+=71	Diana
+=71/71713	Antsiranana II
+=71/71715	Antsiranana I
+=71/71717	Ambilobe
+=71/71718	Nosy Be
+=71/71719	Ambanja
+=72	Sava
+=72/72710	Antalaha
+=72/72711	Sambava
+=72/72712	Andapa District
+Antananarivo	-18.91	47.54	11	Antananarifo|Antananarivu|Antananariwo|Antananaryvas|Antananaryvu|Antananarywa|Antenenerivo|Tana|Tananaribe|Tananarive|an ta na na li fu|anatananaribho|anrananarivea|antananalibo|antananaribho|antananaribo|antananarivho|antananaryfw|antananaryww|atananarivo|ta na na li fu|xan ta nana ri wo
+Toamasina	-18.15	49.40	31/31301	Tamatave|Tuamasina|to'amasina|touamashina|tu a ma xi na|twamasyna|twamsyna|twmasyna
+Antsirabe	-19.87	47.03	12/12108	Ancirabe|Antisrabe|Sirabe|an qi la bei|anchilabe|antasirabe|antsuirabe|antsyrabh|antsyraby|atasirabe
+Mahajanga	-15.72	46.32	41/41401	Machatzan'nka|Mahadzanga|Majunga|Makhadzanga|Makhadzhanga|ma ha zan jia|mahajaga|mahajang-ga|mahajaniga|majnka
+Fianarantsoa	-21.45	47.09	21/21201	Fianarancua|fei ya na lan chu a|fianarantsuoa|fyanarantswa|fyanaratswa|phi'anarantaso'a|phi'anarantso'a|phiyanaransoya|pianalanchoa|pianarantsua
+Toliara	-23.35	43.67	51/51501	Toliary|Tulear|Tuliara|Tullear|to li xa ra|toli'ara|toliyara|tolliala|touriara|tu li ya la|twlyara
+Antsiranana	-12.32	49.29	71/71715	Anceranana|Antseranana|Antsirana|Antsirane|Diego Soarez|Diego-Suarez|antasiranana|antsuiranana|antsyranana|atasiranana
+Sambava	-14.27	50.17	72/72711	Sahambava|Sahambavany|Sambaha|Sampava|campava|sabava|sambaba|sambabha|sambafa|sambwa|sanbavua|sang ba wa
+Imerintsiatosika	-18.98	47.32	13/13105
+Antalaha	-14.90	50.28	72/72710	Antalakhi
+Tôlanaro	-25.03	46.98	53/53515	Faradofay|Fort-Dauphin|Taolanaro|Tolagnaro|toranaro|twlanarw|twlanarwa|twlnarw
+Antanifotsy	-19.65	47.32	12/12114
+Ambovombe	-25.18	46.09	52/52516	abovombe|ambwfwmby|ambwwmbh|ambwwwmby|anbovuonbe
+Ambilobe	-13.20	49.05	71/71717
+Ambanja	-13.67	48.45	71/71719
+Moramanga	-18.95	48.23	33/33314
+Antsalova	-18.67	44.62	44/44420	an cha lu wa|ansarovua|antsalwwa
+Morondava	-20.29	44.28	54/54508	Murundava|molondaba|morondaba|morondabha|moronidava|mu long da wa|mwrwndafa|mwrwndwa
+Hell-Ville	-13.40	48.27	71/71718	Andoani|Andoany|Anduani|Helville|andouani|andwany
+Ivato	-18.80	47.48	11/11103
+Ambatondrazaka	-17.83	48.42	33/33313	Ambatonoradrazaka|Ambatundrazaka|abatondrajaka|ambatondrajaka|ambatwndrazak|ambatwndrazaka|an ba tong de la zha ka|anbatondorazaka
+Amboasary	-25.03	46.38	53/53519	Amboasary Sud
+Tsiroanomandidy	-18.77	46.05	14/14111	Cirojanomandidi|siroyanomandidi|tasironomandidi|tsironomandidi|tsuiroanomandidi|tsyrwanwmandydy|tsyrwnwmndydy
+Manakara	-22.15	48.01	26/23210	Manankara|ma na ka la|manakala|mnakara
+Ambalavao	-21.83	46.93	21/21205	Ambalava
+Maroantsetra	-15.44	49.74	32/32303	Maruancentre
+Fenoarivo Atsinanana	-17.38	49.41	32/32305	Fenerive|Fenerive-Atsinanana|Fenerive-Est|Fenuarivu Atsinanana|fnwaryww atsynnana|fynwaryfw atsynanana|fynwaryww aytsynanana|pheno'arivo atasinanana|phenorivo atsinanana|phenoyaribho atsinanana
+Ambositra	-20.53	47.24	22/22203	Ambosira|abositra|ambwstra|ambwsytra|anboshitora
+Soavinandriana	-19.17	46.73	13/13113	Seavinandriana|su a wei nan de li ya na|swafynandryana|swanandryan
+Ihosy	-22.40	46.13	24/24216	Ikhosi|ahwsy|ihoshi|ihosi
+Marovoay	-16.11	46.64	41/41406	Maruvuaj|ma lu wu ai|marw-wway|marwfway
+Vangaindrano	-23.35	47.60	25/25214	bangendoranu|wan jia yin de la nu|wangayndranw
+Antsohihy	-14.88	47.99	42/42413	Ancokhikhi|Antsohihi|antasohihi|antsuohihi|antswhyhy|atasohihi
+Ampanihy	-24.69	44.75	51/51507
+Mahanoro	-19.90	48.80	31/31308	ma ha nu lu|mahanwrw
+Ambatofinandrahana	-20.55	46.80	22/22202
+Andilamena	-17.01	48.57	33/33316
+Soanierana Ivongo	-16.92	49.58	32/32318	Saanierana|Soahierana|Soanierana|Suanierana-Ivungu|sanyyrana ayfwnjw|su a nie la na yi weng gu|swanyrana aywwngw
+Ikongo	-21.88	47.43	26/23211	Fort Carhot|Fort-Carnot|aykwngw|yi kong gu
+Vavatenina	-17.47	49.20	32/32315	wa wa tai ni na|wwtnyna
+Faratsiho	-19.40	46.95	12/12116
+Mananara	-16.17	49.77	32/32304	Mananara Avaratra
+Nosy Varika	-20.58	48.53	27/23207	Nosy-Varika|nu xi wa li ka|nwsy waryka
+Farafangana	-22.82	47.83	25/25213	farafanjana|farafngana|pharaphangana
+Andapa	-14.65	49.65	72/72712	Distrito de Andapa|an da pa
+Betafo	-19.83	46.85	12/12109	bei ta fu|btafw|bytafw
+Ambato Boeny	-16.47	46.72	41/41405	Ambato|Ambato Boeni|Ambatoboeny
+Amparafaravola	-17.59	48.22	33/33312	Amparafarovola|Amparofaravola
+Ambatolampy	-19.38	47.42	12/12110	Ambatolampi|Ambatulampi|ambatwlampy|an ba tu lan pi
+Maromandia	-14.22	48.08	42/42411	marwmandya
+Didy	-18.12	48.53	33/33313	dydy
+Ambodimanga II	-17.27	49.17	32/32305	Ambodimanga|ambwdymananga 2|ambwdymananqa 2
+Bealanana	-14.54	48.75	42/42414
+Antsohimbondrona	-13.08	48.85	71/71717	Ancokhimbondrona|Port Saint-Louis|antswhymbwndrwna
+Itampolo	-24.68	43.95	51/51507	aytampwlw|yi tan pu lu
+Fandriana	-20.23	47.38	22/22204	Ifandriana|fan de li ya na|fandryana
+Mampikony	-16.09	47.65	42/42423	Mampikomy
+Arivonimamo	-19.02	47.18	13/13105	Arivonimamy|Arivunimamu|a li wu ni ma mu|arivuonimamo|arywwnymamw
+Tsiombe	-25.30	45.48	52/52514	Tsihombe
+Ankazobe	-18.32	47.12	11/11104
+Ambodifotatra	-16.98	49.85	32	Ambodifototra
+Sahavato	-20.60	48.33	27/23207	sahawatw
+Maevatanana	-16.95	46.83	43/43404	Maevatana|Maevetanana|Mavatanana|Mevatanana|ma'evatana|ma'ibhatana|maebatanana|mayfatana|mayfatanana|maywatana|mywtana
+Betioky	-23.72	44.38	51/51506
+Miandrarivo	-19.43	46.75	12/12116	myandraryww
+Vohipaho	-23.55	47.50	25/25214	Vohipaha|Vokhipakho|wwhypahw
+Mananjary	-21.23	48.34	27/23209
+Tsaratanana	-16.80	47.65	43/43408	Caratanana|cha la ta na na|tsuaratanana
+Marolambo	-20.05	48.12	31/31309
+Ankazoabo	-22.28	44.52	51/51505	Ankazoabe|Ankazoabo Sud
+Anjozorobe	-18.40	47.87	11/11107
+Vohibinany	-17.35	49.03	31	Ampasimanolotra|Brickaville
+Ambohidratrimo	-18.82	47.43	11/11103	Ambohidratimo
+Ampahana	-14.75	50.22	72/72710	Ampaha|Ampakhana
+Morombe	-21.74	43.36	51/51504	mu long bei|murunbe|mwrwmbh|mwrwmby
+Boriziny	-15.55	47.67	42/42409	Burizini|Port-Berge|bwryzyny
+Belo sur Tsiribihina	-19.70	44.55	54/54510	Belo|Belo - Tsiribihina|Belo Tsiribihina|Belon'i Tsiribihina
+Maintirano	-18.06	44.03	44/44421	Majntirano|mayinitirano|me'intirano|myntyranw
+Manjakandriana	-18.92	47.80	11/11106	man zha kan de li ya na|manjakndryana
+Iharan̈a	-13.35	50.00	72	Vohemar|Vohimarina
+Beloha	-25.17	45.05	52/52513
+Ivohibe	-22.48	46.88	24/24218
+Jafaro	-24.92	45.52	52/52516
+Sakaraha	-22.90	44.53	51/51512	Sakaray
+Miandrivazo	-19.53	45.46	54/54511
+Ampasimanolotra	-18.82	49.07	31/31306	Brickaville|Brikavil'|Vohibinany|brykawyl|vuhibinani|wu xi ba na ni
+Sitampiky	-16.67	46.10	41/41405	Sitampiki|Sitampikj|sytmpyky
+Soanindrariny	-19.90	47.23	12/12118	Suanindzharini
+Bekily	-24.22	45.32	52/52518	Morafeno Bekily
+Vondrozo	-22.82	47.28	25/25217
+Fenoarivo Be	-18.43	46.57	14/14119	Fenoarivo|Fenoarivo Afovoany
+Beroroha	-21.67	45.17	51/51503	Beroroho|Beroroka
+Befandriana	-15.26	48.54	42/42412	Befandriana Avaratra|Befandriana Nord
+Betroka	-23.27	46.08	53/53517
+Amboanjo	-22.00	47.85	26/23210	ambwanjw
+Ambohitrolomahitsy	-18.70	47.68	11/11106	Ambokhitrolomakhicj|ambrwhytralwmahytsy|an bu xi te lu lu ma xi qi
+Sadabe	-18.63	47.70	11/11106	sdabh
+Vatomandry	-19.33	48.98	31/31307
+Ifanadiana	-21.30	47.63	27/23206	ayfanadyana|yi fa na di ya na
+Ambarakaraka	-13.50	48.87	71/71717
+Alarobia	-18.97	47.73	11/11106	Alarobi|alarwbya
+Ankazondandy	-18.70	47.78	11/11106
+Vohipeno	-22.35	47.83	26/23212	Vohipeao|wu xi pei nu|wwhypnw
+Ikalamavony	-21.15	46.58	21/21219
+Soalala	-16.10	45.32	41/41403	su a la la|suarara|swlala
+Imerimandroso	-17.43	48.58	33/33313	Imerimandrusu|aymrymandrwsw
+Ifatsy	-22.40	47.75	26/23212	Efasy|Efatsy|Lfatsy
+Kopoky	-25.20	45.20	52/52513
+Miarinarivo	-18.96	46.91	13/13112	mi'arinarivo|miarinarivuo|miyarinaribho|myarynaryfw|myarynryw|myarynyryw
+Antsirabe Afovoany	-15.95	48.97	42/42410	Ansirabe|Antsirabe|antsyrabh afwwany
+Tranovaho	-25.30	44.97	52/52513	Tranovakho|Tranovako|Tranovoa|tranwaw
+Antanandava	-19.08	47.95	33/33314
+Ambohimahasoa	-21.12	47.22	21/21208
+Besalampy	-16.75	44.48	44/44402	bei sa lan pi|besaranpi|bsalampy|bysalamby
+Antakotako	-15.32	49.80	32/32303	Antakutaku|antakwtakw
+Marovantaza	-15.38	47.67	42/42411	marwfantaza|marwwantaza
+Andovoranto	-18.95	49.11	31/31306	Andevorante|Andevoranto
+Analalava	-14.63	47.75	42/42411
+Ambodivoara	-14.33	49.98	72/72711
+Mahabe	-17.08	45.33	44/44402	Mahabo
+Mantasoa	-19.02	47.83	11/11106	mang ta suo a|mantaswa
+Miadanandriana	-19.03	47.78	11/11106	myadanandryana
+Sahatavy	-17.45	49.00	32/32315
+Fandrandava	-21.52	47.25	21/21220	Alakamisy Fandrandava|Alakamisy-Fandandrave|fandrandawa
+Marovatolena	-15.18	47.65	42/42411	marwwatwlna
+Ambohitrandriamanitra	-19.08	47.78	11/11106	Ambohiandriamanitra|Ambohitrandrimanitra|Ambokhitrandriamanitra|ambwhytrandryamanytra
+Bemaitso	-17.07	48.50	33/33316	Bemaico|bmaytsw
+Ivato	-22.42	47.27	25/25217
+Merikanjaka	-19.13	47.85	11/11106	mrykanjaka
+Mahavelona	-17.68	49.51	31/31310	Foulpointe|Fulpuant
+Sadjoavato	-12.62	49.35	71/71713	Sadjovato|sadjwawatw|sdjwawatw
+Behompy	-23.25	43.85	51/51520	Bekhompj|bhwmpy
+Beteza	-24.45	45.12	52/52518	btza
+Manato	-22.40	47.48	25/25217	manatw
+Sambaina	-18.90	47.78	11/11106	sambayna
+Ambohitseheno	-18.78	47.80	11/11106	Ambokhicekheno|ambwhytshnw
+Anjepy	-18.85	47.72	11/11106	anjpy
+Ranohira	-22.48	45.40	24/24216
+Vohimanitra	-21.70	47.70	26/23210	Vokhimanitra|wwhymanytra
+Ambatolaona	-18.93	47.90	11/11106	ambatwlaywna
+Nandihizana	-18.90	47.72	11/11106	Carion
+Ambalasoa	-23.12	46.00	53/53517
+Anandravy	-22.90	47.37	21
+Antanimena	-23.55	44.10	51/51520
+Savana	-22.38	47.90	26/23212
+Anakao	-23.67	43.65	51/51520
+Mahalina	-12.53	48.82	71
+Amboasary	-24.33	45.95	53/53519
+Andramasina	-19.19	47.59	11/11115
+Antsampanimahazo	-19.64	47.16	12/12118
+Mandritsara	-15.86	48.83	42/42410
+Manja	-21.43	44.33	54/54502

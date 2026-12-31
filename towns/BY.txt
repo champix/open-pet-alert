@@ -1,0 +1,342 @@
+=01	Brest
+=01/618911	Žabinkaŭski rajon
+=01/629630	Brestskiy Rayon
+=02	Homyel’ Voblasc’
+=02/618814	Zhitkovichskiy Rayon
+=02/628280	Gomel’skiy Rayon
+=03	Grodnenskaya
+=03/628034	Grodnenskiy Rayon
+=04	Minsk City
+=05	Minsk
+=05/621728	Smolevichskiy Rayon
+=05/625140	Minskiy Rayon
+=05/625971	Logoyskiy Rayon
+=05/626463	Krupskiy Rayon
+=05/628641	Dzerzhinskiy Rayon
+=05/629799	Borisovskiy Rayon
+=06	Mogilev
+=06/624891	Mstislavskiy Rayon
+=06/625072	Mahilyowski Rayon
+=07	Vitebsk
+=07/620539	Ushachskiy Rayon
+=07/624077	Orshanskiy Rayon
+=07/626065	Lioznenskiy Rayon
+=07/629398	Chashnikskiy Rayon
+Minsk	53.90	27.57	04	Mensk|Miensk|Mins'k|Minsc|Minscum|Minsk osh|Minska|Minskaj|Minskas|Minsko|Minszk|Myensk|Myenyesk|ming si ke|ming si ke shi|minseukeu|minsuku|mnsk|mynsk|mynsq|mynysky
+Homyel'	52.43	30.98	02	Gomel|Gomel'|Gomela|Gomelis|Gomelj|Homel|Homel'|Homelj|Homiel|Homyel|Homyel’|ge mei li|ghwmyl|gwml|gwmyl|homeri|hwml|komel|kx mel
+Hrodna	53.68	23.83	03	Gardinas|Garodnja|Goradnia|Grodna|Grodno|furodona|ge luo de nuo|ghrwdnw|grodano|grwdna|grwdnw|heulodeuna|hwrdnh|krxd no
+Viciebsk	55.19	30.20	07	Vicebsk|Vicebsko|Vicebszk|Vit'b'sku|Vitebs'k|Vitebscum|Vitebsk|Vitebska|Vitebskas|Vitepsk|Vitsebsk|Vitsemp'sk|Vitsiebsk|Vitsyebsk|Witebsk|Wizebsk|bhitebaska|bichebseukeu|fytybsk|vitebasaka|vitebaska|vitebisiki|vuitsuepusuku|wei jie bu si ke|wi tebskh|wtybsk|wytbsk|wytbsq
+Mahilioŭ	53.91	30.34	06	Magiljou|Maguilov|Mahileu|Mahiljou|Mahiljov|Mahiljow|Mahilou|Mahilyow|Mogil'ov|Mogilev|Mogileva|Mogilew|Mogiliavas|Mogiliovas|Mogiljov|Mogiljow|Mogilov|Moguilev|Mohylew|mogilebha|mogiliva|mogiryofu|mwghylyf|mwgylb|mwgylf|mwgylyf|mwhylb
+Brest	52.11	23.72	01	Beras'ce|Berasc'|Berestja|Brehst|Bressicia|Brest Litovsk|Brest i Kviterussland|Brest nad Bugem|Brest-Litovsk|Brest-Litowsk|Bresta|Brestas|Bresto|Breszt|Brzesc|Brzesc nad Bugiem|Brzesc-Litewsk|Brzesc-Litewski|Byeras'tsye|Byeras’tsye|be rst|beuleseuteu|biresiti|braisata|brst|brst  blarws|brysq|bu lie si te|buresuto
+Bobruysk	53.15	29.21	06	Babroejsk|Babruisk|Babrujsk|Babruysk|Bobruisk|Bobruiskas|Bobrujsk|bwbrwysq
+Baranovichi	53.13	26.01	01	Baranavichy|Baranavitsjy|Baranawitschy|Baranoviche|Baranovichi - Baranavichy|Baranoviciai|Baranovitchi|Baranovitsi|Baranowicze|Baranowitschi
+Barysaw	54.23	28.50	05/629799	Barysau|Borisov|Borissow|Horad Barysaw
+Pinsk	52.12	26.07	01	Pins'k|Pinscum|Pinska|Pinskas|Pinszk|ping si ke|pinseukeu|pinsuku|pynsq
+Mazyr	52.04	29.22	02	Masyr|Mazir|Mazira|Mozir|Mozyr|Mozyr'|Mozyrius|Mozyrz|Mozyr’|majileu|mazuiru|mo ji li|moziri
+Lida	53.88	25.30	03	Lieda|Lyda|li da|rida
+Orsha	54.51	30.40	07	Orsa|Orscha|Orsza|Vorsja|ao er sha|boleusya|vuorusha
+Soligorsk	52.79	27.54	05	Chizhevichi|Saligorsk|Salihorsk|Salihorska|Salihorskas|Salyhorsk|Soligors'k|Szalihorszk|salliholeuseukeu|salyhwrsk|suo li ge er si ke
+Novopolotsk	55.53	28.59	07	Navapolack|Navapolackas|Navapolatsk|Navapołack|Nawapolazk|Novopoloc'k|Novopolock|Novopolocka|Nowopolock|Nowopołock|Polotskiy|nabapollacheukeu
+Maladziečna	54.32	26.85	05	Maladsetschna|Maladzechna|Maladzyechna|Molodechno|Molodeczno
+Polotsk	55.49	28.79	07	Podolsk|Polack|Polatsk|Polazk|Poloc'k|Polock|Polocka|Polockas|Polot'sku|Polotia|Polotk|Polozk
+Zhlobin	52.89	30.02	02	Korpilovka|Zlobin
+Kamiennaja Horka	53.92	27.43	04	Kam'jana Girka|Kamennaja Gorka|Kamennaya Gorka
+Rechytsa	52.36	30.39	02	Rechica|Rechitsa|Rechysta|Recyca|Rehchyca|Retschyza|Ryechitsa
+Horad Zhodzina	54.10	28.33	05	Gorad Zhodzina|Gorod Zhodino|Schodsina|Zhodino|Zhodzina|Zodino|Zodzina
+Svetlogorsk	52.63	29.74	02	Shatilki|Shatsilki|Svetlagorsk|Svyetlahorsk
+Slutsk	53.02	27.54	05	Sloetsk|Sloutsk|Sluc'k|Sluck|Slucka|Sluckas|Slutzk|Sluzk|Słuck|seullucheukeu|si lu ci ke|slutskh
+Kobryn	52.21	24.36	01	Kobrin|Kobrin'|Kobrina|Kobriny|Kobryn'|Kobrynas|ke bu lin|koburuin|qwbryn
+Slonim	53.09	25.32	03	Slanimas|Slonima|Słonim|seullonim|si luo ni mu|slonimi|slwnym|suronimu
+Vaukavysk	53.16	24.45	03	Valkaviskas|Vaukavisk|Vavkavisk|Vavkaviska|Vavkaviszk|Vawkavysk|Volkovisk|Volkovysk|Vovkovis'k|Waukawysk|Wolkowysk|Wołkowysk
+Kalinkovichi	52.13	29.33	02	Kalinkavichy|Kalinkowitschi
+Smarhoń	54.48	26.40	03	Smargon'|Smarhon'|Smarhon’|Smorgon'|Smorgone|Smorgonie|Smorgon’|Smurgainys
+Rahachow	53.09	30.05	02	Ragachou|Ragachov|Rahacou|Rahacovas|Rahatchow|Rahatjou|Rahatschou|Rahatsou|Rogachev|Rogachjov|Rogachov|Rogatschew
+Dzyarzhynsk	53.68	27.13	05	Dsjarschynsk|Dzerjinsk|Dzerzhins'k|Dzerzhinsk|Dziarjynsk|Dziarzjynsk|Dziarzynsk|Dziarzynskas|Dzierzynsk|Dzjarzhinsk|Dzjarzhynsk|Dzjarzinska
+Osipovichi	53.31	28.63	06	Asipopovichy|Asipovichy|Ospipovichi|Ossipowitschi|Sipovichi
+Horki	54.29	30.99	06	Gorki|Horkai|ge er ji|hwrky|hwrqy
+Byaroza	52.53	24.98	01	Bereza|Bereza Kartuska|Bereza-Kartuskaya|Bereza-Kartuzskaya|Berjoza|Biaroza|Bjaroza|Kartuz-Bereza
+Novogrudok	53.59	25.82	03	Naugardukas|Navagrudak|Navahradak|Navahroedak|Navahroudak|Navahrudak|Navahrudaka|Nawahradak|Novogrodek|Novogroudok|Novogrudek|Nowogrodek
+Vileyka	54.49	26.91	05	Vileika|Vilejka|Viliejka|Vilyeyka|Wilejka
+Smaliavičy	54.02	28.09	05	Gorad Smaljavichy|Horad Smalyavichy|Smalyavichy|Smolevichi|Smolewitsch
+Luninyets	52.25	26.80	01	Luninec|Luninets|Luniniec|Luniniez|Łuniniec
+Uschod	53.94	27.65	04	Uskhod|Vostok
+Krychaw	53.72	31.71	06	Krichev|Krycau|Krychau|Krytchev|Krytschau
+Ivatsevichi	52.71	25.34	01	Fol'vark Ivatseviche|Fol’vark Ivatseviche|Ivacehvichy|Ivacevichi|Ivacevicy|Ivantsevichi|Ivatsevichy|Iwacewicze|Twacewicze
+Mar’ina Gorka	53.51	28.15	05	Mar'ina Gorka|Mar''ina Horka|Maryina Gorka|Mar’’ina Horka
+Fanipol	53.75	27.33	05/628641	Fanipal|Fanipal'|Fanipalis|Fanipol'
+Pruzhany	52.55	24.45	01	Pruzana|Pruzany|Pruzhana
+Pastavy	55.12	26.83	07	Pastavi|Pastawy|Pastovys|Pasztavi|Postavi|Postavy|Postawy|bo si ta wei
+Dobrush	52.41	31.31	02
+Hlybokaye	55.14	27.69	07	Glebokie|Glenboke|Glubokoe|Glubokoye|Glybokae|Hlybokaje
+Stowbtsy	53.48	26.74	05	Stolbci|Stolbcy|Stolbtsy|Stolbtzy|Stolpcai|Stolpce|Stolptse|Stolptsy|Stolpze|Stoubcy|Stoubtsy|Stovbci
+Lyepyel’	54.88	28.70	07	Lyepyel'|Lepel'|Lepel’|Liepiel|Novy Liepiel
+Zaslawye	54.01	27.27	05	Saslauje|Zaslaue|Zaslauje|Zaslav|Zaslavje|Zaslavl'|Zaslavl’|Zaslavul|Zaslaw|Zasław|Zasłaŭje|Zhaslaul'
+Kalodzishchy	53.94	27.78	05	Kolodishchi|Kolodishhi
+Oshmyany	54.42	25.94	03	Achmiany|Aschmjany|Ashmena|Ashmiany|Ashmjani|Ashmjany|Ashmyany|Asjmjany|Asmena|Asmiany|Asmjani|Asmjany
+Bykhov	53.52	30.23	06	Bikhav|Bikhov|Bychau|Bychavas|Bychow|Byh'au|Byh’au|Bykhau|Bykhaw|Star Bykhov|Stary Bykhau|Staryy Bykhov
+Nesvizh	53.22	26.68	05	Nes'vezh|Nesvyzius|Nes’vezh|Niasviz|Nieswiez|Njasviz|Njasvizh|Njaswisch|Nyasvizh|Nyaszvizs
+Ivanovo	52.15	25.53	01	Ivanava|Janau|Janow|Yanov|Yanuv
+Žytkavičy	52.22	27.86	02	Jitkovichi|Jytkavitchy|Zhitkavichi|Zhitkovichi|Zhytkavichy|Zhytkavychy|Zjytkavytjy|Zytkavicai|Zytkavitsy|Zytkowicze
+Logoysk	54.21	27.85	05/625971	Lagojsk|Lahojsk|Lahoysk|Logojsk
+Astraviec	54.61	25.96	03	Astravas|Astravec|Astravets|Astraviets|Astravjeca|Astravyets|Ostrov|Ostrovcy|Ostrovec|Ostrovec'|Ostrovets|Ostrowiec
+Shchuchyn	53.60	24.75	03	Scucyn|Shchuchin|Shhuchin|Szczuczyn
+Lyasny	54.01	27.70	05	Lesnoj|Lesnoy|Ljasny
+Klimovichi	53.60	31.96	06	Klimavicai|Klimavichi|Klimavichy|Klimavitchy|Klimavitjy|Klimavitsy|Klimawitschy|Klimowicze|Klimowitschi|ke li mo wei qi|qlymwbyz
+Kostyukovichi	53.35	32.05	06	Kascjukovichy|Kastsyukovichy|Kommunary|Kostjukovichi|Kostokovya
+Shklov	54.21	30.29	06	Shklou|Shklow|Sklou
+Drogichin	52.19	25.16	01	Dragichyn|Drahichyn|Drahicyn|Drohiczyn
+Zhabinka	52.20	24.01	01	Stara Sabinka|Zabinaa|Zabinka
+Mosty	53.41	24.54	03	Mastai|Masti|Masty|Mosti|mo si te
+Stolin	51.89	26.84	01	Stolina|Stoline|si tuo lin|stwlyn|sutorin
+Hantsavichy	52.76	26.43	01	Gancavichi|Gancavichy|Gancevichi|Gantseviche|Gantsevichi|Hancavicai|Hancavici|Hancavicy|Hancewicze|Hantsavitchy|Hantsavitsy|Hanzawitschy
+Khoyniki	51.91	29.98	02	Choiniki|Khojniki|Khoynki
+Malorita	51.79	24.07	01	Malaryta|Maloryta
+Mikashevichy	52.22	27.48	01	Makasheviche|Mikasheviche|Mikashevichi|Mikaszewicze
+Byarozawka	53.72	25.50	03	Berezovka|Berjozovka|Bjarozauka
+Novolukoml’	54.66	29.15	07/629398	Novolukoml'
+Gorodok	55.46	29.98	07	Garadok|Haradok|Haradoka|Haradokas|Horodek|ge luo duo ke|hrdwq
+Lyuban’	52.80	28.00	05	Lyuban'|Liuban|Ljuban'|Luban
+Bierazino	53.84	28.99	05	Berazino|Berezino|Berezyna|Byerazino
+Kletsk	53.06	26.64	05	Kleck|Klieck|Klyetsk
+Byelaazyorsk	52.47	25.18	01	Belaazjorsk|Beloozersk|Berezovskiy
+Machulishchy	53.78	27.59	05	Machulische|Machulishche|Machulishchi|Machulishhi|Mochulischi
+Staryye Dorogi	53.04	28.27	05	Starye Darogi|Starye Dorogi|Staryja Darogi|Staryya Darohi
+Červień	53.71	28.43	05	Chehrven'|Cherven'|Cherven’|Chervyen'|Chervyen’|Igumen|Ihumen|Tscherwen
+Kastsyukowka	52.54	30.92	02	Kascjukouka|Kostjubowka|Kostjukovka|Kostyukovka
+Uzda	53.46	27.21	05
+Lyakhovichi	53.04	26.26	01	Lachowicze|Liachavicy|Ljakhavichy|Ljakhovichi|Lyakhavichy|Lyakhoviche
+Petrikov	52.13	28.50	02	Petrikovo|Petrykau|Pietrykau|Pyetrykaw
+Baran’	54.48	30.31	07	Baran'|Baran
+Mscislau	54.02	31.72	06/624891	Horad Mstsislau|Mscislaul'|Mscislav|Mscislavas|Mscislaw|Mstislavl'|Mstislavl’|Mstislavul|Mstsislau|Mstsislaw|Mszislau|Mścisław
+Volozhin	54.09	26.53	05	Valozhyn|Valozyn|Volozhy'n|Volozhy’n|Wolozyn|Wołożyn
+Kopyl’	53.15	27.09	05	Kopyl'|Kapyl|Kapyl'|Kapyl’|Kopil
+Skidel’	53.59	24.25	03	Skidel'|Skidal'|Skidal’|Skidzel'|Skidziel|Skidzyel'|Skidzyel’
+Chausy	53.81	30.97	06	Cavusai|Cavusy|Chausi|Chavusi|Chavusy|Czausy|Tchavoussy|Tjavusy|Tsavusy|Tschawussy|qiao se
+Belynichi	54.00	29.71	06	Bialynicy|Bjalynichy|Byalynichy|Byelinichi
+Tolochin	54.41	29.69	07	Talachyn|Talacyn|Tolochino
+Braslav	55.64	27.06	07	Braslau|Braslava|Braslaw|Brastaw|Braszlav|Brasław|Brasłaŭ|Breslauja|brslb|bu la si la fu|burasurau
+Druzhny	53.62	27.90	05	Druzhnyy|Poselok Druzhnyy
+Chachersk	52.92	30.92	02	Cacersk|Cacerska|Chachehrsk|Chechers'k|Chechersk|Csacserszk|Czeczersk|Tchatchersk|Tjatjersk|Tsatsersk|chacherusuku|zzrsq
+Yel’sk	51.81	29.15	02	Yel'sk|El'sk|Elsk|Jelsk|Jelskas|Karalin|Karolin
+Vyetka	52.55	31.18	02	Vetka
+Buda-Kashalyova	52.72	30.57	02	Bouda-Kachaliova|Buda Kasaliova|Buda Kashalova|Buda Koszelewska|Buda-Kasaljova|Buda-Kashaljova|Buda-Koshel'ovo|Buda-Koshelevo|Buda-Koshelevskaya|Buda-Kosheljovo|bu da ka sha liao wa|bwdh-qwslbw
+Narovlya	51.80	29.50	02	Naroulja|Narovlja|Narowlya
+Krupki	54.32	29.14	05	Kroupki|Krupka|Krupkos|Sangushkau|ke lu pu ji
+Kamenets	52.40	23.81	01	Kamenec|Kamenets-Litevske|Kamenets-Litevski|Kamenets-Litovsk|Kamenets-Litovskiy|Kamieniec Litewski|Kamjanec|Kamyanyets|Kmenets-Litovskiy
+Hatava	53.78	27.64	05	Gatava|Gatovo
+Kirovsk	53.27	29.47	06	Kirausk|Kirawsk|Startsy
+Glusk	52.90	28.68	06	Glusk Dubrovicki|Glussk|Hlusk
+Plyeshchanitsy	54.42	27.83	05	Pleshchanicy|Pleshchenitsa|Pleshchenitsy|Pleshhenicy|Pliescanicy
+Miory	55.62	27.63	07	Mery|Miyory|Mjory|Myory
+Cherikov	53.57	31.38	06	Cerykau|Chehrykau|Cherykaw|Tscherikow
+Slawharad	53.44	31.00	06	Prapojsk|Propoisk|Propoysk|Slaugarad|Slauharad|Slavgarad|Slavgorod|Slawograd|Szlavharad|Sławograd|si la fu ge luo de|surauharado
+Dyatlovo	53.46	25.41	03	Djatlovo|Dzentsel|Dziatlava|Dzjatlava|Dzyatlava|Zdzentsyul|Zdzieciol|Zdzięcioł
+Chashniki	54.85	29.17	07	Casniki
+Krasnosel’skiy	53.26	24.42	03	Krasnosel'skiy|Krasnasel'ski|Krasnasyel'ski|Krasnasyel’ski|Krasne Selo|Krasnoe Selo|Krasnosel'skij|Krasnoye Selo
+Krugloye	54.25	29.80	06	Kruglae|Krugloe|Kruhlaje|Kruhlaye
+Kličaŭ	53.49	29.34	06	Klichau|Klichaw|Klichev|Kliczewo
+Shumilino	55.30	29.61	07	Shumilina
+Aktsyabrski	52.65	28.88	02	Akcjabrski|Karpilovka|Oktjabr'skij|Oktyabr'skiy|Oktyabr’skiy
+Vishnyeva	54.71	26.52	03	Vishnev|Vishneva|Vishnevo|Visnieva|Wiszniew
+Senno	54.81	29.70	07	Sianno|Sienno|Sjanno|Syanno|Syenno
+Dubrowna	54.57	30.69	07	Dubrouna|Dubrovka|Dubrovno
+Iwye	53.93	25.78	03	Iue|Iuje|Iv'e|Iv'ye|Iv’ye|Iwie|Iwje|Vija
+Myadzyel	54.88	26.94	05	Medilas|Miadziel|Miadziol|Miadzioł|Mjadel'|Mjadzel|Myadel'|Myadel’
+Beshenkovichi	55.04	29.46	07	Adryjanau|Beshankovichy|Beshenkobichy|Beshenkovichy|Beshenkowitschi|Biesankovicy|Bieszenkowicze|Byeshankovichy
+Verkhnedvinsk	55.78	27.94	07	Drissa|Dryassa|Drysa|Verkhnjadzvinsk|Vierchniadzvinsk|Vyerkhnyadzvinsk
+Dokshytsy	54.89	27.77	07	Dokchytsy|Dokshici|Dokshicy|Dokshitsy|Dokshycy|Dokshytse|Doksici|Doksjytsy|Doksycy|Doksytsy|Dokszyce|duo ke xi qi
+Loshnitsa	54.28	28.76	05	Loshnica|Losnica
+Liozno	55.02	30.80	07/626065	Lezno|Liozna|Ljozna|Lyezna|Lyozna
+Rakaw	53.97	27.06	05	Rakau|Rakov|Rakow|Rakuv
+Ross’	53.28	24.41	03	Ross'|Ros|Ros'|Ros’
+Zel’va	53.15	24.81	03	Zel'va|Zehl'va|Zelva|Zelwa
+Krasnapollye	53.34	31.40	06	Krasnapolle|Krasnopol'e|Krasnopol'ye|Krasnopole|Krasnopol’ye|Krasnorol'e
+Radaškovičy	54.16	27.24	05	Radashkovichy|Radoshkoviche|Radoshkovichi|Radoshkovichy|Radoszkowice|Radoszkowicze|Rodoszkowice
+Loyev	51.94	30.79	02	Loeu|Loev|Lojeu|Lojew|Loyew
+Starobin	52.73	27.46	05	Starobino
+Sharkovshchina	55.37	27.47	07	Sarkauscyna|Sharkaushchyna|Sharkawshchyna|Sharkovshchizna|Sharkovshchyzna|Sharkovshhina|Sharkowshchyna|Szarkowszczyna|Szarkowszczyzna
+Svislach	53.03	24.10	03	Svislac|Svislaca|Svislatch|Svislatj|Svislats|Svisloch|Svisloch'|Svisloch’|Svislocius|Svisłač|Swislocz|Szviszlacs
+Ushachi	55.18	28.62	07/620539	Garadski pasjolak Ushachy|Usacy|Usatsy|Ushach'|Ushachy|Ushach’|Usjatjy|Uszacz|wu sha qi
+Davyd-Haradok	52.06	27.22	01	David Garadok|David-Gorodok|Davidgrodek|Davidharadoka|Davyd Haradokas|Davyd-Garadok|Dawid-Grodek|Dawidgrodek|dwyd-hrdwq
+Vyalikaya Byerastavitsa	53.20	24.02	03	Berestovitsa|Bol'saja Berestovica|Bol'shaja Berestovica|Bol'shaya Berestovitsa|Bol’shaya Berestovitsa|Bol’šaja Berestovica|Brzostowica Wielka|Vel'ke Bzhostovitsa|Velikaya Berestovitsa|Velikaya Bzhostovitsa|Vel’ke Bzhostovitsa|Vialikaja Bierastavica
+Korelichi	53.56	26.14	03	Garadski pasjolak Karehlichy|Karehlichy|Karelicai|Karelichi|Karelichy|Karelicsi|Karelicy|Karelitjy|Karelitschy|Karelitsy|Korelicze|Korelitz
+Voronovo	54.15	25.31	03	Varanavas|Verenov|Voranava|Voronov|Voronuv|Werenow
+Rossony	55.91	28.81	07	Rasony|Rossono
+Chyst’	54.27	27.11	05	Chyst'|Chist'|Chysc'
+Smilavičy	53.75	28.01	05	Smilavichy|Smilovichi|Smilowicze|Śmiłowicze
+Borovlyany	54.00	27.68	05	Barauljany|Borovljany
+Hal’shany	54.26	26.01	03	Hal'shany|Alsenai|Gal'shany|Gol'shany|Gol’shany|Halsany|Holszany|Ol'shany|Olshan|Ol’shany
+Syenitsa	53.83	27.53	05	Senica|Senitsa|Sennica
+Zhdanovichy	53.94	27.43	05	Zhdanovicha|Zhdanovichi
+Vysokaye	52.37	23.37	01
+Michanovichi	53.74	27.69	05
+Chyrvonaya Slabada	52.85	27.17	05
+Bragin	51.79	30.27	02
+Kokhanovo	54.46	30.00	07
+Ivyanyets	53.89	26.74	05
+Svislach	53.64	27.92	05
+Motal’	52.31	25.61	01	Motal'
+Buynichy	53.85	30.27	06
+Konstantinovo	54.66	29.27	07
+Tsyelyakhany	52.52	25.84	01
+Bolbasovo	54.42	30.29	07
+Gorodeya	53.31	26.54	05
+Bal’shavik	54.00	27.57	05	Bal'shavik
+Narach	54.57	26.73	05
+Narach	54.91	26.71	05
+Urechcha	52.95	27.89	05
+Vasilyevichy	52.25	29.83	02
+Kreva	54.31	26.29	03
+Turaŭ	52.07	27.73	02/618814
+Yubilyeyny	53.82	27.52	05
+Drybin	54.12	31.09	06
+Krasnaye	54.24	27.08	05/625140
+Prawdzinski	53.52	27.83	05
+Rudzyensk	53.60	27.86	05
+Lahishyn	52.34	25.99	01
+Puchavičy	53.53	28.25	05
+Kapatkyevichy	52.32	28.82	02
+Ruzhany	52.87	24.89	01
+Gorodishche	53.32	26.01	01
+Snow	53.22	26.40	05
+Yalizava	53.40	29.00	06
+Baruny	54.32	26.14	03
+Samakhvalavichy	53.74	27.50	05
+Sasnovy Bor	52.52	29.60	02
+Zamostochye	53.82	27.87	05
+Byahoml’	54.73	28.06	07	Byahoml'
+Enyerhyetykaw	53.59	27.05	05
+Astrashytski Haradok	54.07	27.70	05
+Charnawchytsy	52.22	23.74	01
+Krasnyy Bereg	53.33	30.19	06
+Parychy	52.80	29.42	02
+Октябрьский	54.04	28.20	05/621728	Oktjabr'skij
+Mir	53.45	26.47	03
+Novy Svyerzhan’	53.45	26.73	05	Novy Svyerzhan'
+Novaya Huta	52.10	30.98	02/628280
+Vyaliki Trastsyanets	53.85	27.71	05
+Myshkavichy	53.22	29.51	06
+Posëlok Voskhod	53.78	30.35	06
+Pryvol’ny	53.80	27.80	05	Pryvol'ny
+Khodosy	53.93	31.48	06
+Pyatryshki	54.07	27.22	05
+Stan’kava	53.63	27.23	05/628641	Stan'kava
+Dowsk	53.16	30.46	02
+Soly	54.51	26.19	03
+Schomyslitsa	53.82	27.45	05
+Slabada	54.01	27.89	05/621728
+Myazhysyatki	53.78	30.18	06
+Iĺja	54.42	27.30	05
+Zhirovichi	53.01	25.34	03
+Blon’	53.53	28.17	05	Blon'
+Kosava	52.76	25.16	01
+Kadino	53.88	30.52	06/625072
+Veyno	53.83	30.38	06/625072
+Kazhan-Haradok	52.21	27.01	01
+Turets-Bayary	54.38	26.66	05
+Lyntupy	55.05	26.31	07
+Palykavichy Pyershyya	53.99	30.36	06
+Vidzy	55.40	26.63	07
+Ostryna	53.73	24.53	03
+Dashkawka	53.74	30.26	06
+Syomkava	54.01	27.44	05
+Druja	55.79	27.45	07
+Dzisna	55.57	28.21	07
+Hyeranyony	54.12	25.58	03
+Indura	53.46	23.88	03
+Kamyennyya Lavy	54.09	30.30	06
+Mosar	55.23	27.46	07
+Usiazh	54.08	28.01	05/621728
+Peramoga	52.40	31.07	02
+Hlusha	53.09	28.86	06
+Lyeskawka	54.00	27.71	05
+Kholopenichi	54.52	28.96	05/626463
+Antopal’	52.20	24.79	01	Antopal'
+Sarachy	52.79	28.02	05
+Ramanavichy	53.87	30.56	06
+Znamenka	51.88	23.66	01
+Luhavaya Slabada	53.78	27.84	05
+Asvieja	56.01	28.11	07
+Dukora	53.68	27.94	05
+Timkovichi	53.07	26.99	05
+Kryvichy	54.71	27.29	05
+Novosel’ye	53.92	27.20	05	Novosel'ye
+Nasilava	54.30	26.78	05
+Atolina	53.78	27.43	05
+Khal’ch	52.56	31.14	02	Khal'ch
+Azyartso	53.84	27.39	05
+Vishow	53.98	29.99	06
+Kamyanyuki	52.56	23.81	01
+Nyakhachava	52.64	25.20	01
+Sonechny	53.97	27.62	05/625140
+Asnyezhytsy	52.19	26.13	01
+Damachava	51.74	23.60	01/629630
+Khatsyezhyna	53.91	27.31	05
+Karanyowka	52.35	31.11	02
+Bobr	54.34	29.27	05
+Hotsk	52.52	27.14	05
+Korolëv Stan	53.99	27.80	05
+Zhaludok	53.60	24.98	03
+Azyory	53.72	24.18	03
+Lotva	54.10	30.26	06
+Nyehorelaye	53.61	27.07	05
+Rudavka	53.24	26.65	05
+Skoki	52.16	23.63	01
+Tarasovo	53.93	27.38	05
+Zalyessye	54.42	26.55	03
+Zyalyony Bor	54.01	28.48	05
+Lyubcha	53.75	26.06	03
+Bol’shoye Stiklevo	53.87	27.70	05	Bol'shoye Stiklevo
+Surazh	55.41	30.72	07
+Yukhnovka	53.98	27.86	05
+Gorodishche	53.98	27.84	05
+Sopotskin	53.83	23.66	03
+Kopys’	54.32	30.29	07	Kopys'
+Svir	54.85	26.39	05
+Myezhava	54.63	30.31	07/624077
+Korobchicy	53.61	23.75	03/628034
+Traby	54.16	25.91	03
+Harbavichy	53.82	30.70	06
+Valer’yanovo	53.97	27.67	05	Valer'yanovo
+Tatarka	53.25	28.82	06
+Knyazhytsy	53.97	30.15	06
+Ryasno, Рясно, Расна	53.71	30.62	06	Ryasno, Rjasno, Rasna
+Syalyets	52.59	24.87	01
+Ostrovy	53.73	28.39	05
+Pahost	53.85	29.15	05
+Budsław	54.80	27.41	05	Budslaw
+Zyembin	54.36	28.22	05
+Yazno	55.43	28.16	07
+Byelagruda	53.80	25.17	03
+Opsa	55.54	26.83	07
+Gorodishche	54.19	30.62	06
+Natal’yewsk	53.73	28.43	05	Natal'yewsk
+Šack	53.43	27.70	05
+Novoye Pashkovo	53.96	30.25	06
+Mastok	53.98	30.46	06
+Paplavy	53.81	28.87	05
+Smolyany	54.60	30.06	07
+Vishnyavyets	53.35	26.69	05
+Zabalotstsye	54.01	28.03	05
+Stolovichi	53.21	26.04	01
+Turets	53.53	26.31	03
+Porazava	52.94	24.37	03
+Vselyub	53.72	25.80	03
+Shchorsy	53.63	26.19	03
+Николаевка-2	53.95	30.38	06/625072	Nikolaevka-2
+Vyalikaya Mashchanitsa	53.95	29.63	06
+Lenin	52.34	27.49	02
+Valyevachy	53.75	28.16	05
+Komsyenichy	54.15	29.88	06
+Charkasy	53.77	27.33	05
+Mažejkava	53.72	24.99	00
+Novosëlki	53.81	30.38	06
+Halowchyn	54.06	29.92	06
+Buynovichi	51.87	28.54	02
+Horad Krychaw	53.70	31.71	06
+Khotimsk	53.41	32.58	06
+Korma	53.13	30.80	02
+Lel’chitsy	51.79	28.33	02	Lel'chitsy
+Rahozna	52.16	24.08	01/618911
+Rechytsa	51.86	26.78	01
+Stodolichi	51.73	28.49	02

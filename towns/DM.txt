@@ -1,0 +1,31 @@
+=02	Saint Andrew Parish
+=03	Saint David Parish
+=04	Saint George Parish
+=05	Saint John Parish
+=06	Saint Joseph Parish
+=07	Saint Luke Parish
+=08	Saint Mark Parish
+=09	Saint Patrick Parish
+=10	Saint Paul Parish
+=11	Saint Peter Parish
+Roseau	15.30	-61.39	04	Charlotte Town|Razo|Roseo|Rozo|lojo|luo suo|ro so|rusa'u|rwsw|rwzw|uroco
+Portsmouth	15.58	-61.46	05
+Marigot	15.54	-61.28	02
+Berekua	15.23	-61.32	09
+Mahaut	15.36	-61.40	10
+Saint Joseph	15.41	-61.42	06
+Wesley	15.57	-61.32	02
+Massacre	15.35	-61.39	10
+Soufrière	15.23	-61.36	08
+Salisbury	15.44	-61.44	06
+Castle Bruce	15.44	-61.26	03
+La Plaine	15.33	-61.25	09
+Pointe Michel	15.26	-61.37	07
+Woodford Hill	15.58	-61.33	02
+Calibishie	15.59	-61.35	02
+Colihaut	15.48	-61.46	11
+Rosalie	15.37	-61.27	03
+Castle Comfort	15.28	-61.37	04
+Bense	15.59	-61.38	02
+Vieille Case	15.61	-61.41	02
+Pont Cassé	15.37	-61.35	10

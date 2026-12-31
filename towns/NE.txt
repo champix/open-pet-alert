@@ -1,0 +1,86 @@
+=01	Agadez
+=02	Diffa
+=03	Dosso Region
+=03/11204211	Boboye Department
+=04	Maradi Region
+=04/11996004	Bermo
+=04/2441290	Ville de Maradi
+=06	Tahoua Region
+=07	Zinder Region
+=07/11996011	Ville de Zinder
+=08	Niamey
+=09	Tillabéri Region
+Niamey	13.51	2.11	08	Niame|Niamei|Niamej|Niameja|Niamejus|Niameo|Nijamej|ni ya mei|ni'ami|nixame|niyame|niyami|nyamy
+Maradi	13.50	7.10	04/2441290	Maradis|maladi|marady  nayjr|mrady
+Zinder	13.81	8.99	07/11996011	Sinder|Zindehr|Zinderis|jandeleu|jin de er|jindara|sinde xr|zanderu|zidara|zindara|zinideri|zndr|zyndr
+Tahoua	14.89	5.27	06	Tahua|Takhoa|Takhua|ta wa|tahau'a|taho'a|tahoya|tahwa|taua
+Agadez	16.97	7.99	01	Agades|Agadesas|Ankantez|a jia de zi|agadeja|agadejeu|agadesi|agadesu|agadeza|agadyz|agadz|aghadys
+Arlit	18.74	7.39	01	Arhli|Arli|Arlitas|a er li te|aleulliteu|aritto|arlyt
+Alaghsas	17.02	8.02	01	Alarsas
+Birni N Konni	13.80	5.25	06	Birni n'Kenni|Birni n’Kenni|Birni-Koni|Birnin Koni|Birnin Konni|Birnin-Konni|Konni
+Dosso	13.05	3.19	03/11204211	Dosco|daso|dos'so|doso|dwsw
+Gaya	11.88	3.45	03
+Tessaoua	13.76	7.99	04
+Diffa	13.32	12.61	02	Difa|dipa|dipha|diphpha|dyfa
+Dogondoutchi	13.64	4.03	03	Dogonduchi
+Méhana	14.39	1.13	09	At Mamoun|At Mamu|At-Mamou|At-Mamoum|Meana|Mehanna
+Dakoro	14.51	6.76	04
+Téra	14.01	0.75	09
+Mirriah	13.71	9.15	07	Miria|Mirria|Mirya|Myrria
+Madaoua	14.07	5.96	06	Madawa
+Matamey	13.42	8.47	07	Matameye
+Magaria	13.00	8.91	07
+Tibiri	13.56	7.05	04
+Nguigmi	14.25	13.11	02	Ngigmi
+Youri Kourtéré	13.33	2.25	09	Youri|Yuri
+Tillabéri	14.21	1.45	09	Tillabery|di la bei li|tilaberi|tillabeli|tiraberi|tlabyry|tylabry|tylabyry
+Illéla	14.46	5.24	06	Ilella|Illeta
+Abalak	15.45	6.28	06	Ebaka|Ibeka
+Tanout	14.97	8.89	07
+Ayorou	14.73	0.92	09	Agorou
+Gouré	13.98	10.27	07
+Guidan Roumdji	13.66	6.70	04	Gidan Roumji|Guidam Roumji|Guidan Roumji
+Aguié	13.51	7.78	04	Agye
+Mayahi	13.96	7.67	04	Majakhi|Mayaki
+Baléyara	13.78	2.95	09
+Tchin Tabaradèn	15.90	5.80	06	Tchin-Tabaradene|Tchin-terbaradin|Tchintabaraden|Tchintabaradene
+Kollo	13.30	2.34	09	Kolo
+Gazaoua	13.53	7.91	04	Gaxaoua|Gazawa
+Birnin Gaouré	13.08	2.91	03	Birni Ngaoure|Birni Ngaure
+Say	13.10	2.37	09
+Maïné Soroa	13.21	12.02	02	Maine-Soroa
+Filingué	14.35	3.32	09
+Madarounfa	13.31	7.16	04	Madaroumfa|Madarunfa
+Torodi	13.12	1.80	09
+Abala	14.94	3.43	09	Abalai
+Ouallam	14.32	2.09	09	Oualam
+Bouza	14.42	6.04	06
+Keïta	14.76	5.77	06
+Dungas	13.06	9.34	07	Dengas|Doungas|Dungass
+Tchirozérine	17.22	7.76	01	Tchighozerine
+Bagaroua	14.64	4.35	06	Bagarwa
+Malbaza	13.93	5.52	06	Malbaxa
+Takiéta	13.68	8.53	07
+I-n-Gall	16.79	6.93	01	In-Gal|Ingal
+Gothèye	13.86	1.57	09	Gothey
+Bani Bangou	15.04	2.70	09	Banibanagan
+Loga	13.61	3.24	03
+Tibiri	13.11	4.00	03	Ibiri
+Falmey	12.60	2.85	03	Falme
+Bélbéji	14.68	7.98	07	Belbedji|Belbeye
+Dioundiou	12.62	3.54	03	Dioundou|Eioundiou
+Bosso	13.70	13.31	02
+Adérbissinat	15.63	7.89	01
+Goudoumaria	13.71	11.19	02	Goudomaria|Gudumaria
+Bilma	18.69	12.92	01	Bil'ma|Bilina|Fort Dromard|bi er ma|biruma|bylma|fwr drwmar
+Bankilaré	14.58	0.73	09
+Tillia	16.12	4.79	06
+Damagaram Takèr	14.14	9.48	07
+I-n-Ouagar	14.93	5.98	06
+Iferouâne	19.06	8.42	01
+Bermo	14.71	6.62	04/11996004
+Tassara	16.80	5.64	06
+Fachi	18.10	11.59	01
+Ngourti	15.33	13.20	02
+Tasker	15.12	10.70	07
+Kantché	13.54	8.46	07

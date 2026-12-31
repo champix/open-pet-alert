@@ -1,0 +1,143 @@
+=1	Koshi
+=1/12095460	Bhojpur
+=1/12095467	Dhankuta
+=1/12095475	Ilam
+=1/12095477	Jhapa
+=1/12095492	Morang
+=1/12095517	Sankhuwasabha
+=1/12095523	Solukhumbu
+=1/12095524	Sunsari
+=1/12095530	Udayapur
+=2	Madhesh
+=2/12095468	Dhanusa
+=2/12095489	Mahottari
+=2/12095502	Parsa
+=2/12095512	Rautahat
+=2/12095518	Saptari
+=2/12095519	Sarlahi
+=2/12095522	Siraha
+=3	Bagmati Province
+=3/12095459	Bhaktapur
+=3/12095461	Chitwan
+=3/12095469	Dolakha
+=3/12095484	Kathmandu
+=3/12095485	Kavrepalanchok
+=3/12095487	Lalitpur
+=3/12095490	Makwanpur
+=3/12095504	Ramechhap
+=3/12095521	Sindhupalchowk
+=4	Gandaki Pradesh
+=4/12095483	Kaski
+=4/12095488	Lamjung
+=4/12095491	Manag
+=4/12095494	Mustang
+=4/12095495	Myagdi
+=4/12095501	Parbat
+=4/12095507	Baglung
+=4/12095526	Syangja
+=5	Lumbini Province
+=5/12095456	Banke
+=5/12095458	Bardiya
+=5/12095464	Dang
+=5/12095499	Palpa
+=5/12095503	Pyuthan
+=5/12095515	Rupandehi
+=6	Karnali Pradesh
+=6/12095463	Dailekh
+=6/12095474	Humla
+=6/12095478	Jumla
+=6/12095480	Kalikot
+=6/12095516	Salyan
+=6/12095525	Surkhet
+=7	Sudurpashchim Pradesh
+=7/12095462	Dadeldhura
+=7/12095465	Darchula
+=7/12095471	Doti
+=7/12095479	Kailali
+=7/12095481	Kanchanpur
+=7/12095505	Achham
+=7/12095509	Bajhang
+Kathmandu	27.70	85.32	3/12095484	Catmandu|Catmandum|Kantipur|Kantipura|Katemandu|Kathmandau|Kathmandou|Katmando|Katmandoe|Katmandou|Katmandu|Katmanduo|Katmantou|Khatmandu|jia de man dou|kateumandu|kath manthu|kathamadaum|kathamadaum mahanagarapalika|kathamadu|kathamandu|katmandw|katmandww|katmantu|katomanzu|qtmndw|yem jilla
+Pokhara	28.27	83.97	4/12095483	Pakhra|Pokara|Pokhar|Pokhra|Pokkhara|bo ke la|bwkhara|pokala|pokh ra|pokhara gavisa|pokhara upamahanagarapalika|pokkara|pwkhara
+Bharatpur	27.68	84.44	3/12095461	Baratpura|Baratpuras|Bcharatpour|Bkharatpur|ba rat pu ra|balaspuleu|baratopuru|baratpwr  npal|bharatapura|bharatapura mahanagara|bharatapura mahanagarapalika|bharatapura upamahanagarapalika|bharatapura  nepala|bhrtpwr|paretpur|po luo duo bu er
+Pātan	27.68	85.31	3/12095487	Lalitapura|Lalitpur|Manigal|Yala
+Birgañj	27.02	84.88	2/12095502	Birgandzh|Birgunj|brghnj|brgnj|byrghwnj
+Biratnagar	26.46	87.27	1/12095492	Biratnagur|bi la de ne ge er|bilasnagaleu|biratanagara|biratanagara upamahanagarapalika|biratonagaru|byrat ngr|byratnaghar|byratnghr|byratngr|viratanagara
+Dhangaḍhi̇̄	28.70	80.59	7/12095479	Dhangarhi|Dhantardhi|Dkhangadkhi
+Hetauda	27.43	85.03	3/12095490	Hetauda Bazar|Hetaunda|Hetaura|Hithaura|Hitura|Khetauda|hei dao da|hetaunda upamahanagarapalika|hetoura
+Janakpur	26.73	85.93	2/12095468	Dzanakpuras|Dzhanakpur|Janakpur Dham|Zhanakpur|gu na ke bu er|janagpuleu|janakapura|janakapura nagarapalika|janakapura upamahanagarapalika|janakupuru|jankbwr|jnakpwr|jnkpwr
+Butwāl	27.69	83.45	5/12095515	Butaul|Butval|Butwai|buta'oyala|butavala|butowaru|bwtwal
+Dharān	26.81	87.28	1/12095524	Dharan Bazar|Dkharan
+Nepalgunj	28.05	81.62	5/12095456	Nepalganj|Nepalgun
+Birendranagar	28.60	81.62	6/12095525	Birendra Nagar|Birendranagan|Birendranagara|bi lan de la na jia er|birendoranagaru|birenidiranagari|bryndrngr|byrndrangr|byrndranjr|byryndrangr|virendranagara|virendranagara nagarapalika
+Madhyapur Thimi	27.68	85.39	3/12095459	Madkhjapur Timi|Thimi|madhyapura thimi|madhyapura thimi nagarapalika
+Lahān	26.72	86.48	2/12095522	Lakhan
+Bhimdatta	28.96	80.18	7/12095481	Mahen Dkanagar|Mahendranagar|bhimadatta
+Triyuga	26.79	86.70	1/12095530
+Inaruwa	26.61	87.15	1/12095524
+Rājbirāj	26.54	86.75	2/12095518
+Banepā	27.63	85.52	3/12095485	Banepa Bazar|Panepa|ba nei pa|banepa nagarapalika|banpa|banypa|bhota nagarapalika
+Siddharthanagar	27.50	83.45	5/12095515	Bhairahawa|Bhairawa|Bhairhwa|Bhairwa
+Gulariyā	28.21	81.35	5/12095458	Gularia
+Chautārā	27.78	85.71	3/12095521	Chautara Sangachokgadhi|Choutara
+Īṭahari̇̄	26.66	87.27	1/12095524	Ithari|Titahari
+Panauti	27.58	85.52	3/12095485
+Ṭikāpur	28.53	81.12	7/12095479
+Ki̇̄rtipur	27.68	85.28	3/12095484	ji er di bu er|kipu nagarapalika|kirtipura|kirtipura nagarapalika|kirutipuru|krtypwr
+Chari̇̄koṭ	27.67	86.05	3/12095469
+Tulsi̇̄pur	28.13	82.30	5/12095464
+Dipayal	29.26	80.94	7/12095471	Dipajal|Dipayal Silgadhi|dipa'ila|dipayala|dipayaru|dybayal|dypayal
+Panauti̇̄	27.58	85.51	3/12095485	Panaoti|Panauti Village
+Gaur	26.76	85.28	2/12095512	Gaura|Gour
+Siraha	26.65	86.21	2/12095522	Shirha|Sirakha|Sirha
+Tānsen	27.87	83.55	5/12095499	Tansing
+Jaleshwar	26.65	85.80	2/12095489	Jaleswar
+Bāgluṅ	28.27	83.60	4/12095507	Baglung|Baglung Bazar
+Khā̃dbāri̇̄	27.38	87.21	1/12095517	Khanbari|Khandbari
+Dhankutā	26.98	87.33	1/12095467	Dankuta|Dhankuta Bazar|Dhankutta|Dkhankuta|dhanakawta|dhanakuta|dihanikuta
+Wāliṅ	27.98	83.76	4/12095526	Waling|Walling
+Dailekh	28.84	81.71	6/12095463
+Malaṅgawā	26.86	85.56	2/12095519	Malangwa|Malankwa
+Bhadrapur	26.54	88.09	1/12095477
+Amargaḍhi̇̄	29.30	80.58	7/12095462	Dadeldhura|Dandeldhura|Dandelhura
+Dārchulā	29.83	80.55	7/12095465	Dharchul|Dharchula|Khalanga
+Ilām	26.91	87.93	1/12095475
+Dhulikhel	27.62	85.54	3/12095485	Dulikhel|dhulikhela|dhulikhela nagarapalika|dourikeru|tu li kai er
+Chapali̇̄ Bhaḍrakāli̇̄	27.78	85.37	3/12095484
+kankrabari Dovan	27.63	85.46	3/12095485
+Jumla	29.27	82.18	6/12095478
+Lobuche	27.95	86.81	1/12095523	Lobuje|Lobujya
+Kusma	28.22	83.68	4/12095501
+Bhattarai Danda	27.88	83.93	4/12095526	bhataray aljbl|bhattara'i damda
+Besisahar	28.23	84.38	6/12095516	Besisakhar
+Nagarkot	27.72	85.52	3/12095459
+Bhojpur	27.17	87.05	1/12095460
+Chitre	28.43	83.69	4/12095495
+Bhojpur	28.04	82.30	5/12095456
+Namche Bazaar	27.81	86.71	1/12095523
+Dihi	27.88	83.93	4/12095526
+Mustāng	29.18	83.96	4/12095494
+Kodāri̇̄	27.96	85.95	3/12095521
+Chhetrapa1	27.68	86.12	3/12095469
+Sundar Basti	27.88	83.93	4/12095526
+Chhibro	29.93	81.84	6/12095474
+Khārpū	30.05	82.16	6/12095474
+Simikoṭ	29.97	81.82	6/12095474
+Achhām	29.05	81.30	7/12095505
+Bardiyā	28.30	81.35	5/12095458
+Bhaktapur	27.67	85.43	3/12095459
+Chainpur	29.56	81.20	7/12095509
+Chame	28.55	84.25	4/12095491
+Deukhurī	27.83	82.73	5/12095464
+Ghorahi	28.04	82.49	5/12095464
+Jomsom	28.78	83.74	4/12095494
+Kalikot District	29.10	81.68	6/12095480
+Khudi	28.28	84.36	4/12095488
+Lamjung	28.21	84.36	4/12095488
+Nawal	28.65	84.10	4/12095491
+Pisang	28.61	84.15	4/12095491
+Pyūthān	28.09	82.88	5/12095503
+Rāmechhāp	27.33	86.09	3/12095504
+Salyān	28.38	82.17	6/12095516
+Silgaḍhi̇̄	29.27	80.98	7/12095471
+Surkhet	28.52	81.78	6/12095525

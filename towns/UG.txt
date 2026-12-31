@@ -1,0 +1,333 @@
+=C	Central Region
+=C/36	Kalangala District
+=C/37	Kampala District
+=C/42	Kiboga District
+=C/56	Mubende District
+=C/61	Rakai District
+=C/70	Luwero District
+=C/71	Masaka District
+=C/73	Nakasongola District
+=C/74	Sembabule District
+=C/83	Kayunga District
+=C/89	Mpigi District
+=C/90	Mukono District
+=C/96	Wakiso District
+=C/D5	Lyantonde District
+=C/D8	Mityana District
+=C/D9	Nakaseke District
+=C/E7	Buikwe District
+=C/E8	Bukomansimbi District
+=C/F2	Buvuma District
+=C/F4	Gomba District
+=C/F5	Kalungu District
+=C/G5	Lwengo District
+=C/I3	Kyotera District
+=E	Eastern Region
+=E/33	Jinja District
+=E/38	Kamuli District
+=E/39	Kapchorwa District
+=E/46	Kumi District
+=E/60	Pallisa District
+=E/67	Busia District
+=E/69	Katakwi District
+=E/76	Tororo District
+=E/78	Iganga District
+=E/80	Kaberamaido District
+=E/86	Mayuge District
+=E/87	Mbale District
+=E/94	Sironko District
+=E/95	Soroti District
+=E/B8	Amuria District
+=E/C1	Budaka District
+=E/C2	Bududa District
+=E/C3	Bukedea District
+=E/C4	Bukwo District
+=E/C6	Butaleja District
+=E/D2	Kaliro District
+=E/D6	Manafwa District
+=E/E1	Namutumba District
+=E/F3	Buyende District
+=E/F6	Kibuku District
+=E/F9	Kween District
+=E/G4	Luuka District
+=E/G7	Namayingo District
+=E/G9	Ngora District
+=E/H5	Serere District
+=E/H9	Butebo District
+=E/I4	Namisindwa District
+=N	Northern Region
+=N/26	Apac District
+=N/30	Gulu District
+=N/45	Kotido District
+=N/47	Lira District
+=N/58	Nebbi District
+=N/65	Adjumani District
+=N/72	Moyo District
+=N/77	Arua District
+=N/84	Kitgum District
+=N/88	Moroto District
+=N/91	Nakapiripirit District
+=N/92	Pader District
+=N/97	Yumbe District
+=N/B6	Abim District
+=N/B7	Amolatar District
+=N/B9	Amuru District
+=N/C7	Dokolo District
+=N/D1	Kaabong District
+=N/D4	Koboko District
+=N/D7	Maracha District
+=N/E2	Oyam District
+=N/E3	Agago District
+=N/E4	Alebtong District
+=N/E5	Amudat District
+=N/F8	Kole District
+=N/G3	Lamwo District
+=N/G8	Napak District
+=N/H2	Nwoya District
+=N/H3	Otuke District
+=N/H7	Zombo District
+=N/I5	Omoro District
+=N/I6	Pakwach District
+=W	Western Region
+=W/28	Bundibugyo District
+=W/29	Bushenyi District
+=W/31	Hoima District
+=W/34	Kabale District
+=W/40	Kasese District
+=W/41	Kibale District
+=W/43	Kisoro District
+=W/50	Masindi District
+=W/52	Mbarara District
+=W/59	Ntungamo District
+=W/79	Kabarole District
+=W/81	Kamwenge District
+=W/82	Kanungu District
+=W/85	Kyenjojo District
+=W/93	Rukungiri District
+=W/C5	Buliisa District
+=W/C8	Ibanda District
+=W/C9	Isingiro District
+=W/D3	Kiruhura District
+=W/E6	Buhweju District
+=W/F7	Kiryandongo District
+=W/G2	Kyegegwa District
+=W/G6	Mitoma District
+=W/H1	Ntoroko District
+=W/H4	Rubirizi District
+=W/H6	Sheema District
+=W/H8	Bunyangabu District
+=W/I1	Kagadi District
+=W/I2	Kakumiro District
+=W/I7	Rubanda District
+Kampala	0.32	32.58	C/37	Campala|IKampala|Kaempaala|Kambaala|Kampal|Kampalo|Kanpala|kam pa la|kambala|kampalla|kan pa la|kanpara|kapala|kmbala|kmpala|qmplh
+Nansana	0.36	32.53	C/96
+Kira	0.40	32.63	C/96
+Bunamwaya	0.25	32.56	C/96	Bunamuaja
+Kyengera	0.30	32.50	C/96	Kengera
+Kasangati	0.44	32.60	C/96
+Mbarara	-0.60	30.65	W/52	Barara|eumbalala|mabarara|mubarara
+Njeru	0.44	33.18	C/E7	Daru|Ndzheru
+Mukono	0.35	32.76	C/90
+Gulu	2.77	32.30	N/30	Gul|Nkoulou|Qulu|gu lu|gullu|guru|gwlw|jwlw
+Kajansi	0.22	32.53	C/96
+Katabi	0.08	32.47	C/96
+Lugazi	0.37	32.94	C/E7	Lugazis|lwgazy
+Hoima	1.43	31.35	W/31	Khoima
+Mubende	0.56	31.39	C/56	Mubendi
+Lira	2.25	32.90	N/47	lyrh
+Ibanda	-0.13	30.50	W/C8
+Masaka	-0.33	31.73	C/71	Masaki
+Kasese	0.18	30.08	W/40	ka sai sai|qssh
+Mbale	1.08	34.18	E/87	mu ba lai
+Masindi	1.67	31.71	W/50	Masinai|Masindis|masyndy
+Mityana	0.42	32.02	C/D8	Mit'jana|Mitiyana
+Entebbe	0.06	32.48	C/96	Ehntebbe|Entebe|antbh|antyby|en de pei
+Jinja	0.44	33.20	E/33	Cinja|Dzhindzha|Dzindza|Jinga|Tzintza|gyngh|jija|jin gu|jinaja|jinija|jynja
+Wakiso	0.40	32.46	C/96
+Rutoma	-0.57	30.38	W/H6	Lutoma
+Bwizibwera	-0.59	30.63	W/52
+Kotido	2.98	34.13	N/45
+Arua	3.02	30.91	N/77	a lu a|alua|arwa
+Nakivale Refugee Camp	-0.74	31.00	W/C9
+Kamuli	0.95	33.12	E/38
+Apac	1.98	32.54	N/26	Apach
+Iganga	0.61	33.47	E/78	Igang|aganga
+Busia	0.47	34.09	E/67	Busla|bu xi ya
+Koboko	3.41	30.96	N/D4	Kaboko
+Soroti	1.71	33.61	E/95	suo luo ti|swrwty
+Fort Portal	0.66	30.27	W/79	Fort Portalas|Fort-Portal|Kabarole|poteupoteol
+Mpondwe	0.04	29.72	W/40
+Kitgum	3.28	32.89	N/84	Kitgumo
+Kabale	-1.25	29.99	W/34
+Kapchorwa	1.40	34.45	E/39	Sabei|Sebei
+Rwamwanja Refugee Camp	0.35	30.65	W/81
+Mpigi	0.23	32.31	C/89
+Luwero	0.85	32.47	C/70
+Tororo	0.69	34.18	E/76	Tororas|tololo|tuo luo luo
+Yumbe	3.47	31.25	N/97
+Kumi	1.46	33.94	E/46
+Kakira	0.51	33.29	E/33
+Paidha	2.42	30.99	N/H7	Pai-ida|Payida
+Kasanje	0.15	32.40	C/96
+Pallisa	1.15	33.71	E/60	Palissa
+Nebbi	2.48	31.09	N/58	Nebi
+Ishaka	-0.54	30.14	W/29
+Rukungiri	-0.84	29.94	W/93	Kinyasano|Rukungire
+Adjumani	3.38	31.79	N/65	Ajumani
+Buyale	1.93	32.12	W/F7
+Bugiri	0.57	33.74	E/G7
+Isingiro	-0.87	30.83	W/C9
+Nakaloke	1.15	34.15	E/87
+Bugembe	0.48	33.24	E/33
+Busesa	0.63	33.60	E/78
+Lukaya	-0.11	31.85	C/F5
+Kalisizo	-0.54	31.62	C/I3	Katisizo|kalysyzw
+Wobulenzi	0.73	32.51	C/70	Wobolenzi|Wobulenzil
+Nyachera	-0.90	30.42	W/59	Nyakyera
+Buwenge	0.65	33.17	E/33	bauenji
+Kayunga	0.70	32.89	C/83
+Buyende	1.15	33.16	E/F3
+Kyegegwa	0.50	31.04	W/G2
+Budaka	1.00	33.93	E/C1
+Kasaali	-0.62	31.55	C/I3	Kasali
+Pakwach	2.46	31.50	N/I6	Pacwach
+Kyenjojo	0.63	30.62	W/85	Kyanjojo|Kyonjojo
+Kakiri	0.42	32.39	C/96
+Kagadi	0.94	30.81	W/I1
+Muhorro	0.92	30.75	W/I1
+Kyaka II Refugee Camp	0.37	31.11	W/G2
+Bukuya	0.68	31.82	C/56
+Bombo	0.57	32.52	C/70	Bumbu
+Kasozi	0.02	30.50	W/C8
+Abim	2.70	33.68	N/B6
+Anaka	2.60	31.95	N/H2
+Butaleja	0.91	33.95	E/C6
+Kamwenge	0.19	30.45	W/81
+Kyangwali Refugee Camp	1.19	30.78	W/31
+Dokolo	1.90	33.18	N/C7
+Opit	2.61	32.48	N/I5
+Rubanda	-1.19	29.85	W/I7
+Namutumba	0.84	33.69	E/E1
+Namasuba	0.69	32.42	C/D9
+Kiboga	0.92	31.77	C/42
+Bundibugyo	0.71	30.06	W/28
+Namayumba	0.53	32.25	C/96
+Kigumba	1.81	32.01	W/F7	Kigomba
+Kiziba	0.51	32.35	C/96
+Ntungamo	-0.88	30.26	W/59
+Malaba	0.64	34.26	E/76
+Mayuge	0.46	33.48	E/86
+Kaliro	0.89	33.50	E/D2
+Lwakyomba	1.12	31.40	W/I2
+Kihihi	-0.75	29.70	W/82	Kihi|Kihiihi
+Mabare	-0.97	30.45	W/59
+Iryango	-0.97	30.60	W/C9
+Nyahuka	0.68	29.99	W/28
+Buhimba	1.35	31.31	W/31
+Magamaga	0.52	33.35	E/86
+Kinoni	-0.70	30.49	W/52
+Sironko	1.23	34.25	E/94	Siroko|Solokho|Soloko|xi long ke
+Budadiri	1.15	34.33	E/94
+Butemba	1.16	31.61	C/42
+Moyo	3.66	31.72	N/72
+Rwiimi	0.38	30.23	W/H8
+Buikwe	0.34	33.01	C/E7
+Kisinga	0.08	29.87	W/40
+Katoke	0.76	30.68	W/85
+Kikube	1.36	31.22	W/31
+Kireka	0.35	32.65	C/96
+Kisoro	-1.29	29.68	W/43	Kisolo|kyswrw
+Ngora	1.43	33.78	E/G9
+Butunduzi	0.55	30.85	W/85
+Namavundu	0.36	33.82	E/G7
+Kasanda	0.56	31.80	C/56	Kassanda
+Ntungamo	-0.88	29.65	W/82
+Busolwe	0.85	33.93	E/C6
+Nyamunuka	-0.83	30.09	W/59
+Gombe	0.20	32.09	C/F4
+Kanungu	-0.96	29.79	W/82	Kanangu|Kinkizi|Makiro
+Kiryandongo Refugee Camp	1.94	32.17	W/F7
+Bukomero	0.70	32.03	C/42
+Kyarusozi	0.78	30.53	W/85
+Lyantonde	-0.40	31.16	C/D5
+Moroto	2.53	34.67	N/88	Maroto
+Buhesi	0.58	30.21	W/79
+Kyazanga	-0.38	31.35	C/G5
+Manafwa	0.95	34.27	E/D6
+Kakumiro	0.78	31.32	W/I2
+Kazo	-0.07	30.79	W/D3
+Busembatia	0.78	33.62	E/78
+Kyamahungu	-0.45	30.11	W/29	Kyamuhunga
+Kasambya	0.43	31.23	C/56
+Lwengo	-0.42	31.41	C/G5
+Amudat	1.95	34.95	N/E5	Amdat
+Kebisoni	-0.92	30.04	W/93
+Rubaare	-1.08	30.20	W/59	Lubale|Rubare
+Pader	2.88	33.09	N/92
+Hima	0.35	30.16	W/40
+Kibiito	0.48	30.19	W/H8
+Nkoma	0.30	30.62	W/81
+Nagongera	0.76	34.03	E/76	nagwngyra
+Kiruhura	-0.20	30.84	W/D3
+Wanseko	2.18	31.38	W/C5
+Pader	3.05	33.22	N/E3
+Bweyogerere	0.36	32.66	C/96
+Pader Palwo	2.80	33.13	N/E3
+Buliisa	2.12	31.41	W/C5
+Rubirizi	-0.30	30.13	W/H4
+Kyotera	-0.62	31.52	C/I3
+Kilembe	0.20	30.01	W/40
+Masindi Port	1.70	32.09	W/F7
+Byakabanda	-0.74	31.41	C/61	Kyakabanda
+Nakasongola	1.31	32.46	C/73
+Kigorobya	1.62	31.31	W/31
+Kibale	0.80	31.07	W/41
+Sembabule	-0.08	31.46	C/74
+Muhororo	0.94	30.76	W/I1
+Lweeza	0.21	32.59	C/96
+Agago	2.83	33.33	N/E3
+Alebtong	2.24	33.25	N/E4
+Amolatar	1.62	32.84	N/B7
+Amuria	2.00	33.65	E/B8
+Amuru	2.81	31.94	N/B9
+Binyiny	1.42	34.53	E/F9
+Bududa	1.01	34.33	E/C2
+Buhweju	-0.35	30.30	W/E6
+Bukedea	1.32	34.05	E/C3
+Bukomansimbi	-0.16	31.60	C/E8
+Bukwa	1.26	34.75	E/C4
+Bulambuli	1.31	34.28	E/94
+Bupoto	0.91	34.36	E/I4
+Bushenyi	-0.54	30.19	W/29
+Butebo	1.19	33.92	E/H9
+Gombe	0.49	32.48	C/96
+Kaabong	3.48	34.15	N/D1
+Kaberamaido	1.74	33.16	E/80
+Kalangala	-0.31	32.23	C/36
+Kalungu	-0.17	31.76	C/F5
+Kampala Central Division	0.32	32.57	C/37
+Kanoni	0.18	31.88	C/F4
+Katakwi	1.89	33.97	E/69
+Kibingo	-0.63	30.44	W/H6
+Kibuku	1.04	33.80	E/F6
+Kihihi	-0.57	29.70	W/82
+Kiryandongo	1.88	32.06	W/F7
+Kitamilo	0.22	33.21	C/F2
+Kole	2.40	32.80	N/F8
+Kyankwanzi	1.20	31.80	C/42
+Lamwo	3.53	32.80	N/G3
+Luuka Town	0.70	33.30	E/G4
+Maracha	3.27	30.96	N/D7
+Mitoma	-0.68	30.07	W/G6
+Nakapiripirit	1.92	34.78	N/91
+Nakaseke	0.75	32.38	C/D9
+Namayingo	0.24	33.88	E/G7
+Napak	2.25	34.25	N/G8
+Nsika	-0.36	30.43	W/E6
+Ntoroko	1.04	30.48	W/H1
+Nwoya	2.63	32.00	N/H2
+Otuke	2.50	33.50	N/H3
+Oyam	2.23	32.38	N/E2
+Rakai	-0.72	31.48	C/61
+Serere	1.49	33.46	E/H5
+Zombo	2.51	30.91	N/H7

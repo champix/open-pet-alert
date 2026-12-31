@@ -1,0 +1,14 @@
+Oranjestad	12.52	-70.03	00	Aran'estad|Oran'estad|Oranestad|Oraniestat|Oranjestad pa Aruba|Oranjestadas|Oranjestade|Oranjestado|Oranjested|Playa|ao la nie si ta de|awrnjstad
+Noord	12.57	-70.03	00
+Tanki Leendert	12.54	-70.02	00	Tanki Lender
+Santa Cruz	12.51	-69.98	00
+Butucu	12.47	-69.91	00
+San Nicolas	12.44	-69.91	00	Sint Nicolaas
+Paradera	12.54	-70.01	00
+Savaneta	12.45	-69.94	00	Sabaneta|Savonet|Savoneta
+Malmok	12.60	-70.05	
+Palm Beach	12.57	-70.04	00	Palm Beach (Aruba)
+Pos Chiquito	12.46	-69.96	00	Pos Chikito|Pos Chikitu
+Alto Vista	12.57	-70.02	00
+Moco	12.55	-70.01	00
+Washington	12.56	-70.04	00

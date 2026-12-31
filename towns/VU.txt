@@ -1,0 +1,19 @@
+=07	Torba
+=13	Sanma
+=15	Tafea
+=16	Malampa
+=17	Penama
+=18	Shefa
+Port-Vila	-17.74	168.31	18	Bila|Fila|Port Fila|Port Vila|Vila|poteubilla|potobira|pwrt wylh|wei la gang
+Luganville	-15.52	167.16	13	Ljuganvil'|Louganville|Luganvil|Luganvil'|Luganvilis|Luganvill|Luganville Bay|Santo|lu gan wei er|luganabhila|luganavila|luganavile
+Eratap	-17.79	168.36	18
+Mele	-17.69	168.27	18
+Eton	-17.75	168.55	18
+Norsup	-16.07	167.40	16
+Pango	-17.78	168.28	18
+Isangel	-19.54	169.28	15
+Port-Olry	-15.04	167.07	13
+Sola	-13.88	167.55	07
+Hog Harbour	-15.13	167.10	13
+Lakatoro	-16.10	167.42	16
+Saratamata	-15.29	167.99	17

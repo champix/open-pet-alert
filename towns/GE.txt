@@ -1,0 +1,303 @@
+=02	Abkhazia
+=02/612651	Ochamchira District
+=02/614378	Gulripshi district
+=02/614407	Gudauta District
+=02/614611	Gali District
+=02/9021892	Gagra District
+=02/9883703	Tkvarcheli district
+=04	Adjara
+=04/611935	Shuakhevi Municipality
+=04/613761	Kobuleti Municipality
+=04/613869	Khulo Municipality
+=04/614073	Keda Municipality
+=51	Tbilisi
+=65	Guria
+=65/612535	Ozurgeti Municipality
+=65/613310	Lanchkhuti Municipality
+=65/615117	Chokhatauri Municipality
+=66	Imereti
+=66/610865	Zestaponi Municipality
+=66/611214	Vani Municipality
+=66/611681	Terjola Municipality
+=66/612124	Samtredia Municipality
+=66/613054	Baghdati Municipality
+=66/613900	Khoni Municipality
+=66/614003	Kharagauli Municipality
+=66/615631	Tsqaltubo Municipality
+=66/7667754	Sachkhere Municipality
+=66/828308	Chiatura Municipality
+=66/828313	Tqibuli Municipality
+=67	Kakheti
+=67/611448	Dedoplistsqaro Municipality
+=67/611901	Sighnaghi Municipality
+=67/612231	Sagarejo Municipality
+=67/613341	Lagodekhi Municipality
+=67/613582	Kvareli Municipality
+=67/614356	Gurjaani Municipality
+=67/615843	Akhmeta Municipality
+=67/7667581	Telavi Municipality
+=68	Kvemo Kartli
+=68/611547	Tsalka Municipality
+=68/611676	Tetritsqaro Municipality
+=68/613073	Marneuli Municipality
+=68/614573	Gardabani Municipality
+=68/614889	Dmanisi Municipality
+=68/615418	Bolnisi Municipality
+=68/828312	Rustavi Municipality
+=69	Mtskheta-Mtianeti
+=69/611668	Tianeti Municipality
+=69/612889	Mtskheta Municipality
+=69/614086	Kazbegi Municipality
+=69/614841	Dusheti Municipality
+=70	Racha-Lechkhumi and Kvemo Svaneti
+=70/611565	Tsageri Municipality
+=70/612590	Oni Municipality
+=70/613225	Lentekhi Municipality
+=70/615775	Ambrolauri Municipality
+=71	Samegrelo and Zemo Svaneti
+=71/610823	Zugdidi Municipality
+=71/611552	Tsalenjikha Municipality
+=71/612051	Senaki Municipality
+=71/612985	Mestia Municipality
+=71/613064	Martvili Municipality
+=71/613915	Khobi Municipality
+=71/615141	Chkhorotsqu Municipality
+=71/616020	Abasha Municipality
+=71/828311	Poti Municipality
+=72	Samtskhe-Javakheti
+=72/615400	Borjomi Municipality
+=72/615428	Ninotsminda Municipality
+=72/615659	Aspindza Municipality
+=72/615856	Akhaltsikhe Municipality
+=72/615891	Akhalkalaki Municipality
+=72/615972	Adigeni Municipality
+=73	Shida Kartli
+=73/613987	Khashuri Municipality
+=73/614103	Kaspi Municipality
+=73/614130	Kareli Municipality
+=73/614450	Gori Municipality
+Tbilisi	41.69	44.83	51	Tbilis|Tbilisi osh|Tbilisis|Tbiliso|Tbilissi|Tbilisy|Tbiliszi|Tbilsi|Tblisi|Thbilisi|Tibilisi|Tiblisi|Tiblissi|Tiflis|Tiphlida|Tpilisi|Triphelis|Ttuplis|Tıflis|di bi li si|karti|tblys|tblysy|tbylysy|teubillisi|tfls|tflys|thbi li si|tipilici|tobirishi
+Batumi	41.64	41.63	04	Bat'umi|Bathumi|Batoemi|Batomis|Batoum|Batoumi|Batum|Batumis|Batumo|ba tong|batwmy|btwmy
+Kutaisi	42.27	42.69	66	Khuthaisi|Koetaisi|Koutaissi|Kutais|Kutaisk|Kutaiso|Kutaissi|Kutayis|Kutayıs|kutaishi
+Rustavi	41.56	44.98	68/828312	Roustavi|Rust'avi|Rustavis|Rustawi|Rusthavi|Rust’avi|rwstwwy
+Sokhumi	43.01	40.99	02	Akva|Aqwa|Sochumi|Sohum|Sohumi|Soukhoumi|Ssuchum|Suchum|Suchumi|Suhhumi|Suhumi|Suhumo
+Gori	41.99	44.11	73/614450	Goris|Kori|ge li|goli|gwry
+Poti	42.14	41.67	71/828311	P'ot'i|P’ot’i
+Zugdidi	42.51	41.87	71/610823	Sugdidi|Zugdidis|Zygdidi|zwgdydy
+Ts’khinvali	42.23	43.97	73	Ts'khinvali|Chreba|Ckhinval|Ckhinvali|Stalinir|Staliniri|Stavinir|Tskhinval|tskhinvali
+Stantsiya Novyy Afon	43.08	40.84	02	Novyj Afon|Novyy Afon|Psirtskha|Psyrtskha|Stantsiya Akhali-Afoni
+Marneuli	41.49	44.80	68/613073	Borchalo|Sarvan|Sarwan
+Khashuri	42.00	43.60	73/613987	Chaschuri|Chasjoeri|Chasjuri|Chasuri|Chasuris|Chaszuri|Hasuri|Haxuri|Jashuri|Khachouri|Khachuri|Khashur
+Samtredia	42.15	42.34	66/612124	Ssamtredia
+Zestaponi	42.11	43.03	66/610865	Dshugeli|Dzhugeli|Kvirily|Namaneva|Sestafoni|Zest'aponi|Zestafoni|Zestap'oni|Zest’aponi|Zetaponi|Zistafoni
+Telavi	41.92	45.47	67/7667581	T'elavi|Telav|Telavis|Telawi|Telev|Thelavi
+Kobuleti	41.83	41.78	04/613761	K'obulet'i|Khobulethi|Koboeleti|Kobulet|Kobuletis|Kobulyety|K’obulet’i|kbwlty|ke bu lie ji|kobulleti|koburechi|kwbwlty
+Akhaltsikhe	41.64	42.99	72/615856	Achalciche|Achaltsiche|Achalziche|Achalzych|Ahalcihe|Ahalciho|Ahaltihe|Ahhaltsihhe|Ahiska|Ahıska|Ajaltsije|Akhalcikhe
+Senaki	42.27	42.06	71/612051	Achal Senaki|Akhalsenaki|Micha-Zchakaja|Mikha Tskhakaya|Novo-Senaki|Senak'i|Senak’i|Tskhakaya|Tskhakuya
+Ozurgeti	41.92	42.01	65/612535	Azurgeci|Macharadse|Makharadze|Osurgeti|Ozoergeti|Ozourgueti|Ozournketi|Ozurget'i|Ozurgethi|Ozurgetis|Ozurgety|Ozurgueti
+Gardabani	41.46	45.09	68/614573	Gardaban|Karaya|Karayazi|Karayazy|Qardabani|gardabany|grdabany|jia er da ba ni
+Kaspi	41.93	44.42	73/614103	K'asp'i|Kasni|Kasp|Kaspis|Kuaspi|K’asp’i|ka si pi|kaspy
+Chiatura	42.30	43.30	66/828308	Chiat'ura|Chitura|Ciat'ura|Tschiatura|Čiat’ura
+Gagra	43.28	40.27	02/9021892	Gagrae|Gagre|Gagri|Gagry|Nkankra|Qaqra|gageula|gagura|ggrh|ghaghra|jia ge la|kak ra
+Borjomi	41.85	43.40	72/615400	Borcomi|Bordjomi|Bordschomi|Bordshomi|Bordzjomi|Bordzomi|Borjam|Borjomi - borjomi|Borshom|Borzhom|Borzhomi|Borzom
+Kvareli	41.95	45.82	67/613582	Kvarely|Q'vareli|Qvareli|Q’vareli
+Sagarejo	41.74	45.33	67/612231	Sagaredzho
+Gudauri	42.48	44.48	69	Goudaour|Goudaouri|Gudaur|Gudauri kurorty|Gudauyr|Gudouri|Nkountaouri|gu duo li|gudauli
+Gudauta	43.10	40.62	02/614407	Goudaouta|Guaduta|Gudaoeta|Gudaut'a|Gudautae|Gudauti|Gudauty|Gudoouta|Qudauta|gu da wu ta|gwdawta|gwyadwta
+Bolnisi	41.45	44.54	68/615418	Bognis|Bolnis|Bolnisis|Bolnissi|Ekatarinfelt|Katharinenfeld|Luxemburg|Luxemburgi|Lyuksemburg|Lyuksemburg-Gruzinskiy|Lyuksemburgi|Lyuksemburi
+Tqibuli	42.35	43.00	66/828313	T'q'ibuli|Tkbuli|Tkibuli|Tkvibeli|Tkvibuli|Tkwibuli|T’q’ibuli
+Diok’nisi	41.63	42.39	04	Diok'nisi|Dioknisi
+Khoni	42.33	42.42	66/613900	Choni|Chonis|Honi|Joni|Koni|Tsulukidze|Xoni|Zulukidse|huo ni|hwny|kheani|khny
+Dighomi	41.77	44.73	51	Digomi
+Surami	42.02	43.56	73/613987	Ssuromi|Suram|Szurami|su la mi|swramy
+Gali	42.63	41.74	02/614611	Gal|Galis|Qali|galli|galy|gari|jia li
+Akhalkalaki	41.41	43.49	72/615891	Achalkalaki|Akhalk'alak'i|Akhalkalak|Arkhalkalaki
+Mart’q’opi	41.79	45.02	68	Mart'q'opi|Marktobi|Martkopi|Martqop'i|Martqop’i
+Dusheti	42.09	44.70	69/614841	Duscheti|Dushet|Dushet'i|Dushet’i
+Mtskheta	41.85	44.72	69/612889	Ckheta|Mccheta|Mcheta|Mckheta|Miskheta|Msxeta|Mtheta|Mtscheta|Mtsheta|Mtshetha|Mtsketa|Mtskhera
+Sadakhlo	41.24	44.79	68	Sadachlo|Sadajlo|Sadakkhlo|Sadaxli|Sadaxlo|Sadaxlı|sadakhlw|sdakhlw
+Gurjaani	41.74	45.80	67/614356	Gurdjaani|Gurdzhaani|Gurdzhani
+Tsqnet’i	41.69	44.70	68	Tsqnet'i|Ckhneti|Ckneti|Sxneti|Tskhneti|Tskneti|Tsqneti|tsknty
+Tsqaltubo	42.33	42.60	66/615631	Ckhaltubo|Ts'q'alt'ubo|Tskaltubo|Tskhaltubo|Ts’q’alt’ubo
+Kareli	42.02	43.90	73/614130
+Chakvi	41.73	41.73	04/613761	Cakvi|Ch'ak'vi|Chakva|Czakwi|Tchakvi|Tjakvi|chakuvui|chakwy
+Lanchkhuti	42.09	42.04	65/613310
+Sartich’ala	41.72	45.18	68	Sartich'ala|Marienfeld|Marienfelt|Petersdorf|Sart'ichala|Sartashali|Sartichala|Sartitsalo|Sart’ichala
+Akhmeta	42.03	45.21	67/615843	Akhmet'a|Akhmeti|Akhmety|Akhmet’a
+Lagodekhi	41.83	46.27	67/613341	Lagodechis|Lagodex|lgwdhy
+Kazreti	41.38	44.42	68/615418	K'azreti|Kazret'i|Kazret’i|K’azreti
+Dedoplistsqaro	41.47	46.10	67/611448	Dedop'listsqaro|Dedophlistkaro|Dedoplis-Ckaro|Dedoplists'q'aro|Dedoplistskaro|Dedoplists’q’aro|Dedop’listsqaro|Kras-kolodtsy|Krasnyyekolodtsy|Tsarskie Kolodtsi|Tsarskie-Kolodtsy|Tseteli-Tskhara
+Ochamchire	42.71	41.47	02/612651	Och'amch'ire|Ochamchira|Ochemchiri|Ochemchiry|Ochemechiri|Otschemtschiri
+Sachkhere	42.34	43.41	66/7667754	Sach'khere|Sachkheri|Sach’khere|Ssatschcheri
+Zahesi	41.82	44.75	69	Zages
+Gantiadi	43.38	40.08	02/9021892	Candryps|Candrypsh|Gant'iadi|Gantiandi|Pilenkova|Pilenkovo|Pilyenkovo|Seleniye Pilenkovo|Tsandripsh|Tsandryphsh|Zandrypsch|gantyady
+Ipnari	43.23	40.33	02	Ifnari
+Tqvarch'eli	42.84	41.68	02/9883703	Tkuarchal|Tkvarcheli|Tkvarchely|Tkwartscheli
+Tetritsqaro	41.54	44.46	68/611676	Agbulag|Agbulak|Agbulakh|Agbularh|Agpulag|Baly Kluch|Belyj-kljuch|Kvishiani|T'et'ri Tsqaro|Tetri Ts'q'aro|Tetri Ts’q’aro|Tetri-Ckaro
+Vale	41.62	42.88	72/615856
+Terjola	42.18	42.98	66/611681
+Bzibta	43.25	40.36	02
+Bzipi	43.23	40.38	02/9021892
+Tsnori	41.62	45.98	67/611901
+Bagdadi	41.82	46.03	00
+Ponich’ala	41.64	44.92	51	Ponich'ala
+Mat’ani	42.08	45.20	67	Mat'ani
+Kveda Chkhorots’q’u	42.49	42.11	71	Kveda Chkhorots'q'u
+Abasha	42.20	42.20	71/616020
+Ingiri	42.50	41.81	71
+Bich’vinta	43.16	40.34	02/9021892	Bich'vinta
+Martvili	42.41	42.38	71/613064
+K’urdghelauri	41.93	45.49	67	K'urdghelauri
+Tsalka	41.60	44.09	68/611547
+K’ardenakhi	41.67	45.89	67	K'ardenakhi
+Ninotsminda	41.27	43.59	72/615428
+Gulripshi	42.93	41.10	02/614378
+Gldani	41.82	44.83	51
+Akhaldaba	41.65	42.15	04
+Tianeti	42.11	44.97	69/611668
+Didi Lilo	41.74	44.96	68/614573
+Laituri	41.91	41.91	65/612535
+Dranda	42.87	41.15	02
+Vani	42.08	42.51	66/611214
+Shaumiani	41.35	44.76	68/613073
+K’olkhida	43.26	40.29	02	K'olkhida
+Dmanisi	41.33	44.20	68/614889
+Kheivani	43.38	40.04	02
+Jvara	41.53	44.35	68
+Ochkhamuri	41.86	41.83	04/613761
+Vark’etili	41.70	44.88	51	Vark'etili
+Khobi	42.32	41.90	71/613915
+Tsalenjikha	42.61	42.07	71/611552
+Dzegvi	41.85	44.60	69
+Alakhadzi	43.22	40.29	02
+Agara	42.04	43.82	73/614130
+P’irveli Ot’obaia	42.49	41.62	02	P'irveli Ot'obaia
+Makhinjauri	41.67	41.69	04
+Babushara	42.87	41.12	02
+Varch’a	42.84	41.14	02	Varch'a
+Ts’inandali	41.89	45.57	67	Ts'inandali
+Zhinvali	42.13	44.77	69/614841
+Machara	42.94	41.09	02
+P’rimorsk’oe	43.09	40.70	02	P'rimorsk'oe
+Nasakirali	41.97	42.07	65/612535
+Oni	42.58	43.44	70/612590
+Aspindza	41.57	43.25	72/615659
+Baghdati	42.07	42.83	66/613054
+Dilisk’a	41.43	43.46	72	Dilisk'a
+Chkhorotsqu	42.52	42.13	71/615141
+Narazeni	42.37	41.91	71/610823
+Besleti	43.01	41.05	02
+Okroq’ana	41.69	44.77	51	Okroq'ana
+Naruja	41.91	41.95	65/612535
+Eshera	43.04	40.94	02
+Zeda Sakara	42.14	43.07	66
+T’abakhmela	41.65	44.76	51	T'abakhmela
+K’atskhi	42.28	43.21	66	K'atskhi
+Ambrolauri	42.52	43.15	70/615775
+Saq’ulia	42.14	42.55	66	Saq'ulia
+Agubedia	42.77	41.67	02
+Bakuriani	41.75	43.53	72/615400
+At’idzt’a	43.22	40.36	02	At'idzt'a
+Akhaldaba	41.93	43.49	72/615400
+Kharagauli	42.02	43.20	66/614003
+Keda	41.60	41.94	04/614073
+Shindisi	41.66	44.77	51
+Kvishkheti	41.97	43.50	73
+Mestia	43.04	42.72	71/612985
+Vladimirovka	42.89	41.23	02
+Manglisi	41.70	44.38	68/611676
+Pskhu	43.39	40.81	02
+Kholodnaia-Rech’ka	43.36	40.15	02	Kholodnaia-Rech'ka
+Ch’lou	42.88	41.49	02	Ch'lou
+Meore Bighazhiashta	42.91	41.13	02
+Stepantsminda	42.66	44.64	69/614086
+Akhali Atoni	43.08	40.82	02/614407
+Agudzera	42.92	41.10	02
+Satkhe	41.29	43.66	72
+Zovreti	42.19	43.04	66
+Nasaguri	41.71	44.99	51
+Lidzava	43.18	40.36	02
+Aghaiani	41.91	44.54	73
+Tsikhisdziri	41.77	41.76	04
+Chokhatauri	42.02	42.24	65/615117
+Akhalgori	42.12	44.48	69
+Sighnaghi	41.62	45.92	67/611901
+Kelasuri	42.98	41.07	02
+Shemokmedi	41.91	42.07	65
+Anaklia	42.39	41.56	71/610823
+Ts’inubani	41.70	45.01	51	Ts'inubani
+Shorapani	42.10	43.08	66/610865
+Kojori	41.66	44.70	68/614573
+Ach’andara	43.19	40.72	02	Ach'andara
+Orsant’ia	42.47	41.67	71	Orsant'ia
+Ureki	42.00	41.78	65/612535
+Akvara	43.24	40.39	02
+Zemo-Barghebi	42.57	41.65	02
+Jvari	42.72	42.05	71/611552
+Pasanauri	42.35	44.69	69/614841
+Zemo Gulripshi	42.95	41.14	02
+Bak’urianis Andezit’i	41.73	43.47	72	Bak'urianis Andezit'i
+Ts’avk’isi	41.67	44.74	51	Ts'avk'isi
+Adzyubzha	42.84	41.18	02
+Adigeni	41.68	42.70	72/615972
+Aats’i	43.14	40.73	02	Aats'i
+Otradnoe	43.27	40.28	02
+Zemo Eshera	43.07	40.88	02
+Ch’iauri	41.70	46.15	67	Ch'iauri
+Achigvara	42.68	41.64	02
+Abgharkhuki	43.12	40.70	02
+Lentekhi	42.79	42.72	70/613225
+Tsageri	42.65	42.77	70/611565
+Khertvisi	41.48	43.29	72
+Leselidze	43.39	40.01	02
+Ganakhleba	42.93	41.28	02/614378
+Kulashi	42.21	42.35	66/612124
+Mokvi	42.81	41.48	02
+Zemo P’shap’i	42.89	41.15	02	Zemo P'shap'i
+Sulevo	43.48	40.09	02
+Khulo	41.65	42.31	04/613869
+Arak’ichi	42.84	41.25	02	Arak'ichi
+K’ult’ubani	43.41	40.03	02	K'ult'ubani
+Khet’agurovi	42.21	43.89	73	Khet'agurovi
+Beslakhuba	42.76	41.51	02
+Merkheuli	42.98	41.13	00
+Sarpi	41.52	41.55	04
+Tamarisi	41.44	44.74	68/615418
+Jigrasheni	41.32	43.54	72
+Aleksandrovk’a	43.04	41.16	02	Aleksandrovk'a
+Sioni	42.61	44.59	69
+Mach’at’ia	41.45	43.52	72	Mach'at'ia
+Orojalari	41.30	43.62	72
+Znaur	42.19	43.77	00
+Uplistsikhe	41.97	44.17	73
+Ts’alk’ot’i	43.40	40.05	02	Ts'alk'ot'i
+Gagida	42.49	41.58	02
+Gorelovk’a	41.22	43.69	72	Gorelovk'a
+Trialeti	41.54	44.11	68/611547
+Parnauti	42.94	41.17	02
+Zemo-Machara	43.01	41.19	02
+Samtavisi	42.01	44.41	73
+Agarak’i	43.20	40.41	02	Agarak'i
+P’at’ara Lilo	41.74	44.91	51	P'at'ara Lilo
+Atara	42.87	41.27	02
+Algiti	43.12	40.57	02
+Sajavakho	42.10	42.29	66
+Didi Arakali	41.31	43.66	72
+Tsaghveri	41.80	43.48	72/615400
+Zemo Orozmani	41.30	44.18	68
+Kharaula	41.63	42.11	04/614073
+Abastumani	41.75	42.83	72/615972
+Akvaskia	42.82	41.57	02
+Labra	42.88	41.45	02
+Shuakhevi	41.63	42.19	04/611935
+Tbeti	42.23	43.91	73
+Likhni	43.15	40.61	02
+Gruzinskoye Ushchel’ye	43.29	40.28	02	Gruzinskoye Ushchel'ye
+Ganakhleba	42.52	41.65	02/614611
+Dologani	41.55	41.78	04/614073
+Java	42.39	43.92	73
+Kveda Makhuntseti	41.57	41.83	04/614073
+Dandalo	41.64	42.10	04/614073
+Merisi	41.59	42.01	04/614073
+Zvare	41.63	41.98	04
+Khelvachauri	41.58	41.67	04

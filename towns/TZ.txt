@@ -1,0 +1,506 @@
+=02	Pwani
+=02/0601	Bagamoyo
+=02/0602	Kibaha District
+=02/0603	Kisarawe
+=02/0604	Mkuranga
+=02/0605	Rufiji
+=02/0606	Mafia
+=02/0607	Kibaha Town
+=03	Dodoma
+=03/0101	Kondoa
+=03/0102	Mpwapwa
+=03/0103	Kongwa
+=03/0104	Chamwino
+=03/0105	Dodoma Urban District
+=04	Iringa
+=04/1101	Iringa Rural District
+=04/1102	Mufindi
+=04/1103	Iringa Urban District
+=04/1104	Kilolo District
+=04/1105	Mafinga Town Council
+=05	Kigoma
+=05/1601	Kibondo
+=05/1603	Kigoma Rural
+=05/1604	Kigoma Ujiji Municipal
+=05/1605	Uvinza District
+=05/1607	Kakonko District
+=05/1608	Kasulu Town
+=06	Kilimanjaro
+=06/0301	Rombo District
+=06/0302	Mwanga
+=06/0303	Same
+=06/0305	Hai
+=06/0306	Moshi Urban District
+=07	Lindi
+=07/0801	Kilwa
+=07/0802	Lindi Rural
+=07/0803	Nachingwea
+=07/0804	Liwale
+=07/0805	Ruangwa
+=07/0806	Lindi Urban
+=08	Mara
+=08/2001	Tarime
+=08/2002	Serengeti
+=08/2003	Musoma
+=08/2004	Bunda
+=08/2005	Musoma Municipal
+=08/2007	Butiama
+=09	Mbeya
+=09/1201	Chunya
+=09/1202	Mbeya
+=09/1203	Kyela
+=09/1204	Rungwe
+=09/1207	Mbarali district
+=09/1208	Mbeya City
+=10	Morogoro
+=10/0501	Kilosa
+=10/0502	Morogoro Rural
+=10/0503	Kilombero
+=10/0504	Ulanga
+=10/0505	Morogoro Urban
+=10/0506	Mvomero District
+=10/0507	Gairo
+=11	Mtwara
+=11/0901	Mtwara
+=11/0902	Newala
+=11/0903	Masasi
+=11/0904	Tandahimba
+=11/0905	Mtwara Urban
+=11/0906	Nanyumbu District
+=11/0907	Masasi Town
+=12	Mwanza
+=12/1902	Magu
+=12/1903	Nyamagana District
+=12/1904	Kwimba District
+=12/1905	Sengerema
+=12/1907	Misungwi district
+=13	Pemba North
+=13/5401	Wete District
+=13/5402	Micheweni
+=14	Ruvuma
+=14/1001	Tunduru
+=14/1002	Songea
+=14/1003	Mbinga
+=14/1004	Songea Municipal
+=14/1006	Nyasa
+=15	Shinyanga
+=15/1701	Shinyanga Urban
+=15/1702	Kishapu District
+=15/1703	Shinyanga Rural
+=15/1704	Kahama Rural District
+=15/1705	Kahama Town
+=16	Singida
+=16/1301	Iramba
+=16/1302	Singida Rural District
+=16/1303	Manyoni
+=16/1304	Singida Urban District
+=16/1305	Ikungi
+=16/1306	Mkalama
+=17	Tabora
+=17/1401	Nzega
+=17/1402	Igunga
+=17/1403	Uyui District
+=17/1404	Urambo
+=17/1405	Sikonge District
+=17/1406	Tabora Urban
+=17/1407	Kaliua
+=18	Tanga
+=18/0401	Lushoto
+=18/0402	Korogwe District
+=18/0403	Muheza District
+=18/0404	Tanga
+=18/0405	Pangani
+=18/0406	Handeni
+=18/0408	Mkinga
+=18/0409	Korogwe Town
+=18/0410	Handeni Town
+=19	Kagera
+=19/1801	Karagwe
+=19/1802	Bukoba
+=19/1803	Muleba
+=19/1804	Biharamulo District
+=19/1805	Ngara
+=19/1806	Bukoba Municipal
+=19/1807	Missenyi
+=20	Pemba South
+=20/5501	Chake Chake District
+=20/5502	Mkoani District
+=21	Zanzibar Central/South
+=21/5201	Kati
+=21/5202	Kusini
+=22	Zanzibar North
+=22/5101	Kaskazini A
+=22/5102	Kaskazini B
+=23	Dar es Salaam Region
+=23/0701	Kinondoni
+=23/0702	Ilala
+=24	Rukwa
+=24/1501	Kalambo
+=24/1502	Sumbawanga
+=24/1503	Nkasi
+=24/1504	Sumbawanga Urban
+=25	Zanzibar Urban/West
+=25/5301	Magharibi
+=25/5302	Mjini
+=26	Arusha
+=26/0201	Monduli District
+=26/0202	Meru
+=26/0203	Arusha City
+=26/0204	Karatu District
+=26/0205	Ngorongoro
+=26/0207	Longido District
+=27	Manyara
+=27/2101	Babati District
+=27/2102	Hanang District
+=27/2103	Mbulu
+=27/2104	Simanjiro
+=27/2105	Kiteto
+=27/2106	Babati Town
+=28	Geita
+=28/2501	Geita
+=28/2503	Mbogwe
+=28/2504	Bukombe District
+=28/2505	Chato District
+=29	Katavi
+=29/2301	Mpanda Town
+=29/2302	Mpanda
+=29/2303	Mlele
+=30	Njombe
+=30/2201	Njombe Town
+=30/2202	Wanging’ombe
+=30/2203	Makete
+=30/2204	Njombe District Council
+=30/2205	Ludewa
+=30/2206	Makambako Town
+=31	Simiyu
+=31/2401	Bariadi
+=31/2403	Meatu
+=31/2404	Maswa District
+=32	Songwe
+=32/1205	Ileje
+=32/1206	Mbozi
+=32/1210	Tunduma
+Dar es Salaam	-6.82	39.27	23/0702	Dar Es Salam|Dar as-Salom|Dar es Salamas|Dar es Salams|Dar es-Salaam|Dar es-Salam|Dar-ehs-Salam|Dar-ehs-Salam shaary|Dar-es-Salaam|Dar-es-Salam|Darasalam|Daresalama|Daresalamo|Daressalaam|Daressalam|Daruesselam|Darüsselam|Ntar es Salam|Ntontoma|da lei si sa la mu|daleueseusallam|dar alslam|dar-es-salami|dar-xes-salam|dara asa salama|dara esa salama|daralslam|daruesusaramu|san lan gang|tarus'salam
+Mwanza	-2.52	32.90	12/1903	Muansa|Muanza|Muvanzo|Mvanza|Mwamza|Mwansa|meuwanja|moyanaja|mu wan zha|muwanza|mvanja
+Dodoma	-6.17	35.74	03/0105	Dadoma|Dodom|Dodomao|Idodoma|Ntontoma|do do ma|du du ma|duo duo ma|dwdwma|dwdwmh|totoma
+Zanzibar	-6.16	39.20	25/5302	Ilu Zanzibar|Poli tis Zanzivaris|Sansibar|Sansibar-Stadt|Unguja|Zanjibar|Zanjibor|Zanzibar City|Zanzibar by|Zanzibaras|Zanzibaro|janjibaleusiti|janjibara|mdynt znjbar|sang gei ba er shi|zanizibari|zanjibara|zanjibarushiti|zanzibari|zngbar|znjbar|znzybr syty
+Arusha	-3.37	36.68	26/0203	Arusa|Aruscha|Aruso|a lu sha|arwsha
+Mbeya	-8.90	33.45	09/1208	Mbee|Mbeja|ambya|mbya|meubeya|mlya|mu bei ya|mubeya
+Morogoro	-6.82	37.66	10/0505	Maragora|Mkoa wa Morogoro|Morogoras|Moronkoro|Mrogoro|Murogoro|mo luo ge luo|mologolo|mwrwghwrw|mwrwgwrw
+Kahama	-3.83	32.60	15/1705	Kakhama|ka ha ma
+Tanga	-5.07	39.10	18/0404	Longa|Tan'nka|tan ga|tang-ga|tanga  tanzanya|taniga|tnja
+Geita	-2.87	32.23	28/2501	Gejta|ge'ita|geyita|gyta|jyta
+Tabora	-5.02	32.83	17/1406	Tampora|ta bo la|tabola|tabwra
+Sumbawanga	-7.97	31.62	24/1504	Sumbauanga|Sumbavanga|Zumbawanga|Zumbayanga|smbwanga|song ba wan jia|sumba'oyanga|sumbawang-ga|sunbawanga|swmbawanga|swmbawanja
+Songea	-10.68	35.65	14/1004	Songeja|Ssongea|sangy|song gai a|song-gea|songeya|songiya|sonigiya|swngya|swnjya
+Kibaha	-6.77	38.92	02/0607	Kibakha|kybaha|kybha
+Bariadi	-2.80	33.98	31/2401	Bariati
+Kasulu	-4.58	30.10	05/1608	Astiki Periochi Kasoulou|Kassulo|Kasulo|ka su lu|kaswlw
+Singida	-4.82	34.74	16/1304	shingida|syngyda|synjyda
+Kigoma	-4.88	29.63	05/1604	Kigoma-Ujiji|Kigome|Kigomo|ji ge ma|kyghwma|kygwma|qygwmh
+Moshi	-3.35	37.33	06/0306	Moschi|Mosi|Mosis|mo xi|mwshy|mwsy
+Tunduma	-9.30	32.77	32/1210
+Ifakara	-8.13	36.68	10/0503
+Mpanda	-6.34	31.07	29/2301	emapanda|mbnda|mpandaa|mupanda
+Iringa	-7.77	35.70	04/1103	Irin'nka|ayrnga|ayrynga|ayryngha|iling-ga|yi lin jia
+Bunda	-2.02	33.87	08/2004
+Musoma	-1.50	33.80	08/2005	Mazama|Misoma|Musome|Muzoma|maswma|mu suo ma|mwswma
+Bukoba	-1.33	31.81	19/1806	Bukhoba|Bukobo|bu ke ba|bukweba|bwkwba
+Mtwara	-10.27	40.18	11/0905	Mikindani|Mtvara|amtwara|meuteuwala|mta'oyara|mtavara|mutowara
+Shinyanga	-3.66	33.42	15/1701	Schinjanga|Shin'janga|Shinjanga|Sinjanga|shiniyaniga|shnyanga|shynyanga|shynyanja|sin'yanga|siniang-ga|siniyanga|xin yan jia
+Tarime	-1.35	34.37	08/2001
+Nzega	-4.22	33.18	17/1401
+Makumbako	-8.85	34.83	30/2206	Makambako
+Sengerema	-2.67	32.65	12/1905
+Handeni	-5.43	38.02	18/0410	Khandeni
+Katumba	-9.23	33.62	09/1204	Kabumba
+Mafinga	-8.30	35.29	04/1105
+Lindi	-10.00	39.72	07/0806	Linda|Lindis|Linti|lin di|linidi|lndy|lyndy|rindi
+Ushirombo	-3.49	31.96	28/2504
+Njombe	-9.35	34.77	30/2201	Njobe|enajombe|njonbe|njwmbh|njwmby
+Kilosa	-6.83	36.98	10/0501	Kilossa|kirosa|kylwza
+Masasi	-10.72	38.80	11/0907	Massassi
+Vwawa	-9.11	32.93	32/1206	Vawa|bha'oya'oya|fwafa|vowawa|vuwawa|vvava|wwafa|wwavaa
+Bagamoyo	-6.44	38.90	02/0601	Bagamojo|ba jia mo yue|bajamwyw
+Kondoa	-4.90	35.78	03/0101	Kondoa Irangi
+Katoro	-3.00	31.93	28/2505
+Vikindu	-7.01	39.30	02/0604
+Babati	-4.22	35.75	27/2106	Babati Mjini|Babatis|ba ba di|babaty|babty|bbty
+Korogwe	-5.15	38.48	18/0409	Nkologwe
+Mbinga	-10.93	35.02	14/1003
+Uyovu	-3.28	31.53	28/2504
+Buseresere	-3.05	31.89	28/2505
+Chake Chake	-5.25	39.77	20/5501	Chaki Chaki|cake cake|chakechake|chakh chakh|tshaky tshaky
+Kibaigwa	-6.08	36.65	03/0103
+Masumbwe	-3.63	32.18	28/2503
+Merelani	-3.56	36.98	26	Meralani|Merelani Hills|Simanjiro district|Tanzanite Mine and Deposit
+Tukuyu	-9.25	33.65	09/1204	Neu-Langenberg|Neu-Langenburg|New Langenberg|Ntukuju
+Utengule	-8.90	33.33	09/1202	Utenguli
+Mbuguni	-3.57	36.95	26/0202
+Tunduru	-11.07	37.35	14/1001	Tunduru ya Mvisho|Tunduru ya Mwisho|Tunduru-ja-Mwischo
+Kyela	-9.58	33.85	09/1203
+Mbulu	-3.85	35.53	27/2103	Burru|Iraku|Mburu|Umbulu
+Diobahika	-3.34	31.52	28/2504
+Igunga	-4.28	33.88	17/1402
+Ikwiriri	-7.96	38.97	02/0605
+Mwandege	-6.98	39.29	02/0604
+Nansio	-2.13	33.05	08
+Rujewa	-8.70	34.38	09/1207	Rujewo
+Dumila	-6.38	37.34	10/0501
+Geiro	-6.15	36.87	10/0507	Gairo
+Mapinga	-6.60	39.07	02/0601
+Mlowo	-9.00	32.98	32/1206
+Namanyere	-7.52	31.05	24/1503
+Nguruka	-5.11	31.04	05/1605
+Newala Kisimani	-10.95	39.28	11/0902
+Kidatu	-7.70	36.96	10/0503
+Boma la Ngombe	-3.33	37.15	06/0305	Boma ya Ngombe
+Kassambya	-1.20	31.45	19/1807
+Kidodi	-7.60	37.00	10/0501
+Wete	-5.06	39.73	13/5401	Veto|Weti|oyete|uete|vete|we!te|wty|wyth|wyty
+Misungwi	-2.85	33.08	12/1907	Isungwi|Missungwi
+Magu	-2.59	33.45	12/1902
+Mlimba	-8.80	35.82	10/0503	Mlimpa
+Mafinga	-7.25	35.07	04/1101
+Newala	-10.93	39.30	11/0902
+Chalinze	-6.64	38.35	02/0601
+Same	-4.07	37.73	06/0303	Ssame|Zame
+Biharamulo	-2.63	31.31	19/1804	Biaramulo|Bikharamulo|Usuwi|mhafzt byharamwlw
+Lushoto	-4.78	38.28	18/0401	Wilhelmstal
+Somanda	-3.37	33.95	31/2404
+Kirando	-7.42	30.60	24/1503
+Tumbi	-5.07	32.73	17/1406
+Bugarama	-2.87	30.53	19/1805
+Ngudu	-2.97	33.33	12/1904
+Urambo	-5.07	32.05	17/1404
+Mvomero	-6.25	38.67	02/0601
+Chanika	-5.42	38.02	18/0410
+Nungwi	-5.73	39.30	22/5101	Nungvi
+Mambali	-4.55	32.68	17/1401
+Kibiti	-7.72	38.94	02/0605
+Chato	-2.64	31.77	28/2505	Shato
+Kisesa	-2.55	33.03	12/1902	Kisesi|Kisessa|Kissessa
+Mpwapwa	-6.35	36.48	03/0102	Mpapua|Mpapwa
+Kisesa	-3.08	34.15	31/2403
+Lukuledi	-10.57	38.80	11/0903
+Mlandizi	-6.70	38.73	02/0602
+Ilula	-7.68	36.04	04/1104
+Mugumu	-1.85	34.70	08/2002
+Kibondo	-3.59	30.72	05/1601
+Mkuranga	-7.12	39.21	02/0604	Mkwanga
+Shanwa	-3.17	33.77	31/2404
+Bungu	-7.63	39.06	02/0605
+Kasamwa	-2.85	32.43	28/2501
+Sikonge	-5.63	32.77	17/1405
+Malinyi	-8.93	36.13	10/0504
+Mtinko	-4.55	34.85	16/1302
+Mutukula	-1.00	31.41	19/1807
+Maramba	-5.05	38.62	18/0403
+Kakunyu	-1.01	30.94	19/1807
+Magugu	-4.02	35.77	27/2101	Magagu
+Matundasi	-8.45	33.28	09/1201	Matundas
+Sokoni	-6.43	39.55	21/5202
+Sepuka	-4.75	34.53	16/1305	Sipuka
+Luchingu	-10.90	39.33	11/0902
+Igurusi	-8.85	33.85	09	Igurunzi
+Liwale	-9.77	37.93	07/0804	Livale
+Manyoni	-5.75	34.83	16/1303	Manjoni
+Mhalamba	-2.58	32.01	28/2501
+Sirari	-1.25	34.48	08/2001
+Chimala	-8.86	34.02	09/1207
+Shelui	-4.37	34.20	16/1301
+Kakonko	-3.28	30.96	05/1607
+Uvinza	-5.10	30.39	05/1605	Gottorp|Kimalapamba|Neu-Gottorp|Rutschugiposten|Urvinsa|Uwinsa
+Nyalikungu	-3.18	33.78	31/2404	Nyarikungu
+Matai	-8.30	31.52	24/1501
+Itigi	-5.70	34.48	16/1303
+Ruaha	-7.66	36.98	10/0501
+Makongolosi	-8.40	33.15	09/1201	Makongalosi|Makongolozi
+Old Shinyanga	-3.55	33.40	15/1701
+Mkoani	-5.37	39.65	20/5502	Kobani|Wilaya ya Mkoani|mukoani|shhrstan amkwany
+Mgandu	-5.95	34.13	16/1303
+Songwa	-3.52	33.52	15/1702
+Kiomboi	-4.27	34.37	16/1301
+Kilindoni	-7.91	39.66	02/0606
+Mwadui	-3.55	33.60	15/1702
+Nangomba	-10.90	38.50	11/0906
+Urunda	-8.65	34.30	09/1207
+Kingori	-3.28	36.98	26/0202
+Igugunu	-4.57	34.63	16/1306	Iguguno
+Chala	-7.58	31.27	24/1503
+Lalago	-3.45	33.95	31/2404
+Kigonsera	-10.80	35.05	14/1003
+Tinde	-3.88	33.20	15/1703
+Rulenge	-2.72	30.63	19/1805
+Maswa	-2.68	33.98	31/2401
+Mwanhuzi	-3.53	34.32	31/2403
+Mhango	-3.28	32.85	15/1703
+Kilwa Masoko	-8.93	39.51	07/0801	Kiloua Masoko|Masoko|aswaq kylwa
+Katesh	-4.52	35.38	27/2102	Ghatesh
+Kiwira	-9.17	33.54	09/1204
+Isaka	-3.90	32.93	15/1704
+Hedaru	-4.50	37.90	06/0303
+Nachingwea	-10.37	38.76	07/0803	Nachingwa
+Usa River	-3.37	36.85	26/0202	Usa
+Usangi	-3.70	37.67	06/0302
+Basotu	-4.37	35.08	27/2102
+Mazinde	-4.80	38.22	18/0402
+Muriti	-1.98	32.92	08
+Matui	-4.80	38.25	18/0401
+Nsunga	-1.14	31.39	19/1807
+Kiratu	-3.33	35.67	26/0204	Karatu
+Makuyuni	-3.55	36.10	26/0201
+Matongo	-1.47	34.52	08/2001
+Mikumi	-7.40	36.98	10/0501
+Muheza	-5.17	38.78	18/0403	Mubeza
+Ruangwa	-10.07	38.93	07/0805
+Tandahimba	-10.75	39.63	11/0904
+Dareda	-4.22	35.55	27/2101	Ndareda
+Nshamba	-1.80	31.55	19/1803
+Ikungi	-5.13	34.77	16/1305
+Nanyamba	-10.68	39.83	11/0901
+Kibakwe	-6.72	36.37	03/0102
+Maposeni	-10.58	35.40	14/1002
+Kabanga	-2.64	30.47	19/1805
+Laela	-8.57	32.05	24/1502
+Bashanet	-4.23	35.42	27/2101	Endalaghanet|Endalaghranid
+Magomeni	-6.80	39.25	23/0701
+Kihangara	-2.58	33.35	12/1902	Magu Kahangara
+Mtwango	-9.02	34.80	30/2204
+Shirati	-1.13	33.98	08
+Ilembula	-8.90	34.58	30/2202
+Dongobesh	-4.07	35.38	27/2103	Dongabesh
+Matiri	-10.75	34.90	14/1003
+Magole	-6.38	37.37	10/0501
+Nangwa	-4.47	35.45	27/2102
+Galappo	-4.27	35.85	27/2101	Galapo|Gwanzave
+Katerero	-1.40	31.73	19/1802
+Nyakabindi	-2.63	33.98	31/2401
+Izazi	-7.20	35.73	04/1101	Isasi|Zasi
+Lubata	-6.10	37.45	10/0506
+Madizini	-6.14	37.64	10/0506
+Tarakea	-3.00	37.56	06/0301
+Msowero	-6.53	37.20	10/0501
+Ipinda	-9.48	33.90	09/1203	Ipande
+Mto wa Mbu	-3.35	35.85	26/0201
+Usevia	-7.10	31.23	29/2303	Usevya
+Nanganga	-10.38	39.15	11
+Ilongero	-4.67	34.87	16/1302	Irongero
+Kibara	-2.15	33.45	08/2004	Kibarra
+Ngerengere	-6.75	38.12	10/0502	Heerengere
+Puma	-5.00	34.73	16/1305
+Malampaka	-3.13	33.53	31/2404
+Lugoba	-6.45	38.33	02/0601
+Ngara	-2.51	30.66	19/1805	nghart
+Mwandiga	-4.83	29.66	05/1603	Mandyga|Miwandica
+Mungaa	-4.97	34.88	16/1305
+Nyamuswa	-1.90	34.02	08/2004
+Butiama	-1.77	33.97	08/2007	Buliama
+Kishapu	-3.62	33.87	15/1702
+Nyangao	-10.33	39.28	07/0802
+Tingi	-11.30	35.03	14/1006
+Kitama	-10.72	39.73	11/0901
+Lembeni	-3.78	37.62	06/0302
+Kamachumu	-1.62	31.62	19/1803
+Mlalo	-4.93	38.93	18/0408
+Makuyuni	-4.73	38.10	18/0402
+Usagara	-2.68	33.00	12/1907
+Mabama	-5.13	32.53	17/1403
+Mlangali	-9.78	34.52	30/2205
+Mahanje	-9.93	35.33	14/1002
+Namanga	-2.55	36.78	26/0207
+Nkoaranga	-3.33	36.85	26/0202
+Nyakahanga	-1.60	31.14	19/1801
+Endasak	-4.42	35.52	27/2102
+Ndungu	-4.37	38.05	06/0303
+Misasi	-3.00	33.08	12/1907
+Mabamba	-3.60	30.50	05/1601
+Dunda	-8.12	34.25	09/1207
+Kyaka	-1.25	31.42	19/1807
+Mahuta	-10.87	39.45	11/0904
+Nanhyanga	-10.80	39.55	11/0904	Nanyanga|Nyakahanga
+Naberera	-4.20	36.93	27/2104
+Itumba	-9.40	33.18	32/1205
+Liuli	-11.08	34.63	14	Sphinx Hafen|Sphinxhafen
+Ndago	-4.60	34.35	16/1301
+Mwanga	-4.80	38.20	18/0402
+Chiungutwa	-10.88	38.98	11/0903
+Masoko	-9.33	33.75	09/1204	Bujesi
+Karema	-6.82	30.44	29/2302
+Malya	-2.98	33.52	12/1904	Malaya
+Kisarawe	-6.90	39.07	02/0603	Kiserawe
+Madimba	-10.40	40.33	11/0901
+Soni	-4.85	38.37	18/0401
+Kaliua	-5.06	31.79	17/1407
+Ulenje	-8.93	33.68	09/1202	Ulenji
+Mtama	-10.30	39.37	07/0802
+Katoro	-1.40	31.50	19/1802
+Utete	-7.99	38.76	02/0605
+Kongwa	-6.20	36.42	03/0103
+Matonga	-2.38	34.08	31/2401	Matongo
+Mbekenyera	-10.00	38.98	07/0805
+Inyonga	-6.72	32.07	29/2303	Nyonga
+Namikupa	-10.83	39.60	11/0904
+Muleba	-1.84	31.65	19/1803
+Lupiro	-8.38	36.67	10/0504
+Kimamba	-6.78	37.13	10/0501
+Namalenga	-10.95	39.10	11/0903
+Mtimbira	-8.78	36.35	10/0504
+Kisanga	-7.44	37.70	10/0502
+Kitangari	-10.65	39.33	11/0902
+Ngorongoro	-3.24	35.49	26/0205
+Nyanguge	-2.55	33.20	12/1902
+Matamba	-8.98	33.97	30/2203
+Bugene	-1.59	31.14	19/1801
+Mugango	-1.68	33.70	08/2003	Mgango
+Mingoyo	-10.11	39.62	07/0806
+Kandete	-9.15	33.80	09/1204
+Makungu	-8.73	35.28	04/1102	Makuugu
+Igurubi	-4.00	33.70	17/1402
+Kisasa	-6.18	35.79	03/0105
+Majengo	-5.15	38.98	18/0404
+Micheweni	-4.97	39.83	13/5402
+Poli	-3.36	36.82	26/0202
+Konde	-4.95	39.75	13/5402
+Makanya	-4.37	37.83	06/0303	Makania
+Longido	-2.73	36.70	26/0207
+Maneromango	-7.20	38.78	02/0603
+Mwembe	-4.15	37.85	06/0303	Mwemba
+Mbamba Bay	-11.28	34.77	14	Mbamba|Mbampa
+Magomeni	-5.23	38.12	18/0406
+Manda	-10.47	34.58	30	Bongo|Ilela|Vamanda|Wiedhafen|Wiedhaven
+Kihurio	-4.47	38.07	06/0303
+Pangani	-5.43	38.97	18/0405
+Masuguru	-11.37	38.42	11/0906	Masaguru
+Kintinku	-5.88	35.23	16/1303
+Lulindi	-10.82	39.13	11/0903
+Issenye	-2.00	34.33	08/2002	Isenye
+Mahenge	-8.68	36.72	10/0504	Mahange
+Mwaya	-9.55	33.95	09/1203	Muaja|Mvaya
+Kwakoa	-3.77	37.72	06/0302
+Bukene	-4.23	32.88	17/1401
+Usoke	-5.17	32.35	17/1404
+Kisiwani	-4.13	37.95	06/0303	Kiswani
+Malangali	-8.57	34.85	04/1102
+Mtambile	-5.38	39.70	20/5502	Mtambili|Mwembeduka
+Nakatunguru	-2.12	33.07	08
+Kilimatinde	-5.85	34.95	16/1303
+Monduli	-3.30	36.45	26/0201
+Bububu	-6.10	39.22	25/5301
+Mahonda	-6.45	39.47	21/5202
+Msanga	-6.05	36.03	03/0104
+Nkove	-7.95	30.85	24/1503
+Kibaya	-5.30	36.57	27/2105
+Mbumi	-7.91	39.21	02/0605
+Bukonyo	-1.95	32.93	08
+Kirya	-3.92	37.48	27
+Kijini	-5.85	39.32	22/5101
+Gamba	-5.90	39.30	22/5101
+Ilembo	-9.25	33.38	09/1202
+Mkokotoni	-5.88	39.26	22/5101
+Uwelini	-5.40	39.68	20/5502
+Kiwengwa	-5.99	39.38	22/5102
+Koani Ndogo	-6.13	39.28	21/5201
+Koani	-6.13	39.28	21/5201
+Nganane	-6.40	39.55	21/5202
+Mvomero	-6.30	37.44	10/0506

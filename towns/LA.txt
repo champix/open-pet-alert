@@ -1,0 +1,139 @@
+=01	Attapu
+=01/1701	Muang Xaiséttha
+=02	Champasak Province
+=02/1607	Muang Champasak
+=03	Houaphan
+=03/0703	Viengxon
+=07	Oudômxai
+=13	Xiagnabouli
+=14	Xiangkhoang
+=15	Khammouane Province
+=15/1201	Muang Thakhèk
+=16	Loungnamtha
+=17	Luang Prabang Province
+=18	Phôngsali
+=19	Salavan Province
+=20	Savannakhet Province
+=22	Bokeo
+=23	Bolikhamsai
+=24	Vientiane Prefecture
+=26	Xékong
+=27	Vientiane
+=28	Xaisomboun
+Vientiane	17.97	102.60	24	Bientian|Fanhyiengh|Nakhon Viangchan|V'ent'jan|Venc'jan|Vent'jan|Ventjan|Ventyan|Vianchan|Viang chan|Viangchan|Vien Can|Vien Chang|Vienciana|Vieng Quy|Vieng-Caen|Vieng-Chan|Vieng-Cæn|Viengchan|Viengtjan|Vientane|Vientian|Vientianas|Vientijan|Vientjan|Vientyan|Vijentijan|Vjencana|Vjentiano|Vjentjan|Vyantyan|Vyentyan|Wei-t'ien|Wei-t’ien|Wiang Chan|Wiangcan|Wien Tsjan|Wientian|Wyentyan|bhiyenatiyena|fyyntyan|vhi'antiyana|vi'anga cana|viyancan|viyen tiyen|vuienchan|vuienchan shi|wan xiang|weiyngcanthn|wyntyan|yong zhen
+Savannakhet	16.57	104.76	20	Kaysone Phomvihane|Khwaeng Savannakhet|Khwaeng_Savannakhet|Muang Kaysone Phomvihane|Muang Savannaket|Savannaket|Savannakkhet|Suvannakhet|Suwanakhet|Svannakhet|sabhannakheta|safan nakhyt|savanakheta|savanakhti|savannakheta|sawan nakht|sawan'naketo xian
+Thakhèk	17.41	104.83	15/1201	Khammouane|Muang Khammouan|Muang Thakek|Takkhek|Tha Khaek|Thakhet|Thakhok|takeku|takhk|takxeki|thakheka|thakhyk
+Pakse	15.12	105.80	02	Pakxe|ba se|baksy|baksyh|pagse|pak se|pakase|paksh|pakuse jun
+Ban Khoan	20.35	100.09	22	Ban Kwan|Golden Triangle|Zloty Trojkat|Zolotij Trikutnik|Złoty Trójkąt
+Xam Nua	20.42	104.05	03	Muang Sam|Muang Xam Nua|Sam Neua|Sam Nua|Sammeua|Samnua|Xam Neua|kham nwa|khama nu'a|khama nuya|samunua
+Luang Prabang	19.89	102.15	17	Louang Prabang|Louangphabang|Louangphrabang|Luan Praban|Luang Phrabang|Luang-Prabang|Luangpkhabang|Luangprabang|Luangprabangas|Luangprabango|Luanpabana|Luanpraban
+Muang Phônsavan	19.45	103.19	14	Muang Fonsavan|Phone Savan|Phong Savan|Phonsavan|mu'anga phonsavana|muanfonsawan|muyam phanasabhana|mwaang fwnsafan|mwang fwnsafan|mwang fwnsawan
+Ban Xénô	16.68	104.99	20	Nong Seno|Seno|Xeno
+Muang Xay	20.69	101.98	07	Mouang Sai|Muang Saj|Muang Xai|Muangsaj|Muong Sai|Oudomsay|Oudomxai|Oudomxay |Udomxai|mu'anga sa'e|mu'anga saya|muansai
+Vang Vieng	18.92	102.45	27	Muang Vangviang|Vang V'eng|Vangviang|Viangviang
+Muang Sing	21.19	101.15	16	Ban Muangsing|Muong Sen|Muong Seng|Muong Sing|Muong-ting|Sing
+Pakxan	18.39	103.66	23	Muang Pakxan|Pakkhan|Paksan|Paksane|baksan|pakasana|paksana|pakusan
+Ban Laongam	15.47	106.17	19	Lao Ngam
+Sekong	15.35	106.72	26	Xekong|sekam|sekon|sekonga|skwng|sykwng|sykwnj
+Borikhan	18.56	103.73	23	Berikhane|Bolikanh|Bolikhan|Borikane|Borikham|Borikhane|Muang Borikan|Muang Borikane|Muong Borikan|Muong Borikane
+Ban Kèngkok	16.44	105.20	20	Keng Kok|Muang Champhon
+Ban Houakhoua	20.25	100.45	22	Ban  Khojjaksjau|Ban Houayxay
+Muang Không	14.12	105.85	02/1607	Khon|Khong|Muong Khong
+Ban Lak Xao	18.19	104.97	23	Ban Lak (20)|Lak Sao
+Ban Thatèng	15.43	106.38	26	Ban Tateng|Muang Thateng|Thateng|Tkhateng
+Phôngsali	21.68	102.10	18	Fong Sali|Fongsali|Muang Phongsali|Muong Hou|Phong Saly|fonsari|fwnghsaly|fwngsaly|phansali|phongasali
+Sainyabuli	19.26	101.71	13	Ban Samaboury|Khwaeng Sainyabuli|Muang Xaignabouri|Muong Samaboury|Muong Sayaboury|Sajnjabuli|San'jabuli|Saniabouri|Sayaboury|Xaignabouli|Xayaboury|Xayaburi
+Champasak	14.89	105.88	02	Basak|Bassac|Bassak|Champassac|Champassak
+Ban Houayxay	20.27	100.42	22	Ban Houayxai|Ban Houei Sai|Ban Huei Sai|Ban Hueu Sai|Ban Hwei Sai|Ban Khuajsaj|Fort Carnot|Houayxay|Houei Sai|Hovei Sai|Huoei Sai|Khuajsaj
+Ban Siphôm	19.56	100.77	13	Ban Sipnom|Xienghon|Xienghone
+Ban Bachiang	15.25	105.93	02	Bachiang
+Ban Muang-Nan	19.50	101.88	17	Muang Nan|Muang Nane|Muong Nan|Muong Nane|Nan
+Muang Phôn-Hông	18.50	102.42	27	Ban Phon Hong|Ban Phong Hong|Muang Fon-Khong|Muang Phone|Muang Phone Hong|Phon-Hong|Phone Hong|Phong Hong|Phonhong|mu'anga phona-hanga|mu'anga phona-honga|muanfonhon
+Ban Xamtai	19.99	104.63	03	Ban Xamti|Muang Xamteu|Sam Tao|Sam Teu|Xamtai
+Muang Hôngsa	19.70	101.34	13	Ban Hong Sa|Hongsa|Muong Hong Sa
+Salavan	15.72	106.42	19	Muang Salavan|Muang Saravane|Salanvan|Saravan|Saravane|Sarawan|salabhana|salafan|salavana|salavani|salawan
+Pakxong	15.18	106.23	02	Muang Pakxong|Pak Song|Paksong
+Muang Xon	20.46	103.35	03/0703
+Lamam	15.42	106.69	26
+Attapeu	14.81	106.83	01
+Ban Boun-Nua	21.64	101.90	18
+Dak Cheung	15.47	107.27	26
+Ban Nambak	20.63	102.45	17
+Ban Phônsavang-Nua	16.59	104.76	20
+Ban Nahin	18.24	104.21	23
+Ban Nalaotay	16.57	104.77	20
+Luang Namtha	20.95	101.40	16
+Ban Nongdeun	16.62	104.78	20
+Oudomsouk	17.71	105.15	15
+Ban Simuangngam	20.31	100.17	22
+Ban Thakham	16.90	104.79	20
+Pakkading	18.32	103.99	23
+Ban Vangluang	18.57	103.03	28
+Ban Hatxao	20.57	102.61	17
+Ban Achung	16.28	106.89	19
+Achiang (1)	16.28	106.92	19
+Ban Muang-Èt	20.81	104.00	03
+Ban Dansavan	16.62	106.58	20
+Donethat	20.26	100.16	22
+Ban Khangviang	19.59	103.30	14
+Ban Nakay-Tai	17.75	105.13	15
+Ban Botèn	21.18	101.67	16
+Ban Antoum	14.75	107.27	01
+Ban Vanghin	19.34	101.76	13
+Ban Acholaosa	21.32	102.16	18
+Ban Lixingxô	21.37	102.20	18
+Ban Vangthoum	18.25	101.35	13
+Ban Mahaxai	17.42	105.20	15
+Homyen	20.25	100.14	22
+Ban Dansavan	18.44	102.56	27
+Houay Nga Na Song	21.15	102.72	18
+Ban Nasang	16.90	104.77	20
+Ban Napè	18.31	105.07	23
+Ban Xèpôn	16.68	106.24	20
+Ban Vanghoua	19.34	101.61	13
+Ban Bouakhai	16.92	104.75	20
+Ban Donsavan	20.27	100.10	22
+Ban Ôpphagnôpxouakhao	14.82	106.83	01
+Ban Yangmôn	20.82	101.95	07
+Ban Sôp-Hao	20.56	104.45	03
+Ban Muanggnut	20.40	103.75	03
+Ban Inthi-Gnai	14.74	106.67	01
+Ban Inthi	14.75	106.69	01
+Ban Thakho	16.88	104.76	20
+Ban Pahang	20.72	104.49	03
+Ban Adon	15.91	106.95	26
+Ban Khonxana	18.93	103.70	28
+Ban Vang-An	18.94	103.68	28
+Ban Namuang	18.23	105.17	23
+Ban Pông	16.94	104.75	20
+Ban Simuang	20.36	100.09	22
+Ban Vangtat-Kang	15.04	107.39	01
+Dark Man	15.45	107.37	26
+Ban Deer	20.30	104.61	03
+Mai	18.48	102.68	27
+Ban Ôkat-Noy	15.50	105.77	19
+Donesayoudoom	18.62	102.64	27
+Ban Dônghén	16.70	105.28	20
+Ban Fangdèng	14.81	106.93	01
+Ban Hatgnao	14.68	106.58	01
+Ban Namnga	21.17	102.73	18
+Ban Pakla	20.87	102.11	07
+Ban Xiang-Ngeun	19.76	102.18	17
+Huameung	20.15	103.86	03
+Khoa	21.08	102.51	18
+Muang Hinboun	17.59	104.60	15
+Muang Kasi	19.23	102.25	27
+Muang Khamkeut	18.23	104.73	23
+Muang Kènthao	17.73	101.40	13
+Muang Long	20.97	100.82	16
+Muang Mok	18.91	104.01	14
+Muang Nalè	20.53	101.45	16
+Muang Phin	16.53	106.02	20
+Muang Sanakham	17.91	101.67	27
+Phônthong	15.10	105.65	02
+Sanaxy	15.02	107.26	01
+Viangxai	20.41	104.22	03
+Viengthong	20.33	103.41	03/0703
+Viengxay	20.34	104.34	03
+Xamtay	19.95	104.52	03
+Xaysetha	14.81	106.93	01/1701

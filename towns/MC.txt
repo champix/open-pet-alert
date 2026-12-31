@@ -1,0 +1,13 @@
+=00	Municipality of Monaco
+Monaco	43.74	7.42	00	Monako|Munegu
+Monte-Carlo	43.74	7.43	00	Monte Carlo|Monte Karlo|Monte-Karlo|Montecarlo
+La Condamine	43.73	7.42	00	Condamine|La-Kondamin
+La Rousse	43.75	7.43	00
+Jardin Exotique	43.73	7.41	00
+Fontvieille	43.73	7.42	00
+Mareterra	43.74	7.43	00
+Moneghetti	43.74	7.42	00
+Saint-Roman	43.75	7.43	00
+Les Révoires	43.73	7.41	00
+Larvotto	43.74	7.43	00
+Monaco-Ville	43.73	7.42	00

@@ -1,0 +1,36 @@
+=010	Eastern District
+=020	Manu'a
+=020/7267965	Faleasao County
+=020/8198683	Ofu County
+=030	Rose Island
+=040	Swains Island
+=050	Western District
+=050/5881085	Tūalātai County
+Pago Pago	-14.28	-170.70	010	Paga-Paga|Pago-Pago|PagoPago|Panko Panko|Paqo Paqo|baghw baghw|pa guo pa guo|pa ko pa ko|pagw pagw|pako pako|pango pango
+Tāfuna	-14.34	-170.72	050	ta fu na|tafwna|tafwna  amryky smwwa
+Nu‘uuli	-14.32	-170.70	010	Nu'uuli|Nuuuli
+Leone	-14.34	-170.78	050
+Faleniu	-14.33	-170.74	050
+Ili‘ili	-14.35	-170.75	050	Ili'ili
+Aūa	-14.27	-170.67	010
+Mapusagafou	-14.32	-170.75	050
+Fagatogo	-14.28	-170.69	010
+Mapusaga	-14.32	-170.76	050
+Vaitogi	-14.35	-170.74	050
+Malaeimi	-14.32	-170.73	050
+Vailoatai	-14.35	-170.78	050/5881085
+Aoloau	-14.32	-170.77	050
+Ta`ū	-14.23	-169.51	020
+Taputimu	-14.36	-170.77	050
+Faga‘alu	-14.30	-170.68	010	Faga'alu
+Malaeloa/Ituau	-14.35	-170.77	050
+Utulei	-14.29	-170.68	010
+Futiga	-14.35	-170.75	050
+Malaeloa/Aitulagi	-14.34	-170.77	050
+Mesepa	-14.32	-170.75	050
+Leloaloa	-14.27	-170.68	010
+Āfono	-14.26	-170.65	010
+Alao	-14.27	-170.56	010
+Ofu	-14.17	-169.68	020/8198683
+Taulaga	-11.06	-171.09	040
+Faleāsao	-14.22	-169.51	020/7267965

@@ -1,0 +1,18 @@
+=3237072	St Clement
+=3237073	St Saviour
+=3237200	St. Brelade
+=3237203	Grouville
+=3237212	St Mary
+=3237214	St Lawrence
+=3237221	St Peter
+=3237229	St Ouen
+=3237497	St John
+=3237530	Trinity
+=3237716	St Martîn
+=3237864	St Helier
+Saint Helier	49.19	-2.10	3237864	Saint-Helier|Sankt' Heliero|Sent-Khel'er|St Helier|St. Helier|seinteuhellieo
+St Lawrence	49.22	-2.14	
+St Martin	49.22	-2.05	3237716
+Trinity	49.23	-2.09	3237530
+Saint John	49.25	-2.14	3237497
+Le Hocq	49.17	-2.06	3237072

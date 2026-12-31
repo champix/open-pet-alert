@@ -1,0 +1,713 @@
+=01	Aragatsotn
+=01/13156510	Tsaghkahovit Municipality
+=01/13156511	Alagyaz Municipality
+=01/13156512	Aparan Municipality
+=01/13156513	Ashtarak Municipality
+=01/13156514	Talin Municipality
+=01/13156515	Arevut Municipality
+=01/13156516	Metsadzor Municipality
+=01/13156517	Shamiram Municipality
+=02	Ararat
+=02/13133028	Artashat Municipality
+=02/13133029	Ararat Municipality
+=02/13133030	Masis Municipality
+=02/13133031	Vedi Municipality
+=02/13133032	Verin Dvin Municipality
+=03	Armavir
+=03/13156552	Ferik Municipality
+=03/13156553	Vagharshapat Municipality
+=03/13156554	Parakar Municipality
+=03/13156555	Khoy Municipality
+=03/13156556	Araks Municipality
+=03/13156557	Metsamor Municipality
+=03/13156558	Armavir Municipality
+=03/13156559	Baghramyan Municipality
+=04	Gegharkunik
+=04/13156120	Gavar Municipality
+=04/13156121	Chambarak Municipality
+=04/13156122	Martuni Municipality
+=04/13156123	Sevan Municipality
+=04/13156124	Vardenis Municipality
+=05	Kotayk
+=05/13156540	Nairi Municipality
+=05/13156542	Nor Hachn Municipality
+=05/13156543	Arzni Municipality
+=05/13156544	Abovyan Municipality
+=05/13156545	Jrvezh Municipality
+=05/13156546	Garni Municipality
+=05/13156547	Byureghavan Municipality
+=05/13156548	Akunk Municipality
+=05/13156549	Charentsavan Municipality
+=05/13156550	Hrazdan Municipality
+=05/13156551	Tsaghkadzor Municipality
+=06	Lori
+=06/13156275	Alaverdi Municipality
+=06/13156276	Tumanyan Municipality
+=06/13156277	Pambak Municipality
+=06/13156278	Lermontovo Municipality
+=06/13156279	Fioletovo Municipality
+=06/13156280	Vanadzor Municipality
+=06/13156281	Spitak Municipality
+=06/13156282	Stepanavan Municipality
+=06/13156283	Tashir Municipality
+=06/13156284	Gyulagarak Municipality
+=06/13156285	Lori Berd Municipality
+=07	Shirak
+=07/13156473	Amasia Municipality
+=07/13156474	Ashotsk Municipality
+=07/13156475	Gyumri Municipality
+=07/13156476	Akhuryan Municipality
+=07/13156477	Artik Municipality
+=07/13156478	Ani Municipality
+=08	Syunik
+=08/13133004	Kapan Municipality
+=08/13133005	Goris Municipality
+=08/13133006	Meghri Municipality
+=08/13133007	Sisian Municipality
+=08/13133008	Kajaran Municipality
+=08/13133009	Tatev Municipality
+=08/13133010	Tegh Municipality
+=09	Tavush
+=09/13156180	Dilijan Municipality
+=09/13156181	Ijevan Municipality
+=09/13156182	Berd Municipality
+=09/13156183	Noyemberyan Municipality
+=10	Vayots Dzor
+=10/13133019	Yeghegnadzor Municipality
+=10/13133022	Jermuk Municipality
+=10/13133023	Vayk Municipality
+=10/13133025	Areni Municipality
+=10/13133026	Yeghegis Municipality
+=11	Yerevan
+=11/13156594	Ajapnyak
+=11/13156596	Davtashen
+=11/13156597	Erebuni
+=11/13156601	Nork-Marash
+=11/13156602	Nor Nork
+=11/13156604	Shengavit
+=11/616205	Arabkir
+Yerevan	40.18	44.51	11	Ayrivan|Ayrivan  Erivan  Erevan  Ereun  Erivan  Iravan  Irvan  Revan  Rivan|Djerevan|Ehrivan'|Eireavan|Ereban|Erebuni|Erehvan|Ereun|Erevan|Erevan osh|Erevana|Erevano|Erevanum|Erewan|Erivan|Eriwan|Eruandawan|Ervandavan|Erywan|Gierevan|Ierevan|Iravan|Jerevan|Jerevanas|Jerevani|Jerewan|Jerjewan|Revan|Siro Mayraqaxaq Yerevan|Yervandavan|Yiriwan|ayrwan|erevani|iyerebhana|shhr ayrwan|ye li wen|yeleban|yeravana pranta|yere wan|yerevana|yerevhana|yryfan|yrywan
+Malatia-Sebastia	40.17	44.45	11	Banglades|Bangladesh|Malat'ia-Sebastia|Malat'ia-Sebastia varch'akan shrjan|Malatia-Sebastia administrativnyj rajon|Malat’ia-Sebastia|Malat’ia-Sebastia varch’akan shrjan
+Shengavit	40.16	44.48	11/13156604	Shengavit'|Shengavit' varch'akan shrjan|Shengavit’
+Nor Nork	40.20	44.57	11/13156602	Nor Nork'|Nor Nork' varch'akan shrjan|Nor Nork’|Nor Nork’ varch’akan shrjan|Nor Norq|Nor Norq varchakan shrjan|Nor-Norka
+Kentron	40.18	44.51	11	Kedron|Kentron District|Kentron varch'akan shrjan|Kentron varch’akan shrjan|Kentrono|ken te long qu|kentoron de qu|kentran jilla|nahyh kntrwn
+Erebuni	40.13	44.53	11/13156597	Ehrebuni|Erebouni|Erebuni varch'akan shrjan|Erebuni varch’akan shrjan|Erebuno
+Ajapnyak	40.20	44.47	11/13156594	Adzhapnjak|Ajap'nyak|Ajapnyak varch'akan shrjan|Ajapnyak varch’akan shrjan|Ajap’nyak
+Arabkir	40.21	44.50	11/616205
+Gyumri	40.79	43.85	07/13156475	Alek'pol|Alek'sandrapol|Alek'sandrobol|Aleksandrapol'|Aleksandropol'|Aleksandropol’|Alek’pol|Alek’sandrapol|Alek’sandrobol|Alexandropol'|Alexandropol’|Ghiumri|Gimri|Giumri|Giwmri|Gjoemri|Gjumri|Gjumry|Guemrue|Gumbri|Gumri|Gumru|Gumry|Kumajri|Kumayri|Kumri|Kyumayri|Kyumri|Leninakan|gayumari|ghywmry|gi'umari|gyumari|gyumeuli|gyumuri|gywmry|jiu mu li
+Vanadzor	40.81	44.50	06/13156280	Gharak'ilisa|Gharak’ilisa|Karakhs|Karakilis|Karaklis|Kirovakan|Kirowakan|Korovakan|Martunakan|Martunasen|Martunashen|Mec Garagilise
+Kanaker-Zeytun	40.22	44.54	11	K'anak'err-Zeyt'un varch'akan shrjan|Kanaker-Zejtun administrativnyj rajon|Qanaqer-Zeytun varchakan shrjan
+Avan	40.21	44.58	11	Avan varch'akan shrjan|Avan varch’akan shrjan
+Davtashen	40.22	44.48	11/13156596	Davidashen|Davitashen|Davt'ashen|Davtashen varch'akan shrjan|Davtashen varch’akan shrjan|Davt’ashen
+Abovyan	40.27	44.63	05/13156544	Abovean|Abovian|Abovianas|Abovjan|Abowian|Abowjan|Abowyan|Ehjljar|Ehlar|Elar|Eliar|Ellar
+Hrazdan	40.52	44.76	05/13156550	Akhta|Akhtala|Akhti|Asagi Axta|Aşağı Axta|Hrasdan|Hrazdanas|Khrazdan|Nerkin Akhta|Nizhne Akhti|Nizhniye Akhty|Nizhnyaya Akhta
+Vagharshapat	40.17	44.29	03/13156553	Artemed|Artemed  Artemid  Artimed|Avan Vardgesi|Echmiadzin|Echmiatsin|Ecimiadzin|Ecmiadzin|Ecmijadzin|Ecsmiadzin|Eczmiadzyn|Edjmiatsin|Edzjmiatsin
+Kapan	39.21	46.41	08/13133004	Ghap'an|Ghapan|Ghap’an|Kafan|Kafin|Kapanas|Katan|Madan|Qafan|Zangezur|ka pan|kapana
+Armavir	40.16	44.04	03/13156558	Armaviras|Armaviro|Armawir|Hoktemberean|Hoktemberyan|Oktemberjan|Oktemberyan|Sardar-Abad|Sardarabad  Sardarapat|Sardarapat|Sartarapat|a er ma wei er
+Masis	40.07	44.44	02/13133030	Hrazdan|Narimanlu|Razdan|Takhanshalu|Tokhanshalu|Ulukhanlu|Zangibasar
+Artashat	39.95	44.55	02/13133028	Armenian Carthage|Artachat|Artasat|Artasata|Artasatas|Artasato|Artaschat|Artasjat|Artaszat|Artaxat|Artaxata|Ghamarlu
+Charentsavan	40.40	44.64	05/13156549	Carencavan|Carencavanas|Carencawan|Carentsavan|Ch'arants'avan|Ch'arents'avan|Charehncavan|Charencavan|Charentsawan|Choentsavan|Ch’arants’avan|Ch’arents’avan
+Sevan	40.55	44.95	04/13156123	Elenovka|Sevanas|Sewan|Ssewan|Yelenovka|sai fan|sevani|swan
+Ijevan	40.88	45.15	09/13156181	Icevan|Iczewan|Idjevan|Idschewan|Idzevan|Idzevanas|Idzhevan|Igevano|Ijewan|Istibulag|Istibulagh|Istibulakh
+Gavar	40.35	45.12	04/13156120	Gawar|Kamo|Kyavar|Nor Bayazet  Novo Bayazet|Nor Bayazid|Nor-Bajaset|Novo-Bajazet  Nor-Bajazet
+Artik	40.62	43.97	07/13156477	Ardik|Bol'shoj Artik|Mec Artik|Mets Artik
+Ashtarak	40.30	44.36	01/13156513	Achtarak|Aschtarak|Ashharak|Ashtarakats' Gyugh|Ashtarakats’ Gyugh|Astarak|Astarakas|Astarako|Asztarak|a shen ta la ke|asataraka|ashtark
+Ararat	39.85	44.69	02/13133029	Araratas|Ararato|Davalinskiy Tsemzavod|alalateu|ararata|ya la la
+Goris	39.51	46.34	08/13133005	Gerjusy|Gerusy|Geryusy|Gores|Kores
+Dilijan	40.74	44.86	09/13156180	Delijan|Delishan|Delizan|Delizhan|Dili|Dilican|Dilichan|Dilidjan|Dilidschan|Dilidzan|Dilidzhan|Diligano
+Nork-Marash	40.17	44.54	11/13156601	Nork'-Marash|Nork'-Marash varch'akan shrjan|Nork’-Marash|Norq-Marash|Norq-Marash varchakan shrjan
+Spitak	40.83	44.27	06/13156281	Amamlu|Amamth|Hamamli|Hamamlu|Spitakas|aspytak|si pi ta ke|spirrakk|supitaku
+Yeghvard	40.32	44.48	05/13156540	Agivard|Eghvard|Egivard|Eguard|Egvard|Exvard|Gegvarnt|Jeghvard|Jeghward|Jegvard|Jegvardas|Jegward
+Sisian	39.52	46.03	08/13133007	Karakilisa|Sisavan|Sisianas|Sisijan|Sisjan|Sissian|shishian|sisiani|sysyan|xi xi an|yang xi an
+Vardenis	40.18	45.73	04/13156124	Basargech'ar|Basargechar|Basargech’ar|Gegamabak|Geghamabak|Vardehnis|Vardenisas|Varntenis|Vasakasen|Vasakashen|Wardenis|vardenisa
+Alaverdi	41.10	44.67	06/13156275	Alaverdo|Alaverdy|Alaverti|Alawerdi|Alawerdy|Allahverdi|Allahverti|Allaverdy|Madan Piritik|Manasgom|Manasgomer|Manes
+Vedi	39.91	44.72	02/13133031	Beyuk-Vedi|Biyuk-Vedi|Vedis|Vedy|Venti|Wedi|bedi|fydy  ararat|veti|vuedi|wdy
+Martuni	40.14	45.30	04/13156122	Karanlug|Marduni|Martuki|Martuny|Mets Kznut|Nerkin Karanlukh|Nizhnij Karanlug|Nizhniy-Karanlug
+Stepanavan	41.01	44.39	06/13156282	Dzhalaloglu|Dzhalalogly|Dzhelaloglu|Jalaloghli|Jalaloghlu|Jalalogli|Jalaloglu
+Byureghavan	40.31	44.60	05/13156547	Biouregavan|Biureghawan|Biurehavanas|Biwregawan|Bjuregavan|Bjuregawan|Bjureghavan|Bjureghawan|Bjurehgavan|Byuregavan|Byurexavan|biuregavani
+Nubarashen	40.09	44.55	11	Nubaraseni|Nubarashen varch'akan shrjan|Sovetashen
+Nor Hachn	40.30	44.58	05/13156542	Nor Achin|Nor Acin|Nor Chatsn|Nor Hacenas|Nor Hachyn|Nor Hacn|Nor Haczn|Nor Hagn|Nor Hatjn|Nor Hatschn|Nor-Achin|Nor-Achyn
+Ayntap	40.10	44.46	02/13133030	Ajntap|Aynt'ap|Aynt’ap
+Akhuryan	40.78	43.90	07/13156476	Akhurjan|Axuryan|Duzk'end|Duzk'end Mets|Duzk'yand|Duzkend|Duzk’end|Duzk’end Mets|Duzk’yand|Mec Duzkend
+Metsamor	40.14	44.11	03/13156557	Mecamor
+Nerkin Getashen	40.14	45.27	04/13156122	Nerk'in Getashen|Nerkin Adyaman|Nerk’in Getashen|Nerqin Getashen|Nizhniy Adyaman
+Nor Kharberd	40.09	44.48	02/13133030	Nor Kyank|Nor Xarberd
+Garni	40.12	44.73	05/13156546	Bash Gyarni|Garrni
+Ararat village	39.83	44.70	02/13133029	Ararat|Davalu|Teveli
+Tashir	41.12	44.29	06/13156283	Kaliniko|Kalinin|Kalinino|Tachir|Taschir|Tashyr|Tasir|Tasiras|Tasjir|Taszir|Voroncovka|Vorontsovka
+Vardenik	40.14	45.43	04/13156122	Gezeldara|Nerkin Gezaldara|Nizhnyaya Gezaldara
+Arinj	40.23	44.58	05/13156544	Arinc|Arindzh|Arrinj
+Zovuni	40.23	44.51	05/13156540
+Sarukhan	40.29	45.13	04/13156120	Dalikardash|Saruxan
+Yeghegnadzor	39.76	45.33	10/13133019	Egegnadzor|Egegnajor|Eghegnadzor|Eghegnazor|Ehegnadzor|Ekhegnadzor|Exegnadzor|Gegenknantzor|Jechegnadzor|Jeghegnadsor|Jeghegnadzor|Jeghegnadzoras
+Parakar	40.16	44.41	03/13156554	P'arak'ar|Paraqar|P’arak’ar|Shirabad
+Nor Geghi	40.32	44.58	05/13156542	Bazmavan|Chatkran|Nor Gegi|Nor Gekhi|Nor Gexi
+Jrvezh	40.19	44.62	05/13156545	Dzhivrishch'|Dzhivrishch’|Dzhrvezh|Jrvej|Jrvez
+Berd	40.88	45.39	09/13156182	Berdagyug|Berdas|Berdgyug|Bernt|Berrdagyugh|Berrdgyugh|Bert|Ghalak'yand|Ghalak’yand|Olorut|Shlorut|Slorut
+Kasakh	40.24	44.45	05/13156540	K'asakh|K’asakh|Qasax
+Aragatsavan	40.32	43.66	01/13156514	Alages|Alagez|Alagyaz|Alagyoz|Aragac|Aragacavan|Aragats
+Sardarapat	40.13	44.01	03/13156558	Hoktember|Oktember|Oktemberjan
+Zolakar	40.13	45.38	04/13156122	Zolak'ar|Zolakhach|Zolak’ar|Zolaqar
+Kajaran	39.15	46.16	08/13133008	K'ajaran|Kacaran|Kadjaran|Kadscharan|Kadzaran|Kadzaranas|Kadzharan|Kadzjaran|Kagarano|Katzaran|Kazharan|Kecanan
+Proshyan	40.25	44.42	05/13156540	Proshian|Proshjan|Prosyan|Prroshyan
+Aparan	40.59	44.36	01/13156512	Abaran|Abaran Verin|Aparan Verin|Aparanas|Aparanbol|Aparanpol|Bas Aparan|Bash Abaran|Bash Aparan|Dash Abaron|K'asagh|K'asakh
+Noratus	40.38	45.18	04/13156120	Noraduz
+Geghhovit	40.10	45.29	04/13156122	Geghovit|Gekhovit|Gexhovit
+Metsavan	41.20	44.23	06/13156283	Ghoshakilisa|Ghoshkilisa|Goshakilisa|Goshkilisa|Mecavan|Sahnazar|Shakhnazar
+Mrgashat	40.12	44.07	03/13156557	Gecherlau|Gecherlu|Mrgasat
+Gugark	40.80	44.54	06/13156280	Egubli|Egublu|Ekhapli|Ekhaplu|Ekhubli|Ekhublu|Gugarq|Jakhubli|Jakhublu|Jakhuplu|Meghrut|Megrut
+Azatan	40.72	43.83	07/13156476	Galdema|Gandma|Karakhs|Karakilisa|Khli-Gharakilisa|Malyj Karaklis|Pokr Karakilisa
+Chambarak	40.60	45.35	04/13156121	Cambarak|Cambarakas|Czambarak|Gambarak|Karmir gyug|Kraside|Krasnoeselo|Krasnosel'sk|Krasnoselsk|Krasnoye|Mikhajlovka|Mikhaylovka
+Maralik	40.58	43.87	07/13156478	Maralikas|Mola|Molagyoka|Molla|Molla Gekcha|Molla Gjokcha|Molla-gokcha|maralyk|marariku
+Vayk	39.69	45.47	10/13133023	Azizbekov|Nor Soylan|Sojlan|Soylan|Vaik|Vaikas|Vajk|Vayk'|Wajk|vaiki|vaikk|wayk
+Yeranos	40.20	45.19	04/13156122	Eranos|Jag
+Lichk	40.16	45.23	04/13156122	Egegnagiwg|Egegnagyug|Gel|Geol|Gjolkend|Gyolkend|Lcateg|Lchategh|Yeghegnagyugh
+Oshakan	40.26	44.32	01/13156513	Ochakan|Osakan|Oschakan|Osjakan|Oszakan|awshakan
+Karanlukh	40.10	45.29	04	Verkhniy Karanlug
+Vosketap	39.88	44.65	02/13133031	Shiraz|Shirazlu|Vosketap'|Vosketap’|Vsketap
+Mkhchyan	40.02	44.49	02	Imamsahlu|Imanshalu|Mkhch'yan|Mkhchjan|Mkhch’yan
+Avshar	39.85	44.68	02/13133029
+Karmirgyugh	40.33	45.15	04/13156120
+Karbi	40.33	44.38	01/13156513
+Dzoragyugh	40.17	45.19	04/13156122
+Voskevaz	40.28	44.30	01/13156513
+Dalarik	40.23	43.87	03/13156559
+Geghashen	40.23	44.72	05/13156544
+Koghb	41.18	44.98	09/13156183
+Karakert	40.24	43.82	03/13156559
+Malishka	39.74	45.39	10/13133019
+Myasnikyan	40.18	43.92	03/13156558
+Noyemberyan	41.17	45.00	09/13156183
+Tsovinar	40.16	45.47	04/13156122
+Aygavan	39.87	44.67	02/13133031
+Talin	40.39	43.88	01/13156514
+Verin Getashen	40.13	45.25	04/13156122
+Nalbandyan	40.06	43.99	03/13156557
+Shahumyan	39.94	44.57	02/13133028
+Tsovagyugh	40.63	44.96	04/13156123
+Byurakan	40.34	44.27	01/13156513
+Astghadzor	40.12	45.36	04/13156122
+Achajur	40.99	45.15	09/13156181
+Lchashen	40.52	44.93	04/13156123
+Arshaluys	40.17	44.21	03/13156555
+Mushavan	40.15	44.57	11
+Kanakeravan	40.25	44.54	05/13156542
+Hovtashat	40.10	44.34	02/13133030
+Odzun	41.05	44.61	06/13156275
+Aramus	40.25	44.66	05/13156544
+Taperakan	39.93	44.60	02/13133031
+Jermuk	39.84	45.67	10/13133022
+Verin Artashat	40.00	44.58	02/13133028
+Merdzavan	40.18	44.40	03/13156554
+Vaghashen	40.14	45.33	04/13156122
+Balahovit	40.25	44.61	05/13156544
+Gandzak	40.32	45.11	04/13156120
+Meghri	38.90	46.24	08/13133006
+Aghavnatun	40.23	44.25	03/13156555
+Norashen	40.00	44.59	02/13133028
+Gay	40.08	44.31	03/13156556
+Akunk	40.16	45.73	04/13156124
+Jrashen	40.79	44.19	06/13156281
+Marmarashen	40.06	44.47	02/13133030
+Aragats	40.49	44.35	01/13156512
+Arteni	40.30	43.77	01/13156514
+Margahovit	40.73	44.68	06/13156277
+Haghartsin	40.78	44.97	09/13156180
+Sarnaghbyur	40.52	43.91	07/13156478
+Gandzakar	40.84	45.16	09/13156181
+Pokr Vedi	39.90	44.60	02/13133031
+Bambakashat	40.11	44.02	03/13156557
+Janfida	40.04	44.03	03/13156557
+Armavir	40.08	44.06	03/13156557
+Geghanist	40.15	44.43	02/13133030
+Arzni	40.30	44.60	05/13156543
+Berdavan	41.21	45.00	09/13156183
+Ashotsk	41.04	43.86	07/13156474
+Aygehovit	40.98	45.25	09/13156181
+Musaler	40.16	44.38	03/13156554
+Vostan	39.97	44.56	02/13133028
+Aknalich	40.15	44.17	03/13156557
+Urtsadzor	39.92	44.83	02/13133031
+Argel	40.37	44.60	05/13156542
+Voskehat	40.14	44.33	03/13156553
+Aygezard	39.95	44.60	02/13133028
+Norakert	40.20	44.35	03/13156554
+Baghramyan	40.19	44.37	03/13156554
+Kosh	40.30	44.15	01/13156513
+Ujan	40.30	44.20	01/13156513
+Artsvanist	40.15	45.51	04/13156122
+Kaghtsrashen	39.98	44.63	02/13133028
+Jrarat	40.07	44.27	03/13156556
+Pemzashen	40.59	43.94	07/13156477
+Lernanist	40.47	44.79	05/13156550
+Agarak	38.87	46.19	08/13133006
+Aratashen	40.13	44.23	03/13156556
+Arevik	40.10	44.09	03/13156557
+Azatavan	39.99	44.51	02/13133028
+Tairov	40.16	44.43	03/13156554
+Khoronk	40.14	44.25	03/13156556
+Dzoraghbyur	40.20	44.63	05/13156545
+Bagratashen	41.24	44.82	09/13156183
+Azatamut	40.99	45.21	09/13156181
+Tsovasar	40.14	45.19	04/13156122
+Dvin	40.02	44.58	02/13133028
+Panik	40.66	43.97	07/13156477
+Tsakkar	40.17	45.22	04/13156122
+Geghakert	40.19	44.24	03/13156555
+Bjni	40.45	44.65	05/13156549
+Aragats	40.22	44.23	03/13156555
+Darakert	40.11	44.41	02/13133030
+Artsvaberd	40.84	45.47	09/13156182
+Lukashin	40.19	44.00	03/13156558
+Vardadzor	40.19	45.19	04/13156122
+Nor Kyank	39.90	44.63	02/13133031
+Dalar	39.98	44.53	02/13133028
+Shnogh	41.15	44.84	06/13156275
+Mastara	40.45	43.88	01/13156514
+Vanashen	39.90	44.69	02/13133031
+Lusarat	39.87	44.59	02/13133031
+Ohanavan	40.35	44.39	01/13156513
+Goravan	39.91	44.73	02/13133031
+Kaghsi	40.47	44.74	05/13156550
+Surenavan	39.79	44.78	02/13133029
+Armash	39.77	44.81	02/13133029
+Ddmashen	40.57	44.82	04/13156123
+Aralez	39.90	44.65	02/13133031
+Arzakan	40.45	44.61	05/13156549
+Shinuhayr	39.44	46.32	08/13133009
+Norabats	40.11	44.43	02/13133030
+Argavand	40.06	44.09	03/13156557
+Mets Masrik	40.22	45.76	04/13156124
+Sasunik	40.25	44.34	01/13156513
+Haytagh	40.18	44.23	03/13156555
+Gladzor	39.78	45.35	10/13133019
+Mrgavet	40.03	44.48	02/13133028
+Shahumyan	40.77	44.55	06/13156280
+Taronik	40.13	44.20	03/13156557
+Norapat	40.14	44.03	03/13156557
+Arevashogh	40.86	44.27	06/13156281
+Aygestan	40.00	44.56	02/13133028
+Hayanist	40.12	44.37	02/13133030
+Kamaris	40.24	44.69	05/13156544
+Akunk	40.27	44.69	05/13156548
+Akhtala	41.15	44.78	06/13156275
+Meghradzor	40.61	44.64	05/13156551
+Yeghegnut	40.09	44.17	03/13156557
+Sayat-Nova	40.08	44.40	02/13133030
+Getap	39.76	45.31	10/13133019
+Lernagog	40.24	43.87	03/13156559
+Mayakovski	40.24	44.63	05/13156544
+Tegh	39.56	46.48	08/13133010
+Mrgashen	40.29	44.54	05/13156542
+Akori	41.09	44.62	06/13156275
+Ghukasavan	40.12	44.42	02/13133030
+Noramarg	40.02	44.43	02/13133030
+Sisavan	39.91	44.67	02/13133031
+Tsovak	40.18	45.63	04/13156124
+Pshatavan	40.04	44.07	03/13156557
+Khachpar	40.13	44.41	02/13133030
+Hatsik	40.17	43.95	03/13156558
+Arbat	40.14	44.40	02/13133030
+Sevkar	41.02	45.14	09/13156181
+Getashen	40.04	43.94	03/13156557
+Zorak	40.09	44.39	02/13133030
+Tsaghkahovit	40.64	44.22	01/13156510
+Verishen	39.53	46.32	08/13133005
+Griboyedov	40.11	44.27	03/13156556
+Parpi	40.32	44.31	01/13156513
+Getahovit	40.90	45.14	09/13156181
+Noyakert	39.83	44.67	02/13133029
+Aygeshat	40.08	44.06	03/13156557
+Horom	40.66	43.89	07/13156477
+Mets Mantash	40.64	44.06	07/13156477
+Goght	40.13	44.78	05/13156546
+Shirakamut	40.85	44.16	06/13156281
+Tandzut	40.07	44.08	03/13156557
+Lanjaghbyur	40.27	45.14	04/13156120
+Dsegh	40.96	44.65	06/13156276
+Hnaberd	40.64	44.14	01/13156510
+Zartonk	40.11	44.16	03/13156557
+Araks	40.06	44.30	03/13156556
+Dashtavan	40.10	44.39	02/13133030
+Apaga	40.10	44.25	03/13156556
+Getazat	40.04	44.56	02/13133028
+Artimet	40.15	44.27	03/13156556
+Karchaghbyur	40.17	45.58	04/13156124
+Pokr Mantash	40.64	44.05	07/13156477
+Kuchak	40.52	44.39	01/13156512
+Argavand	40.15	44.44	02/13133030
+Alashkert	40.11	44.05	03/13156557
+Tsovazard	40.48	45.05	04/13156120
+Anushavan	40.65	43.98	07/13156477
+Alapars	40.42	44.63	05/13156549
+Arevashat	40.14	44.37	03/13156554
+Mets Parni	40.83	44.11	06/13156281
+Nor Armavir	40.09	43.99	03/13156557
+Ptghunk	40.16	44.36	03/13156554
+Solak	40.46	44.71	05/13156550
+Agarak	40.30	44.28	01/13156513
+Areni	39.72	45.18	10/13133025
+Burastan	39.99	44.50	02/13133028
+Lernapat	40.82	44.39	06/13156277
+Darpas	40.84	44.42	06/13156280
+Aghavnadzor	39.78	45.23	10/13133025
+Chochkan	41.18	44.83	06/13156275
+Shenavan	40.48	44.38	01/13156512
+Khndzoresk	39.51	46.43	08/13133005
+Koti	41.13	45.13	09/13156183
+Berkanush	39.98	44.52	02/13133028
+Ptghni	40.26	44.58	05/13156544
+Verin Dvin	40.02	44.59	02/13133032
+Arevshat	40.65	44.04	07/13156477
+Mrgavan	39.97	44.54	02/13133028
+Aygeshat	40.24	44.29	03/13156555
+Gagarin	40.54	44.87	04/13156123
+Ayrum	41.19	44.90	09/13156183
+Geghamavan	40.56	44.89	04/13156123
+Khanjyan	40.19	43.98	03/13156558
+Nor Yerznka	40.30	44.39	01/13156513
+Baghramyan	39.98	44.51	02/13133028
+Nor Gyugh	40.26	44.65	05/13156548
+Voskehask	40.76	43.77	07/13156476
+Aygevan	40.14	43.98	03/13156558
+Khashtarak	40.94	45.18	09/13156181
+Katnajur	40.82	44.14	06/13156281
+Gegharkunik	40.26	45.15	04/13156120
+Kotayk	40.28	44.66	05/13156548
+Shenavan	40.06	43.93	03/13156557
+Ushi	40.35	44.38	01/13156513
+Lenughi	40.13	43.96	03/13156558
+Yeraskhahun	40.07	44.22	03/13156557
+Mayisyan	40.16	44.09	03/13156558
+Arazap	40.04	44.15	03/13156557
+Shatin	39.84	45.30	10/13133026
+Jrarbi	40.09	44.24	03/13156556
+Zoravan	40.36	44.52	05/13156540
+Arevshat	40.04	44.54	02/13133028
+Jrashen	40.05	44.51	02/13133028
+Aknashen	40.09	44.29	03/13156556
+Nor Artagers	40.07	44.01	03/13156557
+Buzhakan	40.46	44.52	05/13156540
+Amasia	40.96	43.78	07/13156473
+Amberd	40.24	44.27	03/13156555
+Araks	40.10	43.96	03/13156558
+Aygedzor	40.83	45.54	09/13156182
+Gyulagarak	40.97	44.47	06/13156284
+Aghdzk	40.31	44.26	01/13156513
+Nor Kyank	40.66	43.93	07/13156477
+Arevik	40.74	43.90	07/13156476
+Marmashen	40.83	43.78	07/13156476
+Lernavan	40.79	44.16	06/13156281
+Aygek	40.19	44.39	03/13156554
+Nshavan	40.03	44.53	02/13133028
+Spandaryan	40.66	44.02	07/13156477
+Yeghegnavan	39.84	44.62	02/13133031
+Masis	40.00	44.49	02/13133028
+Getapnya	40.14	44.43	02/13133030
+Sarahart	40.87	44.21	06/13156281
+Nerkin Bazmaberd	40.34	44.01	01/13156514
+Paravakar	40.98	45.37	09/13156182
+Zar	40.26	44.73	05/13156548
+Doghs	40.22	44.27	03/13156555
+Rind	39.76	45.18	10/13133025
+Arapi	40.78	43.81	07/13156476
+Varser	40.56	44.91	04/13156123
+Haykavan	40.09	44.04	03/13156557
+Aygepat	39.96	44.59	02/13133028
+Margara	40.03	44.18	03/13156557
+Teghut	40.78	44.94	09/13156180
+Zovaber	40.57	44.79	04/13156123
+Tsaghkunk	40.18	44.27	03/13156555
+Lanjazat	40.06	44.58	02/13133028
+Karahunj	39.47	46.36	08/13133005
+Verin Karmiraghbyur	40.88	45.44	09/13156182
+Kamo	40.83	43.95	07/13156476
+Kaputan	40.33	44.70	05/13156548
+Nor Kesaria	40.06	43.91	03/13156557
+Tavush	40.92	45.41	09/13156182
+Tumanyan	41.00	44.65	06/13156276
+Metsamor	40.07	44.29	03/13156556
+Lernantsk	40.80	44.27	06/13156281
+Nor Yedesia	40.22	44.13	01/13156513
+Kurtan	40.96	44.56	06/13156284
+Haykashen	40.07	44.31	03/13156556
+Bazum	40.87	44.44	06/13156277
+Movses	40.91	45.49	09/13156182
+Gargar	40.96	44.44	06/13156284
+Lernakert	40.56	43.94	07/13156477
+Zaritap	39.64	45.51	10/13133023
+Arevabuyr	40.04	44.47	02/13133030
+Noravan	40.17	44.03	03/13156558
+Yerazgavors	40.70	43.78	07
+Tsiatsan	40.19	44.27	03/13156555
+Tsaghkalanj	40.20	44.23	03/13156555
+Brnakot	39.50	45.97	08/13133007
+Ashnak	40.33	43.92	01/13156514
+Agarakadzor	39.74	45.36	10/13133025
+Voskevan	41.12	45.06	09/13156183
+Nizami	40.09	44.41	02/13133030
+Mayisyan	40.85	43.84	07/13156476
+Abovyan	40.05	44.55	02/13133028
+Bardzrashen	40.09	44.58	02/13133028
+Saratak	40.67	43.87	07/13156477
+Norashen	40.88	45.46	09/13156182
+Aruch	40.29	44.08	01/13156513
+Aghavnadzor	40.58	44.70	05/13156551
+Shahumyan	40.21	44.30	03/13156555
+Sarigyugh	41.04	45.14	09/13156181
+Saralanj	40.62	44.02	07/13156477
+Norashen	40.66	44.08	01/13156510
+Gogaran	40.89	44.20	06/13156281
+Narek	40.00	44.66	02/13133028
+Yelpin	39.81	45.11	10/13133025
+Haykavan	40.80	43.75	07/13156476
+Tsaghkaber	40.80	44.10	06/13156281
+Khachaghbyur	40.17	45.69	04/13156124
+Ranchpar	40.03	44.37	02/13133030
+Nor Kyurin	40.07	44.50	02/13133030
+Kakavadzor	40.35	44.05	01/13156514
+Lusakunk	40.18	45.69	04/13156124
+Vanand	40.10	43.82	03/13156559
+Sis	40.06	44.39	02/13133030
+Geghanist	40.68	44.02	07/13156477
+Meghrashen	40.67	43.96	07/13156477
+Agarak	41.01	44.47	06/13156285
+Fioletovo	40.72	44.72	06/13156279
+Dzithankov	40.51	43.82	07/13156478
+Hartagyugh	40.83	44.05	06/13156281
+Byuravan	40.02	44.52	02/13133028
+Mughni	40.31	44.37	01/13156513
+Sarchapet	41.20	44.38	06/13156283
+Dzorakap	40.57	43.88	07/13156478
+Basen	40.76	43.99	07/13156476
+Kanachut	40.01	44.55	02/13133028
+Akner	39.53	46.31	08/13133005
+Harich	40.61	44.00	07/13156477
+Vernashen	39.79	45.36	10/13133019
+Lusaghbyur	40.86	44.03	06/13156281
+Shamiram	40.28	44.10	01/13156517
+Zangakatun	39.82	45.04	02/13133029
+Artashar	40.11	44.18	03/13156557
+Arpi	39.74	45.27	10/13133025
+Voskehat	40.28	44.28	01/13156513
+Aragyugh	40.40	44.54	05/13156540
+Dimitrov	40.01	44.49	02/13133028
+Shaki	39.56	46.00	08/13133007
+Haghtanak	41.22	44.91	09/13156183
+Nor Artamet	40.30	44.56	05/13156542
+Hovtashen	40.03	44.45	02/13133028
+Mrgastan	40.20	44.28	03/13156555
+Lchap	40.46	45.08	04/13156120
+Madina	40.08	45.26	04/13156122
+Vardanashen	40.05	44.19	03/13156557
+Darbnik	40.11	44.38	02/13133030
+Shenik	40.21	43.77	03/13156559
+Navur	40.87	45.34	09/13156182
+Tsaghkadzor	40.53	44.72	05/13156551
+Gosh	40.73	45.00	09/13156180
+Angeghakot	39.57	45.94	08/13133007
+Nerkin Sasnashen	40.36	43.99	01/13156514
+Agarakavan	40.33	44.07	01/13156514
+Kornidzor	39.55	46.53	08/13133010
+Melikgyugh	40.67	44.35	01/13156512
+Archis	41.16	44.88	09/13156183
+Arjut	40.86	44.38	06/13156277
+Mrganush	40.03	44.56	02/13133028
+Geghamasar	40.31	45.68	04/13156124
+Vahagni	40.91	44.61	06/13156277
+Akhurik	40.74	43.78	07/13156476
+Jrahovit	40.05	44.48	02/13133030
+Lusagyugh	40.09	44.27	03/13156556
+Saramej	40.77	44.22	06/13156281
+Verin Ptghni	40.24	44.57	05/13156544
+Amasia	40.08	43.97	03/13156557
+Vardablur	40.97	44.51	06/13156284
+Katnaghbyur	40.38	43.95	01/13156514
+Lernahovit	41.16	44.37	06/13156283
+Tsaghkunk	40.58	44.88	04/13156123
+Karaberd	40.54	43.83	07/13156478
+Shirak	40.84	43.92	07/13156476
+Hushakert	40.08	43.93	03/13156559
+Baghramyan	40.20	43.85	03/13156559
+Jrarat	40.74	44.03	07/13156476
+Isahakyan	40.62	43.73	07/13156478
+Bazmaghbyur	40.34	44.31	01/13156513
+Hovtamej	40.18	44.25	03/13156555
+Ttujur	40.65	45.32	04/13156121
+Dasht	40.23	44.30	03/13156555
+Hartavan	40.48	44.40	01/13156512
+Khachik	39.62	45.21	10/13133025
+Yeraskh	39.74	44.83	02/13133029
+Vahan	40.58	45.40	04/13156121
+Voghjaberd	40.17	44.65	05/13156546
+Karin	40.25	44.36	01/13156513
+Berkarat	40.68	44.17	01/13156510
+Mets Sepasar	41.05	43.83	07/13156474
+Sverdlov	41.10	44.40	06/13156285
+Gharibjanyan	40.74	43.80	07/13156476
+Kechut	39.80	45.67	10/13133022
+Monteavan	40.21	44.31	03/13156555
+Sotk	40.20	45.87	04/13156124
+Zorakan	41.22	44.94	09/13156183
+Jrashen	40.09	44.02	03/13156557
+Tatul	40.39	43.82	01/13156514
+Deghdzut	40.03	44.55	02/13133028
+Vahramaberd	40.86	43.76	07/13156476
+Fantan	40.39	44.69	05/13156549
+Khot	39.44	46.34	08/13133009
+Geghadzor	40.63	44.17	01/13156510
+Getamej	40.27	44.58	05/13156542
+Lermontovo	40.76	44.63	06/13156278
+Keti	40.87	43.85	07/13156476
+Drakhtik	40.56	45.24	04/13156121
+Shaghap	39.88	44.89	02/13133031
+Nor Ughi	39.93	44.64	02/13133031
+Katnarat	41.06	44.19	06/13156283
+Getargel	40.24	44.59	05/13156544
+Debet	40.92	44.65	06/13156277
+Getap	40.65	43.99	07/13156477
+Berdik	39.99	44.57	02/13133028
+Yeghegnut	40.90	44.63	06/13156277
+Baghanis	41.11	45.06	09/13156183
+Bavra	41.12	43.81	07/13156474
+Irind	40.39	43.97	01/13156514
+Nurnus	40.35	44.60	05/13156547
+Vazashen	41.00	45.28	09/13156181
+Nor Amanos	40.23	44.07	01/13156513
+Bagravan	40.48	43.67	07/13156478
+Norashen	41.19	44.33	06/13156283
+Araksavan	40.00	44.47	02/13133028
+Nerkin Karmiraghbyur	40.94	45.44	09/13156182
+Zuygaghbyur	41.03	43.87	07/13156474
+Chinari	40.85	45.58	09/13156182
+Aygut	40.68	45.18	04/13156121
+Jrapi	40.55	43.68	07/13156478
+Vardenut	40.47	44.37	01/13156512
+Norakert	40.26	45.70	04/13156124
+Lusagyugh	40.61	44.39	01/13156512
+Teghut	41.12	44.85	06/13156275
+Karenis	40.39	44.61	05/13156549
+Ptghavan	41.23	44.85	09/13156183
+Chiva	39.77	45.14	10/13133025
+Azatashen	40.14	44.42	02/13133030
+Hatsik	40.84	43.87	07/13156476
+Aragatsotn	40.26	44.18	01/13156513
+Zovk	40.21	44.69	05/13156546
+Davtashen	40.36	43.96	01/13156514
+Karnut	40.78	43.96	07/13156476
+Urut	41.07	44.40	06/13156285
+Bayandur	40.69	43.77	07/13156476
+Arevatsag	40.97	44.61	06/13156275
+Tatev	39.39	46.24	08/13133009
+Karaglukh	39.89	45.27	10/13133026
+Hayrenyats	40.63	43.87	07/13156477
+Yeghipatrush	40.53	44.47	01/13156512
+Artabuynk	39.87	45.33	10/13133026
+Marmarik	40.58	44.67	05/13156551
+Ghazanchi	41.07	43.84	07/13156474
+Gndevaz	39.76	45.62	10/13133022
+Khnatsakh	39.61	46.39	08/13133010
+Karashamb	40.41	44.58	05/13156542
+Katnaghbyur	40.26	44.68	05/13156544
+Privolnoye	41.15	44.45	06/13156283
+Artsvanik	39.26	46.47	08/13133004
+Shaghat	39.57	45.91	08/13133007
+Harzhis	39.43	46.22	08/13133009
+Haghpat	41.10	44.71	06/13156275
+Aygabats	40.70	43.91	07/13156476
+Ginevet	39.93	44.62	02/13133031
+Gusanagyugh	40.66	43.79	07/13156478
+Shamlugh	41.17	44.72	06/13156275
+Nahapetavan	40.61	44.02	07/13156477
+Voskepar	41.06	45.06	09/13156183
+Hartashen	39.48	46.38	08/13133005
+Lanjik	40.51	43.86	07/13156478
+Nigavan	40.62	44.30	01/13156512
+Artashavan	40.39	44.38	01/13156513
+Verin Tsaghkavan	40.94	45.33	09/13156182
+Jil	40.45	45.45	04/13156121
+Davit Bek	39.32	46.49	08/13133004
+Lusadzor	40.94	45.15	09/13156181
+Akunk	40.43	43.90	01/13156514
+Lejan	41.03	44.45	06/13156285
+Yervandashat	40.12	43.67	03/13156559
+Sanahin	41.09	44.67	06/13156275
+Choratan	40.86	45.49	09/13156182
+Byurakn	40.87	43.72	07/13156473
+Geghadir	40.65	44.11	01/13156510
+Pokr Masrik	40.26	45.72	04/13156124
+Kaps	40.87	43.76	07/13156476
+Zarinja	40.48	43.78	01/13156514
+Vardakar	40.66	43.92	07/13156477
+Berkashat	40.04	43.91	03/13156557
+Avan	40.34	44.17	01/13156513
+Bagaran	40.14	43.66	03/13156559
+Jajur	40.85	43.95	07/13156476
+Syunik	39.20	46.47	08/13133004
+Lusakert	40.67	43.86	07/13156477
+Paruyr Sevak	39.77	44.92	02/13133029
+Geghasar	40.85	44.18	06/13156281
+Lernapar	40.74	44.16	01/13156510
+Dashtakar	39.92	44.76	02/13133031
+Tsaghkashen	40.50	44.35	01/13156512
+Nor Khachakap	40.84	44.36	06/13156281
+Tsoghamarg	40.95	43.86	07/13156474
+Shirakavan	40.65	43.75	07/13156478
+Hovuni	40.87	43.80	07/13156476
+Halidzor	39.41	46.30	08/13133009
+Hatsavan	40.14	44.65	05/13156546
+Katnaghbyur	41.04	44.22	06/13156282
+Artanish	40.50	45.36	04/13156121
+Hnaberd	40.01	44.57	02/13133028
+Sipanik	40.08	44.36	02/13133030
+Dashtadem	40.34	43.86	01/13156514
+Lusaghbyur	40.64	43.74	07/13156478
+Tsilkar	40.72	44.21	01/13156510
+Hovit	40.77	44.00	07/13156476
+Herher	39.78	45.54	10/13133023
+Kayk	40.58	44.38	01/13156512
+Debedavan	41.28	44.81	09/13156183
+Jrarat	40.55	44.76	05/13156550
+Getk	40.73	43.78	07/13156476
+Ghazaravan	40.35	44.33	01/13156513
+Beniamin	40.69	43.85	07/13156476
+Chkalovka	40.51	44.98	04/13156123
+Karmrashen	40.43	43.95	01/13156514
+Geghadir	40.15	44.65	05/13156546
+Arjhovit	40.83	44.34	06/13156281
+Aghin	40.59	43.70	07/13156478
+Lernamerdz	40.26	44.26	03/13156555
+Martuni	40.66	45.25	04/13156121
+Akhlatyan	39.44	46.04	08/13133007
+Yernjatap	40.46	44.47	01/13156512
+Lchavan	40.15	45.61	04/13156124
+Amrakits	40.99	44.44	06/13156284
+Darbas	39.44	46.12	08/13133007
+Azatek	39.65	45.44	10/13133023
+Mets Ayrum	41.17	44.83	06/13156275
+Ditak	40.05	44.52	02/13133028
+Vardenis	40.57	44.41	01/13156512
+Dovegh	41.18	45.03	09/13156183
+Shgharshik	40.41	43.97	01/13156514
+Yenokavan	40.91	45.11	09/13156181
+Karinj	40.97	44.69	06/13156276
+Arayi	40.46	44.38	01/13156512
+Vaghatin	39.50	46.12	08/13133007
+Orgov	40.35	44.26	01/13156513
+Varagavan	40.96	45.35	09/13156182
+Teghenik	40.43	44.58	05/13156542
+Lorut	40.94	44.77	06/13156276
+Sarakap	40.55	43.73	07/13156478
+Artavaz	40.62	44.57	05/13156551
+Dprabak	40.69	45.13	04/13156121
+Shoghakat	40.50	45.27	04/13156121
+Hobardzi	40.96	44.49	06/13156284
+Hayravank	40.43	45.09	04/13156120
+Khndzorut	39.55	45.41	10/13133023
+Akner	41.08	44.69	06/13156275
+Norashen	40.50	45.02	04/13156123
+Tsamakasar	40.47	43.76	01/13156514
+Alagyaz	40.68	44.29	01/13156511
+Ferik	40.19	44.21	03/13156552
+Arevut	40.36	43.81	01/13156515
+Metsadzor	40.38	44.05	01/13156516

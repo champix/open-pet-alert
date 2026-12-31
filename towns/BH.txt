@@ -1,0 +1,16 @@
+=15	Muharraq
+=16	Manama
+=17	Southern Governorate
+=19	Northern
+Al Muharraq	26.26	50.61	15	Al Muharrak|Al'-Mukharrak|Al-Muharrak|Al-Muharraq|Moharek|Muharrak|Muharraq|Muharraq Town|Muhurraq|aalmuharaq|mhrq
+Manama	26.23	50.59	16	Al Manama|Al Manamah|Al-Manama|Al-Manamah|Maenamae|Manaama|Manam|Manamae|Manamah|Manameh|Manamo|Menama|Mename|aalmanamat|almnamh|almnamt|mai na ma|mai na mai|mnamh
+Madīnat Ḩamad	26.12	50.51	19	Hamad Town|Hamad by|Khamad|Madinat Hamadas|Mantinat Chamant|ha ma de zhen|hamada sahara|hamadeutaun|hmd|mdynh hmd|mdynt hmd
+Ar Rifā‘	26.13	50.55	17	Ar Rifa'|Al-Riffa|Ar Rifa|Ar Rifa`|Ar-Rifa|Ar-Rifa'|Er Rifaa|Rifa|Riffa|Ryfa|li fa|lipa|ri fi na|rihpa|ripha|riphpha|Ər-Rifa
+Sitrah	26.15	50.62	16	Sitra|sitrat|strh|strt|sytrh
+Jidd Ḩafş	26.22	50.55	16	Djidd Hafs|Jadd Hafs|Jid Hafs|Judd Hafs
+Dār Kulayb	26.07	50.50	17	Dar Chulaib|Dar Kulaib
+Madīnat ‘Īsá	26.17	50.55	17	Madinat `Isa|'Isa|Isa|Isa Town|Isa by|Madinat 'Isa|Madinat Isa|Madinat-Isa|Mantinat Isa|Medinat Isa|Medine Isa|isa sahara
+Al Ḩadd	26.25	50.65	15	Al Hidd|Hadd|Hidd|aalhad
+Az Zallāq	26.05	50.49	17	Al-Zallak|Ehz-Zallak|Zalak|Zallak|Zallaq|Zellaq|Zelzaq|aalzalaaq|alzlaq|zai la ge|zaraku|zlaq
+Sanābis	26.23	50.55	16	As Sanabis
+Sār	26.19	50.48	19	Saar

@@ -1,0 +1,146 @@
+=01	Belize District
+=02	Cayo District
+=03	Corozal District
+=04	Orange Walk District
+=05	Stann Creek
+=05/9252696	Dangriga
+=06	Toledo District
+Belize City	17.50	-88.20	01	Altepetl Belice|Bandaraya Belize|Belice|Beliz|Beliz Siti|Beliz-Siti|Belizas|Belize|Belize Ceety|Belize-stad|Belizurbo|Cidade de Belize
+San Ignacio	17.16	-89.07	02	Cayo|Cayo Town|El Cayo de San Ignacio|San Ignacio Cayo|San Ignacio/Santa Elena|San Ignasijas|San-Ignasia|San-Ignasio|San-Ignasio-Kajo|saen-igeunasio|san agnasyw  bylyz|sana ignasiyo
+San Pedro	17.92	-87.97	01	San Pedras|San Pedro Town|San-Pedra|San-Pedro|sheng pei de luo|sn pdrw
+Orange Walk	18.08	-88.56	04	Oranzh Uok|Orindzh-Uolk|arenja oyaka|arenja vaka|arnj wak|awranj wwk|awrnj wak|orenja voka|orenjiuoku
+Belmopan	17.25	-88.76	02	Bel'mapan|Bel'mopan|Belmopana|Belmopanas|Belmopano|Belmopanum|Hattieville|Mopan|Mpelmopan|bailamopana|bei er mo bang|bei er mo pan
+Dangriga	16.97	-88.23	05/9252696	Dangriga Town  Dangriga|Stann Creek|Stann Creek Town|Stann Creek Village|Stanncrek|dangariga|danghrygha|dangryga|danguriga|dyangriga
+Corozal	18.39	-88.39	03	Corasal|Corazal|Corosal|Korozal'|korojala|korosaru|korozala|kwrwzal
+Santa Elena	17.16	-89.05	02
+Ladyville	17.55	-88.29	01
+Benque Viejo el Carmen	17.07	-89.14	02	Bengue Viejo|Benique Viejo del Carmen|Benque Viejo|Benque Viejo del Carmen|Cayo
+Bella Vista	16.51	-88.53	06
+Trial Farm	18.10	-88.57	04
+Punta Gorda	16.10	-88.81	06	P.G|Punta-Gorda|bwnta ghwrda|peng ta ge er da|pnta gwrda  bylyz|punta garda|puntagoruda|puta gorada|pwntagwrda|pwnth gwrdh
+Independence and Mango Creek	16.53	-88.42	05
+Lord’s Bank	17.54	-88.33	01	Lord's Bank
+Placencia	16.51	-88.37	05
+Shipyard	17.89	-88.65	04
+Bullet Tree Falls	17.17	-89.11	02
+Guinea Grass	17.97	-88.60	04
+Sarteneja	18.35	-88.15	03
+San Jose	18.20	-88.57	04
+Valley of Peace	17.33	-88.83	02
+Camelote	17.24	-88.83	02
+Spanish Lookout	17.26	-89.01	02
+Santa Cruz	16.70	-88.43	05
+Little Belize	18.20	-88.41	03
+San Narciso	18.30	-88.52	03
+San Antonio	17.08	-89.02	02
+Caye Caulker	17.74	-88.03	01
+Silk Grass	16.88	-88.33	05
+Burrell Boom	17.57	-88.41	01
+Santa Familia	17.19	-89.07	02
+Roaring Creek	17.26	-88.80	02
+San Jose Soccoths	17.08	-89.13	02
+Armenia	17.16	-88.75	02
+Cotton Tree	17.27	-88.71	02
+Red Bank Village	16.62	-88.56	05
+San Roman Village	16.65	-88.47	05
+Hattieville	17.45	-88.39	01
+Sand Hill	17.64	-88.37	01
+August Pine Ridge	17.97	-88.72	04
+San Jose Palmar	18.06	-88.56	04
+Pomona	17.00	-88.37	05
+San Estevan	18.15	-88.51	04
+Teakettle Village	17.23	-88.85	02
+Santa Rosa Village	16.67	-88.45	05
+Carmelita	18.01	-88.54	04
+San Felipe	17.87	-88.77	04
+Seine Bight Village	16.57	-88.36	05
+Yo Creek	18.09	-88.65	04
+Chunox	18.30	-88.36	03
+Xaibe	18.39	-88.43	03
+Hopkins	16.86	-88.28	05
+Trio Village	16.52	-88.64	06
+Ranchito	18.38	-88.41	03
+Cowpen	16.57	-88.53	05
+San Joaquin	18.35	-88.44	03
+Patchchacan	18.40	-88.47	03
+Libertad	18.31	-88.45	03
+Concepcion	18.32	-88.47	03
+San Pedro	16.27	-88.95	06
+San Antonio	16.24	-89.02	06
+Western Paradise	17.47	-88.30	01
+St. Margaret	17.09	-88.61	02
+Progresso	18.23	-88.41	03
+St. Matthew's	17.27	-88.64	02
+Caledonia	18.23	-88.48	03
+Paraiso	18.41	-88.39	03
+Maskall	17.88	-88.31	01
+Cristo Rey	17.13	-89.06	02
+Hope Creek	17.00	-88.31	05
+San Andres	18.39	-88.41	03
+San Pablo	18.21	-88.57	04
+Unitedville	17.21	-88.93	02
+San Lazaro	18.04	-88.66	04
+Esperanza	17.17	-89.04	02
+San Victor	18.26	-88.58	03
+Indian Creek	17.75	-88.72	04
+Neuland	18.05	-88.25	03
+Billy White	17.21	-89.05	02
+San Juan	16.56	-88.52	05
+San Isidro	16.51	-88.54	06
+Maya Mopan	16.66	-88.53	05
+Valley Community	17.00	-88.45	02
+Santa Clara	18.29	-88.51	03
+Ontario Village	17.22	-88.89	02
+Seven Miles El Progresso	17.10	-88.95	02
+Georgeville	17.19	-88.97	02
+El Arenal	17.02	-89.15	02
+Sarawina	16.97	-88.27	05
+Buena Vista	17.25	-88.94	02
+Crooked Tree	17.78	-88.54	01
+Louisville	18.32	-88.51	03
+San Jose	16.27	-89.09	06
+Cristo Rey	18.35	-88.50	03
+Chan Chen	18.43	-88.42	03
+Mahogany Heights	17.34	-88.57	01
+San Margos	16.22	-88.90	06
+Calcutta	18.36	-88.44	03
+Big Fall	16.26	-88.89	06
+Blue Creek Village	17.89	-88.89	04
+Indian Creek Village	16.32	-88.83	06
+San Miguel	16.29	-88.93	06
+Duck Run 3	17.26	-89.04	02
+San Antonio	18.40	-88.40	03
+Bladen	16.47	-88.62	06
+Jalacte	16.16	-89.15	06
+Duck Run	17.22	-89.02	02
+Maya Center	16.80	-88.38	05
+Santa Martha	17.97	-88.38	04
+Silver Creek	16.28	-88.89	06
+Los Tambos	17.32	-89.01	02
+Biscayne	17.72	-88.46	01
+Dolores	15.99	-89.21	06
+Steadfast	17.00	-88.42	05
+Pueblo Viejo	16.21	-89.14	06
+Blackman Eddy	17.22	-88.92	02
+Franks Eddy	17.26	-88.64	02
+Georgetown	16.65	-88.51	05
+Eldridgeville	16.14	-88.84	06
+Consejo	18.46	-88.30	03
+Double Head Cabbage	17.54	-88.56	01
+Trinidad	18.02	-88.69	04
+Callac Creek	17.13	-89.14	02
+San Pedro	18.34	-88.49	03
+Duck Run 2	17.24	-89.03	02
+Swasey Branch Barquedier	18.19	-88.47	03
+San Pablo	16.61	-88.58	06
+San Fernando	18.32	-88.35	03
+Douglas	18.24	-88.60	04
+Chan Pine Ridge	18.04	-88.58	04
+New Road Area	16.11	-88.81	06
+Santa Cruz	16.23	-89.08	06
+Hicattee	16.28	-88.88	06
+Lower Barton Creek	17.16	-88.91	02
+San Felipe	16.13	-88.90	06
+Forest Home	16.14	-88.83	06
+Buena Vista	18.24	-88.53	03
+Gardenia	17.67	-88.42	01

@@ -1,0 +1,13 @@
+=BO	Bonaire
+=SB	Saba
+=SE	Sint Eustatius
+Kralendijk	12.15	-68.27	BO	Kralendajk|Kralendehjk|Kralendeikas|Kralendejk|Kralendiyk|Kralentik|Playa|ke la lun dai ke|keulallendeikeu|kralndyk|kralyndayk|kurarendaiku
+Dorp Antriol	12.17	-68.27	BO
+Dorp Nikiboko	12.14	-68.26	BO
+Upper Hell's Gate	17.64	-63.23	SB
+Dorp Rincon	12.24	-68.33	BO
+Dorp Tera Kora	12.14	-68.26	BO
+Oranjestad	17.48	-62.99	SE
+Belnem	12.12	-68.29	BO
+Golden Rock	17.49	-62.98	SE
+The Bottom	17.63	-63.25	SB

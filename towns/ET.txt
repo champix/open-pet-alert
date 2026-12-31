@@ -1,0 +1,281 @@
+=44	Addis Ababa
+=45	Āfar
+=46	Amhara
+=47	Bīnshangul Gumuz
+=47/343291	Asosa
+=48	Dire Dawa
+=49	Gambela
+=50	Harari
+=51	Oromiya
+=51/11750850	West Arsi
+=51/343450	Arsi Zone
+=52	Somali
+=52/10376670	Dollo
+=52/11750835	Korahe
+=52/444996	Hawd Zone
+=53	Tigray
+=55	Central Ethiopia Regional State
+=55/333384	Hadiya Zone
+=56	South Ethiopia Regional State
+=56/326423	Wolayita Zone
+=56/9159975	Gamo Gofa Zone
+=SI	Sidama Region
+=SI/10376725	Awasa Zuria
+=SW	South West Ethiopia Peoples' Region
+Addis Ababa	9.02	38.75	44	Addis Abaeba|Addis Abbaba|Addis Abeba|Addis-Abeba|Addis-Abebae|Addisaaba|Addisz-Abeba|Adis Ababa|Adis Abeba|Adis-Abebo|Adisabeba|Adys-Abeba|Antis Ampempa|Atis Apapa|Finfinne|Neanthopolis|Tungga|a di si a bei ba|addisa ababa|adis-abeba|adisa ababa|adiseuababa|adisuabeba|adys ababa
+Jijiga	9.35	42.80	52	Djidjiga|Djigdjiga|Dschidschiga|Dzhidzhiga|Dzidziga|Giggiga|Giggigga|Gigiga|Jigjiga|Jigjigga|gygygh|ji ji jia|jyjyga
+Gonder	12.60	37.47	46	Gondar|Gondehr|Gonderas|Gondero|Gwender|Gwonder|Nkontair|gondaleu|gondaru|gong de er|gwndr
+Mek'ele	13.50	39.48	53	Macalle|Makale|Makalle|Maqale|Maqalle|Mehkehle|Mekele|Mekelie|Mekelle|Mek’ele|me khele|mo ke lai|mqlh
+Nazrēt	8.55	39.27	51	Adama|Hadama|Nazareth|Nazreth
+Warder	6.97	45.34	52	Uardere|Uorder|Wadere|Wardair|Werder
+Awasa	7.06	38.48	SI/10376725	Avase|Awassa|Hawaasa|Hawassa|hawasa
+Bahir Dar	11.59	37.39	46	Babardur Georgis|Bachr-Ntar|Bahar|Bahar Dar|Bahar Dar Ghiorghis|Baher Dar|Baherdar-Giyorgis|Bahr Dar|Bahrdar Giyergio|Bahrdar Giyorgis|Bahyr Dar|Bakhir Dar|Bakhr-Dar|ba he da er|bahileudaleu|bahr-dari|bhr dar|bhr dr
+Dire Dawa	9.59	41.87	48	D'ire Daua|Daredawa|Dirdabo|Dire Daba|Dire Daua|Dire Dewa|Dire-Daoua|Direaoua|Diredavy|Dirediua|D’ire Daua|dile dawa|dyrt dawa
+Dessie	11.13	39.63	46	Dase|Dehseh|Dehsse|Dese|Desje|Dessa|Desse|Dessi|Dessye|Ntesie|de si|de xi|des'si|desi|desie|dsh|dysy|dysy  atywpy|dysyy|tes'si
+Jimma	7.67	36.83	51	Djimma|Dzhimma|Dzima|Dzimma|Gima|Gimma|Jima|Tzima|g'ymh|ji ma|jim'ma|jimama|jinma|jyma|jymma|kim mel wa ld
+Shashamane	7.20	38.60	51	Sciasciamanna|Sciasciamanne|Shashamana|Shashamani|Shashamanna|Shashamanni|Shashehmehnne|Shashemene
+Bishoftu	8.75	38.98	51	Biscioftu|Debra Zeit|Debre Zeit|Debre Zeyit|Debre Zeyt|Dehbreh-Zehjt
+Sodo	6.86	37.76	56/326423	Wolaita Sodo|Wolaytta Sooddo
+Arba Minch	6.03	37.55	56	Arba Mench|Arba Mintch|Arba-Mynch|Arbbaa Mincce|Gantar|Minghi
+Hosa’ina	7.55	37.85	55/333384	Hosa'ina|Hosaena|Hosana|Hosanna|Hossana|Hosseina|Khosayna
+Dīla	6.42	38.32	56	Dilla
+Harar	9.31	42.12	50	Charar|Harar Jugol|Hararas|Harer|Harrar|Kharar|Kharehr|Kharer|ha lei er|halaleu|harara|harari|hararu|hrr
+Nek’emtē	9.08	36.55	51	Nek'emte|Lakemti|Lechempte|Lechempti|Lechemti|Lechenti|Lehempti|Lekempti|Lekemt|Lekemte|Lekemti|Nak'amet|Nakamti|Nakempti|Nak’amet|Naqamet|Naqamti|Nehkehmte|Nekempt|Nekempte|Nekempti|Nekemt
+Ārabī	9.96	42.49	52
+Debre Birhan	9.68	39.53	46	Dabra Berham|Dabra-Berhan|Debra Berham|Debra Berhan|Debra Birhan|Debra Brehan|Debre Berhan|Debre Birhana|Debre Birhanas|Debre Byrhan|Debre-Berkhan|Dehbreh-Byrkhan|Ntempre Berchan|dbrh brhan|de bao bei er han|de bo lei bo er han|de bri ba han|debeule beleuhan|debre bar'han|debre ber'han|debre berahana|debri beraha|dybry byrhan|tepre per'han
+Debre Mark’os	10.35	37.73	46	Debre Mark'os|Dabra Marko's|Dabra Mārko’s|Dabra-7arqos|Debra Marcos|Debra Markos|Debre Marcos|Dehbreh-Markos|Moncorer|Monkorer
+Āsela	7.95	39.13	51/343450	Asala|Asehlla|Asella|Aselle|Assela|Asselle
+Kombolcha	11.08	39.74	46	Cambolcia|Combolcha|Combolcia|Kambolcha|Kembolcha|Kembolcza|Kombol'cha|Kombolca|Kombolcah|Kompoltsa|kambalakha|khm bxl sa|komabolaca|kombol ca|kompolcca|komuborucha|kong bo lei cha|kwmbwlcha|kwmbwlsha|kwmbwlz'h
+Debre Tabor	11.85	38.02	46	Dabra-Tabor|Debra Tabor|Debre Taboras|Samara|dbrh tabwr|dbrh tbwr|de bo lei ta bo er|de bu lei ta bo er|dybry tabwr
+Ādīgrat	14.28	39.46	53	Addi-Grat
+Weldiya	11.83	39.59	46	Ualdia|Uol'dyja|Veldija|Waldeya|Waldia|Weldia|Weldya|Woldia|Wubete|wldya|wo er di ya
+Sebeta	8.92	38.62	51
+Burayu	9.04	38.66	51	Buraju
+Inda Silasē	14.10	38.28	53	Enda Salassie|Enda Selase|Enda Selassie|Enda Selassye|Enda Sellassie|Inda Selassie|Shire Inda Silase|Ynda Syllase|ynda-Syllase
+Hāgere Hiywet	8.98	37.85	51	Agere Hiywet|Ambo|Hagere Hiwot|Hagere Hiywot|Hagere-Hiywer
+Arsi Negele	7.35	38.67	51/11750850	Nageellee Arsii|Negele Arsi
+Gambēla	8.25	34.58	49	Gambeila|Gambela Post|Gambele|Gambella
+Aksum	14.12	38.72	53	Akesum|Aksoum|Aksumo|Axum|akswm
+Ziway	7.93	38.72	51	Zwai|Zway
+Butajīra	8.12	38.37	55	Butajera|Butlagira|Buttagira
+Adwa	14.16	38.90	53	Adaba|Adoua|Adowa|Adua|Aduwa|Adva|Antooua|Auda|a du hua|a du wa|ada'oya|adava
+Gununo	6.92	37.65	56/326423
+Āreka	7.07	37.70	56	Ancheto|Arakka|Areka Ancheto
+Yirga ‘Alem	6.75	38.42	SI	Yirga 'Alem|Abosto|Agraria|Dalle|Irgalem|Jirga-Alem|Yirga `Alem|Yirgalem|arghalm|arjalm
+Waliso	8.53	37.97	51	Chitu|Ghion|Gion|Giyon|Guyon|Ualiso|Uoliso|Walliso|Walso|Weliso|Welso|Woliso
+Welk’īt’ē	8.28	37.78	55	Welk'it'e|Uolchitte|Uolkitte|Walkite|Walkitti|Wolkite
+Mek’ī	8.15	38.82	51	Mek'i|Maki
+Negēlē	5.32	39.58	51	Nagele|Negelie|Negelle|Negelli|Neghelle|Neghelli
+K’olīto	7.32	38.08	55	K'olito|Alaba|Alaba K'ulito|Alaba Kolito|Colito|Golito|Goluto|Ālaba K’ulīto
+Alamata	12.42	39.56	53	Alamat'a|Alemata|Alomata|Alomato|Ālamat’ā
+Ciro	7.83	38.23	55	Chiro
+Āsosa	10.07	34.53	47/343291
+Gode	5.95	43.55	52	Godey|Godi
+Tēpī	7.20	35.45	SW	Tippi
+Goba	7.02	39.98	51	Gobba
+Duramē	7.23	37.88	55
+Bodītī	6.97	37.87	56	Bodditte|Boditu|Bodity
+Gimbi	9.17	35.83	51	Gembi|Ghimbi
+Wik’ro	13.80	39.60	53	Wik'ro|Ugoro|Uikro|Uogoro|Wukro
+‘Alemaya	9.39	42.01	51	'Alemaya|Alem Maya|Haramaya|`Alemaya
+Mīzan Teferī	7.00	35.59	SW	Mesan|Mizan|Mizan Tafari|Mizan Tefere|Mizan-Aman|Mizon Teferi
+Mojo	8.59	39.12	51	Maggio|Moccia|Modjo|Moggio|Mojjio|Mojjo
+Dembī Dolo	8.53	34.80	51	Dambidollo|Dambidolo|Dembi Doilo|Dembidollo|Dembilollo|Saio
+Felege Neway	6.30	36.88	56	Felege Niway|Sawla|Sawla Felege Neway
+Metu	8.30	35.58	51	Mattu|Mettu
+Wendo	6.60	38.42	SI	Aleta Wendo|Uondo|Wando|Wondo
+Mot’a	11.08	37.87	46	Mot'a|Mata|Motta
+Finote Selam	10.70	37.27	46	Fenote Selam
+Hagere Maryam	5.63	38.24	51	Agere Mariam|Agere Maryam|Aghere Mariam|Alga|Alge|Alghe|Algheremariam|Bule Hora|Hagere Mariam
+Fichē	9.80	38.73	51	Feche|Ficce|Fice|Fitche
+Kobo	10.03	39.85	46
+Bonga	7.29	36.24	SW	Bonga (1)|Bonga (2)|Bonga(2)
+Dangila	11.27	36.83	46	Danghela|Danghila|Danghilla|Dangla|Dungoler
+Jinka	5.65	36.65	56
+Āgaro	7.85	36.65	51	Aggaro
+Chagni	10.96	36.50	28
+Sek’ot’a	12.63	39.03	46	Sek'ot'a|Sacaya|Sak'ot'a|Sak’ot’ā|Saqot'a|Saqot’a|Socata|Socota|Soketa|Sokota
+Samara	11.79	41.01	45	Semera
+Maych’ew	12.79	39.54	53	Maych'ew|Mai Ceu|Mai Chio|Mai Cio|Mai Keu|Maichew|Maitchew|Maych'awu|Maych’awu
+Ch’iko	6.58	38.33	SI	Ch'iko|Chuko
+Genet	9.07	38.50	51	Gennet|Holata|Holeta|Holetta|Hollatta|Holota|Oletta|Zhenja
+Hadero	7.20	37.67	55	Hadecho
+Werota	11.92	37.70	46	Verehta|Wereta|Wereta (2)|Worota|Worrota|uoreta|wo lei ta|wrth
+Kibre Mengist	5.88	38.98	51	Adola|Angedi
+Injibara	11.00	36.92	46	Engiabara|Enjabara|Ingiabara|Inja Bara
+Shakiso	5.76	38.91	51	sha ji suo
+Degeh Bur	8.22	43.56	52	Dagabur|Dagahabur|Dasgahbur|Degabur|Degahabur|Degahbur|Degehabur|Degekh Bur|Degh Bur|Deghabour|Dejahabur|Dhagaxbuur
+Debark’	13.16	37.90	46	Debark'|Dabark'|Dabarq|Dabārk’|Davark|Debarec|Debarech|Debarek|Devark|Dibark
+Burē	10.70	37.07	46	Burie|Burja|Burye|bwry
+Kebri Dahar	6.74	44.28	52	Gabredarre|K'abradahare|K'ebri Dehar|Kabri Dar|Kebri Dekhar|K’abradaharē|K’ebrī Dehar|Qabridahare
+Nefas Mewch’a	11.73	38.47	46	Nefas Mewch'a|Ne Fas Macha|Nefas Mocia|Nefas Moicha|Nefas Mucha|Nifas Mewch'a|Nifas Mewch’a
+Kemisē	10.72	39.87	46	Cascim|Kassebie|Kemissie|Kemse
+Dodola	6.98	39.18	51	Dodolla|Dodolo
+Ādēt	11.27	37.48	46	Addiet|Addiet Canna
+Āsasa	7.10	39.20	51
+Mer’āwī	11.42	37.17	46	Mer'awi
+Shonē	7.13	37.95	55	Shene|Sheno|Shoney
+Dolo	13.50	39.64	53
+Gebre Guracha	9.80	38.40	51	Cuyu|Gabra Guracha|Gabre Guracha|Kuyu
+Yirga Ch’efē	6.17	38.20	56	Yirga Ch'efe|Chefe|Irriga Shafi|Yrga Chafe
+Bedelē	8.46	36.35	51	Beddele|Bedelle|Bedelli
+Robit	9.99	39.90	46	Robi|Shewa Robi
+Asaita	11.57	41.44	45	Aisaita|Asajita|Asajta|Asayita|Asayta|Assayita|Assayta|Aysa'ita|a sa yi ta|Āysa’īta
+Nejo	9.50	35.50	51	Najo|Nedjo|Neggio|Nego|Neju|nei qiao
+T’īs Isat	11.48	37.58	46	T'is Isat|Dildil|T'is Abay|Tisisat Dil Dil|Tisoha Dildil|T’īs Ābay
+Lalibela	12.03	39.05	46	Eaglaisi Lalibela|Klippekirkerne i Lalibela|Laalibalaa|Labibela|Lalibaela|Lalibala|Lalibehla|Lalibelo|Lalimpela|Nha tho tac ga o Lalibela|Nhà thờ tạc đá ở Lalibela|la li bei la
+Shinshicho	7.21	37.78	55
+Lasoano	6.26	45.39	52	Laasacaano|Laasacaanood|Laasocaano|Laasocaanood|Laso Ano|Laso Anod
+Bedēsa	8.90	40.78	51	Badessa|Bedessa|bei de sa
+Batī	11.19	40.02	46	Batia|Batie
+Gīnch’ī	9.03	38.15	51	Ginch'i|Ginsi
+Qorof	6.58	46.43	52	Corof|Corrof|Gorof|Gorrof|Koraf|Qorrof
+Bek’ojī	7.53	39.25	51	Bek'oji|Boccoggi|Bocoggi|Bok'oji|Bokoggi|Bok’ojī
+Babīlē	9.23	42.33	51	Babih|Babilli
+Bichena	10.45	38.20	46	Bechana|Biccena|Bichana|bi che na
+Āwash	8.99	40.17	45	Auasc|Awash Sebat Kilo
+Mersa	11.67	39.65	46
+Yabēlo	4.88	38.08	51	Iavello|Yabalo|Yavello|Yavelo|Yeabelo|Yebelo
+Ādīs Zemen	12.12	37.78	46	Addis Zaman|Addis Zemen|Addis-Zehmehn|adys zmn
+Dubti	11.73	41.08	45	Dufti|Dufty
+Sheraro	14.40	37.93	53	Cheraro|Scheraro
+Yamarugley	6.81	46.08	52	Yamaaruglay|Yamaarugley|Yamaruglay|Yamarugle|Ymaarugle
+Korem	12.51	39.52	53	Koram|Kworam|Quaram|Quoram|Quoram Vecchia|Quorem|koremu
+Ghinnir	7.14	40.71	51	Ghigner|Ghiignir|Ghimir|Ghinner|Ginir|Ginnir
+Gīdolē	5.65	37.37	56	Ghidole|Ghidolie
+Badessa	6.88	37.94	56/326423	Baddeessa|bedesa
+Logīya	11.73	40.98	45	Loghia|Logya
+Gelemso	8.82	40.52	51	Galamso|Ghelemso
+Ābīy Ādī	13.56	38.97	53	Abbi Addi|Abi Abdi|Abi Addi|Abi-Adi|Abiy|Aby Adi
+Bako	5.78	36.57	56	Bachio|Baco|Baka
+Fadhigaradle	6.18	45.30	52	Fadgaradle|Fadhi Garadle|Fadhigaraadle|Fadigaradle
+Neefkuceliye	6.55	45.39	52	Neefkuceshe|Nefkuceliye|Nefkuelioye
+Āykel	12.55	37.07	46	Ayikel|Celga|Ch'elga|Ch'ilgiya|Chilga|Ch’elgā|Ch’ilgīya|Kilga
+Bale Hawassa	6.92	37.53	56/326423	Bale Hawaasa|bale hawasa
+Leku	6.87	38.44	SI	Locu
+Welench’ītī	8.67	39.43	51	Welench'iti|Aualancheti|Ualankit|Uelenciti|Uolenciti|Wolinchiti
+Bale Robe	7.12	40.00	51	Robe
+Shambu	9.57	37.10	51	Sciambo|Shambo|Shembo|Shembu
+Īteya	8.13	39.23	51	Etaya|Eteya|Itaya|Itiya
+Dayē	9.88	38.27	51
+Āsbe Teferī	9.09	40.87	51	Asba Littorio|Asbar Tafari|Asbatafari|Asbe Taferi|Asbe Tefen|Asebe Tafari|Asebe Teferi
+Dēra	8.40	38.85	51	Era
+Guder	8.97	37.76	51
+Insēno	8.07	38.47	55	Enseno
+Abomsa	9.98	39.98	46	Abonsa
+Tulu Bolo	8.67	38.22	51	Masno Gabado
+Dembech’a	10.55	37.48	46	Dembech'a|Dambach'a|Dambach’ā|Dembeccia|Dembechia|Denbecha
+Komtikas	6.96	35.56	SW	Aman|Greater Aman
+Mehoni	12.80	39.64	45
+Wonji	8.45	39.22	51	Wenji Gefersa
+Mendī	9.80	35.10	51	Mandi
+Hāyk’	11.30	39.68	46	Hayk'|Haik|Haix|Hayek'|Hāyek’
+Dabat	12.98	37.77	46	Dabat (2)|Dahat
+Gutin	9.57	36.64	51
+Wacha	7.15	35.82	SW	Chena|Chena Woreda
+Tikil Dingay	12.98	37.04	46	Tikil Dingai
+Kofelē	7.07	38.78	51	Cofole|Kefole|Kofale
+Gasuba	6.72	37.57	56/326423	Gasuubba|Gesuba
+Mī’ēso	9.23	40.76	51	Mi'eso|Meheso|Miesso
+Mertule Maryam	10.83	38.27	46	Martula|Martula Mariam|Mertale Mariam|Merto Lemariam|Mertule Mariam
+Ch’ench’a	6.25	37.57	56	Ch'ench'a|Cencia|Cengia|Dincha|Dincia
+Huruta	8.15	39.35	51	Hurruta|Huruta (1)|Khuruta|Uruta Mariam
+Amba Giorgis	12.77	37.62	46	Amba Georgis|Amba Ghiorghis|Amba Giyorgis|Dabat|Dabat (1)|Saint George
+K’ola Diba	12.42	37.33	46	K'ola Diba|Kolla Debba|Sarua
+May Cadera	14.07	36.57	53
+Ibnat	12.13	38.05	46	Ebbenat|Ebnat|Mercato
+Deder	9.31	41.44	51	Dadar
+Filakit	11.67	38.80	46	Filagit|Filaket|Filatit
+Gurbetē	11.36	36.95	46	Durbete
+Waka	7.07	37.17	SW	Uaca
+Bambesi	9.75	34.73	47	Abba Moti|Abu Matis|Bambishi|Bombasci
+Āt’aye	10.35	39.94	46	At'aye|Ataya|Debra Ghelele
+Felana	9.46	42.18	51	Melka Rafa
+Maksenyit	12.38	37.55	46	Maksegnit
+Metemma	12.95	36.16	46	Gallabat|Genda Wuha|Matama|Mehtehma|Metema|Metema Yohanis|Metemma Yohannes
+Sendafa	9.15	39.02	51	Sandafe|Sendefa
+Chinahsen	9.51	42.61	52	Ch'ina Hasen|China-Khasen|Chinhausen|Ch’īna Hasen|Genesenei|Ginesenei|Jinaasene
+Idaga Hamus	14.19	39.56	53	Adagamus|Edaga Hamus|Idagaamus
+Worabe	7.85	38.19	55	Werabe
+Abala	14.23	37.00	53
+Dimtu	6.93	38.13	56/326423	Dinttuwa
+Raqo	6.42	45.85	52	El Rago|Rako|Raqqo
+Funyan Bīra	9.40	42.32	51	Bivio Fiambiro|Fiambiro|Fiyambiro|Flambiro|Fugnan Hujuba|Fugnanbira|Fun'yam-Dzheba|Funyan Jeba|Funyan Jebe|Fun’yam-Dzheba
+Mehal Mēda	10.31	39.66	46	Maha Meda|Mahil Meda
+Sagurē	7.75	39.15	51	Saggure
+Gimja Bēt Maryam	10.85	36.88	46	Agew Gimja Bet|Gimja Beit|Gimjabet Mariam
+Ginja Bet	10.85	36.89	46	Gimja Beit|Gimjabet
+Bedēsa	6.83	38.08	56	Bedessa|Tora
+Harbu	10.92	39.79	46	Habru
+Ābderafī	13.73	36.45	46	Abder Rafi|Abderraft
+Tarch’a Sodo	7.15	37.17	SW	Tarch'a Sodo|Tercha
+Hīrna	9.22	41.10	51
+Mambuk	11.28	36.22	47	Mambuc
+Gedeb	9.57	43.18	52	Gedeb (1)
+Waal	6.89	46.22	52	Wal
+Shendi	10.64	36.95	28
+‘Alem T’ēna	8.30	38.95	51	'Alem T'ena|Alem Tenna|`Alem T'ena
+‘Alem Ketema	10.08	39.03	46	'Alem Ketema|Alam Katma|Alem Catema|`Alem Ketema
+Metahāra	8.90	39.92	51	Matahara|Metehara|mathara|mei te ha la
+Gēdo	9.02	37.45	51	Ghedo
+Gobēsa	7.62	39.50	51
+Wegeda	11.22	38.36	46
+Kele	6.08	38.03	51	Kelie
+Ara Ali	5.97	41.03	51	Haro Ali
+Arerti	13.95	40.67	45
+El Bahay	6.35	45.48	52	Ceel Bahay|Ceel Baxay|El Bahai|El Bahi|Elbahi
+Gīmbīcho	7.45	37.63	55	Gimbichu
+Kachīsī	9.60	37.83	51	Caccisi|Ginde Beret|Kaccisi|Kachisie
+Sheno	9.33	39.29	51	Debre Birhan|Sciano|Shano
+Wenago	6.32	38.27	56	Uanago|Uonago|Wonago
+Sifra	11.60	40.02	45	Chefera|Chiefera|Chifra
+Mena	6.42	39.85	51	Isak Gilo|Masslo|Meslo|Sacchegillo
+Digih Habar Es	6.44	45.98	52	Dhigih Habar Esse|Dhigix Habar Ciise
+Hartīshēk	9.16	43.35	52	Khartishek
+Adebaye	14.20	36.76	53
+Damboya	7.35	37.95	55	Diniboya
+Intich’o	14.28	39.15	53	Intich'o|Ent'ech'o|Enticcio|Entichew|Enticho|Entiscio|Ent’ech’o|Intich'ew|Intīch’ew
+Āyana	9.88	36.62	51	Gida Ayana
+Mīlē	11.42	40.76	45	Mille
+Indabaguna	13.95	38.18	53	Dembeguina|Dembegwina|Enda Abaguna|Enda Baguina|Inda Aba Guna|Inda Begoyna
+Dibate	10.65	36.22	47	Debatie|Dibati
+Sīrē	8.32	39.48	51	Sere|Seri|Sire (2)|Siri|Sirie|Sirre
+Kuyera	7.30	38.65	51
+Chelenko	9.40	41.56	51	Ch'alango|Ch'alank'o|Ch'elenk'o|Chalanco|Ch’alango|Ch’alank’o|Ch’elenk’o|Ciallanco|Ciallanko|Giallanco|Giallenco
+Lumamē	10.25	37.93	46
+Ādīs ‘Alem	9.03	38.40	51	Adis 'Alem|Addis Alem|Addis-Alam|Adis `Alem
+Suntu	8.10	36.95	51	Genet|Gennet|Guennet|Limmu|Limu Genet
+Robīt	12.02	39.63	46
+Were Īlu	10.59	39.44	46	Uorra Ilu|Uorre Ilu|Wara Haylu|Warayelu|Ware Ilu|Warra Hailu|Wereyilu|Woreyilu
+Kercha	5.78	38.41	51	Qericha
+Tīlīlī	10.85	37.02	46	Cima
+Ādīs K’idamē	11.08	36.88	46	Adis K'idame|Addis Kidam
+Golwayn	6.51	45.83	52	Goluen|Goluin|Golwane|Golweyn|Guluwin
+Kahandhale	5.75	45.65	52/11750835	Kahandhaale|Kaxandhaale
+Tebela	6.71	37.77	56/326423	Humbbo Xabala|Tabala|Xabala|thebela
+Wenjī	8.45	39.28	51	Uongi|Wonji
+Shanto	7.02	37.86	56/326423	Shantto
+Duuban	6.68	46.07	52/10376670
+Gorē	8.15	35.53	51	Gannat|Genud|Gorei|Gwore
+Ījajī	9.00	37.32	51	Ejaji|Gimmi
+Bombe	7.14	37.58	56/326423	Bombbe
+Dejen	10.17	38.13	46	Degen|Dingab
+Gawanē	10.17	40.65	45	Gauani|Gawani|Gewane|Gewani|Gouani
+Debre Werk’	10.67	38.17	46	Debre Werk'|Dabra Wark'|Dabra Wark’|Dabra-Warq|Debra Uerch|Debra Uorc|Debra Uorch|Debra Uork|Debra Wark|Debra Werk|Debra Work
+Debre Sīna	9.85	39.76	46	Debra Sina
+Kara K’orē	10.42	39.94	46	Kara K'ore|Caracore|Karakore|Karakorie
+Mēga	4.05	38.30	51	Megga
+Dedebit	14.07	37.76	53
+Hāgere Selam	6.48	38.52	SI	Agere Selam|Agheresalam|Hula
+Konso	5.25	37.48	56
+Lobuni	4.83	36.10	56
+Dewelē	11.03	42.63	52
+Gashamo Hawd Somali Ethiopia	8.12	45.35	52/444996
+Turmi	4.97	36.48	56
+Baqulo Sanyo	6.83	37.62	56/326423
+Bitana	6.97	38.03	56/326423
+Halale	6.75	37.34	56/326423
+Hobicha Bada	6.76	37.88	56/326423
+Lasho	6.79	37.47	56/326423
+Paracho	6.66	37.84	56/326423
+Selamber	6.48	37.46	56/9159975

@@ -1,0 +1,55 @@
+=05	Bumthang District
+=06	Chukha
+=07	Tsirang District
+=08	Dagana
+=09	Sarpang District
+=10	Haa
+=11	Lhuntse
+=12	Mongar
+=13	Paro
+=14	Pemagatshel
+=15	Punakha
+=16	Samtse District
+=17	Samdrup Jongkhar
+=18	Zhemgang District
+=19	Trashigang District
+=20	Thimphu District
+=21	Tongsa
+=22	Wangdi Phodrang
+=23	Gasa
+=24	Trashi Yangste
+Thimphu	27.47	89.64	20	Tempu|Thimbu|Thimfou|Thimpago|Thimphou|Thimpu|Timbu|Timbuo|Timfou|Timfu|Timphu|Timpou (therine) Pounaka (cheimerine)
+Phuntsholing	26.85	89.39	06	Phuentsholing|Phuentsolingo|Phunchholing|Phuntsoling|Pkhuncholing|Puncolingas|peng cuo lin|phuncholinga|puncholling
+Tsirang	27.02	90.12	07	Chirang|Ciran'|siram|tsiranga|tsuiran|tsyrang|tsyrangh
+Punākha	27.59	89.88	15	Distrito de Punakha|Dzongkhag Punakha|Punaka|Punakkha|Punakla|bwnakha|pu na ka|pwnakha
+Pemagatshel	27.04	91.40	14	Pemagatsel|bymaghatshyl|pemagatasela|pemagatsela|pemagatsueru|pmagtshl|pymagtshyl
+Paro	27.43	89.41	13	Paras|Paro Dzong|Rimpung Dzong|barw|pa luo|palo|paro-bhutana|parw
+Sarpang	26.86	90.27	09	Sarbhang|sarapaga|sarapam|sarapanga|sarpangh|sarpng|sarupan
+Geylegphug	26.87	90.49	09	Gelaphu|Gelephu|Gelyephug|Hatisar
+Samdrup Jongkhar	26.80	91.51	17	Samdrup Dzhongkhar|Samdrup Dzhongkkhar|samadrupa jongakhara|samadrupa jonkhara|samdrwb jwnghkhar|samdrwp jwngkhar
+Wangdue Phodrang	27.49	89.90	22	Du Phodrang|Vangdi Podrang|Vangdu Podrang|Wangdiphodrang|Wangdu Phodrang|oyandi'u phodram|vangadi'u phodranga|vangadyu phodranga|wangdw fwdrang|wanghdw fwdrangh
+Jakar	27.55	90.75	05	Bjakar|Bya-kar|Cakar|Dzakar|Dzakaras|Dzhakar|Jakaro|Jokhar Dzong|jakara|jakari|jakaru|jakr
+Samtse	26.90	89.10	16	Samce|Samchi|samatase|samatse|samtsh|samtsy|samutsue
+Samtengang	27.52	89.98	22
+Pajo	27.53	89.88	15
+Trashi Yangtse	27.61	91.50	24
+Mongar	27.27	91.24	12
+Mebisa	27.06	89.56	06
+Tsimasham	27.10	89.54	06
+Trongsa	27.50	90.51	21
+Ura	27.42	90.92	05
+Daga	27.08	89.88	08
+Laya	28.06	89.68	23
+Lhuentse	27.67	91.18	11
+Daphu	26.97	89.38	06
+Ha	27.39	89.28	10
+Autsho	27.44	91.17	11
+Panbang	26.87	90.98	18
+Trashigang	27.33	91.55	19
+Shemgang	27.22	90.66	18
+Nganglam	26.78	91.25	17
+Daifam	26.90	92.10	17
+Bhangtar	26.82	91.72	17
+Tashi Chho Dzong	27.48	89.62	00
+Gasa	27.90	89.73	23
+Lungtenzampa	27.47	89.64	20

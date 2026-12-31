@@ -1,0 +1,2054 @@
+=736572	Mount Athos
+=ESYE11	East Macedonia and Thrace
+=ESYE11/01	Nomós Évrou
+=ESYE11/02	Nomós Rodópis
+=ESYE11/03	Nomós Xánthis
+=ESYE11/04	Nomós Drámas
+=ESYE11/14	Nomós Kaválas
+=ESYE12	Central Macedonia
+=ESYE12/05	Nomós Serrón
+=ESYE12/06	Nomós Kilkís
+=ESYE12/07	Nomós Péllis
+=ESYE12/12	Nomós Imathías
+=ESYE12/13	Nomós Thessaloníkis
+=ESYE12/15	Nomós Chalkidikís
+=ESYE12/16	Nomós Pierías
+=ESYE13	West Macedonia
+=ESYE13/08	Nomós Florínis
+=ESYE13/09	Nomós Kastoriás
+=ESYE13/10	Nomós Grevenón
+=ESYE13/11	Nomós Kozánis
+=ESYE14	Thessaly
+=ESYE14/21	Nomós Larísis
+=ESYE14/22	Trikala
+=ESYE14/23	Nomós Kardhítsas
+=ESYE14/24	Nomós Magnisías
+=ESYE21	Epirus
+=ESYE21/17	Nomós Ioannínon
+=ESYE21/18	Nomós Thesprotías
+=ESYE21/19	Nomós Prevézis
+=ESYE21/20	Nomós Ártas
+=ESYE22	Ionian Islands
+=ESYE22/25	Nomós Kerkýras
+=ESYE22/26	Lefkada
+=ESYE22/27	Kefallonia Regional Unit
+=ESYE22/28	Nomós Zakýnthou
+=ESYE23	West Greece
+=ESYE23/31	Nomós Aitolías kai Akarnanías
+=ESYE23/38	Nomós Achaḯas
+=ESYE23/39	Nomós Ileías
+=ESYE24	Central Greece
+=ESYE24/29	Nomós Fthiótidos
+=ESYE24/30	Nomós Evrytanías
+=ESYE24/32	Nomós Fokídos
+=ESYE24/33	Nomós Voiotías
+=ESYE24/34	Nomós Evvoías
+=ESYE25	Peloponnese
+=ESYE25/36	Argolida
+=ESYE25/37	Nomós Korinthías
+=ESYE25/40	Nomós Messinías
+=ESYE25/41	Nomós Arkadías
+=ESYE25/42	Nomós Lakonías
+=ESYE31	Attica
+=ESYE31/35	Nomós Attikís
+=ESYE31/96	Nomós Piraiós
+=ESYE31/98	Nomarchía Anatolikís Attikís
+=ESYE31/99	Nomarchía Athínas
+=ESYE41	North Aegean
+=ESYE41/48	Nomós Sámou
+=ESYE41/50	Chios
+=ESYE41/51	Lesbos
+=ESYE42	South Aegean
+=ESYE42/47	Dodecanese
+=ESYE42/49	Nomós Kykládon
+=ESYE43	Crete
+=ESYE43/43	Nomós Chaniás
+=ESYE43/44	Nomós Rethýmnis
+=ESYE43/45	Heraklion Regional Unit
+=ESYE43/46	Nomós Lasithíou
+Athens	37.98	23.73	ESYE31/99	Afina|Afini|Afiny|An Aithin|Ateena|Atehny|Aten|Atena|Atenai|Atenas|Atene|Atenes|Ateni|Ateno|Atenoj|Ateny|Athen|Athena|Athenae|Athenai|Athene|Athenes|Atheny|Athina|Athinai|Athinia|Atina|Aþena|Kota Athena|Lungsod ng Athina|atene si|athensa|athyna|atn|etens|xethens|ya dian
+Thessaloníki	40.64	22.93	ESYE12/13	Ftohomana|I Protevoussa ton Prosfigon|Salonic|Salonica|Salonicco|Salonik|Salonika|Salonikai|Salonike|Saloniki|Salonique|Saluniccu|Saruna|Selanik|Solun|THessalonika|Tesalonica|Tesaloniki|Tessalonica|Thessalonica|Thessalonike|Thessalonique|sai sa luo ni ji|salwnyk|slwnyqh|slwnyqy|tessaroniki|Þessalóníka
+Pátra	38.25	21.74	ESYE23/38	Patrae|Patrai|Patras|Patrasse|Patrasso|Patres|pa te lei|patora|ptrs
+Piraeus	37.94	23.65	ESYE31/35	El Pireo|El Pireu|Il Pireo|Le Piree|Lo Pireu|O Pireo|Peiraeus|Peiraia|Peiraias|Peiraiefs|Peiraieus|Peiraievs|Piraievs|Piraus|Pire|Pireas|Pireefs|Pirehj|Pirej|Pireja|Pirejas|Pireo|Pireu|Pireus|Pireusz|Piræus|bi lei ai fu si|byrayws|phiri xas|pileaseu|pireusu|pyrh
+Lárisa	39.63	22.42	ESYE14/21	Larissa|Yenisehir
+Peristéri	38.02	23.69	ESYE31/99	Peristeri Attikes|Peristerion
+Irákleion	35.33	25.14	ESYE43/45	Candia|Candie|Erakleion|Heracleum|Heracliao|Heraclion|Herakleion|Heraklion|Iraclio|Iraclion|Irakleio|Irakleio Kritis|Iraklija|Iraklio|Iraklion|Kandiye|Khandax|Megalokastro|Megalokastron|hrqlywn|irakurion|yi la ke li weng
+Kallithéa	37.95	23.70	ESYE31/99	Kalitea|Kaliteja|Kalithea|Kallifeja|Kalliteja|kalythya
+Acharnés	38.08	23.73	ESYE31/98	Acharnae|Acharnai|Acharne|Akharnai|Menidhi|Menidhion|Menidi|Menidion|Menioi
+Kalamariá	40.58	22.95	ESYE12/13	Kalamarija|Kalamarya
+Níkaia	37.97	23.65	ESYE31/96	Nea Kokkinia|Neokokinis|Nikea
+Glyfáda	37.86	23.76	ESYE31/99	Aixone|Glifadha
+Volos	39.37	22.95	ESYE14/24	Bolus|Iolcus|Volo|Wolos|wwlws
+Ílion	38.03	23.70	ESYE31/99	Kato Liosia|Nea Liosia
+Ilioúpoli	37.93	23.77	ESYE31/99
+Keratsíni	37.96	23.62	ESYE31/96	Agios Georgios Keratsiniou|Ayios Yeoryios|Ayios Yeoryios Keratsiniou|Hagios Georgios Keratsiniou|Keratsinion|Keratsiniou|Tseratsinion
+Évosmos	40.67	22.91	ESYE12/13	Charman'kioi|Evosmo|Evosmon|Harmankioi|Harmankoej|Harmanköj|Nea Coclutsa|Neos Koukloutzas|Taousan Lofos
+Khalándrion	38.02	23.80	ESYE31/99	Chalandri|Chalandrion|Flya|Khalandhrion|Khalandri|Phlya
+Néa Smýrni	37.95	23.71	ESYE31/99	Nea Smirni|Nea Smyrne
+Maroúsi	38.05	23.80	ESYE31/99	Amarousio|Amarousion|Maroussi
+Agios Dimitrios	37.93	23.73	ESYE31/99	Ayios Dhimitrios|Brakhami
+Zográfos	37.98	23.77	ESYE31/99	Zografou
+Aigáleo	37.98	23.68	ESYE31/99	Aegaleo|Egaleo
+Néa Ionía	38.04	23.76	ESYE31/99	Podharadhes
+Ioánnina	39.66	20.85	ESYE21/17	Giannena|Giannina|Ioaa|Ioanina|Janina|Yanina|Yannina|Yanya|yue a ni na
+Palaió Fáliro	37.93	23.70	ESYE31/99	Alt Phaleron|Old Faliron|Palaion Faliron|Paleo Faliro|Palio Faliro
+Korydallós	37.98	23.65	ESYE31/96
+Tríkala	39.55	21.77	ESYE14/22	Tirhala|Trikalon|Trikkaion|Trikkala|Tırhala|trhalh
+Výronas	37.96	23.75	ESYE31/99	Viron|Vyron
+Agía Paraskeví	38.02	23.83	ESYE31/99	Agia Paraskeue|Ayia Paraskevi
+Galátsi	38.02	23.75	ESYE31/99	Galatsion
+Chalkída	38.46	23.60	ESYE24/34	Calcide|Calcis|Chalcis|Chalkis|Euripos|Khalkida|Khalkis|klqys
+Petroúpolis	38.04	23.68	ESYE31/99	Kipoupolis|Petroupoli
+Sérres	41.08	23.55	ESYE12/05	Ser|Seres|Serez|Serra|Serrae|Serrai|Serre|Sjar|Szeresz|sai lei|seleseu|seresu
+Rhodes	36.44	28.22	ESYE42/47	Rhodes Town|Rhodos|Rodas|Rodes|Rodhos|Rodi|Rodos|Rodos Town
+Kalamata	37.04	22.11	ESYE25/40	Kalamae|Kalamai|Kalamatas|Kalamato|Kalmata
+Kavála	40.94	24.41	ESYE11/14	Cavala|Cavalla|Kaballa|Kavalla|Kawala|Neapolis|ka wa la|kavuara|qwlt
+Chaniá	35.51	24.03	ESYE43/43	Candia|Canea|Chanion|Cydonia|Hania|Hanio|Hanya|Khan'ja|Khania|Kreta|La Canea|La Canee
+Kateríni	40.27	22.51	ESYE12/16	Aikaterini|Katerina
+Alexandroupoli	40.85	25.88	ESYE11/01	Alejandropolis|Aleksandrupolis|Alessandropoli|Alexandhroupolis|Alexandropolis|Alexandroupolis|Dedeagac|Dedeagach|Dedeagatch|alyksandrwbwly
+Lamía	38.90	22.43	ESYE24/29	Izdin|Lamija
+Irákleio	38.05	23.77	ESYE31/99	Iraklion
+Xánthi	41.13	24.89	ESYE11/03	Eskije|Ksanti|Skecha|Xanthe
+Fylí	38.10	23.67	ESYE31/35	Fili|Khasia|Phyle
+Kifisiá	38.07	23.81	ESYE31/99	Kefissia|Kephisia|Kephissia|Kifisija|Kifissia
+Agrínio	38.62	21.41	ESYE23/31	Agrinion|Agrinium|Vrachori
+Stavroúpoli	40.67	22.94	ESYE12/13	Stavroupolis
+Chaïdári	38.01	23.67	ESYE31/99	Khaidhari|Khaidharion
+Komotiní	41.12	25.41	ESYE11/02	Gjumjurdzhina|Guemuelcine|Gumulcine|Gumuljina|Komotene|Komotina|Komotinai|Komotine|Koumoutzina|Nkioumoultzina|ke mo di ni|kmwtyny
+Sykiés	40.65	22.95	ESYE12/13	Sikeai|Sykeai|Sykies Thessalonikis|Sykies  Thessaloniki
+Dráma	41.15	24.15	ESYE11/04	Dhrama|drmh
+Véroia	40.52	22.20	ESYE12/12	Ber|Beroia|Verija|Verroia
+Álimos	37.91	23.72	ESYE31/99	Kalamaki|Kalamakion
+Corfu	39.62	19.92	ESYE22/25	Corcyra|Corfou|Kerkira|Kerkyra|Korfu|Krf|ke ji la shi|keleukila|kerukira|qwrpw|shhr kwrfw
+Políchni	40.67	22.95	ESYE12/13	Kara Usein|Polihni|Polikhni|bwlykhny|porifuni|pwlykhny
+Lagkadás	40.75	23.07	ESYE12/13	Lagadas|Lagadina|Langadas|Langaza|Lankadas|Lugadina|ragadasu
+Pylaía	40.60	22.99	ESYE12/13	Kapoutsidhes|Kapudzilar|Pilaia|Pilaja|Pilea|Pileja|Pylea|Strefa|bylaya|pi lai ya|pirea|pyla
+Kozáni	40.30	21.79	ESYE13/11	Kozane|Kozhani
+Ágioi Anárgyroi	38.03	23.72	ESYE31/99
+Argyroúpoli	37.91	23.75	ESYE31/99	Argyroupolis|Aryiroupolis
+Áno Liósia	38.08	23.70	ESYE31/35
+Kardítsa	39.36	21.92	ESYE14/23	Kardhitsa|Kardica|ka er ji cha
+Rethymno	35.37	24.48	ESYE43/44	Resmo|Rethimno|Rethimnon|Rethymne|Rethymnon|Retimnas|Retimno|Retimnon|Retimo|Retino|Rhithymna|letimno
+Thívai	38.33	23.32	ESYE24/33	Teba|Tebas|Tebo|Teboj|Thebae|Thebai|Theben|Thebes|Thiva
+Néa Ionía	39.38	22.93	ESYE14/24	Nea Jonija|Nea-Ionija
+Cholargós	38.00	23.80	ESYE31/99	Holargos|Kholargos
+Vrilissia	38.03	23.83	ESYE31/99
+Asprópyrgos	38.06	23.59	ESYE31/35	Aspropirgos|Kalivia|Kalivia Khasias|Kalyvia Chasias
+Kórinthos	37.94	22.95	ESYE25/37	Aebura|Corint|Corinth|Corinthe|Corinthus|Corintia|Corinto|Ephyra|Korinf|Korint|Korinth|Korinthe
+Ptolemaḯda	40.51	21.68	ESYE13/11	Kailar|Kailaria|Kajlar|Kajlari|Kajljari|Kayilar|Kayılar|Ptolemaidha|Ptolemais|Ptolemak|Ptolemeda
+Chalkidóna	40.73	22.60	ESYE12/13	Chalkidon|Khalkidhon|Nea Khalkidhon
+Gérakas	38.02	23.86	ESYE31/98
+Metamórfosi	38.07	23.76	ESYE31/99	Koukouvaounai|Koukouvaounes
+Kamaterón	38.06	23.71	ESYE31/99	Kamateras|Kamatero|ka ma tuo luo|kamaryrw|kamatelo|kamatrwn|kamatyrw|kametaro|kametoro|kha ma the ro
+Voúla	37.84	23.78	ESYE31/98	Vule
+Mytilene	39.11	26.56	ESYE41/51	Kastro|Metilene|Midilli|Mitilena|Mitilene|Mitileno|Mitilini|Mitylena|Mitylene|Mytilena|Mytilini|mi di li ni
+Giannitsá	40.79	22.41	ESYE12/07	Enidze Vardar|Janica|Pazar|Yannitsa|Yenitsa|Yiannitsa
+Elefthério - Kordelió	40.66	22.90	ESYE12/13	Eleftheria|Eleftherio|Eleftherio-Kordelio|Eleftherion|Elevtherion|Kharmankioi
+Trípoli	37.51	22.38	ESYE25/41	Tripole|Tripole Arkadias|Tripolis|Tripolitza|Tripolizza
+Agía Varvára	37.99	23.66	ESYE31/99	Agia Barbara|Ayia Varvara
+Kaisarianí	37.96	23.77	ESYE31/99	Kaisariane|Kesariani
+Neapoli	40.65	22.94	ESYE12/13	Neapoli Thessalonikis|Neapoli  Thessaloniki|Neapolis|nai a bo li|neapori|nyabwly|nyapwly
+Néa Filadélfeia	38.03	23.74	ESYE31/99	Filadelfia|Nea Filadhelfia|Podhoniftis
+Moskháton	37.95	23.68	ESYE31/99	Moschato|Moschaton
+Pérama	37.97	23.57	ESYE31/96
+Salamína	37.96	23.50	ESYE31/96	Koulouri|Salamis
+Elefsína	38.04	23.54	ESYE31/35	Elefis|Elefsis|Eleusis|Elevsis|Lepsina
+Chios	38.37	26.14	ESYE41/50	Castro|Chio|Chora|Hios|Kastro|Kastron|Khios|Khora|Quios|Sakiz|Sakız|Scio
+Mégara	37.99	23.34	ESYE31/35	Megare|megala
+Kilkís	40.99	22.87	ESYE12/06	Kukus|Kukush|Prefectura Kilkis
+Dhafní	37.95	23.73	ESYE31/99	Dafni|Daphne|Daphni|Katsipodhion|Vlikha
+Melíssia	38.05	23.83	ESYE31/99	Melissija
+Pýrgos	37.68	21.44	ESYE23/39	Pirgos
+Árgos	37.63	22.73	ESYE25/36	Argas|Argo|Ciutat d'Argos|a er ge si
+Artémida	37.97	24.00	ESYE31/98	Artemi|Artemis|Loutsa
+Árta	39.16	20.99	ESYE21/20
+Livadeiá	38.44	22.88	ESYE24/33	Leivadia|Levadeia|Levadhia|Levadia|Levadija|Livadia|Livadija|lai wa gu|libadia|lyfadhya|rivuadia|ywadya
+Péfki	38.06	23.79	ESYE31/99	Pevki
+Oraiókastro	40.73	22.92	ESYE12/13	Dautbal|Dautbali|Oraiokastron|Oreorastron
+Aígio	38.25	22.08	ESYE23/38	Aegion|Aegium|Aighion|Aigion|Aiyion|Egion|Ehjo|Vostitsa|Vostitza|Vostizza
+Náousa	40.63	22.07	ESYE12/12	Negush
+Kos	36.89	27.29	ESYE42/47	Coo|Kos Stadt|Kos Town|Poli Kos
+Koropí	37.90	23.87	ESYE31/98	Kekropia|Koropia|Koropion
+Édessa	40.80	22.05	ESYE12/07	Edhessa|Voden|Vodena
+Néa Erythraía	38.09	23.82	ESYE31/99	Nea Erithraia|artrya aljdydt
+Peraía	40.50	22.93	ESYE12/13
+Néa Mákri	38.09	23.98	ESYE31/98	Ayios Konstandinos|Nea Makre|Nea-Makri|neamakeuli|nya makry|xin ma ke li
+Chortiátis	40.61	23.10	ESYE12/13	Chortiati|Khortach|Khortiatis|Khortiatis i Thessaloniki|horutiatisu|khwrtyatys
+Flórina	40.78	21.41	ESYE13/08	Follorina|Lerin|Plorina
+Panórama	40.59	23.03	ESYE12/13	Arsakli
+Préveza	38.96	20.75	ESYE21/19	Prevesa|Preveze|Preweza|prwzh
+Amaliáda	37.80	21.35	ESYE23/39	Amalias
+Vári	37.83	23.80	ESYE31/98
+Ellinikó	37.89	23.74	ESYE31/99	Ellinikon
+Sparta	37.07	22.43	ESYE25/42	Esparta|Lacedaemon|Lacedemonia|Lakedaimon|Sparte|Sparti|Sparto
+Orestiáda	41.50	26.53	ESYE11/01	Nea Orestias|Orestias
+Efkarpía	40.69	22.95	ESYE12/13	Evkarpia|Lembed|Lembet|Lempet|awkarbya|awkarbya  thysalwnyky|ayfkarpya|efukarupia
+Agios Ioannis Rentis	37.96	23.67	ESYE31/96	Rentis
+Távros	37.97	23.69	ESYE31/99	Nea Sfayia|Tavrosz|Tawros|tawrws|tawrws  atyky
+Arrianá	41.08	25.69	ESYE11/02	Kozlukebir|Kuzlu Kebir
+Pallíni	38.01	23.88	ESYE31/98	Ano Kharvati|Palini|Palinis|Pallene|balyny|pa li ni|palyny|parini
+Néa Alikarnassós	35.34	25.16	ESYE43/45	Nea Alikarnasos
+Paianía	37.96	23.85	ESYE31/98	Liopesi
+Náfplio	37.57	22.81	ESYE25/36	Anabolu|Mora Yenisehri|Nafplion|Napoli di Romania|Nauplia|Nauplie|Nauplion|Navplio|Navplion|anabwly|nafupurio
+Keratéa	37.81	23.98	ESYE31/98	Kerateja|Kieratea|kyratya
+Kalývia Thorikoú	37.84	23.93	ESYE31/98	Kalivia|Kalivia Thorikou|Kalyvia|Kouvara|Thorikou
+Thérmi	40.55	23.02	ESYE12/13	Sedes|Sedhes
+Meneméni	40.66	22.90	ESYE12/13	Nea Mainemeni|Nea Menemeni
+Río	38.30	21.79	ESYE23/38	Rhion|Rion
+Papágou	37.99	23.79	ESYE31/99	Oikismos Papagou|Papagos|Papagu|babaghw|babajw|papago|papagws
+Drapetsóna	37.95	23.62	ESYE31/96	Drapecona|dorapetsuona|drabytswna|drapytswna
+Alexándreia	40.63	22.44	ESYE12/12	Alexandria|Gida|Gidha|Gidhas|Yidha|Yidhas
+Makrakómi	38.94	22.12	ESYE24/29	Varibopi|Varympopi
+Péfka	40.66	22.99	ESYE12/13	Jurendzhik|Jurendzik|Pevka|Rendziki|Rentzikion|Retziki|Retzikion|bywka|bywka  thysalwnyky|pefuka|pyfka
+Náfpaktos	38.39	21.83	ESYE23/31	Epakhtos|Inebahti|Inebahtı|Lepanto|Naupacte|Naupactus|Naupaetus|Navpakt|Navpaktos|aynh bhty
+Kastoria	40.52	21.26	ESYE13/09	Castoria|Kastorija|Kastoryja|Kesrie|Kesriye|Kostur|Kosturi|ka si tuo li ya|kaseutolia|kasutoria|qstwryh
+Ágios Athanásios	40.72	22.73	ESYE12/13	Ayios Athanasios|Kavakli|Kavaklievo
+Mesolóngi	38.37	21.43	ESYE23/31	Mesolonghi|Mesolongion|Messolonghi|Messolongi|Missolonghi
+Ialysós	36.41	28.16	ESYE42/47	Ialisos|Ialissos|Ialysou|Ialyssos|Lalisos|Trianda|Trianta
+Gázi	35.33	25.07	ESYE43/45	Gazion
+Ierápetra	35.01	25.74	ESYE43/46	Hierapetra|Ierapitna|Kasteli|Yerapetra|Yirapetra
+Kálymnos	36.95	26.98	ESYE42/47	Calino|Kalimnos|Pothaia|Pothia
+Giánnouli	39.67	22.40	ESYE14/21	Yiannouli
+Rafína	38.02	24.01	ESYE31/98	Arafin|Triglia
+Anatolí	39.64	20.87	ESYE21/17
+Diavatá	40.69	22.86	ESYE12/13	Dhiavata|Dodulari|Doudoular|Dudular|Nea Ionia
+Loutráki	37.98	22.98	ESYE25/37	Loutrakion|Lutraki
+Zakynthos	37.78	20.90	ESYE22/28	Zacinto|Zakinthos|Zakintos|Zante|jakintoseu|zakintosu|zakynthws|zha jin suo si
+Ágios Nikólaos	35.19	25.72	ESYE43/46	Aghios Nicolaos|Aghios Nikolaos|Agios Nikolaos Lasithiou|Agios-Nikolaos|Ayios Nikolaos|Lato-Kamara
+Ermoúpolis	37.44	24.94	ESYE42/49	Ermoupoli|Hermoupolis|Hermupolis|Siros|Syra
+Mándra	38.07	23.50	ESYE31/35	Mandhra
+Archaía Olympía	37.65	21.63	ESYE23/39	Ancient Olympia|Arkhaia Olimbia|Olimbia Arkhaia|Olimpija|Olymbia|Olympia|Olympie
+Ymittos	37.95	23.75	ESYE31/99	Imittos|Ymetto|Ymittos Attikis|amytws
+Týrnavos	39.74	22.29	ESYE14/21	Tirnavos|Trnovo|Tyrnavo
+Néa Michanióna	40.46	22.86	ESYE12/13	Michianio|Nea Mechaniona|Nea Mikhaniona
+Párga	39.29	20.40	ESYE21/19	Barga|barghh|parghh
+Mykonos	37.45	25.33	ESYE42/49	Chora|Kamenaki|Khora|Miconos|Mikonos|Myconos|Mykoni|Mykonos Town
+Néo Psychikó	38.01	23.78	ESYE31/99	Neo Psichiko|Neo Psihiko|Neo Psykhiko|Neo Pszihiko|Neo-Psikhiko|Neon Psychikon|Neon-Psikhikon|nyw bsykhykw|nyw psykhykw
+Grevená	40.08	21.43	ESYE13/10	Grebena
+Limín Mesoyaías	37.89	24.00	ESYE31/98	Limin Markopoulou|Limin Mesogaias|Porto Rafti|Schneiderhafen
+Fársala	39.29	22.38	ESYE14/21	Farsalia|Farsalos|Pharsale|Pharsalus
+Néa Artáki	38.52	23.63	ESYE24/34
+Néon Karlovásion	37.79	26.70	ESYE41/48	Karlovasi|Karlovassi|Neon Karlovasi
+Néa Kallikráteia	40.31	23.06	ESYE12/15	Nea Kallikratia|Nova Kalikratija
+Néa Moudhaniá	40.24	23.28	ESYE12/15	Karyi-Liman|Moudania|Nea Moudania|Nea Mudanija|Nea-Mudanija|Nova Mudana
+Polýgyros	40.38	23.44	ESYE12/15	Derigovo|Piliyiros|Poligero|Poligiros|Poliiros|Polijiros|Poliyiros|Polyjyros|bo li yi luo si|polliiloseu|porigirosu
+Triandría	40.62	22.97	ESYE12/13
+Epanomí	40.43	22.93	ESYE12/13
+Zefyri	38.07	23.72	ESYE31/35	Zefiri
+Ágios Stéfanos	38.15	23.86	ESYE31/98	Agios Stephanos|Ayios Stefanos
+Argostólion	38.18	20.49	ESYE22/27	Argostoli
+Kiáto	38.01	22.75	ESYE25/37	Kiaton|Sikion|Sikionia|Sikonia
+Néa Chalkidóna	38.03	23.73	ESYE31/99	Nea Chalchidona|Nea Chalkidon|Nea Halkidona|Nea Khalkidona|Nea-Khalkidon|ny kalsdwna|nya khalkydwna|xin ha er ji zuo na
+Lykóvrysi	38.07	23.78	ESYE31/99	Likovrisi|Lycovrissi|Lykobryse|Lykovrisi
+Vasiliká	40.48	23.14	ESYE12/13	Carevo Selo
+Psychikó	38.01	23.77	ESYE31/99	Psichiko|Psikhiko|Psikhikon|Psychico|Psykiko
+Markópoulo	37.88	23.93	ESYE31/98	Markopoulo Mesogaias|Markopoulon|Markopulo|Mavrovouni
+Igoumenítsa	39.50	20.27	ESYE21/18	Gomenizza|Igumenica|Igumenitsa
+Orchomenós	38.49	22.98	ESYE24/33	Adamas|Adhamas|Athamas|Orchomene|Orchomenus|Orcomeno|Orkhomen|Orkhomenos|Skripou
+Síndos	40.67	22.81	ESYE12/13	Sindhos|Tekeli|Tekelievo
+Spáta	37.96	23.92	ESYE31/98
+Díon	40.17	22.48	ESYE12/16	Ayios Dhimitrios|Malathria|Malatrja
+Chalástra	40.63	22.73	ESYE12/13	Khalastra|Kouloukia|Kulakija|Pirgos|Pyrgos
+Paralía	38.20	21.70	ESYE23/38	Paralia Mintilogliou|Paralia Patras|Paralia Patron
+Chrysoúpolis	40.99	24.69	ESYE11/14	Chrysoupoli|Khrisoupolis|Khrysoupolis|Sapaioi|Sari Saban
+Sitia	35.21	26.10	ESYE43/46	Siteia|Sitija|sytya|xi di ya
+Lefkáda	38.83	20.70	ESYE22/26	Lefkados|Lefkas|Leukas|Levkadha|Levkas|lai fu ka zha|lepeukada
+Eleftherés	40.85	24.25	ESYE11/14	Ehleftere|Eleftherai|Elevteres|Elevtherai|Elevtheres|Levtera|alywthyry|alywthyry  kafala|erefuteresu
+Arkalochóri	35.15	25.27	ESYE43/45	Arkalachorion|Arkalochorion|Arkalokhori|Arkalokhorion
+Didymóteicho	41.35	26.49	ESYE11/01	Dhidhimotikhon|Didymoteichon|Didymoteichou|Didymoteikhon|Didymotichon|Dimotika
+Kalampáka	39.70	21.63	ESYE14/22	Kalabaka|Kalambaka
+Gastoúni	37.85	21.25	ESYE23/39	Gastuni
+Platý	40.64	22.53	ESYE12/12	Plati
+Almyrós	39.18	22.76	ESYE14/24	Almiros
+Koufália	40.78	22.57	ESYE12/13
+Drosiá	38.12	23.86	ESYE31/98	Dhrosia|Rossochori|Rossokhorion
+Karpathos	35.51	27.21	ESYE42/47	Karpatos|Pegadia|Pigadhia|Pigadia
+Archángelos	36.21	28.11	ESYE42/47	Arkhangelos
+Kalloní	39.23	26.21	ESYE41/51	Akhiron
+Pikérmi	38.00	23.94	ESYE31/98	Kato Pikermi|Passadhes|Pikermion
+Pythagóreio	37.69	26.94	ESYE41/48	Pithagorion|Pythagoreion|Pythagoria|Pythagorio|Pythagorion|Teganion|Tiganian|Tiganion
+Argos Orestiko	40.45	21.26	ESYE13/09	Argos Orestikon|Chroupista|Hurpiste|Khroupista|Khrupishta|Krupishta|Rupishta
+Filothéi	38.03	23.78	ESYE31/99	Nea Alexandia
+Thrakomakedónes	38.13	23.76	ESYE31/98	Trakomakedones|thrakwmakydwnys|torakomakedonesu
+Néa Péramos	38.01	23.42	ESYE31/35	Megalo Pefko|Megalo Pevko
+Ampelóna	39.74	22.37	ESYE14/21	Ambelon|Ampelon|Kazaklar
+Krýa Vrýsi	40.69	22.31	ESYE12/07	Kria Vrisi|Plasna|Plasnichevo
+Neápoli	36.51	23.06	ESYE25/42	Neapolis|Neopolis|Vatika
+Platýkampos	39.62	22.53	ESYE14/21	Kato Platikambos|Platikambos|Topuslar
+Dodóni	39.54	20.77	ESYE21/17	Charkovista|Dhodhoni|Dodone
+Marathónas	38.15	23.96	ESYE31/98	Marafon|Marathon|Marathona|Marato|Maraton|Maratona|ma la song
+Lávrio	37.71	24.06	ESYE31/98	Ergasteria|Ergastiria|Laurium|Lavrion|Lavrium
+Náxos	37.11	25.38	ESYE42/49	Chora|Chora Naxou|Naxia|Naxos City
+Polýkastro	40.99	22.57	ESYE12/06	Karasouli|Mavrosouli|Policastron|Polikastron|Polykastron|Rugunovec
+Elassóna	39.89	22.19	ESYE14/21	Elasson
+Lixoúri	38.20	20.44	ESYE22/27	Lixourion|Lixuri
+Ampelákia	37.95	23.53	ESYE31/96	Ambelaki|Ambelakia
+Néa Pentéli	38.06	23.86	ESYE31/99
+Karpenísi	38.91	21.80	ESYE24/30	Karpenision
+Aegina	37.75	23.43	ESYE31/96	Aigina|Aiyina|Egina
+Gargaliánoi	37.07	21.64	ESYE25/40	Gargaliani
+Ámfissa	38.53	22.38	ESYE24/32
+Ágios Pávlos	40.64	22.96	ESYE12/13	Agios Paylos
+Messíni	37.05	22.01	ESYE25/40	Messeni|Nisi|Nision
+Soúda	35.49	24.07	ESYE43/43	Soudha
+Trílofos	40.47	22.97	ESYE12/13	Spates|Trilofo|Trilofon|Zambat|Zomvatoi|Zoumbates|Zoumpat|Zoumpates|trylwfwn|trylwfwn  thysalwnyky
+Litóchoro	40.10	22.50	ESYE12/16	Letokhori|Litochoron|Litohoron|Litokhoron
+Kými	38.63	24.10	ESYE24/34	Kimi|Kumi|Kyme
+Anoixi	38.13	23.86	ESYE31/98	Aniksi|Aniksis|Anixi|Anoixis|Bojati|Boyati|Boyiati|Oion|Palaion Boyati|Palaion Boyation|anikushi|anyksy
+Vasilikón	38.43	23.67	ESYE24/34	Vasiliko
+Aridaía	40.97	22.06	ESYE12/07	Ardea|Ardhea|Aridaea|Aridea|Aridhaia|S'botsko|Soumposko|Soumposkon|Soumpotsko|Suboskon|Subotsko
+Asvestochóri	40.64	23.03	ESYE12/13	Asvestochorion|Kirec Kjoj|Kirets Kioi|Neochori|Nova Sel
+Áyios Konstandínos	38.63	21.40	ESYE23/31	Agios Konstantinos
+Féres	40.89	26.17	ESYE11/01	Ferai|Ferrai|Pherrai
+Ovriá	38.19	21.73	ESYE23/38	Obria|Obrya
+Moíres	35.05	24.87	ESYE43/45	Mires|Moirai|Moirais
+Melíki	40.52	22.40	ESYE12/12
+Paralía	40.27	22.60	ESYE12/16	Paralia Katerinis|Skala Vromeris|Vromeroskala|Vromoskala
+Aitolikó	38.44	21.35	ESYE23/31	Aetoliko|Aitolikon|Etolikon
+Anávyssos	37.73	23.94	ESYE31/98	Anaflystos|Anavissos
+Vartholomió	37.86	21.21	ESYE23/39	Vartholomi|Vartholomion
+Exaplátanos	40.98	22.13	ESYE12/07	Exaplatanon|Kapiniani
+Amárynthos	38.39	23.88	ESYE24/34	Amarinthos|Amarinto|Amarintos|Amarynthus|Kato Vathia|a ma lin suo si|amarintosu|bathyh|bathyt
+Itéa	38.43	22.42	ESYE24/32
+Faliraki	36.34	28.20	ESYE42/47	falyraky
+Leondárion	37.99	23.86	ESYE31/98	Kambas|Kanca|Kandza|Kantza|Ktima Kantza|Leontario|Leontarion|Liontari
+Zacháro	37.48	21.65	ESYE23/39	Zakharo
+Néoi Epivátes	40.50	22.91	ESYE12/13	Baxe-Tsiflik|Neoi Epivatai|Neoi Epivaton
+Néa Anchiálos	39.28	22.82	ESYE14/24	Nea Ankhialos
+Psachná	38.58	23.64	ESYE24/34	Psakhna
+Káto Achaḯa	38.15	21.55	ESYE23/38	Kato Achagia|Kato Akhaia
+Astakós	38.54	21.08	ESYE23/31	Astako
+Palamás	39.47	22.08	ESYE14/23
+Diónysos	38.10	23.88	ESYE31/98	Dhionisos
+Lefkímmi	39.42	20.07	ESYE22/25	Agioi Theodoroi|Ayios Theodhoros|Levkimmi
+Siátista	40.26	21.54	ESYE13/11	Khora|Sachishta
+Diakoptó	38.20	22.20	ESYE23/38	Dhiakofto|Dhiakofton|Dhiakoptitika|Dhiakopton
+Nerokoúros	35.48	24.04	ESYE43/43	Nerokourou
+Ekáli	38.11	23.84	ESYE31/99	Ehkali|Ekale|Hecale|akaly|aykaly|ekari
+Afántou	36.29	28.16	ESYE42/47	Afandou|Afandou (Rhodos)|Aphantou
+Agriá	39.34	23.01	ESYE14/24
+Efpálio	38.42	21.93	ESYE24/32	Efpalion|Evpalion
+Xylókastro	38.08	22.63	ESYE25/37	Xilokastron|Xylokastron
+Fíliro	40.69	23.00	ESYE12/13	Filiron|Filiros|Filyro|Jalidzik|Yalijik|fylyrwn|fylyrwn  thysalwnyky
+Atsipópoulo	35.35	24.43	ESYE43/44	Atsipopoulon|Atsotopoulon
+Mýrina	39.87	25.06	ESYE41/51	Kastro|Kastron|Mirina
+Filiatrá	37.16	21.59	ESYE25/40	Philiatra
+Kryonéri	38.14	23.83	ESYE31/98	Bafi|Krionerion|Kryonerion
+Mourniés	35.48	24.01	ESYE43/43	Mourniai|Mournion
+Páros	37.08	25.15	ESYE42/49	Paroikia
+Tympáki	35.07	24.77	ESYE43/45	Dhivaki|Timbakion|Tybaki|Tympakion
+Megalópoli	37.40	22.14	ESYE25/41	Megalopole|Megalopolis|mglwpwlys
+Vrontádos	38.41	26.13	ESYE41/50	Vrondadhes|Vrondadhos|Vrondhades
+Alivéri	38.42	24.03	ESYE24/34	Aliberion|Aliverion
+Katsikás	39.62	20.89	ESYE21/17	Katsika
+Sidirókastro	41.23	23.39	ESYE12/05	Sideorastron|Sidhirokastron|Sidirokastron
+Gouménissa	40.95	22.45	ESYE12/06	Goumenitsa|Gumendze|Gumendzhe|Gumenica|Gumenisa|Gumeniss|ghwmynysa|jwmynysa
+Kárystos	38.01	24.42	ESYE24/34	Karistos|Karysto
+Plagiári	40.47	22.96	ESYE12/13	Ouzoun-Ali|Plagiarion|Playiari|Playiarion|Uzun-Ali
+Asíni	37.54	22.86	ESYE25/36	Assini
+Kyparissía	37.25	21.67	ESYE25/40	Kiparissia
+Vathí	38.40	23.60	ESYE24/34	Bathy|Vathi Avlidhos|Vathy
+Dhrosiá	38.48	23.55	ESYE24/34	Chalia|Drosia|Drosia Evvoias|Drossia|Khalia
+Atalánti	38.65	23.00	ESYE24/29
+Agios Georgis	39.72	19.70	ESYE22/25
+Koskinoù	36.39	28.22	ESYE42/47
+Nigríta	40.91	23.50	ESYE12/05
+Kálamos	38.28	23.86	ESYE31/98
+Ágioi Theódoroi	37.93	23.14	ESYE25/37
+Skiáthos	39.16	23.49	ESYE14/24
+Stylída	38.92	22.62	ESYE24/29
+Makrochóri	40.55	22.25	ESYE12/12
+Aiánteio	37.92	23.46	ESYE31/96
+Plomári	38.98	26.37	ESYE41/51
+Pentéli	38.05	23.87	ESYE31/99
+Vrachnaíika	38.11	21.48	ESYE23/38
+Axioúpoli	40.99	22.54	ESYE12/06
+Kítsi	37.85	23.84	ESYE31/98
+Magoúla	38.08	23.52	ESYE31/35
+Darátsos	35.50	23.97	ESYE43/43
+Vónitsa	38.92	20.89	ESYE23/31
+Kremastí	36.41	28.12	ESYE42/47
+Troizína	37.50	23.36	ESYE31/96
+Skoútari	41.02	23.52	ESYE12/05
+Kalochóri	40.64	22.86	ESYE12/13
+Filippiáda	39.20	20.88	ESYE21/19
+Saraváli	38.19	21.76	ESYE23/38
+Tínos	37.54	25.16	ESYE42/49
+Skýdra	40.77	22.15	ESYE12/07
+Vágia	38.32	23.18	ESYE24/33
+Sápes	41.03	25.69	ESYE11/02
+Líndos	36.09	28.09	ESYE42/47
+Korinós	40.32	22.59	ESYE12/16
+Keramotí	40.86	24.71	ESYE11/14
+Strátos	38.67	21.32	ESYE23/31
+Zevgolateió	37.93	22.80	ESYE25/37
+Eleftheroúpolis	40.91	24.25	ESYE11/14
+Mália	35.28	25.46	ESYE43/45
+Istiaía	38.96	23.15	ESYE24/34
+Vouliagméni	37.81	23.78	ESYE31/98
+Neápoli	35.26	25.60	ESYE43/46
+Oinófyta	38.31	23.64	ESYE24/33
+Gýtheio	36.76	22.56	ESYE25/42
+Tragano	37.67	21.41	ESYE23/39
+Traganón	37.90	21.31	ESYE25
+Aigínio	40.50	22.54	ESYE12/16
+Alíartos	38.37	23.10	ESYE24/33
+Akráta	38.15	22.32	ESYE23/38
+Agía Varvára	35.14	25.00	ESYE43/45
+Mystrás	37.07	22.37	ESYE25/42
+Kíssamos	35.49	23.65	ESYE43/43
+Ormýlia	40.29	23.54	ESYE12/15
+Malesína	38.62	23.23	ESYE24/29
+Erétria	38.40	23.80	ESYE24/34
+Asopós	36.73	22.85	ESYE25/42
+Souflí	41.19	26.30	ESYE11/01
+Kolympári	35.54	23.78	ESYE43/43
+Káto Mitroúsi	41.06	23.46	ESYE12/05
+Gómfoi	39.46	21.69	ESYE14/22
+Néa Magnisía	40.69	22.85	ESYE12/13
+Kanáli	39.61	19.89	ESYE22/25
+Néa Raidestós	40.52	23.05	ESYE12/13
+Schimatári	38.35	23.58	ESYE24/33
+Amfilochía	38.86	21.17	ESYE23/31
+Prosotsáni	41.18	23.97	ESYE11/04
+Kranídi	37.38	23.16	ESYE25/36
+Spétses	37.26	23.16	ESYE31/96
+Fálanna	39.72	22.40	ESYE14/21
+Loúros	39.17	20.76	ESYE21/19
+Sochós	40.82	23.36	ESYE12/13
+Ermióni	37.38	23.25	ESYE25/36
+Andros	37.84	24.94	ESYE42/49
+Ano Arhanes	35.23	25.17	ESYE43/45
+Petrítsi	37.01	21.84	ESYE25/40
+Deskáti	39.92	21.81	ESYE13/10
+Mesopotamía	40.50	21.16	ESYE13/09
+Neméa	37.82	22.66	ESYE25/37
+Potamós	39.62	19.88	ESYE22/25
+Pálairos	38.78	20.88	ESYE23/31
+Irákleia	41.18	23.28	ESYE12/05
+Agía Marína	37.82	23.84	ESYE31/98
+Evropós	40.90	22.55	ESYE12/06
+Andravída	37.91	21.27	ESYE23/39
+Afidnés	38.20	23.84	ESYE31/98
+Lechainá	37.93	21.27	ESYE23/39
+Emporeiós	38.19	26.03	ESYE41/50
+Emporeío	36.36	25.45	ESYE42/49
+Néa Manoláda	38.05	21.38	ESYE23/39
+Várda	38.03	21.37	ESYE23/39
+Stavrós	40.66	23.70	ESYE12/13
+Amýntaio	40.69	21.68	ESYE13/08
+Drymós	40.78	22.96	ESYE12/13
+Néa Palátia	38.32	23.80	ESYE31/98
+Póros	37.50	23.45	ESYE31/96
+Oítilon	36.71	22.39	ESYE25/42
+Leptokaryá	40.06	22.56	ESYE12/16
+Vrakháti	37.96	22.81	ESYE25/37
+Plataiés	38.21	23.27	ESYE24/33
+Koróni	36.80	21.96	ESYE25/40
+Lagyná	40.72	23.00	ESYE12/13
+Kapandríti	38.22	23.88	ESYE31/98
+Lefkónas	41.10	23.50	ESYE12/05
+Aría	37.62	22.55	ESYE25/36
+Néa Péramos	40.84	24.30	ESYE11/14
+Kalampáki	41.05	24.18	ESYE11/04
+Rodhítsa	38.89	22.46	ESYE24/29
+Eirinoúpoli	40.68	22.19	ESYE12/12
+Eleoúsa	39.71	20.79	ESYE21/17
+Pérasma	40.75	21.47	ESYE13/08
+Evrostína	38.07	22.39	ESYE25/37
+Velventós	40.26	22.08	ESYE13/11
+Polichnítos	39.08	26.18	ESYE41/51
+Melissochóri	40.77	22.93	ESYE12/13
+Áyios Nikólaos	38.42	23.65	ESYE24/34
+Kimméria	41.15	24.94	ESYE11/03
+Saronída	37.75	23.91	ESYE31/98
+Ágios Athanásios	41.07	24.25	ESYE11/04
+Mouríki	38.05	21.92	ESYE23/38
+Artemísio	39.01	23.23	ESYE24/34
+Moúdhros	39.87	25.27	ESYE41/51
+Sérvia	40.18	21.99	ESYE13/11
+Zagorochória	39.88	20.87	ESYE21/17
+Kardía	40.47	22.99	ESYE12/13
+Thesprotikó	39.25	20.79	ESYE21/19
+Perivólia	35.48	23.99	ESYE43/43
+Lití	40.75	22.98	ESYE12/13
+Ássiros	40.82	23.03	ESYE12/13
+Níkaia	39.57	22.47	ESYE14/21
+Oichalía	39.61	21.98	ESYE14/22
+Ierissós	40.40	23.88	ESYE12/15
+Koiláda	39.57	22.30	ESYE14/21
+Koutsopódi	37.68	22.71	ESYE25/36
+Skotoússa	41.13	23.38	ESYE12/05
+Neápoli	40.31	21.39	ESYE13/11
+Avlónas	38.25	23.70	ESYE31/98
+Sitagroí	41.11	24.03	ESYE11/04
+Thásos	40.78	24.71	ESYE11/14
+Kýmina	40.61	22.69	ESYE12/13
+Néa Tírins	37.61	22.82	ESYE25/36
+Kardamítsia	39.68	20.82	ESYE21/17
+Galatás	35.50	23.96	ESYE43/43
+Arménoi	35.43	24.16	ESYE43/43
+Alepoú	39.62	19.90	ESYE22/25
+Náousa	37.12	25.24	ESYE42/49
+Megáli Panagía	40.45	23.68	ESYE12/15
+Paralía Avlídhos	38.38	23.63	ESYE24/34
+Paravóla	38.61	21.52	ESYE23/31
+Vélo	37.98	22.76	ESYE25/37
+Chlói	40.54	21.26	ESYE13/09
+Néa Tríglia	40.31	23.21	ESYE12/15
+Velestíno	39.38	22.75	ESYE14/24
+Néos Marmarás	40.10	23.78	ESYE12/15
+Pétra	39.33	26.18	ESYE41/51
+Leonídio	37.17	22.86	ESYE25/41
+Moláoi	36.81	22.85	ESYE25/42
+Amfíkleia	38.64	22.59	ESYE24/29
+Dhráfi	38.02	23.91	ESYE31/98
+Eksochí	39.69	20.82	ESYE21/17
+Limín Khersonísou	35.32	25.39	ESYE43/45
+Aléa	37.45	22.42	ESYE25/41
+Áyios Konstandínos	38.76	22.86	ESYE24/29
+Kónitsa	40.05	20.76	ESYE21/17
+Panaitólion	38.58	21.45	ESYE23/31
+Kallithéa	40.27	22.58	ESYE12/16
+Krinídes	41.01	24.30	ESYE11/14
+Kolindrós	40.48	22.48	ESYE12/16
+Stamáta	38.13	23.88	ESYE31/98
+Piáleia	39.51	21.60	ESYE14/22
+Ágios Vasíleios	38.31	21.82	ESYE23/38
+Skópelos	39.12	23.73	ESYE14/24
+Mikínai	37.72	22.75	ESYE25/36
+Pediní	39.60	20.84	ESYE21/17
+Néo Rýsi	40.50	22.99	ESYE12/13
+Neochoroúda	40.74	22.88	ESYE12/13
+Néos Mylótopos	40.82	22.35	ESYE12/07
+Katochí	38.41	21.25	ESYE23/31
+Agiá	39.72	22.76	ESYE14/21
+Neochórion	38.41	21.28	ESYE23/31
+Oreoí	38.95	23.09	ESYE24/34
+Aianí	40.16	21.82	ESYE13/11
+Skála	36.85	22.67	ESYE25/42
+Eláteia	38.63	22.76	ESYE24/29
+Kainoúryion	38.60	21.49	ESYE23/31
+Mesopótamos	36.98	21.83	ESYE25/40
+Violí Charáki	35.36	24.44	ESYE43/44
+Géfyra	40.73	22.69	ESYE12/13
+Echínos	41.28	24.97	ESYE11/03
+Néa Kíos	37.59	22.74	ESYE25/36
+Rododáfni	38.27	22.05	ESYE23/38
+Kassándreia	40.05	23.41	ESYE12/15
+Loutrópoli Thermís	39.18	26.49	ESYE41/51
+Kaména Voúrla	38.78	22.79	ESYE24/29
+Káto Tithoréa	38.61	22.71	ESYE24/29
+Agía Marína	37.15	26.85	ESYE42/47
+Amygdaleónas	40.96	24.36	ESYE11/14
+Kéfalos	36.75	26.96	ESYE42/47
+Níkiti	40.22	23.67	ESYE12/15
+Isthmía	37.91	23.00	ESYE25/37
+Petrochóri	41.09	24.84	ESYE11/03
+Georgioupolis	35.36	24.26	ESYE43/43
+Zipári	36.88	27.21	ESYE42/47
+Pláka Dílesi	38.35	23.65	ESYE24/33
+Spercheiáda	38.91	22.13	ESYE24/29
+Thouría	37.08	22.05	ESYE25/40
+Krókos	40.26	21.82	ESYE13/11
+Lékhaio	37.93	22.85	ESYE25/37
+Examília	37.90	22.93	ESYE25/37
+Xiropótamos	41.19	24.10	ESYE11/04
+Livádi	40.13	22.16	ESYE14/21
+Kritsá	35.16	25.64	ESYE43/46
+Paradeísi	36.40	28.08	ESYE42/47
+Tsotíli	40.26	21.33	ESYE13/11
+Maniákoi	40.50	21.24	ESYE13/09
+Chóra	37.05	21.72	ESYE25/40
+Antirrio	38.33	21.76	ESYE23/31
+Pórto Chéli	37.33	23.14	ESYE25/36
+Galaxídhion	38.38	22.38	ESYE24/32
+Anatolikó	40.66	22.71	ESYE12/13
+Makry-Gialos	35.04	25.97	ESYE43/46
+Íasmos	41.13	25.19	ESYE11/02
+Vrachnaíika	38.16	21.67	ESYE23/38
+Paramythiá	39.47	20.51	ESYE21/18
+Erythrés	38.22	23.32	ESYE31/35
+Zarós	35.13	24.90	ESYE43/45
+Krousón	35.23	24.98	ESYE43/45
+Loutrá Aidhipsoú	38.86	23.05	ESYE24/34
+Petalídi	36.96	21.93	ESYE25/40
+Anógeia	35.29	24.88	ESYE43/44
+Galátista	40.47	23.28	ESYE12/15
+Néa Zíchni	41.03	23.83	ESYE12/05
+Strymonikó	41.04	23.31	ESYE12/05
+Vília	38.17	23.34	ESYE31/35
+Choristí	41.13	24.21	ESYE11/04
+Selínia	37.93	23.53	ESYE31/96
+Metsovo	39.77	21.18	ESYE21/17
+Ligourión	37.61	23.04	ESYE25/36
+Stavrós	38.90	22.37	ESYE24/29
+Soúrpi	39.10	22.90	ESYE14/24
+Pélla	40.76	22.53	ESYE12/07
+Ástros	37.40	22.72	ESYE25/41
+Galatádes	40.76	22.28	ESYE12/07
+Fýllo	39.43	22.18	ESYE14/23
+Kanaláki	39.23	20.60	ESYE21/19
+Aráchova	38.48	22.58	ESYE24/33
+Pylí	36.84	27.16	ESYE42/47
+Limenária	40.63	24.58	ESYE11/14
+Símantra	40.35	23.31	ESYE12/15
+Asproválta	40.73	23.71	ESYE12/13
+Vlachiótis	36.86	22.71	ESYE25/42
+Marathókampos	37.73	26.69	ESYE41/48
+Zagorá	39.45	23.10	ESYE14/24
+Pelasgía	38.95	22.84	ESYE24/29
+Vólakas	41.32	24.00	ESYE11/04
+Firá	36.42	25.43	ESYE42/49
+Delphi	38.48	22.49	ESYE24/32
+Palaióchora	35.23	23.68	ESYE43/43
+Perístasi	40.27	22.54	ESYE12/16
+Sými	36.62	27.84	ESYE42/47
+Megála Kalývia	39.50	21.79	ESYE14/22
+Pýlos	36.91	21.70	ESYE25/40
+Livanátes	38.71	23.05	ESYE24/29
+Mindilóglion	38.18	21.70	ESYE23/38
+Sykoúrio	39.76	22.58	ESYE14/21
+Alistráti	41.06	23.96	ESYE12/05
+Markópoulo Oropoú	38.29	23.82	ESYE31/98
+Néa Mesimvría	40.75	22.77	ESYE12/13
+Arnaía	40.49	23.60	ESYE12/15
+Aíyira	38.15	22.35	ESYE23/38
+Folói	37.79	21.72	ESYE23/39
+Akraifnía	38.46	23.22	ESYE24/33
+Sykiá	40.04	23.94	ESYE12/15
+Xiniás	39.04	22.31	ESYE24/29
+Tílisos	35.30	25.02	ESYE43/45
+Antimácheia	36.81	27.10	ESYE42/47
+Atsikí	39.95	25.22	ESYE41/51
+Mantoúdi	38.80	23.48	ESYE24/34
+Nikísiani	40.95	24.14	ESYE11/14
+Agía Paraskeví	39.25	26.27	ESYE41/51
+Pefkochóri	39.99	23.61	ESYE12/15
+Néa Málgara	40.61	22.68	ESYE12/13
+Trópaia	37.73	21.96	ESYE25/41
+Kopanós	40.63	22.13	ESYE12/12
+Néa Lámpsakos	38.44	23.63	ESYE24/34
+Galatás	37.50	23.45	ESYE31/96
+Palaió Tsiflíki	40.90	24.35	ESYE11/14
+Eloúnda	35.27	25.72	ESYE43/46
+Zagkliveri	40.57	23.29	ESYE12/13
+Methóni	36.82	21.70	ESYE25/40
+Káto Goúves	35.33	25.31	ESYE43/45
+Agía Paraskeví	40.48	23.05	ESYE12/13
+Kompóti	39.10	21.08	ESYE21/20
+Káto Soúlion	38.17	24.02	ESYE31/98
+Krokeés	36.88	22.55	ESYE25/42
+Anthoúsa	38.03	23.88	ESYE31/98
+Kardámaina	36.78	27.14	ESYE42/47
+Káto Kleinés	40.85	21.40	ESYE13/08
+Filiátes	39.60	20.31	ESYE21/18
+Mouzáki	39.43	21.66	ESYE14/23
+Kypséli	37.76	23.45	ESYE31/96
+Tagarádes	40.49	23.02	ESYE12/13
+Dióni	38.02	23.93	ESYE31/98
+Gónnoi	39.86	22.48	ESYE14/21
+Rodópoli	38.12	23.88	ESYE31/98
+Kipséli	38.00	23.74	ESYE31/99
+Khalkoútsion	38.33	23.73	ESYE31/98
+Lakkí	37.13	26.85	ESYE42/47
+Lepenoú	38.71	21.29	ESYE23/31
+Galatiní	40.32	21.55	ESYE13/11
+Ambelókipoi	37.76	20.87	ESYE22/28
+Aria	37.57	22.84	ESYE25/36
+Chérso	41.09	22.78	ESYE12/06
+Evxinoúpolis	39.18	22.74	ESYE14/24
+Kostakioí	39.14	20.96	ESYE21/20
+Límni	38.77	23.32	ESYE24/34
+Rodolívos	40.92	23.97	ESYE12/05
+Mantamádos	39.31	26.34	ESYE41/51
+Pánormos	36.97	26.94	ESYE42/47
+Svorónos	40.27	22.46	ESYE12/16
+Sélero	41.13	24.99	ESYE11/03
+Néo Soúli	41.09	23.64	ESYE12/05
+Ágios Geórgios	38.39	22.93	ESYE24/33
+Kleitoría	37.90	22.12	ESYE23/38
+Vergína	40.49	22.32	ESYE12/12
+Tycheró	41.03	26.29	ESYE11/01
+Íos	36.72	25.28	ESYE42/49
+Yimnón	38.44	23.88	ESYE24/34
+Néa Karváli	40.96	24.51	ESYE11/14
+Vathýlakkos	40.77	22.71	ESYE12/13
+Agiásos	39.08	26.37	ESYE41/51
+Terpsithéa	39.62	22.35	ESYE14/21
+Kallifóni	39.28	21.96	ESYE14/23
+Agía Triáda	40.50	22.87	ESYE12/13
+Episkopí	40.69	22.14	ESYE12/12
+Pteleós	39.05	22.95	ESYE14/24
+Petroússa	41.19	24.02	ESYE11/04
+Mytilinioí	37.73	26.91	ESYE41/48
+Dílesi	38.34	23.67	ESYE24/33
+Mólos	38.81	22.65	ESYE24/29
+Marmárion	38.05	24.32	ESYE24/34
+Stefanovíkeio	39.46	22.74	ESYE14/24
+Paralía Vérgas	37.01	22.16	ESYE25/40
+Karyótissa	40.77	22.31	ESYE12/07
+Ágios Nikólaos	40.25	23.70	ESYE12/15
+Káto Scholári	40.43	23.03	ESYE12/13
+Ofrínion	40.80	23.91	ESYE11/14
+Thérmo	38.57	21.67	ESYE23/31
+Péta	39.17	21.03	ESYE21/20
+Karditsomagoúla	39.39	21.92	ESYE14/23
+Varybóbi	38.13	23.79	ESYE31/98
+Néa Kerasiá	40.48	22.87	ESYE12/13
+Néa Fókaia	40.13	23.40	ESYE12/15
+Athíkia	37.82	22.93	ESYE25/37
+Próchoma	40.80	22.67	ESYE12/13
+Arkhaía Kórinthos	37.91	22.88	ESYE25/37
+Genisséa	41.06	24.96	ESYE11/03
+Néos Skopós	41.02	23.61	ESYE12/05
+Míthymna	39.37	26.18	ESYE41/51
+Kouvarás	37.83	23.97	ESYE31/98
+Néo Petrítsi	41.27	23.29	ESYE12/05
+Margaríti	39.36	20.44	ESYE21/18
+Pellána	37.21	22.32	ESYE25/42
+Ássos	37.94	22.82	ESYE25/37
+Avía	36.97	22.14	ESYE25/40
+Agios Kirykos	37.61	26.29	ESYE41/48
+Áyioi Apóstoloi	38.29	23.91	ESYE31/98
+Ýdra	37.35	23.47	ESYE31/96
+Gaïtánion	37.79	20.87	ESYE22/28
+Stymfalía	37.87	22.47	ESYE25/37
+Dervíziana	39.40	20.78	ESYE21/17
+Kardámyla	38.53	26.09	ESYE41/50
+Ádendro	40.67	22.60	ESYE12/13
+Vathý	37.75	26.98	ESYE41/48
+Samos	37.75	26.98	ESYE41/48
+Pentálofos	40.74	22.85	ESYE12/13
+Sarantáporo	40.07	22.05	ESYE14/21
+Kréstena	37.59	21.62	ESYE23/39
+Agnanteró	39.49	21.85	ESYE14/23
+Menídi	39.04	21.12	ESYE23/31
+Malakása	38.24	23.80	ESYE31/98
+Portariá	39.39	23.00	ESYE14/24
+Mouriés	41.25	22.80	ESYE12/06
+Fotolívos	41.06	24.05	ESYE11/04
+Itháki	38.36	20.72	ESYE22/27
+Karítsa	40.19	22.48	ESYE12/16
+Maritsá	36.36	28.12	ESYE42/47
+Néa Vrasná	40.71	23.70	ESYE12/13
+Pérama	39.69	20.85	ESYE21/17
+Dório	37.29	21.86	ESYE25/40
+Chálki	39.57	22.54	ESYE14/21
+Mikró Déreio	41.32	26.10	ESYE11/01
+Makrychóri	39.80	22.48	ESYE14/21
+Kastélli	35.21	25.34	ESYE43/45
+Andanía	37.27	21.98	ESYE25/40
+Chrysochóri	40.93	24.71	ESYE11/14
+Fyteíes	38.70	21.18	ESYE23/31
+Graviá	38.67	22.43	ESYE24/32
+Mytikas	38.44	23.65	ESYE24/34
+Kyriáki	38.35	22.79	ESYE24/33
+Androúsa	37.11	21.94	ESYE25/40
+Pýli	39.46	21.62	ESYE14/22
+Mouresi	39.40	23.16	ESYE14/24
+Mikró Monastíri	40.70	22.54	ESYE12/13
+Kalí	40.82	22.18	ESYE12/07
+Filótas	40.63	21.71	ESYE13/08
+Varnávas	38.22	23.92	ESYE31/98
+Kolchikón	40.76	23.13	ESYE12/13
+Ágios Geórgios	40.60	22.19	ESYE12/12
+Plátanos	37.67	21.61	ESYE23/39
+Vrontoú	40.19	22.43	ESYE12/16
+Kokkíni Cháni	35.33	25.26	ESYE43/45
+Káto Glykóvrysi	36.83	22.78	ESYE25/42
+Achinós	40.92	23.66	ESYE12/05
+Káto Lekhónia	39.33	23.04	ESYE14/24
+Desfína	38.42	22.53	ESYE24/32
+Skála	37.32	26.54	ESYE42/47
+Skýros	38.90	24.56	ESYE24/34
+Schísma Eloúndas	35.26	25.73	ESYE43/46
+Martínon	38.57	23.21	ESYE24/29
+Áthyra	40.83	22.59	ESYE12/07
+Palaiá Epídavros	37.64	23.16	ESYE25/36
+Elikístra	38.22	21.80	ESYE23/38
+Mouzaki	37.74	20.82	ESYE22/28
+Arméni	39.49	22.70	ESYE14/21
+Aristoménis	37.09	21.84	ESYE25/40
+Lófos	40.24	22.38	ESYE12/16
+Anthíli	38.85	22.48	ESYE24/29
+Agía Marína	35.52	23.93	ESYE43/43
+Néa Výssa	41.58	26.54	ESYE11/01
+Sofikón	37.79	23.05	ESYE25/37
+Pontisméno	41.21	23.28	ESYE12/05
+Ágios Loukás	40.72	22.30	ESYE12/07
+Dhokímion	38.61	21.38	ESYE23/31
+Vassilies	35.27	25.14	ESYE43/45
+Angelókastro	38.57	21.30	ESYE23/31
+Kontokáli	39.64	19.85	ESYE22/25
+Pérama	35.37	24.70	ESYE43/44
+Prómachoi	41.03	22.00	ESYE12/07
+Néa Apollonía	40.63	23.44	ESYE12/13
+Kinéta	37.97	23.21	ESYE31/35
+Katoúna	38.79	21.11	ESYE23/31
+Kalávryta	38.03	22.11	ESYE23/38
+Goúrnes	35.33	25.28	ESYE43/45
+Patitírion	39.15	23.86	ESYE14/24
+Filótion	37.05	25.50	ESYE42/49
+Delvináki	39.93	20.46	ESYE21/17
+Néa Flogitá	40.26	23.22	ESYE12/15
+Néa Pélla	40.77	22.49	ESYE12/07
+Terpní	40.92	23.48	ESYE12/05
+Aghios Panteleímon	38.12	23.98	ESYE31/98
+Thrapsanón	35.19	25.28	ESYE43/45
+Makrísia	37.61	21.61	ESYE23/39
+Néa Sánta	40.84	22.92	ESYE12/06
+Karellás	37.93	23.86	ESYE31/98
+Kavallári	40.72	23.05	ESYE12/13
+Zygós	41.01	24.38	ESYE11/14
+Mavrothálassa	40.89	23.75	ESYE12/05
+Mitrópoli	39.34	21.84	ESYE14/23
+Chrysó	41.06	23.65	ESYE12/05
+Tsiflikópoulo	39.66	20.84	ESYE21/17
+Magoúla	37.08	22.40	ESYE25/42
+Thymianá	38.31	26.13	ESYE41/50
+Megalochóri	39.56	21.84	ESYE14/22
+Stavráki	39.66	20.82	ESYE21/17
+Sevastianá	40.77	22.12	ESYE12/07
+Néa Iraklítsa	40.86	24.32	ESYE11/14
+Sourotí	40.47	23.09	ESYE12/13
+Néa Potídhaia	40.19	23.33	ESYE12/15
+Koryfí	40.60	22.51	ESYE12/12
+Tsikalariá	35.48	24.06	ESYE43/43
+Néa Poteídaia	40.19	23.33	ESYE12/15
+Pérdika	39.37	20.30	ESYE21/18
+Aetós	37.25	21.83	ESYE25/40
+Kýria	41.10	24.29	ESYE11/04
+Pappádos	39.04	26.46	ESYE41/51
+Mesiméri	40.41	23.01	ESYE12/13
+Domokós	39.13	22.30	ESYE24/29
+Skópelos	39.03	26.45	ESYE41/51
+Antikyra	38.38	22.63	ESYE24/33
+Stavrós	40.59	22.31	ESYE12/12
+Gra Liyiá	35.01	25.69	ESYE43/46
+Angelochóri	40.68	22.20	ESYE12/12
+Tsarítsani	39.88	22.23	ESYE14/21
+Aravissós	40.84	22.30	ESYE12/07
+Khiliomódhi	37.81	22.87	ESYE25/37
+Ágios Pétros	40.87	22.58	ESYE12/06
+Politiká	38.60	23.54	ESYE24/34
+Makrýgialos	40.42	22.60	ESYE12/16
+Vathý	37.76	23.48	ESYE31/96
+Aktaío	38.30	21.79	ESYE23/38
+Kontariótissa	40.23	22.46	ESYE12/16
+Dravískos	40.92	23.87	ESYE12/05
+Triandaíika	38.66	21.38	ESYE23/31
+Profítis Ilías	35.21	25.10	ESYE43/45
+Rizómylos	39.43	22.75	ESYE14/24
+Mitroúsi	41.07	23.46	ESYE12/05
+Kaparéllion	38.24	23.21	ESYE24/33
+Palaífyto	40.78	22.27	ESYE12/07
+Periyiáli	37.94	22.84	ESYE25/37
+Nisí	40.64	22.39	ESYE12/12
+Kokkinóchoma	40.93	24.31	ESYE11/14
+Synoikismós Chavaríou	37.86	21.39	ESYE23/39
+Mouzourás	35.54	24.16	ESYE43/43
+Vlycháda	38.03	23.44	ESYE31/35
+Tolón	37.52	22.86	ESYE25/36
+Agkathiá	40.56	22.47	ESYE12/12
+Fílla	38.44	23.68	ESYE24/34
+Áno Merá	37.45	25.39	ESYE42/49
+Kalýves	35.45	24.18	ESYE43/43
+Falaisía	37.29	22.17	ESYE25/41
+Kormísta	40.98	24.06	ESYE12/05
+Lyrkeía	37.70	22.55	ESYE25/36
+Manoláda	38.05	21.35	ESYE23/39
+Xylaganí	40.97	25.42	ESYE11/02
+Neápolis	38.67	21.36	ESYE23/31
+Thespiés	38.30	23.15	ESYE24/33
+Proástio	39.49	21.90	ESYE14/23
+Meligalás	37.22	21.97	ESYE25/40
+Skála Oropoú	38.32	23.79	ESYE31/98
+Mavrommáti	39.42	21.69	ESYE14/23
+Néa Karyá	40.91	24.71	ESYE11/14
+Koímisi	41.21	23.30	ESYE12/05
+Artesianó	39.40	21.90	ESYE14/23
+Kleidí	40.57	22.59	ESYE12/12
+Megáli Khóra	38.65	21.37	ESYE23/31
+Afrátion	38.45	23.69	ESYE24/34
+Iliokentima	40.95	24.79	ESYE11/03
+Palaiochóri	40.94	24.18	ESYE11/14
+Vounoplagiá	39.69	20.79	ESYE21/17
+Nidhríon	38.71	20.71	ESYE22/26
+Akrolímni	40.68	22.26	ESYE12/07
+Kírra	38.43	22.44	ESYE24/32
+Arsénio	40.71	22.16	ESYE12/07
+Vasilikí	39.64	21.70	ESYE14/22
+Grammatikó	38.20	23.97	ESYE31/98
+Argási	37.76	20.92	ESYE22/28
+Mavrochóri	40.51	21.32	ESYE13/09
+Lápas	38.10	21.42	ESYE23/38
+Asopía	38.30	23.50	ESYE24/33
+Néos Oropós	39.15	20.74	ESYE21/19
+Pyrgetós	39.92	22.59	ESYE14/21
+Neochóri	39.07	21.02	ESYE21/20
+Perdíkkas	40.56	21.70	ESYE13/11
+Kastélla	38.57	23.63	ESYE24/34
+Árnissa	40.80	21.84	ESYE12/07
+Néa Mádytos	40.62	23.56	ESYE12/13
+Koíla	40.33	21.79	ESYE13/11
+Ágio Pnévma	41.10	23.68	ESYE12/05
+Verdikoússa	39.78	21.98	ESYE14/21
+Lárdos	36.09	28.02	ESYE42/47
+Sámi	38.25	20.65	ESYE22/27
+Kraniá Elassónas	39.95	21.97	ESYE14/21
+Gérgeri	35.13	24.95	ESYE43/45
+Lianovérgi	40.64	22.51	ESYE12/12
+Mataránga	38.52	21.47	ESYE23/31
+Eresós	39.17	25.93	ESYE41/51
+Ágios Spyrídon	40.21	22.44	ESYE12/16
+Axós	40.80	22.36	ESYE12/07
+Katastárion	37.83	20.76	ESYE22/28
+Perivolákion	40.74	23.04	ESYE12/13
+Patrída	40.56	22.19	ESYE12/12
+Prínos	40.74	24.58	ESYE11/14
+Néa Éfesos	40.23	22.50	ESYE12/16
+Neochorópoulo	39.63	20.84	ESYE21/17
+Avlón	37.37	21.80	ESYE25/40
+Geráki	36.99	22.71	ESYE25/42
+Moúlki	37.99	22.73	ESYE25/37
+Pappadátes	39.31	20.79	ESYE21/19
+Kríkellos	38.95	21.18	ESYE23/31
+Argyropoúli	39.83	22.31	ESYE14/21
+Lithakiá	37.72	20.83	ESYE22/28
+Arkoúdi	37.85	21.11	ESYE23/39
+Pithári	35.52	24.09	ESYE43/43
+Itéa	39.46	22.17	ESYE14/23
+Géfyra	36.69	23.04	ESYE25/42
+Monastiráki	38.85	20.94	ESYE23/31
+Pásion	38.01	22.73	ESYE25/37
+Perivóli	39.42	20.01	ESYE22/25
+Loutrós	40.59	22.40	ESYE12/12
+Diavatós	40.55	22.27	ESYE12/12
+Epitálio	37.63	21.50	ESYE23/39
+Royítika	38.18	21.68	ESYE23/38
+Kalýves Polygýrou	40.29	23.39	ESYE12/15
+Arfará	37.16	22.04	ESYE25/40
+Argalastí	39.23	23.22	ESYE14/24
+Chalkiádes	39.16	20.93	ESYE21/20
+Iráklion	40.76	23.04	ESYE12/13
+Kalós Agrós	41.11	24.09	ESYE11/04
+Potamiá	40.72	24.73	ESYE11/14
+Avlonárion	38.50	24.13	ESYE24/34
+Drépanon	37.54	22.89	ESYE25/36
+Adámas	36.73	24.45	ESYE42/49
+Vári	37.40	24.95	ESYE42/49
+Exochi	40.63	23.04	ESYE12/13
+Soroní	36.36	28.00	ESYE42/47
+Káto Asítai	35.20	25.00	ESYE43/45
+Graikochóri	39.50	20.28	ESYE21/18
+Áno Kómi	40.23	21.83	ESYE13/11
+Palaiochóri	40.49	23.65	ESYE12/15
+Aroanía	37.88	22.01	ESYE23/38
+Asímion	35.04	25.09	ESYE43/45
+Grammenítsa	39.18	20.98	ESYE21/20
+Skarmagkás	38.01	23.60	ESYE31/99
+Palaiá Fókaia	37.72	23.95	ESYE31/98
+Palekastro	35.20	26.25	ESYE43/46
+Krithiá	40.84	22.98	ESYE12/13
+Pámfila	39.16	26.52	ESYE41/51
+Aidipsós	38.88	23.05	ESYE24/34
+Asprókhoma	37.05	22.07	ESYE25/40
+Políkhronon	40.02	23.53	ESYE12/15
+Kallithéa	40.07	23.45	ESYE12/15
+Mesariá	36.40	25.45	ESYE42/49
+Kavásila	37.88	21.26	ESYE23/39
+Neochóri	41.05	23.58	ESYE12/05
+Kalamákion	37.74	20.90	ESYE22/28
+Profítis Ilías	40.81	22.16	ESYE12/07
+Gennadi	36.02	27.92	ESYE42/47
+Polydéndri	38.22	23.87	ESYE31/98
+Chóra	37.70	26.90	ESYE41/48
+Áno Lekhónia	39.33	23.05	ESYE14/24
+Limnokhórion	38.14	21.48	ESYE23/38
+Myrsíni	37.92	21.24	ESYE23/39
+Néa Seléfkeia	39.52	20.26	ESYE21/18
+Témeni	38.24	22.13	ESYE23/38
+Melíti	40.83	21.58	ESYE13/08
+Omvriakí	39.10	22.27	ESYE24/29
+Roviés	38.81	23.23	ESYE24/34
+Zonianá	35.30	24.83	ESYE43/44
+Mándalo	40.86	22.21	ESYE12/07
+Portariá	40.28	23.30	ESYE12/15
+Káto Dhiminió	38.02	22.73	ESYE25/37
+Lárimna	38.57	23.28	ESYE24/29
+Virós	39.58	19.88	ESYE22/25
+Kamárai	38.30	22.00	ESYE23/38
+Kaló Chorió	35.04	26.16	ESYE43/46
+Palaiokómi	40.87	23.90	ESYE12/05
+Archontochóri	38.70	21.04	ESYE23/31
+Grizáno	39.63	22.05	ESYE14/22
+Néa Róda	40.38	23.92	ESYE12/15
+Vanáton	37.79	20.85	ESYE22/28
+Alífeira	37.54	21.86	ESYE23/39
+Makrychóri	39.44	21.97	ESYE14/23
+Álli Meriá	39.37	22.98	ESYE14/24
+Sikyón	37.98	22.72	ESYE25/37
+Palaiókipos	39.06	26.45	ESYE41/51
+Palaiomonástiro	39.46	21.66	ESYE14/22
+Ágios Vasíleios	40.66	23.11	ESYE12/13
+Pyrgetós	39.55	21.75	ESYE14/22
+Angelochóri	40.50	22.83	ESYE12/13
+Áfytos	40.10	23.44	ESYE12/15
+Mória	39.13	26.52	ESYE41/51
+Néo Agionéri	40.81	22.71	ESYE12/06
+Próti	40.94	24.00	ESYE12/05
+Kastráki	39.72	21.62	ESYE14/22
+Fáros	38.40	23.62	ESYE24/34
+Lákkoma	40.39	23.06	ESYE12/15
+Lálas	37.71	21.72	ESYE23/39
+Émponas	36.23	27.86	ESYE42/47
+Koilás	37.41	23.13	ESYE25/36
+Kalí Vrýsi	41.15	23.91	ESYE11/04
+Loukísia	38.48	23.45	ESYE24/34
+Pigí	39.51	21.70	ESYE14/22
+Pánormos	35.42	24.69	ESYE43/44
+Rizómata	40.35	22.21	ESYE12/12
+Taxiárches	39.58	21.89	ESYE14/22
+Kouloúra	40.55	22.32	ESYE12/12
+Ayía Triás	37.64	22.81	ESYE25/36
+Loutráki	40.97	21.95	ESYE12/07
+Paralía Ofryníou	40.77	23.90	ESYE11/14
+Anávra	39.19	22.09	ESYE14/23
+Perachóra	38.03	22.95	ESYE25/37
+Rodotópi	39.71	20.73	ESYE21/17
+Domvraína	38.25	22.98	ESYE24/33
+Kainoúryion	38.79	22.72	ESYE24/29
+Áno Sýros	37.45	24.94	ESYE42/49
+Prámanta	39.52	21.10	ESYE21/17
+Pýrgos	35.01	25.15	ESYE43/45
+Vareiá	39.08	26.58	ESYE41/51
+Mokhós	35.26	25.42	ESYE43/45
+Stános	38.80	21.17	ESYE23/31
+Agkístri	37.69	23.35	ESYE25
+Kalá Déndra	41.10	23.42	ESYE12/05
+Póros	38.15	20.77	ESYE22/27
+Áyios Thomás	38.28	23.59	ESYE24/33
+Kalývia	40.76	22.22	ESYE12/07
+Mýki	41.24	24.92	ESYE11/03
+Astypálaia	36.55	26.35	ESYE42/47
+Kyrás Vrýsi	37.91	22.99	ESYE25/37
+Káto Kamíla	41.02	23.48	ESYE12/05
+Néa Plágia	40.27	23.20	ESYE12/15
+Parapótamos	39.55	20.32	ESYE21/18
+Tríkala	40.60	22.56	ESYE12/12
+Farakláta	38.20	20.52	ESYE22/27
+Ápsalos	40.89	22.06	ESYE12/07
+Koutselió	39.59	20.91	ESYE21/17
+Loutrá	39.06	26.54	ESYE41/51
+Neos Voutzás	38.04	23.98	ESYE31/98
+Akriní	40.43	21.91	ESYE13/11
+Anéza	39.09	20.92	ESYE21/20
+Oropós	38.30	23.76	ESYE31/98
+Ólynthos	40.29	23.34	ESYE12/15
+Páchni	41.31	24.89	ESYE11/03
+Prokópi	38.73	23.49	ESYE24/34
+Rizó	40.73	22.14	ESYE12/07
+Neochóri	37.91	21.20	ESYE23/39
+Vamvakoú	39.34	22.42	ESYE14/21
+Valteró	41.18	23.32	ESYE12/05
+Savália	37.82	21.29	ESYE23/39
+Acharávi	39.79	19.82	ESYE22/25
+Agía Triáda	38.36	22.91	ESYE24/33
+Fíki	39.52	21.66	ESYE14/22
+Kallífytos	41.17	24.22	ESYE11/04
+Kallíthiro	39.28	21.90	ESYE14/23
+Malakónta	38.40	23.77	ESYE24/34
+Kyprínos	41.58	26.23	ESYE11/01
+Mikrópolis	41.19	23.82	ESYE11/04
+Eleoúsa	39.15	20.96	ESYE21/20
+Ágios Mámas	40.26	23.34	ESYE12/15
+Stalís	35.29	25.43	ESYE43/45
+Marína	40.69	22.10	ESYE12/12
+Ágios Matthaíos	39.50	19.87	ESYE22/25
+Oía	36.46	25.38	ESYE42/49
+Lianokládhion	38.92	22.30	ESYE24/29
+Vraná	38.12	23.95	ESYE31/98
+Lýkeio	41.06	25.69	ESYE11/02
+Gerakaroú	40.63	23.22	ESYE12/13
+Áyios Adhrianós	37.60	22.85	ESYE25/36
+Kyllíni	37.94	21.15	ESYE23/39
+Árma	38.35	23.49	ESYE24/33
+Ammochóri	40.78	21.48	ESYE13/08
+Káto Lipochóri	40.76	22.18	ESYE12/07
+Pelópi	37.67	21.59	ESYE23/39
+Ampeleíes	40.83	22.39	ESYE12/07
+Arísvi	41.07	25.59	ESYE11/02
+Mavrovoúni	40.78	22.16	ESYE12/07
+Sardínia	38.89	21.21	ESYE23/31
+Magoúla	38.41	23.82	ESYE24/34
+Pyrgíon	38.23	26.00	ESYE41/50
+Kítros	40.37	22.58	ESYE12/16
+Oxílithos	38.58	24.11	ESYE24/34
+Karpochóri	39.34	22.01	ESYE14/23
+Parálio Ástros	37.42	22.77	ESYE25/41
+Galatás	38.36	21.56	ESYE23/31
+Kokkónion	37.97	22.78	ESYE25/37
+Steíri	38.41	22.71	ESYE24/33
+Kynopiástes	39.57	19.88	ESYE22/25
+Sárti	40.09	23.98	ESYE12/15
+Polykárpi	40.93	22.02	ESYE12/07
+Dídyma	37.46	23.17	ESYE25/36
+Charopó	41.26	23.37	ESYE12/05
+Fillýra	41.12	25.63	ESYE11/02
+Stathmós Mourión	41.26	22.84	ESYE12/06
+Péplos	40.96	26.27	ESYE11/01
+Magoúla	39.45	21.80	ESYE14/23
+Áris	37.10	22.00	ESYE25/40
+Palaiópyrgos	39.61	21.82	ESYE14/22
+Nýmfes	39.76	19.78	ESYE22/25
+Ágios Andréas	37.35	22.76	ESYE25/41
+Varvásaina	37.67	21.50	ESYE23/39
+Néa Stíra	38.18	24.21	ESYE24/34
+Agía Triáda	39.46	21.90	ESYE14/23
+Polídhrosos	38.64	22.53	ESYE24/32
+Levídion	37.68	22.30	ESYE25/41
+Ornós	37.42	25.32	ESYE42/49
+Áyios Vasílios	37.80	22.80	ESYE25/37
+Argithéa	37.98	23.89	ESYE31/98
+Melíssi	40.77	22.35	ESYE12/07
+Chrysochórafa	41.18	23.24	ESYE12/05
+Doïráni	41.18	22.76	ESYE12/06
+Kamariótissa	40.48	25.47	ESYE11/01
+Aigáni	39.95	22.61	ESYE14/21
+Kentrí	35.03	25.75	ESYE43/46
+Perama	39.58	19.91	ESYE22/25
+Stýpsi	39.31	26.22	ESYE41/51
+Vokhaïkó	37.95	22.79	ESYE25/37
+Gavaloú	38.53	21.53	ESYE23/31
+Kalamiá	39.17	20.93	ESYE21/20
+Chrysavgí	40.76	23.08	ESYE12/13
+Pentaplátano	40.82	22.42	ESYE12/07
+Askós	40.75	23.39	ESYE12/13
+Peteinós	41.10	24.90	ESYE11/03
+Anakasiá	39.38	22.97	ESYE14/24
+Chávari	37.85	21.38	ESYE23/39
+Skalánion	35.28	25.19	ESYE43/45
+Agios Dimítrios Kropiás	37.81	23.86	ESYE31/98
+Plános	37.82	20.86	ESYE22/28
+Batsíon	37.86	24.78	ESYE42/49
+Kallikomo	37.58	21.58	ESYE23/39
+Sosándra	41.00	22.03	ESYE12/07
+Káto Mazaráki	38.07	21.65	ESYE23/38
+Loutrá Oraías Elénis	37.86	23.00	ESYE25/37
+Sperchógeia	37.07	22.06	ESYE25/40
+Sísion	35.31	25.52	ESYE43/46
+Loutró	38.95	21.20	ESYE23/31
+Néa Anatolí	35.01	25.66	ESYE43/46
+Kampánis	40.89	22.92	ESYE12/06
+Theodóriana	39.44	21.21	ESYE21/20
+Elaiochóri	40.82	24.24	ESYE11/14
+Korisós	40.50	21.38	ESYE13/09
+Mikrománi	37.08	22.03	ESYE25/40
+Rízia	41.62	26.43	ESYE11/01
+Paliámpela	38.91	20.95	ESYE23/31
+Xirokámbion	36.96	22.45	ESYE25/42
+Kryonéri	40.81	23.28	ESYE12/13
+Pródromos	39.38	21.97	ESYE14/23
+Chairóneia	38.50	22.84	ESYE24/33
+Ammoudhiá	41.14	23.34	ESYE12/05
+Dáfia	39.24	26.20	ESYE41/51
+Stratónion	40.51	23.82	ESYE12/15
+Tríkeri	39.10	23.08	ESYE14/24
+Karousádes	39.78	19.74	ESYE22/25
+Kontovázaina	37.80	21.90	ESYE25/41
+Valýra	37.17	21.98	ESYE25/40
+Dimitrítsi	40.99	23.41	ESYE12/05
+Megáli Vrísi	38.89	22.48	ESYE24/29
+Nartháki	39.24	22.49	ESYE14/21
+Esóvalta	40.71	22.26	ESYE12/07
+Kristóni	40.96	22.86	ESYE12/06
+Voreinó	41.03	22.08	ESYE12/07
+Glóssa	39.18	23.62	ESYE14/24
+Armenokhórion	40.80	21.46	ESYE13/08
+Loutrós	40.88	26.05	ESYE11/01
+Ágios Panteleímonas	40.72	21.75	ESYE13/08
+Longá	36.87	21.91	ESYE25/40
+Áyios Ioánnis	38.45	24.01	ESYE24/34
+Apóllona	36.26	27.97	ESYE42/47
+Panagioúda	39.15	26.53	ESYE41/51
+Skoúrta	38.21	23.55	ESYE24/33
+Stimánga	37.91	22.70	ESYE25/37
+Kerkíni	41.22	23.08	ESYE12/05
+Archaío Limáni	37.93	22.89	ESYE25/37
+Mýrina	39.41	21.96	ESYE14/23
+Plátanos	35.47	23.60	ESYE43/43
+Methóni	40.45	22.59	ESYE12/16
+Sývota	39.41	20.25	ESYE21/18
+Ágios Spyrídon	39.14	20.86	ESYE21/20
+Gallikós	40.86	22.88	ESYE12/06
+Episkopí	35.26	25.24	ESYE43/45
+Káto Korakiána	39.69	19.83	ESYE22/25
+Méga Pistó	41.15	25.30	ESYE11/02
+Kalývia	38.62	21.29	ESYE23/31
+Kanáli	39.07	20.70	ESYE21/19
+Tsákoi	40.95	22.04	ESYE12/07
+Kivéri	37.52	22.73	ESYE25/36
+Agía Triáda	38.20	23.80	ESYE31/98
+Anatolikó	40.54	21.75	ESYE13/11
+Kefalóvryso	39.58	21.69	ESYE14/22
+Kallimasiá	38.29	26.10	ESYE41/50
+Sylivainiótika	38.16	22.33	ESYE23/38
+Zárkos	39.61	22.12	ESYE14/22
+Ávato	40.96	24.80	ESYE11/03
+Élos	36.83	22.70	ESYE25/42
+Ágra	39.16	26.06	ESYE41/51
+Káto Figália	37.44	21.77	ESYE23/39
+Stavrós	39.36	21.97	ESYE14/23
+Ágios Loukás	38.44	24.02	ESYE24/34
+Klouvás	37.45	25.35	ESYE42/49
+Pómpia	35.01	24.87	ESYE43/45
+Skotína	40.01	22.55	ESYE12/16
+Pigí	35.36	24.57	ESYE43/44
+Chalkeió	38.33	26.10	ESYE41/50
+Chalandrítsa	38.11	21.78	ESYE23/38
+Kallithéa	37.55	21.82	ESYE23/39
+Neókastro	40.51	22.42	ESYE12/12
+Káto Chorió	35.05	25.79	ESYE43/46
+Vatheianós Kámpos	35.32	25.24	ESYE43/45
+Áno Korakiána	39.71	19.79	ESYE22/25
+Dispilió	40.48	21.29	ESYE13/09
+Makhairádhon	37.76	20.81	ESYE22/28
+Petraía	40.72	22.14	ESYE12/07
+Plagiá	38.80	20.74	ESYE23/31
+Khersónisos	35.31	25.37	ESYE43/45
+Veneráton	35.20	25.04	ESYE43/45
+Prinés	35.35	24.43	ESYE43/44
+Profítis	40.69	23.28	ESYE12/13
+Lefkákia	37.56	22.86	ESYE25/36
+Árdassa	40.48	21.63	ESYE13/11
+Kokkári	37.78	26.89	ESYE41/48
+Pródromos	40.55	22.40	ESYE12/12
+Geráni	35.35	24.40	ESYE43/44
+Néos Pýrgos	41.49	26.50	ESYE11/01
+Ligia	38.79	20.72	ESYE22/26
+Stanós	40.54	23.59	ESYE12/15
+Kampí	39.22	20.90	ESYE21/20
+Amisianá	40.93	24.34	ESYE11/14
+Palatítsia	40.48	22.34	ESYE12/12
+Charíessa	40.65	22.17	ESYE12/12
+Néa Kerasoúnta	39.16	20.86	ESYE21/19
+Pantokrátor	37.73	20.83	ESYE22/28
+Kallitechnoúpoli	38.03	23.96	ESYE31/98
+Agía Paraskeví Lamiéon	38.90	22.49	ESYE24/29
+Gállos	35.35	24.45	ESYE43/44
+Achláda	35.39	24.99	ESYE43/45
+Kómara	41.59	26.23	ESYE11/01
+Stamná	38.51	21.28	ESYE23/31
+Myrtiá	37.71	21.35	ESYE23/39
+Neokaisáreia	39.59	20.88	ESYE21/17
+Agiá	39.31	20.36	ESYE21/19
+Paralímni	40.75	22.45	ESYE12/07
+Kampochóri	40.61	22.37	ESYE12/12
+Lefkádia	40.65	22.12	ESYE12/12
+Ántheia	40.87	25.99	ESYE11/01
+Kopanáki	37.29	21.82	ESYE25/40
+Ágios Vissaríonas	39.47	21.62	ESYE14/22
+Gázoros	41.03	23.78	ESYE12/05
+Kastráki	38.42	21.90	ESYE24/32
+Livaderó	40.03	21.94	ESYE13/11
+Megárchis	39.61	21.64	ESYE14/22
+Sykámino	38.30	23.73	ESYE31/98
+Rapsáni	39.90	22.55	ESYE14/21
+Platariá	39.45	20.28	ESYE21/18
+Xinó Neró	40.69	21.62	ESYE13/08
+Vytína	37.67	22.18	ESYE25/41
+Áratos	41.08	25.55	ESYE11/02
+Néon Monastírion	39.24	22.27	ESYE24/29
+Nénita	38.24	26.09	ESYE41/50
+Órmos Korthíou	37.77	24.95	ESYE42/49
+Pláka	36.74	24.42	ESYE42/49
+Selianítika	38.28	22.03	ESYE23/38
+Mesiméri	40.79	22.03	ESYE12/07
+Chrysiída	39.59	19.90	ESYE22/25
+Monóspita	40.62	22.18	ESYE12/12
+Pérni	41.00	24.64	ESYE11/14
+Agía Varvára	40.50	22.24	ESYE12/12
+Rizári	40.78	22.09	ESYE12/07
+Fílippoi	41.03	24.34	ESYE11/14
+Chaniotis	40.00	23.58	ESYE12/15
+Kanália	39.50	22.89	ESYE14/24
+Méthana	37.58	23.39	ESYE31/96
+Polyplátanos	40.68	22.19	ESYE12/12
+Pýthio	40.07	22.23	ESYE14/21
+Néos Pírgos	38.94	23.07	ESYE24/34
+Ritíni	40.29	22.28	ESYE12/16
+Pendálofon	38.48	21.25	ESYE23/31
+Areópoli	36.67	22.38	ESYE25/42
+Tavronítis	35.53	23.82	ESYE43/43
+Agia Kyriakií Spáton	37.99	23.98	ESYE31/98
+Eláti	39.50	21.54	ESYE14/22
+Palaió Agionéri	40.81	22.73	ESYE12/06
+Kamári	38.09	22.58	ESYE25/37
+Palaiokklísi	39.38	21.86	ESYE14/23
+Eliá	35.30	25.23	ESYE43/45
+Kallithéa	37.91	22.12	ESYE23/38
+Koufóvouno	41.36	26.44	ESYE11/01
+Ágios Dimítrios	40.16	22.23	ESYE12/16
+Parákoila	39.17	26.14	ESYE41/51
+Skoutáros	39.29	26.13	ESYE41/51
+Liapádes	39.67	19.74	ESYE22/25
+Stavrochóri	35.08	25.94	ESYE43/46
+Xirókampos	37.11	26.87	ESYE42/47
+Ksyróvrisi	38.46	23.57	ESYE24/34
+Makrikápa	38.61	23.74	ESYE24/34
+Dhalamanára	37.62	22.77	ESYE25/36
+Marathópolis	37.06	21.58	ESYE25/40
+Bókhali	37.79	20.89	ESYE22/28
+Mármaro	38.54	26.11	ESYE41/50
+Gialós	35.24	23.63	ESYE43/43
+Gorgópi	40.96	22.52	ESYE12/06
+Fanári	39.42	21.80	ESYE14/23
+Kalamotó	40.56	23.37	ESYE12/13
+Néa Epídavros	37.68	23.13	ESYE25/36
+Antifílippoi	40.95	24.21	ESYE11/14
+Apollonía	36.97	24.72	ESYE42/49
+Stalós	35.51	23.94	ESYE43/43
+Ágios Geórgios Lichádos	38.84	22.88	ESYE24/34
+Káto Agios Márkos	39.71	19.83	ESYE22/25
+Alikianós	35.45	23.91	ESYE43/43
+Kandíla	38.71	20.95	ESYE23/31
+Mýtikas	39.00	20.71	ESYE21/19
+Psychikó	41.00	23.63	ESYE12/05
+Nestório	40.41	21.06	ESYE13/09
+Platanórevma	40.20	22.02	ESYE13/11
+Tragána	38.62	23.12	ESYE24/29
+Áyiai Paraskiaí	35.21	25.20	ESYE43/45
+Gouriá	38.47	21.26	ESYE23/31
+Fília	41.14	25.00	ESYE11/03
+Vrína	37.57	21.64	ESYE23/39
+Fanes	36.35	27.98	ESYE42/47
+Longádes	39.66	20.94	ESYE21/17
+Ágios Pétros	37.33	22.55	ESYE25/41
+Palaiománina	38.55	21.24	ESYE23/31
+Vlachogiánni	39.74	22.09	ESYE14/21
+Sinarádes	39.57	19.85	ESYE22/25
+Vrýses	35.20	24.64	ESYE43/44
+Ágras	40.81	22.00	ESYE12/07
+Galiá	35.08	24.87	ESYE43/45
+Áspro	40.74	22.22	ESYE12/07
+Iraío	37.66	26.88	ESYE41/48
+Xilokériza	37.88	22.94	ESYE25/37
+Chrysomiliá	39.61	21.50	ESYE14/22
+Valtotópi	40.99	23.60	ESYE12/05
+Víniani	38.99	21.69	ESYE24/30
+Kríni	39.62	22.01	ESYE14/22
+Peratáta	38.14	20.56	ESYE22/27
+Agíasma	40.91	24.66	ESYE11/14
+Pagoúria	41.03	25.32	ESYE11/02
+Petrotó	39.59	21.96	ESYE14/22
+Sevastí	40.36	22.55	ESYE12/16
+Loutró	39.97	21.93	ESYE14/21
+Arkítsa	38.74	23.03	ESYE24/29
+Lidoríki	38.52	22.20	ESYE24/32
+Samarína	40.10	21.02	ESYE13/10
+Áfra	39.62	19.86	ESYE22/25
+Báfra	39.60	20.87	ESYE21/17
+Gouviá	39.65	19.84	ESYE22/25
+Kefalóvryso	40.01	20.56	ESYE21/17
+Triovasálos	36.75	24.43	ESYE42/49
+Flámpouro	40.93	23.57	ESYE12/05
+Karperí	41.13	23.30	ESYE12/05
+Kímolos	36.79	24.58	ESYE42/49
+Miliá	40.99	22.14	ESYE12/07
+Stérnes	35.51	24.15	ESYE43/43
+Áno Poróïa	41.29	23.04	ESYE12/05
+Dasochóri	41.16	23.27	ESYE12/05
+Andromáchi	40.27	22.48	ESYE12/16
+Platýs Gialós	37.41	25.34	ESYE42/49
+Melíssi	38.05	22.68	ESYE25/37
+Néa Irákleia	40.35	23.02	ESYE12/15
+Amíklai	37.03	22.44	ESYE25/42
+Dialektó	39.59	21.65	ESYE14/22
+Paralía Tyroú	37.25	22.86	ESYE25/41
+Avliótes	39.78	19.66	ESYE22/25
+Provatás	41.07	23.39	ESYE12/05
+Dhervéni	38.13	22.42	ESYE25/37
+Diáva	39.69	21.58	ESYE14/22
+Néa Skióni	39.95	23.53	ESYE12/15
+Rentína	39.06	21.98	ESYE14/23
+Pacheía Ámmos	35.11	25.81	ESYE43/46
+Kardamás	37.77	21.34	ESYE23/39
+Metagkítsi	40.32	23.66	ESYE12/15
+Vamvakófyto	41.18	23.40	ESYE12/05
+Pappadhátai	38.53	21.45	ESYE23/31
+Agía Ánna	38.86	23.40	ESYE24/34
+Ergatikés Katoikíes Attikís	37.72	24.04	ESYE31/98
+Moschopótamos	40.33	22.31	ESYE12/16
+Ántissa	39.23	25.98	ESYE41/51
+Moskhokhórion	38.83	22.45	ESYE24/29
+Rizarió	39.54	21.80	ESYE14/22
+Ágios Ioánnis	39.70	20.81	ESYE21/17
+Ágrafa	39.14	21.65	ESYE24/30
+Palioúri	39.94	23.66	ESYE12/15
+Rodópoli	41.26	23.00	ESYE12/05
+Apólpaina	38.82	20.69	ESYE22/26
+Mílos	36.75	24.43	ESYE42/49
+Palaiós Mylótopos	40.80	22.33	ESYE12/07
+Pedinó	39.52	21.95	ESYE14/23
+Metaxádes	41.42	26.23	ESYE11/01
+Trílofo	40.57	22.15	ESYE12/12
+Kástron	38.49	23.16	ESYE24/33
+Káto Examília	37.91	22.94	ESYE25/37
+Potós	40.61	24.61	ESYE11/14
+Stérna	41.57	26.46	ESYE11/01
+Sykiá	36.76	22.94	ESYE25/42
+Néa Nikomídeia	40.59	22.25	ESYE12/12
+Kassiopi	39.79	19.92	ESYE22/25
+Plátanos	39.66	21.77	ESYE14/22
+Gávrio	37.88	24.74	ESYE42/49
+Karterós	35.33	25.21	ESYE43/45
+Símantra	41.14	25.03	ESYE11/03
+Theologòs	36.38	28.03	ESYE42/47
+Lydía	41.03	24.28	ESYE11/14
+Rizovoúni	39.26	20.81	ESYE21/19
+Eláti	39.98	21.82	ESYE13/11
+Palaiochóra	40.50	23.45	ESYE12/15
+Stenímachos	40.60	22.13	ESYE12/12
+Melívoia	39.75	22.80	ESYE14/21
+Sagiáda	39.62	20.19	ESYE21/18
+Grammatikoú	38.53	21.51	ESYE23/31
+Ouranoupolis	40.33	23.98	ESYE12/15
+Áyios	38.90	23.06	ESYE24/34
+Artemón	36.98	24.72	ESYE42/49
+Kolonaki	37.98	23.74	ESYE31/99
+Alissós	38.14	21.59	ESYE23/38
+Káto Alissós	38.14	21.58	ESYE23/38
+Káto Kastrítsi	38.29	21.80	ESYE23/38
+Lagkadikia	40.64	23.25	ESYE12/13
+Rodiá	35.37	25.02	ESYE43/45
+Áno Stavrós	40.65	23.70	ESYE12/13
+Andrítsaina	37.48	21.91	ESYE23/39
+Kamilári	35.03	24.79	ESYE43/45
+Palaió Keramídi	40.31	22.46	ESYE12/16
+Xechasméni	40.57	22.34	ESYE12/12
+Kavásila	40.59	22.33	ESYE12/12
+Kefalochóri	40.57	22.37	ESYE12/12
+Magoulítsa	39.44	21.76	ESYE14/23
+Oinoússes	38.51	26.22	ESYE41/50
+Sfakáki	35.38	24.58	ESYE43/44
+Mandráki	41.26	23.14	ESYE12/05
+Niséli	40.59	22.46	ESYE12/12
+Rízoma	39.66	21.74	ESYE14/22
+Ágioi Theódoroi	35.32	25.09	ESYE43/45
+Néa Sílata	40.33	23.13	ESYE12/15
+Kastanéa	39.59	19.88	ESYE22/25
+Kolíri	37.69	21.47	ESYE23/39
+Dadía	41.13	26.22	ESYE11/01
+Oropós	39.16	20.72	ESYE21/19
+Drosochóri	39.63	20.97	ESYE21/17
+Léchovo	40.58	21.49	ESYE13/08
+Platí	39.86	25.07	ESYE41/51
+Zevgarákion	38.54	21.41	ESYE23/31
+Krínes	37.97	22.76	ESYE25/37
+Valtinó	39.55	21.66	ESYE14/22
+Klénia	37.79	22.86	ESYE25/37
+Káto Miliá	40.25	22.34	ESYE12/16
+Káto Neochorópoulo	39.64	20.84	ESYE21/17
+Tholós	41.00	23.78	ESYE12/05
+Koutsourás	35.03	25.95	ESYE43/46
+Áspros	40.90	22.63	ESYE12/06
+Apérathos	37.07	25.52	ESYE42/49
+Mesótopos	39.13	26.00	ESYE41/51
+Pentápoli	41.05	23.69	ESYE12/05
+Vlachokerasiá	37.37	22.38	ESYE25/41
+Lesíni	38.45	21.23	ESYE23/31
+Gríva	40.95	22.41	ESYE12/06
+Méga Kefalóvryso	39.59	21.73	ESYE14/22
+Néa Filadélfeia	40.80	22.84	ESYE12/13
+Peristerá	40.55	23.17	ESYE12/13
+Pigés	40.91	24.67	ESYE11/14
+Ypsos	39.69	19.84	ESYE22/25
+Zíria	38.30	21.98	ESYE23/38
+Krionérion	37.96	22.64	ESYE25/37
+Boláti	37.96	22.79	ESYE25/37
+Xifianí	40.93	22.08	ESYE12/07
+Provatónas	41.03	26.26	ESYE11/01
+Trypití	36.74	24.43	ESYE42/49
+Évzonoi	41.10	22.56	ESYE12/06
+Kalochóri - Panteíchi	38.39	23.60	ESYE24/34
+Marathéa	39.53	21.99	ESYE14/23
+Archángelos	39.09	20.70	ESYE21/19
+Vyróneia	41.27	23.25	ESYE12/05
+Fíkhtion	37.72	22.72	ESYE25/36
+Metókhion	37.61	22.95	ESYE25/36
+Othonoí	39.84	19.40	ESYE22/25
+Kalogrianá	39.47	21.87	ESYE14/23
+Lagkáda	38.48	26.12	ESYE41/50
+Aetós	40.66	21.55	ESYE13/08
+Mýtikas	38.67	20.95	ESYE23/31
+Neochóri	40.66	22.45	ESYE12/12
+Lakkopetra	38.17	21.46	ESYE23/38
+Erateiní	38.36	22.23	ESYE24/32
+Ágioi Anárgyroi	39.14	21.03	ESYE21/20
+Anaráchi	40.49	21.57	ESYE13/11
+Thýrio	38.86	20.98	ESYE23/31
+Anayénnisis	41.11	23.33	ESYE12/05
+Néa Avórani	38.61	21.45	ESYE23/31
+Néo Gynaikókastro	40.92	22.75	ESYE12/06
+Néo Kostarázi	40.44	21.33	ESYE13/09
+Orménio	41.72	26.22	ESYE11/01
+Aréthousa	40.74	23.59	ESYE12/13
+Lávara	41.27	26.39	ESYE11/01
+Polykárpi	40.52	21.32	ESYE13/09
+Arachovítika	38.33	21.85	ESYE23/38
+Anífion	37.66	22.79	ESYE25/36
+Elafónisos	36.51	22.98	ESYE25/42
+Plátanos	40.56	22.55	ESYE12/12
+Ágios Geórgios	39.27	20.85	ESYE21/19
+Áno Kastrítsi	38.27	21.84	ESYE23/38
+Empório	40.49	21.56	ESYE13/11
+Kolokynthoú	40.51	21.21	ESYE13/09
+Kókkinon	38.48	23.24	ESYE24/33
+Komméno	39.05	21.03	ESYE21/20
+Solomós	37.88	22.89	ESYE25/37
+Karaïskákis	38.58	21.09	ESYE23/31
+Taxiárchis	40.42	23.52	ESYE12/15
+Lygiá	37.86	21.15	ESYE23/39
+Olympiáda	40.59	23.78	ESYE12/15
+Cheímarros	41.11	23.26	ESYE12/05
+Vrýses	35.38	24.20	ESYE43/43
+Dimitsána	37.60	22.04	ESYE25/41
+Erátyra	40.34	21.51	ESYE13/11
+Ágios Nikólaos	38.87	20.80	ESYE23/31
+Díkaia	41.71	26.29	ESYE11/01
+Gravoúna	41.00	24.65	ESYE11/14
+Kryopigí	40.04	23.47	ESYE12/15
+Nikókleia	40.93	23.43	ESYE12/05
+Dáfni	36.93	22.54	ESYE25/42
+Fourná	39.06	21.88	ESYE24/30
+Límnes	37.71	22.88	ESYE25/36
+Kompítsion	39.61	19.87	ESYE22/25
+Áyios Kírikos	37.79	20.83	ESYE22/28
+Agía Marína	40.60	22.22	ESYE12/12
+Mikrókampos	40.84	22.77	ESYE12/06
+Parakálamos	39.86	20.56	ESYE21/17
+Káto Kalésia	35.29	25.06	ESYE43/45
+Laganás	37.73	20.87	ESYE22/28
+Anchíalos	40.72	22.78	ESYE12/13
+Áno Zervochóri	40.66	22.22	ESYE12/12
+Akhinós	38.89	22.72	ESYE24/29
+Magikó	41.06	24.90	ESYE11/03
+Pérama	39.04	26.50	ESYE41/51
+Vóroi	35.07	24.81	ESYE43/45
+Ágios Antónios	40.44	23.09	ESYE12/13
+Límni	39.66	19.85	ESYE22/25
+Panayía	40.73	24.73	ESYE11/14
+Áyios Serafím	38.80	22.70	ESYE24/29
+Nikiána	38.76	20.72	ESYE22/26
+Ázoros	40.00	22.08	ESYE14/21
+Thymári	37.70	23.94	ESYE31/98
+Ágios Ioánnis	41.10	23.58	ESYE12/05
+Alfeioúsa	37.64	21.54	ESYE23/39
+Monodhéndrion	38.17	21.68	ESYE23/38
+Palaiókastro	41.16	23.41	ESYE12/05
+Voúnargo	37.74	21.41	ESYE23/39
+Kraniá	39.45	21.83	ESYE14/23
+Dilináta	38.22	20.52	ESYE22/27
+Samothráki	40.47	25.52	ESYE11/01
+Selládes	39.11	21.08	ESYE21/20
+Gefyroúdi	41.16	23.36	ESYE12/05
+Velissários	39.65	20.84	ESYE21/17
+Ágios Arsénios	37.06	25.39	ESYE42/49
+Kamínia	38.15	21.62	ESYE23/38
+Laíika	37.06	22.10	ESYE25/40
+Néa Báfra	40.99	24.02	ESYE12/05
+Panagía	39.80	21.33	ESYE14/22
+Mouriá	39.49	21.72	ESYE14/22
+Neochóri	40.51	23.68	ESYE12/15
+Eptámyloi	41.10	23.59	ESYE12/05
+Korakovoúni	37.35	22.75	ESYE25/41
+Prásino	37.71	21.42	ESYE23/39
+Spílion	35.22	24.53	ESYE43/44
+Kalipádhon	37.80	20.84	ESYE22/28
+Trýfos	38.82	21.07	ESYE23/31
+Káto Mármara	39.64	20.83	ESYE21/17
+Káto Almyrí	37.85	23.00	ESYE25/37
+Triantafylliá	40.98	23.35	ESYE12/05
+Efédron Anagénnisi	38.10	23.85	ESYE31/98
+Neochóri	38.31	26.11	ESYE41/50
+Kallithea - Moustafádhes	38.31	23.44	ESYE24/33
+Karperó	39.95	21.62	ESYE13/10
+Lefkópetra	41.14	24.98	ESYE11/03
+Vrysáki	40.62	22.40	ESYE12/12
+Vrástama	40.37	23.54	ESYE12/15
+Áno Yerakaríon	37.82	20.80	ESYE22/28
+Vérgi	40.95	23.40	ESYE12/05
+Éxarkhos	38.59	22.94	ESYE24/29
+Kastaniés	41.65	26.48	ESYE11/01
+Anógeio	39.37	20.94	ESYE21/19
+Poullítsa	37.96	22.77	ESYE25/37
+Kanália	39.40	21.80	ESYE14/23
+Polýmylos	40.37	22.07	ESYE13/11
+Makrinítsa	39.40	22.99	ESYE14/24
+Sfendámi	40.41	22.55	ESYE12/16
+Svoronáta	38.12	20.52	ESYE22/27
+Trílofos	40.37	22.46	ESYE12/16
+Káto Ássos	37.95	22.83	ESYE25/37
+Lithótopos	41.13	23.22	ESYE12/05
+Pontoirákleia	41.10	22.62	ESYE12/06
+Rachóna	40.81	22.54	ESYE12/07
+Kandíla	37.77	22.38	ESYE25/41
+Kastrí	39.55	20.27	ESYE21/18
+Kryonéri	41.02	24.38	ESYE11/14
+Lastaíika	37.69	21.41	ESYE23/39
+Chorýgio	41.00	22.73	ESYE12/06
+Metamórfosi	39.79	20.74	ESYE21/17
+Palaió Eleftherochóri	40.44	22.58	ESYE12/16
+Agía Paraskeví	39.10	20.99	ESYE21/20
+Kávos	39.39	20.11	ESYE22/25
+Toichío	40.58	21.30	ESYE13/09
+Alpochóri	37.73	21.37	ESYE23/39
+Epinianá	39.14	21.61	ESYE24/30
+Mandráki	36.61	27.13	ESYE42/47
+Tzermiádon	35.20	25.49	ESYE43/46
+Vlachópoulo	37.03	21.79	ESYE25/40
+Áno Kamíla	41.06	23.42	ESYE12/05
+Paralía Dionysíou	40.25	23.25	ESYE12/15
+Ágios Geórgios Ferón	39.37	22.78	ESYE14/24
+Adelianós Kámpos	35.37	24.54	ESYE43/44
+Káto Panagía	37.93	21.15	ESYE23/39
+Pérdhika	37.69	23.45	ESYE31/96
+Gastoúri	39.56	19.90	ESYE22/25
+Pedinó	40.91	22.87	ESYE12/06
+Stavroménos Rethýmnis	35.38	24.59	ESYE43/44
+Kefalári	37.60	22.69	ESYE25/36
+Myriófyto	41.22	22.83	ESYE12/06
+Kranéa	39.25	20.75	ESYE21/19
+Valsamáta	38.18	20.58	ESYE22/27
+Akropótamos	40.79	24.04	ESYE11/14
+Kalándra	39.97	23.40	ESYE12/15
+Anthoúsa	39.30	20.37	ESYE21/19
+Elaiónas	38.20	22.17	ESYE23/38
+Perouládes	39.79	19.67	ESYE22/25
+Ráxa	39.61	21.75	ESYE14/22
+Vasiloúdi	40.63	23.19	ESYE12/13
+Zéli	38.66	22.87	ESYE24/29
+Néos Plátanos	39.16	22.79	ESYE14/24
+Arvi	34.99	25.46	ESYE43/45
+Ágios Konstantínos	37.73	24.01	ESYE31/98
+Kalloní	37.54	23.29	ESYE31/96
+Néa Tirolóï	41.11	23.38	ESYE12/05
+Pírgos	37.07	21.69	ESYE25/40
+Toúrlos	37.46	25.33	ESYE42/49
+Ampelókipoi	40.47	21.31	ESYE13/09
+Episkopí	40.59	22.36	ESYE12/12
+Ágios Geórgios	37.69	21.52	ESYE23/39
+Folégandros	36.63	24.92	ESYE42/49
+Gelánthi	39.44	21.71	ESYE14/23
+Pitsídia	35.02	24.78	ESYE43/45
+Loudías	40.68	22.54	ESYE12/13
+Ístro	35.12	25.74	ESYE43/46
+Theópetra	39.67	21.68	ESYE14/22
+Gardíki	39.36	20.56	ESYE21/18
+Garéfeion	41.03	22.05	ESYE12/07
+Karotí	41.41	26.43	ESYE11/01
+Petrití	39.45	20.00	ESYE22/25
+Psathópyrgos	38.33	21.87	ESYE23/38
+Flamouriá	40.75	22.02	ESYE12/07
+Karaíika	38.11	21.50	ESYE23/38
+Mavrodéndri	40.38	21.77	ESYE13/11
+Argyrádes	39.44	19.98	ESYE22/25
+Katachás	40.47	22.54	ESYE12/16
+Levaía	40.65	21.70	ESYE13/08
+Eláteia	39.81	22.54	ESYE14/21
+Lóngos	38.29	22.02	ESYE23/38
+Mavrólofos	40.91	23.87	ESYE12/05
+Megalochóri	41.25	23.22	ESYE12/05
+Káto Pitsá	38.11	22.53	ESYE25/37
+Orfánio	40.78	23.95	ESYE11/14
+Eleónas	38.36	23.44	ESYE24/33
+Neochóri	41.51	26.46	ESYE11/01
+Panagiá	40.90	24.24	ESYE11/14
+Oxýneia	39.83	21.49	ESYE14/22
+Vívlos	37.06	25.41	ESYE42/49
+Alónia	40.39	22.54	ESYE12/16
+Dounaíika	37.74	21.33	ESYE23/39
+Fília	39.26	26.14	ESYE41/51
+Skoulikádo	37.80	20.78	ESYE22/28
+Óssa	39.75	22.58	ESYE14/21
+Erateinó	40.95	24.64	ESYE11/14
+Péran Triovasálos	36.74	24.44	ESYE42/49
+Stómio	39.87	22.73	ESYE14/21
+Drosáto	41.17	22.80	ESYE12/06
+Mousthéni	40.86	24.11	ESYE11/14
+Palaió Skyllítsi	40.61	22.33	ESYE12/12
+Tholopotámi	38.30	26.07	ESYE41/50
+Agía Galíni	35.10	24.69	ESYE43/44
+Arakhnaíon	37.68	22.96	ESYE25/36
+Kamara	37.16	26.82	ESYE42/47
+Servotá	39.50	21.91	ESYE14/22
+Órma	40.95	21.93	ESYE12/07
+Miléai	39.33	23.15	ESYE14/24
+Skourochóri	37.69	21.36	ESYE23/39
+Ída	41.01	22.18	ESYE12/07
+Agía Effimía	38.30	20.60	ESYE22/27
+Likoporiá	38.13	22.51	ESYE25/37
+Akropotamiá	39.09	21.02	ESYE21/20
+Nerántza	37.98	22.78	ESYE25/37
+Theológos	40.66	24.69	ESYE11/14
+Vasilópoulo	38.59	21.09	ESYE23/31
+Karavómilos	38.89	22.71	ESYE24/29
+Analipsi	40.72	23.17	ESYE12/13
+Análipsi	40.61	22.96	ESYE12/13
+ArchaÍes Kleonés	37.82	22.75	ESYE25/37
+Dhamatria	36.38	28.08	ESYE42/47
+Kámbos	37.35	26.56	ESYE42/47
+Néa Lykógianni	40.57	22.24	ESYE12/12
+Zárakes	38.30	24.19	ESYE24/34
+Mesagrós	39.04	26.45	ESYE41/51
+Néoi Póroi	39.98	22.65	ESYE12/16
+Benítses	39.54	19.91	ESYE22/25
+Kastanás	40.82	22.66	ESYE12/13
+Tithoréa	38.58	22.67	ESYE24/29
+Petróporo	39.56	21.93	ESYE14/22
+Akhíllio	39.01	22.96	ESYE14/24
+Asprokklisiá	39.85	21.66	ESYE14/22
+Toúmpa	40.94	22.54	ESYE12/06
+Doukádes	39.69	19.74	ESYE22/25
+Kallitéros	37.76	20.90	ESYE22/28
+Kalpáki	39.89	20.62	ESYE21/17
+Dasochóri	39.69	22.42	ESYE14/21
+Livadiá	41.25	23.08	ESYE12/05
+Rodochóri	40.69	22.02	ESYE12/12
+Roússo	39.31	21.90	ESYE14/23
+Néa Politeía	38.30	23.79	ESYE31/98
+Tragákion	37.81	20.83	ESYE22/28
+Ínachos	37.66	22.75	ESYE25/36
+Agiófyllo	39.86	21.56	ESYE14/22
+Melenikítsi	41.15	23.44	ESYE12/05
+Élafos	40.37	22.40	ESYE12/16
+Pachykálamos	39.08	21.01	ESYE21/20
+Sarakinádhon	37.79	20.85	ESYE22/28
+Ammótopos	39.27	20.94	ESYE21/20
+Episkopí	35.33	24.34	ESYE43/44
+Karyés	38.39	26.10	ESYE41/50
+Mexiátai	38.88	22.31	ESYE24/29
+Vrísa	39.04	26.20	ESYE41/51
+Mikrá Mantíneia	36.99	22.15	ESYE25/40
+Plagiá	41.10	22.85	ESYE12/06
+Vatsouniá	39.41	21.59	ESYE14/23
+Ívira	40.90	23.70	ESYE12/05
+Néa Sampsoúnta	39.09	20.74	ESYE21/19
+Rókka	39.17	20.94	ESYE21/20
+Zítsa	39.75	20.65	ESYE21/17
+Fteliá	41.08	24.19	ESYE11/04
+Glífa	38.95	22.97	ESYE24/29
+Malakási	39.78	21.28	ESYE14/22
+Palaiostáni	40.42	22.46	ESYE12/16
+Georgianí	40.96	24.15	ESYE11/14
+Niforeika	38.14	21.52	ESYE23/38
+Ardáni	39.63	21.79	ESYE14/22
+Chiliódendro	40.49	21.19	ESYE13/09
+Mýloi	37.55	22.72	ESYE25/36
+Áyios Dhimítrios	37.80	20.80	ESYE22/28
+Argolikón	37.62	22.80	ESYE25/36
+Nymfópetra	40.69	23.33	ESYE12/13
+Vaïniá	35.02	25.77	ESYE43/46
+Kraniá	39.90	21.28	ESYE13/10
+Podhokhóri	40.83	24.02	ESYE11/14
+Livádion	37.15	24.51	ESYE42/49
+Poullakídha	37.65	22.81	ESYE25/36
+Romírion	37.75	20.82	ESYE22/28
+Pournári	39.78	22.58	ESYE14/21
+Vafiochóri	41.01	22.66	ESYE12/06
+Karátoula	37.74	21.54	ESYE23/39
+Paralía Vathéos	38.42	23.61	ESYE24/34
+Agnantiá	39.87	21.47	ESYE14/22
+Xilópolis	40.93	23.18	ESYE12/13
+Stoúpa	36.84	22.26	ESYE25/40
+Triádhion	40.55	23.05	ESYE12/13
+Chrissó	38.47	22.47	ESYE24/32
+Empesós	39.02	21.32	ESYE23/31
+Mármara	39.66	20.80	ESYE21/17
+Poúlithra	37.11	22.89	ESYE25/41
+Zarkadiá	41.02	24.64	ESYE11/14
+Ágios Geórgios	39.30	21.84	ESYE14/23
+Ágios Ioánnis	39.62	19.85	ESYE22/25
+Káto Arachovítika	38.33	21.84	ESYE23/38
+Xinonéri	39.32	21.86	ESYE14/23
+Achladochóri	41.32	23.54	ESYE12/05
+Zileftí	39.59	21.82	ESYE14/22
+Kamaroúla	38.63	21.45	ESYE23/31
+Amfithéa	39.69	20.87	ESYE21/17
+Kalá Nerá	39.31	23.12	ESYE14/24
+Katákolo	37.66	21.32	ESYE23/39
+Pentéli	39.67	20.84	ESYE21/17
+Rákhai	38.89	22.78	ESYE24/29
+Kastanoússa	41.28	22.89	ESYE12/05
+Karianí	40.75	23.98	ESYE11/14
+Antróni	37.80	21.72	ESYE23/39
+Voulgaréli	39.37	21.18	ESYE21/20
+Kalóvatos	39.13	20.92	ESYE21/20
+Karyá	38.76	20.65	ESYE22/26
+Neochóri	39.27	21.73	ESYE14/23
+Prósimna	37.71	22.84	ESYE25/36
+Eleftherochóri	39.53	21.63	ESYE14/22
+Goúmero	37.76	21.62	ESYE23/39
+Xironomí	38.25	23.07	ESYE24/33
+Fyteía	40.56	22.11	ESYE12/12
+Glinádo	37.07	25.40	ESYE42/49
+Anthí	40.94	23.51	ESYE12/05
+Análipsi	35.04	25.98	ESYE43/46
+Anávra	39.07	22.55	ESYE14/24
+Kerámion	39.22	26.21	ESYE41/51
+Neápoli Spáton	37.97	23.98	ESYE31/98
+Platanótopos	40.85	24.06	ESYE11/14
+Ryákia	40.40	22.39	ESYE12/16
+Theodorákeio	40.95	22.19	ESYE12/07
+Néa Léfki	40.51	21.24	ESYE13/09
+Chrysánthio	38.10	22.32	ESYE23/38
+Stavrodrómi	40.71	22.22	ESYE12/07
+Kokkínion	39.61	19.82	ESYE22/25
+Káto Makrinoú	38.49	21.63	ESYE23/31
+Lygariá	39.49	21.68	ESYE14/22
+Neochóri	39.31	23.22	ESYE14/24
+Nestáni	37.61	22.47	ESYE25/41
+Drakótrypa	39.40	21.60	ESYE14/23
+Káto Garoúna	39.54	19.86	ESYE22/25
+Ágios Geórgios Sykoúsis	38.32	26.06	ESYE41/50
+Ávra	39.71	21.69	ESYE14/22
+Mikrokhórion	38.23	23.89	ESYE31/98
+Kosmirá	39.59	20.81	ESYE21/17
+Pefkodásos	41.04	22.58	ESYE12/06
+Rengínion	38.72	22.71	ESYE24/29
+Ekkára	39.15	22.20	ESYE24/29
+Kardiakáfti	37.88	21.24	ESYE23/39
+Mikrón Vathí	38.44	23.59	ESYE24/34
+Stívos	40.65	23.30	ESYE12/13
+Toúmpa	41.02	23.71	ESYE12/05
+Kariótika Karyás	38.06	22.65	ESYE25/37
+Mesagrós	37.76	23.52	ESYE31/96
+Oreiní	41.20	23.59	ESYE12/05
+Ráchi	39.11	20.90	ESYE21/20
+Vatoússa	39.23	26.05	ESYE41/51
+Áyios Andréas	38.53	21.55	ESYE23/31
+Foinikounta	36.81	21.81	ESYE25/40
+Foinikoúnta	36.81	21.81	ESYE25
+Krinída	40.99	23.98	ESYE12/05
+Neos Zygos	40.99	24.38	ESYE11/14
+Gorgogýri	39.55	21.59	ESYE14/22
+Metóchi	38.13	21.40	ESYE23/38
+Kalamotí	38.23	26.05	ESYE41/50
+Vámos	35.41	24.20	ESYE43/43
+Ágnanta	39.47	21.08	ESYE21/20
+Dendrochóri	39.55	21.64	ESYE14/22
+Foliá	40.81	24.16	ESYE11/14
+Marmári	36.87	27.15	ESYE42/47
+Stefáni	39.18	20.79	ESYE21/19
+Xirochóri	40.80	22.78	ESYE12/13
+Koutsounári	35.01	25.83	ESYE43/46
+Megalochóri	37.71	23.35	ESYE31/96
+Monóvrysi	41.06	23.61	ESYE12/05
+Néos Kouvarás	37.82	23.96	ESYE31/98
+Pentávryso	40.45	21.14	ESYE13/09
+Skála Kalliráchis	40.71	24.53	ESYE11/14
+Giannádes	39.63	19.76	ESYE22/25
+Goniá	35.32	24.42	ESYE43/44
+Mavrika	39.34	21.94	ESYE14/23
+Sfikiá	40.39	22.21	ESYE12/12
+Boúka	38.93	21.14	ESYE23/31
+Dorothéa	40.99	22.06	ESYE12/07
+Kryonéri	39.33	21.69	ESYE14/23
+Kyrá Chrysikoú	39.64	19.84	ESYE22/25
+Kélli	40.79	21.69	ESYE13/08
+Néa Sinópi	39.08	20.72	ESYE21/19
+Panarítis	37.63	22.82	ESYE25/36
+Skopiá	40.76	21.41	ESYE13/08
+Ganóchora	40.31	22.50	ESYE12/16
+Linopótis	36.87	27.18	ESYE42/47
+Sykiáda	38.46	26.12	ESYE41/50
+Gymnótopos	39.29	20.90	ESYE21/19
+Róda	39.79	19.79	ESYE22/25
+Stratoníki	40.53	23.76	ESYE12/15
+Flamoúli	39.53	21.77	ESYE14/22
+Gérmas	40.46	21.43	ESYE13/09
+Faneroméni	39.55	21.89	ESYE14/22
+Kalón Nerón	37.30	21.70	ESYE25/40
+Kavoúsi	35.12	25.86	ESYE43/46
+Mazarakiá	39.42	20.37	ESYE21/18
+Piperiés	40.97	22.02	ESYE12/07
+Pláka	37.76	24.02	ESYE31/98
+Pródromos	39.56	21.59	ESYE14/22
+Íkaros	37.92	21.18	ESYE23/39
+Agía Paraskeví	40.95	23.46	ESYE12/05
+Kastrítsa	39.63	20.92	ESYE21/17
+Milochóri	40.50	21.54	ESYE13/11
+Vrachiá	40.66	22.64	ESYE12/13
+Kallípoli	40.79	22.23	ESYE12/07
+Néo Chorío	35.42	24.14	ESYE43/43
+Mikrí Vólvi	40.68	23.56	ESYE12/13
+Kourtési	37.98	21.32	ESYE23/39
+Moraḯtika	39.48	19.92	ESYE22/25
+Palaiochóri	39.47	21.82	ESYE14/23
+Frantzís	38.85	22.39	ESYE24/29
+Iliókastron	37.44	23.27	ESYE25/36
+Liparó	40.75	22.25	ESYE12/07
+Anílio	39.76	21.19	ESYE21/17
+Dímitra	39.95	21.66	ESYE13/10
+Makýneia	38.35	21.72	ESYE23/31
+Spoláïta	38.70	21.35	ESYE23/31
+Patouliá	39.53	21.86	ESYE14/22
+Ágios Ioánnis	37.68	21.38	ESYE23/39
+Georgikó	39.33	21.86	ESYE14/23
+Giáltra	38.86	22.98	ESYE24/34
+Kápi	39.33	26.31	ESYE41/51
+Plintrí	37.43	25.36	ESYE42/49
+Filóteia	41.03	22.15	ESYE12/07
+Foúrka	40.01	23.42	ESYE12/15
+Petrotó	38.16	21.81	ESYE23/38
+Trifýlli	40.79	22.26	ESYE12/07
+Itéa	40.84	21.51	ESYE13/08
+Lakhanás	40.96	23.21	ESYE12/13
+Páchi	37.98	23.36	ESYE31/35
+Krýa Vrýsi	39.32	21.87	ESYE14/23
+Paralía Rachón	38.88	22.78	ESYE24/29
+Pátmos	37.31	26.55	ESYE42/47
+Archángelos	41.08	22.28	ESYE12/07
+Láloukas	37.63	22.78	ESYE25/36
+Goúves	35.31	25.31	ESYE43/45
+Kompotádes	38.87	22.35	ESYE24/29
+Áno Vólos	39.38	22.98	ESYE14/24
+Néa Kerdýlia	40.79	23.84	ESYE12/05
+Varvára	40.57	23.66	ESYE12/15
+Sozópoli	40.28	23.15	ESYE12/15
+Stournaraíïka	39.45	21.49	ESYE14/22
+Roussospíti	35.33	24.49	ESYE43/44
+Skála Foúrkas	40.00	23.38	ESYE12/15
+Mavronéri	40.89	22.81	ESYE12/06
+Áno Ágios Ioánnis	40.32	22.49	ESYE12/16
+Kastaniá	40.17	22.02	ESYE13/11
+Mánesis	37.66	22.83	ESYE25/36
+Skalokhóri	39.26	26.07	ESYE41/51
+Maroulás	35.35	24.55	ESYE43/44
+Mesaío	40.79	22.86	ESYE12/13
+Sitariá	40.79	21.54	ESYE13/08
+Férma	35.02	25.85	ESYE43/46
+Kariótai	38.80	20.71	ESYE22/26
+Kipséli	37.82	20.82	ESYE22/28
+Lazarína	39.46	21.74	ESYE14/23
+Metamórfosi	40.23	23.60	ESYE12/15
+Pandánassa	38.60	21.56	ESYE23/31
+Sitochóri	40.88	23.62	ESYE12/05
+Kokkinopilós	40.10	22.25	ESYE14/21
+Vamvakiá	41.08	23.35	ESYE12/05
+Koúmani	37.79	21.75	ESYE23/39
+Plagiá	38.98	26.40	ESYE41/51
+Pétra	39.17	21.11	ESYE21/20
+Prínos	39.57	21.61	ESYE14/22
+Raptópoulo	39.15	21.48	ESYE24/30
+Análipsi	40.70	21.68	ESYE13/08
+Kontakaíika	37.80	26.74	ESYE41/48
+Alónia	37.83	20.80	ESYE22/28
+Lazaráta	38.78	20.67	ESYE22/26
+Zaḯmi	39.30	21.94	ESYE14/23
+Áno Kalésia	35.28	25.06	ESYE43/45
+Paralímnio	40.99	23.67	ESYE12/05
+Tsagkaráda	39.39	23.17	ESYE14/24
+Iliókali	39.62	20.97	ESYE21/17
+Vouvopótamos	39.31	20.61	ESYE21/19
+Droseró	39.51	21.74	ESYE14/22
+Droseró	40.82	22.25	ESYE12/07
+Kavýli	41.56	26.51	ESYE11/01
+Nípsa	40.93	26.02	ESYE11/01
+Palioúri	39.22	21.98	ESYE14/23
+Glínos	39.51	21.86	ESYE14/22
+Limnochóri	41.21	23.20	ESYE12/05
+Petropigí	40.99	24.61	ESYE11/14
+Ammoulianí	40.33	23.92	ESYE12/15
+Efkarpía	40.86	23.77	ESYE12/05
+Kypséli	40.56	22.49	ESYE12/12
+Vlacháta	38.12	20.63	ESYE22/27
+Lousiká	38.11	21.59	ESYE23/38
+Nikomidinó	40.64	23.28	ESYE12/13
+Okhthonía	38.53	24.16	ESYE24/34
+Christoúpoli	37.98	23.92	ESYE31/98
+Káto Trítos	39.09	26.43	ESYE41/51
+Mírtos	35.00	25.58	ESYE43/46
+Néa Zoí	38.08	23.48	ESYE31/35
+Pagóndas	37.67	26.83	ESYE41/48
+Kavvadádes	39.75	19.68	ESYE22/25
+Komniná	40.59	21.78	ESYE13/11
+Lákka Kalogírou	37.99	23.39	ESYE31/35
+Oinoússa	41.10	23.63	ESYE12/05
+Rozená	38.12	22.40	ESYE25/37
+Spartýlas	39.72	19.84	ESYE22/25
+Pétra	39.16	20.82	ESYE21/19
+Efkarpía	41.07	22.91	ESYE12/06
+Kalavárda	36.34	27.95	ESYE42/47
+Konstantía	41.00	22.17	ESYE12/07
+Tsoukaládhes	38.82	20.66	ESYE22/26
+Frágko	39.36	21.84	ESYE14/23
+Ftéri	38.90	22.05	ESYE24/29
+Mándra	39.62	22.26	ESYE14/21
+Poreiá	40.49	21.21	ESYE13/09
+Chorteró	41.22	23.37	ESYE12/05
+Gomáti	40.40	23.80	ESYE12/15
+Kalomoíra	39.75	21.41	ESYE14/22
+Sálakos	36.29	27.94	ESYE42/47
+Varikó	40.54	21.50	ESYE13/08
+Ókhthia	38.66	21.29	ESYE23/31
+Xirókambos	35.21	25.70	ESYE43/46
+Avlí	40.87	24.18	ESYE11/14
+Metamórfosi	36.81	22.92	ESYE25/42
+Néa Trapezoúnta	40.33	22.52	ESYE12/16
+Rentína	40.66	23.61	ESYE12/13
+Zoodóchos	39.69	20.76	ESYE21/17
+Agios Geórgios Argyrádon	39.43	19.95	ESYE22/25
+Karavóstamo	37.63	26.22	ESYE41
+Kavrochóri	35.31	25.05	ESYE43/45
+Megárchi	39.14	21.07	ESYE21/20
+Mesopótamo	39.24	20.53	ESYE21/19
+Palaiókastro	37.74	27.00	ESYE41/48
+Parthéni	40.70	22.61	ESYE12/13
+Achladochóri	40.84	22.34	ESYE12/07
+Rizovoúni	39.44	21.87	ESYE14/23
+Ráchi	40.48	22.21	ESYE12/12
+Gáïos	39.20	20.19	ESYE22/25
+Morfovoúni	39.35	21.75	ESYE14/23
+Psará	38.54	25.56	ESYE41/50
+Amorgós	36.83	25.90	ESYE42/49
+Sérifos	37.15	24.51	ESYE42/49
+Fry	35.42	26.92	ESYE42/47
+Kardamýli	36.89	22.23	ESYE25/40
+Kýthira	36.15	22.99	ESYE31/96
+Kerasochóri	39.01	21.64	ESYE24/30
+Anthiró	39.35	21.46	ESYE14/23
+Chóra Sfakíon	35.20	24.14	ESYE43/43
+Karyes	40.26	24.24	736572
+Laimós	40.84	21.14	ESYE13/08
+Áno Kalentíni	39.25	21.19	ESYE21/20
+Megálo Chorió	37.46	26.97	ESYE42/47
+Asprángeloi	39.82	20.73	ESYE21/17
+Agía Kyriakí	39.52	20.88	ESYE21/17
+Kastrí	34.83	24.09	ESYE43/43
+Agía Foteiní	35.25	24.63	ESYE43/44
+Ampelókipoi	40.65	22.93	ESYE12/13
+Antíparos	37.04	25.08	ESYE42/49
+Anáfi	36.35	25.77	ESYE42/49
+Chálki	36.22	27.61	ESYE42/47
+Dístomo	38.43	22.67	ESYE24/33
+Farkadóna	39.60	22.07	ESYE14/22
+Foúrnoi	37.58	26.48	ESYE41/48
+Geráni	35.52	23.88	ESYE43/43
+Káto Nevrokópi	41.35	23.87	ESYE11/04
+Kéa	37.63	24.35	ESYE42/49
+Kýthnos	37.41	24.43	ESYE42/49
+Leipsoí	37.28	26.77	ESYE42/47
+Megálo Chorió	36.46	27.35	ESYE42/47
+Megísti	36.15	29.59	ESYE42/47
+Mosynopolis, Maximianopolis, Μαξιμιανούπολις	41.13	25.33	ESYE11/02	Mosynopolis, Maximianopolis, Maximianoupolis
+Nea Lava	40.19	22.01	ESYE13/11
+Paranésti	41.27	24.50	ESYE11/04
+Smínthi	41.23	24.88	ESYE11/03
+Sofádes	39.33	22.10	ESYE14/23
+Síkinos	36.70	25.12	ESYE42/49
+Xinos	37.06	22.01	ESYE25/40
+Ágioi Déka	35.07	24.97	ESYE43/45
+Ágios Efstrátios	39.54	24.99	ESYE41/51
+Évlalo	40.98	24.80	ESYE11/03

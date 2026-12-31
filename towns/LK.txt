@@ -1,0 +1,121 @@
+=29	Central Province
+=29/21	Kandy District
+=29/22	Matale District
+=29/23	Nuwara Eliya District
+=30	North Central Province
+=30/71	Anuradhapura District
+=30/72	Polonnaruwa District
+=32	North Western Province
+=32/61	Kurunegala District
+=32/62	Puttalam District
+=33	Sabaragamuwa Province
+=33/92	Kegalle District
+=34	Southern Province
+=34/31	Galle District
+=34/32	Matara District
+=34/33	Hambantota District
+=35	Uva Province
+=35/81	Badulla District
+=35/82	Moneragala District
+=36	Western Province
+=36/11	Colombo District
+=36/12	Gampaha District
+=36/13	Kalutara District
+=37	Eastern Province
+=37/51	Batticaloa District
+=37/52	Ampara District
+=38	Northern Province
+=38/41	Jaffna District
+=38/42	Mannar District
+=38/43	Vavuniya District
+=38/44	Mullaitivu District
+=38/45	Kilinochchi District
+Colombo	6.94	79.85	36/11	Columbo|Columbum|Kalomba|Kolombas|Kolombo|Kolompo|Kolonbo|ge lin bao|kalambo|kalombo|ke lun po|kealambea|kholambo|klmbw|kolabo|kolambo|kollombo|kolumpu|kolunbu|koronbo|kwlmbw|kwlwmbw|qwlwmbw
+Dehiwala-Mount Lavinia	6.84	79.87	36/11	Dehivala-Galkissa|Dehivala-Maunt Lavinia|Dehivala-Maunt Lavinija|Dehiwala-Galkissa|Dekhivala-Maunt-Lavinija|Mount Lavania|Mount Lavina|Mount Lavinia|Mount Laviniya|Tehivalai-Kalkicai|dai xi wa lei-mang te la wei ni|dehi'oyala-ma'unta labhiniya|dehivala-ma'unta laviniya|dhywala-mawnt lawynya|tekivalai-kalkicai
+Maharagama	6.85	79.93	36/11	Makharagama|ma ha la gu ma|makarakama
+Jaffna	9.67	80.01	38	Dzafn|Dzafna|Dzhafna|Jaffna Town|gu fu na|jafna|jafuna|japeuna|japhana|japhna|japna|jfna|yalppanam
+Moratuwa	6.77	79.88	36/11	Moratuva|mo la tu wa|moratouwa|morattuvai|mwratwwa
+Negombo	7.21	79.84	36/12	Negombas|Negumbo|Neqombo|Nirkolumpu|ne kxm bo|nei gong bo|nghwmbw|ngwmbw|nigonbo|njwmbw|nygwmbw
+Pita Kotte	6.89	79.90	36/11
+Sri Jayewardenepura Kotte	6.88	79.91	36/11	Kolompo|Kotte|New Capital Territory|Shri-Dzhajavardenepura-Kotte|Sri Dzajavardenepura|Sri Jayavardhanapura|Sri Jayawardenapura|Sri Jayawardenepura|Sri Jayawardenepura Kotte|Sri Jayewardanapura Kotte|Sri Jayewardanepura|Sri Jayewardanepura Kotte|seulijayawaleudanapula|surijayawarudanapurakotte
+Kandy	7.29	80.63	29	Kandi|Kandis|Mahanurora|Mahanuvara|Mahanuwara|kaendi|kaindi|kang ti|kanidi|kanti|kendi|kndy|kyandi
+Trincomalee	8.58	81.23	37	Trikomali|Trikunamalaja|Trincomali|Trinkomale|Trinkomalee|Trinkomali|Trinkomalis|Trinquemalay|Trynkamali|teulingkomalli|ting ke ma li|tirinikwemale|tirukkeanamala|tirukkonamalai|torinkomari|trinakomali|trnkwmaly|trynkwmaly
+Kalmunai	7.41	81.83	37/52	Kalmunaj|Kalmune
+Galle	6.05	80.21	34	Gale|Galla|gal|gala|gali|galy|ghaly|goru|jia lei|kali|kxll
+Point Pedro	9.82	80.23	38/41	Pojnt-Pedro|paruttitturai|pei de luo jiao|pwynt pdrw
+Batticaloa	7.71	81.69	37/51	Batikaloa|Batticoloa|Battikaloa|Batykaloa|Madakalapuva|Madakalapuwa|Madakalapuwra|Maddakkalabbu|Mattakkalappu|ba ti ka luo a|battikalova|battikaroa
+Katunayaka	7.17	79.89	36	Katunayaka North|Katunayake
+Ambalantota	6.12	81.02	34/33
+Valvedditturai	9.82	80.17	38/41	Valvediturai|Valvettithurai|Valvettitturai|Valvettiturai|Valvettitureyi|falftythwry|valavetithura'i|vuerivuchittofurai|wa er wei ti tu lai
+Matara	5.95	80.54	34/32	Mattarai|ma ta la|mata ra|matala
+Battaramulla South	6.90	79.92	36/11	Battaramulla|ba te la mu la|bataramwla|pattaramullai
+Dambulla	7.86	80.65	29/22	Dambul|Dambula|dan bu lei|danburra|tampullai
+Kolonnawa	6.93	79.88	36/11
+Kotikawatta	6.93	79.91	36/11
+Anuradhapura	8.31	80.41	30	Aneuradhapura|Anuradhapur|Anuradhapura Town|Anuradhapuraja|Anuradipura|Anuradkhapura|a nu la de pu lei|a nu la de pu lei wang guo|anuladapula|anuradapura|anuradhapuram|anuratapuram
+Vavuniya	8.75	80.50	38/43	Vavunija|Vavuniya Town|Vavuniyava|babuniya|wawwnya|wawwnyya
+Beliatta	6.05	80.73	34/33
+Hendala	6.99	79.88	36/12
+Ambalangoda	6.24	80.05	34/31	Ambalangoddi
+Ratnapura	6.69	80.40	33	Ratnapur|Ratnapury|irattinapuri|la te na pu lei|lateunapula|ratanapura|ratn pu ra|ratnabwra|ratounapura|rtn pwra
+Badulla	6.98	81.06	35	Badula|Badull|Badully|ba du lei|badourra|badwla|patulai
+Pottuvil	6.88	81.83	37/52	Pottuville
+Puttalam	8.04	79.83	32/62	Poutalam|Putalama|Putalamas|Putalao|bwtalam|pat tala m|pattalama|pu ta la|pu ta lei mu|pu ta lei mu qu|putallam|puttalama
+Devinuwara	5.93	80.59	34/32	Devinuvara|Dewinuwara|Dewundara|Dondra
+Ampara	7.30	81.68	37/52	Amparai|Ampari
+Welisara	7.03	79.90	36/12
+Kalutara	6.58	79.96	36/13	Kaloutara|Kalutara South|ka lu ta la|kallutala|kalu tha ra|kalutturai|kalwtara|karutara|katurata
+Bentota	6.43	80.00	34/31	bantota|beentata|ben to ta|ben tuo te|benatota|bntwta|byntwta|ceske budejobhise|pentottai
+Matale	7.47	80.62	29/22	Matale Town|Mattalai|ma tale|ma te lai|matal|matalleu|matare|matel|mathala|mtalh
+Mannar	8.99	79.88	38/42	Manaar|Manar|Mannar Town|Mannarama|man'naru|manar  sry lnka
+Homagama	6.84	80.00	36/11
+Beruwala	6.48	79.98	36/13
+Panadura	6.71	79.90	36/13	Panadoura|Panadure|Pananturai|Pandura|ban na dou la|banadwra|pa ne du lei|panadula|panadwra|panadyura|penadura|phna dura
+Mulleriyawa	6.93	79.93	36/11
+Kandana	7.05	79.89	36/12	kantanai
+Ja Ela	7.07	79.89	36/12	ja-ela
+Wattala	6.99	79.89	36/12	vattalai
+Mullaittivu	9.27	80.81	38/44	Mullaitivu
+Kelaniya	6.96	79.92	36/12	Kelanai|Kelanigia|gei la ni ya|kai la ni ya|kalani|klanyya|kyaraniya
+Peliyagoda	6.97	79.88	36/12
+Kurunegala	7.48	80.37	32	Kornegalle|Kurunegal|Kurunegald|krnygala|krwnygala|kulunegalla|kurunakal|kurunegara|kwrwnyghala
+Nuwara Eliya	6.97	80.78	29/23	Nuvara-Ehlija|Nuvara-Elija|Nuwara Elija|Nuwari Eliya|nu wo lei ai li ye|nuvareliya|nuwala elliya|nwara alya|nwwara alyya
+Chilaw	7.58	79.80	32/62	Chilan|Chilav|Chilaw Town|Chillaw|Cilava|Cilavas|Tsiloou|chi lxw|chillao|chirau|chylaw|cila'u
+Gampola	7.16	80.57	29/21	Gambpola|Gampola Town|Nkampola|gaempolla|gampwla|gan bo luo|ganpora|gempala|gempola|ghambwla|grampwla|jambwla
+Eravur Town	7.78	81.60	37/51	Ehravure|Eraur|Eravur
+Hanwella Ihala	6.90	80.09	36/11	Hanvellaik Kottai|Hanwaella Balakotuwa|Hanwælla Balakotuwa
+Weligama	5.98	80.43	34/32
+Vakarai	8.13	81.43	37/51	wakaray
+Kataragama	6.41	81.33	35/82	Katirkramam|katirkamam|ktr kham
+Hambantota	6.12	81.12	34/33	Champantota|Hambambota|Hambanbota|Hambatota|Khambantota|ampantottai|hambanatota|hambantwta|han ban tuo ta|hanbantota|hyambantota
+Kegalle	7.25	80.34	33/92	Keballa|Kegale|Kegalla|Kenkale|ka ge la|kagal|kai ge lei|kegal|kegala|kegarra|kegela|kekalai
+Hatton	6.89	80.60	29/23	hattan
+Polonnaruwa	7.94	81.00	30/72	Cidade Antiga de Polonnaruva|Palanaruva|Polannaruvai|Polonarouga|Polonaruva|Polonnaruva|bo long na lu wo|bwlwnarwa|palonnaruya|pealannaruva|peullonawa|po lxn na ru wa
+Kilinochchi	9.40	80.40	38/45	Killinochchi|ji li nuo qi|kilineacci|kilinocci|kirinotchi
+Tangalle	6.02	80.80	34/33	Tangalla
+Monaragala	6.87	81.35	35/82	Monaragalla|Moneragala
+Wellawaya	6.74	81.10	35/82	Vellavaja
+Gampaha	7.09	79.99	36/12	Gampacha|Gampakha|Nkampacha|Qampaha|ganpaha|gemapaha|gempaha|jambaha|jia mu po ha|kampaka|kham pa ha|kolambiya
+Horana South	6.72	80.06	36/13	Horana
+Keppapularu	9.28	80.76	38/44	Keppapulavu
+Wattegama	6.80	81.48	35/82
+Minuwangoda	7.17	79.95	36/12	minuvankota
+Horawala Junction	6.48	80.13	36/13
+Kuliyapitiya	7.47	80.04	32/61	kuliyappitti|kuriyapitiya|kwlyapytya|kwlyyapytyya
+Ella Town	6.88	81.05	35/81	Ehlla|Ella
+Mihintale	8.36	80.51	30/71
+Haputale	6.77	80.95	35/81
+Mirissa city	5.95	80.46	34/32
+Talawakele	6.94	80.66	29/23
+Koggala	5.99	80.33	34/31
+Talpe	6.00	80.28	34/31
+Mawalgama	6.92	80.13	36/11
+Wanduruppa	6.11	81.02	34/33
+Unawatuna	6.02	80.25	34/31
+Ekkassa	6.12	81.00	34/33
+Bogahakumbura	7.09	81.02	35/81
+Hikkaduwa	6.14	80.10	34/31
+Kadugannawa	7.25	80.52	29/21
+Urawatawangoda	6.05	80.84	34/33
+Sigiriya	7.95	80.75	29/22
+Padaviya Divisional Secretariat	8.85	80.76	

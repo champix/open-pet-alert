@@ -1,0 +1,17 @@
+=01	Saint Andrew Parish
+=02	Saint David Parish
+=03	Saint George Parish
+=04	Saint John Parish
+=05	Saint Mark Parish
+=06	Saint Patrick Parish
+=10	Carriacou and Petite Martinique
+Saint George's	12.05	-61.75	03	Fort Royal|Georgetown|Grenada City|Lewis|Port Louis|Port Royal|Saint George|Saint George.s|Saint-Georges|Sent Dzordzas|Sent Tzortzes|Sent-Dzhorzhes
+Gouyave	12.16	-61.73	04
+Grenville	12.12	-61.62	01
+Grand Roy	12.13	-61.75	04
+Victoria	12.19	-61.71	05
+Saint David’s	12.05	-61.67	02	Saint David's
+Sauteurs	12.22	-61.64	06
+Upper La Taste	12.19	-61.62	06
+Hillsborough	12.48	-61.46	10
+Tivoli	12.17	-61.62	01

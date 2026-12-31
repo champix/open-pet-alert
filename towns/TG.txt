@@ -1,0 +1,42 @@
+=22	Centrale
+=23	Kara
+=23/2367567	Bassar
+=24	Maritime
+=25	Plateaux
+=25/2597444	Danyi
+=26	Savanes
+Lomé	6.13	1.22	24	Lameh|Lomee|Lomeo|luo mei|lwm|lwmh|lwmy|lwmyh|rome
+Sokodé	8.98	1.13	22	Sokonte|sokwede|suo ke de|swkwdh|swkwdyh
+Kara	9.55	1.19	23	Lama|Lama-Kara|Qora
+Atakpamé	7.53	1.13	25	a ta pa mei|atakapame|atakbamy|atakeupame|atakpamh|atakupame
+Kpalimé	6.90	0.63	25	Agome-Palime|Palime|pa li mei
+Bassar	9.25	0.78	23/2367567	Basar|Bassari|ba sa
+Dapaong	10.86	0.21	26	Dapango|Dapaon|Dapaongas|Dapaonge|Dapong|da pang|dabawnq|dapa'om|dapa'onga|dapangu|dapawng
+Tsévié	6.43	1.21	24	Cevie|Ceviye|Tsevye|Tzevie|ce wei ai|chebie|sebhi|syfyyh|tasevi|tsevi|tsuebie|tswyh
+Aného	6.23	1.59	24	Anechas|Anecho|Anekho|Anerho|Klein-Popo|Little Popo|Petit Popo|a nei huo
+Mango	10.36	0.47	26	N'Zara|Nsara|N’Zara|Sansane-Mangu|Sansanne-Mango|Sanssane-Mango|man ge|mangw|sansane=mango
+Anié	7.75	1.20	25	Ana
+Notsé	6.95	1.17	25	Nouatja|Nuatia|Nuatja|Nuatya|nuo ce|nwsth|nwtsy
+Sinkassé	11.10	0.01	26	Cinkasse|Sankassa|Sankasse|Sinkase
+Tchamba	9.03	1.42	22	Camba|Chamba|Kouboni|Kuboni|chanba|chang ba
+Sotouboua	8.56	0.98	22	suo tu bu a|swtawbwa
+Badou	7.58	0.60	25	Bad|Badu
+Niamtougou	9.77	1.11	23	Niamtugu|Niamtuu|Njamtuu|Nyamtouhou|ni ya mu tu gu|nyamutougu
+Bafilo	9.35	1.27	23	ba fei luo
+Tabligbo	6.58	1.50	24	Awesi|Tablizhbo
+Vogan	6.33	1.53	24	Voga|Woga|Wogan
+Kandé	9.96	1.04	23	Kante|kang dai
+Amlamé	7.47	0.90	25	Emla|a mu la mei
+Blitta	8.32	0.99	22	Bliba|Blibba|Blita|Blita-gare
+Guérin-Kouka	9.69	0.61	23	Gerin-Kuka|Guerin Kuka|Guerin N'Kouka|Guerin-Kouba|Guérin N’Kouka
+Afanyangan	6.48	1.65	24	Afagnagnan|Afangnagan|Afanjaga|Afanya|Afranyanga
+Adéta	7.13	0.73	25
+Pagouda	9.75	1.33	23	Kpagouda
+Tohoun	7.03	1.62	25	Tchouri|Tohou|Tonoun|Tun
+Elavagnon	7.28	0.72	25	Elawagnon
+Kouniohou	7.67	0.80	25	Kougnohou
+Danyi-Apéyémé	7.20	0.70	25/2597444
+Mandouri	10.85	0.82	26	Manduri|man du li|mandwry|sora
+Agou Gadzépé	6.88	0.73	25
+Kévé	6.43	0.93	24
+Tandjouaré	10.66	0.20	26

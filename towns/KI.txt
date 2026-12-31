@@ -1,0 +1,53 @@
+=01	Gilbert Islands
+=01/AK	Aranuka
+=01/AM	Abemama
+=01/AO	Arorae
+=01/BT	Butaritari
+=01/ME	Marakei
+=01/MN	Makin
+=01/NI	Nikunau
+=01/NO	Nonouti
+=01/TM	Tamana
+=01/TR	Tabiteuea
+=01/TW	Tarawa
+=02	Line Islands
+=02/KT	Kiritimati
+=02/TU	Tabuaeran
+=03	Phoenix Islands
+Tarawa	1.33	172.98	01/TW	Juzhnaja Tarava|South Tarawa|Sued-Tarawa|Süd-Tarawa|Tarava|Tarawa Sud|Tarawa do Sul|Tarawa-Sud|Zuid-Tarawa|namtalawa|sauseutalawa|talawa
+Betio Village	1.36	172.92	01/TW	Betio
+Bikenibeu Village	1.37	173.12	01/TW
+Teaoraereke Village	1.33	173.01	01/TW
+Bairiki Village	1.33	172.98	01/TW
+Eita Village	1.36	173.08	01/TW
+Bonriki Village	1.38	173.14	01/TW
+Temaiku Village	1.36	173.16	01/TW
+Tabwakea Village	2.02	-157.49	02/KT
+Makin Village	3.36	172.98	01/MN
+London Village	1.98	-157.48	02/KT
+Banraeaba Village	1.35	173.03	01/TW
+Nawerewere Village	1.36	173.14	01/TW
+Ambo Village	1.35	173.04	01/TW
+Buota Village	1.39	173.13	01/TW
+Banana	1.97	-157.39	02/KT
+Banana Village	1.98	-157.37	02/KT
+Rawannawi Village	2.05	173.26	01/ME
+Taborio Village	1.36	173.05	01/TW
+Rungata	-1.34	176.44	01/NI
+Abarao Village	1.36	173.11	01/TW
+Taborio Village	1.52	173.00	01/TW
+Eita Village	-1.18	174.73	01/TR
+Nanikai Village	1.33	173.00	01/TW
+Roreti Village	-2.66	176.83	01/AO
+Toboiaki Village	-0.74	174.45	01/NO
+Kuma Village	3.17	172.96	01/BT
+Rotuma Village	-0.63	174.41	01/NO
+Buariki Village	1.61	172.96	01/TW
+Tabiang Village	0.49	173.83	01/AM
+Utiroa	-1.21	174.76	01/TR
+Bakaka Village	-2.50	175.98	01/TM
+Kiebu Village	3.32	172.97	01/MN
+Matang Village	-0.67	174.45	01/NO
+Tanaeang Village	-1.14	174.68	01/TR
+Buariki Village	0.18	173.64	01/AK
+Napari Village	3.91	-159.39	02/TU

@@ -1,0 +1,78 @@
+=10346796	George Town
+=10375968	West Bay
+=10375969	Bodden Town
+=10375970	North Side
+=10375971	East End
+=10375972	Sister Island
+George Town	19.29	-81.37	10346796	Corctaun|Dzhordzh Taun|Dzhordzhtaun|Dzordz Taun|Dzordztaun|Dzordztaunas|George Town pa Caymanoyane|George Town på Caymanøyane|Georgetown|Georgurbo|Tzortz Taoun|cxrc thawn
+West Bay	19.38	-81.39	10375968	Chygysh Chokusu|Khalichi Garb|West End|Zapadnyj zaliv|khlyj alghrb|khlyj ghrb|oyesta be|uesutobei|vaisata be|vesta be
+Bodden Town	19.28	-81.25	10375969	Bodden|Boddentaun|Shakhri Boddan|badn tawn|bodana ta'una|bodena ta'una|bodeni ketema|bwdn tawn
+Channel Land	19.34	-81.22	00
+Midland Acres	19.30	-81.22	00
+Further Ground	19.34	-81.20	00
+The Mountain	19.33	-81.20	00
+North Sound Estates	19.29	-81.30	00
+Breakers	19.30	-81.20	00
+Frank Sound	19.30	-81.18	00
+Whitehall Estates	19.31	-81.38	00	Whitehall Estate
+North Ward	19.28	-81.27	00
+Pedro	19.28	-81.27	00
+Lower Valley	19.28	-81.28	00
+Brinkleys	19.35	-81.24	00
+Driftwood Village	19.35	-81.25	00
+Hutland	19.35	-81.21	00
+Old Man Bay	19.34	-81.18	00	Old Man Village
+Newlands	19.29	-81.30	00	Newland
+Savannah Acres	19.28	-81.30	00
+Ally Land	19.34	-81.12	00
+Cayman Palms	19.28	-81.27	00
+Saint James	19.27	-81.29	00
+Savannah	19.28	-81.30	00
+Omega Gardens	19.29	-81.33	00
+Belford Estates	19.28	-81.25	00
+Pease Bay	19.29	-81.24	00
+Prospect Park	19.28	-81.33	00
+Spotts	19.27	-81.31	00
+Red Bay Estate	19.29	-81.34	00	Red Bay
+Tropical Gardens	19.29	-81.35	00
+Prospect	19.28	-81.33	00
+Breezy Castle	19.30	-81.36	00
+Rock Hole	19.30	-81.38	00
+Gun Bay	19.31	-81.09	00	Gun Bay Village
+Half Moon Bay	19.30	-81.15	00
+Dog City	19.31	-81.38	00
+Half Way Pond	19.29	-81.37	00
+Blakes	19.30	-81.10	00
+High Rock	19.29	-81.13	00
+High Rock Estates	19.30	-81.15	00
+Upper Land	19.36	-81.39	00
+Sand Bluff	19.32	-81.09	00
+Colliers	19.34	-81.09	00
+Botabano	19.38	-81.38	00
+Battle Ground	19.38	-81.39	00
+Birch Tree Hill	19.38	-81.40	00
+Dusty Place	19.38	-81.40	00
+Mount Pleasant	19.38	-81.39	00
+The Common	19.38	-81.40	00
+Water Ground	19.38	-81.40	00
+Coral Gables	19.37	-81.41	00
+Vicksville	19.38	-81.42	00
+Town Hall Crescent	19.37	-81.41	00
+Old Stores	19.39	-81.39	00
+Seven Miles	19.33	-81.38	
+Hell	19.38	-81.41	00
+North Side	19.35	-81.21	10375970
+East End	19.30	-81.12	10375971
+Molusca Heights	19.73	-79.79	00
+The Moorings	19.73	-79.78	10375972
+Tibbetts Turn	19.73	-79.78	00
+Watering Place	19.74	-79.78	00
+Half Way Ground	19.72	-79.82	00
+Creek	19.74	-79.77	00
+Rum Point	19.36	-81.26	
+Battle Ground	19.74	-79.76	00
+Spot Bay	19.75	-79.75	00
+Banksville	19.70	-79.85	10375972
+Foster Land	19.74	-79.74	00
+Frenchman’s Fort	19.69	-79.88	10375972	Frenchman's Fort
+Little Cayman	19.66	-80.11	10375972

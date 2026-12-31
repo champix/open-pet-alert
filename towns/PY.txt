@@ -1,0 +1,347 @@
+=01	Alto Paraná Department
+=01/1001	Ciudad Del Este
+=01/1002	Presidente Franco
+=01/1004	Dr. Juan Leon Mallorquin
+=01/1006	Itakyry
+=01/1008	Ñacunday
+=01/1009	Yguazu
+=01/1010	Los Cedrales
+=01/1013	Santa Rita
+=01/1014	Naranjal
+=01/1016	Minga Pora District
+=01/1018	San Alberto
+=02	Amambay Department
+=02/1301	Pedro Juan Caballero
+=02/1302	Bella Vista
+=02/1303	Capitan Bado
+=04	Caaguazú Department
+=04/0501	Coronel Oviedo
+=04/0502	Caaguazu
+=04/0503	Carayao
+=04/0504	Cecilio Baez
+=04/0505	Santa Rosa Del Mbutuy
+=04/0506	Dr. Juan Manuel Frutos
+=04/0507	Repatriacion
+=04/0508	Nueva Londres
+=04/0509	San Joaquin
+=04/0510	San Jose De Los Arroyos
+=04/0511	Yhu
+=04/0512	J Eulogio Estigarribia
+=05	Caazapá
+=05/0601	Caazapa
+=05/0602	Abai
+=05/0603	Buena Vista
+=05/0606	Maciel
+=05/0607	San Juan Nepomuceno
+=05/0609	Fulgencio Yegros
+=05/0610	Yuty
+=06	Central Department
+=06/1101	Aregua
+=06/1102	Capiata
+=06/1104	Guarambare
+=06/1105	Ita
+=06/1106	Itaugua
+=06/1107	Lambare
+=06/1108	Limpio
+=06/1110	Mariano Roque Alonso
+=06/1111	Nueva Italia
+=06/1112	Ñemby
+=06/1113	San Antonio
+=06/1114	San Lorenzo
+=06/1115	Villa Elisa
+=06/1116	Villeta
+=06/1117	Ypacarai
+=07	Concepción
+=07/0101	Concepcion
+=07/0102	Belen
+=07/0103	Horqueta
+=07/0105	San Carlos
+=07/0106	San Lazaro
+=07/0107	Yvy Ya´U
+=08	Cordillera Department
+=08/0301	Caacupe
+=08/0302	Altos
+=08/0303	Arroyos Y Esteros
+=08/0304	Atyra
+=08/0305	Caraguatay
+=08/0306	Emboscada
+=08/0307	Eusebio Ayala
+=08/0308	Isla Pucu
+=08/0309	Itacurubi De La Cordillera
+=08/0314	Piribebuy
+=08/0315	Primero De Marzo
+=08/0316	San Bernardino
+=08/0317	Santa Elena
+=08/0318	Tobati
+=08/0319	Valenzuela
+=10	Guairá
+=10/0401	Villarrica
+=10/0403	Mauricio Jose Troche
+=10/0404	Coronel Martinez
+=10/0405	Felix Perez Cardozo
+=10/0408	Itape
+=10/0409	Iturbe
+=10/0411	Mbocayaty
+=10/0412	Natalicio Talavera
+=10/0413	Ñumi
+=11	Itapúa
+=11/0701	Encarnacion
+=11/0702	Bella Vista
+=11/0703	Cambyreta
+=11/0705	Capitan Miranda
+=11/0707	Carmen Del Parana
+=11/0709	Carlos Antonio Lopez
+=11/0710	Natalio
+=11/0712	General Artigas
+=11/0713	General Delgado
+=11/0714	Hohenau
+=11/0715	Jesus
+=11/0717	Obligado
+=11/0718	Mayor Otaño
+=11/0719	San Cosme y Damian
+=11/0720	San Pedro Del Parana
+=11/0722	Trinidad
+=11/0723	Edelira
+=11/0724	Tomas Romero Pereira
+=11/0726	La Paz
+=11/0728	San Juan del Parana
+=11/0729	Pirapo
+=11/0730	Itapua Poty
+=12	Misiones Department
+=12/0801	San Juan Bautista
+=12/0802	Ayolas
+=12/0805	San Patricio
+=12/0806	Santa Maria
+=12/0807	Santa Rosa
+=12/0808	Santiago
+=12/0809	Villa Florida
+=13	Ñeembucú Department
+=13/1201	Pilar
+=13/1203	Cerrito
+=13/1205	General Diaz
+=13/1209	Los Laureles
+=13/1211	Paso De Patria
+=13/1215	Villa Oliva
+=15	Paraguarí
+=15/0901	Paraguari
+=15/0902	Acahay
+=15/0903	Caapucu
+=15/0905	Carapegua
+=15/0907	La Colmena
+=15/0908	Mbuyapey
+=15/0909	Pirayu
+=15/0910	Quiindy
+=15/0911	Quyquyho
+=15/0913	Sapucai
+=15/0915	Yaguaron
+=15/0916	Yvycui
+=15/0917	Yvytimi
+=16	Presidente Hayes
+=16/1502	Benjamin Aceval
+=16/1504	Villa Hayes
+=16/1505	Nanawa
+=17	San Pedro Department
+=17/0201	San Pedro Del Ykuamandiyu
+=17/0202	Antequera
+=17/0203	Chore
+=17/0204	General Elizardo Aquino
+=17/0205	Itacurubi Del Rosario
+=17/0206	Lima
+=17/0207	Nueva Germania
+=17/0208	San Estanislao
+=17/0209	San Pablo
+=17/0211	Union
+=17/0213	Villa Del Rosario
+=17/0215	Yataity Del Norte
+=17/0216	Guajayvi
+=17/0217	Capiibary
+=19	Canindeyú
+=19/1401	Saltos Del Guaira
+=19/1402	Corpus Christi
+=19/1403	Curuguaty
+=19/1404	Villa Ygatimí
+=19/1409	La Paloma
+=19/1410	Nueva Esperanza
+=22	Asuncion
+=22/0000	Asuncion
+=23	Alto Paraguay
+=23/1701	Fuerte Olimpo
+=23/1704	Bahia Negra
+=23/1705	Carmelo Peralta
+=24	Boquerón Department
+=24/1602	Mariscal Estigarribia
+=24/1604	Filadelfia
+=24/1605	Loma Plata
+Asunción	-25.29	-57.65	22/0000	Asounsion|Asounsyon|Asounthion|Assumptio|Assuncao|Assuncion|Asunciono|Asuns'jon|Asuns'on|Asunsaun|Asunsion|Asunsjon|Asunsjona|Asunsjonas|Asunson|Asunsyon|Asunsyun|Gunung Berapi Asuncion|La Muy Noble y Leal Ciudad de Nuestra Senora Santa Maria de la Asuncion|Nuestra Senora Santa Maria de la Asuncion|Paraguay|acunciyon|asnshn|asunshion|asunsioni|asunsiyona|asusi'ona|aswnsywn|xa sun si xxng|ya song sen
+Ciudad del Este	-25.50	-54.65	01/1001	Bandar del Este|Ciudad Presidente Stroessner|Kota del Este|Presidente Stroessner|Puerto Presidente Stroessner|S'judad-del'-Ehste|S'judad-del'-Este|Sijudad del Este|Siudad del Este|Sjudad Del Este|Syudad del Este|dong fang shi|si'udada dela aisate|si'udada dela este|siudadeudel-eseute|siw dad del xe s te|sywdad dl asth|sywdad dyl asth
+San Lorenzo	-25.34	-57.51	06/1114	San Lorensas|San Lorenso|San Lorenzo del Campo Grande|San-Lorenso|san lwrynzw|sheng luo lun suo|sn lwrnzw  paragwyh
+Capiatá	-25.36	-57.45	06/1102	Capista|Kap'jata|Kapiata|Kapijata|Kapjata|ka pi ya ta|kapyata
+Lambaré	-25.35	-57.61	06/1107	lambale|lambarh|lambary|lan ba lei|ranbare
+Fernando de la Mora	-25.34	-57.52	06/1114	Fernando-de-la-Mor|fei er nan duo de la mo la|frnandw dla mwra|fyrnandw dy la mwra|pernando-de-la-mora
+Limpio	-25.17	-57.49	06/1108	Tapua
+Nemby	-25.39	-57.54	06/1112	San Lorenzo de la Frontera
+Pedro Juan Caballero	-22.55	-55.74	02/1301	Pedro Chuan Kabaljeras|Pedro Huan Kabaljero|Pedro Khuan Kabalero|Pedro-Khuan-Kabal'ero|bydrw khwan kabalyyrw|pdrw khwan kabalrw|pedaro ju'ana kaibalero|pedeulohuankabayelo|pedro ju'ana kaibelero|pedro juyana kabalero|pei de luo hu an ka wa lie luo
+Encarnación	-27.33	-55.87	11/0701	Ehnkarnas'on|Encarnacao|Enkarnas'jon|Enkarnasi|Enkarnasion|Enkarnasiyon|Enkarnasjonas|ainakaranesana|ankaransywn|ankarnasywn|en ka na xi weng|enakaranesana
+Mariano Roque Alonso	-25.21	-57.53	06/1110	Colonia Mariano Roque Alonso|Colonia Roque Alonso
+Itauguá	-25.39	-57.35	06/1106	Itaugva|Ytaygua|aytaywgwa|yi tao gua
+Villa Elisa	-25.37	-57.59	06/1115	Colonia Eliza
+Villa Hayes	-25.09	-57.53	16/1504	New Bordeaux|Nueva Burdeos|Remanzo|Vil'ja-Ajes|Villa Occidental|bhila heyesa|fyla hayz|vila hayisi|vila heyasa|vila heza|wyla hyz
+Caacupé	-25.39	-57.14	08/0301	Kaakupe|ka ku pei|kakupe|kakwby|kayakwph
+San Antonio	-25.42	-57.55	06/1113
+Caaguazú	-25.47	-56.02	04/0502
+Presidente Franco	-25.56	-54.61	01/1002	Puerto Presidente Franco
+Coronel Oviedo	-25.45	-56.44	04/0501	Ajos|Koronel Ovjedas|Koronel Ovyedo|Koronel'-Ov'edo|ao wei duo shang xiao zhen|kolonel-obiedo|koronela obhiyedo|koronela ovi'edo|kwrwnl awwydw|kwrwnyl awfyydw|kwrwnyl awwydw
+Concepción	-23.40	-57.43	07/0101	Conceicao|Konseps'on|Konsepsi|Konsepsjonas|Konsepsyon|Kontsepsyon|Villa Concepcion|kanasepasana|kanasepasiyana|knspshn|knspsywn|konasepsana
+Villarrica	-25.75	-56.44	10/0401	Vil'jarrika|Vil'jaryka|Viljarika|Villa Rica|Villarrica del Espiritu Santo|Villarrika|bhilararika|bi ya li ka|bijarika|biyalika|fylaryka|vilararika
+Doctor Juan Eulogio Estigarribia	-25.37	-55.70	04/0512	Colonia General Alfredo Stroessner|J. E. Estigarribia|Juan Eulogio Estigarribia
+Villeta	-25.51	-57.57	06/1116	Villa Villeta
+Pilar	-26.86	-58.31	13/1201	Pilaras|Villa Pilar|bylar|pi la er|pilara|pillaleu|piraru|pylar
+Yby Yaú	-22.97	-56.54	07/0107
+Caazapá	-26.20	-56.37	05/0601	Kaasapa|Kaazapa|ka sa pa|ka'ajapa|kaazaba|kasapa
+Filadelfia	-22.34	-60.03	24/1604	Colonia Filadelfia|Filadel'fija|Filadelfija|Filadelfio|Filadelfiya|Philadelphia|Philadelphie|firaderufia|fyladlfya|philadelaphi'a|philadelaphiya|philadelphiya
+Itá	-25.50	-57.37	06/1105
+San Juan Bautista	-26.67	-57.14	12/0801	San-Khuan-Bautista|saina ju'ana ba'utisata|saina ju'ana botista|san jwan batsta|san khwan bawtysta|sana juyana ba'utista|sanfanbautisuta
+Loma Plata	-22.38	-59.84	24/1605	Aldea Loma Plata
+Nueva Esperanza	-24.51	-54.86	19/1410
+Ayolas	-27.38	-56.84	12/0802	Juan de Ayolas
+Santa Rita	-25.80	-55.09	01/1013
+Colonia General Alfredo Stroessner	-25.36	-55.71	04/0512
+San Pedro de Ycuamandyyú	-24.09	-57.09	17/0201	San Pedro|San Pedro de Ykuamandyju|San-Pedro-de-Jkuamandijju|saina pedaro di yaku'amadiyu|saina pedro de yaku'amandiu|san bydrw dy ykwamandyw|san pdrw dy akwamndyw|sana pedro di ikuyamandi'u|sanpedorodeikuamandiu
+Areguá	-25.31	-57.38	06/1101	aregu'a|areguya|aregva|arygwa|aryjwa
+San Isidro de Curuguaty	-24.47	-55.69	19/1403	Curuguaty|Villa Curuguaty
+Horqueta	-23.34	-57.05	07/0103
+Lima	-23.88	-56.48	17/0206
+Piribebuy	-25.46	-57.04	08/0314
+Paraguarí	-25.62	-57.15	15/0901	Paragvari|Paraqvari|ba la gua li|barajwary|palagwali|paragu'ari|paragwary|paragwry|pyaraguyari
+Tobatí	-25.26	-57.08	08/0318	Tobaty
+Ypacarai	-25.41	-57.29	06/1117	Ipacarai|Ypacaray
+Capitán Bado	-23.27	-55.54	02/1303
+Guarambaré	-25.49	-57.46	06/1104
+Eusebio Ayala	-25.38	-56.96	08/0307	Barrero Grande
+San Juan Nepomuceno	-26.11	-55.94	05/0607
+Benjamín Aceval	-25.00	-57.55	16/1502	Colonia Aceval|Colonia Benjamin Aceval
+Doctor Juan León Mallorquín	-25.43	-55.25	01/1004	Caarendy|Colonia Doctor Juan Leon Mallorquin|Colonia J.L. Mallorquin|Doctor J. Leon Mallorquin|J. Leon Mallorquin
+Salto del Guairá	-24.06	-54.31	19/1401	Sal'to-del'-Guajra|Salto del Gvaira|Salto-del'-Guaira|Saltos de Guaira|sa er tuo de er gua|salato dela gu'a'ira|salato dela guya'ira|salto dela gu'a'ira|saltodelgwaila|saltw dl gwayra|saltw dyl gwayra|saltw dyl jwayra
+Santa Rosa	-26.89	-56.85	12/0807	Santa Rosa Misiones|Santa Rosa de Lima|Santa Rosa de la Misiones
+Yaguarón	-25.56	-57.29	15/0915	Jaguaron|Yaquaron|nhr jaghwaraw|nhr jajwaraw|ya gua long|ya song sen|ygrwn
+Repatriación	-25.54	-55.99	04/0507	Colonia Repatriacion
+Obligado	-27.06	-55.63	11/0717	Colonia Doctor Pastor Obligado
+Emboscada	-25.12	-57.35	08/0306
+Carapeguá	-25.76	-57.25	15/0905
+San Pedro del Paraná	-26.83	-56.21	11/0720
+Bella Vista	-22.12	-56.52	02/1302	Bella Vista Norte
+Colonia Menno	-22.37	-59.82	24/1605
+Nanawa	-25.28	-57.70	16/1505	Nanawua
+Tomás Romero Pereira	-26.53	-55.26	11/0724	Arquitecto Tomas Romero Pereira
+Puerto Vallemí	-22.16	-57.95	07/0106	Puerto Valle-Mi|Vallemi
+Hohenau	-27.07	-55.64	11/0714	Colonia Hohenau
+Quiindy	-25.98	-57.23	15/0910	Quyyndy
+Puerto Rosario	-24.44	-57.14	17/0213	Oculto|Puerto Villa del Rosario
+San José de los Arroyos	-25.53	-56.73	04/0510	San Jose
+San Alberto	-24.97	-54.90	01/1018
+Doctor Juan Manuel Frutos	-25.38	-55.83	04/0506
+Yuty	-26.61	-56.25	05/0610
+Atyrá	-25.28	-57.17	08/0304
+Altos	-25.26	-57.25	08/0302
+Puerto Mayor Otaño	-26.40	-54.70	11/0718
+San Bernardino	-25.31	-57.30	08/0316
+Ybycuí	-26.02	-57.02	15/0916
+Iturbe	-26.06	-56.48	10/0409
+Carmelo Peralta	-21.68	-57.91	23/1705
+La Paloma del Espíritu Santo	-24.13	-54.61	19/1409
+Carmen del Paraná	-27.22	-56.15	11/0707
+General Artigas	-26.93	-56.22	11/0712
+Katueté	-24.25	-54.76	19/1409
+Pirayú	-25.48	-57.24	15/0909
+Fram	-26.98	-55.88	11/0726
+Itacurubí del Rosario	-24.54	-56.82	17/0205
+Itacurubí de la Cordillera	-25.46	-56.85	08/0309
+Capiibary	-24.73	-56.02	17/0217
+Yguazú	-25.46	-55.00	01/1009
+Acahay	-25.91	-57.11	15/0902
+Itakyry	-24.98	-55.15	01/1006
+Abaí	-26.04	-55.95	05/0602
+General Elizardo Aquino	-24.45	-56.90	17/0204
+Nueva Italia	-25.61	-57.47	06/1111
+Trinidad	-27.13	-55.71	11/0722
+Colonia Neuland	-22.67	-60.12	24/1602
+Villa Ygatimí	-24.12	-55.64	19/1404
+Los Cedrales	-25.66	-54.72	01/1010
+Antequera	-24.09	-57.20	17/0202
+La Colmena	-25.89	-56.84	15/0907
+Puerto Bahía Negra	-20.23	-58.17	24
+Jesús	-27.06	-55.74	11/0715
+Capitán Miranda	-27.22	-55.80	11/0705
+Fuerte Olimpo	-21.04	-57.87	23/1701
+Carayaó	-25.20	-56.40	04/0503
+Arroyos y Esteros	-25.06	-57.10	08/0303
+General Eugenio A. Garay	-20.52	-62.13	24/1602
+Tacuatí	-23.46	-56.74	17
+Colonia Mauricio José Troche	-25.57	-56.28	10
+Bella Vista	-27.05	-55.57	11/0702
+Villa Florida	-26.41	-57.12	12
+Mbocayaty	-25.72	-56.42	10/0411
+Caapucú	-26.24	-57.18	15/0903
+Natalio	-26.76	-55.14	11/0710
+Guajayvi	-24.53	-56.40	17/0216
+San Cosme y Damián	-27.32	-56.33	11/0719
+Mbuyapey	-26.22	-56.76	15/0908
+Naranjal	-25.97	-55.19	01/1014
+Santiago	-27.14	-56.77	12/0808
+Santa María	-26.78	-56.94	12/0806
+Yhú	-25.06	-55.92	04/0511
+Colonia San Lorenzo	-26.49	-54.80	11/0709
+Doctor Cecilio Báez	-25.07	-56.24	04/0504
+Sapucaí	-25.67	-56.95	15/0913
+Natalicio Talavera	-25.65	-56.31	10/0403
+Minga Porá	-24.88	-54.93	01/1016
+Pirapó	-26.86	-55.54	11/0729
+San Joaquín	-25.03	-56.04	04/0509
+Edelira	-26.77	-55.28	11/0723
+Unión	-24.81	-56.52	17/0211
+Itapé	-25.85	-56.61	10/0408
+Caraguatay	-25.24	-56.83	08/0305
+Belén	-23.47	-57.26	07/0102
+Buena Vista	-26.19	-56.08	05/0603
+Independencia	-25.69	-56.27	10/0412
+General José María Delgado	-27.09	-56.52	11/0713
+Isla Pucú	-25.31	-56.90	08/0308
+San Patricio	-26.98	-56.83	12/0805
+Carlos Antonio López	-26.40	-54.76	11/0709
+San Juan del Paraná	-27.30	-55.96	11/0728
+Mbutuý	-24.98	-56.31	04/0505
+General Higinio Morínigo	-25.95	-55.92	05/0602
+Yataity del Norte	-24.85	-56.36	17/0215
+Corpus Christi	-24.08	-54.94	19/1402
+Coronel Martínez	-25.76	-56.62	10/0404
+General José Eduvigis Díaz	-27.20	-58.37	13/1205
+San Miguel	-26.54	-57.04	12/0809
+Colonia Nueva Germania	-23.91	-56.70	17/0207
+Capitán Pablo Lagerenza	-19.92	-60.78	23/1704
+Fulgencio Yegros	-26.46	-56.40	05/0609
+Santa Elena	-25.41	-56.80	08/0317
+Cerrito	-27.34	-57.64	13/1203
+Capitán Meza	-27.02	-55.57	11/0702
+Ñacunday	-26.02	-54.77	01/1008
+Ñumi	-25.95	-56.33	10/0413
+Paso de Patria	-27.24	-58.54	13/1211
+Primero de Marzo	-25.15	-56.93	08/0315
+Cambyretá	-27.36	-55.76	11/0703
+Nueva Londres	-25.40	-56.55	04/0508
+Villa Oliva	-26.02	-57.86	13/1215
+Veinticinco de Diciembre	-24.70	-56.55	17/0208
+Quyquyhó	-26.23	-56.99	15/0911
+Laureles	-27.25	-57.46	13/1209
+San Lázaro	-22.11	-57.96	07/0106
+San Carlos del Apa	-22.25	-57.29	07/0105
+Puerto Guaraní	-21.28	-57.92	23/1705
+Nueva Colombia	-25.19	-57.31	08/0306
+San Pablo de Ycuámandyyú	-24.15	-57.07	17/0209
+Itapúa Poty	-26.63	-55.52	11/0730
+Alto Verá	-26.75	-55.77	11/0730
+Valenzuela	-25.59	-56.87	08/0319
+Félix Pérez Cardozo	-25.74	-56.52	10/0405
+Ybytymí	-25.76	-56.80	15/0917
+Maciel	-26.18	-56.47	05/0606
+Chore	-24.19	-56.58	17/0203
+Villa Choferes del Chaco Sub-urbano	-22.47	-60.05	24/1602

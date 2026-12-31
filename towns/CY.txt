@@ -1,0 +1,260 @@
+=01	Ammochostos
+=01/3000	Ammóchostos
+=01/3100	Agía Nápa
+=01/3101	Paralímni
+=01/3102	Derýneia
+=01/3104	Liopétri
+=01/3105	Frénaros
+=01/3110	Avgórou
+=01/3111	Áchna
+=01/3114	Acherítou
+=01/3120	Égkomi
+=01/3136	Tríkomo
+=01/3221	Lefkónoiko
+=01/3345	Leonárisso
+=01/3352	Aigialoúsa
+=01/3356	Rizokárpaso
+=02	Keryneia
+=02/2000	Kerýneia
+=02/2222	Lápithos
+=03	Larnaka
+=03/4000	Lárnaka
+=03/4010	Aradíppou
+=03/4011	Livadia (Larnakas)
+=03/4014	Dromolaxia-Meneou
+=03/4101	Troúlloi
+=03/4102	Voróklini
+=03/4104	Pýla
+=03/4105	Xylotýmvou
+=03/4106	Ormídeia
+=03/4107	Xylofágou
+=03/4108	Pérgamos
+=03/4110	Kíti
+=03/4111	Perivolia (Larnakas)
+=03/4112	Tersefánou
+=03/4120	Mazotós
+=03/4122	Anafotída
+=03/4125	Alethrikó
+=03/4202	Athiénou
+=03/4210	Kalo Chorio (Larnakas)
+=03/4212	Mosfilotí
+=03/4213	Psevdás
+=03/4215	Kórnos
+=03/4300	Zýgi
+=03/4302	Kalavasós
+=03/4304	Choirokoitía
+=03/4306	Maróni
+=03/4309	Kofínou
+=03/4315	Orá
+=04	Nicosia
+=04/1010	Ágios Dométios
+=04/1012	Stróvolos
+=04/1013	Aglantziá
+=04/1021	Lakatámia
+=04/1024	Géri
+=04/1100	Siá
+=04/1101	Mathiátis
+=04/1102	Alámpra
+=04/1107	Dáli
+=04/1108	Lýmpia
+=04/1109	Lythrodóntas
+=04/1209	Klírou
+=04/1210	Aredioú
+=04/1213	Mitseró
+=04/1225	Tséri
+=04/1227	Péra
+=04/1228	Episkopeió
+=04/1229	Psimolófou
+=04/1230	Ergátes
+=04/1232	Páno Defterá
+=04/1233	Káto Defterá
+=04/1243	Kokkinotrimithiá
+=04/1244	Mámmari
+=04/1327	Oroúnta
+=04/1330	Potámi
+=04/1340	Mórfou
+=04/1360	Akáki
+=04/1361	Peristeróna
+=04/1362	Astromerítis
+=04/1368	Méniko
+=04/1404	Kakopetriá
+=04/1406	Galáta
+=04/1410	Korákou
+=04/1411	Evrýchou
+=04/1435	Léfka
+=04/1457	Káto Pýrgos
+=05	Limassol
+=05/5013	Germasógeia
+=05/5020	Páno Polemídia
+=05/5021	Ýpsonas
+=05/5022	Káto Polemídia
+=05/5100	Palódeia
+=05/5120	Mouttagiáka
+=05/5125	Parekklisiá
+=05/5129	Pyrgos
+=05/5211	Erími
+=05/5214	Sotíra
+=05/5222	Avdímou
+=05/5227	Pissoúri
+=05/5304	Páno Kivídes
+=05/5308	Páchna
+=05/5356	Troodos
+=05/5365	Peléndri
+=05/5366	Agrós
+=05/5369	Kyperoúnta
+=06	Pafos
+=06/6010	Geroskípou Municipality
+=06/6011	Koniá
+=06/6020	Chlórakas
+=06/6021	Lémpa
+=06/6022	Émpa
+=06/6023	Tremithoúsa
+=06/6024	Mésa Chorió
+=06/6025	Mesógi
+=06/6026	Tála
+=06/6027	Kissónerga
+=06/6100	Koúklia
+=06/6104	Tími
+=06/6107	Anaríta
+=06/6120	Tsáda
+=06/6122	Stroumpí
+=06/6123	Polémi
+=06/6133	Pégeia
+=06/6230	Páno Panagiá
+=06/6318	Meládeia
+=06/6331	Giólou
+=06/6343	Pólis
+=06/6363	Argáka
+=06/6367	Pomós
+Nicosia	35.17	33.35	04	An Leafcois|Lefkosa|Lefkosha|Lefkosia|Lefkosian|Leucosia|Nekoseje|Nicosea|Nicosia (Lefkosia)|Nicosie|Nicusia|Nikasija|Nikosi|Nikosia|Nikosie|Nikosii|Nikosij|Nikosija|Nikosija osh|Nikosiya|Nikozi|Nikozia|Nikozija|Nikozio|Nikozja|Niqusya|ni ke xi ya|ni kho seiy|nikkeasya|nikkociya|nikojya|nikoshia|nikosi'a|nykwsya|nykwzya|nyqwsya|nyqwsyh
+Limassol	34.68	33.04	05	Lemesos|Lemessus|Leymosun|Limasol|Limasol shaary|Limasolis|Limasolo|Limisso|li ma suo er|li ma sxl|limasala|limasola|limasoli|lymaswl|lymswl|rimasoru
+Larnaca	34.92	33.63	03/4000	Chittim|Citium|Kition|Kitium|Kittim|Kozan|Lapithou|Larnaka|Salina|Salines|la na ka|laleunaka
+Stróvolos	35.15	33.33	04/1012	Istrovolos|Istrovulo|Strovilo|Strovolo
+Famagusta	35.12	33.94	01/3000	Ammochostos|Ammochostus|Ammokhostos|Amokhostos|Fama Augusta|Famagosta|Famagouste|Gazi Magosa|Gazimagusa|Magosa|Magusa|fa ma gu si ta
+Káto Lakatámeia	35.12	33.33	04/1021	Asagi Lakadamya|Asagi Lakatamya|Aşağı Lakadamya|Aşağı Lakatamya|Kato Lakatamia|Kato Lakatamya|Kato Lakkatamia|Lakadamya|Lakatamia|Lakkatamia
+Paphos	34.78	32.42	06	Baf|Gazibaf|Nea Pafos|Nea Paphos|Pafo|Pafos|bafws|pafosu|pafws|paphosa
+Kyrenia	35.34	33.32	02/2000	Cirenia|Girne|Kerineja|Kerinia|Keryneia|Kerynia|Kirenia|Kirenija|Kirinija|Kyrinia pa Kypros|ghrnt|kai li ni ya
+Mórfou	35.20	32.99	04/1340	Guzelkoy|Guzelyurt|Morphou|Omorfo
+Káto Polemídia	34.70	32.99	05/5022	Asagi Binatli|Asagi Polemitya|Aşağı Binatlı|Aşağı Polemitya|Kato Polemidhia|Kato Polemidya|Polemidhia|Polemidia
+Aradíppou	34.95	33.59	03/4010	Aradhippou|Aradip|Aradippu
+Aglantziá	35.15	33.40	04/1013
+Égkomi	35.16	33.88	01/3120	Alasia|Engomi|Enkomi|Tuzla
+Protaras	35.01	34.06	01/3101	Fig Tree Bay|prwtaras|pu luo ta la si|purotarasu
+Germasógeia	34.72	33.08	05/5013	Yermasoya|Yermasoyia
+Pérgamos	35.04	33.71	03/4108	Beyarmudu|Pergama
+Ágios Dométios	35.17	33.34	04/1010	Ayios Dhometios|Dimos Agiou Dometiou
+Dáli	35.02	33.42	04/1107	Dalı|Dhali|Idalion
+Paralímni	35.04	33.98	01/3101	Paralim|Paralımnı
+Géri	35.11	33.42	04/1024	Yeri
+Geroskipou	34.76	32.45	06/6010	Dimos Geroskipou|Geroskipou Municipality
+Léfka	35.11	32.85	04/1435	Lefke|Lefke-Karadag
+Ýpsonas	34.69	32.96	05/5021	Ipsona|Ipsonas
+Dhromolaxia	34.88	33.59	03/4014	Dromolaksia|Dromolaxia|Mor Menekshe|Mormenekse
+Kolossi	34.67	32.93	03	Burciu|Burclu|Kolos|Yunus
+Chlórakas	34.80	32.41	06/6020	Chloraka|Hiloraka|Hloraka|Khlorakas|Klorakas
+Derýneia	35.06	33.96	01/3102	Derinia|Derinkoy|Derinya|Derynia|Dherinia|Yukari Derinya|Yukarı Derinya
+Xylofágou	34.98	33.85	03/4107	Ksilofago|Ksilofagu|Ksilofogo|Xylophaghou|Xylophago|Xylophagou
+Emba	34.81	32.42	06/6022	Empa
+Tséri	35.07	33.32	04/1225	Bilen|Seri|Xeri
+Livádia	34.96	33.63	03/4011	Leivadia|Livadhia|Livadya|Livatia|Livatya|Sazlikoy|Sazlıköy
+Lápithos	35.34	33.17	02/2222	Gilderen|Gildirin|Lapitos|Lapta
+Rizokárpaso	35.60	34.38	01/3356	Dipkarpas|Dipkarpaz|Dipkurpaz|Rizokarpason|Rizokarpasso
+Athíenou	35.06	33.54	03/4202	Athiaenou|Athiænou|Atienu|Atiyenu|Kiracikoy|Kiracıköy
+Kíti	34.85	33.58	03/4110	Cite|Kiti  Cyprus|Kition
+Avgórou	35.04	33.84	01/3110
+Kokkinotrimithiá	35.15	33.20	04/1243
+Ayia Napa	34.98	34.00	01/3100
+Tríkomo	35.29	33.89	01/3136
+Sotíra	34.71	32.86	05/5214
+Ormidhia	34.99	33.78	03/4106
+Trachóni	34.66	32.97	
+Liopétri	35.01	33.89	01/3104
+Páno Polemídia	34.71	32.99	05/5020
+Xylotymbou	35.02	33.74	03/4105
+Frénaros	35.04	33.92	01/3105
+Voróklini	34.98	33.66	03/4102
+Lefkónoiko	35.26	33.73	01/3221
+Mouttagiáka	34.72	33.10	05/5120
+Akáki	35.13	33.13	04/1360
+Lythrodóntas	34.95	33.30	04/1109
+Astromerítis	35.14	33.04	04/1362
+Pégeia	34.88	32.38	06/6133
+Lýmpia	35.00	33.46	04/1108
+Konia	34.79	32.46	06/6011
+Ágios Týchon	34.73	33.14	03
+Peristeróna	35.13	33.08	04/1361
+Áchna	35.06	33.78	01/3111
+Kissonerga	34.82	32.40	06/6027
+Páno Defterá	35.08	33.27	04/1232
+Pólis	35.03	32.43	06/6343
+Kórnos	34.92	33.40	03/4215
+Perivólia	34.83	33.58	03/4111
+Aigialoúsa	35.54	34.19	01/3352
+Acherítou	35.10	33.86	01/3114
+Káto Defterá	35.08	33.28	04/1233
+Mesógi	34.82	32.46	06/6025
+Psimolofou	35.06	33.26	04/1229
+Ergátes	35.05	33.24	04/1230
+Tála	34.84	32.43	06/6026
+Klírou	35.02	33.18	04/1209
+Leonárisso	35.47	34.14	01/3345
+Kyperoúnta	34.94	32.98	05/5369
+Kálo Chorió	34.93	33.54	03/4210
+Erími	34.68	32.92	05/5211
+Pýla	35.00	33.69	03/4104
+Pyrgos	34.74	33.18	05/5129
+Parekklisha	34.75	33.16	05/5125
+Kofínou	34.82	33.39	03/4309
+Kakopetriá	34.99	32.90	04/1404
+Meneou	34.86	33.59	03/4014
+Peléndri	34.90	32.97	05/5365
+Alámpra	34.99	33.40	04/1102
+Káto Pýrgos	35.18	32.69	04/1457
+Mosfilotí	34.95	33.43	03/4212
+Aredioú	35.05	33.20	04/1210
+Mámmari	35.18	33.20	04/1244
+Argáka	35.07	32.49	06/6363
+Pissoúri	34.67	32.70	05/5227
+Troúlloi	35.03	33.62	03/4101
+Psevdás	34.94	33.46	03/4213
+Péra	35.03	33.25	04/1227
+Tsáda	34.84	32.47	06/6120
+Méniko	35.11	33.14	04/1368
+Tersefánou	34.85	33.55	03/4112
+Páchna	34.78	32.79	05/5308
+Páno Léfkara	34.82	33.28	03/4315
+Tími	34.73	32.52	06/6104
+Kouklia	34.71	32.57	06/6100
+Anaríta	34.74	32.53	06/6107
+Agrós	34.92	33.02	05/5366
+Evrýchou	35.04	32.90	04/1411
+Polémi	34.89	32.51	06/6123
+Alethrikó	34.86	33.49	03/4125
+Mazotós	34.80	33.49	03/4120
+Giólou	34.92	32.47	06/6331
+Palodeia	34.75	33.01	05/5100
+Mitseró	35.04	33.12	04/1213
+Páno Kivídes	34.76	32.86	05/5304
+Oroúnta	35.10	33.09	04/1327
+Anafotída	34.82	33.46	03/4122
+Galáta	35.00	32.90	04/1406
+Kalavasos	34.76	33.31	03/4302
+Avdímou	34.69	32.76	05/5222
+Mathiátis	34.96	33.34	04/1101
+Pomós	35.16	32.55	06/6367
+Mesa Chorio	34.81	32.46	06/6024
+Potámi	35.10	33.03	04/1330
+Pano Panagia	34.92	32.63	06/6230
+Siá	34.96	33.39	04/1100
+Maróni	34.76	33.36	03/4306
+Stroumpí	34.89	32.48	06/6122
+Episkopeió	35.04	33.25	04/1228
+Choirokoitía	34.80	33.34	03/4304
+Zýgi	34.73	33.34	03/4300
+Korákou	35.04	32.89	04/1410
+Lempa	34.81	32.41	06/6021
+Koloni	34.75	32.47	06/6010
+Meládeia	34.99	32.51	06/6318
+Geroskípou (quarter)	34.76	32.45	06/6010
+Tróodos	34.92	32.88	05/5356
+Tsada - Tremithousa - Tala (Borders)	34.83	32.45	06/6023

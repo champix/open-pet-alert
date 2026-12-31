@@ -1,0 +1,25 @@
+=MQ	Martinique
+=MQ/972	Martinique
+Fort-de-France	14.60	-61.07	MQ/972	Arx Gallica|Fod Fwans|For d'o Frans|For de Frans|For de Fransas|For-de-Frans|For-nte-Frans|Fordefransa|Fort Royal|Fort Royale|Fort de France|Fort-de-Frans
+Le Lamentin	14.61	-61.00	MQ/972	Lamentin|Le Lamanten|Le Lamenten|Le-Lamanten|lw lmwntn
+Le Robert	14.68	-60.94	MQ/972	Le Rober|Le Romper|Le-Rober|Robert|lh rwbr|lw rwbr
+Sainte-Marie	14.78	-60.99	MQ/972	Bourg de Sainte Marie|Sent-Mari
+Le François	14.62	-60.90	MQ/972	Francois|Le-Fransua
+Ducos	14.58	-60.97	MQ/972
+Saint-Joseph	14.67	-61.04	MQ/972
+La Trinité	14.74	-60.96	MQ/972	Trinite
+Rivière-Pilote	14.49	-60.90	MQ/972	River-Pilot|rybyyr-pylwt
+Le Gros-Morne	14.70	-61.00	MQ/972	Gros-Morne|Gwomon
+Sainte-Luce	14.47	-60.92	MQ/972
+Saint-Esprit	14.55	-60.93	MQ/972	Saint Esprit
+Le Lorrain	14.83	-61.06	MQ/972	Bourg de la Grande Anse|Grande Anse|Lorrain
+Le Marin	14.47	-60.87	MQ/972	Le Maren|Le Marenas|Le-Maren|Marin
+Le Vauclin	14.55	-60.84	MQ/972	Vauclin
+Les Trois-Îlets	14.54	-61.03	MQ/972	Le-Trua-Ile|Trois-Ilets
+Le Morne-Rouge	14.78	-61.14	MQ/972	Le Morne Rouge|Morne-Rouge
+Sainte-Anne	14.43	-60.88	MQ/972
+Saint-Pierre	14.74	-61.18	MQ/972
+Basse-Pointe	14.87	-61.12	MQ/972
+L'Ajoupa-Bouillon	14.82	-61.12	MQ/972
+Grand'Rivière	14.87	-61.18	MQ/972
+Schoelcher	14.62	-61.10	MQ/972

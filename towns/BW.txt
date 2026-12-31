@@ -1,0 +1,168 @@
+=01	Central
+=01/11819291	Bobonong
+=01/7670709	Serowe
+=01/7670710	Palapye
+=03	Ghanzi
+=04	Kgalagadi
+=04/11819290	Hukunsti
+=05	Kgatleng
+=05/7670705	Kgatleng
+=06	Kweneng
+=08	North-East
+=08/11819299	Masungu
+=09	South-East
+=09/7670702	Gaborone
+=10	Ngwaketsi
+=10/11819289	Ngwaketse Central
+=10/11819292	Ngwaketse South
+=10/11819297	Ngwaketse North
+=11	North-West
+=11/11819284	Ngamiland East
+=11/11819296	Ngamiland West
+=12	Chobe
+=12/11819285	Chobe
+=13	City of Francistown
+=14	Gaborone
+=15	Jwaneng
+=16	Lobatse
+=17	Selibe Phikwe
+=18	Sowa Town
+Gaborone	-24.65	25.91	14	Gabaroneh|Gaberones|Gaberones Village|Gaberono|Gaboron|Gaboronas|IGaborone|Nkamporone|Qaborone|gabolone|gaboroni|gabwrwn|gbrwn|gebaroni|goborni|haborone|jabwrwn|jia bai long li|jia bo long li|ka bo rone|kaparoni
+Francistown	-21.17	27.51	13	Francistaun|Fransistaoun|Fransistaun|Frensistaun|Frensistaunas|fransstawn|fransystawn|fransystwwn  bwtswana|fu lang xi si dui|furanshisutaun|peulaensiseutaun|phransisata'una
+Mogoditshane	-24.63	25.87	06	Mogoditsane|Monkontitsane|mo ge di sha nei|mohoditsuane|mwgwdytshan  bwtswana|mwqwdytshan  bwtswana
+Maun	-19.98	23.42	11	Maoun|Maunas|ma weng|ma'una|mawn|mawn  bwtswana
+Molepolole	-24.41	25.50	06	mo lai bo luo lai|mollepollolle|moreporore|mwlbwlwl|mwlpwlwl|mwlpwlwlh|mwlpwlwlh  bwtswana|mwlypwlwl
+Serowe	-22.39	26.71	01	Serooue|Serova|Serove|sai luo wei|selowe|sero'oye|seroue|srwbh|srwwh  bwtswana|syrwy
+Tlokweng	-24.67	25.97	09
+Palapye	-22.55	27.13	01	Palap'e|Palapaye Road|Palape|Palapie|Palapye Road|Palatswe|pa la pei|palapy  bwtswana
+Mochudi	-24.42	26.15	05	Mochudi Village|Mocudis|Motsounti|mo qiu di|mocudi|mwchwdy|mwchwdy  bwtswana|mwtshwdy
+Mahalapye	-23.10	26.81	01	Mahalapje|Mahalatswe|Makhalap'e|Makhalape|ma ha la pei|mahalapyh  bwtswana|mahallapie|maharapie
+Kanye	-24.97	25.33	10	Kan'e|Kane|Kanie|Kanje|ka nei|kan'ye|kanaye|kaniye|kanyh  bwtswana|kanyy|knyy|qnyh
+Selebi-Phikwe	-21.98	27.84	17	Phikwe|Pikwe|Pikwe-Selibe|Selebi|Selebi Pikve|Selebi Pikwe|Selebi-Pikwe|Selebi-Pkhikve|Selempi-Fikoue|Selibe|Selibe Phikwe|Selibe-Phikwe
+Letlhakane	-21.41	25.59	01	Lethakane|Letlhakawe
+Ramotswa	-24.87	25.87	09	Ramocva|Ramoutsa|ramotasava|ramotisiwa|ramotsa'oya|ramotsava|ramotsuwa|ramw tswa|ramwtswa
+Lobatse	-25.22	25.68	16	Lobace|Lobatsi|Lompatse|lobache|luo ba ce|lwbats  bwtswana|robatsue
+Mmopone	-24.57	25.87	06	Mmopane Lands
+Thamaga	-24.67	25.54	06
+Mosopa	-24.77	25.42	10	Moshupa
+Tonota	-21.44	27.46	01	Tonoto
+Bobonong	-21.97	28.44	01	Bahonong|bo bo nong|bwbwnwng  bwtswana|bwbwnwnq  bwtswana
+Gabane	-24.67	25.78	06	Khabane|gaban  bwtswana|ha ba nei|qaban  bwtswana
+Ghanzi	-21.70	21.65	03	Ganzi|Khanzi|Nkanzi|ganizi|ganji|ghanaji|ghanazi|ghanji|ghanzy|ghanzy  bwtswana|gnzy|hang ji
+Jwaneng	-24.60	24.73	15	Dzhvaneng|Jwaneng Township Area|jbanem|jiwanengu|jvanenga|jwanyng|jwanynj
+Tutume	-20.49	27.03	01	tu tu mei|twtwm  bwtswana
+Janeng	-25.42	25.55	09
+Kopong	-24.48	25.88	09	Kopong Villages
+Mmadinare	-21.88	27.75	01/11819291
+Tati Siding	-21.27	27.49	08
+Tshabong	-26.05	22.45	04	Cabongas|Chabong|Tsabong|Tsampon'nk|cha bang|cyabam|tasabonga|tsabonga|tshabwng  bwtswana|tshabwnj|tsuabon
+Metsemotlhaba	-24.55	25.80	06
+Gumare	-19.37	22.16	11
+Shakawe	-18.37	21.84	11	Sakaoue|Shakave|sha ka wei|shakaue|shakaw  bwtswana
+Oodi	-24.57	26.03	09
+Bokaa	-24.45	26.02	05
+Kasane	-17.80	25.16	12	ka sa nei|kasan|kasan  bwtswana
+Borolong	-21.10	27.34	01
+Shoshong	-23.04	26.51	01	Shushong|shao xiong|shwshwng  bwtswana|shwshwnq  bwtswana
+Orapa	-21.31	25.38	01
+Letlhakeng	-24.09	25.03	06	Letlaking
+Nata	-20.22	26.18	01
+Mmankgodi	-24.73	25.65	06
+Lerala	-22.79	27.77	01
+Otse	-25.02	25.73	09	Ootsi|Ootsi Siding
+Kumakwane	-24.66	25.70	06
+Sese	-24.66	24.81	10
+Kang	-23.68	22.79	04
+Lentsweletau	-24.25	25.85	06
+Ramotswa Station/Taung	-24.98	25.68	09/7670702
+Masunga	-20.62	27.45	08	Masungas
+Lotlhakane	-25.09	25.46	10	Lotlakani
+Sefophe	-22.18	27.97	01
+Rasesa	-24.37	26.07	05
+Maitengwe	-20.13	27.21	08
+Mathangwane	-21.00	27.33	01
+Shashe Mooke	-21.19	27.38	01
+Good Hope	-25.47	25.44	10
+Gweta	-20.18	25.23	01
+Mmathete	-25.32	25.27	10
+Sefhare	-23.03	27.47	01
+Chadibe	-21.07	27.35	01
+Tsetsebjwe	-22.42	28.40	01	tstsbyw  bwtswana
+Hukuntsi	-24.00	21.78	04	Choukountsi|Khukunci|Motsana wa Hukuntsi|hakantoshi|hwkwntsy  bwtswana
+Charles Hill	-22.28	20.09	03
+Lenchwe Le Tau	-24.38	25.85	06
+Morwa	-24.44	26.07	05
+Mathambgwane	-20.99	27.33	01
+Ramokgonami	-22.86	27.42	01
+Maunatlala	-22.60	27.63	01
+Manyana	-24.77	25.59	10
+Mopipi	-21.18	24.88	01
+Sua	-20.05	26.20	01
+Sebina	-20.83	27.22	08/11819299
+Sowa	-20.56	26.22	18
+Moijabana	-22.63	26.41	01/7670709
+Letsheng	-22.66	27.22	01
+Mookane	-23.69	26.66	01
+Ratholo	-22.72	27.57	01
+Kalamare	-22.93	26.57	01
+Lorolwana	-25.33	24.49	10/11819292
+Mmathubudukwane	-24.60	26.43	05
+Werda	-25.27	23.28	04
+Machaneng	-23.19	27.49	01
+Khakhea	-24.69	23.49	10
+Dukwe	-20.58	26.42	08
+Khudumelapye	-23.88	24.75	06
+Mathathane	-22.27	28.75	01
+Lehututu	-23.91	21.83	04/11819290
+Mogapi	-22.32	27.83	01
+Artesia	-24.01	26.32	05
+Makobeng	-23.00	27.67	01
+Mosetse	-20.75	26.65	01
+Nokaneng	-19.67	22.27	11
+Gobojango	-21.83	28.73	01
+Salajwe	-23.70	24.72	06
+Pandamatenga	-18.53	25.63	11
+Xumo	-21.17	24.58	01
+Gaphatshwe	-24.57	25.83	06
+Kgomokasitwa	-25.09	25.62	10/11819289
+Mabuli	-25.76	24.56	00
+Makwata	-23.28	27.30	01
+Sehithwa	-20.47	22.72	11
+Nkoyaphiri	-24.63	25.83	06
+Pitseng	-24.69	25.05	10/11819297
+Lokwabe	-24.17	21.83	00
+Ncojane	-23.13	20.30	03
+Tsau	-20.16	22.46	11/11819296
+Mogapinyana	-22.37	27.59	01
+Kurametsi	-23.40	27.07	00
+Pilikwe	-22.80	27.19	01
+Siviya	-20.86	27.68	08/11819299
+Pilane	-24.41	26.09	05/7670705
+Maapi	-22.76	27.35	01
+Magothla	-23.57	27.00	00
+Makaleng	-20.80	27.27	08/11819299
+Mathakola	-22.72	27.31	01/7670710
+Dutlwe	-23.98	23.90	06
+Tamasane	-22.42	27.40	01
+Dekar	-21.53	21.93	03
+Botlhapatlou	-24.03	25.49	06
+Makoba	-23.48	27.12	00
+Tshane	-24.03	21.90	04
+Kalakamate	-20.59	27.31	08
+Kachikau	-18.16	24.50	12/11819285
+Shakgwe	-23.11	27.15	01
+Dumadumana	-24.59	25.87	06
+Boatlaname	-23.60	25.83	00
+Khuis	-26.65	21.84	00
+Kuli	-23.05	20.07	03
+Tlhareselele	-25.51	25.64	10
+Malaka	-22.62	27.33	01
+Galekgatshwane	-24.52	25.81	06
+Mononyane	-24.54	25.77	06
+Mmokolodi	-24.70	25.82	06
+Bonwapitse	-23.04	26.64	01
+Kavimba	-18.07	24.58	12/11819285
+Toteng	-20.38	22.95	11/11819284
+Bokspits	-26.89	20.69	00
+Moremi	-22.57	27.45	01
+Kgaphamadi	-24.54	25.93	06

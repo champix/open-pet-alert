@@ -1,0 +1,45 @@
+=01	Aimeliik
+=02	Airai
+=03	Angaur
+=04	Hatohobei
+=05	Kayangel
+=06	Koror
+=07	Melekeok
+=08	Ngaraard
+=09	Ngarchelong
+=10	Ngardmau
+=11	Ngatpang
+=12	Ngchesar
+=13	Ngeremlengui
+=14	Ngiwal
+=15	Peleliu
+=16	Sonsorol
+Koror	7.34	134.47	06	Coror|Corror|Corrora|Goreor|Goror|Koreor|Koror City|Koror town|Koror village|Kororu|khx rxr|kololeu
+Koror Town	7.34	134.48	06	Little Tokyo
+Medalaii Hamlet	7.34	134.47	06
+Ngerbeched Hamlet	7.33	134.48	06
+Ngerchemai Hamlet	7.35	134.49	06
+Ngermid Hamlet	7.34	134.50	06
+Meyungs Hamlet	7.35	134.46	06
+Kloulklubed	7.04	134.26	15
+Ngerekebesang Hamlet	7.35	134.45	06
+Iyebukel Hamlet	7.35	134.49	06
+Ngerkeseuaol Hamlet	7.34	134.49	06
+Meketii Hamlet	7.35	134.48	06
+Ulimang	7.62	134.64	08
+Idid Hamlet	7.34	134.48	06
+Ikelau Hamlet	7.34	134.48	06
+Mengellang	7.70	134.63	09
+Ngchesar Hamlet	7.47	134.61	12
+Melekeok Village	7.50	134.64	07
+Ngchemiangel	7.45	134.48	01
+Ngerkeai	7.55	134.64	14
+Ngardmau	7.61	134.57	10
+Angaur State	6.91	134.13	03
+Kayangel	8.08	134.72	05
+Imeong Hamlet	7.53	134.53	13
+Ngetkib	7.36	134.51	02
+Tobi Village	3.00	131.12	04
+Sonsorol Village	5.33	132.22	16
+Ngereklmadel	7.49	134.49	11
+Ngerulmud	7.50	134.62	07

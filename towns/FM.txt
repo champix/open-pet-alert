@@ -1,0 +1,115 @@
+=01	Kosrae
+=01/LE	Lelu Municipality
+=01/MA	Malem Municipality
+=01/TA	Tafunsak Municipality
+=01/UT	Utwe Municipality
+=02	Pohnpei State
+=02/KL	Kolonia Municipality
+=02/KP	Kapingamarangi Municipality
+=02/MA	Madolenihm Municipality
+=02/MO	Mokil Municipality
+=02/NG	Sapwuahfik Municipality
+=02/NU	Nukuoro Municipality
+=02/PI	Pingelap Municipality
+=02/SO	Sokehs Municipality
+=03	Chuuk
+=03/DU	Tonoas Municipality
+=03/ET	Ettal Municipality
+=03/FN	Fananu Municipality
+=03/KU	Kuttu Municipality
+=03/LO	Losap Municipality
+=03/LU	Lekinioch Municipality
+=03/MA	Makur Municipality
+=03/MC	Moch Municipality
+=03/MN	Weno Municipality
+=03/MU	Murilo Municipality
+=03/NA	Nema Municipality
+=03/NL	Namoluk Municipality
+=03/NW	Nomwin Municipality
+=03/OO	Onou Municipality
+=03/OP	Oneop Municipality
+=03/OR	Unanu Municipality
+=03/PK	Houk Municipality
+=03/PL	Piis-Emwar Municipality
+=03/PP	Pollap Municipality
+=03/PS	Piherarh Municipality
+=03/PW	Polowat Municipality
+=03/RU	Ruo Municipality
+=03/SA	Satowan Municipality
+=03/TA	Ta Municipality
+=03/TM	Tamatam Municipality
+=03/UL	Onoun Municipality
+=04	Yap State
+=04/EL	Elato Municipality
+=04/ER	Eauripik Municipality
+=04/FP	Faraulep Municipality
+=04/FS	Fais Municipality
+=04/IF	Ifalik Municipality
+=04/LA	Lamotrek Municipality
+=04/NG	Ngulu Municipality
+=04/RM	Rumung Municipality
+=04/SA	Satawal Municipality
+=04/SO	Sorol Municipality
+=04/WE	Weloy Municipality
+Weno	7.45	151.84	03/MN	Moen|Veno|ueno|we no|wei nuo
+Tofol	5.32	163.01	01/LE	Tofola
+Colonia	9.52	138.12	04/WE
+Palikir	6.92	158.16	02/SO	Palakir|Palikyras|Palirik|Pallikir|pa li ji er|pa liki r|pallikileu|parikiru|plyqyr
+Kolonia	6.96	158.21	02/KL	Colonia|Colony|Colony Koronia|Colony Town|Kolonie|Koroni|Koronie|Koronii|Mesieng|Ponape|Ponape Town
+Kolonia Town	6.96	158.21	02/KL	Colony Koronia|Kolonie|Koroni|Koronia|Koronie|Mesenieng|Mesieng|Ponape|Ponape Town
+Lelu	5.33	163.02	01/LE
+Malem	5.29	163.03	01/MA
+Nema	6.99	152.57	03/NA
+Lukunor Village	5.51	153.82	03/LU
+Pulap Village	7.64	149.43	03/PP
+Kuttu Village	5.46	153.46	03/KU
+Moch Village	5.49	153.54	03/MC
+Satowan Village	5.33	153.74	03/SA
+Utwe	5.27	162.98	01/UT
+Nomwin Village	8.43	151.75	03/NW
+Ngatik	5.79	157.16	02/NG
+Onoun	8.58	149.68	03/UL
+Murilo	8.69	152.34	03/MU
+Ifalik Village	7.25	144.45	04/IF
+Satawal Village	7.38	147.03	04/SA
+Oneop Village	5.51	153.71	03/OP
+Fais	9.77	140.52	04/FS
+Eauripik Village	6.68	143.08	04/ER
+Eauripik	6.69	143.04	04/ER
+Elato	7.50	146.17	04/EL
+Ettal	5.58	153.59	03/ET
+Fananu	8.56	151.91	03/FN
+Faraulep	8.59	144.51	04/FP
+Houk	6.69	149.30	03/PK
+Ifalik	7.25	144.44	04/IF
+Kapingamarangi	1.08	154.81	02/KP
+Kuttu	5.45	153.46	03/KU
+Lamotrek	7.49	146.31	04/LA
+Losap	6.89	152.74	03/LO
+Lukunor	5.51	153.82	03/LU
+Madolenihm Municipality Government	6.83	158.30	02/MA
+Makur	8.98	150.13	03/MA
+Moch	5.49	153.54	03/MC
+Mokil	6.69	159.76	02/MO
+Namoluk	5.92	153.15	03/NL
+Ngulu	8.45	137.48	04/NG
+Nomwin	8.43	151.75	03/NW
+Nukuoro	3.84	154.97	02/NU
+Oneop	5.51	153.71	03/OP
+Onou	8.80	150.29	03/OO
+Onoun	8.57	149.69	03/UL
+Piis	6.83	152.70	03/PL
+Pingelap	6.21	160.70	02/PI
+Pisaras	8.57	150.42	03/PS
+Polowat	7.36	149.20	03/PW
+Pulap	7.64	149.43	03/PP
+Rumung	9.62	138.15	04/RM
+Ruo	8.61	152.25	03/RU
+Satawal	7.38	147.03	04/SA
+Satowan	5.33	153.74	03/SA
+Sorol	8.14	140.39	04/SO
+Ta	5.28	153.65	03/TA
+Tafunsak	5.37	162.99	01/TA
+Tamatam	7.54	149.41	03/TM
+Tonoas Municipal Building	7.38	151.88	03/DU
+Unanu	8.75	150.34	03/OR

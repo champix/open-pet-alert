@@ -1,0 +1,387 @@
+=01	Valparaiso
+=01/51	Provincia de Valparaíso
+=01/52	Provincia de Isla de Pascua
+=01/53	Provincia de Los Andes
+=01/54	Petorca Province
+=01/55	Provincia de Quillota
+=01/56	San Antonio Province
+=01/57	Provincia de San Felipe de Aconcagua
+=01/58	Provincia de Marga Marga
+=02	Aysén
+=02/111	Provincia de Coyhaique
+=02/112	Provincia de Aisén
+=02/113	Provincia Capitán Prat
+=02/114	Provincia General Carrera
+=03	Antofagasta
+=03/21	Provincia de Antofagasta
+=03/22	Provincia de El Loa
+=03/23	Provincia de Tocopilla
+=04	Araucania
+=04/91	Provincia de Cautín
+=04/92	Provincia de Malleco
+=05	Atacama
+=05/31	Provincia de Copiapó
+=05/32	Provincia de Chañaral
+=05/33	Provincia de Huasco
+=06	Biobio
+=06/81	Provincia de Concepción
+=06/82	Provincia de Arauco
+=06/83	Provincia de Biobío
+=07	Coquimbo Region
+=07/41	Provincia de Elqui
+=07/42	Provincia de Choapa
+=07/43	Provincia de Limarí
+=08	O'Higgins Region
+=08/61	Provincia de Cachapoal
+=08/62	Provincia de Cardenal Caro
+=08/63	Provincia de Colchagua
+=10	Region of Magallanes
+=10/121	Provincia de Magallanes
+=10/122	Provincia Antártica Chilena
+=10/123	Provincia de Tierra del Fuego
+=10/124	Provincia de Última Esperanza
+=11	Maule Region
+=11/71	Provincia de Talca
+=11/72	Provincia de Cauquenes
+=11/73	Provincia de Curicó
+=11/74	Provincia de Linares
+=12	Santiago Metropolitan
+=12/131	Provincia de Santiago
+=12/132	Provincia de Cordillera
+=12/133	Provincia de Chacabuco
+=12/134	Provincia de Maipo
+=12/135	Provincia de Melipilla
+=12/136	Provincia de Talagante
+=14	Los Lagos Region
+=14/101	Provincia de Llanquihue
+=14/102	Provincia de Chiloé
+=14/103	Provincia de Osorno
+=14/104	Provincia de Palena
+=15	Tarapacá
+=15/11	Provincia de Iquique
+=15/14	Provincia del Tamarugal
+=16	Arica y Parinacota Region
+=16/151	Provincia de Arica
+=16/152	Provincia de Parinacota
+=17	Los Ríos Region
+=17/141	Provincia de Valdivia
+=17/142	Provincia del Ranco
+=18	Ñuble
+=18/161	Provincia de Diguillín
+=18/162	Provincia de Itata
+=18/163	Provincia de Punilla
+Santiago	-33.46	-70.65	12/131	Ciles Santjagas|CiudadSantiago|Sanctiacobi|Sant'jago|Santiago de Chile|Santiago de Xile|Santiago del Cile|Santiago do Chile|Santiago du Chili|Santiago du Ch·ili|Santianko|Santjago|Santjago de Chile|Santjago de Chili|Stgo.|santixako|santiyago|santyaghw|santyagw|santyyagw|sheng de ya ge
+Puente Alto	-33.61	-70.58	12/132	Puehnte-Al'to|shang pu en te
+Maipú	-33.51	-70.77	12/131
+Antofagasta	-23.65	-70.40	03/21	Antafagasta|Antofagast|Antofagasto|Antofaqasta|Antuofagasta|an tuo fa jia si ta|antaphagasta|antofagasuta|antopagaseuta|antophagasta|antwfagasta|antwfaghasta|antwfajasta|antwfakwsta|atophagasata|entofagasta|xan to faka s ta
+Viña del Mar	-33.02	-71.55	01/51	Vin'ja-del'-Mar|Vinea Maris|Vinja del Mar|Vinja del Maras|Vinja-del'-Mar|Vinja-del-Maro|Vinya del Mar|bi ni ya de er ma|binyadelmaleu|fynya dyl mar|wynya dl mar
+Valparaíso	-33.04	-71.63	01/51	Balparaiso|Ciudad de Valparaiso|Dakbayan sa Valparaiso|Val'paraisa|Val'paraiso|Vallis Paradisi|Valparaesos|Valparais|Valparaisas|Valparayso|Waer pa lai suo|bal pa ra xi so|balapara'iso|balpalaiso|balpara'i esa|balparaysw|balparejho|baruparaiso|bhalapara'iso|falbaraysw|valapara'iso|valaparaiso|valpara'iso|valparaijo|valpeyracov|wa er pa lai suo|walparaysw|walparayzw|walprayysw|walprayzw
+Ñuñoa	-33.45	-70.58	12/131	Njunoa|Nun'oa|niu ni ao a|nyunyoa
+San Bernardo	-33.59	-70.70	12/134	San-Bernardo|sheng bei er na duo
+Puerto Montt	-41.47	-72.94	14/101	Ciudad de Puerto Montt|Port Montt|Portus Monttii|Pouerto Mont|Puehrto-Mont|Puerta Muonts|Puerto Mont|Puerto Montas|Puerto-Montt|Puertomonta|Puertomonto|Puertu Montt|bwyrtw mwnt|meng te gang|porato monta|prtw mwnt|pueleutomonteu|puerutomonto|puyerato manta|pwyrtw mwnt|pytrw mwnt|pyurto monta
+Arica	-18.48	-70.30	16/151	Areka|Arika|a li ka|a lie ka|alika|aryka|erika
+Peñalolén	-33.47	-70.53	12/131	Pen'jalolen|pei ni ya luo lun|penyallollen
+Temuco	-38.74	-72.60	04/91	Ciudad Temuco|Temouko|Temukas|Temuko|Temuks|te mu ke|temu ko|temukwe|temyukea|tmwkw|tymwkw
+Concepción	-36.83	-73.05	06/81	Ciudad de Concepcion|Ciudad ti Concepcion|Concepcioun|Conceptio|Kanseps'jon|Koncepciono|Koncepsion|Konsep'sion|Konsepcion|Konseps'jon|Konseps'on|Konsepshon|Konsepsi|Konsepsion|Konsepsjon|Konsepsjona|Konsepsjonas|Konsepsjons|Konsepsjuons|Konsepsyon|kanasepasiyana|kancepciyan|kang sai pu xi weng|kansepsiyan|kansepsiyana|kasepasana|knspsywn  shyly|konsebsion|konsepsi'ona|konsepushion|kwnsbsywn   tshyly|kwnsypshywn|kwnsypsywn|kwnthbthywn  tshyly|kxn sep si xxn|qwnspsywn
+Rancagua	-34.17	-70.74	08/61	Ran'kagoua|Rancaqua|Rankagua|Rankagva|Rankawa|lan ka gua|langkagwa|ranakagu'a|ranakaguya|rangka kwa|ranikagwa|rankagwa|rankajwa
+Quilicura	-33.37	-70.71	12/131	Kilikura|ji li ku la|killikula
+La Pintana	-33.58	-70.63	12/131	La-Pintana|la ping ta na|lapintana
+Iquique	-20.21	-70.15	15/11	Ikike|akwyykyw|akyky|aykykh|aykyky|ikika|yi ji ke
+Talca	-35.42	-71.65	11/71	Tal'ka|Talka|Talkao|ta er ka|talaka|taruka
+Calama	-22.46	-68.92	03/22	Kalama|ka la ma|kala ma|kallama|karama
+Coquimbo	-29.95	-71.34	07/41	Ciudad de Coquimbo|Kokimbas|Kokimbo|Kukimpu|Mkoa wa Coquimbo|ke jin bo|koki m bo|kokinbo|kwkwymbw
+La Serena	-29.91	-71.25	07/41	La-Serena|Laserena|Serena|la sai lei na|la syryna|la syryna  chly|laselena|lasrna|lasyryna|lh srnh
+Talcahuano	-36.72	-73.12	06/81	Tal'kauana|Tal'kauano|Talkahuanas|Talkauano|Talkavano|Talkawanu|ta er ka wa nuo|tal kaxaw no|talkahwanw|tarukawano
+Chillán	-36.61	-72.10	18/161	Chil'jan|Cillan|chiryan|chylan|cilana|cilani|tshylan
+Renca	-33.40	-70.71	12/131	Renka
+Colina	-33.20	-70.67	12/133	Kolina|ke li na|kollina|korina|kwlyna|qwlynh
+Alto Hospicio	-20.27	-70.10	15/11	Al'to-Ospisio|Alto Ospisio|altooseupisio|altw haspykyw|altw hwsbykyw|shang huo si pi xi ao
+Osorno	-40.57	-73.13	14/103
+Valdivia	-39.81	-73.25	17/141	Ciudad de Valdivia|Val'divija|Val'dyvija|Valdeveje|Valdivija|bal di beiy|baldibia|baldybya|barudibia|bhaladibhiya|faldyfya|valadivi'a|valdiviya|wa er di wei ya|waldywya
+Villa Mercedes	-37.40	-71.98	06	Vil'ja Merkedes
+Quilpué	-33.05	-71.44	01/58	Kil'pueh|ji er pu ai|kirupue
+Copiapó	-27.37	-70.33	05/31	Kop'japo|Kopiapo|Kopijapo|Kopjapo|Kuopejapa|Qhupiyapu|ke pi ya bo|kopi'apo|kopiyapo|kwbyabw|kwpyapw|kwpyapw  shyly
+Los Ángeles	-37.47	-72.35	06/83	Angeles|Angelopolis|Ciudad de Los Anjeles|Los Anceles|Los Anjeles|Los-Andzheles|Los-Ankheles|lo sxang heles|loseuanghelleseu|luo sang he lai si|lws ankhls
+San Pedro de la Paz	-36.84	-73.10	06/81	San Pedro de la Pas|San-Pedro-de-la-Pas|Sanpedro de la Pasa|sanpedeulodelapaseu|sheng pei de luo de la pa si|sn pdrw dlapaz
+Punta Arenas	-53.16	-70.91	10/121	Magallanes|Ponta Arenasos|Pounta Arenas|Promontorium Arenosum|Punta Arehnas|Punta Arenasas|Punta-Arenas|Puntaarenasa|bwnta aryns|peng ta a lei na si|pun ta xa renas|punta arenasa|puntaalenaseu|puta arenasa|pwnta arnas|pwnta arynas|pwnta aryns
+Coronel	-37.03	-73.14	06/81	Koronel|Koronel'|ke luo nei er|koroneru|kwrwnl
+Lo Prado	-33.44	-70.73	12/131	Lo-Prado|lopeulado|luo pu la duo
+Curicó	-34.98	-71.24	11/73	Kuriko|ku li ke|ku ri ko|kuliko|kwrykw|kwrykw  shyly
+Lampa	-33.29	-70.88	12/133
+Villa Alemana	-33.05	-71.37	01/58	Vil'ja-Alemana|Vila Alemana|a lai ma na zhen|biyaallemana|wya almana
+San Antonio	-33.59	-71.61	01/56	San-Antonio|sheng an dong ni ao
+Hualpén	-36.79	-73.10	06/81	Gualpencillo|Ual'pen|Ualpen|wa er peng|warupen
+Peñaflor	-33.61	-70.88	12/136	Pen'jaflor
+Chiguayante	-36.93	-73.03	06/81	Chiguajante|chigwayante|qi gua yang te|shyghwanty|shygwanty  shyly
+Ovalle	-30.60	-71.20	07/43	Oval'e|Ovalje|ao wa lie
+Padre Las Casas	-38.76	-72.60	04/91	Padre de las Casas
+Paine	-33.81	-70.74	12/134	Pejn|Villa Alegre de Paine
+Linares	-35.85	-71.59	11/74	li na lei si|linaleseu
+Quillota	-32.88	-71.25	01/55	Kijota|Kil'ota|Kiljota|Kilota|ji yue ta|ki yo ta|kiyota
+Buin	-33.73	-70.74	12/134
+Padre Hurtado	-33.57	-70.81	12/136	Estacion Padre Hurtado|Marruecoa|Marruecos|Padre Huartado
+Melipilla	-33.69	-71.22	12/135	Melipil'ja|Melipila|Mellipilla|mei li pi ya|mellipiya
+Los Andes	-32.83	-70.60	01/53	Andes|Ciudad Los Andes|Los-And|Los-Andes|luo si an di si
+San Felipe	-32.75	-70.73	01/57
+Talagante	-33.66	-70.93	12/136	ta la gan te|tallagante
+Tomé	-36.62	-72.96	06/81	tuo mei
+La Calera	-32.79	-71.20	01/55	Calera|La Kalera|La-Kalera|la ka lai la|la kalyra  chly|lakallela
+Villarrica	-39.29	-72.23	04/91	Vil'jarrika|Vil'jaryka|Vilarika|Viljarika|bi ya li ka|bijarika|biyalika|wylaryka
+Hacienda La Calera	-32.78	-71.22	01/55	Calera
+Lota	-37.09	-73.16	06/81	Lot|luo ta|lwta  shyly|lwth|rota
+Limache	-33.01	-71.26	01/58	li ma qie
+Penco	-36.74	-73.00	06/81	Ciudad de Penco|Penko|Penon|peng ke|pengko|pnqw
+Coyhaique	-45.58	-72.07	02/111	Coihaique|Kojajke|Koyayke|Koyyayke|kayaha'ika|ko'iha'ika|koiaike|koya'ika|kweyihayiqe|kwyayk|kwyaykh|kwyhaykh
+Vallenar	-28.58	-70.76	05/33
+Angol	-37.80	-72.72	04/92	Angol'|Angolis|an ge er|angoru
+San Vicente de Tagua Tagua	-34.44	-71.08	08/61	San Vicente|San Vicente de Taguatagua
+Machalí	-34.18	-70.65	08/61	ma cha li|machalli
+Concón	-32.92	-71.52	01/51	Konkon|kankn  shyly|kong kong|kongkon|kwnkwn
+Castro	-42.47	-73.77	14/102	Kastras|Kastro|ka si te luo shi|kasutoro|qstrw
+Constitución	-35.33	-72.41	11/71	Konstitus'on|Konstitusjon|kanstytsywn  shyly|kong si di tu xi weng|konseutitusion|konsutitoushion|kwnstytsywn
+Ancud	-41.87	-73.82	14/102	An'koud|Ankud|Ankudas|Ankun|an ku de|angkudeu|ankad|ankwd
+Molina	-35.11	-71.28	11/73
+San Javier	-35.60	-71.73	11/74	San Javier de Loncomilla|San Khavijer|San-Khav'er-de-Lonkomil'ja|sanhaibeleu|sheng ha wei er
+San Clemente	-35.54	-71.49	11/71
+Placilla	-33.11	-71.57	01/51	Placilla de Penuelas
+Cauquenes	-35.97	-72.32	11/72	De Cauquenes|Kaukenes|kao ke nei si|kaukeneseu|kaykywnys
+Rengo	-34.41	-70.86	08/61	leng-go|lun ge
+Puerto Varas	-41.32	-72.99	14/101	Puehrto Varas|Puehrto-Varas|Puerto Varasas|Puerto-Varas|ba la si gang|bwyrtw faras|pueleutobalaseu|pwyrtw waras
+Labranza	-38.77	-72.75	04/91
+Santa Cruz	-34.64	-71.37	08/63	Santa-Krus|santakeuluseu|sheng ke lu si
+Lautaro	-38.53	-72.44	04/91
+Chimbarongo	-34.71	-71.04	08/63
+Calbuco	-41.77	-73.13	14/101	Kal'buko|Kallfueko|Kallfüko|ka er bu ke|kalbuko|kalbwkw|karubuko
+Panguipulli	-39.64	-72.33	17/141	Pan'nkipougi|Pangipul'i|banjwybwly|pan ji pu yi|pang-gipu-i|pangi puelli|pangi pülli|pangipuji|pangwyy pwly
+Victoria	-38.23	-72.33	04/92	Viktorija|bigtolia|wei duo li ya
+La Ligua	-32.45	-71.23	01/54	La Ligva|La-Ligua|la li gua|la lyghwa|la lygwa|laligwa|sur de chile
+Curanilahue	-37.48	-73.34	06/82	Kuranilaueh|Kuranilave|ku la ni la wei|kulanillaue|kywranay lahyw|kywranaylahyw  shyly
+Cañete	-37.80	-73.38	06/82
+San Carlos	-36.42	-71.96	18/163	San-Karlos|sankaleulloseu|sheng ka luo si
+Río Bueno	-40.33	-72.96	17/142	Ciudad de Rio Bueno
+Las Animas	-39.81	-73.22	17/141
+Nueva Imperial	-38.74	-72.95	04/91	Nuehva-Imper'jal'|nuebaimpelial|xin di guo zhen
+Chillán Viejo	-36.62	-72.13	18/161
+Longaví	-35.96	-71.68	11/74
+Vicuña	-30.04	-70.71	07/41	Vikun'ja|Vikunija
+Cabrero	-37.03	-72.40	06/83	Carrero
+Mulchén	-37.72	-72.24	06/83	Mul'chen
+Pucón	-39.28	-71.95	04/91	Buscarlo|Pukon|Pukonas|pu kong
+Parral	-36.14	-71.83	11/74	Parralja
+Nacimiento	-37.50	-72.67	06/83
+El Monte	-33.68	-70.98	12/136
+La Unión	-40.29	-73.08	17/142	Ciudad La Union|La-Un'on|la wnywn  chly|la ywnywn|launion
+Tocopilla	-22.09	-70.20	03/23	Tokopil'ja|Tokopila|Tokopilija|tokopiya|tuo ke pi ya|twkwpyla
+Coihueco	-36.63	-71.83	18/163
+Arauco	-37.25	-73.32	06/82	Arauko|a lao ke|alauko|arawkw
+Casablanca	-33.32	-71.40	01/51
+Carahue	-38.71	-73.16	04/91	Carahuo
+Hualqui	-36.97	-72.94	06/81	Gualqui|Ual'ki|Ualki|wa er ji
+Collipulli	-37.95	-72.43	04/92
+Graneros	-34.07	-70.73	08/61	ge la nei luo si|geulaneloseu
+Illapel	-31.63	-71.17	07/42	Il'japel'|Iljapelis|yi ya pei er
+Llaillay	-32.84	-70.96	01/57	Llaillai|Llay-Llay
+San Vicente	-34.43	-71.08	08/61
+Vilcún	-38.67	-72.23	04/91
+Freire	-38.95	-72.63	04/91
+Lebu	-37.61	-73.65	06/82	Ciudad de Lebu|Puerto Lebu|lai bu
+Quintero	-32.79	-71.53	01/51	Kintero|jin te luo|kintelo
+Pitrufquén	-38.99	-72.64	04/91
+Quellón	-43.12	-73.62	14/102	Puerto Quellon
+Loncoche	-39.37	-72.63	04/91
+Purranque	-40.91	-73.16	14/103	Purranke|pu lan ke|pulangke
+Cañete	-37.80	-73.40	06/82	Kan'ete|Kanyete|ka nie te|kanyt
+Los Álamos	-37.63	-73.46	06/82
+Cabildo	-32.43	-71.07	01/54
+Paillaco	-40.07	-72.88	17/141
+Puerto Natales	-51.73	-72.51	10/124	Natales|Pouerto Natales|Puehrto-Natales|Puerto Natalesa|Puerto Natalesas|Puerto-Natales|bwyrtw ntalz|na ta lai si gang|pexrto na tales|porto natals|poyerto natalesa|pueleuto natalleseu
+Curacaví	-33.40	-71.13	12/135	Kurakavi|ku la ka wei|kulakabi|kywrakafay|kywrakafay  shyly
+Los Vilos	-31.91	-71.50	07/42	Los Vilosas|Los-Vilos|loseubilloseu|luo si bi luo si
+Cartagena	-33.55	-71.61	01/56	Cartajena|Carthagene|Kartakhena|ka ta he na|kaleutahena|qrtajnt
+Colbún	-35.69	-71.41	11/74	Kol'bun|ke er wen|kolbun|kwlbwn  shyly|kwlbywn
+Sagrada Familia	-35.00	-71.38	11/73
+Quillón	-36.75	-72.47	18/161
+La Cruz	-32.83	-71.23	01/55
+Traiguén	-38.25	-72.67	04/92	Trajgen|te lai gen|teulaigen
+San Esteban	-32.80	-70.58	01/53
+El Quisco	-33.40	-71.69	01/56	Ehl'-Kisko|ai er ji si ke|elkiseuko
+Puerto Aysén	-45.40	-72.69	02/112	Aisen|Aysen|Ciudad de Aysen|Puerto Aisen
+Pozo Almonte	-20.26	-69.79	15/14
+Batuco	-33.23	-70.81	12/133	Casas de Batuco
+Chicureo	-33.28	-70.65	12/133	Chicu|Chicureo Abajo
+Llanquihue	-41.26	-73.01	14/101	Llankuenwe|Llankünwe
+Caldera	-27.07	-70.82	05/31	Kal'dera|Kaldera|ka er de la|kaldela|kaldyra
+Coelemu	-36.49	-72.70	18/162
+Cunco	-38.93	-72.03	04/91
+Maullín	-41.62	-73.60	14/101
+Teodoro Schmidt	-38.99	-73.09	04/91
+Putaendo	-32.63	-70.72	01/57
+Frutillar	-41.12	-73.06	14/101	Frutillar Alto
+Villa Presidente Frei	-33.46	-70.58	12/131
+Villa Alegre	-35.67	-71.74	11/74
+Gorbea	-39.10	-72.68	04/91
+Mejillones	-23.10	-70.45	03/21	Mekhil'ones|mehiyoneseu|mei xi yue nei si
+Monte Patria	-30.69	-70.96	07/43	Monte Patrija|Monte-Patrija|meng te pa te li ya|montepateulia
+Diego de Almagro	-26.39	-70.05	05/32
+Pichilemu	-34.38	-72.00	08/62	Pichylemu|Picilemas|Picilemo|Picilemu|Pitchilimu|Pitsilemou|Pitsilemu|Pixilemu|Piychillimu|Pychillimu|btshylmw|bytshylymw
+Futrono	-40.13	-72.39	17/142	fu te luo nuo|fywtrwnw|fywtrwnw  shyly|puteuleuno
+La Islita	-33.75	-70.87	12/136	Islita
+Combarbalá	-31.18	-71.00	07/43	Combarabala|Kombarbala|kombaleuballa|kong ba er wa la
+Tucapel	-37.29	-71.95	06/83	Tukapel'|tu ka pei er|tukapel|twkapl
+Santa Bárbara	-37.67	-72.02	06/83	Sta Barbara|Sta. Barbara
+Calle Larga	-32.85	-70.63	01/53
+Catemu	-32.63	-71.03	01/57	Colonia Agricola Catemu
+Salamanca	-31.78	-70.96	07/42	Salaman'ka|Salamanka|Salmantica|sa la man ka|sa lama ngka|salamanaka|sallamangka|slmnqh|syalamenka
+Santa Juana	-37.18	-72.94	06/81
+Isla de Maipo	-33.75	-70.90	12/136
+Dalcahue	-42.38	-73.65	14/102	Dal'kaue|Dal'kaueh|Dalkahue|Dalkawe|Ntalkaoue|da ka wei|dalkahyw|dalkahyw  shyly|dalkaue|daruaue
+Chonchi	-42.62	-73.78	14/102	Chonch|Trongchue|Trongchü|chwnchy  shyly|qiong qi|shwnshy
+Tierra Amarilla	-27.47	-70.26	05/31
+Curacautín	-38.44	-71.89	04/92
+Bulnes	-36.74	-72.30	18/161
+Olmué	-33.00	-71.19	01/58
+Galvarino	-38.41	-72.78	04/91
+El Carmen	-36.29	-72.04	06
+El Carmen	-36.90	-72.03	18/161
+San Francisco de Mostazal	-33.98	-70.71	08/61
+Purén	-38.03	-73.07	04/92
+Requínoa	-34.29	-70.82	08/61
+Lumaco	-38.16	-72.91	04/92
+Saavedra	-38.79	-73.40	04/91	Puerto Saavedra
+Fresia	-41.15	-73.42	14/101
+Yungay	-37.12	-72.02	18/161
+Taltal	-25.41	-70.49	03/21	Ciudad Taltal|Tal'tal'|ta er ta er|tal tal
+Laja	-37.28	-72.71	06/83	La Laja
+Yumbel	-37.10	-72.56	06/83	Jumbel'|yun bei er|ywmbl
+Andacollo	-30.23	-71.09	07/41	Andacolla|Andakol'o|Andakoljas|an da ke yue|andakalw|andakoyo|andakwlw
+San Pedro de Atacama	-22.91	-68.20	03/22	San Pedro de Atakama|San Pedro nte Atakama|San-Pedro-de-Atakama|san pydrw d atakama|sanpedeulodeatakama|sheng pei de luo de a ta ka ma|sn pdrw d atakama
+Pinto	-36.70	-71.89	18/161
+Punitaqui	-30.83	-71.26	07/43
+Algarrobo	-33.37	-71.68	01/56	Al'garrobo|Algarobo|a er jia luo wo|algalobo|algarabw  chyl|algharwbw|arugarobo
+Hijuelas	-32.80	-71.15	01/55	Hijuelas de Conchali|Ichuelasas|Ikhuehlas|ihuellaseu|yi hu ai la si
+San José de la Mariquina	-39.54	-72.97	17/141
+Rauco	-34.93	-71.32	11/73
+Negrete	-37.59	-72.53	06/83
+Pica	-20.49	-69.33	15/14	Pika|Piqa|pi ka
+Los Lagos	-39.86	-72.81	17/141	Lagos|Los-Lagos - Chili
+Canela	-31.58	-70.85	07/42
+El Tabo	-33.46	-71.67	01/56
+Huepil	-37.24	-71.94	06/83
+Nancagua	-34.65	-71.20	08/63
+Chanco	-35.74	-72.53	11/72
+Huasco	-28.47	-71.22	05/33	Guasco|Huaskas|Uasko|uaseuko|wa si ke
+Florida	-36.82	-72.66	06/81	La Florida
+Rinconada de Los Andes	-32.83	-70.69	01/53
+Peumo	-34.39	-71.18	08/61
+Nogales	-32.72	-71.23	01/55
+Ercilla	-38.06	-72.37	04/92
+Las Cabras	-34.29	-71.31	08/61
+Pemuco	-36.98	-72.10	18/161
+Romeral	-34.96	-71.12	11/73
+Quirihue	-36.28	-72.54	18/162
+San Rafael	-35.31	-71.52	11/71
+Pencahue	-35.39	-71.80	11/71
+Los Muermos	-41.40	-73.46	14/101	Muermos
+Pelarco	-35.38	-71.45	11/71
+Quinta de Tilcoco	-34.36	-70.97	08/61	Kinta-de-Til'koko|kintadetilkoko|kun ta de di er ke ke
+Santa María	-32.75	-70.66	01/57
+Lanco	-39.45	-72.77	17/141
+María Elena	-22.34	-69.66	03/23	Oficina Maria Elena
+Doñihue	-34.23	-70.96	08/61	Don'iueh|doniue|duo ni wei|dwnyhyw|dwnyhyw  shyly
+Calera de Tango	-33.62	-70.80	12/136
+Maule	-35.52	-71.69	11/71	Maule - Chili
+Hanga Roa	-27.15	-109.42	01/52	Anga-Roa|Hanaroa|Khanga Roa|Khanga-Roa|an jia luo a|hang-galoa|hanga-roa|hangaroa|hanja rwa|kanka urova
+Codegua	-34.04	-70.67	08/61
+Los Sauces	-37.98	-72.83	04/92
+Teno	-34.87	-71.16	11/73
+Panquehue	-32.77	-70.84	01/57
+Porvenir	-53.30	-70.37	10/123	Ciudad de Porvenir|Parvenir|Porvenir i Chile|bo wei ni er|poleubenileu|porubeniru
+Santo Domingo	-33.64	-71.63	01/56	Rocas de Santo Domingo
+Curarrehue	-39.36	-71.59	04/91
+Renaico	-37.67	-72.58	04/92
+Chépica	-34.73	-71.27	08/63
+Loncura	-32.79	-71.51	01/51
+Freirina	-28.51	-71.08	05/33	Frejrina|fryarayna|fryryna  shyly|fu lei li na|peuleilina
+Contulmo	-38.02	-73.23	06/82
+Coltauco	-34.29	-71.08	08/61
+Puerto Cisnes	-44.75	-72.70	02/112
+San José de Maipo	-33.64	-70.35	12/132	San-Khose-de-Majpo|sanhosedemaipo|sheng he sai de mai bo
+Retiro	-36.05	-71.76	11/74	lei di luo|letilo
+Tiltil	-33.08	-70.93	12/133
+Hualañe	-34.98	-71.80	11/71	Gualane
+Puchuncaví	-32.73	-71.42	01/51
+San Pablo	-40.41	-73.01	14/103
+Ninhue	-36.39	-72.40	18/162
+Pichidegua	-34.35	-71.29	08/61
+Corral	-39.89	-73.43	17/141	Ciudad de Corral|Korral'|Puerto Corral|Valdivia|ke la er|kolal|kwral|kwral  shyly
+Cobquecura	-36.13	-72.79	18/162
+Alto del Carmen	-28.76	-70.49	05/33	Al'to-del'-Karmen|Alto del Caimen|Alto del Karmenas|a tuo de er ka men|altodelkaleumen|altw dl karmn|altw dyl karmn
+Peralillo	-34.48	-71.48	08/63
+Dichato	-36.55	-72.94	06/81
+La Higuera	-29.51	-71.20	07/41
+Paiguano	-30.03	-70.52	07/41
+Empedrado	-35.59	-72.28	11/71
+Villa Alhué	-34.03	-71.10	12/135
+Papudo	-32.51	-71.44	01/54
+Los Laureles	-38.26	-73.06	04
+Puyehue	-40.66	-72.60	17/142
+Cholchol	-38.60	-72.85	04/91
+Cochamó	-41.50	-72.31	14/101
+Antuco	-37.33	-71.67	06/83
+Quilaco	-37.68	-72.00	06/83
+Río Negro	-40.80	-73.22	14/103
+Lonquimay	-38.45	-71.37	04/92
+Perquenco	-38.42	-72.38	04/91
+Chaitén	-42.92	-72.71	14/104
+Yerbas Buenas	-35.75	-71.59	11/74
+San Ignacio	-36.80	-72.03	18/161
+Cochrane	-47.26	-72.57	02/113
+Huara	-20.00	-69.77	15/14
+Putre	-18.20	-69.56	16/152
+Melipeuco	-38.85	-71.69	04/91
+San Nicolás	-36.50	-72.22	18/163
+Olivar	-34.21	-70.82	08/61
+Capitán Pastene	-38.19	-72.99	04/92
+Petorca	-32.25	-70.93	01/54
+Rinconada de Malloa	-34.44	-70.94	08/61
+Chile Chico	-46.54	-71.72	02/114
+Coya	-34.21	-70.53	08
+Nueva Toltén	-39.18	-73.16	04/91
+Lolol	-34.74	-71.61	08/63
+Tirúa	-38.34	-73.49	06/82
+Futaleufú	-43.18	-71.87	14/104
+Marchihue	-34.40	-71.62	08/62
+Palmilla	-34.59	-71.36	08/63
+Pirque	-33.64	-70.57	12/132
+Quilleco	-37.47	-71.98	06/83
+Puerto Williams	-54.93	-67.61	10/122
+Lago Ranco	-40.32	-72.48	17/142
+María Pinto	-33.52	-71.12	12/135
+Paredones	-34.65	-71.90	08/62
+Palena	-43.62	-71.80	14/104
+Colchane	-19.28	-68.64	15/14
+Las Gaviotas	-39.87	-73.19	17/141
+Peor Es Nada	-34.78	-71.04	08/63
+Camiña	-19.31	-69.43	15/14
+La Ensenada	-41.21	-72.54	14/101
+Huentelauquén	-31.58	-71.53	07/42
+Puerto Chacabuco	-45.47	-72.82	02/112
+La Junta	-43.97	-72.41	02/112
+Sierra Gorda	-22.89	-69.32	03/21
+Santa Rosa	-40.18	-72.56	17/141
+San Juan Bautista	-33.64	-78.83	01/51
+Villa Europa	-39.84	-73.24	17/141
+Lago Verde	-44.24	-71.85	02/111
+Baquedano	-23.33	-69.84	03/21
+La Tirana	-20.34	-69.66	15/14
+General Lagos	-17.65	-69.63	16/152
+Camarones	-19.01	-69.87	16/151
+Chanavayita	-20.71	-70.19	15/11
+Baquedano	-20.14	-69.75	15/14
+Matilla	-20.51	-69.36	15/14
+Cuya	-19.16	-70.18	16/151
+Chañaral	-26.34	-70.62	05/32
+Cámeron	-53.64	-69.65	10/123
+Providencia	-33.43	-70.60	12/131
+San Fabián de Alico	-36.52	-71.59	18/163
+Vallenar	-28.52	-70.26	05/33

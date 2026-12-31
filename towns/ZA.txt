@@ -1,0 +1,1055 @@
+=02	KwaZulu-Natal
+=02/DC21	Ugu District Municipality
+=02/DC22	uMgungundlovu District Municipality
+=02/DC23	uThukela District Municipality
+=02/DC24	uMzinyathi District Municipality
+=02/DC25	Amajuba District Municipality
+=02/DC26	Zululand District Municipality
+=02/DC27	uMkhanyakude District Municipality
+=02/DC28	uThungulu District Municipality
+=02/DC29	iLembe District Municipality
+=02/DC43	Sisonke District Municipality
+=02/ETH	eThekwini Metropolitan Municipality
+=03	Free State
+=03/DC16	Xhariep District Municipality
+=03/DC18	Lejweleputswa District Municipality
+=03/DC19	Thabo Mofutsanyana District Municipality
+=03/DC20	Fezile Dabi District Municipality
+=03/MAN	Mangaung Metropolitan Municipality
+=05	Eastern Cape
+=05/BUF	Buffalo City Metropolitan Municipality
+=05/DC10	Sarah Baartman District Municipality
+=05/DC12	Amathole District Municipality
+=05/DC13	Chris Hani District Municipality
+=05/DC14	Joe Gqabi District Municipality
+=05/DC15	OR Tambo District Municipality
+=05/DC44	Alfred Nzo District Municipality
+=05/NMA	Nelson Mandela Bay Metropolitan Municipality
+=06	Gauteng
+=06/DC42	Sedibeng District Municipality
+=06/DC48	West Rand District Municipality
+=06/EKU	Ekurhuleni Metropolitan Municipality
+=06/JHB	City of Johannesburg Metropolitan Municipality
+=06/TSH	City of Tshwane Metropolitan Municipality
+=07	Mpumalanga
+=07/DC30	Gert Sibande District Municipality
+=07/DC31	Nkangala District Municipality
+=07/DC32	Ehlanzeni District
+=08	Northern Cape
+=08/DC45	John Taolo Gaetsewe District Municipality
+=08/DC6	Namakwa District Municipality
+=08/DC7	Pixley ka Seme District Municipality
+=08/DC8	Siyanda District Municipality
+=08/DC9	Frances Baard District Municipality
+=09	Limpopo
+=09/DC33	Mopani District Municipality
+=09/DC34	Vhembe District Municipality
+=09/DC35	Capricorn District Municipality
+=09/DC36	Waterberg District Municipality
+=09/DC47	Sekhukhune District Municipality
+=10	North West
+=10/DC37	Bojanala Platinum District Municipality
+=10/DC38	Ngaka Modiri Molema District Municipality
+=10/DC39	Dr Ruth Segomotsi Mompati District Municipality
+=10/DC40	Dr Kenneth Kaunda District Municipality
+=11	Western Cape
+=11/CPT	City of Cape Town
+=11/DC1	West Coast District Municipality
+=11/DC2	Cape Winelands District Municipality
+=11/DC3	Overberg District Municipality
+=11/DC4	Eden District Municipality
+=11/DC5	Central Karoo District Municipality
+Johannesburg	-26.20	28.04	06/JHB	EGoli|Giochanesmpournk|IGoli|IJohannesburg|Ioannesburgum|Jo'anna|Joanesburgo|Joburg|Jog'annesburg|Joganesburg|Jogannesburg|Johanesburgas|Johanesburgo|Johannesarborg|Johannesbourg|Johannesburga|Johannesburgo|Johannesburgu|Jokhanesburg|Jokhanezburg|Jokhannesburg|J·ohanesbôrg|Xohanesburgo|Yohannesburg|Yohannesburq|Yok-hon-ni-su-pau|Yoxannesburg|cohannes beirk|iohanesburgi|johanesabarga|johanisabaraga|johannesbarga|johansabarga|jokanasperk|jwhansbrgh|jwhansbrj|yohaneseubeogeu|yohanesuburugu|yue han nei si bao|yue han ni si bao|ywhnsbwrg|zhwhansbwrg
+Cape Town	-33.93	18.42	11/CPT	Altepetl In Cabo|Ar Chab|Cape Toun|Cidade do Cabo|Cita del Cap|Citati du Capu|Citta del Capo|Cittae do Cavo|Ciuda del Cabu|Ciudad del Cabo|Ciudat do Cabo|Ciutat del Cap|Civitas Capitis|El Cabo|Fokvaros|Hoefdaborg|Hovdastadur|Höfðaborg|Høvdastaður|IKapa|Kaapstad|Kaapsted|Kab town|Kabe Urbe|Kaburbo|Kaepstad|Kapetown|Kapkaupunki|Kaplinn|Kapske Mesto|Kapske Misto|Kapstad|Kapstaden|Kapstadt|Kapsztad|Keip Taoun|Keiptaun|Keiptauna|Keiptaunas|Keiptauns|Kejptaun|Kep Taun|Keyptaun|Keyptawn|Le Cap|Li Kap|Lo Cap|Lurmutur Hiria|Sita del Cao|Sita del Cap|Tref y Penrhyn|Yvy akua Tava|hao wang jiao zhen|kai pu dui|kai pu dun|keipeutaun|kep tavun|kepa ta'una|kepata'una|keputaun
+Durban	-29.86	31.03	02/ETH	Durbana|Durbanas|Durbano|Durbanum|EThekwini|ITheku|Ntermpan|Port Natal|Thekong|daban|darabana|darban|darbana|de ban|de xr ban|deoban|die bin|drbn|durbani|dwrban|dyrban|tarpan
+Pretoria	-25.74	28.19	06/TSH	E-Pitoli|IPitoli|Piritoria|Pitori|Praetoria|Prehtoryja|Pretooriyaa|Pretori|Pretoria/Pole tou Akroteriou|Pretoriae|Pretorie|Pretorii|Pretorija|Pretorio|Pretoriya|Pretoriye|Pretourii|Priturya|Pta|Tshwane|bi lei tuo li ya|brytwrya|peulitolia|phri thx reiy|pirittoriya|pritori'a|pritoriya|pritteariya|prtwrya|prtwryh|prytwrya|pu li tuo li ya|puretoria
+Soweto	-26.27	27.86	06/JHB	Mpanzaville|Souehto|Soueto|Sovetas|Soveto|coyitto|sau'eto|so we to|sovhito|soyeto|suo wei tuo|swwtw|swwytw|swytw
+Gqeberha	-33.96	25.61	05/NMA	IBhayi|Port Elisabeth|Port Elizabet|Port Elizabetas|Port Elizabeth|Port Elizampeth|Port-Ehlizabet|Port-Elizabet|Portelizabeta|Porto Elizabeth|Portus Elisabethae|Puerto Elizabeth|bwrt alyzabyth|die Baai|phxrt xe li sabeth|porta elijhabetha|porta elizabetha|poteuellijabeseu|pwrt alyzabt|yi li sha bai gang
+Soshanguve	-25.47	28.10	06/TSH
+Pietermaritzburg	-29.62	30.39	02/DC22	Maritzburg|Mokokotlofo|Petromaritzburgum|Pietermaricburg|Pietermaritsburg|Pitehrmarycburg|Pitermaricburg|Pitermaricburgas|Piturmaricburg|bi de ma li ci bao|bytrmarytzbrgh|pi texr ma rits beirk|pitamarittsubagu|pitaramairitsabarga|pitaramaritazabaraga|pitaramaritjhabarga|pitarameritajabarga|piteomalicheubeogeu|pytrmartsbrg|pytrmarytsbrg
+Evaton	-26.53	27.85	06/DC42	yi wa dun
+Benoni	-26.19	28.32	06/EKU	Behnoni|beneani|bo nuo ni|bynwny
+Bloemfontein	-29.12	26.21	03/MAN	Blumfantehjn|Blumfonteina|Blumfonteinas|Blumfontejn|Blumfontejno|Blumfonteyn|EBloemfontein|IBloemfontein|Mangaung|Mploumphontein|balumaphontaina|beullumpontein|blomaphante'ina|blum fxn then|blumafonatena|blumaphamtena|blwmfwntn|blwmfwntyn|blwmpwntyyn|bu long fang dan|burumufonten
+Thembisa	-26.00	28.23	06/EKU	Tembisa
+East London	-33.02	27.91	05/BUF	Buffalo City|EMonti|Ist-Londan|Ist-London|Istochni London|Iztochen London|KuGompo City|Londinium Orientale|Orient-Londono|Tung Lun-tun|Yst Londonas|ayst lndn|dong lun dui|iseuteuleondeon|ista landana
+Vereeniging	-26.67	27.93	06/DC42	Feriniging|Ferinikhing|Vereniging|Verenigingas|Verenigingo|ferinihingu|fu li ni xin|fyrynjngh|fyrynkhn|peleinihing|wrynygyng
+Boksburg	-26.21	28.26	06/EKU	Boksburgas
+Welkom	-27.98	26.74	03/DC18	Velkom|Velkomas|uerukomu|wei er ke mu
+Newcastle	-27.76	29.93	02/DC25	N'jukasl
+Krugersdorp	-26.09	27.78	06/DC48	Krjugersdorp|Krjugersdorpa|Krugersdorpas|ke lu ge si duo pu
+Rustenburg	-25.67	27.24	10/DC37	Restenberha|Rjustenburg|Rustemburg|Rustemburgo|Rustenburgas|lei si teng bao|luseutenbeogeu|rastnbrg|rstnbwrg|rus then beirk|rustenabarga|rusutenburuku|rwstnbrgh
+Emalahleni	-25.87	29.23	07/DC31	Ehmalakhleni|Vitbank|Vitbankas|Witbank|wei te ban ke
+Diepsloot	-25.93	28.01	06/JHB	Diepslut
+Randburg	-26.09	28.00	06/JHB	Randburga|Randburgas|Rantmpournk|Rendburg|laendeubeogeu|lan de bao|ra de bur k|raindabarga|ramdaburga|randbarg|randbwrgh|randbwrj|randobagu|rendabarga|rentpark
+Roodepoort	-26.16	27.87	06/JHB	Rodeportas|Rodipoto|Roodeport-Maraisburg|Rounterport|Rudehpurt|Rudeporta|Rudepurt|lodepoleuteu|lu de pu te|ro dex por t|ro'edapoorta|rodopoto|rud port|rudeport|rudepurta|rutipurt|rwdpwrt|rwdybwrt|rwdypwrt
+Botshabelo	-29.27	26.73	03/MAN
+Brakpan	-26.24	28.37	06/EKU
+Kariega	-33.76	25.40	05/NMA	Ehjtenkhakhe|Ejtenkhakhe|Jutunkhakh|Uitenhage|Utienhage|awytnhag|oitenhahe|xxy then ha ke|you dan he zhi|you tan hei ge|ywtynhagh
+Polokwane	-23.90	29.47	09/DC35	Palakvaneh|Petriburgum|Pietersburg|Pietrsburg|Polokouane|Polokvane|bo luo ke wa ni|bwlwkwan|pho lokhe wn|polakvani|pollokwane|polokavane|polokoyane|porokuwane|pwlwkwanh|pwlwkwyn
+Germiston	-26.21	28.16	06/EKU	Dzhermiston|Germinston|jie mi si dun|kwaDukathole
+Richards Bay	-28.78	32.04	02/DC28	Ricardusbaia|Richards Bej|Richards-Bej|Richardsbaai
+Vanderbijlpark	-26.71	27.84	06/DC42	Fanderbajpark|Fanderbejlpark|fan de bai er pa ke|fandrbyjlbark|phandarabilaparka|wandrbjlpark|wndrbyjlprk
+Athlone	-33.97	18.50	11/CPT	Aslone
+Paarl	-33.73	18.98	11/DC2	pa a er|paru
+Centurion	-25.86	28.19	06/TSH	Lyttelton|Verwoerdburg|sacari'ana|senchurion|sencuriyana|sencyuriyana|shan qiu en|snchryan
+Klerksdorp	-26.85	26.67	10/DC40	ke lai ke si duo pu
+Somerset West	-34.08	18.82	11/CPT	Somerset-Uehst|Somerset-Vest|Somerset-Wes
+Sandton	-26.10	28.05	06/JHB	sandtwn|santon
+Mdantsane	-32.93	27.78	05/BUF
+Middelburg	-25.78	29.46	07/DC31	Middelberg|mdlbwrkh|mi de er bao
+George	-33.96	22.46	11/DC4	Dzhordzh|jarj tavun|joji|qiao zhi
+Springs	-26.25	28.40	06/EKU
+Ivory Park	-26.00	28.19	06/JHB	Ivori Park
+Carletonville	-26.36	27.40	06/DC48	Karletonvill
+Alexandra	-26.11	28.10	06/JHB	Aleksandra
+Potchefstroom	-26.72	27.10	10/DC40	Pochefstrum|Potchefstrum|bo qie fu si te lu mu|peaccephestrum|pocephastruma|pochefusutorumu|pochepeuseuteulom
+Mthatha	-31.59	28.78	05/DC15	Umtata|umutata|wu mu ta ta
+KwaDukuza	-29.33	31.29	02/DC29	Kvadukuza|Stanger|Stanger Station
+Westonaria	-26.32	27.65	06/DC48	Vestonarija
+Etwatwa	-26.13	28.45	06/EKU	Etuatua
+Vryheid	-27.77	30.79	02/DC26	Frejkhejd
+Pinetown	-29.82	30.89	02/ETH	Pajntaun
+Ladysmith	-28.56	29.78	02/DC23	Ladijsmis
+eMbalenhle	-26.53	29.07	07/DC30	Embalenkhle
+Kimberley	-28.73	24.76	08/DC9	Kimberli|Kimberlis|Kimburli|jin bo li|kibarali|kimbarali|kimbeolli|kinbari|kmbrly|kmbrly  shmaly kyp|kymbrly|qymbrly
+Nigel	-26.43	28.48	06/EKU	Najdzhel
+Motherwell	-33.79	25.59	05/NMA
+Mpumalanga	-29.81	30.64	02/ETH	Epumalanga|Hammarsdale
+Bhisho	-32.85	27.44	05/BUF	Bisho|Biso|bhiso|bi shao|bisyo|byshw
+Sasolburg	-26.81	27.82	03/DC20
+Randfontein	-26.18	27.70	06/DC48	Randfontejn|lan de fang tan
+Worcester	-33.65	19.45	11/DC2	Vustehr|Vuster|Worcester i Western Cape|usuta|wu si te
+Ntuzuma	-29.74	30.95	02/ETH
+Virginia	-28.10	26.87	03/DC18	Virdzhinija
+Brits	-25.63	27.78	10/DC37	Britancy|bu li ci
+Alberton	-26.27	28.12	06/EKU	Al'berton|ai bo dun|albrtwn  gawtng|arubaton
+Queenstown	-31.90	26.88	05/DC13	EKomani|Kuinstaun|Kvinstaun|kun shi dui
+Kroonstad	-27.65	27.23	03/DC20	Krunstad|ke long si ta de|krwnstad
+Somaroboro	-25.35	28.83	07/DC31	Tweefontein
+Hammanskraal	-25.41	28.29	10	Khammanskraal
+Mabopane	-25.51	28.06	06/TSH
+Mbombela	-25.48	30.97	07/DC32	Naspoti|Nel'sprjujt|Nelspreyt|Nelsprojt|Nelspruit|emabombela|mabomabela|mbomabela|mbwmbyla|nei er si pu lei te|nels pirt|nelseupeulu-iteu|nerusupuroito|nlsprwyt|nlspryyt|nylsbrwyt|nylsprwyt
+Orkney	-26.98	26.67	10/DC40	Eastleigh|Orknejskie
+Phalaborwa	-23.94	31.14	09/DC33	Palabora|Palaborva|Pkhalaborva|pa la bo lu wa
+Thohoyandou	-22.95	30.48	09/DC34	Tkhokhojandou|suo he yan du
+Tokoza	-26.36	28.13	06/DC42
+Standerton	-26.93	29.24	07/DC30	Standerston
+Mokopane	-24.19	29.01	09/DC36	Potgietersrus|Potgietersrust|Potgitersrus|mo ke pa nei
+Ermelo	-26.53	29.98	07/DC30	Ehrmelo|ai er mo luo
+Stellenbosch	-33.93	18.87	11/DC2	Stellenbos|seutellenboseu|si tai lun bo si|suterenbosshu
+Kutloanong	-27.83	26.75	03/DC18
+Stilfontein	-26.84	26.77	10/DC40
+Qonce	-32.88	27.39	05/BUF	King William's Town|King William’s Town
+Delmas	-26.15	28.68	07/DC31	Del'mas
+Grahamstown	-33.30	26.53	05/DC10	Grahamstad|Grehkhehmstaun|IRhini|Makhanda|ge la han zhen|geuleieomseutaun|gurahamuzutaun
+Bethlehem	-28.23	28.31	03/DC19	Vifleem
+Ga-Rankuwa	-25.62	27.99	10
+Bela Bela	-24.88	28.28	09/DC36	Warmbad|Warmbaths
+Midrand	-25.98	28.12	06/JHB
+Louis Trichardt	-23.04	29.90	09/DC34	Luis-Trichard|lu yi te li ha te
+Heidelberg	-26.50	28.36	06/DC42	Gejdel'berg|Heidelburg
+Dundee	-28.17	30.23	02/DC24	Dandi
+Piet Retief	-27.01	30.81	07/DC30	Mkhondo|eMkhondo
+Phuthaditjhaba	-28.52	28.82	03/DC19	Phutaditjhaba
+Atlantis	-33.57	18.48	11/CPT	Atlantida|I-Atlantis|atorantisu (xikepu zhou)|ya te lan ti si
+Mossel Bay	-34.18	22.15	11/DC4	Mossel-Bej|Mosselbaai|Mosul Bej|Teluk Mossel|mo sai er bei
+Mafikeng	-25.87	25.64	10/DC38	Mafeking|Mafikengas|Mahikeng|Makfikeng|mafikengu|mafykng|mafykyng|mafykynj|maphikem|maphikenga
+Mmabatho	-25.85	25.63	10/DC38	Mabatho|Mbabatho|Mmabato
+Odendaalsrus	-27.87	26.69	03/DC18	Odendaalrus|Odendaalrust|Odendaals Rust
+Oudtshoorn	-33.60	22.20	11/DC4	Oudskhorn|ao ci hu en
+Bethal	-26.46	29.47	07/DC30
+Thaba Nchu	-29.21	26.84	03/MAN	Thabantsjoe
+Bothaville	-27.39	26.62	03/DC18	Botavill'
+Upington	-28.45	21.26	08/DC8	Apington|eopingteon|wu ping tong
+Parys	-26.90	27.46	03/DC20	Paris
+Schweizer-Reneke	-27.19	25.33	10/DC39	Schweizer-Reineke
+Knysna	-34.04	23.05	11/DC4	De Nysna|Knajsno|Knisna|Najsna|ke ni si na
+Saldanha	-33.01	17.94	11/DC1	Hoedjes Bay|Hoedjesbaai|Hoetjes Bay|Saldana
+Barberton	-25.79	31.05	07/DC32	ba bo dun
+Lichtenburg	-26.15	26.16	10/DC38	Likhtenburge
+Tongaat	-29.57	31.12	02/ETH	ITongaat|Tongaat Village|Victoria|oThongathi|tong jia te|tonkat
+Graaff Reinet	-32.25	24.53	05/DC10	Graaf Reinet|Graaff-Reinet|Khraff-Rejnet|Robert Sobukwe|ge la fu-li nei te|gurafu=raine
+Fochville	-26.49	27.49	10
+Kokstad	-30.55	29.42	02/DC43
+Fort Beaufort	-32.77	26.63	05/DC12	Fort-Bofort|KwaMaqoma|bo fu te gang
+Ekangala	-25.67	28.73	06/TSH
+Kraaifontein	-33.85	18.72	11/CPT
+Hermanus	-34.42	19.23	11/DC3	he er ma nu si
+Vryburg	-26.96	24.73	10/DC39	Frejburg|Frejburga|fu lei bao
+Wellington	-33.64	19.01	11/DC2
+Viljoenskroon	-27.21	26.95	03/DC20
+Durbanville	-33.83	18.65	11/CPT	D'Urban|D’Urban
+Kwaggafontein	-25.33	28.94	07/DC31
+Mondlo	-27.98	30.72	02/DC26
+Butterworth	-32.33	28.15	05/DC12	Battervorta|Gcuwa
+Port Shepstone	-30.74	30.45	02/DC21	Port-Shepston|xie pu si dui gang
+Trichardt	-26.49	29.23	07/DC30	Trichard
+Nkowakowa	-23.89	30.29	09/DC33
+Musina	-22.35	30.04	09/DC34	Messina|mu xi na|mushina
+Modimolle	-24.70	28.40	09/DC36	Nylstroom
+Letlhabile	-25.48	27.84	10/DC37
+Lydenburg	-25.10	30.44	07/DC32	Mashishing|lai deng bao|raidenbagu
+Mankweng	-23.88	29.71	09/DC35
+Ficksburg	-28.87	27.88	03/DC19	fei ke si bao
+Wolmaransstad	-27.20	25.98	10/DC40	Wolmaranstad
+Edenvale	-26.14	28.15	06/EKU
+eSikhaleni	-28.87	31.90	02/DC28	Esikhawini Township|Eslkhawini|eSikhawini
+New Brighton	-33.90	25.60	05/NMA	New Brighton Location|New Brighton Village
+Matsulu	-25.52	31.36	07/DC32
+Kuils River	-33.94	18.71	11/CPT	Kuilsrivier
+Balfour	-26.66	28.59	07/DC30	Bal'fur
+Vredenburg	-32.91	17.99	11/DC1
+Beaufort West	-32.36	22.58	11/DC5	Beaufort-Wes|Bofort-Uehst|xi bo fu te
+Aliwal North	-30.69	26.71	05/DC14	Aliwal-Noord|alywal shmal|bei a li wa er
+Siyabuswa	-25.11	29.04	07/DC31
+Cradock	-32.16	25.62	05/DC13	ke la duo ke
+Volksrust	-27.37	29.88	07/DC30	Volkrust
+Malmesbury	-33.46	18.73	11/DC1
+Mkhuhlu	-24.99	31.24	07/DC32
+Wesselsbron	-27.85	26.37	03/DC18
+Lebowakgomo	-24.31	29.50	09/DC35
+Ceres	-33.37	19.31	11/DC2	Cerera|sai lei si
+Bronkhorstspruit	-25.81	28.74	06/TSH	Erasmus
+Despatch	-33.80	25.46	05/NMA
+Senekal	-28.32	27.62	03/DC19
+Leslie	-26.37	28.92	07/DC30
+Phola	-26.00	29.03	07/DC31
+Plettenberg Bay	-34.05	23.37	11/DC4	Formosa|Plettenberg|Plettenberg-Bej|Plettenbergbaai
+Mandeni	-29.15	31.41	02/DC29
+Grabouw	-34.15	19.02	11/DC3
+Lukwatini	-26.06	30.82	07/DC30
+Giyani	-23.30	30.72	09/DC33	Giyane
+Muizenberg	-34.10	18.48	11/CPT
+Folweni	-30.00	30.81	02/ETH
+Calcutta	-24.98	31.23	07/DC32
+Stutterheim	-32.57	27.42	05/DC12
+Dwarsloop	-24.79	31.10	09
+Humansdorp	-34.03	24.77	05/DC10
+Theunissen	-28.41	26.70	03/DC18	Tenissen
+Thabazimbi	-24.59	27.41	09/DC36
+Margate	-30.86	30.37	02/DC21	Berkleys|Margate No. 4
+Cullinan	-25.67	28.52	06/TSH	Kullinan
+Wembesi	-29.05	29.78	02/DC23
+Whittlesea	-32.18	26.82	05/DC13
+Acornhoek	-24.59	31.09	09
+Bloemhof	-27.65	25.61	10/DC39
+Harrismith	-28.27	29.13	03/DC19	42nd Hill|Garrismit
+Robertson	-33.80	19.89	11/DC2
+Mtubatuba	-28.42	32.18	02/DC27
+Empangeni	-28.76	31.89	02/DC28
+Heilbron	-27.28	27.97	03/DC20
+Jeffreys Bay	-34.05	24.92	05/DC10	Dzheffris-Bej|Jeffreys baai|Jeffreysbaai|jie fu li si bei
+Howick	-29.48	30.23	02/DC22
+Richmond	-29.87	30.27	02/DC22
+De Aar	-30.65	24.01	08/DC7	De-Ar|Deh-Ar|de a er
+Ulundi	-28.34	31.42	02/DC26	Owlundi|ullundi|urundi|wu lun di
+Allanridge	-27.75	26.64	03/DC18
+Hartbeestfontein-A	-25.44	27.51	10/DC37
+Lebohang	-26.38	28.92	07/DC30
+Marapong	-23.66	27.62	09/DC36
+Frankfort	-27.28	28.50	03/DC20
+Port Alfred	-33.59	26.88	05/DC10	Kowie|Port-Al'fred|The Kowie|ai er fu lei de gang
+Ladybrand	-29.19	27.46	03/DC19
+Mpophomeni	-29.57	30.19	02/DC22
+Postmasburg	-28.33	23.07	08/DC8
+Mookgophong	-24.52	28.72	09/DC36	Naboomspruit|Naboomsruit
+Nhlazatje	-26.04	30.79	07/DC30
+Driefontein	-26.97	30.44	07/DC30
+Bultfontein	-28.29	26.15	03/DC18
+Ballitoville	-29.54	31.21	02/DC29
+Shakaskraal	-29.45	31.22	02/DC29	Chakaskraal
+Hendrina	-26.16	29.72	07/DC31
+Hartbeespoort	-25.73	27.87	10/DC37	Hartebeestpoort
+Praktiseer	-24.58	30.32	09/DC47
+Ventersdorp	-26.31	26.82	10/DC40
+Estcourt	-29.01	29.87	02/DC23	ai si te ke te
+Dimbaza	-32.83	27.22	05/BUF	Dimbasa
+Retreat	-34.06	18.48	11/CPT
+White River	-25.33	31.01	07/DC32	Witrivier
+Amandelbult	-24.82	27.30	09/DC36
+Kamaqhekeza	-25.67	31.86	07/DC32
+Lady Frere	-31.70	27.23	05/DC13
+Christiana	-27.91	25.16	10/DC39
+Midstream	-25.92	28.20	06/EKU
+Phomolong	-28.01	27.08	03/DC18
+Duiwelskloof	-23.69	30.14	09/DC33	Duivelskloof|Duweiskloof
+Reitz	-27.80	28.43	03/DC19
+Scottburgh	-30.29	30.75	02/DC21	Scottburg|Scottsburgh
+Itsoseng	-26.08	25.88	10/DC38
+Gonubie	-32.94	28.01	05/BUF	Conubie Mouth|Gonubie Mouth
+Marikana	-25.70	27.47	10/DC37	Rooikoppies
+Koster	-25.86	26.90	10/DC37
+Deneysville	-26.89	28.10	03/DC20	Denysville
+Schoemansdal	-25.71	31.51	07/DC32	KaMatsamo
+Redhill	-26.26	30.83	07/DC30
+Greytown	-29.06	30.59	02/DC24
+Hennenman	-27.98	27.02	03/DC18
+Somerset East	-32.72	25.59	05/DC10	Somerset-Oos
+Middelburg	-31.49	25.01	05/DC13
+Hartbeesfontein	-26.77	26.42	10/DC40	Hartebeestfontein
+Moloto South	-25.46	28.65	07	Malotto|Moloto|Sybrandskraal
+Ottosdal	-26.81	26.01	10/DC38
+Vredendal	-31.67	18.50	11/DC1
+Mooi River	-29.21	29.99	02/DC22	Mooirivier
+Pampierstad	-27.78	24.69	08/DC9	Pampierstat
+Hlanganani	-24.96	31.17	07/DC32	Alexandria
+Verena	-25.48	29.03	06
+Vrede	-27.43	29.17	03/DC19
+Lephalale	-23.67	27.74	09/DC36	Ellisras|Lepkhalale|lai pa la lai
+Hlohlolwane	-28.92	27.57	03/DC19	Clocolan
+Glencoe	-28.18	30.15	02/DC24
+Swellendam	-34.02	20.44	11/DC3	Republiken Swellendam|Shvelendam|Svellendam|si wei lun dan
+Villiers	-27.03	28.60	03/DC20
+Coligny	-26.33	26.32	10/DC38
+Komatipoort	-25.43	31.95	07/DC32
+Secunda	-26.55	29.17	07/DC30	Sekunda
+eMkhomazi	-30.21	30.80	02/ETH	Umkomaas
+Mafemani	-24.79	31.08	07/DC32
+Carolina	-26.07	30.11	07/DC30
+Belfast	-25.69	30.04	07/DC31
+Queensdale	-31.87	26.98	05/DC13
+Franschhoek	-33.91	19.12	11/DC2	Franskhuk|French Hoek|furanshufukku
+Vaalwater	-24.30	28.11	09/DC36
+Ncotshane	-27.34	31.58	02/DC26
+Vaalbank	-25.15	28.86	07/DC31
+eMuziwezinto	-30.31	30.66	02/DC21	Mzinto|Umzinto
+Riversdale	-34.09	21.26	11/DC4	Riversdal
+Hoopstad	-27.83	25.91	03/DC18
+Burgersdorp	-31.00	26.33	05/DC14	Burgersdorf|Burghersdorp
+Zeerust	-25.54	26.08	10/DC38
+Tshitereke	-22.88	30.49	09/DC34
+Kruisfontein	-34.00	24.73	05/DC10
+Sabie	-25.10	30.78	07/DC32
+Zastron	-30.30	27.08	03/DC16
+Bredasdorp	-34.53	20.04	11/DC3	bu lei da si duo pu
+Marquard	-28.66	27.43	03/DC19
+Driekoppies	-25.70	31.56	07/DC32
+Clydesdale	-30.30	29.94	05
+Kinross	-26.42	29.09	07/DC30
+Kriel	-26.25	29.26	07/DC31
+Montagu	-33.79	20.12	11/DC2
+Ndevana	-32.91	27.51	05/BUF
+Alice	-32.79	26.83	05/DC12	Ehlis|alys  kyp shrqy
+Groot-Brakrivier	-34.04	22.23	11/DC4	Great Brak River
+Warrenton	-28.11	24.85	08/DC9
+Tekwane	-25.48	31.15	07/DC32
+Tshiame	-28.33	28.99	03/DC19
+Eshowe	-28.89	31.47	02/DC28
+Vredefort	-27.01	27.36	03/DC20
+Tzaneen	-23.83	30.16	09/DC33	cha nen|zanyn
+Le Roux	-33.89	19.10	11/DC2
+Lansdowne	-33.99	18.50	11/CPT
+Khowa	-31.33	27.85	05/DC13	Elliot
+Breyten	-26.30	29.99	07/DC30	Breyton
+Ga-Malakhe	-30.81	30.33	02/DC21
+Winburg	-28.52	27.01	03/DC18
+Caledon	-34.23	19.43	11/DC3
+Koppies	-27.24	27.57	03/DC20	Kopjes
+Frischgewaagd	-27.39	30.95	02/DC26
+Ugie	-31.20	28.23	05/DC14
+Bagale	-26.07	27.65	06/DC48
+Leeudoringstad	-27.24	26.24	10/DC40	Leeuwdoornsstad|Leeuwdoornstad
+Makwassie	-27.32	25.99	10/DC40	Maquassi
+Thulamahashi	-24.72	31.20	09
+Ashton	-33.83	20.06	11/DC2
+Gansbaai	-34.58	19.35	11/DC3	Gans Bay
+Tlokoeng	-30.69	28.51	05/DC14	Mount Fletcher
+Thubelihle	-26.22	29.29	07/DC31
+Daggakraal	-27.13	29.98	07/DC30
+Cala	-31.52	27.70	05/DC13
+Fernie	-26.39	30.79	07/DC30
+Malamulele	-22.97	30.67	09/DC34
+Northam	-24.96	27.27	09/DC36
+Fouriesburg	-28.62	28.21	03/DC19
+Winnie Mandela	-28.70	26.46	03/DC18	Brandfort
+Mamafubedu	-27.67	28.13	03/DC19	Petrus Steyn
+Moorreesburg	-33.15	18.66	11/DC1
+Rondebosch	-33.96	18.48	11/CPT	Rondebos|Rondebosh|long de bo si|rondebosshu|rwndybwsh
+Dysselsdorp	-33.58	22.44	11/DC4	Dysseldorp|Oysseldorp
+Empuluzu	-26.30	30.77	07/DC30	Mpuluzi
+Berea	-29.85	30.99	02/ETH
+Matatiele	-30.34	28.81	02
+Ixopo	-30.15	30.08	02/DC43
+Piketberg	-32.90	18.76	11/DC1	Piketburg|Piquetberg
+Fisantekraal	-33.79	18.71	11/CPT
+Amersfoort	-27.01	29.87	07/DC30
+Adelaide	-32.71	26.30	05/DC12
+Namakgale	-23.93	31.03	09/DC33
+Wolseley	-33.41	19.20	11/DC2
+Claremont	-33.98	18.47	11/CPT	Klehrmont|ke lai meng|kureamonto
+Lenyenye	-23.97	30.27	09/DC33
+Lindley	-27.88	27.91	03/DC19
+Ekuvukeni	-28.47	30.16	02/DC23
+Hankey	-33.83	24.88	05/DC10
+Molteno	-31.40	26.36	05/DC13
+Saint Helena Bay	-32.77	18.03	11/DC1	Saint Helenabaai
+eManzimtoti	-30.05	30.89	02/ETH	Amanzimtoti|Toti
+Craigieburn	-30.20	30.75	02/ETH
+Melkbosstrand	-33.73	18.44	11/CPT	Melkboschstrand
+Kenton	-33.67	26.65	05/DC10
+Ventersburg	-28.09	27.14	03/DC18
+Jan Kempdorp	-27.92	24.83	10	Andalusia|Jan Kemp
+Tukakgomo	-24.74	30.11	09/DC47
+Poortje	-26.46	27.77	06/JHB
+Thulamahashe	-24.72	31.21	07/DC32
+Xikhusese	-24.60	31.13	07/DC32
+Hopewell	-29.79	30.40	02/DC22
+Dutywa	-32.10	28.30	05/DC12	Idutywa
+Velddrif	-32.79	18.18	11/DC1	Velddrift
+Sannieshof	-26.53	25.81	10/DC38
+Warden	-27.85	28.97	03/DC19
+Prince Albert	-33.22	22.03	11/DC5	Prins Albert
+Rethabiseng	-25.72	28.72	06/TSH
+Paulpietersburg	-27.42	30.82	02/DC26
+Ga-Kgapane	-23.64	30.22	09/DC33	Gakgapane
+Mogwase	-25.19	27.27	10/DC37	KwaMogwase
+Nomathamasanqa	-33.52	25.71	05/DC10
+Ilinge	-31.98	27.04	05/DC13
+Maboke	-24.73	31.02	07/DC32
+Delareyville	-26.69	25.46	10/DC38
+Tjakastad	-25.99	30.82	07/DC30
+Bolla-Tau	-24.63	31.13	07/DC32
+De Doorns	-33.48	19.67	11/DC2
+Allemansdrif	-25.11	28.91	07/DC31
+Swartruggens	-25.65	26.69	10/DC37	Rodeon|Zwartruggens
+Ka-Mhinga	-22.76	30.90	09/DC34
+Maclear	-31.07	28.35	05/DC14
+Embhojeni	-25.72	31.48	07/DC32	Jeppe's Reef|Jeppe’s Reef
+Mankoeng	-23.90	29.82	09/DC35
+Darling	-33.38	18.38	11/DC1
+Koffiefontein	-29.41	25.00	03/DC16
+Sundumbili	-29.13	31.40	02/DC29
+Colesberg	-30.72	25.10	08/DC7	Colesberg Dorp|Colesberg Town|ke er si bo ge
+Dordrecht	-31.37	27.05	05/DC13
+Flagstaff	-31.08	29.50	05/DC15	Siphaqeni
+Evander	-26.47	29.11	07/DC30
+Alexandria	-33.65	26.41	05/DC10
+Oakley	-24.93	31.23	07/DC32	Legokgwe
+Bochum	-23.29	29.14	09/DC35	Bochem|Senwabarwana
+Villiersdorp	-33.99	19.29	11/DC3
+Barkly East	-30.97	27.60	05/DC14	Barkley East|Barkly-Oos|dong ba ke li
+Mount Frere	-30.90	28.99	05/DC44	Kwabhaca
+Ngcobo	-31.68	28.00	05/DC13	Engcobo
+Glenharvie	-26.39	27.62	06/DC48
+Barkly West	-28.54	24.52	08/DC9	Barkly-Wes
+Kgwaripe	-28.37	32.35	02/DC27
+Devon	-26.36	28.78	06/DC42
+Wepener	-29.73	27.04	03/DC16
+Harding	-30.58	29.88	02/DC21
+Dewetsdorp	-29.58	26.67	03/DC16
+Emtfuntini	-25.68	31.64	07/DC32	Langeloop
+Hertzogville	-28.13	25.50	03/DC18
+Prieska	-29.67	22.74	08/DC7
+eNduli	-33.36	19.34	11/DC2
+Sebayeng	-23.76	29.67	09/DC35
+Steynsrus	-27.95	27.56	03/DC20	Steynsrust
+Bonnievale	-33.93	20.10	11/DC2
+Mamre	-33.51	18.47	11/CPT
+Tulbagh	-33.29	19.14	11/DC2
+Machadodorp	-25.67	30.25	07/DC31
+Hazelmere	-29.60	31.04	02/ETH
+Cofimvaba	-32.00	27.58	05/DC13
+Bedford	-32.68	26.09	05/DC12
+Jacobsdal	-29.13	24.77	03/DC16
+Buyisonto	-24.79	31.13	07/DC32
+Springbok	-29.66	17.89	08/DC6	Springbok Fontein|si pu lin bo ke|supuringubokku
+Dannhauser	-28.02	30.06	02/DC25
+Boshof	-28.54	25.24	03/DC18
+Kirkwood	-33.40	25.44	05/DC10
+Daniëlskuil	-28.19	23.54	08/DC8
+Darnall	-29.27	31.36	02/DC29	Dernali Station
+Petrusburg	-29.12	25.41	03/DC16
+Motetema	-25.09	29.46	07
+Sedgefield	-34.02	22.81	11/DC4
+Bontrug	-33.40	25.48	05/DC10
+Inanda	-29.61	30.93	02/ETH
+Maile	-25.44	27.28	10/DC37	KwaMaile
+Orange Farm	-26.48	27.87	06/JHB
+Rosebank	-33.96	18.47	11/CPT
+Ritchie	-29.04	24.60	08/DC9
+Langebaan	-33.10	18.03	11/DC1	Laangebaan Village
+Kestell	-28.31	28.70	03/DC19
+Heidelberg	-34.09	20.96	11/DC4
+Leeuwfontein-C	-25.17	28.90	07/DC31
+Ilitha	-32.89	27.53	05/BUF
+Touwsrivier	-33.34	20.03	11/DC2	Touws River
+Komga	-32.58	27.89	05/DC12	Komgha
+Monnakato	-25.35	27.27	10/DC37
+Hluvukani	-24.65	31.34	09
+Bizana	-30.86	29.85	05/DC44
+Kakamas	-28.77	20.61	08/DC8
+Indwe	-31.47	27.33	05/DC13
+Khokhamoya	-24.95	31.32	07/DC32
+Mmametlhake	-25.11	28.55	07/DC31
+Saron	-33.18	19.01	11/DC2
+Melmoth	-28.59	31.40	02/DC28
+Klapmuts	-33.81	18.86	11/DC2
+Kathu	-27.70	23.05	08/DC45
+Mhlambanyatsi	-25.66	31.52	07/DC32	Buffelspruit
+Willowmore	-33.29	23.49	05/DC10
+Clanwilliam	-32.18	18.89	11/DC1	Clanwillian
+Morgenzon	-26.74	29.62	07/DC30
+Shatale	-24.80	31.05	07/DC32	Violetbank C
+Nongoma	-27.91	31.65	02/DC26
+Kuruman	-27.46	23.44	08/DC45	khuru man|ku lu man
+Tsakani	-24.62	31.05	07/DC32
+Carousel View	-25.32	28.29	10/DC37
+Cathcart	-32.30	27.14	05/DC12
+Phakamisa	-32.93	27.46	05/BUF
+Phatsima	-25.39	27.01	10/DC37
+Kamalamule	-24.88	31.31	07/DC32
+Rouxville	-30.42	26.84	03/DC16
+Marite	-24.97	31.11	07/DC32
+Maluti	-30.26	28.79	05/DC44
+Steynsburg	-31.30	25.82	05/DC14
+Citrusdal	-32.59	19.02	11/DC1
+Sterkstroom	-31.56	26.55	05/DC13
+Aberdeen	-32.48	24.07	05/DC10
+Memel	-27.68	29.57	03/DC19
+Ladismith	-33.49	21.27	11/DC4
+Kwamhlanga	-25.43	28.71	06
+Nuwerus NC	-28.47	21.27	08/DC8
+Utrecht	-27.66	30.32	02/DC25
+Porterville	-33.02	18.99	11/DC1
+Lady Grey	-30.71	27.22	05/DC14
+Nthrowane	-26.75	28.75	07/DC30	Greylingstad
+eManzana	-25.95	30.56	07/DC30	Badplaas|Badplaats|Die Bad
+Victoria West	-31.40	23.11	08/DC7	Victoria-Wes
+Lehurutshe	-25.48	25.97	10/DC38
+Wakkerstroom	-27.35	30.14	07/DC30
+Weenen	-28.85	30.08	02/DC23
+Prince Alfred Hamlet	-33.30	19.32	11/DC2	Prince Alfreds Hamlet
+Calvinia	-31.47	19.78	08/DC6
+Gemsbokspruit	-25.40	28.88	07/DC31
+eMvelo	-26.62	30.66	07/DC30	Amsterdam
+Stilbaai	-34.37	21.41	11/DC4	Still Bay
+Walkerville	-26.42	27.95	06/DC42
+Kleinmond	-34.34	19.03	11/DC3	Kleinmondstrand
+Kamhlushwa	-25.66	31.68	07/DC32
+Bosfontein	-25.74	31.62	07/DC32
+Bethulie	-30.50	25.97	03/DC16
+Tweeling	-27.56	28.52	03/DC20
+Edenburg	-29.74	25.94	03/DC16
+Colenso	-28.74	29.83	02/DC23
+Clarens	-28.52	28.42	03/DC19
+Albertina	-34.21	21.58	11/DC4	Albertinia|Albertiniahotel
+Bathurst	-33.50	26.83	05/DC10
+Burgersfort	-24.68	30.33	07
+Magaliesburg	-25.99	27.56	06/DC48
+Elandskraal	-24.72	29.41	09/DC47
+Welverdiend	-24.58	31.33	09
+Excelsior	-28.94	27.06	03/DC19
+Edenville	-27.55	27.68	03/DC20
+Vanrhynsdorp	-31.61	18.74	11/DC1	Van Rhynsdorf
+Addo	-33.55	25.69	05/DC10
+Joubertina	-33.83	23.86	05/DC10
+Klawer	-31.78	18.62	11/DC1	Klarer|Klaver
+Hopefield	-33.06	18.35	11/DC1
+Emgwenya	-25.64	30.32	07/DC31
+Lusikisiki	-31.36	29.57	05/DC15
+Magogeni	-25.79	31.61	07/DC32	Jeppes Rust
+Wilderness	-33.99	22.58	11/DC4	Wildernis
+Paul Roux	-28.30	27.95	03/DC19
+Umzimhle	-26.93	26.73	10/DC40
+Eden Glen	-26.13	28.17	06/EKU	Edenglen
+Lamberts Bay	-32.10	18.31	11/DC1	Lambertsbaai
+Lothair	-26.39	30.44	07/DC30
+Edinburgh A	-24.69	31.18	07/DC32
+KwaThandeka	-26.65	30.68	07/DC30
+Tarkastad	-32.01	26.26	05/DC13
+Winterton	-28.81	29.54	02/DC23
+Madyembeni	-24.77	31.03	07/DC32
+Glenmore	-26.26	30.84	07/DC30
+Eastleigh	-26.13	28.16	06/EKU
+Mathibela	-24.31	29.31	09/DC35
+Tweespruit	-29.19	27.03	03/DC19
+Constantia	-34.03	18.42	11/CPT	Cap Constantia|Konstancija|kang si tan qi ya|konsutanshia
+Merry Pebble Stream	-24.77	31.22	09
+Trust Feed	-29.40	30.54	02/DC22
+Port Edward	-31.05	30.23	02/DC21
+Jagersfontein	-29.76	25.43	03/DC16
+Tsolo	-31.31	28.76	05/DC15
+Cookhouse	-32.74	25.80	05/DC10	Kookhuis
+Maviljan A	-24.85	31.09	07/DC32
+Lillydale	-24.87	31.37	09
+Laingsburg	-33.19	20.86	11/DC5
+Genadendal	-34.04	19.56	11/DC3
+Itekeng	-26.36	25.91	10/DC38
+Jansenville	-32.94	24.67	05/DC10
+Kranshoek	-34.09	23.28	11/DC4
+Nondweni	-28.19	30.82	02/DC24	Nondwene|Nondweni Village
+Paterson	-33.44	25.97	05/DC10
+Madras A	-24.99	31.15	07/DC32	Madras|Mahukule A
+Botrivier	-34.23	19.20	11/DC3	Bot River
+Simon's Town	-34.19	18.44	11/CPT	Simonstad
+Amalia	-27.25	25.05	10/DC39
+Nqutu	-28.21	30.68	02/DC24	Ngutu
+Dealesville	-28.67	25.77	03/DC18	Dealsville
+Grootvlei	-26.76	28.48	07/DC30
+Mount Ayliff	-30.81	29.37	05/DC44	Maxesibeni|Mount Alyff
+Trompsburg	-30.03	25.78	03/DC16
+Sandown	-26.11	28.06	06/JHB
+Patensie	-33.76	24.81	05/DC10	Patentie
+Godide	-24.73	31.24	07/DC32
+Riviersonderend	-34.15	19.91	11/DC3	Rivier Zonder End
+Lutzville	-31.56	18.34	11/DC1	Vlermuisklip
+Dullstroom	-25.42	30.11	07/DC31
+Justicia	-24.88	31.41	09	Mhlumeni
+Oranjeville	-26.99	28.21	03/DC20
+eMakhazeni B	-24.95	31.37	07/DC32
+Perdekop	-27.17	29.62	07/DC30	Paardekop
+Murraysburg	-31.96	23.76	11/DC5
+Doornkop	-25.61	29.43	07/DC31
+Venterstad	-30.78	25.80	05/DC14
+Kareedouw	-33.95	24.29	05/DC10	Karreedouw
+Nthabalala	-23.22	29.99	09/DC34
+Port Saint John’s	-31.62	29.54	05/DC15	Port Saint John's|Port Saint Johns|Port St. Johns|Umzimvubu
+Thabakgolo	-24.80	31.03	07/DC32
+St Francis Bay	-34.16	24.83	05/DC10	St. Francis Bay
+Magabeni	-30.17	30.77	02/ETH	Madadeni
+Qumbu	-31.16	28.87	05/DC15
+Orinoco A	-24.76	31.07	07/DC32
+Reddersburg	-29.65	26.17	03/DC16
+Tshandama	-22.75	30.51	09/DC34
+Carnarvon	-30.97	22.13	08/DC7
+Louterwater	-33.80	23.66	05/DC10
+Ludlow	-24.67	31.28	09
+Stanford	-34.44	19.46	11/DC3
+Smithfield	-30.21	26.53	03/DC16
+Riebeek-Kasteel	-33.38	18.90	11/DC1
+Mooinooi	-25.75	27.56	10/DC37
+Stella	-26.55	24.87	10/DC39
+James Calata	-31.12	26.81	05/DC14	Jamestown
+Ngema Tribal Trust	-27.07	30.54	07/DC30	Ngema
+Zoar	-33.50	21.44	11/DC4
+Peddie	-33.20	27.11	05/DC12
+Manguzi	-26.99	32.75	02/DC27	Maputa
+Oakglen	-31.05	24.43	08/DC7
+Khaya Mnandi	-33.83	25.45	05/NMA
+Eden Glen Ext 60	-26.13	28.16	06/EKU
+Libode	-31.54	29.02	05/DC15
+Albert Falls	-29.44	30.43	02/DC22	Albert
+Uniondale	-33.66	23.12	11/DC4
+Ekulindeni	-26.05	31.02	07/DC30
+Lidgetton	-29.44	30.10	02/DC22
+Pearston	-32.58	25.14	05/DC10
+Nababeep	-29.59	17.79	08/DC6	Nababiep|Nabaiep
+Newlands	-33.98	18.45	11/CPT	Nuweland|nyuranzu
+Senwamokgope	-23.41	30.16	09/DC33
+Struisbaai	-34.80	20.05	11/DC3	Struis Bay
+eMkhuze	-27.62	32.03	02/DC27	Mkusi|Mkuze|Mkuze Estate|MkuzeEstate|Mkuzi
+Cedarville	-30.38	29.04	02
+Charlestown	-27.41	29.87	02/DC25
+Kumana	-24.75	31.22	07/DC32
+GaSekhaolelo	-23.96	28.98	09/DC36
+Riebeek West	-33.35	18.87	11/DC1	Riebeek-Wes
+Kylemore	-33.92	18.95	11/DC2
+Cato Ridge	-29.73	30.58	02/ETH	Cato Bridge
+Matsavana	-24.82	31.26	07/DC32
+Languedoc	-33.90	18.97	11/DC2
+Calitzdorp	-33.53	21.68	11/DC4
+Hazyview	-25.04	31.13	07/DC32
+Kgapamadi	-24.61	31.02	07/DC32
+Napier	-34.47	19.90	11/DC3
+Boipelo	-27.57	24.18	10/DC39
+Babirwa	-23.43	28.61	09/DC36
+Thornhill	-33.90	25.14	05/DC10
+Tiyimeleni A	-24.90	31.21	07/DC32
+Barrydale	-33.91	20.72	11/DC3
+Rosendal	-28.50	27.93	03/DC19
+Groblersdal	-25.17	29.39	07
+Louwsburg	-27.58	31.29	02/DC26
+Chatsworth	-33.55	18.58	11/DC1
+Dendron	-23.37	29.32	09/DC35
+Kenhardt	-29.35	21.16	08/DC8
+Kurland	-33.94	23.49	11/DC4
+Rayton	-25.74	28.53	06/TSH
+Steytlerville	-33.33	24.35	05/DC10
+Masakhane	-25.95	29.33	07/DC31
+Chrissiesmeer	-26.28	30.21	07/DC30
+Graskop	-24.93	30.84	07/DC32
+Hobhouse	-29.53	27.14	03/DC19
+Dundonald	-26.25	30.82	07/DC30
+Eloff	-26.17	28.61	07/DC31
+Maviljan B	-24.82	31.09	07/DC32
+Rheenendal	-33.95	22.95	11/DC4
+Arlington	-28.03	27.85	03/DC19
+Motlamogale	-24.70	31.00	07/DC32
+Alicedale	-33.32	26.09	05/DC10
+Mapulaneng View	-24.85	31.07	07/DC32
+Hluhluwe	-28.02	32.27	02/DC27
+Islington	-24.62	31.27	07/DC32
+Manyakatana	-24.81	31.28	07/DC32
+KwaDela	-26.46	29.67	07/DC30
+Abbotsdale	-33.49	18.68	11/DC1
+Hlobane	-27.72	31.00	02/DC26
+Ka-Mahonisi	-23.06	30.64	09/DC34
+Groenpunt	-26.83	28.04	06
+Saselamani	-22.86	30.83	09/DC34
+Springfontein	-30.26	25.70	03/DC16
+Luckhoff	-29.75	24.79	03/DC16
+Coronation	-27.67	31.05	02/DC26
+Hofmeyr	-31.65	25.80	05/DC13
+New Forest B	-24.72	31.15	07/DC32
+Philippolis	-30.27	25.27	03/DC16
+Middelplaas	-25.72	31.55	07/DC32
+Rietkuil	-25.93	29.81	07/DC31
+Fauresmith	-29.75	25.32	03/DC16
+Madikwe	-25.35	26.53	10/DC37
+Ga-Josepha	-24.67	31.03	07/DC32
+Sidlamafa	-25.67	31.69	07/DC32
+De Rust	-33.49	22.54	11/DC4
+Ogies	-26.05	29.06	07/DC31
+Nkandla	-28.62	31.09	02/DC28
+Ducats	-32.93	27.90	05/BUF
+Century City	-33.89	18.51	11/CPT
+Migdol	-26.90	25.45	10/DC39
+Swartklip	-24.94	27.16	09/DC36
+Mooiplaas	-26.06	30.88	07/DC30
+Malelane	-25.49	31.51	07/DC32
+Ngodwana	-25.57	30.68	07/DC32
+Derby	-25.91	27.04	10/DC37
+Burlington	-24.62	31.22	07/DC32
+Gouda	-33.30	19.04	11/DC2
+Pullens Hope	-26.02	29.59	07/DC31
+Sanddrif	-33.98	24.00	05/DC10
+Morolaneng	-24.76	30.97	07/DC32
+Groot-Marico	-25.60	26.42	10/DC38
+Hlengesha	-25.75	31.54	07/DC32
+Tongaat Beach	-29.61	31.15	02/ETH
+Noupoort	-31.19	24.95	08/DC7
+Ntabankulu	-30.96	29.30	05/DC44
+Mahlobyanini	-24.90	31.39	07/DC32
+Bergvliet	-34.05	18.45	11/CPT
+Ikgomotseng	-28.73	26.11	03/DC18
+Ga-Maotole	-24.61	30.99	09
+Violetbank D	-24.74	31.02	07/DC32
+New Hanover	-29.36	30.53	02/DC22
+Hoedspruit	-24.35	30.95	09/DC33
+McGregor	-33.95	19.83	11/DC2
+Rawsonville	-33.69	19.31	11/DC2
+Hectorspruit	-25.44	31.68	07/DC32
+Ga-Boelang	-24.60	30.97	07/DC32
+Wolfenkop	-25.52	28.99	07/DC31
+Ntabozuko	-32.88	27.58	05/BUF
+Rooiboklaagte B	-24.66	31.06	07/DC32
+Augrabies	-28.63	20.35	08/DC8
+Mamelodi	-24.60	31.02	07/DC32
+Xanthia	-24.83	31.15	09
+Slangrivier	-34.14	20.86	11/DC4
+Alldays	-22.66	29.09	09/DC35
+Tugela	-29.18	31.42	02/DC29
+Ibisikululwa	-30.41	29.89	02/DC43
+Klipplaat	-33.02	24.34	05/DC10
+Cornelia	-27.23	28.85	03/DC20
+Luphisi	-25.41	31.28	07/DC32
+eMbangweni	-26.14	30.78	07/DC30
+KwaMbonambi	-28.60	32.09	02/DC28
+Warburton	-26.23	30.48	07/DC30
+Dingleydale A	-24.70	31.12	07/DC32
+Iswepe	-26.84	30.54	07/DC30
+Victor Verster	-33.84	19.00	11/DC2
+Penge	-24.39	30.29	09/DC47
+Williston	-31.34	20.92	08/DC6
+Philipstown	-30.44	24.47	08/DC7
+Raaswater	-28.59	21.19	08/DC8
+Vuwani	-23.14	30.42	09/DC34
+Loerieheuwel	-33.88	25.02	05/DC10
+Pennington	-30.37	30.70	02/DC21
+Greyton	-34.05	19.61	11/DC3
+Pofadder	-29.13	19.39	08/DC6
+Keiskammahoek	-32.68	27.15	05/DC12
+Khomanani	-24.84	31.31	07/DC32
+Leeu-Gamka	-32.77	21.98	11/DC5
+Sheepmoor	-26.72	30.30	07/DC30
+Welverdiend	-26.39	27.28	06/DC48
+Underberg	-29.79	29.49	02/DC43
+Marble Hall	-24.97	29.29	07
+Nkongolwane	-27.69	31.04	02/DC26
+Nthabiseng	-23.48	29.91	09/DC35
+Tutuka	-26.78	29.35	07/DC30
+Balfour	-32.54	26.68	05/DC12
+Mqanduli	-31.82	28.76	05/DC15
+Grootdrink	-28.56	21.75	08/DC8
+Ngqeleni	-31.67	29.03	05/DC15
+Roossenekal	-25.19	29.93	07
+Cool Air	-29.36	30.63	02/DC22
+Shata	-24.77	31.04	07/DC32
+Hillshaven	-26.36	27.66	06/DC48
+Mokgoba	-23.71	30.13	09/DC33
+La Mercy	-29.64	31.13	02/ETH
+Ka-Xihosana	-23.16	30.58	09/DC34
+Melkhoutfontein	-34.33	21.42	11/DC4
+Fraserburg	-31.92	21.51	08/DC6
+Willowvale	-32.27	28.51	05/DC12
+Rietvlei	-30.51	29.83	05
+Modderfontein	-26.09	28.17	06/JHB
+Springs	-26.26	28.47	06/EKU
+Tiyimeleni B	-24.89	31.26	07/DC32
+Edinburgh B	-24.68	31.23	07/DC32
+Hlabisa	-28.15	31.88	02/DC27
+Seymour	-32.56	26.77	05/DC12
+Wales	-24.70	30.98	07/DC32
+Hundzukani	-24.92	31.41	09
+Dirkiesdorp	-27.17	30.40	07/DC30
+Ezibomvu	-28.09	30.78	02/DC26
+Kalbaskraal	-33.57	18.65	11/DC1
+Brandvlei	-30.47	20.49	08/DC6
+Orinoco C	-24.74	31.10	07/DC32
+Haarlem	-33.73	23.34	11/DC4
+Morbeng	-23.49	29.94	09/DC35
+Glaudina	-27.04	25.63	10/DC39
+Ngabangu	-32.63	27.40	05/DC12
+Croquet Lawn A	-24.85	31.29	07/DC32
+Rooiberg	-24.78	27.73	09/DC36
+Skoonplaas	-25.76	31.64	07/DC32
+Klipheuwel	-33.70	18.70	11/CPT
+Allandale A	-24.71	31.28	09
+Emaqeleni	-28.93	31.71	02/DC28
+Clarendon Marine	-34.01	25.37	05/NMA
+Elliotdale	-31.96	28.68	05/DC12
+Graafwater	-32.15	18.60	11/DC1
+Thabo Mbeki	-23.34	28.01	09/DC36
+Suurbraak	-34.00	20.65	11/DC3
+Humulani	-24.71	31.35	07/DC32
+Ashburton	-29.67	30.46	02/DC22
+Laersdrift	-25.37	29.86	09/DC47
+Mtunzini	-28.96	31.75	02/DC28
+Botha’s Hill	-29.72	30.73	02/ETH	Botha's Hill
+Wegdraai	-28.84	21.87	08/DC8
+Greylands	-29.53	31.15	02/ETH
+Emona	-29.55	31.10	02/ETH
+Enon	-33.40	25.55	05/DC10
+Hlavekisa	-24.63	31.38	07/DC32
+Middledrift	-32.82	26.99	05/DC12
+Verkeerdevlei	-28.83	26.78	03/DC18
+Jim Brown	-24.98	31.09	07/DC32
+Tsomo	-32.04	27.82	05/DC13
+Swalluwnest	-26.23	30.87	07/DC30
+Clare A	-24.63	31.30	07/DC32
+Camperdown	-29.73	30.54	02/DC22
+Rulani	-24.88	31.38	07/DC32
+Colchester	-33.69	25.82	05/NMA
+Frankfort	-32.73	27.47	05/DC12
+Kei Mouth	-32.68	28.38	05/DC12
+Mahukule B	-25.01	31.18	07/DC32
+Franklin	-30.32	29.45	02/DC43
+Cibelichle	-29.63	29.79	02/DC22
+Goedverwag	-32.87	18.69	11/DC1
+Pniel	-33.89	18.96	11/DC2
+Paternoster	-32.81	17.89	11/DC1
+Cillie	-28.74	20.59	08/DC8
+Pomfret	-25.82	23.52	10/DC39
+Krakeelrivier	-33.82	23.74	05/DC10
+Teka Mahala	-24.96	31.21	07/DC32
+Matsamo	-25.72	31.61	07/DC32
+Hibberdene	-30.57	30.57	02/DC21
+Pienaarsrivier	-25.20	28.30	09/DC36
+Western Areas	-26.35	27.70	06/DC48
+Babanango	-28.38	31.09	02/DC26
+Woodlands	-34.00	24.17	05/DC10
+Mapaleng A	-24.60	31.01	07/DC32
+Mabharule	-24.90	31.39	07/DC32
+Bertha Shaft Village	-26.75	27.94	03/DC20
+Clarkson	-34.02	24.34	05/DC10
+Wittedrif	-34.00	23.33	11/DC4
+Komati	-26.10	29.46	07/DC31
+Motlamogatsane	-24.64	31.02	07/DC32
+Thembisile	-25.60	28.89	06/TSH
+Mpungamhlophe	-28.27	31.25	02/DC26
+Mphenyatsatsi	-24.84	31.04	07/DC32
+Elsburg Gold Mine	-26.41	27.68	06/DC48
+eMdloti	-29.66	31.12	02/ETH
+Ha-Mavhunga	-22.92	30.12	09/DC34
+Witpoort	-27.17	26.13	10/DC40
+Msobomvu	-32.70	26.86	05/DC12
+Bosbokrand	-24.84	31.07	07/DC32
+Glen Mill	-29.29	31.14	02/DC29
+Van Stadensrus	-29.99	27.02	03/DC16
+Cintsa Mouth West	-32.85	28.12	05/DC12
+Phaweni	-22.88	30.78	09/DC34
+Wiesiesdraai	-33.89	19.08	11/DC2
+Orania	-29.81	24.41	08/DC7
+Orinoco B	-24.73	31.07	07/DC32
+Pilgrim’s Rest	-24.91	30.75	07/DC32	Pilgrim's Rest
+Seberuberung	-26.41	27.70	06/DC48
+Moloro	-24.61	30.98	07/DC32
+Randvaal	-26.43	28.09	06/DC42
+Leeudoorn Mine	-26.44	27.57	06/DC48
+Orient Hills	-26.03	27.60	06/DC48
+Tshituni	-22.90	30.03	09/DC34
+Nelspoort	-32.09	23.01	11/DC5
+Himeville	-29.75	29.51	02/DC43
+Sekrepeng	-24.96	31.09	07/DC32
+Thuli	-26.37	28.92	07/DC30
+Pella WC	-33.54	18.52	11/CPT
+Stormsrivier	-33.97	23.88	05/DC10
+Sunset Beach	-33.85	18.49	11/CPT
+Relani	-24.77	31.06	07/DC32
+Coldstream	-33.96	23.72	05/DC10
+Piet Plessis	-26.16	24.41	10/DC39
+Swartkop	-28.52	21.20	08/DC8
+Mkukwini	-31.97	27.43	05/DC13
+Wesley	-33.32	27.34	05/DC12
+Dumfries A	-24.77	31.32	07/DC32
+Waay Hoek	-28.53	30.10	02/DC23
+Solomon Linda	-28.55	30.43	02/DC24
+Kriel Power Station	-26.27	29.17	07/DC31
+Southbroom	-30.91	30.33	02/DC21
+Merweville	-32.67	21.52	11/DC5
+Teko Springs	-32.38	28.30	05/DC12
+Randgate	-28.40	32.22	02/DC27
+Gariep Dam	-30.60	25.50	03/DC16
+Mvelaphanda	-23.07	30.40	09/DC34
+Ngqamakhwe	-32.20	27.94	05/DC12
+Koekenaap	-31.53	18.29	11/DC1
+Nieu-Bethesda	-31.87	24.55	05/DC10
+New Line	-24.64	31.01	07/DC32
+Moshate	-23.86	29.84	09/DC35
+Op-die-Berg	-33.02	19.31	11/DC2
+Eendekuil	-32.69	18.88	11/DC1
+Westbrook	-29.59	31.17	02/ETH
+Elandsbaai	-32.31	18.34	11/DC1
+Drummond	-29.76	30.69	02/ETH
+Onverwacht	-25.60	28.60	06/TSH
+Kranskop	-28.97	30.87	02/DC24
+Mahlabatini	-28.26	31.44	02/DC26
+Meetse	-24.85	31.34	09
+Dumfries B	-24.77	31.30	07/DC32
+Dalton	-29.34	30.63	02/DC22
+Hilton	-29.55	30.30	02/DC22
+Betty's Goed	-26.25	30.91	07/DC30
+Pelindaba	-24.61	31.01	07/DC32
+Brandwag	-34.07	22.06	11/DC4
+Centane	-32.51	28.32	05/DC12
+Alexander Bay	-28.60	16.49	08/DC6
+New Forest A	-24.75	31.12	09
+Buffeljagsrivier	-34.05	20.53	11/DC3
+Rooiboklaagte A	-24.63	31.08	07/DC32
+Fayini	-24.92	31.30	07/DC32
+Van Wyksvlei	-30.35	21.82	08/DC7
+Bergnek	-24.19	29.34	09/DC35
+Elim	-34.59	19.76	11/DC3
+Pongola	-27.38	31.62	02/DC26
+Gannaput	-28.75	21.85	08/DC8
+Waterval	-27.78	30.27	02/DC25
+Mpakeni	-25.49	31.26	07/DC32
+Palmietfontein	-27.11	29.94	07/DC30
+Tswafeng	-24.77	30.98	07/DC32
+Leerkrans	-28.41	21.52	08/DC8
+Betty’s Bay	-34.35	18.91	11/DC3	Betty's Bay
+Matshaye	-24.81	31.31	07/DC32
+Geysdorp	-26.54	25.30	10/DC38
+Bray	-25.46	23.70	10/DC39
+Masana	-24.85	31.06	07/DC32
+Hamburg	-33.29	27.47	05/DC12
+Kei Road	-32.71	27.55	05/DC12
+Sun Village	-25.36	27.10	10/DC37
+Wasbank	-28.31	30.11	02/DC24
+Arthur’s Seat	-24.65	31.02	07/DC32	Arthur's Seat
+Ebenhaeser	-31.58	18.23	11/DC1
+Ingwavuma	-27.13	32.00	02/DC27
+Lwamondo	-23.04	30.40	09/DC34
+Sun City	-25.34	27.10	10/DC37
+Thulani	-24.64	31.41	09
+Tyusha	-32.76	27.32	05/BUF
+Murchison	-23.90	30.69	09/DC33
+Nottingham Road	-29.35	29.98	02/DC22
+Hambanathi	-29.55	31.11	02/ETH
+Arniston	-34.67	20.23	11/DC3
+Doringbaai	-31.82	18.24	11/DC1
+Muldersdriseloop	-26.04	27.84	06/DC48
+Tesselaarsdal	-34.33	19.53	11/DC3
+Glenmore	-33.13	26.87	05/DC12
+Friemersheim	-33.96	22.14	11/DC4
+Thembalethu	-27.62	32.03	02/DC27
+Kameelkraal	-25.90	28.53	06/TSH
+Eglington A	-24.66	31.36	07/DC32
+Koringberg	-33.02	18.68	11/DC1
+Mtititi	-23.09	30.90	09/DC34
+Blinkpan	-26.08	29.43	07/DC31
+Dingleydale B	-24.68	31.14	07/DC32
+Sezela	-30.41	30.68	02/DC21
+Hanover	-32.82	27.48	05/BUF
+Davel	-26.44	29.67	07/DC30
+Rivoni	-24.74	31.03	07/DC32
+Rietbron	-32.90	23.15	05/DC10
+Elandshoek	-25.50	30.71	07/DC32
+Mamello	-26.87	28.25	06/DC42
+Bergville	-28.73	29.35	02/DC23
+Graigieburn	-24.67	31.00	07/DC32
+Sizanane	-26.11	29.41	07/DC31
+Yzerfontein	-33.34	18.16	11/DC1
+Louieville	-25.68	31.31	07/DC32
+Bosoord	-25.23	30.33	07/DC32
+Louis Trichardt Airforce Base	-23.15	29.70	09/DC34
+KwaGingindlovu	-29.03	31.58	02/DC28
+Steelpoort	-24.73	30.21	07
+Saint Lucia	-28.38	32.41	02/DC27
+Ngagane	-27.84	30.00	02/DC25
+Gravelotte	-23.95	30.62	09/DC33
+Ocean Drive-In	-29.59	31.15	02/ETH
+Santombe	-30.82	29.36	05/DC44
+Thusang	-24.62	29.04	09/DC36
+Philandersbron	-26.81	20.09	08/DC8
+Loss	-28.10	30.82	02/DC26
+Bulwer	-29.81	29.77	02/DC43
+Hlalanathi	-27.49	32.18	02/DC27
+Hugenote	-33.91	19.12	11/DC2
+Herolds Bay	-34.05	22.40	11/DC4
+Kragbron	-26.91	27.89	03/DC20
+KaNdengeza	-23.26	30.40	09/DC33
+Pearly Beach	-34.66	19.50	11/DC3
+Sabi-Sand Game Reserve	-24.80	31.50	07/DC32
+Wemmershoek	-33.87	19.04	11/DC2
+Hogsback	-32.60	26.94	05/DC12
+Felixton	-28.83	31.89	02/DC28
+Leeupoort	-24.92	27.73	09/DC36
+Marloth Park	-25.37	31.78	07/DC32
+Brandvlei	-33.73	19.40	11/DC2
+Vierlanden	-33.81	18.66	11/CPT
+Seville B	-24.68	31.45	07/DC32
+Eglington B	-24.67	31.32	07/DC32
+Masakeng	-24.82	31.05	07/DC32
+KwaNgema	-27.01	30.49	07/DC30
+Hlalakahle	-24.62	31.43	07/DC32
+Utlha A	-24.70	31.44	07/DC32
+Mapaleng B	-24.62	31.12	07/DC32
+Dumfries C	-24.75	31.31	07/DC32
+Malamule	-24.88	31.30	07/DC32
+Clare C	-24.65	31.33	07/DC32
+Charl Cilliers	-26.66	29.19	07/DC30
+Setlhake	-24.66	30.98	07/DC32
+Camden	-26.60	30.09	07/DC30
+Utlha B	-24.69	31.45	07/DC32
+Seville A	-24.67	31.42	07/DC32
+Philadelphia	-33.67	18.58	11/CPT
+Croquet Lawn B	-24.83	31.26	07/DC32
+Thorndale	-24.65	31.45	07/DC32
+Apel	-24.41	29.75	09/DC47
+Bela-Bela	-24.89	28.29	09/DC36
+Cacadu	-31.70	27.23	05/DC13
+Creighton	-30.03	29.84	02/DC43
+Douglas	-29.06	23.77	08/DC7
+Ekhephini	-30.97	27.59	05/DC14
+Ganyesa	-26.60	24.18	10/DC39
+Garies	-30.56	17.99	08/DC6
+Groblershoop	-28.90	21.98	08/DC8
+Hartswater	-27.75	24.80	08/DC9
+Hopetown	-29.62	24.09	08/DC7
+Impendle	-29.60	29.87	02/DC22
+Izingolweni	-30.78	30.12	02/DC21
+Jane Furse	-24.76	29.87	09/DC47
+Jozini	-27.43	32.07	02/DC27
+Makapanstad	-25.24	28.13	10/DC37
+Meyerton	-26.56	28.02	06/DC42
+Mkuze	-27.62	32.04	02/DC27
+Mogwase	-25.28	27.22	10/DC37
+Mutale	-22.47	30.88	09/DC34
+Ndwedwe	-29.52	30.93	02/DC29
+Petrusville	-30.08	24.66	08/DC7
+Port Nolloth	-29.25	16.87	08/DC6
+Taung	-27.53	24.79	10/DC39
+Tugela Ferry	-28.75	30.45	02/DC24
+Wartburg	-29.43	30.58	02/DC22
+Westville	-33.83	25.49	05/NMA

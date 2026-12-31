@@ -1,0 +1,117 @@
+=01	Ahuachapan
+=02	Cabanas
+=03	Chalatenango Department
+=04	Cuscatlan
+=05	La Libertad Department
+=05/12916959	La Libertad Norte
+=06	La Paz Department
+=07	La Union
+=08	Morazan
+=09	San Miguel Department
+=10	San Salvador Department
+=11	Santa Ana Department
+=12	San Vicente Department
+=13	Sonsonate Department
+=14	Usulutan
+San Salvador	13.69	-89.19	10	Salvador|San Salbador|San Salvado|San Salvadoras|San Salvadori|San Salwador|San-Sal'vador|San-Salvador|San-Salvadoro|Sansalvadora|Urbs Sancti Salvatoris|can calvator|san salvadwr|san salwadwr|san slfadwr|san-salvadori|sana salavadora|sana salvhadora|sana-salvadora|sansalbadoleu|sansalwadxr|sansarubadoru|sheng sa er wa duo|sn slwwdwr
+Soyapango	13.71	-89.14	10	Sojapangas|Sojapango|Soyopango|Zoyapanco|suo ya pan ge|swyapangw
+San Miguel	13.48	-88.18	09	San Miquel|San-Migel'|saina migu'ela|san myghyl|san mygwyl|sana migu'ela|sana miguyela|sanmigeru
+Santa Ana	13.99	-89.56	11	Cihuatehuahcan|Santa-Ana|Santaana|sanata-ana|sheng an na
+Mejicanos	13.72	-89.19	10	Mekhikanos|Mexicanos
+Santa Tecla	13.68	-89.28	05	Ciudad de Nueva San Salvador|La Ciudad de Nueva San Salvador|Nuehva-San-Sal'vador|Nueva San Salvador|Santa Tekla|Santa-Tekla|sanita tekila|santa tekala|santa tkla|santa tykla|santatekeulla|santatekura|sheng te ke la
+Apopa	13.81	-89.18	10
+Delgado	13.72	-89.17	10	Del'gado|Villa Delcado|Villa Delgado
+Sonsonate	13.72	-89.72	13	Centzonatl|Ciudad de Sonsonate|sanasonata|snsnath|sonasonate|song suo na te|sonisonate|swnswnat|swnswnth
+San Marcos	13.66	-89.18	10
+Usulután	13.34	-88.44	14	Ocelotlan|Ousouloutan|Usulutanas|Usulutane|aswlwtan|awswlwtan|usullutan|usulutana|usurutan|wu su lu tan
+Cojutepeque	13.72	-88.93	04	Kojutepeque|Kokhutepeke|kofutepeke|kojutepeka|kwjwtpyk|kwjwtybyk|kwjwtypyk
+Cuscatancingo	13.73	-89.18	10
+San Vicente	13.64	-88.78	12	San Vincente|San Visente|San-Visente|Sao Vicente|saina visente|san fysynty|san wysnth|sana bhisente|sana visente|sanbisente|sani visenite
+Zacatecoluca	13.51	-88.87	06	Sakatekoluka|Zacateccoluca|Zakatekoluka|jakatekoluka|sakatekoruka|sakathkwlwka|sakatykwlwka|zakatekweluka
+San Martín	13.78	-88.92	04
+Ilopango	13.70	-89.11	10	Ylopango
+Ahuachapán	13.92	-89.84	01	Achuachapan|Auachapan|ahu'acapana|ahucapana|ahuyacapana|ahwachapan|awatshaban
+Antiguo Cuscatlán	13.66	-89.25	05	an di guo ku si ka te lan|antygw kwskatlan
+Chalchuapa	13.99	-89.68	11
+Quezaltepeque	13.83	-89.27	05/12916959	Kesal'tepeke|Quezaltepque
+La Unión	13.34	-87.84	07	La-Union|San Carlos de La Union|la i'uniyana|la yuni'ana|la yuniyana|la yuniyeni|la ywnyn|la ywnywn|raunion
+Ayutuxtepeque	13.74	-89.20	10	Ayutuxtepegue
+Acajutla	13.59	-89.83	13	Akakhutla|Puerto Acajutla
+Aguilares	13.96	-89.19	10
+Sensuntepeque	13.88	-88.63	02	Sensuntepeke|Sensuntepque|Sensutepeke|senasuntepeka|sensuntepeka|snswntpyk|snswntybyk|snswntypyk
+Chalatenango	14.04	-88.94	03	Calatenangas|Chalatehnanga|Chalatenanga|Tsalatenan'nko|Xalatenanco|calatenango|calatenanigo|cha la te nan ge|chalatenanago|chalatnangw|chalatynangw|challatenang-go
+Izalco	13.74	-89.67	13	Isal'ka|Isal'ko|Izalko|Yzalco|yi sa er ke
+Metapán	14.33	-89.45	11	Metlapan|mei ta pan|mytapan
+San Rafael Oriente	13.38	-88.35	09	San Rafael de Oriente
+Puerto El Triunfo	13.28	-88.55	14	Puerto Del Triunfo
+La Libertad	13.49	-89.32	05	Puerto La Libertad
+San Francisco	13.69	-88.10	08	Gotera|San Francisco Gotera|San Fransisko|San-Francisko|saina phransisko|san fransskw|san fransyskw|sana phransisako|sana phransisko|sanfuranshisuko
+Sonzacate	13.73	-89.71	13
+Santiago de María	13.48	-88.47	14	Santiago
+Armenia	13.74	-89.50	13	Guaymoco
+Santo Tomás	13.64	-89.13	10
+Santa Rosa de Lima	13.62	-87.89	07	Santa Rosa
+Turín	13.97	-89.77	01
+Zaragoza	13.59	-89.29	05
+Berlín	13.50	-88.53	14
+Guazapa	13.88	-89.17	10	Guasapa
+Jucuapa	13.52	-88.38	14
+Ciudad Arce	13.84	-89.45	05	Chilamatal|El Chilamatal
+Nueva Concepción	14.13	-89.30	03	Chicunhuexo
+Juayúa	13.84	-89.75	13
+Santiago Nonualco	13.52	-88.95	06	Santiago
+El Tránsito	13.35	-88.35	09
+Atiquizaya	13.98	-89.75	01
+San Antonio del Monte	13.72	-89.74	13
+Jiquilisco	13.32	-88.58	14	Ilquilisco
+El Congo	13.91	-89.50	11	ai er kong ge
+Chinameca	13.50	-88.35	09
+Ciudad Barrios	13.77	-88.27	09	Villa de Cacahuatique
+Concepción de Ataco	13.87	-89.85	01	Ataco
+Nahuizalco	13.78	-89.74	13	Nauizalco
+San Sebastián	13.73	-88.83	12
+San Juan Opico	13.88	-89.36	05	Opico
+Panchimalco	13.61	-89.18	10
+Nuevo Cuscatlán	13.65	-89.27	05
+Chirilagua	13.22	-88.14	09
+Olocuilta	13.57	-89.12	06
+Candelaria de La Frontera	14.12	-89.65	11	Candelaria|Candelario
+Tonacatepeque	13.78	-89.12	10
+Santa Elena	13.38	-88.42	14
+Nueva Guadalupe	13.53	-88.35	09
+Apastepeque	13.67	-88.78	12	Apastepeq
+Coatepeque	13.93	-89.50	11
+Suchitoto	13.94	-89.03	04	Suchioto
+El Rosario	13.50	-89.03	06	Rosario de la Paz
+Guatajiagua	13.67	-88.20	08
+Rosario de Mora	13.58	-89.21	10
+San Alejo	13.43	-87.96	07
+Tacuba	13.90	-89.93	01	Taucba
+Jocoro	13.62	-88.02	08
+Ozatlán	13.38	-88.50	14
+Intipucá	13.20	-88.05	07
+Concepción Batres	13.35	-88.37	14
+Corinto	13.81	-87.97	08
+Chapeltique	13.63	-88.27	09
+Conchagua	13.31	-87.86	07
+San Pablo Tacachico	13.98	-89.34	05
+Tecoluca	13.79	-89.01	04
+Anamorós	13.74	-87.87	07
+Lolotique	13.55	-88.35	09
+San Pedro Masahuat	13.54	-89.04	06
+Cacaopera	13.77	-88.08	08
+Nueva Esparta	13.78	-87.84	07
+Texistepeque	14.13	-89.50	11
+Pasaquina	13.58	-87.84	07
+San Agustín	13.43	-88.60	14
+Moncagua	13.53	-88.25	09
+Victoria	13.95	-88.63	02
+Jujutla	13.79	-89.86	01
+Sociedad	13.70	-88.02	08
+Jucuarán	13.25	-88.25	14
+El Paisnal	13.97	-89.22	10
+Guaymango	13.75	-89.84	01
+Sesori	13.72	-88.37	09
+San Francisco Menéndez	13.84	-90.02	01
+Tenancingo	13.83	-88.98	04
+San Francisco Morazán	14.18	-89.05	03

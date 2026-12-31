@@ -1,0 +1,58 @@
+=01	Haapai
+=02	Tongatapu
+=02/11	Kolofo'ou
+=02/12	Kolomotu'a
+=02/13	Vaini
+=03	Vavau
+=03/21	Neiafu
+=EU	ʻEua
+=EU/41	'Eua Prope
+=EU/42	'Eua fo'ou
+=NI	Niuas
+Nuku‘alofa	-21.14	-175.20	02/11	Nuku'alofa|Niukalofa|Noukoualopha|Nucualofa|Nukalofa|Nuku`alofa|Nuku`aloia|Nukualofa|Nukualofo|Nuku’alofa|nu ku a luo fa|nu kuxalofa
+Mu‘a	-21.18	-175.12	02	Mu'a
+Neiafu	-18.65	-173.98	03/21
+Haveluloto	-21.15	-175.21	02/12
+Tofoa-Koloua	-21.16	-175.23	02/12
+Vainī	-21.19	-175.18	02
+Ha'ateiho	-21.18	-175.23	02/13
+Popua	-21.15	-175.18	02/11
+Nukunuku	-21.13	-175.30	02
+Fangale’ounga	-19.75	-174.32	01	Fangale'ounga
+Pea	-21.17	-175.24	02/13
+Lapaha	-21.18	-175.12	02
+Houma	-21.17	-175.30	02
+Tatakamotonga	-21.19	-175.12	02
+Pangai	-19.81	-174.35	01
+Fua'amotu	-21.26	-175.14	02
+'Ohonua	-21.34	-174.96	EU/41
+Leimātu'a	-18.60	-173.98	03
+Veitongo	-21.18	-175.21	02
+Hōfoa	-21.13	-175.23	02/12
+Tokomololo	-21.18	-175.25	02/13
+Kolonga	-21.13	-175.07	02
+Puke	-21.13	-175.24	02/12
+Folaha	-21.17	-175.18	02
+Ha'asini	-21.25	-175.11	02
+Pelehake	-21.21	-175.14	03
+Ha'akame	-21.18	-175.28	02
+Ha'alalo	-21.18	-175.28	02
+Niutoua	-21.13	-175.05	02
+Pangaimotu	-18.69	-174.00	03
+Longoteme	-21.18	-175.17	02
+Navutoka	-21.12	-175.10	02
+Ta'anea	-18.61	-173.94	03
+Malapo	-21.20	-175.15	02
+'Utulau	-21.18	-175.27	02
+Te‘ekiu	-21.13	-175.32	02	Te'ekiu
+Tukutonga	-21.15	-175.16	02/11
+Fo‘ui	-21.11	-175.34	02	Fo'ui
+Sia'atoutai	-21.13	-175.26	02/12
+Matahau	-21.14	-175.31	02
+Longomapu	-18.64	-174.06	03
+Kolovai	-21.10	-175.34	02
+Mataika	-18.62	-173.97	03
+Holonga	-21.19	-175.14	02
+Tefisi	-18.63	-174.01	03
+Ha'atu'a	-21.38	-174.95	EU/42
+Hihifo	-15.95	-173.80	NI

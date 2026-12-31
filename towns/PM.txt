@@ -1,0 +1,4 @@
+=97501	Miquelon-Langlade
+=97502	Saint-Pierre
+Saint-Pierre	46.78	-56.18	97502	Saint Pierre|St Pierre|saengpieleu|sæng pi yær
+Miquelon	47.10	-56.38	97501

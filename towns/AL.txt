@@ -1,0 +1,492 @@
+=40	Berat County
+=40/10944368	Bashkia Berat
+=40/10944369	Bashkia Kuçovë
+=40/10944370	Bashkia Poliçan
+=40/10944371	Bashkia Skrapar
+=40/10944372	Bashkia Dimal
+=41	Dibër County
+=41/10944373	Bashkia Bulqizë
+=41/10944374	Bashkia Dibër
+=41/10944375	Bashkia Klos
+=41/10944376	Bashkia Mat
+=42	Durrës County
+=42/10944377	Bashkia Durrës
+=42/10944378	Bashkia Krujë
+=42/10944379	Bashkia Shijak
+=43	Elbasan County
+=43/10944380	Bashkia Elbasan
+=43/10944381	Bashkia Belsh
+=43/10944382	Bashkia Cërrik
+=43/10944383	Bashkia Gramsh
+=43/10944384	Bashkia Librazhd
+=43/10944385	Bashkia Peqin
+=43/10944386	Bashkia Prrenjas
+=44	Fier County
+=44/10944387	Bashkia Divjakë
+=44/10944388	Bashkia Fier
+=44/10944389	Bashkia Lushnje
+=44/10944390	Bashkia Mallakastër
+=44/10944391	Bashkia Patos
+=44/10944392	Bashkia Roskovec
+=45	Gjirokastër County
+=45/10944393	Bashkia Dropull
+=45/10944394	Bashkia Gjirokastër
+=45/10944395	Bashkia Kelcyrë
+=45/10944396	Bashkia Libohovë
+=45/10944397	Bashkia Memaliaj
+=45/10944398	Bashkia Përmet
+=45/10944399	Bashkia Tepelenë
+=46	Korçë County
+=46/10944400	Bashkia Devoll
+=46/10944401	Bashkia Kolonjë
+=46/10944402	Bashkia Korçë
+=46/10944403	Bashkia Maliq
+=46/10944404	Bashkia Pogradec
+=46/10944405	Bashkia Pustec
+=47	Kukës County
+=47/10944406	Bashkia Has
+=47/10944407	Bashkia Kukës
+=47/10944408	Bashkia Tropojë
+=48	Lezhë County
+=48/10944409	Bashkia Kurbin
+=48/10944410	Bashkia Lezhë
+=48/10944411	Bashkia Mirditë
+=49	Shkodër County
+=49/10944412	Bashkia Fushë Arrës
+=49/10944413	Bashkia Malësi e Madhe
+=49/10944414	Bashkia Pukë
+=49/10944415	Bashkia Shkodër
+=49/10944416	Bashkia Vau i Dejës
+=50	Tirana
+=50/10944417	Bashkia Kamëz
+=50/10944418	Bashkia Kavajë
+=50/10944419	Bashkia Rrogozhinë
+=50/10944420	Bashkia Tiranë
+=50/10944421	Bashkia Vorë
+=51	Vlorë County
+=51/10944422	Bashkia Delvinë
+=51/10944423	Bashkia Finiq
+=51/10944424	Bashkia Himarë
+=51/10944425	Bashkia Konispol
+=51/10944426	Bashkia Sarandë
+=51/10944427	Bashkia Selenicë
+=51/10944428	Bashkia Vlorë
+Tirana	41.33	19.82	50/10944420	Terana|Theranda|Tiorana|Tiran|Tiran khot|Tiran-a|Tiranae|Tirane|Tirano|Trnava|Tyrana|Tyranna|de la na|tilana|tyrnh
+Durrës	41.32	19.45	42/10944377	Drac|Drach|Duraso|Durazo|Durazzo|Durazzu|Durehs|Dures|Duresi|Duresis|Durrazo|Durresa|Durresi|Durrsi|Durts|Durus|Durz|Dyrrachio|Dyrrachium|Dyrrakhion|Dyrrhachium|Epidamnos|deresi|dou la si|dourasu|draj|dras|duleoseu|duresa|dwrs|dyuresa
+Vlorë	40.47	19.48	51/10944428	Au'lon|Au’lon|Avlon|Avlona|Avlonas|Avlonya|Vallona|Valona|Vl'ora|Vliore|Vljora|Vlona|Vlone|Vlora|Vlyora|Wlora|beulloleo|bhlore|fa luo la|flwrh|valore|vurora|wlo rex|wlwrh
+Elbasan	41.11	20.08	43/10944380	Ehl'basan|Ehlbasan|Elbasani|Elbassan|Konukh|ailabasana|albasan|albsan|elabasana|erubasan
+Shkodër	42.07	19.51	49/10944415	Iskodra|Scutari|Shkodra|Skadar|Skodra|Szkodra|sakodara|shkwdr|shkwdra|shukodora|sikwederi|skwtary
+Lushnjë	40.94	19.70	44/10944389	Liusne|Ljushna Cod a Gomares|Ljushnja|Ljusnje|Lousnia|Lushne|Lushnja|Lusnje|lu shen nie|lusan'ya|lusanaja|lushiniya
+Berat	40.71	19.95	40/10944368	Belgrad|Beligrad|Berati|Beration|Beratis|Berta|Lezskigrad|Verati|Veration|belateu|berata|berato
+Fier-Çifçi	40.72	19.57	44/10944388
+Korçë	40.62	20.78	46/10944402	Corce|Coritsa|Coritza|Coriza|Corizza|Corriza|Ghiortsa Corcia|Goerice|Gorica|Goritsa|Görice|Korca
+Fier	40.73	19.56	44/10944388	Fearica|Fieri|Fieris|Fijer|Fjer|Fjeri|a pha'ira|fei xia er|fieru|fyr|fyyr|phi'ara
+Krujë	41.51	19.79	42/10944378	Akcehisar|Croia|Cruja|Krna|Kroia|Kroja|Kroya|Krue|Krueja|Kruja|Kruya|kiruya
+Pogradec	40.90	20.65	46	Opshtina Pogradec|Podgradec|Pogradeci|Pogradecis|Pogradets|bo ge la de ci|bwghradtsh|pogeuladecheu|pogradaika|pogradeka|poguradetsu|pwgradts
+Kukës	42.08	20.42	47/10944407	Cucus|Kukesi|Kuks|Kuksi|Kukuch|Kukus|Kukush|kukesa|kukesu|kwks|kwkys
+Kuçovë	40.80	19.92	40/10944369	Kuchova|Kucova|Petrolia|Qyteti Stalin|Stalin|kuchovua|kucobha|kwchwwa|kwtshwfa
+Kavajë	41.19	19.56	50/10944418	Cavaia|Cavaja|Kavaia|Kavaj|Kavaja|Kavalye|Kavaya|Kawaja|ka wa ya|kabayeo|kabhaja|kafaja
+Bulqizë	41.49	20.22	41/10944373	Bul'kiza|Bulchica|Bulcica|Bulciza|Bulkiza|Bulkize|Bulqiza|Bulquize|bu er qi cha|bulakija|bulakiza|burukiza
+Gjirokastër	40.08	20.14	45/10944394	Agirocastro|Arghirocastru|Arghyrocastro|Argirocastro|Argirokastro|Argyrocastrum|Argyrokastro|Argyrokastron|Aryirokastron|Cirokastra|Dzhirokastra|Ergheni
+Librazhd	41.18	20.32	43/10944384	Labrazhd|Libohov|Libohovo|Libokhovon|Librash|Librazdi|Librazdis|Librazhdi|Librazhet|li bu la shen de|librajhada|librajhda
+Patos Fshat	40.64	19.65	44/10944391	Patosi Fshat
+Sarandë	39.88	20.00	51/10944426	Agioi|Agioi Saranta|Ayii Saranda|Hagios Saranta|Onchesmus|Porto Edda|Santa Quaranta|Santi Quaranta|Saranda|Saranta|Zogaj|sa lan da
+Rrashbull	41.32	19.51	42/10944377	Rashbulle|Rezbul|Rrashbulle|Rrashbulli|Rrashbulli Arapaj
+Lezhë	41.78	19.64	48/10944410	Alessio|Les|Lesh|Leshe|Leshi|Leska|Leze|Lezh|Lezha|Lisi|Ljes|Ljesh
+Fushë-Krujë	41.48	19.72	42/10944378	Fus e Krujs|Fush' e Krujes|Fush-Kruja|Fushe e Krujes|Fushe-Kruja|Fush’ e Krujës|Krojsko Pole|Teke Fuscia Crujs
+Peqin	41.05	19.75	43/10944385	Pecin|Pekin|Pekini|Pekinis|Pekinj|Peqini|Peqinj|Pequini|bykyn|pchyn|pechin|pei jin
+Patos	40.68	19.62	44/10944391	Pahtosa|Pahtosi|Patosi|Patosis|pa tu si
+Peshkopi	41.69	20.43	41/10944374	Dibra|Dibre|Episkopi|Peshkepija|Peshkepije|Peshkopeja|Peshkopia|Peshkopie|Peshkopija|Peshkopije|Peshkopla|Peskopi
+Cërrik	41.03	19.98	43/10944382	Cerik|Cerriku|Curik|Valasi|ce li ke|srykw
+Shijak	41.35	19.57	42/10944379	Bazar Sciak|San Giacomo|Shejak|Shejaku|Shijaku|Shjak|Shyaku|Sijak|Sijaku|Sjak|shyjakw|xi ya ke
+Sukth	41.38	19.54	42/10944377	Sucsi|Sukf|Sukth i Vjeter|Sukthi|Sukti
+Laç	41.64	19.71	48/10944409	Lach|Lachi|Laci|Latsch|Liacis|Ljach|Ljachi|la qi|laca|lak|laka|lasy
+Librazhd-Qendër	41.20	20.34	43/10944384	Hala|Librazhd|Librazhd Qendre
+Xhafzotaj	41.34	19.55	42/10944379	Dzevzotaj|Xhafe Zotaj|Xhaftozaj|Xhavzotaj|Xherezotaj
+Tepelenë	40.30	20.02	45/10944399	Tepelen|Tepelena|Tepeleni|tai pei lai na|tblyna|tepelleneo|teperena|tplna|tplnh
+Gramsh	40.87	20.18	43/10944383	Gramish|Grammsh|Gramsci|Gramshi|Gramsis|ge la mu shen|ghramsh|gramasa|guramushu
+Kamëz	41.38	19.76	50/10944417	Camza|Kambeza|Kamza|Kamze|ka mu zha
+Thumanë	41.55	19.68	42/10944378	Thumana|Thumani|Tuman
+Kutalli	40.78	19.79	40/10944372	Kutaj|Kutali|Kutallia|Kutallija
+Nikël	41.44	19.75	42/10944378	Menga|Menikll|Meniklli|Monikelj|Monikle|Nikla|Niklla|Niklle
+Zall-Herr	41.39	19.83	50/10944420	Zall i Herrit|Zall-Herri|Zalle-Herraj|Zallherraj|Zalli i Herit
+Otllak	40.74	19.94	40/10944368	Otlak|Otllaku
+Perondi	40.78	19.92	40/10944369	Perhond|Perhondi|Perhondia|Perhondija|Perondia|Perondija
+Shushicë	41.10	20.15	43/10944380	Scuscitsa|Shushica
+Velabisht	40.70	19.93	40/10944368	Velabishti|Velebishte|Veljabisht
+Rajcë	41.09	20.58	43/10944386	Raica|Rajca|Rajche|Rrajca|Rrajce|Sula
+Mamurras	41.58	19.69	48/10944409	Mamuras|Mamurasi|Mamuraz|Mamurrasi|Murrizaj
+Novoselë	40.62	19.47	51/10944428	Novosel|Novosela|Novoselj|Novosella
+Përmet	40.23	20.35	45/10944398	Permeti|Permetis|Premet|Premete|Premeti|Purmet|brmt|parameta|pei er mei te|perumetto|prmt
+Burrel	41.61	20.01	41/10944376	Burel|Burel'|Burela|Burele|Bureli|Burelis|Burrel'|Burrele|Burreli|bu lei li|bulel|bureru
+Ersekë	40.34	20.68	46/10944401	Colonia|Ehrseka|Erseg Giatseg|Ersek|Erseka|Kolonija|Kolonije|Kolonja|Kolonje|ai er sai ke|arska|arskh
+Klos	41.51	20.09	41/10944375	Dullinjasi|Kljosi|Klosi
+Poshnjë	40.78	19.84	40/10944372	Poshnja
+Bilisht	40.63	20.99	46/10944400	Biclishta|Biglista|Biklishta|Biklista|Bilishha|Bilishta|Bilishte|Bilishti|Bilista|Bilisthi|Bilistis|Billisht
+Ura Vajgurore	40.77	19.88	40/10944368	Ur'e Hasan Beut|Ura Asan Beut|Ura e Hasan Beut|Ura-Khasan-Beut|Ura-Vajgurore|Ura-Vaygurore|Ure Vajgurore|Ure-Vajgurore|Ur’e Hasan Beut|Yefira Hassan Beut
+Manzë	41.43	19.59	42/10944377	Manes|Manesi|Manez|Maneza|Maneze|Mansmins|Mansmyns|Manxit|Manza
+Rrogozhinë	41.08	19.67	50/10944419	Rogozhina|Rogozhine|Rogozin|Rogozina|Rogozine|Rrogozesa|Rrogozhina|Rrogzhine|luo ge ri nei
+Golem	40.97	19.69	44/10944389	Cela i Madh|Golem i Madh|Golem i Math|Golemi|Golemi i Madh
+Shëngjin	41.81	19.59	48/10944410	Komuna e Shengjinit|Saint Giovanni di Medua|San Giovanni di Medua|San Njin|Sen Dovani di Medua|Sengin|Sh'njini|Shen Ghen|Shengini|Shengjini|Sh’njini|Sveti Jovan
+Selenicë	40.53	19.64	51/10944427	Selenic|Selenica|Selenitsa|Selenitza|Seleniza|Selenizza
+Rrëshen	41.77	19.88	48/10944411	Resenis|Reshen|Resheni|Rresen|Rresheni|Rrshen|Rrsheni|Rshen|Rsheni|Rushen|lei shen|rayisheni
+Divjakë	41.00	19.53	44/10944387	Div'jaka|Diviaka|Divjaca|Divjak|Divjaka|Duvijaka|Pisha
+Roskovec	40.74	19.70	44/10944392	Roscovec|Roskoveci|Rroskoveci|Treg i Frasherit|Tregu-Frasherit
+Pukë	42.04	19.90	49/10944414	Puca|Puka|Puka Katund|bwka|pu ke|pwka|pwkh
+Papër	41.05	19.96	43/10944380	Kulej-Paper|Kulej-Paperi|Kull' e Paprit|Kulla Paprit|Kull’ e Paprit|Paperi|Papri
+Delvinë	39.95	20.10	51/10944422	Del'vina|Delvina|Delvino|Delvinon|Zelvinou|delabhina|delavina|deruvuina|dlwyna|dylfyna
+Përrenjas	41.07	20.55	43/10944386	Fshat Perrenjasi|Perrenjasi|Perrenjes|Prenas|Prenjas|Prenjasi|Prenjesi|Prenjs|Prrenjas|Prrenjasi
+Hotolisht	41.16	20.40	43/10944384	Baldreti|Hodolishti|Hotolishta|Hotolishti|Kotolishta|Otolisht|Otulishta
+Kozarë	40.83	19.90	40/10944369	Kozara|Kozarja
+Petrelë	41.25	19.85	50/10944420	Petrela
+Shupenzë	41.53	20.42	41/10944373	Sciupentse|Shepenze|Shtepenz|Shtupenza|Shupenci|Shupenz|Shupenza
+Zharrëz	40.71	19.65	44/10944388	Shareza|Sharreza|Zarez|Zareza|Zhareza|Zhareze|Zharres|Zharresa|Zharresi|Zharreza
+Ndroq	41.26	19.66	50/10944420	Ndrogi|Ndroki|Ndroqi|Ndroqi Pazari
+Ishëm	41.55	19.60	42/10944377	Ishm|Ishmi
+Vorë	41.39	19.66	50/10944421
+Memaliaj	40.35	19.98	45/10944397
+Ballsh	40.60	19.73	44/10944390
+Vërtop	40.63	20.05	40/10944370
+Pishaj	40.88	20.18	43/10944383
+Këlcyrë	40.31	20.19	45/10944395
+Krumë	42.20	20.41	47/10944406
+Himarë	40.10	19.74	51/10944424
+Hoçisht	40.61	20.91	46/10944400
+Bubq	41.47	19.65	42/10944378
+Poliçan	40.61	20.10	40/10944370
+Xarrë	39.73	20.05	51/10944425
+Bajram Curri	42.36	20.08	47/10944408
+Zerqan	41.50	20.36	41/10944373
+Koplik	42.21	19.44	49/10944413
+Përrenjas-Fshat	41.07	20.54	43/10944386
+Lumas	40.82	19.99	40/10944369
+Çorovodë	40.50	20.23	40/10944371
+Mborje	40.60	20.80	46/10944402
+Maliq	40.71	20.70	46/10944403
+Libohovë	40.03	20.26	45/10944396
+Zall-Bastar	41.43	19.93	50/10944420
+Sinjë	40.65	19.87	40/10944368
+Klos	40.95	20.01	43/10944382
+Gjinkar	40.20	20.41	45/10944398
+Arras	41.74	20.32	41/10944374
+Cukalat	40.73	19.79	40/10944372
+Vrap	41.15	19.79	50/10944420
+Ksamil	39.77	20.00	51/10944426
+Brataj	40.27	19.67	51/10944427
+Mesopotam	39.91	20.09	51/10944423
+Orikum	40.33	19.47	51/10944428
+Uznovë	40.70	19.98	40/10944368
+Bujan	42.33	20.08	47/10944408
+Qendër Skrapar	40.51	20.23	40/10944371
+Roshnik Qender	40.73	20.04	40/10944368
+Fushë-Arrëz	42.06	20.02	49/10944412
+Stravaj	41.01	20.42	43/10944386
+Rubik	41.77	19.79	48/10944411
+Milot	41.68	19.72	48/10944409
+Gjadër, Dajc	41.88	19.59	48/10944410
+Drenovicë	40.79	19.77	40/10944372
+Markat	39.73	20.20	51/10944425
+Dhërmi	40.15	19.64	51/10944424
+Tapi	40.79	19.88	40/10944369
+Lapardha Një	40.75	19.95	40/10944368
+Goraj	40.81	19.95	40/10944369
+Magjatë	40.79	19.93	40/10944369
+Lapardha Dy	40.76	19.96	40/10944368
+Gegë	40.84	19.93	40/10944369
+Kodër-Vorë	41.38	19.66	50/10944421
+Qafëmal	42.09	20.09	49/10944412
+Krastë	41.42	20.20	41/10944373
+Pobrat	40.77	19.79	40/10944372
+Hot	42.36	19.44	49/10944413
+Moravë	40.76	19.90	40/10944368
+Kurbnesh	41.78	20.08	48/10944411
+Konispol	39.66	20.18	51/10944425
+Finiq	39.91	20.06	51/10944423
+Dushnik	40.73	19.95	40/10944368
+Duhanas	40.72	19.99	40/10944368
+Kopliku i Siperm	42.23	19.47	49/10944413
+Samaticë	40.81	19.75	40/10944372
+Ulëz	41.68	19.89	41/10944376
+Havaleas	40.82	19.90	40/10944369
+Krrabë	41.22	19.97	50/10944420
+Ujmisht	41.91	20.35	47/10944407
+Iballë	42.19	20.00	49/10944412
+Vukatanë	42.03	19.55	49/10944415
+Qereshnik	40.76	20.01	40/10944368
+Bogovë	40.57	20.15	40/10944371
+Çlirim	40.81	19.78	40/10944372
+Allambres	40.70	19.80	40/10944372
+Zall-Dardhë	41.81	20.34	41/10944374
+Starovë	40.72	19.92	40/10944368
+Aliaj	42.26	19.43	49/10944413
+Leskovik	40.15	20.60	46/10944401
+Rërëz	40.78	19.76	40/10944372
+Reps	41.87	20.03	48/10944411
+Potom	40.49	20.37	40/10944371
+Gërmenj i Madh	40.99	19.57	44/10944387
+Bilçë	40.68	19.98	40/10944368
+Banaj	40.82	19.84	40/10944372
+Lumas	40.97	20.01	43/10944382
+Veterrik	40.74	19.91	40/10944368
+Gjerbës	40.63	20.25	40/10944371
+Skrevan	40.75	19.82	40/10944372
+Tomor i Madh	40.70	20.10	40/10944370
+Ivanaj	42.29	19.44	49/10944413
+Ullinjas	40.74	19.97	40/10944368
+Zhepë	40.68	20.29	40/10944371
+Çiflik	40.78	19.86	40/10944372
+Rreth Tapi	40.80	19.88	40/10944369
+Goriçan	40.82	19.98	40/10944369
+Velagosht	40.84	19.97	40/10944369
+Hingë	40.84	19.78	40/10944372
+Malinat	40.61	20.03	40/10944370
+Pashalli	40.77	19.86	40/10944372
+Çepan	40.62	20.07	40/10944370
+Bistrovicë	40.72	19.83	40/10944372
+Donofrosë	40.74	19.79	40/10944372
+Mbrakull	40.63	20.07	40/10944370
+Syzës	40.82	19.82	40/10944372
+Zall-Reç	41.88	20.32	41/10944374
+Zgërbonjë	40.59	20.09	40/10944370
+Qukës-Shkumbin	41.09	20.45	43/10944386
+Arrëz	40.50	20.84	46/10944400
+Gajdë	40.85	19.82	40/10944372
+Konizbaltë	40.75	19.86	40/10944372
+Janjar	39.70	20.26	51/10944425
+Drizë	40.84	19.95	40/10944369
+Ngraçan	40.64	19.79	44/10944390
+Sqepur	40.78	19.82	40/10944372
+Kapinovë	40.64	20.12	40/10944370
+Vodicë	40.68	20.01	40/10944370
+Vlashuk	40.85	19.90	40/10944369
+Drobonik	40.68	19.96	40/10944368
+Veleshnjë	40.63	19.94	40/10944368
+Gjoroven	40.66	19.93	40/10944368
+Guri i Bardhë	40.77	19.85	40/10944372
+Leshnjë	40.54	20.31	40/10944371
+Vendresha e Vogël	40.51	20.13	40/10944371
+Aliko	39.86	20.08	51/10944423
+Allkaj	40.86	19.76	44/10944389
+Aranitas	40.59	19.81	44/10944390
+Armen	40.54	19.60	51/10944427
+Arrën	41.91	20.29	47/10944407
+Baldushk	41.21	19.80	50/10944420
+Ballaban	40.42	20.13	45/10944395
+Ballagat	41.00	19.77	44/10944389
+Balldreni i Ri	41.82	19.64	48/10944410
+Barmash	40.28	20.62	46/10944401
+Baz	41.63	19.93	41/10944376
+Belsh	40.98	19.88	43/10944381
+Bicaj	41.99	20.41	47/10944407
+Blerim	42.16	20.19	49/10944412
+Blinisht	41.86	20.00	48/10944411
+Bradashesh	41.10	20.02	43/10944380
+Bubullimë	40.82	19.64	44/10944389
+Bushat	42.12	19.90	49/10944414
+Bushtricë	41.88	20.42	47/10944407
+Buz	40.45	20.00	45/10944397
+Buçimas	40.89	20.68	46/10944404
+Bytyç	42.31	20.20	47/10944408
+Bërdica e Madhe	42.02	19.48	49/10944415
+Bërxull	41.38	19.69	50/10944421
+Bërzhitë	41.25	19.90	50/10944420
+Cakran	40.60	19.63	44/10944388
+Cerava	40.85	20.73	46/10944404
+Cudhi Zall	41.51	19.85	42/10944378
+Dajt	41.39	19.92	50/10944420
+Dajç	41.92	19.60	48/10944410
+Dajç	41.99	19.41	49/10944415
+Dardhas	40.85	20.66	46/10944404
+Derjan	41.67	20.06	41/10944376
+Dhivër	39.84	20.17	51/10944423
+Dishnicë	40.65	20.81	46/10944402
+Drenovë	40.58	20.79	46/10944402
+Drenovë	40.60	19.70	44/10944390
+Dushk	40.73	19.76	44/10944392
+Dërmënas	40.75	19.49	44/10944388
+Fajzë	42.17	20.35	47/10944406
+Farka e Madhe	41.31	19.87	50/10944420
+Fier-Shegan	40.87	19.79	44/10944389
+Fierzë	40.92	19.85	43/10944381
+Fierzë	42.26	20.02	49/10944412
+Frakulla e Madhe	40.66	19.50	44/10944388
+Frashër	40.37	20.42	45/10944398
+Fratar	40.50	19.82	44/10944390
+Funarë	41.20	20.06	43/10944380
+Fushë-Bulqizë	41.52	20.28	41/10944373
+Fushë-Lurë	41.81	20.23	41/10944374
+Fushë-Muhurr	41.68	20.33	41/10944374
+Fushë-Çidhnë	41.76	20.34	41/10944374
+Fushëkuqe	41.65	19.62	48/10944409
+Gjegjan	41.94	20.01	49/10944414
+Gjepalaj	41.33	19.58	42/10944379
+Gjergjan	41.04	20.03	43/10944380
+Gjinaj	42.12	20.44	47/10944406
+Gjinar	41.02	20.19	43/10944380
+Gjorica e Sipërme	41.53	20.45	41/10944373
+Gjoçaj	41.03	19.72	43/10944385
+Golaj	42.25	20.38	47/10944406
+Golem	41.25	19.53	50/10944418
+Gostimë	41.15	20.24	43/10944384
+Gosë e Madhe	41.09	19.62	50/10944419
+Grabjan	40.95	19.58	44/10944387
+Gracen	41.15	19.96	43/10944380
+Gradishtë	40.89	19.59	44/10944387
+Grekan	40.93	19.95	43/10944381
+Greshicë	40.55	19.78	44/10944390
+Grudë-Fushë	42.16	19.50	49/10944413
+Gruemirë	42.16	19.52	49/10944413
+Guri i Zi	42.05	19.57	49/10944415
+Gurra e Vogël	41.54	19.99	41/10944375
+Hajmel	41.95	19.64	49/10944416
+Hasan	41.48	19.70	42/10944378
+Hekal	40.56	19.74	44/10944390
+Helmas	41.18	19.61	50/10944418
+Hysgjokaj	40.97	19.79	44/10944389
+Kajan	40.91	19.89	43/10944381
+Kakavijë	39.91	20.36	45
+Kalenjë	40.59	19.78	44/10944390
+Kalis	41.84	20.37	47/10944407
+Kallmet	41.42	19.82	50/10944420
+Kallmeti i Madh	41.85	19.69	48/10944410
+Karbunara e Vogël	40.92	19.72	44/10944389
+Kardhiq	40.12	20.03	45/10944394
+Karinë	41.06	19.72	43/10944385
+Kashar	41.35	19.71	50/10944420
+Kastrat	42.35	19.49	49/10944413
+Kastriot	41.73	20.38	41/10944374
+Katundi i Ri	41.40	19.52	42/10944377
+Kaçinar	41.89	19.90	48/10944411
+Kodovjat	40.81	20.25	43/10944383
+Kokaj	41.88	20.50	47/10944407
+Kolonjë	40.82	19.60	44/10944389
+Kolsh	42.08	20.34	47/10944407
+Kolç	41.79	19.68	48/10944410
+Kombësi	41.58	19.99	41/10944376
+Kotë	40.39	19.60	51/10944427
+Krahës	40.44	19.84	45/10944397
+Krutja e Poshtme	40.87	19.68	44/10944389
+Kryevidh	41.10	19.53	50/10944419
+Kthella e Epërme	41.81	20.06	48/10944411
+Kukur	40.87	20.36	43/10944383
+Kuman	40.73	19.69	44/10944392
+Kurjan	40.72	19.75	44/10944392
+Kushovë	40.79	20.19	43/10944383
+Kutë	40.47	19.77	44/10944390
+Kuç	42.04	19.53	49/10944415
+Labinot-Fushë	41.14	20.15	43/10944380
+Labinot-Mal	41.20	20.15	43/10944380
+Lazarat	40.05	20.15	45/10944394
+Lekaj	41.11	19.61	50/10944419
+Lekas	40.60	20.51	46/10944402
+Lekbibaj	42.29	19.93	47/10944408
+Lenias	40.77	20.39	43/10944383
+Levan	40.68	19.49	44/10944388
+Libofshë	40.83	19.55	44/10944388
+Libonik	40.70	20.71	46/10944403
+Liqenas	40.79	20.90	46/10944405
+Lis	41.63	20.09	41/10944376
+Livadhja	39.79	20.12	51/10944423
+Llugaj	42.34	20.11	47/10944408
+Luftinjë	40.44	19.95	45/10944397
+Lukovë	39.99	19.91	51/10944424
+Lunik	41.29	20.32	43/10944384
+Luzi i Vogël	41.13	19.57	50/10944418
+Macukull	41.69	20.11	41/10944376
+Maminas	41.38	19.61	42/10944379
+Maqellarë	41.59	20.48	41/10944374
+Martanesh	41.40	20.20	41/10944373
+Mbrostar-Urë	40.75	19.58	44/10944388
+Melan	41.65	20.47	41/10944374
+Miras	40.51	20.93	46/10944400
+Moglicë	40.72	20.44	46/10944403
+Mollaj	40.56	20.74	46/10944402
+Mollas	40.43	20.67	46/10944401
+Mollas	40.93	20.00	43/10944382
+Nicaj-Shalë	42.30	19.80	49/10944415
+Nicaj-Shosh	42.24	19.76	49/10944415
+Novoselë	40.76	20.70	46/10944403
+Odrie	40.13	20.17	45/10944394
+Orenjë	41.28	20.21	43/10944384
+Orosh	41.83	20.08	48/10944411
+Ostreni i Math	41.43	20.46	41/10944373
+Pajovë	41.05	19.84	43/10944385
+Paskuqan	41.35	19.81	50/10944417
+Petran	40.21	20.42	45/10944398
+Peza e Madhe	41.22	19.70	50/10944420
+Picar	40.17	20.05	45/10944394
+Pirg	40.78	20.71	46/10944403
+Piskovë	40.28	20.27	45/10944398
+Pojan	40.73	20.84	46/10944403
+Polis-Gostimë	41.13	20.26	43/10944384
+Poroçan	40.94	20.30	43/10944383
+Portëz	40.70	19.57	44/10944388
+Prezë	41.43	19.67	50/10944421
+Progonat	40.21	19.94	45/10944399
+Progër	40.69	20.94	46/10944400
+Proptisht	40.99	20.50	46/10944404
+Përparim	41.05	19.80	43/10944385
+Qelëz	42.09	19.89	49/10944414
+Qerret	42.05	19.84	49/10944414
+Qestorat	40.12	20.20	45/10944394
+Qukës-Skënderbe	41.08	20.44	43/10944386
+Remas	40.89	19.51	44/10944387
+Rrapë	42.04	19.97	49/10944414
+Rrasa e Sipërme	40.97	19.82	43/10944381
+Rukaj	41.68	20.02	41/10944376
+Ruzhdie	40.67	19.70	44/10944391
+Saraqinishtë	40.11	20.23	45/10944394
+Selishtë	41.63	20.28	41/10944374
+Selitë	40.55	19.85	44/10944390
+Selitë	41.64	19.75	48/10944409
+Sevaster	40.40	19.73	51/10944427
+Shalës	41.00	19.95	43/10944382
+Shezë	41.02	19.82	43/10944385
+Shirgjan	41.05	20.05	43/10944380
+Shishtavec	41.98	20.61	47/10944407
+Shtiqën	42.04	20.43	47/10944407
+Shëngjergj	41.18	19.53	50/10944418
+Shëngjin	41.93	20.19	48/10944411
+Shënkoll	41.69	19.65	48/10944410
+Shënmëri	42.10	20.24	47/10944407
+Sinaballaj	41.07	19.70	50/10944419
+Skore	40.11	20.37	45/10944393
+Skënderbegas	40.78	20.24	43/10944383
+Sllovë	41.80	20.41	41/10944374
+Steblevë	41.34	20.47	43
+Strum	40.75	19.74	44/10944392
+Sukë	40.38	20.15	45/10944395
+Sult	40.88	20.10	43/10944383
+Surroj	41.99	20.34	47/10944407
+Suç	41.58	20.05	41/10944375
+Synej	41.18	19.54	50/10944418
+Tomin	41.69	20.42	41/10944374
+Topojan	40.38	20.21	45/10944395
+Topojë	40.76	19.43	44/10944388
+Trebinjë	40.91	20.55	46/10944404
+Trebisht-Muçinë	41.41	20.54	41/10944373
+Tregan	41.02	20.08	43/10944380
+Tunjë	40.83	20.11	43/10944383
+Tërbuf	41.04	19.61	44/10944387
+Udënisht	40.96	20.64	46/10944404
+Ungrej	41.88	19.79	48/10944410
+Valbonë	42.45	19.89	47/10944408
+Vaqarr	41.30	19.74	50/10944420
+Vau i Dejës	42.01	19.62	49/10944416
+Velipojë	41.88	19.41	49/10944415
+Velçan	40.95	20.46	46/10944404
+Vergo	40.01	20.01	51/10944422
+Vithkuq	40.20	20.26	45/10944396
+Vithkuq	40.52	20.58	46/10944402
+Vllahinë	40.46	19.64	51/10944427
+Voskop	40.61	20.69	46/10944402
+Voskopojë	40.63	20.59	46/10944402
+Vranisht	40.21	19.69	51/10944424
+Vreshtas	40.80	20.78	46/10944403
+Xibër-Murrizë	41.45	20.03	41/10944375
+Zapod	42.05	20.55	47/10944407
+Zavalinë	40.98	20.28	43/10944380
+Zejmen	41.71	19.69	48/10944410
+Çarshovë	40.12	20.54	45/10944398
+Çepan	40.42	20.26	40/10944371
+Çlirim	40.42	20.55	46/10944401

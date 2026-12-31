@@ -6,7 +6,9 @@ import { APP } from './paths.js';
 import { render } from './browser.js';
 import { get, JSON_ONLY, publicUrl, sleep } from './net.js';
 import { guard } from './robots.js';
+import { townIn, towns } from './places.js';
 import { DEPARTMENTS } from './departments.js';
+import { LEXICON } from './lexicon.js';
 
 const RECIPES_URL = 'https://raw.githubusercontent.com/champix/open-pet-alert/main/recipes.json';
 export const SPECIES = ['cat', 'dog', 'other'];
@@ -22,7 +24,7 @@ function validField(f, format) {
     && (format === 'json' ? texts(f.path) : optional(f.select, text) && optional(f.attr, text))
     && optional(f.template, v => text(v) && v.includes('{value}'))
     && optional(f.replace, v => Array.isArray(v) && v.length === 2 && text(v[0]) && typeof v[1] === 'string')
-    && optional(f.join, v => v === true) && optional(f.ignore, text) && optional(f.lang, v => /^[a-z]{2}$/.test(v))
+    && [f.join, f.find].every(v => optional(v, x => x === true)) && [f.after, f.until].every(v => optional(v, texts)) && optional(f.ignore, text) && optional(f.lang, v => /^[a-z]{2}$/.test(v))
     && optional(f.order, v => ['DMY', 'MDY', 'YMD'].includes(v));
 }
 
@@ -135,6 +137,9 @@ const at = (value, dotted) => dotted.split('.').reduce((v, k) => (v != null && O
 export const INLINE = new Set('a b i u em strong font small sup sub mark wbr abbr'.split(' '));
 const VOID = new Set('area base br col embed hr img input link meta param source track wbr'.split(' '));
 
+/** Some tags have no end: images, or drawings. */
+const ending = (e, then) => { if (!VOID.has(e.tagName)) try { e.onEndTag(then); return true; } catch { /* no end */ } return false; };
+
 async function htmlItems(html, recipe) {
   const items = [], reading = new Set(), space = () => { for (const k of reading) if (item?.[k]) item[k] += ' '; };
   let item = null;
@@ -144,7 +149,7 @@ async function htmlItems(html, recipe) {
       items.push(item = {});
       for (const [k, f] of Object.entries(recipe.fields)) if (!f.select && f.attr) item[k] = e.getAttribute(f.attr) ?? '';
       for (const [k, f] of Object.entries(recipe.fields)) if (!f.select && !f.attr) reading.add(k);
-      e.onEndTag(() => { item = null; reading.clear(); });
+      if (!ending(e, () => { item = null; reading.clear(); })) { item = null; reading.clear(); }
     },
     text(t) {
       for (const [k, f] of Object.entries(recipe.fields)) if (item && !f.select && !f.attr) item[k] = (item[k] ?? '') + t.text;
@@ -153,7 +158,7 @@ async function htmlItems(html, recipe) {
   rewriter.on(recipe.item.split(',').map(i => `${i} *`).join(','), { element(e) {
     if (!reading.size || INLINE.has(e.tagName)) return;
     space();
-    if (!VOID.has(e.tagName)) e.onEndTag(space);
+    ending(e, space);
   } });
   for (const [k, f] of Object.entries(recipe.fields)) {
     if (!f.select) continue;
@@ -162,11 +167,11 @@ async function htmlItems(html, recipe) {
     rewriter.on(recipe.item.split(',').flatMap(i => f.select.split(',').map(s => `${i} ${s}`)).join(','), {
       element(e) {
         // "join": what several places say, together.
-        if (f.join && item) { item[k] = `${item[k] ?? ''} ${f.attr ? e.getAttribute(f.attr) ?? '' : ''}`; open = !f.attr; if (open) { reading.add(k); e.onEndTag(close); } return; }
+        if (f.join && item) { item[k] = `${item[k] ?? ''} ${f.attr ? e.getAttribute(f.attr) ?? '' : ''}`; open = !f.attr; if (open) { reading.add(k); if (!ending(e, close)) close(); } return; }
         open = !!item && (item[k] === undefined || (!f.attr && !item[k].trim())); // the first match wins, unless it is empty, like an icon
         if (!open) return;
         item[k] = f.attr ? e.getAttribute(f.attr) ?? '' : '';
-        if (f.attr) open = false; else { reading.add(k); e.onEndTag(close); }
+        if (f.attr) open = false; else { reading.add(k); if (!ending(e, close)) close(); }
       },
       text(t) { if (open && item) item[k] += t.text; },
     });
@@ -188,7 +193,16 @@ export const bare = s => letters(s).normalize('NFD').replace(/\p{M}/gu, '');
 export const hasWord = (title, words) => { const list = words.map(bare); return bare(title).split(/[^\p{L}]+/u).some(w => list.includes(w) || list.includes(w.replace(/s$/, ''))); };
 
 /** "Coimbra, 3 days ago": only the town, or the map would not find it. */
-const town = s => { const parts = s.split(/\s*[,·|]\s*/), kept = parts.filter((p, i) => p && !parseDate(p) && parts.findIndex(q => bare(q) === bare(p)) === i); return kept.length && kept.length < parts.length ? kept.join(', ') : s; };
+const ANIMALS = new Set(Object.values(LEXICON).flatMap(l => Object.values(l).join(' ').split(' ')).filter(w => w.length > 2));
+const kindOnly = p => bare(p).split(/[^\p{L}]+/u).filter(Boolean).every(w => ANIMALS.has(w) || ANIMALS.has(w.replace(/s$/, '')));
+/** What follows the first of these words, up to the first of those: "Found in Levin on 3 May". */
+export function cutOut(value, after, until) {
+  const at = (s, list) => list.map(w => [s.toLowerCase().indexOf(w.toLowerCase()), w.length]).filter(([i]) => i >= 0).sort((a, b) => a[0] - b[0])[0];
+  if (after) { const m = at(value, after); if (!m) return ''; value = value.slice(m[0] + m[1]); }
+  const end = until && at(value, until);
+  return (end ? value.slice(0, end[0]) : value).replace(/^[\s:,-]+|[\s:,-]+$/g, '');
+}
+export const town = s => { const parts = s.split(/\s*[,·|•]\s*/), kept = parts.filter((p, i) => p && !parseDate(p) && !kindOnly(p) && parts.findIndex(q => bare(q) === bare(p)) === i); return kept.length && kept.length < parts.length ? kept.join(', ') : s; };
 
 /** Some websites add a different code to their links at each visit: the same animal would look new every time. */
 const steady = link => {
@@ -199,15 +213,18 @@ const steady = link => {
 };
 
 /** Turns one page into listings. Throws when the page no longer looks the way the recipe expects. */
-export async function parse(body, recipe, species) {
+export async function parse(body, recipe, species, country) {
   if (recipe.expect && !body.includes(recipe.expect)) throw new Error('unexpected page');
   const raw = recipe.format === 'json' ? jsonItems(body, recipe) : await htmlItems(body, recipe);
   if (!raw.length && recipe.emptyText && !body.includes(recipe.emptyText)) throw new Error('unexpected page');
   const base = recipe.search.replace(/[?#].*$/, '');
+  // "find": the town is somewhere in that text.
+  const land = recipe.fields.place?.find ? await towns(country) : null;
   const out = [];
   for (const i of raw) {
     for (const [k, f] of Object.entries(recipe.fields)) {
       if (!i[k]) continue;
+      if (f.after || f.until) i[k] = cutOut(i[k], f.after, f.until);
       if (f.ignore && i[k].includes(f.ignore)) i[k] = '';
       else if (f.replace) i[k] = i[k].replace(f.replace[0], () => f.replace[1]);
       if (i[k] && f.template) i[k] = f.template.replace('{value}', () => encodeURIComponent(i[k]));
@@ -221,7 +238,7 @@ export async function parse(body, recipe, species) {
     if (recipe.foundWords && !hasWord(i.kind ?? i.title ?? '', recipe.foundWords)) continue;
     const day = k => (i[k] ? parseDate(i[k], recipe.fields[k].order, recipe.fields[k].lang) : null);
     out.push({
-      id: `${recipe.name}:${url}`, source: recipe.name, url, title: (i.title ?? '').slice(0, 200), place: town(i.place ?? '').slice(0, 120),
+      id: `${recipe.name}:${url}`, source: recipe.name, url, title: (i.title ?? '').slice(0, 200), place: (recipe.fields.place?.find ? townIn(i.place ?? '', land) : town(i.place ?? '')).slice(0, 120),
       date: day('date'), posted: day('posted') ?? undefined, photo: i.photo ? publicUrl(i.photo.match(/url\(\s*['"]?([^'")]+)/)?.[1] ?? i.photo, base) : null,
     });
   }
@@ -261,7 +278,7 @@ export async function run(recipe, cfg, { download = get, wait = sleep, onPage = 
     first = false;
     const address = fill(template, {
       page: 1, lat: cfg.lat, lng: cfg.lng, radiusKm: cfg.radiusKm, country: cfg.country ?? '', ...values });
-    return parse(recipe.browser ? (await render(address, { permitted: guard() })).html : recipe.format === 'json' ? await download(address, 'text', { accept: JSON_ONLY }) : await download(address), recipe, cfg.species);
+    return parse(recipe.browser ? (await render(address, { permitted: guard() })).html : recipe.format === 'json' ? await download(address, 'text', { accept: JSON_ONLY }) : await download(address), recipe, cfg.species, cfg.country);
   };
   const keep = async listings => {
     for (const l of listings) out.set(l.id, clean(l));

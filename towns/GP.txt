@@ -1,0 +1,27 @@
+=GP	Guadeloupe
+=GP/971	Guadeloupe
+Les Abymes	16.27	-61.51	GP/971	Abeymes|Abymes|Lez-Abim|lzabym|lzbym|rezabimu|sa lai bi mei
+Baie-Mahault	16.27	-61.59	GP/971	Bai-Mao|Baj Mao|La Baie Mahault|bay-maww|khlyj myw
+Le Gosier	16.21	-61.49	GP/971	Gosier|Gozier|Le Gozje|Le-Goz'e|lw ghwsyyh|lw gwsyh
+Petit-Bourg	16.19	-61.59	GP/971	Peti-Bur|Pti Bur|Pti-Burg|byty-bwr|pwty bwr
+Sainte-Anne	16.23	-61.38	GP/971
+Le Moule	16.33	-61.35	GP/971	Le Mul|Le-Mul'|Moule|lw mwl
+Sainte-Rose	16.33	-61.70	GP/971	Sent-Roz
+Capesterre-Belle-Eau	16.04	-61.56	GP/971	Capesterre|Kapester-Bel-O|Kapesterr-Bel'-O|kabstr-byl-aw
+Pointe-à-Pitre	16.24	-61.53	GP/971	La Pointe a Pitre|Poent a Pitr|Pointe a Pitre|Pouant-a-Pitr|Puant a Pitras|Puehnt-a-Pitr|Puent-a-Pitr|bwant-ah-bytr|pi te er jiao cheng|powantapitoru
+Lamentin	16.27	-61.63	GP/971	Le Lamentin
+Saint-François	16.25	-61.27	GP/971
+Basse-Terre	16.00	-61.73	GP/971	Bas Ter|Bas Teras|Bas-Tehr|Bas-Ter|Bas-Tero|Bassa-Terra|Basse Terre|Bastera|ba si te er|bas-tr|bas-tyr|base-tera
+Saint-Claude	16.03	-61.70	GP/971
+Trois-Rivières	15.98	-61.64	GP/971	Les Trois Rivieres
+Gourbeyre	15.99	-61.69	GP/971	Gourbevre|Gurbejr|ghwrbyr
+Petit-Canal	16.38	-61.49	GP/971	Peti-Kanal'|Petit Canat|byty-kanal
+Pointe-Noire	16.23	-61.79	GP/971	La Pointe-Noire|Point Noire
+Vieux-Habitants	16.06	-61.77	GP/971	Les Habitants|Vez-Abitan
+Grand-Bourg	15.88	-61.31	GP/971	Gran-Bur|Grand Buras|ghran-bwr|guran=buru
+Baillif	16.02	-61.75	GP/971	Baif|Le Baillif|bayf
+Port-Louis	16.42	-61.53	GP/971
+Anse-Bertrand	16.47	-61.51	GP/971	Ans-Bertran|ans-brtran|ansu=berutoran
+Deshaies	16.31	-61.79	GP/971
+Beauséjour	16.30	-61.07	GP/971
+Petites Anses	15.85	-61.64	GP/971

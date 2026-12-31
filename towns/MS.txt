@@ -1,0 +1,7 @@
+=01	Saint Anthony
+=02	Saint Georges
+=03	Saint Peter
+Brades	16.79	-62.21	03
+Lookout	16.79	-62.18	03
+Plymouth	16.71	-62.21	01
+Saint Peters	16.77	-62.22	03

@@ -1,0 +1,240 @@
+=01	Andijan Region
+=02	Bukhara
+=02/1217081	Qorakŭl Tumani
+=03	Fergana
+=05	Xorazm Region
+=06	Namangan
+=06/1514190	Chust Tumani
+=07	Navoiy Region
+=07/1512504	Uchkuduk District
+=07/1513082	Nurota Tumani
+=08	Qashqadaryo
+=09	Karakalpakstan
+=10	Samarqand Region
+=12	Surxondaryo Region
+=13	Tashkent
+=14	Tashkent Region
+=14/1514338	Bŭstonliq Tumani
+=15	Jizzakh Region
+=16	Sirdaryo Region
+Tashkent	41.26	69.22	13	Daskent|Lithopolis|Tachkent|Taixkent|Taschkent|Tashken|Tashkend|Tashkent osh|Tashkenti|Tasjkent|Taskende|Taskent|Taskenta|Taskentas|Taskento|Taszkent|Taxkent|Tochkent|Toshkand|Toshkent|Toshkent shahri|ta shen gan|tasakada|tasakanda|tasakhanda|tashknd|tashqnd|tashukento|taskanda|taskanr|taskantu|tasyukenteu|thach khen t|tshqnd|tsqnt
+Andijon	40.78	72.35	01	Andican|Andidzhan|Andijan|Andisjan|Andizan|Andizhan|Andizhan - Andijon|Andizhon|Andizjan|adijana|an ji yan|andijana|andyjan|ztnjan|Əndican
+Namangan	41.00	71.67	06	Namanga|Namanganas|Namangano|Nemengan|na ma ngkan|na man gan|namagana|namang-gan|namangana|namanigani|nmngan|nmnkan|nmnqan
+Samarkand	39.65	66.96	10	Samarcanda|Samarcande|Samarkan|Samarkanda|Samarkandas|Samarkando|Samarqand|Semerkant|Semerqend|sa ma er han|samaleukanteu|samarakada|samarakanda|samarikanidi|samarukando|smrqnd
+Yunusobod	41.37	69.28	13	Yunusabad|Zhunus-Abad
+Nukus	42.46	59.61	09	Noekis|Nokis|Noukous|Nukusas|nu ku si|nu kus|nukusa|nukuseu|nukusi|nukusu|nwkath|nwks|nwkys|nwqws
+Fergana	40.38	71.78	03	Farg'ona|Farghana|Farghona|Fargona|Fergan|Fergano|Ferghana|Fergona|Fernkana|Novyy Margelan|Skobelev|Skobelevo|fei er gan na|ferugana|frghanh|frghant|fyrghana|peleugana|pharagana|phargana|phargona|prgnh
+Bukhara	39.77	64.43	02	Alt-Buchara|Bochara|Bokhara|Bouchara|Boukhara|Bucara|Buchara|Buhar|Buhara|Buharo|Buhhaara|Bujara|Bukar|Bukhaara|Bukhar|Bukhoro|Buxara|Buxoro|Staraya Bukhara|bkhara|bkhary|bu ha la|buhala|bukharako etihasika kendra|bukxara|bwkhara|bwkrh|pukara
+Qarshi	38.86	65.79	08	Bek Budi|Karaki|Karchi|Karshi|Karshy|Karsi|Karsio|Karsis|Karsji|Karszy|Kharsh khot|Qarsi|Qarşı|ka er xi|kaleusi|karasi|karushi|nkhshb|qarishi|qarshy|qrshy|qrsy
+Chilanzar	41.28	69.18	13
+Qo‘qon	40.53	70.94	03	Qo'qon|Kokand|Kokandas|Kokon|Qo`qon|Quqon|kokando|kokanteu
+Marg‘ilon	40.47	71.72	03	Marg'ilon|Marg`ilon|Margelan|Marghilon|Margilan|Margilon
+Angren	41.02	70.14	14	Angrenas|Angrenshakhtstroy|Turk|Turn|an ge lian|ang-geulen|angrn  azbkstan|anguren
+Tirmiz	37.22	67.28	12	Termez|Termiz|altrmdh|tai er mei zi|tarameza|taramija|tarmeza|terumezu|trmdh|trmz
+Jizzax	40.13	67.83	15	Cizzak|Cizzax|Dishsak|Djizak|Djizaks|Dschizak|Dzhizak|Dzhizzak|Dzizakas|Dzjizak|Dzyzak|Gizaho|Jizak|Jizzak|Jizzakh|Jizzaq|Zhyzak|dzyzq|ji zha ke|jijaheu|jijjakha|jizafu|jizakha|jizaki|jyzakh|jyzk|jyzkh
+Chirchiq	41.47	69.58	14	Chirchik|Chyrchyk|Circig|Circik|Circikas|Tchirtchik|Tjirtjik|Tschirtschik|chileuchikeu|chiruchiku|chyrchyq|chyrchyq  azbkstan|qi er qi ke|tshyrtshyq
+Urganch	41.55	60.63	05	Novo-Urgench|Ourguentch|UErgenc|Urgench|Urgentj|Yrgench|arjnch|arjnj|awrjynj|uleugenchi|uragenca|urgenca|urugenchi|Ürgenç
+Navoiy	40.08	65.38	07	Kermene|Kermine|Nabajy|Nauaj|Nava|Navai|Navoi|Navojis|Navojo|Navoy|Nawayi|Nawayı|Nawoi|Nawoiy|Nazoy|Nevai|na wo yi|nabho'i|naboi|navo'i|navoyi|navuai|nawayy|nwawy|nwayy
+Shahrisabz	39.06	66.83	08	Chakhrisabz|Sachrisabz|Sachrizabz|Sahrisabz|Sahrisabzas|Schachrissjabs|Sehr-i-Sebz|Shahri-i-Sabz|Shakhrisab|Shakhrisabz|Shakhrisabzs|Shakhrisyabz|Shakhrysabz|Sjachrisabz|Xahrisabz|cakaricapcu|chah rux saps|ke shi|saharisabaja|saharisabaza|sakhrisabja|sakhrisabjako etihasika kendra|sha he li sa bu zi|shafurisabusu|shahrisabzi|shhrsbz
+Olmaliq	40.84	69.60	14	Almalik|Almaliq|Almalyk|Almalykas|Almalık|Almalıq|Olmalik|a er ma lei ke|almallikeu|almalyq|almalyq  azbkstan|arumariku|yalmalyq
+Xiva	41.39	60.36	05	Chiva|Chiwa|Hiiva|Hiva|Jiva|Khiva|Khiwa|Khorezm|khywa|khywh|khywt
+Sergeli	41.20	69.22	13	Chartak
+Chust	41.00	71.24	06/1514190	Chust Shahri|Tschust
+Bekobod	40.22	69.27	14	Bagevat|Begovat|Begowat|Bekabad|Bekabadas|Bigovat|bei ke bo de|bekabado|byk abad
+Beshariq	40.44	70.61	03	Besharyk|Besharykskogo|Imeni Kirova|Kirovo|Kirowo
+Quvasoy	40.30	71.98	03	Kubasay|Kuvasa|Kuvasay|Kuwassai|Quwasoy
+Kattaqo’rg’on Shahri	39.91	66.27	10	Kattaqo'rg'on Shahri|Kattakurgan|Kattaqo`rg`on|Kattaqurghon|Kette-Korgon
+Guliston	40.50	68.78	16	Golodnaya Step'|Golodnaya Step’|Goulistan|Guelistan|Gulistan|Gulistanas|Gulistano|Mirzachul'|Mirzachul’|Qulistan|Qulıstan|glstan
+Qŭnghirot	43.04	58.84	09	Kungirot|Kungrad|Zheleznodorozhny|Zheleznodorozhnyy
+Denov	38.27	67.90	12	Dehnan|Dehnav|Denan|Denau|Denow|Deynau|dh nw
+Shahrixon	40.71	72.06	01	Imeni Stalina|Moskovskiy|Shahrikhon|Shakhrikhan|Stalino
+Koson	39.04	65.58	08	Kasan|Kassan
+Xo‘jayli Shahri	42.41	59.45	09	Xo'jayli Shahri|Gorod Khodzheyli|Khodzheili|Khodzhejli|Khodzheyli|Khojeili|Khujayli|Khujayli Shahri|Xo`jayli Shahri
+Beruniy	41.69	60.75	09	Beruni|Berunij|Biruni|Biruniy|Shabbaz|Shchabbaz|Sheikh Abaz Vali
+Urgut Shahri	39.42	67.26	10	Gorod Urgut|Urgut
+Kogon	39.73	64.55	02	Kagan|Kogon Shahri|Novaya Bukhara|Yangi Buxoro|shhr kagan
+Asaka	40.64	72.24	01	Asake|Assake|Leninsk|Zelensk
+Yangiyŭl	41.11	69.05	14	Jangijul|Jangijul'|Kaunchi|Yangiyo'l
+Parkent	41.29	69.68	14	Parkentas|parknt|parknt  azbkstan|parukento|prknd|prqnd
+Oltinko‘l	43.07	58.90	09	Oltinko`l|Altynkul'|Altynkul’|Oltinkul
+Chortoq	41.07	71.82	06	Chartak|Chertak
+Tŭytepa	41.03	69.36	14	Nurafshan|Nurafshon|Nurafson|Toi-Tjube|Toi-Tyube|Tojtepa|Toy-Tyube|Toytepa|nwrafshwn|toitepa|tuo yi jie pa|twy tph
+Gurlan	41.84	60.39	05	Gurlek|Gurlen
+Kosonsoy	41.25	71.55	06	Kasansay|Kassan-Sai|Kassansay
+Novyy Turtkul’	41.55	61.02	09	Novyy Turtkul'
+Quva	40.52	72.07	03	Kuva|Quwa
+Yangiyer	40.27	68.82	16	Jangier|Ungi-Yere|Yangier
+Xonobod	40.80	72.97	01	Karabagish|Khanabad|Khanabadskiy|Khonobod|Sovetabad
+G’ijduvon Shahri	40.10	64.68	02	G'ijduvon Shahri|Akmal'-Abad|Akmal’-Abad|Ghijduwon|Gidzhduvan|Gijduvan|Gijduvon|Gizhduvan|Gydzh-Duvan|Gydzha-Dovan
+Kitob	39.12	66.89	08	Kitab
+Uchqŭrghon Shahri	41.11	72.08	06	Gorod Uchkurgan|Uch-Kurgan|Uchkurgan|Uchqurghon
+Oqtosh	39.92	65.93	10	Ak-Tash|Aktas|Aktasas|Aktash|Aktasj|akutashu|aqtash|aqtash  azbkstan|yaqtash
+Ohangaron	40.91	69.64	14	Akhangaran|Akhangaron|Kurama|Okhangaron
+Dashtobod	40.13	68.49	15	Dashhobod|Dashtabad|Ul'yanovo|Ulyanovo|Ul’yanovo|dsht abad
+Piskent	40.90	69.35	14	Pskent|Pskentas|bshqnd|pisukento|psknd|psknt|psqnd|pysknd
+Rishton	40.36	71.28	03	Imeni Kuybysheva|Kuibyshev|Kuybishewo|Kuybyshe|Kuybyshev|Kuybyshevo|Richtan|Rishdan|Rishtan|Ristan|Ristanas|li shen dun
+Paxtaobod	40.93	72.50	01	Kokankishlak|Koran-Kishlak|Pakhtaabad|Pakhtaobod|Quqonqishloq
+Manghit	42.12	60.06	09	Manga|Mangit|Mangyt
+Qorasuv	40.73	72.89	01	Il'ichevsk|Il’ichevsk|Imeni Il'icha|Imeni Il’icha|Imeni Voroshilovo|Kara-Soo|Kara-Su|Kara-Sui|Karasu|Korasuv|Qorasuw|Voroshilovo
+Oyim	40.82	72.74	01	Aim|Ojim
+Nurota	40.56	65.69	07	Nur-Ata|Nurata|nwrata
+Bektemir	41.21	69.33	13	Kolkhoz Imeni Akhunbabayeva
+To‘rqao‘rg‘on	41.00	71.51	06	To'rqao'rg'on|To`rqao`rg`on|Turagurghon|Turakurgan|Tyurya-Kurgan
+Muborak	39.26	65.15	08	Maburek|Mubarek|Mubarekas|mbark|mbark  azbkstan|mubalekeu|mubareku|mwbark
+Uychi	41.03	71.85	06	Uichi|Ujchi
+Bulung’ur Shahri	39.76	67.27	10	Bulung'ur Shahri|Bulung'ur|Bulunghur|Bulung’ur|Krasnogvardeiskoye|Krasnogvardeysk|Krasnogvardeyskaya|Krasnogvardeyskoye|Krasnogvardskiy|Rostovtsevo
+Sirdaryo	40.84	68.66	16	Sidare|Sirdar'ja|Sirdarjo|Sirdarya|Sirderya|Ssyr-Darja|Syr-Dar'inskiy|Syr-Darjinskaja|Syr-Dar’inskiy|Syr-Novorossiyskiy|Syr-Novorossliski|Syrdar'inskaja
+Toshbuloq	40.92	71.58	06	Tashbulak
+Yangiqo‘rg‘on	41.19	71.72	06	Yangiqo`rg`on|Yangikurgan|Yangiqurghon
+Pop	40.87	71.11	06	Pap|Papas|pa pu|pap  azbkstan|papu|pp  azbkstan
+Qibray	41.39	69.47	14	Kibrai|Kibraj|Kibray|Kıbray|kiburai|qbry|qybray
+Iskandar	41.55	69.70	14	Iskander
+Zomin Shaharchasi	39.96	68.40	15	Saamin|Zaamin|Zomin
+Shovot	41.66	60.29	05	Shakh-abad|Shavat|Showot
+Boysun	38.21	67.21	12	Baisuk|Baisun|Baisunas|Bajsun|Bajsyn|Baysun|Bojsun|bai yi sen|bayswn
+Uchkuduk	41.05	62.78	02
+Shofirkon Shahri	40.12	64.50	02	Baumana|Khodzha-arif|Shafirkan|Shafrikan|Shafrikent
+Salor	41.38	69.35	14	Chirchik|Salar
+Haqqulobod	40.92	72.12	06	Khakkulabad|Khakulabad|Naron|Naryn|Xaqqulobod
+Dardoq	40.82	72.83	01	Dardak|Dartak
+Poytug‘	40.90	72.24	01	Poytug'|Baytok|Pajtug|Paytok|Paytug|Poytug`|Poytugh
+Qo‘rg‘ontepa	40.73	72.76	01	Qo`rg`ontepa|Kurgan Tyube|Kurgan-Tepe|Kurgantepa|Kyzyl-Tepa|Qurghontepa
+Oltiariq	40.39	71.47	03	Altyaryk
+Sho‘rchi	38.00	67.79	12	Sho'rchi|Chourtchi|Dzhalair|Kul'-Tepe|Kul’-Tepe|Sho`rchi|Shurchi
+Yangiobod	41.12	70.09	14	Jangiabad|Jangiobod|Yangiabad|Yangiabod|yang gu ba de|yngy abad|yyngy abad
+Yaypan	40.38	70.82	03	Bazar-Yaypan|Jajpan|Yaipan
+Gagarin Shahri	40.66	68.17	15	Erjar|Gagarin|Yerzhar
+Zafar	40.98	68.90	14	Almazar|Olmazor|Vrevskiy
+Payshamba Shahri	40.01	66.23	10	Bejsenbi|Bejshembi|Pajshanba|Payshanba|Payshmba
+G’allaorol Shahri	40.03	67.59	15	G'allaorol Shahri|G`allaorol|Gallia-Aral|Gallyaaral|Ghallaorol
+G‘uzor	38.62	66.25	08	G'uzor|G`uzor|Ghuzor|Gusar|Guzar|Guzor
+Chinobod	40.88	71.97	01	Chinabad|Chinovat|Tschinabad
+Jalolquduq	40.69	72.61	01	Dzhalakuduk|Dzhalakunduk|Dzhalalkuduk|Dzhalya-Kuduk|Dzhalyal'-Kuduk|Dzhalyal’-Kuduk
+Chinoz	40.94	68.76	14	Chinaz|Chynaz|Cinaz|Tschin|chinazu
+Karakul’	39.53	63.83	02	Karakul'|Kara Kal|Qorakul|Stantslya-Karakul
+G‘azalkent	41.56	69.77	14	G'azalkent|G`azalkent|Gasalkent|Gazalkent|Ghazalkent
+Juma Shahri	39.72	66.66	10	Dzhuma|Juma|Zhuma Shaary
+Paxtakor Shahri	40.31	67.96	15	Pakhtakor|Paxtakor
+Kirguli	40.44	71.77	03	Kirgili
+Xo‘jaobod	40.67	72.56	01	Xo'jaobod|Khodzhaabad|Khodzhavat|Khodzhiabad|Khoji-Abad|Khujaobod|Kojo-Abad|Xo`jaobod
+Sultonobod	40.76	72.98	01	Sultanabad
+Bo‘ka	40.81	69.19	14	Bo`ka|Buka
+Chiroqchi	39.03	66.57	08	Chirakchi|Chirakchya
+Beshkent	38.82	65.65	08	Bish-Kent
+Toshloq	40.48	71.77	03	Tashlak
+Do’stlik Shahri	40.53	68.03	15	Do'stlik Shahri|Do'stlik|Do’stlik|Dustlik
+Qo’shko’pir	41.53	60.35	05	Qo'shko'pir|Kosh Kunir|Koshkupyr|Qushkupir
+Vobkent Shahri	40.00	64.50	02	Vabkend|Vabkent|Wobkent
+Hazorasp	41.32	61.07	05	Khazarasp
+Yangirabot	40.03	65.96	07	Yangirabad|Yangirabod|Yenirabat
+Druzhba	41.22	61.31	05	Drujba|Pitnak|Sharlauk
+Chelak	39.92	66.86	10	Chelak Shahri|Chelek|Chelekskiy Rayon|Payaryk|Shelek
+Marhamat	40.48	72.31	01	Markhamat|Markhamat Pervyy
+Jomboy Shahri	39.70	67.09	10	Dzhambay|Jomboy|Khashdala|Khoshdala|Zhambaj shaary
+Yangi Marg‘ilon	40.43	71.72	03	Yangi Marg`ilon|Gorchakovo|Komsomol'skiy|Komsomol’skiy|Stantsiya Gorchakovo
+Ŭrtaowul	41.19	69.15	14	O'rtaovul|Urtaaul|Urtaovul
+Shumanay	42.64	58.91	09	Shamenay|Shamonay|Shomanay|Shumanai|Shumanaj|Taza-Bazar
+Charxin	39.69	66.83	10	Charkhin
+Mŭynoq	43.77	59.02	09	Mo'ynoq|Mojnok|Moynaq|Muinak|Mujnak|Muynak
+Hamza	40.43	71.51	03	Imeni Khamzy Khakimzade|Khamza|Khamza Khakimzada|Khamzy Khakimzade|Vannovskiy
+Tinchlik	40.48	71.55	03	Hamza|Vodkhoz
+Olot Shahri	39.41	63.80	02	Alat|Alata
+Ishtixon Shahri	39.97	66.49	10	Ishtihon|Ishtikhon|Ishtykhan
+Romitan Shahri	39.93	64.38	02	Kal'ty-Mauri|Kal’ty-Mauri|Ramitan|Rometan|Romiton
+Galaosiyo Shahri	39.86	64.45	02	Galaasiya|Galaassiya|Gallya-Asiya|Gallya-Assiya
+Kegeyli Shahar	42.78	59.61	09	Kegayli|Kegeyli
+Marhamat	40.50	72.33	01	Markhamat|Markhamat Vtoroy|Myan-Tyube|Russkoe Selo|Russkoye Selo
+Payariq Shahri	39.99	66.85	10	Fedorovskoye|Narimanovka|Narimanovo|Narimanowka|Pai Aryk|Pay-Aruk|Payariq|Payaryk
+G’oliblar Qishlog’i	40.50	67.88	15	G'oliblar Qishlog'i|G`oliblar|Gholiblar|Imeni Yuliusa Fuchika|Yuliusa Fuchika
+Qiziltepa	40.03	64.85	07	Kizil-Tepe|Kiziltepe|Kyzyl Tepe|Kyzyltepa|Kızıltepe
+Oqqo‘rg‘on	40.88	69.05	14	Oqqo'rg'on|Ak-Korgon|Akkurga|Akkurgan|Oqqo`rg`on|Oqqo’rg’on|Oqqurghon
+Nishon Tumani	38.69	65.68	08	Nishon District|Yangi-Nishan|Yangi-Nishon
+Qorovulbozor	39.50	64.79	02	Karaulbazar|Karaulbazaras|Karaulpazar|Karavylbazar|Qarovulbazar|Qorowulbozor|karaurubazaru|qarawwl bazar|qrawl bazar|qrawwl bazar
+G‘ozg‘on	40.59	65.49	07	G'ozg'on|G`ozg`on|Gazgan|Gozgon|Shakhi-Mardin|Shakhimardan|Shakhmardan
+Eskiarab	40.37	71.42	03	Ehskiarab
+Gazli	40.13	63.46	02
+Dahbed	39.76	66.92	10	Dagbid|Dagbit|Dakhbed|Dakhbet|Daxbet
+Po‘loti	39.03	65.73	08	Po'loti|Bul'mas|Bul’mas|Po`loti|Pulaty
+Izboskan	41.04	72.34	01	Isbaskent|Izbaskan|Izbaskent|Madaniyat
+Hazratishoh	41.39	71.79	06	Khazratsho|Khazret-Sha|Xazratisho|Xazratishoh
+Shohimardon	39.98	71.81	03	Chakhimardan|Khamzaabad|Kurort Khamza-Abad|Kurort Shakhimardan|Sahimerdan|Shahimardan|Shakhimardan|Shakhimardan)|Shakimardan|Shaymardan|sha xi ma er dan|shah mrdan
+Navbahor	40.48	70.77	03
+Burchmulla	41.62	70.08	14/1514338
+Qizilcha	40.71	66.14	07/1513082
+Karakalpakiya	44.75	56.08	09
+Kyzyldzhar	41.57	70.02	14
+Sho‘rsuv	40.28	70.80	03	Sho'rsuv
+Sŭqoq	41.25	69.80	14
+Eski Forish	40.55	66.90	15
+Amir Timur	41.02	68.94	14
+Bag‘dod	40.46	71.21	03	Bag`dod
+Baliqchi	40.90	71.85	01
+Beruniy Shahri	41.70	60.76	09
+Beshkent Shahri	38.81	65.64	08
+Beshrabot	40.20	65.34	07
+Bog'don	40.42	67.18	15
+Bog’ot	41.35	60.82	05	Bog'ot
+Bo‘ston Shahri	41.85	60.95	09	Bo`ston Shahri
+Buloqboshi	40.63	72.50	01
+Chimboy Shahri	42.93	59.78	09
+Chiroqchi Shahri	39.03	66.58	08
+Chortoq Shahri	41.08	71.82	06
+Dang‘ara	40.58	70.91	03	Dang`ara
+G‘uzor Shahri	38.63	66.25	08	G`uzor Shahri
+Ibrat	40.55	71.15	03
+Jondor Shaharchasi	39.74	64.18	02
+Karmana Shahri	40.14	65.38	07
+Kitob Shahri	39.12	66.88	08
+Konimex	40.28	65.15	07
+Koson Shahri	39.04	65.59	08
+Kosonsoy Shahri	41.26	71.54	06
+Kuyganyor	40.85	72.31	01
+Langar	40.52	71.66	03
+Loyish Shaharchasi	39.88	66.75	10
+Mang‘it Shahri	42.12	60.06	09	Mang`it Shahri
+Mo‘ynoq Shahri	43.78	59.03	09	Mo`ynoq Shahri
+Muborak Shahri	39.26	65.16	08
+Mug‘lon Shahar	38.92	65.41	08	Mug`lon Shahar
+Nurobod Shahri	39.61	66.29	10
+Nurota Shahri	40.57	65.68	07
+Oltinko‘l	40.80	72.17	01	Oltinko`l
+Oqmang‘it	42.60	59.53	09	Oqmang`it
+Oqoltin	40.75	71.70	01
+Oqtosh Shahri	39.93	65.93	10
+Oxunboboyev	40.72	72.64	01
+Pop Shahri	40.88	71.10	06
+Qamashi Shahri	38.82	66.46	08
+Qanliko‘l	42.84	59.00	09	Qanliko`l
+Qiziltepa Shahri	40.03	64.83	07
+Qorako‘l Shahri	39.51	63.85	02/1217081	Qorako`l Shahri
+Qorao‘zak	43.02	60.02	09	Qorao`zak
+Qorashina	38.34	66.56	08
+Qorovul	41.55	60.58	05
+Qorovulbozor Shahri	39.50	64.81	02
+Qozonketkan	43.02	59.36	09
+Qo‘ng‘irot Shahri	43.05	58.85	09	Qo`ng`irot Shahri
+Qo’shrabod	40.25	66.69	10	Qo'shrabod
+Ravon	39.98	71.13	03
+Shahrisabz Shahri	39.05	66.82	08
+Shumanay Shahri	42.63	58.93	09
+Taxtako‘pir	43.01	60.30	09	Taxtako`pir
+Tomdibuloq	41.75	64.62	07
+Toyloq Qishlog’i	39.60	67.09	10	Toyloq Qishlog'i
+To‘rtko‘l Shahri	41.56	61.00	09	To`rtko`l Shahri
+Tŭragŭrghon Shahri	41.00	71.51	06
+Uchko‘prik	40.54	71.06	03	Uchko`prik
+Uchquduq Shahri	42.15	63.55	07/1512504
+Uchtepa Qishlog’i	40.20	67.90	15	Uchtepa Qishlog'i
+Usmat Shaharchasi	39.74	67.65	15
+Vodil	40.17	71.73	03
+Xonqa	41.48	60.78	05
+Yakkabog‘ Shahri	38.98	66.69	08	Yakkabog` Shahri
+Yangi Mirishkor	38.85	65.28	08
+Yangi-Nishon Shahri	38.65	65.69	08
+Yangiariq	41.37	60.60	05
+Yangibozor	41.71	60.53	05
+Yangibozor Qishlog’i	40.04	64.39	02	Yangibozor Qishlog'i
+Yozyovon	40.66	71.74	03
+Zafarobod Shaharchasi	40.39	67.82	15
+Zarbdor Shaharchasi	40.08	68.16	15
+Ziyodin Shaharchasi	40.03	65.67	10

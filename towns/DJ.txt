@@ -1,0 +1,38 @@
+=01	Ali Sabieh
+=04	Obock
+=05	Tadjourah
+=06	Dikhil
+=07	Djibouti
+=08	Arta
+Djibouti	11.59	43.15	07	Byen Djibouti|Cibuti|Dinas Jibwti|Diobuiti|Djiboeti|Djibouti Chhi|Djibuti|Dschibuti|Dzhibuti|Dzhybuci|Dzibuti|Dzibutis|Dzjibuty|Dzsibuti|Gibuti|Gibuto|Gibutum|Ilu Djibouti|Jabuuti|Jiboti|Jibouti|Jibuti|Lungsod ng Djibouti|Mbanza ya Djibuti|Sita Jibouti|Syudad han Djibouti|Tzimpouti|Xibuti|Yibuti|Zhibuti shaary|ci buti|ciputti|dzsybwty|gybwty|jbwty|ji bu de shi|ji bu ti cheng|jibuchi shi|jybwty|jybwwty
+Balbala	11.56	43.11	07	barubara|blbala
+Ali Sabih	11.16	42.71	01	Ali Sabie|Ali Sabieh|Ali Sabiet|Ali Sabikh|Ali-Sabie|Ali-Sabikh|`Ali Sabieh|`Ali Sabih|ali sabiha
+Dikhil	11.10	42.37	06	Dakhil|Dicchil|Dikil|Dikil'|Dikilis|Dikkhil'|Dikkil|Dykhil|Ntikil|di ji lei|dikeuhil|dikhila
+Tadjoura	11.79	42.88	05	Taddzhura|Tadjourah|Tadjura|Tadzhura|Tadzura|Tagiura|Tajura|Tajurah|Tantzoura|ta zhu la|tadajora|tajaura
+Arta	11.53	42.85	08	`Arta|arata|aruta
+Obock	11.97	43.29	04	Abok|Hayyou|Obok|Obokas|Obuk|Ompok|Ubuk|Ubukh|abkh|ao bo ke|awbwk|obaka
+‘As ‘Êla	11.00	42.10	06	'As 'Ela|Airoli|Ass'eyla|Assa-ela|Ass’èyla|`As `Ela
+Damêrdjôg	11.49	43.19	07
+Médého	11.97	43.03	04
+Ouê‘a	11.50	42.86	07	Oue'a
+Holhol	11.31	42.93	01
+‘Ali ‘Addé	11.13	42.89	01	'Ali 'Adde
+Khôr Angar	12.39	43.33	04
+Waddi	12.35	42.93	04
+Yoboki	11.51	42.11	06
+Randa	11.85	42.66	05
+Dorra	12.15	42.48	05
+Gâlâfi	11.72	41.84	06
+Dasbiyo	11.25	42.80	01
+Loyada	11.46	43.25	07
+Egahlou	12.12	42.94	04
+Alaïli Ḏaḏḏa‘	12.42	42.90	04	Alaili Dadda`
+Goubétto	11.42	43.00	01
+Koûta Boûyya	11.02	41.96	06
+Airolaf	11.77	42.65	05
+Gorabous	11.30	42.22	06
+Guelile	11.09	42.65	
+Adailou	11.95	42.91	05
+Chabelley	11.49	43.08	01
+Assa Hougoud	11.39	42.83	01
+Ali Oune	11.39	43.14	01
