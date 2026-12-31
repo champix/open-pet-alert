@@ -1,6 +1,6 @@
 // Some websites show their listings only once their scripts have run. For those, a browser already on the computer
 // (Edge, Chrome, Brave, Chromium) opens the page out of sight, with an empty profile of its own, and gives back the result.
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -23,6 +23,27 @@ export function findBrowser() {
 // Visitor counters and ads: our visits are not to be counted.
 const COUNTERS = /(^|\.)(googletagmanager|google-analytics|doubleclick|googlesyndication|googleadservices|hotjar|clarity|facebook|connect\.facebook|segment)\.(com|net|io|ms)$|^www\.google\.com$/;
 
+const PROFILE = 'opa-browser-', running = new Set();
+const kill = (pid, group) => { try { process.kill(group ? -pid : pid, 'SIGKILL'); } catch { /* already gone */ } };
+// Stopped in the middle of a page: the browser must not stay behind, out of sight.
+const leave = () => { for (const c of running) kill(c.pid, process.platform !== 'win32'); };
+let ready = false;
+function prepare() {
+  if (ready) return;
+  ready = true;
+  process.on('exit', leave);
+  for (const s of ['SIGTERM', 'SIGINT']) process.on(s, () => process.exit(1));
+  // What a power cut or a forced stop left there.
+  for (const name of fs.readdirSync(os.tmpdir()).filter(n => n.startsWith(PROFILE))) try {
+    const dir = path.join(os.tmpdir(), name);
+    if (Date.now() - fs.statSync(dir).mtimeMs < 3_600_000) continue;
+    const pid = process.platform !== 'win32' && Number(fs.readlinkSync(path.join(dir, 'SingletonLock'), 'utf8').match(/-(\d+)$/)?.[1]);
+    // Its number may belong to another program by now.
+    if (pid > 1 && String(spawnSync('ps', ['-o', 'command=', '-p', String(pid)]).stdout || '').includes(dir)) kill(pid, true);
+    fs.rmSync(dir, { recursive: true, force: true });
+  } catch { /* in use, or not ours */ }
+}
+
 let queue = Promise.resolve();
 /** The page once its scripts have run, and the data it asked its own website for: { html, data: [{ url, body }] }. One at a time, to stay light. permitted: what robots.txt allows, for the data the page asks for too. */
 export function render(url, options) {
@@ -35,9 +56,11 @@ async function open(url, { permitted = async () => true, timeoutMs = 40_000 } = 
   const exe = findBrowser();
   if (!exe) throw new Error('this website needs a browser such as Edge or Chrome');
   if (!publicUrl(url)) throw new Error('address refused');
-  const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'opa-browser-')), end = Date.now() + timeoutMs;
+  prepare();
+  const profile = fs.mkdtempSync(path.join(os.tmpdir(), PROFILE)), end = Date.now() + timeoutMs;
   const child = spawn(exe, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', '--disable-extensions',
     '--disable-sync', '--disable-background-networking', '--disable-gpu', '--mute-audio', '--window-size=1280,2400', 'about:blank'], { stdio: 'ignore', windowsHide: true, detached: process.platform !== 'win32' });
+  if (child.pid) running.add(child);
   let failed; child.on('error', e => { failed = e; });
   let ws, send;
   try {
@@ -91,6 +114,7 @@ async function open(url, { permitted = async () => true, timeoutMs = 40_000 } = 
     // On Linux and macOS it has a group of its own, so that nothing it started stays behind.
     try { process.platform === 'win32' ? child.kill() : process.kill(-child.pid, 'SIGKILL'); } catch { /* already gone */ }
     if (child.exitCode === null && !failed) await Promise.race([new Promise(ok => child.once('exit', ok)), sleep(3000)]);
+    running.delete(child);
     // Its helpers stop a moment after it.
     for (let i = 0; i < 10 && fs.existsSync(profile); i++) try { fs.rmSync(profile, { recursive: true, force: true }); } catch { await sleep(300); }
   }

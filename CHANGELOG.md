@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1
+
+- The hidden browser used for some websites no longer stays running if the app is stopped in the middle of a page.
+- Uninstalling also removes the photo sorting files.
+
 ## 0.5.0
 
 - Works without any AI: the app finds the lost and found websites of your area, anywhere in the world, and works out by itself how to read them. When it cannot, it says why and gives you the link.
