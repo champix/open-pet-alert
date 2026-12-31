@@ -1,6 +1,6 @@
 // Local websites nobody listed: OpenCode searches the web for them, then its AI writes a recipe (see recipes.js) for each.
 // A recipe is only data, tied to the website it was written for, and kept only if running it really gives listings.
-import { ask, FreeLimit, models } from './ai.js';
+import { anyModel, ask, FreeLimit, models } from './ai.js';
 import { get, publicUrl } from './net.js';
 import { bare, decode, hasWord, parse, recipes, validRecipe } from './recipes.js';
 import { search, SPOKEN } from './web.js';
@@ -297,13 +297,8 @@ export async function discover(cfg, lang, { useAi = true, broken = [], stop = ()
   if (!cfg.place) return;
   const state = local(cfg), save = () => { if (!stop()) write('adapters', state); };
   const seek = tools.search ?? search, { load, permitted } = { ...visitor(), ...tools };
-  const put = tools.ask ?? (async (q, text) => {
-    // A free model can be down or answer nonsense: ask the next one, or the same again.
-    let last;
-    const [first, second = first] = await models();
-    for (const m of [first, second]) try { return await ask(m, q, text); } catch (e) { if (e instanceof FreeLimit) throw e; last = e; log(`${m}: ${e.message}`); }
-    throw last;
-  });
+  // The same model again when there is only one: it may have answered nonsense.
+  const put = tools.ask ?? (async (q, text) => { const all = await models(); return anyModel(all.length > 1 ? all : [...all, ...all], m => ask(m, q, text)); });
   if (!state.sites || Date.now() - state.at > KEEP_MS) {
     state.step = { name: '' }; save();
     try {

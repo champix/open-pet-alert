@@ -4,6 +4,7 @@ import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { AI_HOME, APP, PET_PHOTOS } from './paths.js';
 import { account } from './account.js';
+import { log } from './store.js';
 import { COMPARED, petPhotos } from './photos.js';
 
 // Free models can disappear at any time. This list is read from the project's
@@ -30,6 +31,20 @@ export async function models() {
 export class FreeLimit extends Error {
   constructor(ms) { super('free usage limit reached'); this.retryAfterMs = ms; }
 }
+
+/** Not a used up quota: this model has too much to do right now. */
+export class Busy extends FreeLimit {
+  constructor(why = 'the AI is busy') { super(10 * 60_000); this.message = why; }
+}
+
+/** OpenCode keeps asking a busy model again without end: after a few refusals, better try another one. */
+export const givenUp = stdout => {
+  for (const line of stdout.split('\n')) {
+    if (!line.includes('"retry"')) continue;
+    try { const e = JSON.parse(line); if (e.type === 'retry' && e.attempt >= 4) return e; } catch { /* not whole yet */ }
+  }
+  return null;
+};
 
 /** Reads the event stream printed by `opencode run --format json`. */
 export function parseAnswer(stdout) {
@@ -78,14 +93,16 @@ const withKey = (env, own) => (own ? { ...env, [own.env]: own.key } : env);
 function run(args, cwd, env, timeoutMs) {
   return new Promise((resolve, reject) => {
     const child = spawn(process.execPath, args, { cwd, env, stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true });
-    let out = '', err = '', late = false;
+    let out = '', err = '', late = false, busy = null;
     const timer = setTimeout(() => { late = true; child.kill('SIGKILL'); }, timeoutMs);
-    child.stdout.on('data', d => { out += d; });
+    child.stdout.on('data', d => { out += d; if (!busy && (busy = givenUp(out))) child.kill('SIGKILL'); });
     child.stderr.on('data', d => { err += d; });
     child.on('error', e => { clearTimeout(timer); reject(e); });
     child.on('close', () => {
       clearTimeout(timer);
-      if (late) reject(new Error('the AI took too long'));
+      // The free requests of the day are used up: every model would say the same.
+      if (busy) reject(/per.day/i.test(JSON.stringify(busy.error ?? '')) ? new FreeLimit(3_600_000) : new Busy());
+      else if (late) reject(new Busy('the AI took too long'));
       else resolve(out.includes('{') ? out : `${out}${JSON.stringify({ type: 'error', error: { message: err.slice(-300) || 'no answer' } })}`);
     });
   });
@@ -97,7 +114,7 @@ export async function ask(model, question, text, timeoutMs = 180_000, own = acco
   try {
     // In a file, because Windows limits the length of a command.
     fs.writeFileSync(path.join(dir, 'results.txt'), text);
-    const answer = parseAnswer(await run(['run', '--standalone', '--format', 'json', '-m', model, '-f', 'results.txt', question], dir, withKey(prepareHome('web'), own), timeoutMs));
+    const answer = parseAnswer(await run(['run', '--standalone', '--title', 'pet', '--format', 'json', '-m', model, '-f', 'results.txt', question], dir, withKey(prepareHome('web'), own), timeoutMs));
     if (!answer) throw new Error('unreadable AI answer');
     return answer;
   } finally {
@@ -105,16 +122,25 @@ export async function ask(model, question, text, timeoutMs = 180_000, own = acco
   }
 }
 
-/** Does this key work? Throws the reason when it does not. */
-export async function tryAccount(own) {
-  let first;
-  for (const m of own.models) {
-    try { return await ask(m, 'The attached file holds one word. Do not use tools. Answer only with JSON: {"word":"that word"}', 'whiskers', 45_000, own); } catch (e) {
-      if (e instanceof FreeLimit) return null; // the key is right, only busy
-      first ??= e; // the next model may fail for another, less telling reason
+/** Does this key work? Asks the service itself, which answers at once even when its free models are busy. */
+export async function tryAccount({ check, key, name }) {
+  const res = await fetch(check.url, { headers: { [check.header]: `${check.prefix ?? ''}${key}` }, signal: AbortSignal.timeout(20_000) });
+  if (res.ok || res.status === 429) return;
+  const said = await res.json().then(j => (Array.isArray(j) ? j[0] : j)?.error?.message).catch(() => null);
+  throw new Error(`${name}: ${said ?? `HTTP ${res.status}`}`);
+}
+
+/** Tries each model in turn: a free one is often busy, or answers nonsense. */
+export async function anyModel(list, put) {
+  let last, busy;
+  for (const m of list) {
+    try { return await put(m); } catch (e) {
+      if (e instanceof FreeLimit && !(e instanceof Busy)) throw e; // one quota covers all of them
+      if (e instanceof Busy) busy = e; else last = e;
+      log(`${m}: ${e.message}`);
     }
   }
-  throw first;
+  throw busy ?? last ?? new Error('no AI model');
 }
 
 const LANGUAGES = { fr: 'French', en: 'English' };
@@ -126,6 +152,7 @@ const LOOK_AT = {
 };
 
 /** Compares one found pet with the lost one. Throws FreeLimit when the free quota is used up. */
+// "--title": without it, OpenCode has another model, maybe a paid one, name each conversation.
 export async function compare(model, foundPhoto, cfg, worker = 0, timeoutMs = 120_000) {
   const mine = petPhotos().slice(0, COMPARED);
   if (!mine.length) throw new Error('no photo of the lost pet');
@@ -133,7 +160,7 @@ export async function compare(model, foundPhoto, cfg, worker = 0, timeoutMs = 12
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'opa-'));
   try {
     const files = [...mine.map(f => path.join(PET_PHOTOS, f)), foundPhoto];
-    const args = ['run', '--standalone', '--format', 'json', '-m', model];
+    const args = ['run', '--standalone', '--title', 'pet', '--format', 'json', '-m', model];
     files.forEach((f, i) => {
       fs.copyFileSync(f, path.join(dir, `${i + 1}.jpg`));
       args.push('-f', `${i + 1}.jpg`);

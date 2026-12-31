@@ -10,7 +10,7 @@ import { discover, localRecipes, pagePhoto } from './adapters.js';
 import { farFrom } from './places.js';
 import { sharedRecipes } from './shared.js';
 import { facebook, LoginWall, pagesFor } from './facebook.js';
-import { compare, FreeLimit, models } from './ai.js';
+import { anyModel, compare, FreeLimit, models } from './ai.js';
 import { notify } from './notify.js';
 import { language, t } from './text.js';
 import { isDue } from './timing.js';
@@ -135,7 +135,7 @@ async function sort(cfg, listings, state, save, stop, outdated, useAi) {
       }
       tried.add(l.id);
       try {
-        Object.assign(l, await compare(list[0], path.join(FOUND_PHOTOS, l.file), cfg, worker), { status: 'done' });
+        Object.assign(l, await anyModel(list, m => compare(m, path.join(FOUND_PHOTOS, l.file), cfg, worker)), { status: 'done' });
         state.aiRetryAt = 0;
         state.aiError = undefined;
         compared.push(l);

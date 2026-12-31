@@ -602,3 +602,16 @@ test('an AI account of your own: tried first, kept secret, with its own pause', 
   expect(A.account()).toBeNull();
   expect(A.pausedUntil(state)).toBeGreaterThan(Date.now());
 });
+
+test('a busy AI model: the next one is asked, and OpenCode does not retry for ever', async () => {
+  const { anyModel, Busy, givenUp } = await import('../src/ai.js');
+  const retry = n => JSON.stringify({ type: 'retry', attempt: n, error: { status: 429 } });
+  expect(givenUp(`${retry(2)}\n${retry(3)}\n{"type":"ret`)).toBeNull();
+  expect(givenUp(`${retry(3)}\n${retry(4)}\n`)).toMatchObject({ attempt: 4 });
+  const asked = [], put = fails => async m => { asked.push(m); if (fails[m]) throw fails[m]; return m; };
+  expect(await anyModel(['a', 'b'], put({ a: new Busy() }))).toBe('b');
+  await expect(anyModel(['a', 'b'], put({ a: new Busy(), b: new Error('nonsense') }))).rejects.toThrow('busy');
+  asked.length = 0;
+  await expect(anyModel(['a', 'b'], put({ a: new FreeLimit(1000) }))).rejects.toThrow('free usage limit');
+  expect(asked).toEqual(['a']);
+});
