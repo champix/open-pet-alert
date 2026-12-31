@@ -77,15 +77,18 @@ export const decode = s => s
 const tidy = s => s.replace(/\s+/g, ' ').trim();
 
 const letters = s => s.normalize('NFKC').toLowerCase();
+const months = new Map(); // slow to make, and needed for every date
 function monthNames(lang) {
+  if (months.has(lang)) return months.get(lang);
   const names = [];
   for (const month of ['long', 'short']) {
     for (let m = 0; m < 12; m++) {
       const parts = new Intl.DateTimeFormat(lang, { day: 'numeric', month, timeZone: 'UTC' }).formatToParts(new Date(Date.UTC(2026, m, 5)));
       const name = letters(parts.find(p => p.type === 'month').value).replace(/\.$/, '');
-      if (/\p{L}/u.test(name)) names.push([name, m + 1]);
+      if (/\p{L}/u.test(name)) names.push([new RegExp(`(?<!\\p{L})${name.replace(/[^\p{L}\p{N}]/gu, '\\$&')}(?!\\p{L})`, 'gu'), m + 1]);
     }
   }
+  months.set(lang, names);
   return names;
 }
 
@@ -106,7 +109,7 @@ export function parseDate(value, order = 'YMD', lang) {
   let s = letters(value), named = 0;
   if (lang) {
     for (const [name, n] of monthNames(lang)) {
-      s = s.replace(new RegExp(`(?<!\\p{L})${name.replace(/[^\p{L}\p{N}]/gu, '\\$&')}(?!\\p{L})`, 'gu'), () => { named = n; return ` ${n} `; });
+      s = s.replace(name, () => { named = n; return ` ${n} `; });
     }
   }
   const m = s.match(order === 'YMD' ? /(?<!\d)(\d{4})\D{1,6}(\d{1,2})\D{1,6}(\d{1,2})(?!\d)/
