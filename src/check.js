@@ -5,6 +5,9 @@ import { FOUND_PHOTOS } from './paths.js';
 import { log, read, withLock, write } from './store.js';
 import { get, sleep } from './net.js';
 import { covers, links, recipes, run } from './recipes.js';
+import { discover, localRecipes, pagePhoto } from './adapters.js';
+import { farFrom } from './places.js';
+import { sharedRecipes } from './shared.js';
 import { facebook, LoginWall, pagesFor } from './facebook.js';
 import { compare, FreeLimit, models } from './ai.js';
 import { notify } from './notify.js';
@@ -18,7 +21,9 @@ const FAILURES_BEFORE_WARNING = 6;
 const PARALLEL = 3;
 const MINUTE = 60_000;
 
-async function fetchPhoto(listing) {
+async function fetchPhoto(listing, onItsPage) {
+  if (onItsPage) { listing.photo = pagePhoto(await get(listing.url), listing.url); await sleep(2000); }
+  if (!listing.photo) return undefined;
   const bytes = await get(listing.photo, 'bytes');
   const jpeg = bytes[0] === 0xff && bytes[1] === 0xd8;
   const png = bytes[0] === 0x89 && bytes[1] === 0x50;
@@ -32,10 +37,14 @@ async function fetchPhoto(listing) {
 /** Thrown when the user saves other settings during a check: it starts again at once. */
 class Outdated extends Error {}
 
+const source = (r, cfg) => ({ name: r.name, links: links(r, cfg), fetch: (onPage, seen) => run(r, cfg, { onPage, seen }), delay: r.delaySeconds, wide: r.wide, onItsPage: r.pagePhoto });
+
 /** What to visit for these settings: [{ name, links, fetch }]. */
 export async function plan(cfg) {
-  const list = (await recipes()).filter(r => covers(r, cfg)).map(r => ({
-    name: r.name, links: links(r, cfg), fetch: (onPage, seen) => run(r, cfg, { onPage, seen }), delay: r.delaySeconds }));
+  // One recipe per website: ours, then the one written here (it may repair a shared one), then those of volunteers nearby.
+  const names = new Set();
+  const list = [...(await recipes()).filter(r => covers(r, cfg)), ...localRecipes(cfg), ...await sharedRecipes(cfg)]
+    .filter(r => !names.has(r.name) && names.add(r.name)).map(r => source(r, cfg));
   const pages = pagesFor(cfg);
   if (pages.length) {
     list.push({ name: 'facebook.com',
@@ -55,7 +64,7 @@ const wanted = (cfg, l) => !cfg.lostDate || !l.date || l.date >= cfg.lostDate;
 async function collect(cfg, sources, listings, state, all, save, outdated) {
   const added = [];
   const known = new Set(Object.values(listings).map(l => l.url));
-  await Promise.all(sources.map(async ({ name, fetch, delay }) => {
+  await Promise.all(sources.map(async ({ name, fetch, delay, wide, onItsPage }) => {
     const site = state.sites[name];
     if (Date.now() < (site.pausedUntil ?? 0) || (!all && !isDue(name, site))) return;
     const store = async (items, reading) => {
@@ -64,10 +73,12 @@ async function collect(cfg, sources, listings, state, all, save, outdated) {
       for (const item of items) {
         if (!wanted(cfg, item) || listings[item.id] || known.has(item.url)) continue;
         known.add(item.url);
+        // Lists of a whole country: only what was found around here is kept.
+        if (wide && await farFrom(cfg, item.place)) continue;
         const listing = { ...item, species: cfg.species, firstSeen: new Date().toISOString(), status: 'pending', tries: 0 };
         listing.title ||= t(cfg.lang, 'found', cfg.species);
-        if (item.photo) {
-          try { listing.file = await fetchPhoto(item); } catch (e) { log(`photo of ${item.url}: ${e.message}`); }
+        if (item.photo || onItsPage) {
+          try { listing.file = await fetchPhoto(item, onItsPage); } catch (e) { log(`photo of ${item.url}: ${e.message}`); }
         }
         if (!listing.file) listing.status = 'no-photo';
         listings[item.id] = listing;
@@ -182,9 +193,30 @@ async function checkOnce(cfg, all, outdated) {
   for (const { name, links: pages } of sources) Object.assign(state.sites[name] ??= {}, { links: pages, reading: undefined });
   save();
 
+  // Websites near this place that nobody listed: each one is read as soon as OpenCode has written its recipe.
+  const more = async () => {
+    const found = [];
+    try {
+      await discover(cfg, cfg.lang, { stop: outdated, useAi: cfg.useAi && Date.now() >= (state.aiRetryAt ?? 0),
+        broken: Object.keys(state.failures).filter(n => state.failures[n] >= FAILURES_BEFORE_WARNING),
+        onSite: async recipe => {
+          const s = source(recipe, cfg);
+          state.sites[s.name] = { links: s.links };
+          state.failures[s.name] = 0;
+          found.push(...await collect(cfg, [s], listings, state, true, save, outdated));
+        } });
+    } catch (e) {
+      if (e instanceof Outdated) throw e;
+      if (e instanceof FreeLimit) state.aiRetryAt = Date.now() + e.retryAfterMs;
+      log(`local websites: ${e.message}`);
+      save();
+    }
+    return found;
+  };
+
   let collected = false;
   const [added, compared] = await Promise.all([
-    collect(cfg, sources, listings, state, all, save, outdated).finally(() => { collected = true; }),
+    Promise.all([collect(cfg, sources, listings, state, all, save, outdated), more()]).then(l => l.flat()).finally(() => { collected = true; }),
     sort(cfg, listings, state, save, () => collected, outdated, () => read('config', cfg).useAi),
   ]);
 

@@ -16,7 +16,7 @@ const WORDS = {
   nl: { shelter: 'dierenasiel dierenbescherming', lost: 'huisdier vermist gevonden dierenambulance', vet: 'dierenarts telefoon' },
   pt: { shelter: 'associação animais abrigo canil gatil', lost: 'animais perdidos encontrados canil municipal', vet: 'clínica veterinária telefone' },
 };
-const SPOKEN = { FR: 'fr', MC: 'fr', LU: 'fr', BE: 'nl', CH: 'de', ES: 'es', MX: 'es', AR: 'es', CL: 'es', CO: 'es', PE: 'es', DE: 'de', AT: 'de', IT: 'it', NL: 'nl', PT: 'pt', BR: 'pt',
+export const SPOKEN = { FR: 'fr', MC: 'fr', LU: 'fr', BE: 'nl', CH: 'de', ES: 'es', MX: 'es', AR: 'es', CL: 'es', CO: 'es', PE: 'es', DE: 'de', AT: 'de', IT: 'it', NL: 'nl', PT: 'pt', BR: 'pt',
   RE: 'fr', GP: 'fr', MQ: 'fr', GF: 'fr', YT: 'fr' };
 /** What to search for: in the local language, for the place itself and the main towns nearby. */
 export function queries(cfg, towns, lang = 'en') {

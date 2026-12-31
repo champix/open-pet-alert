@@ -75,7 +75,9 @@ test('dates in several languages', () => {
   expect(R.parseDate('3. März 2026', 'DMY', 'de')).toBe('2026-03-03');
   expect(R.parseDate('5 de diciembre de 2026', 'DMY', 'es')).toBe('2026-12-05');
   expect(R.parseDate('December 5, 2026', 'MDY', 'en')).toBe('2026-12-05');
-  for (const bad of ['31.02.2026', 'yesterday', '']) expect(R.parseDate(bad, 'DMY')).toBeNull();
+  const ago = n => new Date(Date.now() - n * 86_400_000).toISOString().slice(0, 10);
+  for (const [text, days] of [['yesterday', 1], ['Reported 10 mins ago', 0], ['3 days ago', 3], ['il y a 2 semaines', 14], ['vor 5 Tagen', 5], ['hace 4 días', 4], ['a month ago', 30]]) expect([text, R.parseDate(text, 'DMY')]).toEqual([text, ago(days)]);
+  for (const bad of ['31.02.2026', '3 cats', 'a while ago', '']) expect(R.parseDate(bad, 'DMY')).toBeNull();
 });
 
 test('unsafe recipes and addresses are refused', () => {
@@ -388,4 +390,164 @@ test('an update says what changed, once, or why it failed', () => {
 test('a second start reuses the running page', async () => {
   write('server', { port: server.port });
   expect((await serve()).server).toBeUndefined();
+});
+
+const PAGE = n => `<html><head><script>x</script></head><body><a href="/found/cats">Found cats</a>${[1, 2, 3].map(i => `<div class="card" data-id="${n}${i}"><a href="/pet/${n}${i}"><img src="/img/${n}${i}.jpg"><h3>Found cat ${i}</h3></a><p class="town">Miami</p><small>Reported ${i} days ago</small></div>`).join('')}</body></html>`;
+const JPEG = new Uint8Array([0xff, 0xd8, 0xff]);
+const MIAMI = { species: 'cat', place: 'Miami, Florida, United States', country: 'US', lat: 25.76, lng: -80.19, radiusKm: 40, lostDate: '' };
+const GOOD = { search: 'https://pets.example.com/found/cats?p={page}', pages: 3, item: 'div.card', fields: { url: { select: 'a', attr: 'href' }, title: { select: 'h3' }, place: { select: '.town' }, date: { select: 'small' }, photo: { select: 'img', attr: 'src' } } };
+const load = async (url, type) => (type === 'bytes' ? JPEG : PAGE(new URL(url).searchParams.get('p') ?? 1));
+
+test('robots.txt is respected', async () => {
+  const { allowed } = await import('../src/adapters.js');
+  const robots = 'User-agent: badbot\nDisallow: /\n\nUser-agent: *\nDisallow: /login\nDisallow: /*?*page=\nDisallow: /private/\nAllow: /private/open$\nDisallow:';
+  for (const [p, ok] of [['/found/cats', true], ['/login', false], ['/miami?page=2', false], ['/private/a', false], ['/private/open', true], ['/private/open/x', false]]) {
+    expect([p, allowed(robots, `https://a.example.com${p}`)]).toEqual([p, ok]);
+  }
+});
+
+test('local websites: one address each, no login walls, none we already read', async () => {
+  const { candidates } = await import('../src/adapters.js');
+  const r = (url, title = '') => ({ url, title, content: '' });
+  const found = candidates([r('https://www.facebook.com/groups/1', 'found cats'), r('https://pets.example.com/blog/article', 'advice'), r('https://pets.example.com/found/cats', 'Found cats'),
+    r('https://www.petalert.fr/x', 'found'), r('https://town.example.org/faq', 'lost pet faq')], ['petalert.fr']);
+  expect(found.map(s => s.url)).toEqual(['https://pets.example.com/found/cats', 'https://town.example.org/faq']);
+});
+
+test('OpenCode writes a recipe: mistakes are sent back, only a working one is kept', async () => {
+  const { writeRecipe } = await import('../src/adapters.js');
+  const asked = [], site = { name: 'pets.example.com', url: 'https://pets.example.com/' }, tools = { load, permitted: async () => true };
+  const answers = [{ open: 'https://pets.example.com/found/cats' }, { recipe: { ...GOOD, item: '.nothing' } }, { recipe: GOOD }];
+  const done = await writeRecipe(site, MIAMI, { ...tools, question: async (q, text) => { asked.push(q); expect(text).toContain('class="card"'); expect(text).not.toContain('<script'); return answers.shift(); } });
+  expect(asked[2]).toContain('matched nothing');
+  expect(done.listings).toHaveLength(3);
+  expect(done.recipe.pages).toBe(3);
+  expect(done.listings[0].date).toBe(new Date(Date.now() - 86_400_000).toISOString().slice(0, 10));
+  // Another website, a photo that is not one, links that are all the same: refused.
+  for (const bad of [{ ...GOOD, search: 'https://evil.example.net/' }, { ...GOOD, fields: { ...GOOD.fields, url: { select: 'h3' } } }, { ...GOOD, fields: { ...GOOD.fields, photo: undefined } }]) {
+    expect((await writeRecipe({ ...site }, MIAMI, { ...tools, question: async () => ({ recipe: bad }) })).recipe).toBeUndefined();
+  }
+  expect(await writeRecipe(site, MIAMI, { ...tools, question: async () => ({ open: 'https://evil.example.net/' }) })).toMatchObject({ no: 'no list' });
+});
+
+test('local websites survive the end of the free quota', async () => {
+  const { discover, local, localRecipes } = await import('../src/adapters.js');
+  const { FreeLimit } = await import('../src/ai.js');
+  let searches = 0, limited = true; const fresh = [];
+  const tools = { load, permitted: async () => true, search: async () => { searches++; return [{ url: 'https://pets.example.com/found/cats', title: 'Found cats', content: '' }]; },
+    ask: async () => { if (limited) throw new FreeLimit(1000); return { recipe: GOOD }; } };
+  await expect(discover(MIAMI, 'en', { tools })).rejects.toThrow(FreeLimit);
+  expect(local(MIAMI).sites).toMatchObject([{ name: 'pets.example.com', status: 'waiting' }]);
+  limited = false;
+  await discover(MIAMI, 'en', { tools, onSite: async r => { fresh.push(r.name); } });
+  expect([searches, fresh, localRecipes(MIAMI).length]).toEqual([1, ['pets.example.com'], 1]);
+  expect(localRecipes({ ...MIAMI, lat: 40 })).toEqual([]);
+});
+
+test('adapters: photos on the page of each animal, words in the link, wide lists', async () => {
+  const { writeRecipe, pagePhoto } = await import('../src/adapters.js');
+  const { farFrom } = await import('../src/places.js');
+  const list = [1, 2, 3].map(i => `<li class="row"><a href="/${i < 3 ? 'found/cat' : 'lost/cat'}/${i}">Tabby ${i}</a><b>Miami</b></li>`).join('');
+  const load2 = async (url, type) => {
+    if (url.endsWith('/gone')) throw new Error('HTTP 404');
+    return type === 'bytes' ? JPEG : /\/\d$/.test(url) ? `<meta property="og:image" content="/big${url.at(-1)}.jpg">` : `<ul>${list}</ul>`;
+  };
+  const recipe = { search: 'https://pets.example.com/all', item: 'li.row', titleWords: { cat: ['cat'] }, foundWords: ['found'],
+    fields: { url: { select: 'a', attr: 'href', template: 'https://pets.example.com{value}' }, title: { select: 'a' }, kind: { select: 'a', attr: 'href' }, place: { select: 'b' } } };
+  const site = { name: 'pets.example.com', url: 'https://pets.example.com/gone', others: ['https://pets.example.com/all'] };
+  const done = await writeRecipe(site, MIAMI, { load: load2, permitted: async () => true, question: async () => ({ recipe }) });
+  expect(done.listings.map(l => [l.url, l.photo])).toEqual([1, 2].map(i => [`https://pets.example.com/found/cat/${i}`, `https://pets.example.com/big${i}.jpg`]));
+  expect(done.recipe).toMatchObject({ pagePhoto: true });
+  expect(pagePhoto('<p>none</p>', 'https://a.example.com/')).toBeNull();
+  const towns = { Springfield: [{ country: 'US', lat: 25.8, lng: -80.2 }, { country: 'US', lat: 39.8, lng: -89.6 }], Boston: [{ country: 'US', lat: 42.4, lng: -71 }] };
+  expect(await Promise.all(['Springfield', 'Boston', 'Nowhere', ''].map(p => farFrom(MIAMI, p, async n => towns[n] ?? [])))).toEqual([false, true, false, false]);
+});
+
+test('adapters: no found cat today is not a broken recipe', async () => {
+  const { tryRecipe, cleanRecipe } = await import('../src/adapters.js');
+  const page = ['lost/cat', 'found/dog', 'lost/dog'].map((k, i) => `<div class="c"><a href="/${k}/${i}"><img src="/${i}.jpg">${k} number ${i}</a></div>`).join('');
+  const tools = { permitted: async () => true, load: async (u, type) => (type === 'bytes' ? JPEG : page) };
+  const made = found => cleanRecipe({ search: 'https://pets.example.com/all', item: '.c', titleWords: { cat: ['cat'], dog: ['dog'] }, foundWords: [found], fields: { url: { select: 'a', attr: 'href' }, title: { select: 'a' }, photo: { select: 'img', attr: 'src' } } }, 'pets.example.com', MIAMI);
+  const { recipe, listings } = await tryRecipe(made('found'), MIAMI, tools);
+  expect([listings.length, recipe.foundWords]).toEqual([0, ['found']]);
+  await expect(tryRecipe(made('stray'), MIAMI, tools)).rejects.toThrow('removed them all');
+});
+
+const ENTRY = async () => { const { cleanRecipe } = await import('../src/adapters.js'); const { pack } = await import('../src/shared.js');
+  return pack(cleanRecipe(GOOD, 'pets.example.com', MIAMI), { ...MIAMI, petName: 'Rex', lat: 25.76171, lng: -80.19182 }); };
+
+test('sharing: nothing about the pet leaves, and only people nearby receive it', async () => {
+  const { fitting, validShared } = await import('../src/shared.js');
+  const e = await ENTRY();
+  expect(Object.keys(e).sort()).toEqual(['country', 'km', 'lat', 'lng', 'recipe', 'species', 'v']);
+  expect([e.lat, e.lng, JSON.stringify(e).includes('Rex')]).toEqual([25.8, -80.2, false]);
+  expect(validShared(e)).toBe(true);
+  for (const bad of [{ petName: 'Rex' }, { v: 2 }, { country: 'us' }, { species: 'cow' }, { lat: '25' }, { km: 5000 }, { recipe: { ...e.recipe, search: 'https://evil.example.net/' } }]) expect(validShared({ ...e, ...bad })).toBe(false);
+  const names = cfg => fitting([e, { ...e, lat: 40 }, { bad: 1 }], { ...MIAMI, ...cfg }).map(r => r.name);
+  expect([names({}), names({ lat: 30 }), names({ country: 'MX' }), names({ species: 'dog' })]).toEqual([['pets.example.com'], [], [], []]);
+  expect(fitting([{ ...e, recipe: { ...e.recipe, wide: true } }], { ...MIAMI, lat: 47 })).toHaveLength(1);
+});
+
+test('relay: refuses rubbish and floods, never leaks the key', async () => {
+  const { handle } = await import('../relay/relay.js');
+  const e = await ENTRY(), env = { REPO: 'a/b', GITHUB_TOKEN: 'SECRET' }; let waiting = []; const made = [];
+  const call = async (url, o) => { expect(o.headers.Authorization).toBe('Bearer SECRET'); if (o.method === 'GET') return Response.json(waiting); made.push(JSON.parse(o.body)); return Response.json({}, { status: 201 }); };
+  const post = async (body, who = 'x', now = 1e12) => { const r = await handle(new Request('https://r.example.com/', { method: 'POST', body: typeof body === 'string' ? body : JSON.stringify(body) }), env, { call, who, now }); expect(await r.text()).not.toContain('SECRET'); return r.status; };
+  expect([await post('{'), await post({ ...e, extra: 1 }), await post('x'.repeat(7000)), await post({ ...e, recipe: null })]).toEqual([400, 400, 413, 400]);
+  expect(await post(e)).toBe(201);
+  expect(made[0].labels).toEqual(['adapter']);
+  waiting = [{ title: made[0].title }];
+  expect([await post(e), made.length]).toEqual([200, 1]);
+  waiting = Array(60).fill({ title: 'other' });
+  expect(await post(e)).toBe(503);
+  waiting = [];
+  const many = []; for (let i = 0; i < 7; i++) many.push(await post(e, 'flood'));
+  expect(many).toEqual([201, 201, 201, 201, 201, 429, 429]);
+  expect(await post(e, 'flood', 1e12 + 3_700_000)).toBe(201);
+});
+
+test('from one volunteer to the next: relay, test on GitHub, approval, shared list', async () => {
+  const { execFileSync } = await import('node:child_process');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'opa-repo-')), origin = `${dir}/origin.git`, repo = `${dir}/repo`;
+  const sh = (...a) => execFileSync('git', a, { cwd: fs.existsSync(repo) ? repo : dir, stdio: ['ignore', 'pipe', 'ignore'] }).toString();
+  sh('init', '-q', '--bare', '-b', 'main', origin); sh('clone', '-q', origin, repo);
+  sh('checkout', '-q', '-B', 'main'); sh('config', 'user.name', 'test'); sh('config', 'user.email', 'test@example.com');
+  fs.mkdirSync(`${repo}/adapters`); fs.writeFileSync(`${repo}/adapters/.gitkeep`, ''); fs.writeFileSync(`${repo}/recipes.json`, '[]');
+  sh('add', '.'); sh('commit', '-q', '-m', 'start'); sh('push', '-q', 'origin', 'main');
+  process.env.OPA_REPO_DIR = repo;
+  const T = await import('../tools/adapters.mjs'), { handle } = await import('../relay/relay.js'), { fitting } = await import('../src/shared.js');
+  const issues = [], comments = [], pulls = [];
+  const github = async (method, route, body) => {
+    const n = Number(route.match(/^\/issues\/(\d+)/)?.[1]), issue = issues.find(i => i.number === n);
+    if (method === 'GET') return issues.filter(i => i.state === 'open').reverse();
+    if (route === '/pulls') { pulls.push(body); return {}; }
+    if (route.endsWith('/comments')) comments.push([n, body.body]);
+    else if (route.endsWith('/labels')) issue.labels.push(...body.labels.map(name => ({ name })));
+    else if (method === 'PATCH') issue.state = body.state;
+    return {};
+  };
+  const call = async (url, o) => { if (o.method === 'GET') return Response.json(issues.filter(i => i.state === 'open')); const b = JSON.parse(o.body); issues.push({ number: issues.length + 1, state: 'open', title: b.title, body: b.body, labels: b.labels.map(name => ({ name })) }); return Response.json({}, { status: 201 }); };
+  const share = async e => (await handle(new Request('https://r.example.com/', { method: 'POST', body: JSON.stringify(e) }), { REPO: 'a/b', GITHUB_TOKEN: 'x' }, { call, who: 'me' })).status;
+  const tools = { load, permitted: async () => true }, e = await ENTRY();
+
+  // A new website: tested, then a pull request waits for a person. Nothing reaches the shared list by itself.
+  expect(await share(e)).toBe(201);
+  await T.test({ github, git: T.realGit, tools });
+  expect(pulls).toMatchObject([{ head: 'adapter-1', base: 'main' }]);
+  expect(comments[0][1]).toContain('3 listing(s)');
+  expect(fs.existsSync(`${repo}/${T.fileOf(e)}`)).toBe(false);
+  await T.test({ github, git: T.realGit, tools });
+  expect(pulls).toHaveLength(1); // not tested twice
+  // Approved: merged, and the list is made again.
+  sh('merge', '-q', 'adapter-1'); T.index(); sh('add', '.'); sh('commit', '-q', '-m', 'list'); sh('push', '-q', 'origin', 'main'); issues[0].state = 'closed';
+  const list = () => JSON.parse(sh('show', 'origin/main:adapters/US.json'));
+  expect(fitting(list(), { ...MIAMI, lat: 25.9 })[0].item).toBe('div.card');
+  // Same website, another town: added without a person. A broken one is not.
+  expect(await share({ ...e, lat: 40.7, lng: -74 })).toBe(201);
+  expect(await share({ ...e, lat: 41.9, recipe: { ...e.recipe, item: '.gone' } })).toBe(201);
+  await T.test({ github, git: T.realGit, tools });
+  expect(list().map(x => x.lat).sort()).toEqual([25.8, 40.7]);
+  expect([issues[1].state, issues[2].state, issues[2].labels.at(-1).name, pulls.length]).toEqual(['closed', 'open', 'failed', 1]);
+  delete process.env.OPA_REPO_DIR;
+  fs.rmSync(dir, { recursive: true, force: true });
 });

@@ -8,7 +8,7 @@ import { DEPARTMENTS } from './departments.js';
 
 const RECIPES_URL = 'https://raw.githubusercontent.com/champix/open-pet-alert/main/recipes.json';
 export const SPECIES = ['cat', 'dog', 'other'];
-const FIELDS = ['url', 'title', 'place', 'date', 'posted', 'photo'];
+const FIELDS = ['url', 'title', 'place', 'date', 'posted', 'photo', 'kind'];
 
 const text = (v, max = 300) => typeof v === 'string' && v.length > 0 && v.length <= max;
 const texts = (v, max = 30) => Array.isArray(v) && v.length > 0 && v.length <= max && v.every(x => text(x));
@@ -40,7 +40,8 @@ export function validRecipe(r) {
     && optional(r.countries, v => texts(v, 250))
     && optional(r.species, v => Object.entries(v).every(([k, l]) => SPECIES.includes(k) && texts(l)))
     && optional(r.titleWords, v => Object.entries(v).every(([k, l]) => ['cat', 'dog'].includes(k) && texts(l)))
-    && (!!r.species || !!r.titleWords)
+    && (!!r.species || !!r.titleWords) && optional(r.foundWords, texts)
+    && [r.wide, r.pagePhoto].every(v => optional(v, x => x === true))
     && optional(r.pages, number(1, 20)) && optional(r.pageSize, number(1, 200)) && optional(r.delaySeconds, number(1, 60))
     && [r.expect, r.emptyText, r.skipIf].every(v => optional(v, text))
     && !!r.fields?.url && Object.entries(r.fields).every(([k, f]) => FIELDS.includes(k) && validField(f, r.format));
@@ -84,6 +85,19 @@ function monthNames(lang) {
   return names;
 }
 
+const UNITS = [[/^(s|sec|second|seconde|sekunde|segundo|secondo)[sn]?$/, 0], [/^(m|min|minut|minute|minuto|minuut)(s|n|en|i)?$/, 0], [/^(h|hr|hour|heure|stunde|hora|ora|ore|uur|uren)[sn]?$/, 1 / 24],
+  [/^(d|day|jour|tag|día|dia|giorno|giorni|dag)(s|e|en)?$/, 1], [/^(w|week|semaine|woche|semana|settimana|settimane|weken)[sn]?$/, 7], [/^(mo|month|mois|monat|mes|mês|mese|mesi|maand)(s|e|en|es)?$/, 30], [/^(y|yr|year|an|année|jahr|año|ano|anno|anni|jaar)(s|e|en)?$/, 365]];
+/** "3 days ago", "il y a 2 heures", "vor 5 Tagen", "yesterday"... */
+function ago(s) {
+  const day = n => new Date(Date.now() - n * 86_400_000).toISOString().slice(0, 10);
+  if (/(?<!\p{L})(today|just now|aujourd.hui|heute|hoy|oggi|vandaag|hoje)(?!\p{L})/u.test(s)) return day(0);
+  if (/(?<!\p{L})(yesterday|hier|gestern|ayer|ieri|gisteren|ontem)(?!\p{L})/u.test(s)) return day(1);
+  if (!/(?<!\p{L})(ago|il y a|vor|hace|fa|geleden|há|atrás)(?!\p{L})/u.test(s)) return null;
+  const [, n, unit] = s.match(/(?<!\p{L})(\d+\s*|(?:an?|une?|einem|einer|una?|uma?|een)\s+)(\p{L}+)/u) ?? [];
+  const days = UNITS.find(([re]) => re.test(unit ?? ''))?.[1];
+  return days === undefined ? null : day((Number(n) || 1) * days);
+}
+
 export function parseDate(value, order = 'YMD', lang) {
   let s = letters(value);
   if (lang) {
@@ -93,7 +107,7 @@ export function parseDate(value, order = 'YMD', lang) {
   }
   const m = s.match(order === 'YMD' ? /(?<!\d)(\d{4})\D{1,6}(\d{1,2})\D{1,6}(\d{1,2})(?!\d)/
     : /(?<!\d)(\d{1,2})\D{1,8}(\d{1,2})\D{1,8}(\d{4})(?!\d)/);
-  if (!m) return null;
+  if (!m) return ago(s);
   const [y, mo, d] = (order === 'YMD' ? [m[1], m[2], m[3]] : order === 'DMY' ? [m[3], m[2], m[1]] : [m[3], m[1], m[2]]).map(Number);
   const date = new Date(Date.UTC(y, mo - 1, d));
   return date.getUTCMonth() === mo - 1 && date.getUTCDate() === d ? date.toISOString().slice(0, 10) : null;
@@ -139,7 +153,7 @@ function jsonItems(body, recipe) {
     Object.entries(recipe.fields).map(([k, f]) => [k, tidy(String(f.path.map(p => at(i, p)).find(v => v != null) ?? ''))])));
 }
 
-const hasWord = (title, words) => letters(title).split(/[^\p{L}]+/u).some(w => words.includes(w) || words.includes(w.replace(/s$/, '')));
+export const hasWord = (title, words) => letters(title).split(/[^\p{L}]+/u).some(w => words.includes(w) || words.includes(w.replace(/s$/, '')));
 
 /** Turns one page into listings. Throws when the page no longer looks the way the recipe expects. */
 export async function parse(body, recipe, species) {
@@ -158,18 +172,19 @@ export async function parse(body, recipe, species) {
     const url = i.url && publicUrl(i.url, base);
     if (!url) continue;
     if (recipe.titleWords) {
-      const found = Object.keys(recipe.titleWords).find(s => hasWord(i.title ?? '', recipe.titleWords[s])) ?? 'other';
+      const found = Object.keys(recipe.titleWords).find(s => hasWord(i.kind ?? i.title ?? '', recipe.titleWords[s])) ?? 'other';
       if (found !== species) continue;
     }
+    if (recipe.foundWords && !hasWord(i.kind ?? i.title ?? '', recipe.foundWords)) continue;
     const day = k => (i[k] ? parseDate(i[k], recipe.fields[k].order, recipe.fields[k].lang) : null);
     out.push({
       id: `${recipe.name}:${url}`, source: recipe.name, url, title: (i.title ?? '').slice(0, 200), place: (i.place ?? '').slice(0, 120),
-      date: day('date'), posted: day('posted') ?? undefined, photo: i.photo ? publicUrl(i.photo, base) : null,
+      date: day('date'), posted: day('posted') ?? undefined, photo: i.photo ? publicUrl(i.photo.match(/url\(\s*['"]?([^'")]+)/)?.[1] ?? i.photo, base) : null,
     });
   }
   // Listings without a usable link mean the website changed, not that there is nothing.
-  if (raw.length && !out.length && !recipe.titleWords) throw new Error('unexpected page');
-  return { listings: out, count: raw.length };
+  if (raw.length && !out.length && !recipe.titleWords && !recipe.foundWords) throw new Error('unexpected page');
+  return { listings: out, count: raw.length, raw };
 }
 
 /** Does this recipe have something to offer for this place and pet? */

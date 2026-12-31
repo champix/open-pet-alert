@@ -58,3 +58,19 @@ export async function departmentsAround(lat, lng, radiusKm, country) {
     get(`${GEO}?lat=${a.toFixed(4)}&lon=${o.toFixed(4)}&fields=codeDepartement`, 'json')));
   return [...new Set(found.flat().map(c => c.codeDepartement))];
 }
+
+const spots = new Map();
+/** Is this place, as written in a listing, clearly outside the search? Not known: false, so that nothing near is lost. */
+export async function farFrom(cfg, place, find = searchPlaces) {
+  const name = String(place ?? '').replace(/\s+/g, ' ').trim().slice(0, 100);
+  if (!name) return false;
+  const key = `${cfg.country} ${name}`;
+  if (!spots.has(key)) {
+    // One question per second at most: this map service is free and shared.
+    if (find === searchPlaces) await new Promise(ok => setTimeout(ok, 1000));
+    try { spots.set(key, (await find(name, 'en')).filter(p => p.country === cfg.country)); } catch { return false; }
+  }
+  const found = spots.get(key), km = p => Math.hypot(p.lat - cfg.lat, (p.lng - cfg.lng) * Math.cos(cfg.lat * Math.PI / 180)) * 111;
+  // Several towns share a name: one of them being near is enough to keep the listing.
+  return found.length > 0 && found.every(p => km(p) > cfg.radiusKm * 1.5);
+}

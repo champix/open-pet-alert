@@ -1,0 +1,27 @@
+# Adapters sent by volunteers arrive as issues with the label "adapter". The text of an issue is only ever read as data, by tools/adapters.mjs.
+name: Adapters
+on:
+  issues: { types: [labeled] }
+  push: { branches: [main], paths: ['adapters/*/*.json', '.github/workflows/adapters.yml'] }
+  workflow_dispatch:
+concurrency: { group: adapters }
+permissions: { contents: write, issues: write, pull-requests: write }
+jobs:
+  adapters:
+    if: github.event_name != 'issues' || github.event.label.name == 'adapter'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { GITHUB_TOKEN: '${{ github.token }}', GH_TOKEN: '${{ github.token }}', OPA_HOME: /tmp/opa, OPA_OFFLINE_RECIPES: '1' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - if: github.event_name == 'push'
+        run: |
+          gh label create adapter --force --color 1f6b52 --description "Sent from the app by a volunteer"
+          gh label create tested --force --color 2da44e --description "Works, waiting for approval"
+          gh label create failed --force --color d1242f --description "Did not work from GitHub"
+          npx --yes bun@1.4.5 tools/adapters.mjs index
+          git add adapters && (git diff --cached --quiet || (git commit -q -m "Update the list of adapters" && git push -q))
+      - if: github.event_name != 'push'
+        run: npx --yes bun@1.4.5 tools/adapters.mjs test

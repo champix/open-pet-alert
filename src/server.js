@@ -10,6 +10,8 @@ import { letter, nearby, saveLetter } from './nearby.js';
 import { departmentsAround, placeAt, searchPlaces } from './places.js';
 import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
 import { SPECIES } from './recipes.js';
+import { local, markShared } from './adapters.js';
+import { pack, relay, send, validShared } from './shared.js';
 import { dueAt, HOURS, hours, nextCheck } from './timing.js';
 import { fromBrowser, language, LANGUAGES } from './text.js';
 import { closeNews, INSTALLED, latest, news, newer, noticeVersion, outcome, remove, step, update, VERSION } from './update.js';
@@ -31,6 +33,22 @@ function startCheck(...options) {
   }).unref();
 }
 
+/** Local websites found on the web, without their recipes. */
+function localSites() {
+  const cfg = read('config', null), s = cfg?.ready ? local(cfg) : {};
+  return { step: checkRunning() ? s.step : undefined, sites: (s.sites ?? []).map(({ name, url, status: state, shared }) => ({ name, url, status: state, shared: !!shared, canShare: relayOpen && !shared && !!shareable(name) })) };
+}
+
+let relayOpen = false;
+const lookAtRelay = async () => { relayOpen = !!await relay().catch(() => null); };
+
+/** What sharing this website would send, only once its recipe has really brought listings here. */
+function shareable(name) {
+  const cfg = read('config', null), site = cfg?.ready && local(cfg).sites?.find(s => s.name === name && s.status === 'read'), visit = read('state', {}).sites?.[name];
+  if (!site || !visit?.visited || visit.error || !Object.values(read('listings', {})).some(l => l.source === name)) return null;
+  const entry = pack(site.recipe, cfg);
+  return validShared(entry) ? entry : null;
+}
 
 function status() {
   const dismissed = read('dismissed', {});
@@ -41,6 +59,7 @@ function status() {
     lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
     lastCheck: state.lastCheck, nextCheck: nextCheck(), hours: hours(), hourChoices: HOURS, aiRetryAt: state.aiRetryAt, failures: state.failures ?? {},
     sites: Object.entries(state.sites ?? {}).map(([name, { seen, ...s }]) => ({ name, ...s, dueAt: dueAt(name, s) })), aiError: state.aiError,
+    local: localSites(),
     facebookPages: pagesFor(read('config', null) ?? {}),
   };
 }
@@ -93,6 +112,14 @@ async function api(req, url) {
     return cfg ? json({ ...await nearby(cfg, url.searchParams.has('again')), letter: letter() }) : json({ error: 'not configured' }, 400);
   }
   if (route === 'POST /api/letter') return json(saveLetter(await req.json()));
+  if (route === 'GET /api/share') return json({ entry: shareable(url.searchParams.get('name')) });
+  if (route === 'POST /api/share') {
+    const { name } = await req.json(), entry = shareable(name);
+    if (!entry) return json({ error: 'invalid' }, 400);
+    try { await send(entry); } catch (e) { log(`sharing ${name}: ${e.message}`); return json({ error: 'relay' }, 502); }
+    markShared(read('config', null), name);
+    return json({ ok: true });
+  }
   if (route === 'POST /api/hours') {
     const { hours: h } = await req.json();
     if (!HOURS.includes(h)) return json({ error: 'invalid' }, 400);
@@ -160,7 +187,7 @@ export async function serve() {
   }
 
   noticeVersion();
-  refreshMap();
+  refreshMap(); lookAtRelay(); setInterval(lookAtRelay, 3_600_000).unref();
   let last = Date.now();
   let server;
   const page = fs.readFileSync(path.join(APP, 'src', 'ui.html'), 'utf8');

@@ -46,6 +46,7 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
 .people { list-style:none; margin:10px 0 0; padding:0; background:var(--card); border:1px solid var(--line); border-radius:12px; } .people li { display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center; padding:12px 16px; } .people li + li { border-top:1px solid var(--line); }
 .people .who { flex:1 1 240px; min-width:0; overflow-wrap:anywhere; } .people .who span { display:block; } .people .tel { font-weight:600; white-space:nowrap; } .people button { padding:5px 12px; } .people label { font-weight:400; font-size:.93rem; display:flex; gap:6px; align-items:center; } .people .done .who, .people .done .tel { opacity:.5; }
 .people .acts { display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; } .box { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 20px; }
+#sites button { padding:2px 10px; font-size:.85rem; }
 dialog { width:min(680px, calc(100% - 24px)); max-height:calc(100% - 24px); background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:14px; padding:20px; } dialog::backdrop { background:#0008; } dialog > div, dialog > label { margin-top:16px; } dialog h2 { margin:0; } dialog .thumbs img { width:72px; height:72px; }
 a.button { display:inline-block; border:1px solid var(--go); border-radius:8px; background:var(--go); color:var(--go-ink); padding:9px 14px; font-weight:600; text-decoration:none; } .buttons { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
 [hidden] { display:none !important; }
@@ -104,11 +105,18 @@ a.button { display:inline-block; border:1px solid var(--go); border-radius:8px; 
   <div id="attachBox"><span class="soft" data-t="attach"></span><div class="thumbs" id="attach"></div></div>
   <div class="buttons"><a class="button" id="mailto" data-t="openMail"></a><button type="button" id="copy" data-t="copy"></button><button type="button" id="copyTo" data-t="copyTo"></button></div>
 </dialog>
+<dialog id="share" aria-labelledby="shareTitle">
+  <div class="top" style="margin:0"><h2 id="shareTitle"></h2><button type="button" id="shareShut" data-t="closeBox"></button></div>
+  <p id="shareText"></p><p class="soft" data-t="shareNever"></p>
+  <details><summary data-t="shareWhat"></summary><pre id="shareJson" style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem"></pre></details>
+  <p id="shareNote" role="status" hidden></p>
+  <div class="buttons"><button type="button" class="go" id="shareSend" data-t="shareSend"></button></div>
+</dialog>
 <section id="results" hidden>
   <div class="when"><p id="state" role="status"></p><label><span data-t="every"></span><select id="hours"></select></label></div>
   <div class="panel" id="status">
     <div><strong data-t="aiTitle"></strong><p id="aiText" role="status"></p><progress id="aiBar" hidden></progress></div>
-    <div><strong data-t="sitesTitle"></strong><ul id="sites"></ul><p class="soft" id="few" hidden></p></div>
+    <div><strong data-t="sitesTitle"></strong><ul id="sites"></ul><p class="soft" id="local" hidden></p><p class="soft" id="few" hidden></p></div>
     <details id="logBox"><summary data-t="log"></summary><pre id="log"></pre></details>
   </div>
   <h2 data-t="close"></h2><p class="soft" id="noMatch" data-t="noMatch"></p><div class="cards" id="matches"></div>
@@ -125,6 +133,8 @@ en: { species:'What kind of pet did you lose?', cat:'A cat', dog:'A dog', other:
  photos:'Photos', photosHelp:'One to three clear photos are enough: the face from the front, then each side of the body.', town:'Where did it go missing? (town or postcode, anywhere in the world)', radius:'Search radius (km)',
  fb:'Also read public Facebook pages', fbHelp:'No account, no password. In France, the Pet Alert pages of nearby departments are added automatically. Facebook forbids automated reading in its terms and may block it: the choice is yours.',
  pages:'Other Facebook pages near you', pagesHelp:'One address per line, 4 pages read at most in total. Without an account, only the latest post of a page is visible. Groups cannot be read.', ePages:'One of these addresses is not a public Facebook page, or there are more than 4.',
+ share:'Help others nearby', shared:'shared, thank you!', shareTitle:n=>`Share how to read ${n}`, shareText:n=>`OpenCode has learned to read ${n} on this computer. Share it, and everyone who loses a pet in the same area can search it too. One click, no account.`, shareNever:'Your pet, your photos, your name and your contact details are never sent.', shareWhat:'See exactly what is sent', shareSend:'Share', shareDone:'Sent, thank you! It is tested, then added for everyone nearby.', shareFail:'It could not be sent. Please try again later.',
+ seekSites:'🔎 Looking on the web for lost and found websites near you…', learnSite:n=>`🔎 OpenCode is learning to read ${n}…`, sitesWait:'Found near you, read automatically as soon as the free AI is available:', sitesAlso:'Also found near you, to look at yourself:',
  few:'Few websites cover this place so far. Add local Facebook pages with “Edit”, and search the websites of your area too.',
  aiTitle:'Photo comparison by the AI', aiOff:'Off. Use “Edit” to turn it on.', aiLimit:(n,d)=>`Paused: the free AI limit is reached. ${n} photo(s) waiting, it starts again by itself after ${d}.`, aiWork:(n,t)=>`Comparing: ${n} of ${t} photos done…`, aiNext:n=>`${n} photo(s) waiting for the next check, within 15 minutes.`, aiDone:n=>`Up to date: ${n} photo(s) compared.`, aiError:e=>`Last error: ${e}`, aiNone:'No photo to compare yet.', aiFailed:n=>`${n} could not be compared: please look yourself.`,
  sitesTitle:'Websites searched', reading:'reading…', readingOf:(n,t)=>`reading… ${n} of ${t} pages`, soFar:n=>`${n} listing(s) so far`, nextPage:(n,d)=>`next page in ${n} s (this website asks for ${d} s between pages)`, left:n=>n < 60 ? `about ${n} s left` : `about ${Math.round(n / 60)} min left`, queued:'waiting', log:'Activity log', checkingOf:(n,t)=>`Checking… ${n} of ${t} websites done.`, login:d=>`asks to log in for now, so it cannot be read. Next try after ${d}.`, siteError:'is not answering.', found:(n,d)=>`${n} listing(s), read at ${d}`, soon:'not read yet', lookYourself:'Look yourself:',
@@ -149,6 +159,8 @@ fr: { species:'Quel animal as-tu perdu ?', cat:'Un chat', dog:'Un chien', other:
  photos:'Ses photos', photosHelp:'Une à trois photos nettes suffisent : le visage de face, puis chaque côté du corps.', town:'Où a-t-il disparu ? (ville ou code postal, partout dans le monde)', radius:'Rayon de recherche (km)',
  fb:'Lire aussi des pages Facebook publiques', fbHelp:"Sans compte et sans mot de passe. En France, les pages Pet Alert des départements proches sont ajoutées automatiquement. Facebook interdit la lecture automatique dans ses conditions et peut la bloquer : à toi de choisir.",
  pages:'Autres pages Facebook près de chez toi', pagesHelp:"Une adresse par ligne, 4 pages lues au maximum en tout. Seule la dernière publication d'une page est visible sans compte. Les groupes ne peuvent pas être lus.", ePages:"Une de ces adresses n'est pas une page Facebook publique, ou il y en a plus de 4.",
+ share:'Aider les autres du coin', shared:'partagé, merci !', shareTitle:n=>`Partager la lecture de ${n}`, shareText:n=>`OpenCode a appris à lire ${n} sur cet ordinateur. Partage-le, et tous ceux qui perdent un animal dans le même secteur pourront aussi y chercher. Un clic, sans compte.`, shareNever:'Ton animal, tes photos, ton nom et tes coordonnées ne sont jamais envoyés.', shareWhat:'Voir exactement ce qui est envoyé', shareSend:'Partager', shareDone:'Envoyé, merci ! Il est testé, puis ajouté pour tout le secteur.', shareFail:"L'envoi n'a pas marché. Réessaie plus tard.",
+ seekSites:'🔎 Recherche sur le web des sites d\'animaux trouvés près de chez toi…', learnSite:n=>`🔎 OpenCode apprend à lire ${n}…`, sitesWait:"Trouvés près de chez toi, lus automatiquement dès que l'IA gratuite est disponible :", sitesAlso:'Trouvés aussi près de chez toi, à regarder toi-même :',
  few:"Peu de sites couvrent cet endroit pour l'instant. Ajoute des pages Facebook locales avec « Modifier », et cherche aussi sur les sites de ta région.",
  aiTitle:"Comparaison des photos par l'IA", aiOff:'Désactivée. Utilise « Modifier » pour l\'activer.', aiLimit:(n,d)=>`En pause : la limite gratuite de l'IA est atteinte. ${n} photo(s) en attente, reprise automatique après ${d}.`, aiWork:(n,t)=>`Comparaison en cours : ${n} photos sur ${t}…`, aiNext:n=>`${n} photo(s) en attente de la prochaine vérification, d'ici 15 minutes.`, aiDone:n=>`À jour : ${n} photo(s) comparée(s).`, aiError:e=>`Dernière erreur : ${e}`, aiNone:'Aucune photo à comparer pour le moment.', aiFailed:n=>`${n} n'ont pas pu être comparées : regarde-les toi-même.`,
  sitesTitle:'Sites consultés', reading:'lecture en cours…', readingOf:(n,t)=>`lecture en cours… ${n} pages sur ${t}`, soFar:n=>`${n} annonce(s) pour l'instant`, nextPage:(n,d)=>`page suivante dans ${n} s (ce site demande ${d} s entre deux pages)`, left:n=>n < 60 ? `encore ${n} s environ` : `encore ${Math.round(n / 60)} min environ`, queued:'en attente', log:"Journal d'activité", checkingOf:(n,t)=>`Vérification en cours… ${n} sites sur ${t} terminés.`, login:d=>`demande de se connecter pour le moment, donc lecture impossible. Prochain essai après ${d}.`, siteError:'ne répond pas.', found:(n,d)=>`${n} annonce(s), lu à ${d}`, soon:'pas encore lu', lookYourself:'Regarder toi-même :',
@@ -437,7 +449,7 @@ function drawStatus(s) {
   $('aiText').textContent = [text, failed && L.aiFailed(failed), s.config.useAi && s.aiError && !limit && L.aiError(s.aiError)].filter(Boolean).join(' ');
   $('aiText').className = s.config.useAi && (limit && waiting || s.aiError) ? 'warn' : '';
   $('aiBar').hidden = !(s.config.useAi && waiting); $('aiBar').max = photos.length || 1; $('aiBar').value = done + failed;
-  const key = JSON.stringify([lang, s.checking, s.sites, s.listings.length]); if (key === drawnSites) return tick(); drawnSites = key;
+  const key = JSON.stringify([lang, s.checking, s.sites, s.local, s.config.useAi, s.listings.length]); if (key === drawnSites) return tick(); drawnSites = key;
   $('sites').replaceChildren(...s.sites.map(x => {
     const paused = x.pausedUntil > Date.now(), reading = s.checking && x.reading, bad = !reading && (x.error || paused), kept = s.listings.filter(l => l.source === x.name).length;
     const state = reading ? [x.reading.total > 1 ? L.readingOf(x.reading.done, x.reading.total) : L.reading, L.soFar(kept)].join(' · ')
@@ -446,12 +458,34 @@ function drawStatus(s) {
     const link = (l, text) => el('a', { href:/^https:\/\//.test(l.url) ? l.url : '#', target:'_blank', rel:'noopener noreferrer', textContent:text });
     const many = x.links?.length > 1 || x.links?.[0]?.label;
     return el('li', { className: bad ? 'warn' : '' }, el('span', { ariaHidden:'true', textContent: reading ? '⏳ ' : bad ? '⚠ ' : x.visited ? '✓ ' : '· ' }),
-      many || !x.links?.length ? el('strong', { textContent:x.name }) : link(x.links[0], x.name), ` ${state}`, ...live,
+      many || !x.links?.length ? el('strong', { textContent:x.name }) : link(x.links[0], x.name), ` ${state}`, ...live, ...shareOf(x.name, s.local.sites),
       ...(many ? [el('div', { className:'soft' }, `${L.lookYourself} `, ...x.links.flatMap((l, i) => [i ? ' · ' : '', link(l, l.label)]))] : []));
   }));
   tick();
-  $('few').hidden = !(s.lastCheck && !s.checking && s.sites.length < 2); $('few').textContent = L.few;
+  const { step, sites:near2 } = s.local, those = k => near2.filter(x => x.status === k && /^https:\/\//.test(x.url)), wait = those('waiting'), also = those('no');
+  const row = (text, list) => list.length ? [el('div', {}, `${text} `, ...list.flatMap((x, i) => [i ? ' · ' : '', el('a', { href:x.url, target:'_blank', rel:'noopener noreferrer', textContent:x.name })]))] : [];
+  // Without the AI nothing will read them: they are all for the user to look at.
+  $('local').replaceChildren(...(step ? [el('div', { textContent: step.name ? L.learnSite(step.name) : L.seekSites })] : []), ...(s.config.useAi ? [...row(L.sitesWait, wait), ...row(L.sitesAlso, also)] : row(L.sitesAlso, [...wait, ...also])));
+  $('local').hidden = !$('local').childNodes.length;
+  $('few').hidden = !(s.lastCheck && !s.checking && s.sites.length + near2.length < 2); $('few').textContent = L.few;
 }
+function shareOf(name, sites) {
+  const x = sites.find(k => k.name === name && k.status === 'read');
+  return x?.canShare ? [' ', el('button', { type:'button', className:'small', textContent:`💚 ${L.share}`, onclick: () => openShare(name) })] : x?.shared ? [' ', el('span', { className:'soft', textContent:`💚 ${L.shared}` })] : [];
+}
+async function openShare(name) {
+  let entry; try { ({ entry } = await api(`/api/share?name=${encodeURIComponent(name)}`)); } catch { return; }
+  if (!entry) return;
+  $('shareTitle').textContent = L.shareTitle(name); $('shareText').textContent = L.shareText(name); $('shareJson').textContent = JSON.stringify(entry, null, 1);
+  $('shareNote').hidden = true; $('shareSend').hidden = $('shareSend').disabled = false;
+  $('shareSend').onclick = async () => {
+    $('shareSend').disabled = true; $('shareNote').hidden = false;
+    try { await api('/api/share', 'POST', { name }); $('shareNote').textContent = L.shareDone; $('shareSend').hidden = true; } catch { $('shareNote').textContent = L.shareFail; $('shareSend').disabled = false; }
+    refresh();
+  };
+  $('share').showModal();
+}
+$('shareShut').onclick = () => $('share').close();
 async function drawLog() { if ($('logBox').open) { const t = (await api('/api/log')).lines.map(l => { const [d, ...r] = l.split(' '); return `${new Date(d).toLocaleTimeString(lang)}  ${r.join(' ')}`; }).join('\n'); if (t !== $('log').textContent) $('log').textContent = t; } }
 $('logBox').ontoggle = drawLog;
 async function refresh() {
