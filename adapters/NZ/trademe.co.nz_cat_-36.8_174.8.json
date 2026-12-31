@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "country": "NZ",
+ "species": "cat",
+ "lat": -36.8,
+ "lng": 174.8,
+ "km": 40,
+ "recipe": {
+  "name": "trademe.co.nz",
+  "search": "https://www.trademe.co.nz/a/marketplace/pets-animals/lost-found/cats",
+  "format": "html",
+  "item": "tm-marketplace-search-card",
+  "pages": 1,
+  "delaySeconds": 5,
+  "species": {
+   "cat": [
+    "all"
+   ]
+  },
+  "wide": true,
+  "foundWords": [
+   "found"
+  ],
+  "fields": {
+   "url": {
+    "select": "a.tm-marketplace-search-card__detail-section",
+    "attr": "href"
+   },
+   "title": {
+    "select": ".tm-marketplace-search-card__title"
+   },
+   "place": {
+    "select": ".tm-marketplace-search-card__location"
+   },
+   "date": {
+    "select": ".tm-marketplace-search-card__time",
+    "order": "DMY",
+    "lang": "en"
+   },
+   "photo": {
+    "select": "img.marketplace-summary-image-lazy-loader__full",
+    "attr": "src"
+   },
+   "posted": {
+    "select": ".tm-marketplace-search-card__time",
+    "order": "DMY",
+    "lang": "en"
+   }
+  }
+ }
+}
