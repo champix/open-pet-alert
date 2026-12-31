@@ -160,6 +160,20 @@ export function townIn(text, land) {
 // Towns do not move: each is asked for once.
 const spots = new Map(Object.entries(read('spots', {})));
 const remember = () => write('spots', Object.fromEntries([...spots].slice(-4000)));
+const abroad = new Map();
+/** "Avellaneda, AR", "La Paz - Bolivia": does the text end with the name or the code of another country? */
+export function foreign(text, country, land) {
+  const last = String(text).split(/[,()–—|]| - /).map(p => p.trim()).filter(Boolean).at(-1) ?? '', key = plain(last);
+  if (last === text.trim() || !country) return false;
+  if (!abroad.size) for (const lang of ['en', 'fr', 'es', 'pt', 'de', 'it', 'nl']) {
+    const names = new Intl.DisplayNames([lang], { type: 'region', fallback: 'none' });
+    for (let a = 65; a < 91; a++) for (let b = 65; b < 91; b++) { const c = String.fromCharCode(a, b), n = names.of(c); if (n) { const k = plain(n); abroad.set(k, (abroad.get(k) ?? new Set()).add(c)); abroad.set(c, true); } }
+  }
+  // "CA" is also California, and Georgia a state: what is known in this country comes first.
+  if (land?.areas.has(key) || land?.names.has(key)) return false;
+  if (/^[A-Z]{2}$/.test(last)) return !!land && last !== country && abroad.has(last);
+  const said = abroad.get(key); return !!said && !said.has(country);
+}
 /** Is this place, as written in a listing, clearly outside the search? Not known: false, so that nothing near is lost. */
 export async function farFrom(cfg, place, find = searchPlaces, regions = find === searchPlaces ? searchRegions : async () => []) {
   const name = String(place ?? '').replace(/\s+/g, ' ').trim().slice(0, 100);
@@ -168,7 +182,8 @@ export async function farFrom(cfg, place, find = searchPlaces, regions = find ==
   const within = (v, a, b) => Math.min(Math.max(v, Math.min(a, b)), Math.max(a, b));
   const near = p => kmBetween(cfg, p.box ? { lat: within(cfg.lat, p.box[1], p.box[3]), lng: within(cfg.lng, p.box[0], p.box[2]) } : p) <= cfg.radiusKm * 1.5;
   // Several places share a name: one of them being near is enough to keep the listing.
-  const known = find === searchPlaces ? spotsIn(name, await towns(cfg.country)) : [];
+  const land = await towns(cfg.country), known = find === searchPlaces ? spotsIn(name, land) : [];
+  if (foreign(name, cfg.country, land)) return true;
   if (known.length) return !known.some(near);
   const key = `${cfg.country} ${name}`;
   if (!spots.has(key)) {
@@ -189,7 +204,7 @@ export async function farFrom(cfg, place, find = searchPlaces, regions = find ==
 
 /** How many of these texts are places of this country. The map service is only asked, a few times, when the list of towns does not know. */
 export async function arePlaces(texts, country, find = searchPlaces) {
-  const land = await towns(country), known = texts.filter(t => spotsIn(t, land).length).length;
+  const land = await towns(country), known = texts.filter(t => spotsIn(t, land).length && !foreign(t, country, land)).length;
   if (known >= texts.length / 2 || !texts.length) return known / Math.max(1, texts.length);
   let good = known, asked = 0;
   for (const t of texts.filter(t => !spotsIn(t, land).length).slice(0, 2)) {

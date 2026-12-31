@@ -7,7 +7,7 @@ import { allowed, guard } from './robots.js';
 import { bare, decode, hasWord, parse, recipes, validRecipe } from './recipes.js';
 import { ADVICE, fromData, paging, promise, proposals, roads, state } from './guess.js';
 import { lexicon } from './lexicon.js';
-import { arePlaces, farFrom, townIn, towns } from './places.js';
+import { arePlaces, farFrom, townIn, foreign, towns } from './places.js';
 import { search, SPOKEN } from './web.js';
 import { sharedRecipes } from './shared.js';
 import { log, read, write } from './store.js';
@@ -327,6 +327,7 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
     }
     // Streets and suburbs are not in the list of towns, but the page says that this is the place.
     if (!found && here.some(h => bare(about).includes(h))) { const p = places.find(x => x.score > 1.4 && !x.after); if (p) { found = recipe.format === 'json' ? { path: [p.key] } : { select: p.key }; where = []; } }
+    if (places.some(p => p.score > 1 && p.values.filter(v => v && foreign(v, cfg.country, land)).length > p.values.filter(Boolean).length / 2)) throw new Error('animals of another country');
     const local = here.some(h => bare(about).includes(h));
     if (!found && !local) throw new Error('nothing tells where the animals were found');
     let wide = false;
@@ -340,7 +341,7 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
       if (!r.listings.length) throw new Error('no animal of this kind there today');
       if (r.listings.filter(l => ADVICE.test(`${l.title} ${new URL(l.url).pathname}`)).length > half) throw new Error('advice or articles, not animals');
       if (r.listings.filter(l => l.date).length < half && !told) throw new Error('no date, and nothing says that each one was found');
-      if (r.listings.length < 2 && !told) throw new Error('only one animal, and nothing says it was found');
+      if (r.listings.length < 2 && !(told && r.listings[0].date)) throw new Error('only one animal, and nothing says when it was found');
       return r;
     };
     try { return sure(await tryRecipe(full, cfg, { load, permitted })); } catch (e) {

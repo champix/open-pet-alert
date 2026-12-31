@@ -219,6 +219,9 @@ export function sorting(cols, about, words, species, title) {
   return { ...out, kind: {} };
 }
 
+// Lost animals that are home again: some lists say "found" for them.
+const HOME = /\b(reunited|(back|returned|safe) (at )?home|home safe|retrouve son (maitre|proprietaire)|rentree? (chez|a la maison)|reunid[oa]s?|(de vuelta|ya esta) en casa|de volta a casa|wieder (da|zuhause|zu hause|daheim)|tornat[oa] a casa|weer thuis|terug thuis|herenigd)\b/;
+
 /** Recipes that may read this page, the likely ones first: [{ recipe, places, about, why }]. */
 export function proposals(html, url, cfg, spoken) {
   const root = tree(html), langs = languages(html, spoken), words = lexicon(langs), about = subject(root, url, html), name = hostOf(url), out = [], refused = [];
@@ -229,6 +232,7 @@ export function proposals(html, url, cfg, spoken) {
   }).filter(g => g.rough > 0.8).sort((a, b) => b.rough - a.rough).slice(0, 14);
   for (const g of groups) {
     const cols = columns(g.nodes), link = linkOf(cols, url), photo = photoOf(cols, url), date = dateOf(cols, langs, cfg.country), title = titleOf(cols, words, date);
+    if (share(g.nodes.map(textOf), t => HOME.test(plain(t))) > 0.5) { refused.push({ why: 'lost animals only', rough: g.rough }); continue; }
     const sort = sorting(cols, about, words, cfg.species, title);
     if (sort.no) { refused.push({ why: sort.no, rough: g.rough }); continue; }
     // Without a page for each animal, more is asked: names that differ, and a date.

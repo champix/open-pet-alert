@@ -739,6 +739,9 @@ test('places: towns are known without asking anyone, even inside a sentence or a
   expect(townIn('Perro encontrado: Desconocido en Gójar (Granada)', await towns('ES'))).toBe('Gójar, Granada');
   expect(spotsIn('Springfield, IL', us).every(s => s.region.startsWith('IL'))).toBe(true);
   expect(spotsIn('Bretteville-sur-Ay (50)', await towns('FR')).length).toBeGreaterThan(0);
+  const { foreign } = await import('../src/places.js'), es = await towns('ES');
+  expect(['Avellaneda, AR', 'La Paz — Bolivia', 'Madrid, ES', 'Madrid, España', 'Girona, Cataluña'].map(t => foreign(t, 'ES', es))).toEqual([true, true, false, false, false]);
+  expect(['Paris, TX', 'Atlanta, Georgia', 'Paris, France'].map(t => foreign(t, 'US', us))).toEqual([false, false, true]);
   expect(await farFrom(LEEDS, 'Bradford')).toBe(false); expect(await farFrom(LEEDS, 'Plymouth, Devon')).toBe(true);
 });
 
