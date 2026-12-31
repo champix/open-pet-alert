@@ -14,7 +14,7 @@ import { log, read, write } from './store.js';
 
 export { allowed };
 const DAY = 86_400_000, KEEP_MS = 30 * DAY, RETRY_MS = 2 * DAY;
-const MAX_SITES = 18, ENOUGH = 4, PLENTY = 8, TOGETHER = 3, MAX_CALLS = 16, TRIES = 4, ANSWER_MS = 120_000;
+const MAX_SITES = 18, ENOUGH = 4, PLENTY = 8, TOGETHER = 3, SITE_MS = 120_000, MAX_CALLS = 16, TRIES = 4, ANSWER_MS = 120_000;
 // Behind a login, or not lists of found pets.
 const NOT_THESE = /(^|\.)(facebook|instagram|nextdoor|reddit|youtube|tiktok|twitter|x|linkedin|pinterest|wikipedia|amazon|google|yelp|apple)\.[a-z.]+$/;
 
@@ -356,7 +356,8 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
       return sure(await tryRecipe({ ...full, fields }, cfg, { load, permitted }));
     }
   };
-  while (todo.length && seen.size < MAX_PAGES) {
+  const end = Date.now() + SITE_MS; // one stubborn website must not hold back the others
+  while (todo.length && seen.size < MAX_PAGES && Date.now() < end) {
     const { url, score } = todo.sort((a, b) => b.score - a.score).shift();
     // Something works already: only a list closer to the place, or a fuller one, is worth more visits.
     if (best && (best.worth >= 12 || score <= Math.max(2.5, best.score))) break;
@@ -380,6 +381,7 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
     }
     if (!tries.length) because(p.why, p.why === 'no list' ? 0 : 1);
     for (const t of tries) {
+      if (Date.now() > end) break;
       try {
         let { recipe, listings } = await attempt(t, about);
         const next = recipe.format === 'html' && !recipe.browser && paging(p.root, url);
