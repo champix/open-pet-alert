@@ -182,6 +182,8 @@ export async function townNear(lat, lng, hints, lang) {
   return best && { name: called(best.t, best.c, best.land, lang), country: best.c, lat, lng };
 }
 
+// The map service is free and shared: a check asks it for this many unknown names at most. The others are for the next checks.
+const MOST_ASKED = 20; let asked = 0;
 // Towns do not move: each is asked for once.
 const spots = new Map(Object.entries(read('spots', {})));
 const remember = () => write('spots', Object.fromEntries([...spots].slice(-4000)));
@@ -224,6 +226,7 @@ export async function farFrom(cfg, place, find = searchPlaces, regions = find ==
       // Every French town, even the smallest, is in the official list.
       const town = cfg.country === 'FR' && find === searchPlaces && name.split(/[,(]/)[0].trim(), official = town ? (await get(`${GEO}?nom=${encodeURIComponent(town)}&fields=nom,centre&limit=20`, 'json', { tries: 1 }).catch(() => [])).filter(c => plain(c.nom) === plain(town)) : [];
       if (official.length) { spots.set(key, official.map(c => ({ lat: c.centre.coordinates[1], lng: c.centre.coordinates[0] }))); remember(); return !spots.get(key).some(near); }
+      if (find === searchPlaces && ++asked > MOST_ASKED) return true;
       await pause();
       const found = (await find(name, 'en')).filter(p => p.country === cfg.country);
       // A far suburb can have the name of a region close by.
