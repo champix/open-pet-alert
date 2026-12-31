@@ -3,7 +3,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { APP } from './paths.js';
-import { get, publicUrl, sleep } from './net.js';
+import { render } from './browser.js';
+import { get, JSON_ONLY, publicUrl, sleep } from './net.js';
+import { guard } from './robots.js';
 import { DEPARTMENTS } from './departments.js';
 
 const RECIPES_URL = 'https://raw.githubusercontent.com/champix/open-pet-alert/main/recipes.json';
@@ -41,7 +43,7 @@ export function validRecipe(r) {
     && optional(r.species, v => Object.entries(v).every(([k, l]) => SPECIES.includes(k) && texts(l)))
     && optional(r.titleWords, v => Object.entries(v).every(([k, l]) => ['cat', 'dog'].includes(k) && texts(l)))
     && (!!r.species || !!r.titleWords) && optional(r.foundWords, texts)
-    && [r.wide, r.pagePhoto].every(v => optional(v, x => x === true))
+    && [r.wide, r.pagePhoto, r.browser].every(v => optional(v, x => x === true))
     && optional(r.pages, number(1, 20)) && optional(r.pageSize, number(1, 200)) && optional(r.delaySeconds, number(1, 60))
     && [r.expect, r.emptyText, r.skipIf].every(v => optional(v, text))
     && !!r.fields?.url && Object.entries(r.fields).every(([k, f]) => FIELDS.includes(k) && validField(f, r.format));
@@ -156,7 +158,8 @@ async function htmlItems(html, recipe) {
 }
 
 function jsonItems(body, recipe) {
-  const list = at(JSON.parse(body), recipe.item);
+  let data; try { data = JSON.parse(body); } catch { throw new Error('unexpected answer'); }
+  const list = recipe.item === '.' ? data : at(data, recipe.item); // ".": the answer is the list itself
   if (!Array.isArray(list)) throw new Error('unexpected answer');
   return list.filter(i => !(recipe.skipIf && at(i, recipe.skipIf))).map(i => Object.fromEntries(
     Object.entries(recipe.fields).map(([k, f]) => [k, tidy(String(f.path.map(p => at(i, p)).find(v => v != null) ?? ''))])));
@@ -167,7 +170,7 @@ export const bare = s => letters(s).normalize('NFD').replace(/\p{M}/gu, '');
 export const hasWord = (title, words) => { const list = words.map(bare); return bare(title).split(/[^\p{L}]+/u).some(w => list.includes(w) || list.includes(w.replace(/s$/, ''))); };
 
 /** "Coimbra, 3 days ago": only the town, or the map would not find it. */
-const town = s => { const parts = s.split(/\s*[,·|]\s*/), kept = parts.filter(p => p && !parseDate(p)); return kept.length && kept.length < parts.length ? kept.join(', ') : s; };
+const town = s => { const parts = s.split(/\s*[,·|]\s*/), kept = parts.filter((p, i) => p && !parseDate(p) && parts.findIndex(q => bare(q) === bare(p)) === i); return kept.length && kept.length < parts.length ? kept.join(', ') : s; };
 
 /** Some websites add a different code to their links at each visit: the same animal would look new every time. */
 const steady = link => {
@@ -238,8 +241,9 @@ export async function run(recipe, cfg, { download = get, wait = sleep, onPage = 
       await wait(delay);
     }
     first = false;
-    return parse(await download(fill(template, {
-      page: 1, lat: cfg.lat, lng: cfg.lng, radiusKm: cfg.radiusKm, country: cfg.country ?? '', ...values })), recipe, cfg.species);
+    const address = fill(template, {
+      page: 1, lat: cfg.lat, lng: cfg.lng, radiusKm: cfg.radiusKm, country: cfg.country ?? '', ...values });
+    return parse(recipe.browser ? (await render(address, { permitted: guard() })).html : recipe.format === 'json' ? await download(address, 'text', { accept: JSON_ONLY }) : await download(address), recipe, cfg.species);
   };
   const keep = async listings => {
     for (const l of listings) out.set(l.id, clean(l));

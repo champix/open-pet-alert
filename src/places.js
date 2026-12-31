@@ -1,4 +1,5 @@
 import { get } from './net.js';
+import { read, write } from './store.js';
 
 const GEO = 'https://geo.api.gouv.fr/communes';
 const PHOTON = 'https://photon.komoot.io/api/';
@@ -69,7 +70,9 @@ export async function searchRegions(name, country) {
     .map(({ properties: p, geometry: g }) => ({ country, lat: g.coordinates[1], lng: g.coordinates[0], box: p.extent }));
 }
 
-const spots = new Map();
+// Towns do not move: each is asked for once.
+const spots = new Map(Object.entries(read('spots', {})));
+const remember = () => write('spots', Object.fromEntries([...spots].slice(-4000)));
 /** Is this place, as written in a listing, clearly outside the search? Not known: false, so that nothing near is lost. */
 export async function farFrom(cfg, place, find = searchPlaces, regions = find === searchPlaces ? searchRegions : async () => []) {
   const name = String(place ?? '').replace(/\s+/g, ' ').trim().slice(0, 100);
@@ -87,7 +90,8 @@ export async function farFrom(cfg, place, find = searchPlaces, regions = find ==
       const found = (await find(name, 'en')).filter(p => p.country === cfg.country);
       // A far suburb can have the name of a region close by.
       if (!found.some(near)) { await pause(); found.push(...await regions(name, cfg.country)); }
-      spots.set(key, found);
+      spots.set(key, found.map(({ lat, lng, box }) => ({ lat, lng, box })));
+      if (find === searchPlaces) remember();
     } catch { return false; }
   }
   // Several places share a name: one of them being near is enough to keep the listing.

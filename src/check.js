@@ -71,7 +71,11 @@ async function collect(cfg, sources, listings, state, all, save, outdated) {
     const store = async (items, reading) => {
       if (outdated()) throw new Outdated();
       site.reading = { ...reading, delay };
+      // A whole country takes a while the first time: the latest first.
+      if (wide) items = [...items].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+      let n = 0;
       for (const item of items) {
+        if (wide && ++n % 10 === 0) { if (outdated()) throw new Outdated(); save(); }
         if (!wanted(cfg, item) || listings[item.id] || known.has(item.url)) continue;
         known.add(item.url);
         // Lists of a whole country: only what was found around here is kept.

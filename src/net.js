@@ -1,5 +1,7 @@
-const UA = 'found-pet-checker/0.1';
+export const UA = 'found-pet-checker/0.1';
 const MAX_BYTES = 12_000_000;
+/** How a page asks for its data. */
+export const JSON_ONLY = 'application/json';
 export const sleep = ms => new Promise(ok => setTimeout(ok, ms));
 
 /** Listings and recipes come from outside: only public https websites may be contacted. */
@@ -13,11 +15,11 @@ export function publicUrl(value, base) {
 }
 
 /** Polite download: waits and tries again when a website says it is busy. */
-export async function get(url, type = 'text', { lang = 'en', tries = 4, waitMs = 5000, timeoutMs = 40_000 } = {}) {
+export async function get(url, type = 'text', { lang = 'en', tries = 4, waitMs = 5000, timeoutMs = 40_000, accept } = {}) {
   for (let n = 1, hops = 0; ;) {
     if (!publicUrl(url)) throw new Error('address refused');
     const res = await fetch(url, {
-      headers: { 'User-Agent': UA, 'Accept-Language': lang },
+      headers: { 'User-Agent': UA, 'Accept-Language': lang, ...(accept ? { Accept: accept } : {}) },
       redirect: 'manual', signal: AbortSignal.timeout(timeoutMs),
     });
     const next = res.status >= 300 && res.status < 400 && res.headers.get('location');
