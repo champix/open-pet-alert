@@ -10,7 +10,7 @@ import { aiInfo, connect, disconnect, pausedUntil, PROVIDERS, validKey } from '.
 import { tryAccount } from './ai.js';
 import { map, refreshMap } from './map.js';
 import { letter, nearby, saveLetter } from './nearby.js';
-import { departmentsAround, placeAt, searchPlaces } from './places.js';
+import { departmentsAround, placeAt, searchPlaces, townNear, townsLike } from './places.js';
 import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
 import { SPECIES } from './recipes.js';
 import { local, markShared } from './adapters.js';
@@ -70,6 +70,8 @@ function shareable(name) {
 }
 
 const steps = [CLOSE, VERY_CLOSE];
+/** The countries this user probably means: the one of the last search, then those of the browser's languages. */
+const likely = req => [read('config', null)?.country, ...[...(req.headers.get('accept-language') ?? '').matchAll(/[a-z]{2}-([A-Z]{2})\b/g)].map(m => m[1])].filter(Boolean);
 function status() {
   const dismissed = read('dismissed', {});
   const state = read('state', {});
@@ -111,12 +113,12 @@ async function api(req, url) {
   if (route === 'GET /api/status') return json(status());
   if (route === 'GET /api/towns') {
     const q = (url.searchParams.get('q') ?? '').trim();
-    return json(q.length < 2 ? [] : await searchPlaces(q.slice(0, 80), language()));
+    return json(q.length < 2 ? [] : await searchPlaces(q.slice(0, 80), language()).catch(() => townsLike(q.slice(0, 80), likely(req), language())));
   }
   if (route === 'GET /api/place') {
     const [lat, lng] = ['lat', 'lng'].map(k => Number(url.searchParams.get(k) || NaN));
     if (!(Math.abs(lat) <= 90) || !(Math.abs(lng) <= 180)) return json({ error: 'invalid' }, 400);
-    return json(await placeAt(lat, lng, language()));
+    return json(await placeAt(lat, lng, language()).catch(() => townNear(lat, lng, likely(req), language())));
   }
   if (route === 'GET /api/map') return json(map);
   if (route === 'POST /api/config') return saveConfig(await req.json());

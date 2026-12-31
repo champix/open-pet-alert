@@ -87,7 +87,7 @@ export function parseTowns(text) {
     const f = line.split('\t');
     if (line[0] === '=') { regions.set(f[0].slice(1), f[1]); continue; }
     if (f.length < 4) continue;
-    const spot = { lat: +f[1], lng: +f[2], region: f[3] };
+    const spot = { name: f[0], lat: +f[1], lng: +f[2], region: f[3] };
     for (const code of new Set([f[3], f[3].split('/')[0]])) { const b = boxes.get(code); if (b) { b[0] = Math.min(b[0], spot.lng); b[1] = Math.max(b[1], spot.lat); b[2] = Math.max(b[2], spot.lng); b[3] = Math.min(b[3], spot.lat); } else boxes.set(code, [spot.lng, spot.lat, spot.lng, spot.lat]); }
     for (const n of new Set([f[0], ...(f[4]?.split('|') ?? [])].map(plain))) add(names, n, spot);
   }
@@ -98,7 +98,7 @@ export function parseTowns(text) {
     if (/\/(\d\d|2[AB]|97\d)$/.test(code)) add(areas, `(${code.split('/')[1]})`, area);
     for (const n of new Set([plain(name), plain(name).replace(/ (region|district|province|county|parish|state|oblast|prefecture)$|^(province|provincia|provincia autonoma|region|state|county|city metropolitana|citta metropolitana|departement|departamento|kreis|landkreis) (of |de la |de |di |du |des |de l'|d'|da )?/g, ''), ...(/^[A-Z]{2,3}$/.test(code) ? [code.toLowerCase()] : [])])) add(areas, n, area);
   }
-  return { names, areas };
+  return { names, areas, regions };
 }
 const loaded = new Map();
 export function towns(country) {
@@ -157,22 +157,50 @@ export function townIn(text, land) {
   return areas.length === 1 && areas[0].said.length > 4 ? name(areas[0].said) : '';
 }
 
+const WHERE = { en: ['GB', 'US', 'CA', 'AU', 'NZ', 'IE'], fr: ['FR', 'BE', 'CH'] };
+const called = (t, country, land, lang) => { const [state, county] = t.region.split('/'); return [...new Set([t.name, county && land.regions.get(t.region), land.regions.get(state), new Intl.DisplayNames([lang], { type: 'region' }).of(country)])].filter(Boolean).join(', '); };
+/** When the map service does not answer: the same search in the lists of towns. hints: the countries this user is likely to mean. */
+export async function townsLike(text, hints, lang) {
+  const parts = String(text).split(',').map(plain).filter(Boolean), last = parts.length > 1 && countries().get(parts.at(-1)), said = last instanceof Set ? [...last] : [], out = [];
+  if (said.length) parts.pop();
+  for (const c of said.length ? said : [...new Set([...hints, ...(WHERE[lang] ?? WHERE.en)])]) {
+    const land = await towns(c); if (!land || !parts.length) continue;
+    const at = parts.slice(1).flatMap(p => land.areas.get(p) ?? []), fits = t => !at.length || at.some(a => inRegion(t, a.code));
+    const add = (list, rank) => { for (const t of list) if (fits(t)) out.push({ rank, name: called(t, c, land, lang), country: c, lat: t.lat, lng: t.lng }); };
+    add(land.names.get(parts[0]) ?? [], 0);
+    if (parts[0].length > 2) for (const [n, list] of land.names) if (n !== parts[0] && n.startsWith(parts[0])) add(list, 1);
+    if (out.length > 200) break;
+  }
+  const seen = new Set();
+  return out.sort((a, b) => a.rank - b.rank).filter(p => !seen.has(p.name) && seen.add(p.name)).slice(0, 8).map(({ rank, ...p }) => p);
+}
+/** The closest town of these countries, when the map service does not answer. */
+export async function townNear(lat, lng, hints, lang) {
+  let best = null;
+  for (const c of new Set([...hints, ...(WHERE[lang] ?? WHERE.en)])) { const land = await towns(c); for (const list of land?.names.values() ?? []) for (const t of list) { const km = kmBetween({ lat, lng }, t); if (km < (best?.km ?? 20)) best = { km, t, c, land }; } }
+  return best && { name: called(best.t, best.c, best.land, lang), country: best.c, lat, lng };
+}
+
 // Towns do not move: each is asked for once.
 const spots = new Map(Object.entries(read('spots', {})));
 const remember = () => write('spots', Object.fromEntries([...spots].slice(-4000)));
 const abroad = new Map();
-/** "Avellaneda, AR", "La Paz - Bolivia": does the text end with the name or the code of another country? */
-export function foreign(text, country, land) {
-  const last = String(text).split(/[,()–—|]| - /).map(p => p.trim()).filter(Boolean).at(-1) ?? '', key = plain(last);
-  if (last === text.trim() || !country) return false;
+/** Country codes by name, in the languages of most users; each code is a key too. */
+function countries() {
   if (!abroad.size) for (const lang of ['en', 'fr', 'es', 'pt', 'de', 'it', 'nl']) {
     const names = new Intl.DisplayNames([lang], { type: 'region', fallback: 'none' });
     for (let a = 65; a < 91; a++) for (let b = 65; b < 91; b++) { const c = String.fromCharCode(a, b), n = names.of(c); if (n) { const k = plain(n); abroad.set(k, (abroad.get(k) ?? new Set()).add(c)); abroad.set(c, true); } }
   }
+  return abroad;
+}
+/** "Avellaneda, AR", "La Paz - Bolivia": does the text end with the name or the code of another country? */
+export function foreign(text, country, land) {
+  const last = String(text).split(/[,()–—|]| - /).map(p => p.trim()).filter(Boolean).at(-1) ?? '', key = plain(last);
+  if (last === text.trim() || !country) return false;
   // "CA" is also California, and Georgia a state: what is known in this country comes first.
   if (land?.areas.has(key) || land?.names.has(key)) return false;
-  if (/^[A-Z]{2}$/.test(last)) return !!land && last !== country && abroad.has(last);
-  const said = abroad.get(key); return !!said && !said.has(country);
+  if (/^[A-Z]{2}$/.test(last)) return !!land && last !== country && countries().has(last);
+  const said = countries().get(key); return !!said && !said.has(country);
 }
 /** Is this place, as written in a listing, clearly outside the search? Not known: false, so that nothing near is lost. */
 export async function farFrom(cfg, place, find = searchPlaces, regions = find === searchPlaces ? searchRegions : async () => []) {

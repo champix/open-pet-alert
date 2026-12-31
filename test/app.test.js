@@ -757,6 +757,11 @@ test('places: towns are known without asking anyone, even inside a sentence or a
   expect(townIn('Perro encontrado: Desconocido en Gójar (Granada)', await towns('ES'))).toBe('Gójar, Granada');
   expect(spotsIn('Springfield, IL', us).every(s => s.region.startsWith('IL'))).toBe(true);
   expect(spotsIn('Bretteville-sur-Ay (50)', await towns('FR')).length).toBeGreaterThan(0);
+  const { townsLike, townNear } = await import('../src/places.js');
+  expect((await townsLike('Isigny-le-Buat', [], 'fr'))[0]).toMatchObject({ country: 'FR' });
+  expect((await townsLike('bristol, uk', [], 'en')).length + (await townsLike('Bristol, United Kingdom', [], 'en')).length).toBeGreaterThan(0);
+  expect((await townsLike('Springfield, IL', ['US'], 'en'))[0].name).toContain('Illinois'); expect(await townsLike('zzzzqq', [], 'en')).toEqual([]);
+  expect((await townNear(53.8, -1.55, ['GB'], 'en')).name).toContain('United Kingdom'); expect(await townNear(0, -30, ['GB'], 'en')).toBeNull();
   const { foreign } = await import('../src/places.js'), es = await towns('ES');
   expect(['Avellaneda, AR', 'La Paz — Bolivia', 'Madrid, ES', 'Madrid, España', 'Girona, Cataluña'].map(t => foreign(t, 'ES', es))).toEqual([true, true, false, false, false]);
   expect(['Paris, TX', 'Atlanta, Georgia', 'Paris, France'].map(t => foreign(t, 'US', us))).toEqual([false, false, true]);
