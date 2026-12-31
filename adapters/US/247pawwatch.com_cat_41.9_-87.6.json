@@ -1,0 +1,97 @@
+{
+ "v": 1,
+ "country": "US",
+ "species": "cat",
+ "lat": 41.9,
+ "lng": -87.6,
+ "km": 40,
+ "recipe": {
+  "name": "247pawwatch.com",
+  "search": "https://247pawwatch.com/lost-found/found-cats/page/{page}",
+  "format": "html",
+  "item": "a.border",
+  "pages": 4,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "cat",
+    "kitten",
+    "kittens",
+    "feline",
+    "tabby",
+    "shorthair",
+    "longhair",
+    "dsh",
+    "dlh",
+    "dmh",
+    "siamese",
+    "ragdoll",
+    "tortoiseshell",
+    "calico"
+   ],
+   "dog": [
+    "dog",
+    "puppy",
+    "puppies",
+    "pup",
+    "canine",
+    "labrador",
+    "terrier",
+    "shepherd",
+    "retriever",
+    "husky",
+    "bulldog",
+    "chihuahua",
+    "poodle",
+    "collie",
+    "beagle",
+    "rottweiler",
+    "pitbull",
+    "mastiff",
+    "hound",
+    "spaniel",
+    "dachshund",
+    "staffy",
+    "staffordshire",
+    "kelpie",
+    "heeler"
+   ]
+  },
+  "foundWords": [
+   "found",
+   "stray",
+   "sighted",
+   "sighting",
+   "impounded"
+  ],
+  "fields": {
+   "url": {
+    "attr": "href"
+   },
+   "title": {
+    "select": "h2.text-lg"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "div.p-3",
+    "lang": "en"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "div.p-3",
+    "lang": "en"
+   },
+   "photo": {
+    "select": "img.object-cover",
+    "attr": "src"
+   },
+   "kind": {
+    "attr": "href"
+   },
+   "place": {
+    "select": "p:nth-child(3)"
+   }
+  },
+  "wide": true
+ }
+}

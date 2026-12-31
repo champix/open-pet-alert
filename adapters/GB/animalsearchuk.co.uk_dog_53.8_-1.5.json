@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "country": "GB",
+ "species": "dog",
+ "lat": 53.8,
+ "lng": -1.5,
+ "km": 40,
+ "recipe": {
+  "name": "animalsearchuk.co.uk",
+  "search": "https://www.animalsearchuk.co.uk/found-dogs",
+  "format": "html",
+  "item": "a.case-card",
+  "pages": 1,
+  "delaySeconds": 5,
+  "species": {
+   "dog": [
+    "all"
+   ]
+  },
+  "fields": {
+   "url": {
+    "attr": "href"
+   },
+   "title": {
+    "select": "div.case-card__name"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "div.case-card__meta",
+    "lang": "en"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "div.case-card__meta",
+    "lang": "en"
+   },
+   "photo": {
+    "select": "div.case-card__img img",
+    "attr": "src"
+   },
+   "place": {
+    "select": "div.case-card__meta span"
+   }
+  },
+  "wide": true
+ }
+}

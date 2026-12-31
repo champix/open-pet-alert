@@ -1,0 +1,96 @@
+{
+ "v": 1,
+ "country": "ES",
+ "species": "cat",
+ "lat": 40.4,
+ "lng": -3.7,
+ "km": 40,
+ "recipe": {
+  "name": "petalert.es",
+  "search": "https://www.petalert.es/es/animales-encontrados/",
+  "format": "html",
+  "item": "div.col-lg-3",
+  "pages": 1,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "gato",
+    "gata",
+    "gatito",
+    "gatita",
+    "felino",
+    "cat",
+    "kitten",
+    "kittens",
+    "feline",
+    "tabby",
+    "shorthair",
+    "longhair",
+    "dsh",
+    "dlh",
+    "dmh",
+    "siamese",
+    "ragdoll",
+    "tortoiseshell",
+    "calico"
+   ],
+   "dog": [
+    "perro",
+    "perra",
+    "perrito",
+    "perrita",
+    "cachorro",
+    "cachorra",
+    "canino",
+    "dog",
+    "puppy",
+    "puppies",
+    "pup",
+    "canine",
+    "labrador",
+    "terrier",
+    "shepherd",
+    "retriever",
+    "husky",
+    "bulldog",
+    "chihuahua",
+    "poodle",
+    "collie",
+    "beagle",
+    "rottweiler",
+    "pitbull",
+    "mastiff",
+    "hound",
+    "spaniel",
+    "dachshund",
+    "staffy",
+    "staffordshire"
+   ]
+  },
+  "fields": {
+   "url": {
+    "select": "a",
+    "attr": "href"
+   },
+   "title": {
+    "select": "h6.card-title"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "[itemprop=\"date\"]"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "[itemprop=\"date\"]"
+   },
+   "photo": {
+    "select": "img.PicList_user",
+    "attr": "src"
+   },
+   "place": {
+    "select": "div.row"
+   }
+  },
+  "wide": true
+ }
+}

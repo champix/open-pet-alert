@@ -1,0 +1,98 @@
+{
+ "v": 1,
+ "country": "ES",
+ "species": "dog",
+ "lat": 40.4,
+ "lng": -3.7,
+ "km": 40,
+ "recipe": {
+  "name": "huelllla.org",
+  "search": "https://huelllla.org/animales-encontrados-en-la-calle/",
+  "format": "html",
+  "item": "div.card",
+  "pages": 1,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "gato",
+    "gata",
+    "gatito",
+    "gatita",
+    "felino",
+    "cat",
+    "kitten",
+    "kittens",
+    "feline",
+    "tabby",
+    "shorthair",
+    "longhair",
+    "dsh",
+    "dlh",
+    "dmh",
+    "siamese",
+    "ragdoll",
+    "tortoiseshell",
+    "calico"
+   ],
+   "dog": [
+    "perro",
+    "perra",
+    "perrito",
+    "perrita",
+    "cachorro",
+    "cachorra",
+    "canino",
+    "dog",
+    "puppy",
+    "puppies",
+    "pup",
+    "canine",
+    "labrador",
+    "terrier",
+    "shepherd",
+    "retriever",
+    "husky",
+    "bulldog",
+    "chihuahua",
+    "poodle",
+    "collie",
+    "beagle",
+    "rottweiler",
+    "pitbull",
+    "mastiff",
+    "hound",
+    "spaniel",
+    "dachshund",
+    "staffy",
+    "staffordshire"
+   ]
+  },
+  "fields": {
+   "url": {
+    "select": "a.card-especie",
+    "attr": "href"
+   },
+   "title": {
+    "select": "div.card-title-row"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "div.mt-8"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "div.mt-8"
+   },
+   "photo": {
+    "select": "img.card-foto",
+    "attr": "src"
+   },
+   "place": {
+    "select": "a.card-especie",
+    "attr": "href",
+    "find": true
+   }
+  },
+  "wide": true
+ }
+}

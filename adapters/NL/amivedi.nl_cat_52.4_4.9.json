@@ -1,0 +1,97 @@
+{
+ "v": 1,
+ "country": "NL",
+ "species": "cat",
+ "lat": 52.4,
+ "lng": 4.9,
+ "km": 40,
+ "recipe": {
+  "name": "amivedi.nl",
+  "search": "https://www.amivedi.nl/gevonden/zoeken",
+  "format": "html",
+  "item": "li.found",
+  "pages": 1,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "kat",
+    "katten",
+    "poes",
+    "kater",
+    "kitten",
+    "cat",
+    "kittens",
+    "feline",
+    "tabby",
+    "shorthair",
+    "longhair",
+    "dsh",
+    "dlh",
+    "dmh",
+    "siamese",
+    "ragdoll",
+    "tortoiseshell",
+    "calico"
+   ],
+   "dog": [
+    "hond",
+    "honden",
+    "teef",
+    "reu",
+    "pup",
+    "dog",
+    "puppy",
+    "puppies",
+    "canine",
+    "labrador",
+    "terrier",
+    "shepherd",
+    "retriever",
+    "husky",
+    "bulldog",
+    "chihuahua",
+    "poodle",
+    "collie",
+    "beagle",
+    "rottweiler",
+    "pitbull",
+    "mastiff",
+    "hound",
+    "spaniel",
+    "dachshund",
+    "staffy",
+    "staffordshire",
+    "kelpie",
+    "heeler"
+   ]
+  },
+  "fields": {
+   "url": {
+    "select": "a.btn",
+    "attr": "href"
+   },
+   "title": {
+    "select": "div.minfo"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "dd",
+    "lang": "nl"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "dd",
+    "lang": "nl"
+   },
+   "photo": {
+    "select": "img.image",
+    "attr": "src"
+   },
+   "place": {
+    "select": "div:nth-child(5)"
+   }
+  },
+  "browser": true,
+  "wide": true
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "v": 1,
+ "country": "ES",
+ "species": "dog",
+ "lat": 40.4,
+ "lng": -3.7,
+ "km": 40,
+ "recipe": {
+  "name": "perros-perdidos-y-encontrados.com",
+  "search": "https://perros-perdidos-y-encontrados.com/perros-encontrados/",
+  "format": "html",
+  "item": "a.ppe-ad",
+  "pages": 1,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "gato",
+    "gata",
+    "gatito",
+    "gatita",
+    "felino",
+    "cat",
+    "kitten",
+    "kittens",
+    "feline",
+    "tabby",
+    "shorthair",
+    "longhair",
+    "dsh",
+    "dlh",
+    "dmh",
+    "siamese",
+    "ragdoll",
+    "tortoiseshell",
+    "calico"
+   ],
+   "dog": [
+    "perro",
+    "perra",
+    "perrito",
+    "perrita",
+    "cachorro",
+    "cachorra",
+    "canino",
+    "dog",
+    "puppy",
+    "puppies",
+    "pup",
+    "canine",
+    "labrador",
+    "terrier",
+    "shepherd",
+    "retriever",
+    "husky",
+    "bulldog",
+    "chihuahua",
+    "poodle",
+    "collie",
+    "beagle",
+    "rottweiler",
+    "pitbull",
+    "mastiff",
+    "hound",
+    "spaniel",
+    "dachshund",
+    "staffy",
+    "staffordshire"
+   ]
+  },
+  "foundWords": [
+   "encontrado",
+   "encontrada",
+   "hallado",
+   "hallada",
+   "avistado",
+   "avistada",
+   "visto",
+   "vista",
+   "recogido",
+   "recogida",
+   "found",
+   "stray",
+   "sighted",
+   "sighting",
+   "impounded"
+  ],
+  "fields": {
+   "url": {
+    "attr": "href"
+   },
+   "title": {
+    "select": "div.ppe-ad-body h3"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "div.ppe-ad-body small"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "div.ppe-ad-body small"
+   },
+   "photo": {
+    "select": "img.size-medium",
+    "attr": "data-src"
+   },
+   "place": {
+    "select": "div.ppe-ad-body p"
+   }
+  },
+  "wide": true
+ }
+}

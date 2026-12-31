@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "country": "AR",
+ "species": "cat",
+ "lat": -34.6,
+ "lng": -58.4,
+ "km": 40,
+ "recipe": {
+  "name": "jopet.com.ar",
+  "search": "https://jopet.com.ar/?tipo=encontrado",
+  "format": "html",
+  "item": "a.bg-white",
+  "pages": 1,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "gato",
+    "gata",
+    "gatito",
+    "gatita",
+    "felino",
+    "cat",
+    "kitten",
+    "kittens",
+    "feline",
+    "tabby",
+    "shorthair",
+    "longhair",
+    "dsh",
+    "dlh",
+    "dmh",
+    "siamese",
+    "ragdoll",
+    "tortoiseshell",
+    "calico"
+   ],
+   "dog": [
+    "perro",
+    "perra",
+    "perrito",
+    "perrita",
+    "cachorro",
+    "cachorra",
+    "canino",
+    "dog",
+    "puppy",
+    "puppies",
+    "pup",
+    "canine",
+    "labrador",
+    "terrier",
+    "shepherd",
+    "retriever",
+    "husky",
+    "bulldog",
+    "chihuahua",
+    "poodle",
+    "collie",
+    "beagle",
+    "rottweiler",
+    "pitbull",
+    "mastiff",
+    "hound",
+    "spaniel",
+    "dachshund",
+    "staffy",
+    "staffordshire"
+   ]
+  },
+  "foundWords": [
+   "encontrado",
+   "encontrada",
+   "hallado",
+   "hallada",
+   "avistado",
+   "avistada",
+   "visto",
+   "vista",
+   "recogido",
+   "recogida",
+   "found",
+   "stray",
+   "sighted",
+   "sighting",
+   "impounded"
+  ],
+  "fields": {
+   "url": {
+    "attr": "href"
+   },
+   "title": {
+    "select": "h3.text-base"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "p.pt-2",
+    "lang": "es"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "p.pt-2",
+    "lang": "es"
+   },
+   "photo": {
+    "select": "img.h-full",
+    "attr": "src"
+   },
+   "kind": {
+    "select": "img.h-full",
+    "attr": "alt"
+   },
+   "place": {
+    "select": "p.text-xs"
+   }
+  },
+  "wide": true
+ }
+}

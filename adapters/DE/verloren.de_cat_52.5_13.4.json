@@ -1,0 +1,122 @@
+{
+ "v": 1,
+ "country": "DE",
+ "species": "cat",
+ "lat": 52.5,
+ "lng": 13.4,
+ "km": 40,
+ "recipe": {
+  "name": "verloren.de",
+  "search": "https://verloren.de/found/animals",
+  "format": "html",
+  "item": "ul.np-items > li",
+  "pages": 1,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "katze",
+    "kater",
+    "kitten",
+    "katzen",
+    "katzchen",
+    "fundkatze",
+    "fundkatzen",
+    "ekh",
+    "cat",
+    "kittens",
+    "feline",
+    "tabby",
+    "shorthair",
+    "longhair",
+    "dsh",
+    "dlh",
+    "dmh",
+    "siamese",
+    "ragdoll",
+    "tortoiseshell",
+    "calico"
+   ],
+   "dog": [
+    "hund",
+    "hunde",
+    "hundin",
+    "rude",
+    "welpe",
+    "welpen",
+    "fundhund",
+    "fundhunde",
+    "mischling",
+    "dog",
+    "puppy",
+    "puppies",
+    "pup",
+    "canine",
+    "labrador",
+    "terrier",
+    "shepherd",
+    "retriever",
+    "husky",
+    "bulldog",
+    "chihuahua",
+    "poodle",
+    "collie",
+    "beagle",
+    "rottweiler",
+    "pitbull",
+    "mastiff",
+    "hound",
+    "spaniel",
+    "dachshund"
+   ]
+  },
+  "foundWords": [
+   "found",
+   "gefunden",
+   "gefundene",
+   "gefundener",
+   "gefundenes",
+   "aufgefunden",
+   "zugelaufen",
+   "zugelaufene",
+   "zugelaufener",
+   "gesichtet",
+   "fundtier",
+   "fundtiere",
+   "fundkatze",
+   "fundkatzen",
+   "fundhund",
+   "fundhunde",
+   "fundmeldung",
+   "fund",
+   "stray",
+   "sighted",
+   "sighting",
+   "impounded"
+  ],
+  "fields": {
+   "url": {
+    "select": "a.np-item__link",
+    "attr": "href"
+   },
+   "title": {
+    "select": "div.np-item__text"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "div.np-item__date"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "div.np-item__date"
+   },
+   "photo": {
+    "select": "div.np-item__img-bg",
+    "attr": "style"
+   },
+   "place": {
+    "select": "div.np-item__loc"
+   }
+  },
+  "wide": true
+ }
+}

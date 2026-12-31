@@ -1,0 +1,99 @@
+{
+ "v": 1,
+ "country": "BE",
+ "species": "cat",
+ "lat": 50.6,
+ "lng": 5.6,
+ "km": 40,
+ "recipe": {
+  "name": "petalert.be",
+  "search": "https://www.petalert.be/fr/animaux-trouves/",
+  "format": "html",
+  "item": "div.col-xs-12 > a",
+  "pages": 1,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "chat",
+    "chatte",
+    "chaton",
+    "chatons",
+    "felin",
+    "kat",
+    "katten",
+    "poes",
+    "kater",
+    "kitten",
+    "cat",
+    "kittens",
+    "feline",
+    "tabby",
+    "shorthair",
+    "longhair",
+    "dsh",
+    "dlh",
+    "dmh",
+    "siamese",
+    "ragdoll",
+    "tortoiseshell",
+    "calico"
+   ],
+   "dog": [
+    "chien",
+    "chienne",
+    "chiot",
+    "chiots",
+    "canin",
+    "hond",
+    "honden",
+    "teef",
+    "reu",
+    "pup",
+    "dog",
+    "puppy",
+    "puppies",
+    "canine",
+    "labrador",
+    "terrier",
+    "shepherd",
+    "retriever",
+    "husky",
+    "bulldog",
+    "chihuahua",
+    "poodle",
+    "collie",
+    "beagle",
+    "rottweiler",
+    "pitbull",
+    "mastiff",
+    "hound",
+    "spaniel",
+    "dachshund"
+   ]
+  },
+  "fields": {
+   "url": {
+    "attr": "href"
+   },
+   "title": {
+    "select": "h6.card-title"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "[itemprop=\"date\"]"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "[itemprop=\"date\"]"
+   },
+   "photo": {
+    "select": "img.PicList_user",
+    "attr": "src"
+   },
+   "place": {
+    "select": "div.row"
+   }
+  },
+  "wide": true
+ }
+}

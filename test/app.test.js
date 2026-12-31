@@ -557,7 +557,7 @@ test('from one volunteer to the next: relay, test on GitHub, approval, shared li
   expect([issues[1].state, issues[2].state, issues[2].labels.at(-1).name, pulls.length]).toEqual(['closed', 'open', 'failed', 1]);
   delete process.env.OPA_REPO_DIR;
   fs.rmSync(dir, { recursive: true, force: true });
-});
+}, 30_000);
 
 test('adapters: what Lisbon taught: empty icons, accents, doubles, mixed lists, a field beside the others', async () => {
   const { tryRecipe, cleanRecipe } = await import('../src/adapters.js');

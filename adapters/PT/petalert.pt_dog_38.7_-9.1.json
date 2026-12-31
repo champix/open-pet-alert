@@ -1,0 +1,110 @@
+{
+ "v": 1,
+ "country": "PT",
+ "species": "dog",
+ "lat": 38.7,
+ "lng": -9.1,
+ "km": 40,
+ "recipe": {
+  "name": "petalert.pt",
+  "search": "https://www.petalert.pt/pt/animais-descobertos/",
+  "format": "html",
+  "item": "div.col-xs-12 > a",
+  "pages": 1,
+  "delaySeconds": 5,
+  "titleWords": {
+   "cat": [
+    "gato",
+    "gata",
+    "gatinho",
+    "gatinha",
+    "felino",
+    "cat",
+    "kitten",
+    "kittens",
+    "feline",
+    "tabby",
+    "shorthair",
+    "longhair",
+    "dsh",
+    "dlh",
+    "dmh",
+    "siamese",
+    "ragdoll",
+    "tortoiseshell",
+    "calico"
+   ],
+   "dog": [
+    "cao",
+    "caes",
+    "cadela",
+    "cachorro",
+    "cachorra",
+    "cachorrinho",
+    "cachorrinha",
+    "canideo",
+    "dog",
+    "puppy",
+    "puppies",
+    "pup",
+    "canine",
+    "labrador",
+    "terrier",
+    "shepherd",
+    "retriever",
+    "husky",
+    "bulldog",
+    "chihuahua",
+    "poodle",
+    "collie",
+    "beagle",
+    "rottweiler",
+    "pitbull",
+    "mastiff",
+    "hound",
+    "spaniel",
+    "dachshund",
+    "staffy"
+   ]
+  },
+  "foundWords": [
+   "encontrado",
+   "encontrada",
+   "achado",
+   "achada",
+   "avistado",
+   "avistada",
+   "recolhido",
+   "recolhida",
+   "found",
+   "stray",
+   "sighted",
+   "sighting",
+   "impounded"
+  ],
+  "fields": {
+   "url": {
+    "attr": "href"
+   },
+   "title": {
+    "select": "h6.card-title"
+   },
+   "date": {
+    "order": "DMY",
+    "select": "[itemprop=\"date\"]"
+   },
+   "posted": {
+    "order": "DMY",
+    "select": "[itemprop=\"date\"]"
+   },
+   "photo": {
+    "select": "img.PicList_user",
+    "attr": "src"
+   },
+   "place": {
+    "select": "div.row"
+   }
+  },
+  "wide": true
+ }
+}
