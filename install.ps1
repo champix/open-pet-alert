@@ -50,6 +50,14 @@ function Install-OpenPetAlert {
     return
   }
 
+  # Some remote tools run as Windows itself: that account has no Start menu and no screen, nobody would see the app.
+  if ([Security.Principal.WindowsIdentity]::GetCurrent().IsSystem) {
+    throw 'This terminal runs as the Windows system account, not as a person. Nothing was installed. Open PowerShell on the computer itself, with the account of the person who will use Open Pet Alert, and run the same command there.'
+  }
+  if (-not [Environment]::GetFolderPath('Programs')) { throw 'This Windows account has no Start menu. Nothing was installed. Please run the same command in PowerShell on the computer itself.' }
+  # Session 0 has no screen: this is a remote terminal.
+  $remote = (Get-Process -Id $PID).SessionId -eq 0
+
   $cpu = if ($env:PROCESSOR_ARCHITEW6432) { $env:PROCESSOR_ARCHITEW6432 } else { $env:PROCESSOR_ARCHITECTURE }
   switch ($cpu) {
     'AMD64' { $name = 'windows-x64-baseline'; $sum = '1f908035437f885563af1c1613b9f23d6bb88b10ce758acf3b1bc6666700b469' }
@@ -98,7 +106,9 @@ function Install-OpenPetAlert {
       if ($LASTEXITCODE) { throw 'The automatic check could not be set up.' }
     } finally { $env:BUN_BE_BUN = $old; $env:BUN_RUNTIME_TRANSPILER_CACHE_PATH = $null }
     "Installed in $root"
-    if (-not $env:OPA_NO_OPEN) {
+    if ($remote -and -not $env:OPA_NO_OPEN) {
+      "This is a remote terminal, so no browser can open here. On the computer itself, log in as $env:USERNAME and use `"Open Pet Alert`" in the Start menu."
+    } elseif (-not $env:OPA_NO_OPEN) {
       $portFile = Join-Path $root 'data\server.json'
       Remove-Item $portFile -ErrorAction SilentlyContinue
       Start-Process "$env:SystemRoot\System32\conhost.exe" "--headless cmd.exe /d /c `"`"$launcher`" ui`"" -WindowStyle Hidden
