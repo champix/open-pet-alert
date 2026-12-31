@@ -34,7 +34,7 @@ export class FreeLimit extends Error {
 
 /** Not a used up quota: this model has too much to do right now. */
 export class Busy extends FreeLimit {
-  constructor(why = 'the AI is busy') { super(10 * 60_000); this.message = why; }
+  constructor(why = 'the AI is busy') { super(15 * 60_000); this.message = why; this.busy = true; }
 }
 
 /** OpenCode keeps asking a busy model again without end: after a few refusals, better try another one. */

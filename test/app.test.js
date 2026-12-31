@@ -647,3 +647,26 @@ test('a listing that only tells its region: far only when the whole region is', 
   const far = p => farFrom(akl, p, async () => [], async n => (boxes[n] ? [{ country: 'NZ', lat: 0, lng: 0, box: boxes[n] }] : []));
   expect([await far('Canterbury'), await far('Waikato'), await far('Nowhere at all')]).toEqual([true, false, false]);
 });
+
+test('a busy AI: your click tries again, a used up quota still waits', async () => {
+  const A = await import('../src/account.js'), { Busy } = await import('../src/ai.js');
+  const before = { state: read('state', {}), config: read('config', null) }, state = {};
+  const click = () => fetch(`${base}/api/check`, { method: 'POST', headers: { Cookie: cookie, Origin: base } });
+  A.pause(state, new Busy()); expect(state.aiBusy).toBe(true);
+  write('config', null); write('state', state); await click();
+  expect(read('state', {}).aiRetryAt).toBe(0);
+  A.pause(state, new FreeLimit(60_000)); write('state', state); await click();
+  expect(read('state', {}).aiRetryAt).toBeGreaterThan(Date.now());
+  write('state', before.state); write('config', before.config);
+});
+
+test('no local website works: asked again, the search is done again and refused ones stay refused', async () => {
+  const { discover, local } = await import('../src/adapters.js');
+  const cfg = { ...MIAMI, lat: 28 }, names = ['one', 'two']; let n = 0;
+  const tools = { load, permitted: async () => true, ask: async () => ({ no: 'adoption only' }), search: async () => { n++; return names.slice(0, n).map(x => ({ url: `https://${x}.example.com/found/cats`, title: 'Found cats', content: '' })); } };
+  await discover(cfg, 'en', { tools }); await discover(cfg, 'en', { tools, again: true });
+  expect(n).toBe(1); // too soon
+  write('adapters', { ...local(cfg), at: Date.now() - 600_000 });
+  await discover(cfg, 'en', { tools, again: true });
+  expect([n, local(cfg).sites.map(s => [s.name, s.status])]).toEqual([2, [['one.example.com', 'no'], ['two.example.com', 'no']]]);
+});

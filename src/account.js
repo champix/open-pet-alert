@@ -20,7 +20,7 @@ export const disconnect = () => write('ai', null);
 /** A pause asked by one AI says nothing about another. */
 const who = () => { const a = account(); return a ? `${a.provider}:${a.at}` : 'opencode'; };
 export const pausedUntil = state => ((state.aiWith ?? 'opencode') === who() ? state.aiRetryAt ?? 0 : 0);
-export const pause = (state, ms) => Object.assign(state, { aiRetryAt: Date.now() + ms, aiWith: who() });
+export const pause = (state, { retryAfterMs, busy }) => Object.assign(state, { aiRetryAt: Date.now() + retryAfterMs, aiWith: who(), aiBusy: !!busy });
 
 /** For the page: never the key. */
 export function aiInfo(country) {

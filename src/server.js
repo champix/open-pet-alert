@@ -35,6 +35,12 @@ function startCheck(...options) {
   }).unref();
 }
 
+/** A click is worth another try with an AI that was only busy. */
+function retryAi() {
+  const state = read('state', null);
+  if (state?.aiBusy && !checkRunning()) write('state', { ...state, aiRetryAt: 0, aiBusy: false });
+}
+
 /** Local websites found on the web, without their recipes. */
 function localSites() {
   const cfg = read('config', null), s = cfg?.ready ? local(cfg) : {};
@@ -83,6 +89,7 @@ async function saveConfig(body) {
     departments: await departmentsAround(lat, lng, radiusKm, body.country), ready: true,
   };
   write('config', cfg);
+  retryAi();
   startCheck();
   return json({ ok: true });
 }
@@ -101,7 +108,7 @@ async function api(req, url) {
   }
   if (route === 'GET /api/map') return json(map);
   if (route === 'POST /api/config') return saveConfig(await req.json());
-  if (route === 'POST /api/check') { startCheck('--all'); return json({ ok: true }); }
+  if (route === 'POST /api/check') { retryAi(); startCheck('--all'); return json({ ok: true }); }
   if (route === 'GET /api/log') return json({ lines: tail(60) });
   if (route === 'POST /api/language') {
     const { lang } = await req.json();
@@ -254,6 +261,10 @@ export async function serve() {
     if (Date.now() - last > IDLE_MS) process.exit(0);
     const lastCheck = Date.parse(read('state', {}).lastCheck ?? 0) || 0;
     const due = (nextCheck() ?? Infinity) <= Date.now() || Date.now() - lastCheck > 20 * 60_000;
+    // The AI was paused while websites or photos wait for it: go on as soon as it may be asked again.
+    const state = read('state', {}), cfg = read('config', null), until = state.aiRetryAt ?? 0;
+    if (cfg?.ready && cfg.useAi && until && until < Date.now() && until > lastCheck && !checkRunning() && Date.now() - started > 60_000
+      && ((local(cfg).sites ?? []).some(s => s.status === 'waiting') || Object.values(read('listings', {})).some(l => l.status === 'pending'))) { started = Date.now(); startCheck(); }
     if (read('config', null)?.ready && due && Date.now() - started > 5 * 60_000) { started = Date.now(); startCheck(); }
   }, 60_000);
   return { url: `http://127.0.0.1:${server.port}/?t=${token}`, server };

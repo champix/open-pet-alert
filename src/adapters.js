@@ -8,7 +8,7 @@ import { sharedRecipes } from './shared.js';
 import { log, read, write } from './store.js';
 
 const DAY = 86_400_000, KEEP_MS = 30 * DAY;
-const MAX_SITES = 8, ENOUGH = 4, MAX_CALLS = 16, TRIES = 4, ANSWER_MS = 120_000;
+const MAX_SITES = 10, ENOUGH = 4, MAX_CALLS = 16, TRIES = 4, ANSWER_MS = 120_000;
 // Behind a login, or not lists of found pets.
 const NOT_THESE = /(^|\.)(facebook|instagram|nextdoor|reddit|youtube|tiktok|twitter|x|linkedin|pinterest|wikipedia|amazon|google|yelp|apple)\.[a-z.]+$/;
 
@@ -24,10 +24,14 @@ const WORDS = {
 export function siteQueries(cfg, lang) {
   const spoken = lang === 'fr' && ['BE', 'CH', 'CA'].includes(cfg.country) ? 'fr' : SPOKEN[cfg.country] ?? 'en', w = WORDS[spoken];
   const parts = cfg.place.split(',').map(p => p.replace(/\s*\(.*\)/, '').trim()), here = parts.slice(0, 3).join(' '), region = parts.slice(1).join(' ') || here;
-  return [`${w[cfg.species]} ${here}`, `${w.lost} ${here}`, `${w.shelter} ${here}`, `${w[cfg.species]} ${region}`].map(q => ({ kind: 'site', q }));
+  // The big national websites matter as much as the local ones.
+  const land = parts.length > 1 ? parts.at(-1) : new Intl.DisplayNames(spoken, { type: 'region' }).of(cfg.country);
+  return [`${w[cfg.species]} ${here}`, `${w.lost} ${here}`, `${w.shelter} ${here}`, `${w[cfg.species]} ${region}`, `${w.lost} ${land}`, `${w[cfg.species]} ${land}`].map(q => ({ kind: 'site', q }));
 }
 
 const host = url => new URL(url).hostname.replace(/^www\./, '');
+// The address of a list often names the animal.
+const KIND = /[/_-](cats?|dogs?|pets?|chats?|chiens?|gatos?|perros?|caes|katzen?|hunde?|gatti|cani|katten|honden)([/?_.-]|$)/i;
 /** One address per website, those found by several searches first. */
 export function candidates(results, known = []) {
   const sites = new Map();
@@ -37,7 +41,7 @@ export function candidates(results, known = []) {
     const about = `${url} ${title}`.toLowerCase(), more = content.toLowerCase();
     const has = re => (re.test(about) ? 2 : re.test(more) ? 1 : 0);
     const points = (/(found|stray|trouv|encontrad|gefunden|zugelaufen|fund|trovat|ritrovat|gevonden)/.test(url.toLowerCase().replace(/lost[-_ &]*(and[-_ ])?found/, '')) ? 1 : 0) + has(/found|stray|trouv|encontrad|gefunden|zugelaufen|fundtier|trovat|ritrovat|gevonden/) * 2 + has(/lost|perdu|perdid|vermisst|smarrit|vermist/)
-      - (/faq|news|blog|article|release|how-to|advice/.test(about) ? 3 : 0);
+      + (KIND.test(url) ? 1 : 0) - (/faq|news|blog|article|release|how-to|advice/.test(about) ? 3 : 0);
     const site = sites.get(name) ?? { name, url, points: -9, pages: 0, others: [] };
     site.pages++; site.others.push(url);
     if (points > site.points) Object.assign(site, { url, points });
@@ -295,7 +299,7 @@ export function visitor() {
  * Finds the local websites, then writes the missing recipes. onSite is called with each new recipe.
  * Throws FreeLimit when the free AI quota is used up: what is found so far is kept, and the next call goes on.
  */
-export async function discover(cfg, lang, { useAi = true, broken = [], stop = () => false, onSite = async () => {}, tools = {} } = {}) {
+export async function discover(cfg, lang, { useAi = true, broken = [], again = false, stop = () => false, onSite = async () => {}, tools = {} } = {}) {
   if (!cfg.place) return;
   const state = local(cfg), save = () => { if (!stop()) write('adapters', state); };
   // What the page shows while it takes time: the step, and since when.
@@ -310,10 +314,12 @@ export async function discover(cfg, lang, { useAi = true, broken = [], stop = ()
       return ask(m, q, text, ANSWER_MS);
     });
   });
-  if (!state.sites || Date.now() - state.at > KEEP_MS) {
+  // Asked by the user while no website works here: look again, results change from one search to the next.
+  const anew = again && state.sites && Date.now() - state.at > 5 * 60_000 && !state.sites.some(s => s.status === 'read');
+  if (!state.sites || anew || Date.now() - state.at > KEEP_MS) {
     state.step = { name: '', at: Date.now() }; save();
     try {
-      const known = [...await recipes(), ...await sharedRecipes(cfg)].map(r => r.name), good = (state.sites ?? []).filter(s => s.status === 'read');
+      const known = [...await recipes(), ...await sharedRecipes(cfg)].map(r => r.name), good = (state.sites ?? []).filter(s => s.status === 'read' || (anew && s.status === 'no'));
       const found = candidates(await seek(siteQueries(cfg, lang)), known);
       Object.assign(state, { sites: [...good, ...found.filter(f => !good.some(g => g.name === f.name))], at: Date.now(), calls: 0 });
       log(`local websites found: ${state.sites.map(s => s.name).join(', ') || 'none'}`);

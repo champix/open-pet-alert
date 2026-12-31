@@ -143,7 +143,7 @@ async function sort(cfg, listings, state, save, stop, outdated, useAi) {
       } catch (e) {
         if (e instanceof FreeLimit) {
           limited = true; // one quota covers all free models
-          pause(state, e.retryAfterMs);
+          pause(state, e);
           log(`AI limit reached, ${waiting().length + 1} photo(s) waiting`);
         } else {
           l.tries++;
@@ -198,7 +198,7 @@ async function checkOnce(cfg, all, outdated) {
   const more = async () => {
     const found = [];
     try {
-      await discover(cfg, cfg.lang, { stop: outdated, useAi: cfg.useAi && Date.now() >= pausedUntil(state),
+      await discover(cfg, cfg.lang, { stop: outdated, again: all, useAi: cfg.useAi && Date.now() >= pausedUntil(state),
         broken: Object.keys(state.failures).filter(n => state.failures[n] >= FAILURES_BEFORE_WARNING),
         onSite: async recipe => {
           const s = source(recipe, cfg);
@@ -208,7 +208,7 @@ async function checkOnce(cfg, all, outdated) {
         } });
     } catch (e) {
       if (e instanceof Outdated) throw e;
-      if (e instanceof FreeLimit) pause(state, e.retryAfterMs);
+      if (e instanceof FreeLimit) pause(state, e);
       log(`local websites: ${e.message}`);
       save();
     }
