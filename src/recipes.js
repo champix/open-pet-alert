@@ -22,7 +22,7 @@ function validField(f, format) {
     && (format === 'json' ? texts(f.path) : optional(f.select, text) && optional(f.attr, text))
     && optional(f.template, v => text(v) && v.includes('{value}'))
     && optional(f.replace, v => Array.isArray(v) && v.length === 2 && text(v[0]) && typeof v[1] === 'string')
-    && optional(f.ignore, text) && optional(f.lang, v => /^[a-z]{2}$/.test(v))
+    && optional(f.join, v => v === true) && optional(f.ignore, text) && optional(f.lang, v => /^[a-z]{2}$/.test(v))
     && optional(f.order, v => ['DMY', 'MDY', 'YMD'].includes(v));
 }
 
@@ -109,6 +109,11 @@ export function parseDate(value, order = 'YMD', lang) {
   }
   const m = s.match(order === 'YMD' ? /(?<!\d)(\d{4})\D{1,6}(\d{1,2})\D{1,6}(\d{1,2})(?!\d)/
     : /(?<!\d)(\d{1,2})\D{1,8}(\d{1,2})\D{1,8}(\d{4})(?!\d)/);
+  if (!m && order !== 'YMD') {
+    // 31.12.26
+    const short = s.match(/(?<![\d.])(\d{1,2})([./-])(\d{1,2})\2(\d{2})(?![\d.]*\d)/);
+    if (short) return parseDate(`${short[1]}/${short[3]}/20${short[4]}`, order);
+  }
   if (!m && named && !/\d{4}/.test(s)) {
     // "Thu, 31 Dec": the last time that day came.
     const [, a, b] = s.match(/(?<!\d)(\d{1,2})\D{1,6}(\d{1,2})(?!\d)/) ?? [], d = Number(Number(b) === named && order !== 'MDY' ? a : Number(a) === named ? b : a);
@@ -126,29 +131,42 @@ export function parseDate(value, order = 'YMD', lang) {
 
 const at = (value, dotted) => dotted.split('.').reduce((v, k) => (v != null && Object.hasOwn(Object(v), k) ? v[k] : undefined), value);
 
+// Tags that may cut a word in two; the others separate words, as they do on the screen.
+export const INLINE = new Set('a b i u em strong font small sup sub mark wbr abbr'.split(' '));
+const VOID = new Set('area base br col embed hr img input link meta param source track wbr'.split(' '));
+
 async function htmlItems(html, recipe) {
-  const items = [];
+  const items = [], reading = new Set(), space = () => { for (const k of reading) if (item?.[k]) item[k] += ' '; };
   let item = null;
   const rewriter = new HTMLRewriter().on(recipe.item, {
     element(e) {
       if (item) return; // nested match: still the same listing
       items.push(item = {});
       for (const [k, f] of Object.entries(recipe.fields)) if (!f.select && f.attr) item[k] = e.getAttribute(f.attr) ?? '';
-      e.onEndTag(() => { item = null; });
+      for (const [k, f] of Object.entries(recipe.fields)) if (!f.select && !f.attr) reading.add(k);
+      e.onEndTag(() => { item = null; reading.clear(); });
     },
     text(t) {
       for (const [k, f] of Object.entries(recipe.fields)) if (item && !f.select && !f.attr) item[k] = (item[k] ?? '') + t.text;
     },
   });
+  rewriter.on(recipe.item.split(',').map(i => `${i} *`).join(','), { element(e) {
+    if (!reading.size || INLINE.has(e.tagName)) return;
+    space();
+    if (!VOID.has(e.tagName)) e.onEndTag(space);
+  } });
   for (const [k, f] of Object.entries(recipe.fields)) {
     if (!f.select) continue;
     let open = false;
-    rewriter.on(recipe.item.split(',').map(i => `${i} ${f.select}`).join(','), {
+    const close = () => { open = false; reading.delete(k); };
+    rewriter.on(recipe.item.split(',').flatMap(i => f.select.split(',').map(s => `${i} ${s}`)).join(','), {
       element(e) {
+        // "join": what several places say, together.
+        if (f.join && item) { item[k] = `${item[k] ?? ''} ${f.attr ? e.getAttribute(f.attr) ?? '' : ''}`; open = !f.attr; if (open) { reading.add(k); e.onEndTag(close); } return; }
         open = !!item && (item[k] === undefined || (!f.attr && !item[k].trim())); // the first match wins, unless it is empty, like an icon
         if (!open) return;
         item[k] = f.attr ? e.getAttribute(f.attr) ?? '' : '';
-        if (f.attr) open = false; else e.onEndTag(() => { open = false; });
+        if (f.attr) open = false; else { reading.add(k); e.onEndTag(close); }
       },
       text(t) { if (open && item) item[k] += t.text; },
     });
@@ -162,7 +180,7 @@ function jsonItems(body, recipe) {
   const list = recipe.item === '.' ? data : at(data, recipe.item); // ".": the answer is the list itself
   if (!Array.isArray(list)) throw new Error('unexpected answer');
   return list.filter(i => !(recipe.skipIf && at(i, recipe.skipIf))).map(i => Object.fromEntries(
-    Object.entries(recipe.fields).map(([k, f]) => [k, tidy(String(f.path.map(p => at(i, p)).find(v => v != null) ?? ''))])));
+    Object.entries(recipe.fields).map(([k, f]) => [k, tidy(f.join ? f.path.map(p => at(i, p) ?? '').join(' ') : String(f.path.map(p => at(i, p)).find(v => v != null) ?? ''))])));
 }
 
 export const bare = s => letters(s).normalize('NFD').replace(/\p{M}/gu, '');

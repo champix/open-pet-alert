@@ -41,6 +41,16 @@ function retryAi() {
   if (state?.aiBusy && !checkRunning()) write('state', { ...state, aiRetryAt: 0, aiBusy: false });
 }
 
+/** The pet is back: when, thanks to which website, and where to report the next stray animal. */
+function homecoming() {
+  const h = read('home', null); if (!h) return undefined;
+  const sites = read('state', {}).sites ?? {}, count = {};
+  for (const l of Object.values(read('listings', {}))) count[l.source] = (count[l.source] ?? 0) + 1;
+  // The website that had the listing; else the one with the most listings around here.
+  const name = h.source ?? Object.keys(count).sort((a, b) => count[b] - count[a])[0] ?? 'petalertglobal.com';
+  return { at: h.at, sad: !!h.sad, where: { name, sure: !!h.source, url: sites[name]?.links?.[0]?.url ? `${new URL(sites[name].links[0].url).origin}/` : `https://www.${name}/` } };
+}
+
 /** Local websites found on the web, without their recipes. */
 function localSites() {
   const cfg = read('config', null), s = cfg?.ready ? local(cfg) : {};
@@ -67,7 +77,7 @@ function status() {
     lang: language(), version: VERSION, installed: INSTALLED, news: news(language()), update: outcome(), step: step(), config: read('config', null), photos: petPhotos(), compared: COMPARED, maxPhotos: MAX_PHOTOS, listings, checking: checkRunning(),
     lastCheck: state.lastCheck, nextCheck: nextCheck(), hours: hours(), hourChoices: HOURS, aiRetryAt: pausedUntil(state), ai: aiInfo(read('config', null)?.country), failures: state.failures ?? {},
     sites: Object.entries(state.sites ?? {}).map(([name, { seen, ...s }]) => ({ name, ...s, dueAt: dueAt(name, s) })), aiError: state.aiError,
-    local: localSites(),
+    local: localSites(), home: homecoming(),
     facebookPages: pagesFor(read('config', null) ?? {}),
   };
 }
@@ -88,7 +98,7 @@ async function saveConfig(body) {
     facebook: !!body.facebook, pages: [...new Set(pages.map(pageUrl))],
     departments: await departmentsAround(lat, lng, radiusKm, body.country), ready: true,
   };
-  write('config', cfg);
+  write('config', cfg); write('home', null);
   retryAi();
   startCheck();
   return json({ ok: true });
@@ -108,6 +118,12 @@ async function api(req, url) {
   }
   if (route === 'GET /api/map') return json(map);
   if (route === 'POST /api/config') return saveConfig(await req.json());
+  if (route === 'POST /api/home') {
+    const { home, sad, id } = await req.json();
+    write('home', home ? { at: Date.now(), sad: !!sad, source: read('listings', {})[String(id)]?.source } : null);
+    if (!home) startCheck();
+    return json({ ok: true });
+  }
   if (route === 'POST /api/check') { retryAi(); startCheck('--all'); return json({ ok: true }); }
   if (route === 'GET /api/log') return json({ lines: tail(60) });
   if (route === 'POST /api/language') {
@@ -261,6 +277,7 @@ export async function serve() {
     if (Date.now() - last > IDLE_MS) process.exit(0);
     const lastCheck = Date.parse(read('state', {}).lastCheck ?? 0) || 0;
     const due = (nextCheck() ?? Infinity) <= Date.now() || Date.now() - lastCheck > 20 * 60_000;
+    if (read('home', null)) return; // found: nothing left to look for
     // The AI was paused while websites or photos wait for it: go on as soon as it may be asked again.
     const state = read('state', {}), cfg = read('config', null), until = state.aiRetryAt ?? 0;
     if (cfg?.ready && cfg.useAi && until && until < Date.now() && until > lastCheck && !checkRunning() && Date.now() - started > 60_000

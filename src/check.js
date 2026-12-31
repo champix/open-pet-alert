@@ -245,10 +245,11 @@ export async function check({ all = false } = {}) {
   const settings = fallback => { const c = read('config', fallback); return c && { ...c, lang: language() }; };
   let cfg = settings(null);
   if (!cfg?.ready) { log('not configured yet'); return; }
+  if (read('home', null)) return; // the pet is back
   const ran = await withLock(async () => {
     for (let before; searchKey(cfg) !== before; cfg = settings(cfg)) {
       const now = before = searchKey(cfg);
-      await checkOnce(cfg, all, () => searchKey(settings(cfg)) !== now);
+      await checkOnce(cfg, all, () => !!read('home', null) || searchKey(settings(cfg)) !== now);
       all = false;
     }
   });

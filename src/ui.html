@@ -28,13 +28,13 @@ label.check { display:flex; gap:10px; align-items:flex-start; } label.check inpu
 #towns li { padding:8px 10px; border-radius:6px; } #towns [role=option] { cursor:pointer; } #towns [aria-selected=true], #towns [role=option]:hover { background:var(--go); color:var(--go-ink); } .panel h2 { margin:0; } .panel label select { max-width:260px; }
 .thumbs { display:flex; flex-wrap:wrap; gap:10px; margin:10px 0; } .thumbs div { position:relative; }
 .thumbs img { width:110px; height:110px; object-fit:cover; border-radius:8px; display:block; }
-.thumbs button { position:absolute; top:4px; right:4px; padding:0 8px; } .thumbs .pick { position:static; padding:0; border:0; background:none; opacity:.55; } .thumbs .pick:hover, .thumbs .pick:focus-visible { opacity:1; }
+.thumbs button { position:absolute; top:4px; right:4px; padding:0 8px; } .thumbs .pick { position:static; padding:0; border:0; background:none; opacity:.55; } .thumbs .large { opacity:1; cursor:zoom-in; } .thumbs .pick:hover, .thumbs .pick:focus-visible { opacity:1; }
 .thumbs .used img { outline:3px solid var(--go); } .thumbs span { position:absolute; left:4px; bottom:4px; padding:0 7px; border-radius:6px; background:var(--go); color:var(--go-ink); font-weight:700; }
 .cards { display:grid; gap:16px; grid-template-columns:repeat(auto-fill, minmax(min(260px, 100%), 1fr)); }
 article { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
 article.match { border:2px solid var(--go); } article img { width:100%; height:230px; object-fit:contain; background:#0002; display:block; }
 article > .text { padding:14px; display:flex; flex-direction:column; gap:6px; flex:1; } article strong { font-size:1.05rem; }
-.actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:8px; } .actions a { font-weight:600; padding:9px 0; margin-right:auto; }
+.actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:8px; } .actions a { font-weight:600; padding:4px 0; flex:1 0 100%; } .actions button { flex:1 1 auto; padding:9px 10px; }
 .none { height:230px; display:grid; place-items:center; background:#0001; color:var(--soft); }
 #toast { position:fixed; z-index:3; right:16px; bottom:16px; width:min(400px, calc(100% - 32px)); max-height:60vh; overflow:auto; background:var(--card); border:1px solid var(--line); border-left:5px solid var(--go); border-radius:10px; padding:14px 16px; box-shadow:0 8px 30px #0004; } #toast.bad { border-left-color:var(--warn); }
 #toast ul { margin:8px 0; padding-left:20px; } #toast button { margin-top:4px; }
@@ -49,12 +49,27 @@ details { margin-top:32px; } summary { cursor:pointer; margin-bottom:12px; }
 #sites button { padding:2px 10px; font-size:.85rem; }
 dialog { width:min(680px, calc(100% - 24px)); max-height:calc(100% - 24px); background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:14px; padding:20px; } dialog::backdrop { background:#0008; } dialog > div, dialog > label { margin-top:16px; } dialog h2 { margin:0; } dialog .thumbs img { width:72px; height:72px; }
 a.button { display:inline-block; border:1px solid var(--go); border-radius:8px; background:var(--go); color:var(--go-ink); padding:9px 14px; font-weight:600; text-decoration:none; } .buttons { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+/* Photos, full screen */
+.zoomable { padding:0; border:0; border-radius:0; background:none; display:block; width:100%; position:relative; cursor:zoom-in; } .zoomable::after { content:"⤢"; position:absolute; right:8px; bottom:8px; width:30px; height:30px; border-radius:8px; background:#000a; color:#fff; display:grid; place-items:center; font-size:1.05rem; opacity:0; transition:opacity .15s; } .zoomable:hover::after, .zoomable:focus-visible::after { opacity:1; } @media (hover:none) { .zoomable::after { opacity:.8; } }
+.zoomable:focus-visible { outline-offset:-3px; }
+#viewer { width:100vw; height:100dvh; max-width:none; max-height:none; margin:0; padding:0; border:0; border-radius:0; background:#0d0d0c; color:#f3f0e8; overflow:hidden; } #viewer::backdrop { background:#0d0d0c; } #viewer[open] { display:grid; grid-template-columns:minmax(0, 1fr); grid-template-rows:auto minmax(0, 1fr) auto; }
+#viewer > div { margin:0; } #viewer button, #viewer a.button { background:#ffffff1a; color:#f3f0e8; border-color:#ffffff30; } #viewer button:hover:not(:disabled), #viewer a.button:hover { background:#ffffff33; } #viewer button[aria-pressed=true] { background:#6cc3a3; color:#10241c; border-color:#6cc3a3; } #viewer .soft { color:#b9b3a5; } #viewer :focus-visible { outline-color:#6cc3a3; }
+#viewTop, #viewBottom { display:flex; gap:8px 12px; align-items:center; padding:10px 14px; padding-left:max(14px, env(safe-area-inset-left)); padding-right:max(14px, env(safe-area-inset-right)); } #viewTop > div { flex:1; min-width:0; } #viewTop strong, #viewTop span { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } #viewBottom { flex-wrap:wrap; justify-content:center; padding-bottom:max(10px, env(safe-area-inset-bottom)); }
+#viewStage { position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0, 1fr); gap:2px; min-height:0; } @media (orientation:portrait) { #viewStage { grid-auto-flow:row; grid-auto-rows:minmax(0, 1fr); } }
+.pane { position:relative; overflow:hidden; touch-action:none; cursor:zoom-in; background:#161614; } .pane.near { cursor:grab; } .pane.held { cursor:grabbing; } .pane img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; user-select:none; -webkit-user-drag:none; will-change:transform; } .pane.soft-move img { transition:transform .18s ease-out; } @media (prefers-reduced-motion:reduce) { .pane.soft-move img { transition:none; } }
+.pane .tag { position:absolute; left:50%; translate:-50% 0; white-space:nowrap; top:10px; padding:3px 10px; border-radius:20px; background:#000a; font-size:.88rem; pointer-events:none; } .pane .mine { position:absolute; left:0; right:0; bottom:8px; display:flex; gap:6px; justify-content:center; flex-wrap:wrap; pointer-events:none; } #viewer .pane .mine button { pointer-events:auto; padding:0; border:2px solid #fff6; border-radius:8px; overflow:hidden; width:48px; height:48px; } #viewer .pane .mine button[aria-pressed=true] { border-color:#6cc3a3; } .pane .mine img { position:static; object-fit:cover; }
+.step { position:absolute; z-index:1; top:50%; translate:0 -50%; width:46px; height:64px; padding:0; font-size:1.6rem; line-height:1; } #viewPrev { left:10px; } #viewNext { right:10px; } #viewer .step { background:#0009; } #zoomBox { display:flex; gap:4px; align-items:center; } #zoomBox output { min-width:3.4em; text-align:center; font-variant-numeric:tabular-nums; }
+@media (max-width:600px) { #zoomBox { display:none; } .step { width:40px; height:52px; } #viewBottom button, #viewBottom a.button { padding:8px 11px; font-size:.95rem; } }
+button.quiet { border:0; background:none; padding:4px 0; color:var(--soft); text-decoration:underline; font-size:.93rem; }
+/* Home at last */
+#home { text-align:center; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:36px 22px; margin-top:20px; display:grid; gap:18px; justify-items:center; } #home h2 { font-size:1.7rem; margin:0; line-height:1.25; } #home > p { max-width:56ch; margin:0; } #home .face { width:170px; height:170px; border-radius:50%; object-fit:cover; border:5px solid var(--go); } #home .tip { background:var(--bg); border-radius:12px; padding:16px 20px; max-width:60ch; text-align:left; display:grid; gap:8px; } #home .tip p { margin:0; } #home .buttons { justify-content:center; }
+.joy { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:4; } .joy i { position:absolute; top:-40px; font-style:normal; font-size:1.7rem; animation:fall 4.5s ease-in forwards; } @keyframes fall { to { transform:translateY(110vh) rotate(300deg); opacity:.2; } } @media (prefers-reduced-motion:reduce) { .joy { display:none; } }
 [hidden] { display:none !important; }
 </style>
 </head>
 <body>
 <main>
-<header><div class="brand"><img src="/home.svg" alt="" width="52" height="52"><h1 id="title">Open Pet Alert</h1></div><div><button id="people" data-t="contact" hidden></button> <button id="gear" data-t="settings"></button> <button id="edit" data-t="edit" hidden></button> <button id="now" class="go" data-t="now" hidden></button></div></header>
+<header><div class="brand"><img src="/home.svg" alt="" width="52" height="52"><h1 id="title">Open Pet Alert</h1></div><div class="buttons"><button id="people" data-t="contact" hidden></button> <button id="gear" data-t="settings"></button> <button id="edit" data-t="edit" hidden></button> <button id="foundIt" hidden></button> <button id="now" class="go" data-t="now" hidden></button></div></header>
 <form id="setup" hidden novalidate>
   <div class="row">
     <label><span data-t="species"></span><select id="species"><option value="cat" data-t="cat"></option><option value="dog" data-t="dog"></option><option value="other" data-t="other"></option></select></label>
@@ -116,6 +131,13 @@ a.button { display:inline-block; border:1px solid var(--go); border-radius:8px; 
   <p id="shareNote" role="status" hidden></p>
   <div class="buttons"><button type="button" class="go" id="shareSend" data-t="shareSend"></button></div>
 </dialog>
+<dialog id="viewer" aria-labelledby="viewTitle">
+  <div id="viewTop"><div><strong id="viewTitle"></strong><span class="soft" id="viewInfo"></span></div><span class="soft" id="viewCount"></span><button type="button" id="viewShut" data-t="closeBox"></button></div>
+  <div id="viewStage"></div>
+  <div id="viewBottom"><div id="zoomBox"><button type="button" id="zoomOut">−</button><output id="zoomNow"></output><button type="button" id="zoomIn">+</button></div><button type="button" id="viewBeside" aria-pressed="false"></button><button type="button" id="viewNo"></button><a class="button" id="viewOpen" target="_blank" rel="noopener noreferrer" data-t="open"></a></div>
+</dialog>
+<dialog id="sureHome" aria-labelledby="homeAsk"><h2 id="homeAsk"></h2><p id="homeAsk2"></p><div class="buttons"><button type="button" class="go" id="homeYes" data-t="homeYes"></button><a class="button" id="homeOpen" target="_blank" rel="noopener noreferrer" data-t="open"></a><button type="button" id="homeNo" data-t="homeNo"></button></div><p><button type="button" class="quiet" id="homeSad" data-t="homeSad"></button></p></dialog>
+<section id="home" hidden></section>
 <section id="results" hidden>
   <div class="when"><p id="state" role="status"></p><label><span data-t="every"></span><select id="hours"></select></label></div>
   <div class="panel" id="status">
@@ -158,6 +180,11 @@ en: { species:'What kind of pet did you lose?', cat:'A cat', dog:'A dog', other:
  to:'To', noMail:'No email address known: copy the message into their contact form, or use it as notes for your call.', hidden:n=>`${n} addresses, hidden from each other`, owner:'Your name', yourPhone:'Your phone number', marks:'What makes it easy to recognise', marksHint:'Collar, scar, white paws, shy…', theMessage:'Message', attach:'Add a photo to your email. Click one to save it:', openMail:'Open in my email app', copy:'Copy the message', copyTo:'Copy the address', copied:'Copied ✓', reset:'Start again from the template', closeBox:'Close',
  mail:{ pet:{ cat:'cat', dog:'dog', other:'pet' }, subject:(pet, name, place)=>`Lost ${pet}${name && ` "${name}"`} - ${place}`, body:(kind, v)=>[`Hello,`, `My ${v.pet}${v.name && `, ${v.name},`} has been missing${v.date && ` since ${v.date}`} near ${v.place}.`, v.marks && `How to recognise my pet: ${v.marks}`,
   { vet:'Has anyone brought in or told you about a similar animal? If so, could you please check for a microchip or tattoo and call me? Could you also show this notice to your team or in your waiting room?', shelter:'Have you taken in a similar animal, or could you please call me if one arrives? Could you also keep this notice with your lost pet reports?', hall:'Has a similar animal been reported or picked up in your area, alive or not? Could you also tell me which pound or service handles stray animals for you, and pass this on to the staff who work outside?' }[kind], `You can reach me at any time: ${v.phone || '[phone number]'}`, `Thank you very much for your help.`, v.owner].filter(Boolean).join('\n\n') },
+ zoom:'See larger', beside:n=>`Compare with ${n}`, zoomIn:'Zoom in', zoomOut:'Zoom out', prev:'Previous photo', next:'Next photo', myPet:n=>`${n}, your pet`, thisOne:'Listing', ofN:(i,n)=>`${i} / ${n}`, viewHelp:'Wheel, pinch or double-click to zoom. Arrows for the other photos. C to compare.',
+ foundIt:n=>`I found ${n}!`, itsMine:n=>`It's ${n}!`, homeAsk:n=>`Is ${n} back with you?`, homeAsk2:'If not yet, open the listing and contact the person who wrote it: do it now, minutes count. Come back here once you are together again.', homeAsk3:'The searches will stop. You can start them again at any time.', homeYes:'Yes, home at last', homeNo:'Not yet',
+ homeSad:'The search is over, but the news is sad', sadTitle:'We are so sorry', sadText:n=>`${n} was lucky to have someone who never gave up. Take care of yourself. The searches have stopped, and nothing more will be sent to you.`,
+ homeTitle:n=>`Welcome home, ${n}! 🎉`, homeText:(n,d)=>`${d > 0 ? `${d === 1 ? 'One day' : `${d} days`} of worry, and now this. ` : ''}We are so happy for you both. We wish you and ${n} a long and happy life together.`, homeTodo:'Two small things worth doing now: have the microchip checked and its phone number updated, and tell everyone who was looking that the search is over.',
+ homeHelp:'And if one day you meet a lost animal…', homeWhere:(a,n)=>[`Report it on `, a, n ? `: that is where ${n} was found. ` : ': it is one of the places people near you look at. ', 'Someone, somewhere, is searching the way you did.'], homeCoffee:'Open Pet Alert is free and stays free. If it helped, and only if you feel like it, you can buy its author a coffee.', coffee:'☕ Buy a coffee', homeAgain:n=>`Search for ${n} again`, homeNew:'Search for another pet',
  open:'See the listing', no:'Not my pet', back:'Put back', noPhoto:'No photo', pending:'Not compared yet', failed:'Could not compare, please look yourself', score:s=>`Resemblance: ${s}/100`, title:n=>`Looking for ${n}`,
  ePhoto:'Add at least one photo, or untick AI sorting.', ePlace:'Pick a town from the list.', eMany:n=>`${n} photos at most. The first ones were added, the others were not.`, picked:n=>`The AI compares the ${n} photos marked ✓. Click another one to use it instead: best are the face from the front and both sides, in daylight.`, pick:'Use this photo', eImage:'This image could not be read. Try a JPG or PNG.', eOther:'That did not work. Check your connection and try again.', remove:'Remove', settings:'Settings', back2:'Back', language:'Language', version:'Version', look:'Check for updates', looking:'Checking…', upToDate:'You have the latest version.', available:v=>`Version ${v} is available.`, update:'Update now', step:(n, of)=>`Step ${n} of ${of}:`, steps:{ prepare:'getting the installer', engine:'downloading OpenCode, about 130 MB', download:'downloading the new version', install:'installing', restart:'restarting the app' }, updateFailed:v=>`The update failed. You still have version ${v}.`, updateAgain:'Please try again, or run the install command again.', changelog:'Changelog', reason:r=>`Reason: ${r}`, updated:v=>`Updated to version ${v}`, ok:'OK', noNet:'Could not check. Look at your connection and try again.',
  uninstall:'Uninstall', uninstallHelp:'Removes the app, its automatic checks, your photos and the results from this computer. An OpenCode you had installed yourself is kept.', sure:'Delete everything and uninstall?', yes:'Yes, uninstall', cancel:'Cancel', gone:'Open Pet Alert is uninstalled. You can close this page.', searching:'Searching…', noPlace:'No place found. Try the town with its region or country.' },
@@ -186,6 +213,11 @@ fr: { species:'Quel animal as-tu perdu ?', cat:'Un chat', dog:'Un chien', other:
  to:'À', noMail:"Pas d'adresse e-mail connue : copie le message dans leur formulaire de contact, ou sers-t'en comme aide-mémoire pour appeler.", hidden:n=>`${n} adresses, invisibles entre elles`, owner:'Ton nom', yourPhone:'Ton numéro de téléphone', marks:'Ce qui permet de le reconnaître', marksHint:'Collier, cicatrice, pattes blanches, craintif…', theMessage:'Message', attach:'Ajoute une photo à ton e-mail. Clique pour en enregistrer une :', openMail:'Ouvrir dans ma messagerie', copy:'Copier le message', copyTo:"Copier l'adresse", copied:'Copié ✓', reset:'Repartir du modèle', closeBox:'Fermer',
  mail:{ pet:{ cat:'chat', dog:'chien', other:'animal' }, subject:(pet, name, place)=>`${pet[0].toUpperCase()}${pet.slice(1)} perdu${name && ` « ${name} »`} - ${place}`, body:(kind, v)=>['Bonjour,', `Mon ${v.pet}${v.name && ` ${v.name}`} a disparu${v.date && ` le ${v.date}`} près ${/^[aeiouyhàâéèêëîïôœ]/i.test(v.place) ? "d'" : 'de '}${v.place}.`, v.marks && `Pour le reconnaître : ${v.marks}`,
   { vet:"Vous a-t-on apporté ou signalé un animal ressemblant ? Si oui, pourriez-vous vérifier sa puce ou son tatouage et m'appeler ? Pourriez-vous aussi transmettre cet avis à votre équipe ou l'afficher en salle d'attente ?", shelter:"Avez-vous recueilli un animal ressemblant, ou pourriez-vous m'appeler s'il en arrive un ? Pourriez-vous aussi garder cet avis avec vos signalements d'animaux perdus ?", hall:"Un animal ressemblant a-t-il été signalé ou ramassé sur votre commune, vivant ou non ? Pourriez-vous aussi m'indiquer la fourrière ou le service chargé des animaux errants, et transmettre cet avis aux agents qui travaillent dehors ?" }[kind], `Je suis joignable à tout moment au : ${v.phone || '[numéro de téléphone]'}`, 'Merci beaucoup pour votre aide.', v.owner].filter(Boolean).join('\n\n') },
+ zoom:'Voir en grand', beside:n=>`Comparer avec ${n}`, zoomIn:'Agrandir', zoomOut:'Réduire', prev:'Photo précédente', next:'Photo suivante', myPet:n=>`${n}, ton animal`, thisOne:'Annonce', ofN:(i,n)=>`${i} / ${n}`, viewHelp:'Molette, pincement ou double-clic pour zoomer. Flèches pour les autres photos. C pour comparer.',
+ foundIt:n=>`J'ai retrouvé ${n} !`, itsMine:n=>`C'est ${n} !`, homeAsk:n=>`${n} est de retour avec toi ?`, homeAsk2:"Si ce n'est pas encore le cas, ouvre l'annonce et contacte tout de suite la personne qui l'a écrite : chaque minute compte. Reviens ici quand vous serez réunis.", homeAsk3:'Les recherches vont s\'arrêter. Tu peux les reprendre à tout moment.', homeYes:'Oui, enfin à la maison', homeNo:'Pas encore',
+ homeSad:'La recherche est finie, mais la nouvelle est triste', sadTitle:'On est vraiment désolés', sadText:n=>`${n} a eu la chance d'avoir quelqu'un qui n'a jamais abandonné. Prends soin de toi. Les recherches sont arrêtées, et tu ne recevras plus rien.`,
+ homeTitle:n=>`Bienvenue à la maison, ${n} ! 🎉`, homeText:(n,d)=>`${d > 0 ? `${d === 1 ? 'Un jour' : `${d} jours`} d'inquiétude, et maintenant ça. ` : ''}On est tellement heureux pour vous deux. On vous souhaite, à toi et à ${n}, une longue et belle vie ensemble.`, homeTodo:"Deux petites choses utiles maintenant : fais vérifier sa puce et le numéro de téléphone associé, et préviens tous ceux qui le cherchaient que c'est fini.",
+ homeHelp:'Et si un jour tu croises un animal perdu…', homeWhere:(a,n)=>['Signale-le sur ', a, n ? ` : c'est là que ${n} a été retrouvé. ` : " : c'est un des endroits que les gens du coin regardent. ", "Quelqu'un, quelque part, cherche comme tu as cherché."], homeCoffee:"Open Pet Alert est gratuit et le restera. S'il t'a aidé, et seulement si tu en as envie, tu peux offrir un café à son auteur.", coffee:'☕ Offrir un café', homeAgain:n=>`Reprendre la recherche de ${n}`, homeNew:'Chercher un autre animal',
  open:"Voir l'annonce", no:"Ce n'est pas lui", back:'Remettre', noPhoto:'Pas de photo', pending:'Pas encore comparé', failed:'Comparaison impossible, regarde toi-même', score:s=>`Ressemblance : ${s}/100`, title:n=>`Recherche de ${n}`,
  ePhoto:'Ajoute au moins une photo, ou décoche le tri par IA.', ePlace:'Choisis une ville dans la liste.', eMany:n=>`${n} photos au maximum. Les premières ont été ajoutées, pas les autres.`, picked:n=>`L'IA compare les ${n} photos marquées ✓. Clique sur une autre pour l'utiliser à la place : le mieux est le visage de face et les deux côtés, en plein jour.`, pick:'Utiliser cette photo', eImage:"Cette image n'a pas pu être lue. Essaie en JPG ou PNG.", eOther:"Ça n'a pas marché. Vérifie ta connexion et réessaie.", remove:'Retirer', settings:'Réglages', back2:'Retour', language:'Langue', version:'Version', look:'Chercher une mise à jour', looking:'Recherche…', upToDate:'Tu as la dernière version.', available:v=>`La version ${v} est disponible.`, update:'Mettre à jour', step:(n, of)=>`Étape ${n} sur ${of} :`, steps:{ prepare:"récupération de l'installateur", engine:"téléchargement d'OpenCode, environ 130 Mo", download:'téléchargement de la nouvelle version', install:'installation', restart:"redémarrage de l'application" }, updateFailed:v=>`La mise à jour a échoué. Tu as toujours la version ${v}.`, updateAgain:"Réessaie, ou relance la commande d'installation.", changelog:'Liste des changements (en anglais)', reason:r=>`Raison : ${r}`, updated:v=>`Mis à jour vers la version ${v}`, ok:'OK', noNet:'Vérification impossible. Regarde ta connexion et réessaie.',
  uninstall:'Désinstaller', uninstallHelp:"Supprime l'application, ses vérifications automatiques, tes photos et les résultats de cet ordinateur. Si tu avais déjà installé OpenCode toi-même, il reste.", sure:'Tout supprimer et désinstaller ?', yes:'Oui, désinstaller', cancel:'Annuler', gone:'Open Pet Alert est désinstallé. Tu peux fermer cette page.', searching:'Recherche…', noPlace:'Aucun endroit trouvé. Essaie la ville avec sa région ou son pays.' } };
@@ -203,13 +235,13 @@ const api = async (path, method = 'GET', body) => {
 };
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const when = d => new Date(d).toLocaleString(lang, { dateStyle:'medium', timeStyle:'short' });
-let drawnSites = '', useAi = true, place = null, photos = [], compared = 3, maxPhotos = 12, editing = false, inSettings = false, filled = null, installed = false, stopped = false, updating = false, version = '', drawn = '';
+let shown = [], drawnSites = '', useAi = true, place = null, photos = [], compared = 3, maxPhotos = 12, editing = false, inSettings = false, filled = null, installed = false, stopped = false, updating = false, version = '', drawn = '';
 
 function fail(message) { $('error').textContent = message; $('error').hidden = !message; }
 function drawPhotos() {
   $('thumbs').replaceChildren(...photos.map((f, i) => {
     const used = i < compared, pic = el('img', { src:`/photo/pet/${f}`, alt:`${L.photos} ${i + 1}` });
-    return el('div', { className: used ? 'used' : '' }, used ? pic : el('button', { type:'button', className:'pick', title:L.pick, ariaLabel:`${L.pick} (${i + 1})`, onclick: async () => { photos = (await api(`/api/photos/${f}/first`, 'POST')).photos; drawPhotos(); } }, pic),
+    return el('div', { className: used ? 'used' : '' }, used ? el('button', { type:'button', className:'pick large', title:L.zoom, onclick: () => openViewer({ own:photos.map(file => ({ own:true, file })), at:i }) }, pic) : el('button', { type:'button', className:'pick', title:L.pick, ariaLabel:`${L.pick} (${i + 1})`, onclick: async () => { photos = (await api(`/api/photos/${f}/first`, 'POST')).photos; drawPhotos(); } }, pic),
       ...(used ? [el('span', { textContent:'✓' })] : []),
       el('button', { type:'button', textContent:'×', ariaLabel:`${L.remove} ${i + 1}`, onclick: async () => { photos = (await api(`/api/photos/${f}`, 'DELETE')).photos; drawPhotos(); } }));
   }));
@@ -429,11 +461,101 @@ $('now').onclick = async () => { $('now').disabled = true; await api('/api/check
 function card(l, strong) {
   const note = l.status === 'done' ? L.score(l.score) : l.status === 'no-photo' || (l.status === 'pending' && !useAi) ? '' : L[l.status];
   return el('article', { className: strong ? 'match' : '' },
-    l.file ? el('img', { src:`/photo/found/${l.file}`, alt:`${l.title}, ${l.place}`, loading:'lazy' }) : el('div', { className:'none', textContent:L.noPhoto }),
-    el('div', { className:'text' }, el('strong', { textContent:`${l.title}, ${l.place}` }), el('span', { className:'soft', textContent:[l.date && new Date(`${l.date}T12:00`).toLocaleDateString(lang), l.source].filter(Boolean).join(' · ') }),
+    l.file ? el('button', { type:'button', className:'zoomable', title:L.zoom, onclick: () => openViewer(l) }, el('img', { src:`/photo/found/${l.file}`, alt:`${l.title}, ${l.place}`, loading:'lazy' })) : el('div', { className:'none', textContent:L.noPhoto }),
+    el('div', { className:'text' }, el('strong', { textContent:nameOf(l) }), el('span', { className:'soft', textContent:[l.date && new Date(`${l.date}T12:00`).toLocaleDateString(lang), l.source].filter(Boolean).join(' · ') }),
       el('span', { textContent:note }), el('span', { className:'soft', textContent:l.reason ?? '' }),
       el('div', { className:'actions' }, el('a', { href:/^https:\/\//.test(l.url) ? l.url : '#', target:'_blank', rel:'noopener noreferrer', textContent:L.open }),
-        el('button', { type:'button', textContent:l.dismissed ? L.back : L.no, onclick: async () => { await api('/api/dismiss', 'POST', { id:l.id, dismissed:!l.dismissed }); refresh(); } }))));
+        el('button', { type:'button', textContent:l.dismissed ? L.back : L.no, onclick: () => dismiss(l) }),
+        ...(l.dismissed ? [] : [el('button', { type:'button', textContent:L.itsMine(petName()), onclick: () => askHome(l) })]))));
+}
+const nameOf = l => [l.title, l.place].filter(Boolean).join(', '), petName = () => (petOf?.petName && petOf.petName !== '?' ? petOf.petName : { cat:lang === 'fr' ? 'mon chat' : 'my cat', dog:lang === 'fr' ? 'mon chien' : 'my dog', other:lang === 'fr' ? 'mon animal' : 'my pet' }[petOf?.species]);
+const dismiss = async l => { await api('/api/dismiss', 'POST', { id:l.id, dismissed:!l.dismissed }); await refresh(); };
+const webLink = u => (/^https:\/\//.test(u ?? '') ? u : '#');
+
+// ---- Photos, full screen
+/** One photo that can be zoomed and moved, with a mouse, fingers or keys. */
+function pane(src, alt, tag, { swipe = () => {}, zoomed = () => {} } = {}) {
+  const img = el('img', { src, alt, draggable:false }), box = el('div', { className:'pane' }, img, el('span', { className:'tag', textContent:tag }));
+  let k = 1, x = 0, y = 0; const fingers = new Map(); let start = null, tapped = 0;
+  const show = smooth => {
+    // Never lose the photo outside of the frame.
+    const w = box.clientWidth, h = box.clientHeight, fit = Math.min(w / (img.naturalWidth || w), h / (img.naturalHeight || h)) || 1, mx = Math.max(0, (img.naturalWidth * fit * k - w) / 2), my = Math.max(0, (img.naturalHeight * fit * k - h) / 2);
+    x = Math.min(mx, Math.max(-mx, x)); y = Math.min(my, Math.max(-my, y));
+    box.classList.toggle('soft-move', !!smooth); box.classList.toggle('near', k > 1.01); img.style.transform = `translate(${x}px, ${y}px) scale(${k})`; zoomed(k);
+  };
+  const zoom = (to, cx, cy, smooth) => {
+    const r = box.getBoundingClientRect(), px = (cx ?? r.left + r.width / 2) - r.left - r.width / 2, py = (cy ?? r.top + r.height / 2) - r.top - r.height / 2, n = Math.min(8, Math.max(1, to));
+    x = px - (px - x) * n / k; y = py - (py - y) * n / k; k = n; show(smooth);
+  };
+  box.onwheel = e => { e.preventDefault(); zoom(k * Math.exp(-Math.max(-60, Math.min(60, e.deltaY * (e.deltaMode ? 20 : 1))) / (e.ctrlKey ? 60 : 250)), e.clientX, e.clientY); };
+  const middle = () => { const p = [...fingers.values()]; return { x:p.reduce((n, q) => n + q.x, 0) / p.length, y:p.reduce((n, q) => n + q.y, 0) / p.length, far:p.length > 1 ? Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) : 0 }; };
+  box.onpointerdown = e => { if (e.button || e.target.closest('button')) return; box.setPointerCapture(e.pointerId); fingers.set(e.pointerId, { x:e.clientX, y:e.clientY }); start = { ...middle(), k, ox:x, oy:y, moved:start?.moved && fingers.size > 1, many:fingers.size > 1 }; box.classList.add('held'); };
+  box.onpointermove = e => {
+    if (!fingers.has(e.pointerId) || !start) return;
+    fingers.set(e.pointerId, { x:e.clientX, y:e.clientY }); const m = middle();
+    if (Math.hypot(m.x - start.x, m.y - start.y) > 6) start.moved = true;
+    if (start.far && m.far) { x = start.ox; y = start.oy; k = start.k; zoom(start.k * m.far / start.far, start.x, start.y); x += m.x - start.x; y += m.y - start.y; start.moved = true; show(); } else if (k > 1) { x = start.ox + m.x - start.x; y = start.oy + m.y - start.y; show(); }
+  };
+  box.onpointerup = box.onpointercancel = e => {
+    if (!fingers.delete(e.pointerId) || !start) return;
+    const s = start; if (fingers.size) { start = { ...middle(), k, ox:x, oy:y, moved:true, many:true }; return; }
+    start = null; box.classList.remove('held'); if (e.type === 'pointercancel') return;
+    const dx = e.clientX - s.x, dy = e.clientY - s.y;
+    if (k <= 1.01 && !s.many && Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) return swipe(dx < 0 ? 1 : -1);
+    if (s.moved) return;
+    // Two quick taps, or a double click.
+    if (Date.now() - tapped < 350) { tapped = 0; zoom(k > 1.01 ? 1 : 2.8, e.clientX, e.clientY, true); } else tapped = Date.now();
+  };
+  img.onload = () => show();
+  return { box, zoom: f => zoom(k * f, undefined, undefined, true), move: (dx, dy) => { x += dx; y += dy; show(true); }, reset: () => { x = y = 0; zoom(1, undefined, undefined, true); }, get k() { return k; } };
+}
+let seen = [], seenAt = 0, beside = false, mineAt = 0, panes = [];
+/** The listings as they are on the page, in the same order; or the photos of the lost pet. */
+function openViewer(l) { seen = l.own ? l.own : [...shown.filter(x => x.file)]; seenAt = Math.max(0, l.own ? l.at : seen.findIndex(x => x.id === l.id)); if (l.own) beside = false; drawViewer(); if (!$('viewer').open) $('viewer').showModal(); $('viewStage').focus?.(); }
+function drawViewer() {
+  const l = seen[seenAt]; if (!l) return $('viewer').close();
+  const own = l.own, mine = petOf?.photos ?? [], name = petName(), twin = beside && !own && mine.length, zoomed = () => { const z = Math.round((panes[0]?.k ?? 1) * 100); $('zoomNow').textContent = `${z} %`; $('zoomOut').disabled = panes.every(p => p.k <= 1.01); }, swipe = turn;
+  panes = [pane(own ? `/photo/pet/${l.file}` : `/photo/found/${l.file}`, own ? name : nameOf(l), own ? L.myPet(name) : L.thisOne, { swipe, zoomed })];
+  if (twin) {
+    mineAt = Math.min(mineAt, mine.length - 1); const p = pane(`/photo/pet/${mine[mineAt]}`, name, L.myPet(name), { swipe, zoomed });
+    if (mine.length > 1) p.box.append(el('div', { className:'mine' }, ...mine.map((f, i) => { const b = el('button', { type:'button', ariaLabel:`${name} ${i + 1}`, onclick: () => { mineAt = i; drawViewer(); } }, el('img', { src:`/photo/pet/${f}`, alt:'' })); b.setAttribute('aria-pressed', i === mineAt); return b; })));
+    panes.push(p);
+  }
+  const step = (id, sign, by, label) => el('button', { type:'button', id, className:'step', textContent:sign, title:label, ariaLabel:label, onclick: () => turn(by) });
+  $('viewStage').replaceChildren(...panes.map(p => p.box), ...(seen.length > 1 ? [step('viewPrev', '‹', -1, L.prev), step('viewNext', '›', 1, L.next)] : []));
+  $('viewTitle').textContent = own ? name : nameOf(l); $('viewInfo').textContent = own ? '' : [l.date && new Date(`${l.date}T12:00`).toLocaleDateString(lang, { dateStyle:'long' }), l.source, l.status === 'done' && L.score(l.score)].filter(Boolean).join(' · '); $('viewCount').textContent = seen.length > 1 ? L.ofN(seenAt + 1, seen.length) : '';
+  $('viewBeside').hidden = !!own || !mine.length; $('viewBeside').textContent = L.beside(name); $('viewBeside').setAttribute('aria-pressed', !!twin); $('viewNo').hidden = $('viewOpen').hidden = !!own; $('viewNo').textContent = l.dismissed ? L.back : L.no; if (!own) $('viewOpen').href = webLink(l.url);
+  for (const [id, label] of [['zoomIn', L.zoomIn], ['zoomOut', L.zoomOut]]) { $(id).title = label; $(id).ariaLabel = label; } $('viewStage').title = L.viewHelp; zoomed();
+  // The neighbours are ready before they are asked for.
+  for (const n of [1, -1]) { const x = seen[(seenAt + n + seen.length) % seen.length]; if (x) new Image().src = x.own ? `/photo/pet/${x.file}` : `/photo/found/${x.file}`; }
+}
+function turn(by) { if (seen.length > 1) { seenAt = (seenAt + by + seen.length) % seen.length; drawViewer(); } }
+$('zoomIn').onclick = () => panes.forEach(p => p.zoom(1.6)); $('zoomOut').onclick = () => panes.forEach(p => p.zoom(1 / 1.6)); $('viewShut').onclick = () => $('viewer').close();
+$('viewBeside').onclick = () => { beside = !beside; drawViewer(); };
+$('viewNo').onclick = async () => { const l = seen[seenAt]; await dismiss(l); seen = seen.filter(x => x !== l); seenAt = Math.min(seenAt, seen.length - 1); drawViewer(); };
+$('viewer').onkeydown = e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const far = panes.some(p => p.k > 1.01), go = { ArrowLeft: () => (far ? panes.forEach(p => p.move(80, 0)) : turn(-1)), ArrowRight: () => (far ? panes.forEach(p => p.move(-80, 0)) : turn(1)), ArrowUp: () => far && panes.forEach(p => p.move(0, 80)), ArrowDown: () => far && panes.forEach(p => p.move(0, -80)), '+': () => $('zoomIn').click(), '=': () => $('zoomIn').click(), '-': () => $('zoomOut').click(), 0: () => panes.forEach(p => p.reset()), c: () => !$('viewBeside').hidden && $('viewBeside').click() }[e.key];
+  if (go) { e.preventDefault(); go(); }
+};
+
+// ---- Found
+let homeWith = null;
+function askHome(l) { homeWith = l ?? null; $('homeAsk').textContent = L.homeAsk(petName()); $('homeAsk2').textContent = l ? L.homeAsk2 : L.homeAsk3; $('homeOpen').hidden = !l; if (l) $('homeOpen').href = webLink(l.url); $('sureHome').showModal(); }
+$('foundIt').onclick = () => askHome(); $('homeNo').onclick = () => $('sureHome').close();
+const over = async sad => { await api('/api/home', 'POST', { home:true, sad, id:homeWith?.id }); $('sureHome').close(); await refresh(); scrollTo(0, 0); if (!sad) joy(); };
+$('homeYes').onclick = () => over(false); $('homeSad').onclick = () => over(true);
+function joy() { const box = el('div', { className:'joy', ariaHidden:'true' }, ...Array.from({ length:28 }, (_, i) => { const e = el('i', { textContent:['🐾', '💚', '🎉', '🐾', '✨'][i % 5] }); e.style.left = `${Math.random() * 98}%`; e.style.animationDelay = `${Math.random() * 1.6}s`; return e; })); document.body.append(box); setTimeout(() => box.remove(), 6500); }
+let drawnHome = '';
+function drawHome(s) {
+  const { home } = s, key = JSON.stringify([lang, home, s.config, s.photos]); if (key === drawnHome) return; drawnHome = key;
+  const name = petName(), from = s.config.lostDate && Date.parse(`${s.config.lostDate}T12:00`), days = from ? Math.round((home.at - from) / 86_400_000) : 0, where = el('a', { href:webLink(home.where.url), target:'_blank', rel:'noopener noreferrer', textContent:home.where.name });
+  const again = el('button', { type:'button', textContent:L.homeAgain(name), onclick: async () => { await api('/api/home', 'POST', { home:false }); refresh(); } });
+  if (home.sad) return $('home').replaceChildren(...(s.photos[0] ? [el('img', { className:'face', src:`/photo/pet/${s.photos[0]}`, alt:name })] : []), el('h2', { textContent:L.sadTitle }), el('p', { textContent:L.sadText(name) }), el('div', { className:'buttons' }, again));
+  $('home').replaceChildren(...(s.photos[0] ? [el('img', { className:'face', src:`/photo/pet/${s.photos[0]}`, alt:name })] : []), el('h2', { textContent:L.homeTitle(name) }), el('p', { textContent:L.homeText(name, days) }), el('p', { className:'soft', textContent:L.homeTodo }),
+    el('div', { className:'tip' }, el('strong', { textContent:L.homeHelp }), el('p', {}, ...L.homeWhere(where, home.where.sure && name))),
+    el('p', { textContent:L.homeCoffee }), el('div', { className:'buttons' }, el('a', { className:'button', href:'https://ko-fi.com/champix', target:'_blank', rel:'noopener noreferrer', textContent:L.coffee })),
+    el('div', { className:'buttons' }, again, el('button', { type:'button', textContent:L.homeNew, onclick: () => { editing = true; refresh(); } })));
 }
 // "14:05", "tomorrow 00:26", or the full date when further away.
 function near(d) {
@@ -523,7 +645,9 @@ async function refresh() {
   drawAi(s.ai); version = s.version; installed = s.installed; $('version').textContent = version; document.title = `Open Pet Alert ${version}`; $('uninstall').disabled = !installed;
   if (!s.config) inContact = false; else { petOf = { ...s.config, photos:s.photos }; $('title').textContent = L.title(s.config.petName); }
   $('settings').hidden = !inSettings; $('contact').hidden = !inContact || inSettings; $('gear').hidden = inSettings;
-  if (inSettings || inContact) { for (const id of ['setup', 'results', 'edit', 'now', 'people']) $(id).hidden = true; return; }
+  const home = !!s.home && !editing; $('home').hidden = !home || inSettings || inContact; $('foundIt').textContent = L.foundIt(petName());
+  if (home) $('title').textContent = 'Open Pet Alert';
+  if (inSettings || inContact || home) { for (const id of ['setup', 'results', 'edit', 'now', 'people', 'foundIt']) $(id).hidden = true; if (home) drawHome(s); return; }
   const setup = !s.config || editing;
   if (setup && $('setup').hidden && !(filled && editing === filled.editing)) {
     filled = { editing };
@@ -531,7 +655,7 @@ async function refresh() {
     if (c) { $('species').value = c.species; $('name').value = c.petName; $('lost').value = c.lostDate; $('ai').checked = c.useAi; $('fb').checked = !!c.facebook; $('pages').value = (c.pages ?? []).join('\n'); choose({ name:c.place, country:c.country ?? 'FR', lat:c.lat, lng:c.lng }); }
     $('fb').onchange(); setTimeout(openMap);
   }
-  $('setup').hidden = !setup; $('results').hidden = $('edit').hidden = $('now').hidden = $('people').hidden = setup;
+  $('setup').hidden = !setup; $('results').hidden = $('edit').hidden = $('now').hidden = $('people').hidden = $('foundIt').hidden = setup;
   if (setup) return;
   filled = null;
   useAi = s.config.useAi; $('now').disabled = s.checking;
@@ -542,6 +666,7 @@ async function refresh() {
   const key = JSON.stringify([useAi, s.listings]); if (key === drawn) return; drawn = key;
   const list = s.listings.sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || (b.date ?? '').localeCompare(a.date ?? ''));
   const m = list.filter(l => !l.dismissed && l.score >= 60), r = list.filter(l => !l.dismissed && !(l.score >= 60)), g = list.filter(l => l.dismissed);
+  shown = [...m, ...r, ...g];
   $('matches').replaceChildren(...m.map(l => card(l, true))); $('rest').replaceChildren(...r.map(l => card(l))); $('gone').replaceChildren(...g.map(l => card(l)));
   $('noMatch').hidden = !!m.length; $('noOther').hidden = !!r.length; $('goneBox').hidden = !g.length;
 }

@@ -5,6 +5,8 @@ import { render } from './browser.js';
 import { get, JSON_ONLY, publicUrl } from './net.js';
 import { allowed, guard } from './robots.js';
 import { bare, decode, hasWord, parse, recipes, validRecipe } from './recipes.js';
+import { fromData, paging, proposals, roads } from './guess.js';
+import { farFrom, isPlace } from './places.js';
 import { search, SPOKEN } from './web.js';
 import { sharedRecipes } from './shared.js';
 import { log, read, write } from './store.js';
@@ -36,7 +38,7 @@ const host = url => new URL(url).hostname.replace(/^www\./, '');
 // The address of a list often names the animal.
 const KIND = /[/_-](cats?|dogs?|pets?|chats?|chiens?|gatos?|perros?|caes|katzen?|hunde?|gatti|cani|katten|honden)([/?_.-]|$)/i;
 /** One address per website, those found by several searches first. */
-export function candidates(results, known = []) {
+export function candidates(results, known = [], most = MAX_SITES) {
   const sites = new Map();
   for (const { url, title, content } of results) {
     const name = host(url);
@@ -50,7 +52,7 @@ export function candidates(results, known = []) {
     if (points > site.points) Object.assign(site, { url, points });
     sites.set(name, site);
   }
-  return [...sites.values()].sort((a, b) => b.points + b.pages / 2 - a.points - a.pages / 2).slice(0, MAX_SITES).map(({ name, url, others }) => ({ name, url, others: others.filter(o => o !== url).slice(0, 6), status: 'waiting' }));
+  return [...sites.values()].sort((a, b) => b.points + b.pages / 2 - a.points - a.pages / 2).slice(0, most).map(({ name, url, others }) => ({ name, url, others: others.filter(o => o !== url).slice(0, 6), status: 'waiting' }));
 }
 
 const KEPT = /^(class|id|href|src|title|alt|itemprop|datetime|onclick|data-[\w-]+)$/i;
@@ -286,6 +288,77 @@ export async function writeRecipe(site, cfg, { question: put, load, permitted, l
     }
   }
   return { no: 'no working recipe', calls };
+}
+
+const MAX_PAGES = 6, MAX_LOOKS = 2;
+/** Writes a recipe without any AI (see guess.js): from page to page of the website, as long as it looks like a list may be there. */
+export async function writeAlone(site, cfg, { load: download, permitted, look, step = () => {}, spoken = 'en', far = farFrom, place = isPlace }) {
+  // Each page is downloaded once, even if several recipes are tried on it.
+  const kept = new Map(), load = (url, type) => { const k = `${type} ${url}`; if (!kept.has(k)) { const p = download(url, type); p.catch(() => {}); kept.set(k, p); } return kept.get(k); };
+  const todo = [{ url: site.url, score: 9 }], seen = new Set(); let why = 'no list', looks = 0, sure = -1;
+  const because = (text, weight) => { if (weight > sure) { why = text; sure = weight; } };
+  const here = cfg.place?.split(',').map(p => bare(p).trim()).slice(0, -1).filter(p => p.length > 2) ?? [];
+  const attempt = async ({ recipe, places }, about) => {
+    let found, where;
+    const { listings, raw } = await parse(await load(recipe.search, recipe.format === 'json' ? 'data' : recipe.browser ? 'page' : undefined), recipe, cfg.species);
+    
+    for (const p of places) {
+      const values = [...new Set(p.values.filter(Boolean))], label = values.length > 1 && values[0].match(/^[\p{L} ]{2,25}:\s*/u)?.[0], f = recipe.format === 'json' ? { path: [p.key] } : { select: p.key };
+      if (label && values.every(v => v.startsWith(label))) f.replace = [label, ''];
+      const read = await parse(await load(recipe.search, recipe.format === 'json' ? 'data' : recipe.browser ? 'page' : undefined), { ...recipe, titleWords: undefined, foundWords: undefined, species: { [cfg.species]: ['all'] }, fields: { url: recipe.fields.url, place: f } }, cfg.species).catch(() => null);
+      const names = [...new Set((read?.listings ?? []).map(l => l.place).filter(Boolean))], some = [0, 1, 2, 3].map(i => names[Math.floor(i * names.length / 4)]).filter((n, i, l) => n && l.indexOf(n) === i);
+      if (!some.length) continue;
+      step({ doing: 'town' });
+      let good = 0; for (const n of some) if (await place(n, cfg.country)) good++;
+      if (good >= some.length / 2) { found = f; where = names; break; }
+    }
+    const local = here.some(h => bare(about).includes(h));
+    if (!found && !local) throw new Error('nothing tells where the animals were found');
+    let wide = false;
+    if (found) for (const n of where.slice(0, 8)) if (await far(cfg, n)) { wide = true; break; }
+    const full = { ...recipe, ...(wide ? { wide: true } : {}), fields: { ...recipe.fields, ...(found ? { place: found } : {}) } };
+    step({ doing: 'test' });
+
+    return tryRecipe(full, cfg, { load, permitted });
+  };
+  while (todo.length && seen.size < MAX_PAGES) {
+    const { url } = todo.sort((a, b) => b.score - a.score).shift();
+    if (seen.has(url)) continue;
+    seen.add(url);
+    step({ doing: 'open' });
+    let html;
+    try { if (!await permitted(url)) throw new Error('robots.txt'); html = await load(url); } catch (e) { because(e.message, 0.5); continue; }
+    let p = proposals(html, url, cfg, spoken), tries = p.list.slice(0, 4), about = p.about;
+    if (!tries.length && look && looks < MAX_LOOKS && (outline(html).repeats < 3 || p.why === 'no list')) {
+      // No list in the page: its scripts may bring it.
+      looks++; step({ doing: 'browser' });
+      try {
+        const seenPage = await look(url);
+        kept.set(`page ${url}`, Promise.resolve(seenPage.html)); for (const d of seenPage.data) kept.set(`data ${d.url}`, Promise.resolve(d.body));
+        const links = [...seenPage.html.matchAll(/href=["']([^"']+)/gi)].map(m => m[1]);
+        p = proposals(seenPage.html, url, cfg, spoken);
+        tries = [...fromData(seenPage.data, url, cfg, spoken, links), ...p.list.slice(0, 4).map(t => ({ ...t, recipe: { ...t.recipe, browser: true } }))];
+        about = p.about;
+      } catch (e) { log(`${site.name}: ${e.message}`); }
+    }
+    if (!tries.length) because(p.why, p.why === 'no list' ? 0 : 1);
+    for (const t of tries) {
+      try {
+        let { recipe, listings } = await attempt(t, about);
+        const next = recipe.format === 'html' && !recipe.browser && paging(p.root, url);
+        if (next) {
+          // More pages, if the second one really brings others.
+          const at = n => next.replace('{page}', n), more = async n => (await permitted(at(n)) ? parse(await load(at(n)), recipe, cfg.species).catch(() => null) : null);
+          const [one, two] = [await more(1).catch(() => null), await more(2).catch(() => null)];
+          if (one?.count && two?.listings.some(l => !listings.some(x => x.url === l.url))) recipe = { ...recipe, search: next, pages: 4 };
+        }
+        return { recipe, listings };
+      } catch (e) { because(e.message, 2); log(`${site.name}: ${cut(e.message, 200)}`); }
+    }
+    for (const r of roads(p.root, url, p.words, cfg).slice(0, 5)) if (r.score > 1) todo.push(r);
+    if (seen.size === 1) for (const o of site.others ?? []) todo.push({ url: o, score: 2 });
+  }
+  return { no: cut(why, 160) };
 }
 
 const keyOf = cfg => JSON.stringify([cfg.species, cfg.lat.toFixed(2), cfg.lng.toFixed(2)]);

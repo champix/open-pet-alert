@@ -37,7 +37,7 @@ async function open(url, { permitted = async () => true, timeoutMs = 40_000 } = 
   if (!publicUrl(url)) throw new Error('address refused');
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'opa-browser-')), end = Date.now() + timeoutMs;
   const child = spawn(exe, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', '--disable-extensions',
-    '--disable-sync', '--disable-background-networking', '--disable-gpu', '--mute-audio', '--window-size=1280,2400', 'about:blank'], { stdio: 'ignore', windowsHide: true });
+    '--disable-sync', '--disable-background-networking', '--disable-gpu', '--mute-audio', '--window-size=1280,2400', 'about:blank'], { stdio: 'ignore', windowsHide: true, detached: process.platform !== 'win32' });
   let failed; child.on('error', e => { failed = e; });
   let ws, send;
   try {
@@ -53,8 +53,8 @@ async function open(url, { permitted = async () => true, timeoutMs = 40_000 } = 
     const waiting = new Map(); send = (method, params = {}) => new Promise((ok, no) => { waiting.set(++id, [ok, no]); ws.send(JSON.stringify({ id, method, params })); });
     ws.onclose = () => { for (const [, no] of waiting.values()) no(new Error('the browser closed')); };
     const own = new URL(url).hostname, site = own.replace(/^www\./, ''), ours = u => { const h = publicUrl(u) && new URL(u).hostname; return !!h && (h === site || h.endsWith(`.${site}`)); };
-    ws.onmessage = async ({ data }) => {
-      const m = JSON.parse(data), p = m.params;
+    ws.onmessage = async ({ data: message }) => {
+      const m = JSON.parse(message), p = m.params;
       if (m.id) { const [ok, no] = waiting.get(m.id) ?? []; waiting.delete(m.id); if (m.error) no?.(new Error(m.error.message)); else ok?.(m.result); return; }
       if (m.method === 'Fetch.requestPaused') {
         const to = publicUrl(p.request.url);
@@ -80,7 +80,7 @@ async function open(url, { permitted = async () => true, timeoutMs = 40_000 } = 
     if (errorText) throw new Error(errorText);
     // Ready once nothing has been downloaded for a while; some pages never stop, so not for ever.
     const start = Date.now();
-    while (!(loaded && !busy.size && Date.now() - quiet > 1500) && Date.now() - start < 25_000) { late(); await sleep(200); }
+    while (!(loaded && !busy.size && Date.now() - quiet > 1500) && Date.now() - start < 15_000) { late(); await sleep(200); }
     if (status >= 400) throw new Error(`HTTP ${status}`);
     const { result } = await send('Runtime.evaluate', { expression: 'document.documentElement.outerHTML', returnByValue: true });
     return { html: String(result.value ?? '').slice(0, 12_000_000), data };
@@ -88,7 +88,8 @@ async function open(url, { permitted = async () => true, timeoutMs = 40_000 } = 
     // Asked politely first: on some computers the program we started is only a launcher.
     if (send && ws?.readyState === 1) await Promise.race([send('Browser.close').catch(() => {}), sleep(2000)]);
     ws?.close(); if (child.exitCode === null) await Promise.race([new Promise(ok => child.once('exit', ok)), sleep(1500)]);
-    child.kill();
+    // On Linux and macOS it has a group of its own, so that nothing it started stays behind.
+    try { process.platform === 'win32' ? child.kill() : process.kill(-child.pid, 'SIGKILL'); } catch { /* already gone */ }
     if (child.exitCode === null && !failed) await Promise.race([new Promise(ok => child.once('exit', ok)), sleep(3000)]);
     // Its helpers stop a moment after it.
     for (let i = 0; i < 10 && fs.existsSync(profile); i++) try { fs.rmSync(profile, { recursive: true, force: true }); } catch { await sleep(300); }

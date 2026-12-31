@@ -98,3 +98,13 @@ export async function farFrom(cfg, place, find = searchPlaces, regions = find ==
   const found = spots.get(key);
   return found.length > 0 && !found.some(near);
 }
+
+const plain = s => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+/** Is this text the name of a place of this country? Its name must be written in it: the map service also answers with places that only look alike. */
+export async function isPlace(text, country, find = searchPlaces) {
+  const name = String(text).replace(/\s+/g, ' ').trim().slice(0, 80);
+  if (name.length < 3) return false;
+  if (find === searchPlaces) await new Promise(ok => setTimeout(ok, 1000));
+  const parts = plain(name).split(/[^\p{L}\p{N}' -]+/u).map(p => p.replace(/\d/g, '').trim());
+  return (await find(name, 'en').catch(() => [])).some(p => p.country === country && p.name.split(', ').slice(0, -1).some(n => parts.includes(plain(n)) || (plain(n).length > 4 && plain(name).includes(plain(n)))));
+}
