@@ -591,6 +591,21 @@ test('adapters: adoption ads and very old lists are refused', async () => {
   await expect(run(n => `Found ${n}`, 400)).rejects.toThrow('too old');
 });
 
+test('the pet is back: the searches stop, and the website that helped is thanked', async () => {
+  fresh(CFG);
+  write('listings', { a: { id: 'a', source: 'helped.example', url: 'https://helped.example/1', status: 'done' }, b: { id: 'b', source: 'busy.example', status: 'done' }, c: { id: 'c', source: 'busy.example', status: 'done' } });
+  write('state', { sites: { 'helped.example': { links: [{ url: 'https://pets.helped.example/found?page=1' }] } } });
+  const say = body => fetch(`${base}/api/home`, { method: 'POST', headers: { Cookie: cookie, Origin: base }, body: JSON.stringify(body) });
+  const seen = async () => (await (await fetch(`${base}/api/status`, { headers: { Cookie: cookie } })).json()).home;
+  expect(await seen()).toBeUndefined();
+  await say({ home: true, id: 'a' });
+  expect(await seen()).toMatchObject({ sad: false, where: { name: 'helped.example', sure: true, url: 'https://pets.helped.example/' } });
+  await check({ all: true }); expect(fake.events).toEqual([]); // no website is read any more
+  await say({ home: true, sad: true });
+  expect(await seen()).toMatchObject({ sad: true, where: { name: 'busy.example', sure: false } });
+  for (const f of ['config', 'state', 'listings', 'home']) fs.rmSync(path.join(home, 'data', `${f}.json`), { force: true });
+});
+
 test('an AI account of your own: tried first, kept secret, with its own pause', async () => {
   const A = await import('../src/account.js');
   const call = (method, body) => fetch(`${base}/api/ai`, { method, headers: { Cookie: cookie, Origin: base }, body: body && JSON.stringify(body) });

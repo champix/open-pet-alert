@@ -13,7 +13,7 @@ import { sharedRecipes } from './shared.js';
 import { log, read, write } from './store.js';
 
 export { allowed };
-const DAY = 86_400_000, KEEP_MS = 30 * DAY;
+const DAY = 86_400_000, KEEP_MS = 30 * DAY, RETRY_MS = 2 * DAY;
 const MAX_SITES = 18, ENOUGH = 4, PLENTY = 8, TOGETHER = 3, MAX_CALLS = 16, TRIES = 4, ANSWER_MS = 120_000;
 // Behind a login, or not lists of found pets.
 const NOT_THESE = /(^|\.)(facebook|instagram|nextdoor|reddit|youtube|tiktok|twitter|x|linkedin|pinterest|wikipedia|amazon|google|yelp|apple)\.[a-z.]+$/;
@@ -458,7 +458,7 @@ export async function discover(cfg, lang, { useAi = true, alone = true, broken =
   const readable = () => state.sites.filter(s => s.status === 'read').length;
   // First without any AI: free, private, and enough for most lists. Several websites at the same time.
   if (alone) {
-    const spoken = spokenIn(cfg, lang), todo = state.sites.filter(s => s.status === 'waiting' && !s.tried), all = todo.length; let started = 0;
+    const spoken = spokenIn(cfg, lang), todo = state.sites.filter(s => s.status === 'waiting' && !(Date.now() - s.tried < RETRY_MS)), all = todo.length; let started = 0;
     await Promise.all(Array.from({ length: TOGETHER }, async () => {
       while (todo.length && !stop() && readable() < PLENTY) {
         const site = todo.shift(), step = { name: site.name, n: ++started, of: all, alone: true };

@@ -54,7 +54,7 @@ function homecoming() {
 /** Local websites found on the web, without their recipes. */
 function localSites() {
   const cfg = read('config', null), s = cfg?.ready ? local(cfg) : {};
-  return { step: checkRunning() ? s.step : undefined, sites: (s.sites ?? []).map(({ name, url, status: state, shared }) => ({ name, url, status: state, shared: !!shared, canShare: relayOpen && !shared && !!shareable(name) })) };
+  return { step: checkRunning() ? s.step : undefined, sites: (s.sites ?? []).map(({ name, url, status: state, shared, why }) => ({ name, url, why, status: state, shared: !!shared, canShare: relayOpen && !shared && !!shareable(name) })) };
 }
 
 let relayOpen = false;
