@@ -764,6 +764,15 @@ test('places: towns are known without asking anyone, even inside a sentence or a
   expect((await townsLike('bristol, uk', [], 'en')).length + (await townsLike('Bristol, United Kingdom', [], 'en')).length).toBeGreaterThan(0);
   expect((await townsLike('Springfield, IL', ['US'], 'en'))[0].name).toContain('Illinois'); expect(await townsLike('zzzzqq', [], 'en')).toEqual([]);
   expect((await townNear(53.8, -1.55, ['GB'], 'en')).name).toContain('United Kingdom'); expect(await townNear(0, -30, ['GB'], 'en')).toBeNull();
+  // Anywhere in the world, whatever the language of the browser.
+  for (const [lat, lng, country, name] of [[40.4168, -3.7038, 'ES', 'Madrid'], [36.74, -5.16, 'ES', 'Ronda'], [28.1, -15.42, 'ES', 'Palmas'], [-33.87, 151.21, 'AU', 'Sydney'], [35.68, 139.7, 'JP', ''], [-16.5, -68.15, 'BO', 'La Paz'], [-17.8, 177.42, 'FJ', 'Nadi'], [43.34, -1.79, 'ES', 'Ir']]) {
+    const p = await townNear(lat, lng, [], 'fr'); expect([lat, p?.country]).toEqual([lat, country]); expect(p.name).toContain(name);
+  }
+  for (const [said, country, name] of [['Madrid', 'ES', 'Madrid'], ['Séville', 'ES', 'Sevilla'], ['ronda', 'ES', 'Ronda'], ['barcelo', 'ES', 'Barcelona'], ['Madrid, Espagne', 'ES', 'Madrid'], ['Espagne', 'ES', 'Madrid'], ['Lisbonne', 'PT', 'Lisbo'], ['Sydney', 'AU', 'Sydney'], ['Paris', 'FR', 'Paris'], ['Rennes', 'FR', 'Rennes']]) {
+    // A name known in several countries, or only begun: the town is among the first to choose from.
+    const p = (await townsLike(said, [], 'fr')).slice(0, /^(ronda|barcelo)$/.test(said) ? 3 : 1).find(t => t.country === country);
+    expect([said, p?.country]).toEqual([said, country]); expect(p.name).toContain(name);
+  }
   const { foreign } = await import('../src/places.js'), es = await towns('ES');
   expect(['Avellaneda, AR', 'La Paz — Bolivia', 'Madrid, ES', 'Madrid, España', 'Girona, Cataluña'].map(t => foreign(t, 'ES', es))).toEqual([true, true, false, false, false]);
   expect(['Paris, TX', 'Atlanta, Georgia', 'Paris, France'].map(t => foreign(t, 'US', us))).toEqual([false, false, true]);

@@ -73,7 +73,7 @@ export async function searchRegions(name, country) {
     .map(({ properties: p, geometry: g }) => ({ country, lat: g.coordinates[1], lng: g.coordinates[0], box: p.extent }));
 }
 
-const plain = s => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’`]/g, "'").replace(/\bsaint(e?)\b/g, 'st$1').replace(/[\s-]+/g, ' ').trim();
+export const plain = s => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’`]/g, "'").replace(/\bsaint(e?)\b/g, 'st$1').replace(/[\s-]+/g, ' ').trim();
 /** A county is part of its region. */
 const inRegion = (spot, code) => spot.region === code || spot.region.startsWith(`${code}/`);
 const kmBetween = (a, b) => Math.hypot(a.lat - b.lat, (a.lng - b.lng) * Math.cos(a.lat * Math.PI / 180)) * 111;
@@ -100,17 +100,23 @@ export function parseTowns(text) {
   }
   return { names, areas, regions };
 }
+/** A file of towns/, or null. */
+async function townFile(name) {
+  for (const dir of [path.join(APP, 'towns'), path.join(DATA, 'towns')]) try { return fs.readFileSync(path.join(dir, name), 'utf8'); } catch { /* not here yet */ }
+  if (process.env.OPA_OFFLINE_RECIPES) return null;
+  try {
+    const text = await get(`${TOWNS_URL}/${name}`, 'text', { tries: 2, waitMs: 1000 });
+    fs.mkdirSync(path.join(DATA, 'towns'), { recursive: true }); fs.writeFileSync(path.join(DATA, 'towns', name), text);
+    return text;
+  } catch { return null; }
+}
 const loaded = new Map();
 export function towns(country) {
   if (!/^[A-Z]{2}$/.test(country ?? '')) return Promise.resolve(null);
   if (!loaded.has(country)) loaded.set(country, (async () => {
-    for (const dir of [path.join(APP, 'towns'), path.join(DATA, 'towns')]) try { return parseTowns(fs.readFileSync(path.join(dir, `${country}.txt`), 'utf8')); } catch { /* not here yet */ }
-    if (process.env.OPA_OFFLINE_RECIPES) return null;
-    try {
-      const text = await get(`${TOWNS_URL}/${country}.txt`, 'text', { tries: 2, waitMs: 1000 });
-      fs.mkdirSync(path.join(DATA, 'towns'), { recursive: true }); fs.writeFileSync(path.join(DATA, 'towns', `${country}.txt`), text);
-      return parseTowns(text);
-    } catch { loaded.delete(country); return null; }
+    const text = await townFile(`${country}.txt`);
+    if (text) return parseTowns(text);
+    loaded.delete(country); return null;
   })());
   return loaded.get(country);
 }
@@ -160,25 +166,71 @@ export function townIn(text, land) {
 
 const WHERE = { en: ['GB', 'US', 'CA', 'AU', 'NZ', 'IE'], fr: ['FR', 'BE', 'CH'] };
 const called = (t, country, land, lang) => { const [state, county] = t.region.split('/'); return [...new Set([t.name, county && land.regions.get(t.region), land.regions.get(state), new Intl.DisplayNames([lang], { type: 'region' }).of(country)])].filter(Boolean).join(', '); };
+// Which countries to look in (towns/world-*.txt, made by tools/world.mjs), so that nobody is limited to the countries of their language.
+const world = new Map();
+function worldFile(name) {
+  if (!world.has(name)) world.set(name, townFile(name).then(text => { if (!text) world.delete(name); return text ?? ''; }));
+  return world.get(name);
+}
+/** Countries with a town in the squares of one degree around this spot. */
+async function countriesNear(lat, lng) {
+  const text = `\n${await worldFile('world-near.txt')}`, out = new Set(), wide = NEAR_KM / 111 / Math.max(0.05, Math.cos(lat * Math.PI / 180));
+  for (let a = Math.floor(lat - NEAR_KM / 111); a <= Math.floor(lat + NEAR_KM / 111); a++) for (let o = Math.floor(lng - wide); o <= Math.floor(lng + wide); o++) {
+    const key = `\n${a},${((o + 180) % 360 + 360) % 360 - 180}\t`, at = text.indexOf(key);
+    if (at >= 0) for (const c of text.slice(at + key.length, text.indexOf('\n', at + 1)).split(' ')) out.add(c);
+  }
+  return [...out];
+}
+/** One file per first letter: a search only downloads what it needs. */
+export const namesFile = name => `world-names-${/^[a-z]/.test(name) ? name[0] : '0'}.txt`;
+/** Countries with a town of this name first, then those where a name starts like this; those where it is a large town come first. */
+async function countriesCalled(name) {
+  const text = name ? await worldFile(namesFile(name)) : '', best = new Map();
+  // The lines are in order: find the first one by halves.
+  let low = 0, high = text.length;
+  while (low < high) { const start = text.lastIndexOf('\n', ((low + high) >> 1) - 1) + 1; if (text.slice(start, text.indexOf('\t', start)) < name) low = text.indexOf('\n', start) + 1 || text.length; else high = start; }
+  for (let at = low, n = 0; n < 3000 && name && text.startsWith(name, at); n++) {
+    const end = text.indexOf('\n', at), [said, list] = text.slice(at, end).split('\t'); at = end + 1;
+    if (said !== name && name.length < 3) continue;
+    for (const c of list.split(' ')) { const score = +c.slice(2) + (said === name ? 0 : 1e6); if (score < (best.get(c.slice(0, 2)) ?? Infinity)) best.set(c.slice(0, 2), score); }
+  }
+  return [...best].sort((a, b) => a[1] - b[1]).slice(0, 5).map(([c]) => c);
+}
 /** When the map service does not answer: the same search in the lists of towns. hints: the countries this user is likely to mean. */
 export async function townsLike(text, hints, lang) {
-  const parts = String(text).split(',').map(plain).filter(Boolean), last = parts.length > 1 && countries().get(parts.at(-1)), said = last instanceof Set ? [...last] : [], out = [];
-  if (said.length) parts.pop();
-  for (const c of said.length ? said : [...new Set([...hints, ...(WHERE[lang] ?? WHERE.en)])]) {
-    const land = await towns(c); if (!land || !parts.length) continue;
-    const at = parts.slice(1).flatMap(p => land.areas.get(p) ?? []), fits = t => !at.length || at.some(a => inRegion(t, a.code));
-    const add = (list, rank) => { for (const t of list) if (fits(t)) out.push({ rank, name: called(t, c, land, lang), country: c, lat: t.lat, lng: t.lng }); };
-    add(land.names.get(parts[0]) ?? [], 0);
-    if (parts[0].length > 2) for (const [n, list] of land.names) if (n !== parts[0] && n.startsWith(parts[0])) add(list, 1);
-    if (out.length > 200) break;
+  const parts = String(text).split(',').map(plain).filter(Boolean), last = countries().get(parts.at(-1)), said = last instanceof Set ? [...last] : [], out = [];
+  let listed = [], missing = false;
+  // A list that cannot be had: that is not the same as no town of this name.
+  const land_ = async c => { const land = await towns(c); if (!land && (said.includes(c) || listed.includes(c))) missing = true; return land; };
+  const look = async (c, rank, names) => {
+    const land = await land_(c); if (!land || !names.length) return;
+    const at = names.slice(1).flatMap(p => land.areas.get(p) ?? []), fits = t => !at.length || at.some(a => inRegion(t, a.code));
+    let n = 0; const add = (list, rank) => { for (const t of list) if (fits(t)) { n++; out.push({ rank, name: called(t, c, land, lang), country: c, lat: t.lat, lng: t.lng }); } };
+    add(land.names.get(names[0]) ?? [], rank);
+    // The largest towns come first in the lists.
+    if (names[0].length > 2) { n = 0; for (const [k, list] of land.names) { if (n > 20) break; if (k !== names[0] && k.startsWith(names[0])) add(list, 10 + rank + n); } }
+  };
+  if (said.length && parts.length > 1) for (const c of said) await look(c, 0, parts.slice(0, -1));
+  else if (parts.length) {
+    listed = await countriesCalled(parts[0]);
+    const home = [...new Set([...hints, ...(WHERE[lang] ?? WHERE.en)])], far = listed.filter(c => !home.includes(c));
+    for (const c of home) await look(c, 0, parts);
+    for (const c of far) await look(c, 1, parts);
+    // Only the name of a country: its largest towns.
+    if (said.length && !out.some(p => p.rank < 10)) for (const c of said) { const land = await land_(c); for (const [list] of [...land?.names.values() ?? []].slice(0, 200)) out.push({ rank: 2, name: called(list, c, land, lang), country: c, lat: list.lat, lng: list.lng }); }
   }
+  if (!out.length && (missing || (parts.length && !await worldFile(namesFile(parts[0]))))) throw new Error('no list of towns');
   const seen = new Set();
   return out.sort((a, b) => a.rank - b.rank).filter(p => !seen.has(p.name) && seen.add(p.name)).slice(0, 8).map(({ rank, ...p }) => p);
 }
-/** The closest town of these countries, when the map service does not answer. */
+/** The closest town, when the map service does not answer. Null at sea. */
+const NEAR_KM = 20;
 export async function townNear(lat, lng, hints, lang) {
-  let best = null;
-  for (const c of new Set([...hints, ...(WHERE[lang] ?? WHERE.en)])) { const land = await towns(c); for (const list of land?.names.values() ?? []) for (const t of list) { const km = kmBetween({ lat, lng }, t); if (km < (best?.km ?? 20)) best = { km, t, c, land }; } }
+  let best = null, missing = false;
+  const near = await countriesNear(lat, lng);
+  for (const c of new Set([...near, ...hints])) { const land = await towns(c); missing ||= !land && near.includes(c); for (const list of land?.names.values() ?? []) for (const t of list) { const km = kmBetween({ lat, lng }, t); if (km < (best?.km ?? NEAR_KM)) best = { km, t, c, land }; } }
+  // Without the lists, nobody knows: that is not the same as no town.
+  if (!best && (missing || !await worldFile('world-near.txt'))) throw new Error('no list of towns');
   return best && { name: called(best.t, best.c, best.land, lang), country: best.c, lat, lng };
 }
 

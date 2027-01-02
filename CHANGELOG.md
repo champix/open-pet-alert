@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.2
+
+- A town or a spot on the map can be chosen in any country even when the map service does not answer. Before, only France, Belgium and Switzerland were searched (or the English-speaking countries), and the page said there was no town there, for example in Spain.
+- When the lists of towns cannot be downloaded, the page says it could not check, instead of saying there is no town.
+
 ## 0.5.1
 
 - The hidden browser used for some websites no longer stays running if the app is stopped in the middle of a page.

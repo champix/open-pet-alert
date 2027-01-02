@@ -1,0 +1,5359 @@
+y barri	GB227
+y drenewydd	GB1138
+y felinheli	GB2794
+y fenni	GB967
+y fflint	GB488
+y rhondda	GB165
+y rhyl	GB500
+y trallwng	GB1618
+y xuan	CN530
+ya	CI2542
+ya an hsien	CN282
+ya an shi	CN282
+ya an shih	CN282
+ya ba dian	GB42
+ya bi	MY19
+ya bo di ka ba er	BR514
+ya bo si fu	CA46
+ya bu la ni cha	BA93
+ya bu lun ke fu	CZ343
+ya bu shi dun	AU727
+ya cang	VN11
+ya chen	DE31
+ya chi ma ta	JP427
+ya chi yoa	JP136
+ya chiang	CN1920
+ya chou	CN282
+ya chuan	JP826
+ya ci de	IR16
+ya dang si mo gen	US3250
+ya dao ding shang xia dao	JP1002
+ya de ji er	IN728
+ya dian	GR1 US250
+ya ding	YE2
+ya dun shan	US4704
+ya er ding	BR1590
+ya er ding a lai ge li	BR2954
+ya er he pan ma er di ni ya	FR1537
+ya er jia la	MD69
+ya er ni	FR1173
+ya er ta	UA101
+ya fang	US6425
+ya fang ding ya fang	JP1165
+ya fu nei	IL36
+ya ge bu a ba de	PK58
+ya ge bu si ta de	FI72
+ya ge ding na	RS29
+ya ge ha	IE99
+ya gua long	PY52
+ya hor bah ru	MY2
+ya hsien	CN177
+ya hsing	CN887
+ya hsing shih	CN887
+ya hu lu p'ao	CN448
+ya ji ma	US396
+ya ji shi	CA59
+ya jia da	ID1
+ya jiang	CN1920
+ya jiang zhen	CN1920
+ya jie	FR602
+ya k'o shih	CN640
+ya ka ai ri ke	CN2412
+ya ka lei yi	BR133
+ya ke ba	JO12
+ya ke bi na	BR480
+ya ke mei lei	HT10
+ya ke shi	CN640
+ya ke shi shi	CN640
+ya ku	FR2019
+ya la gua	BR837
+ya la la	AM27
+ya la la te	AU784
+ya lai	BE486
+ya lai de qu sheng mei da er	FR313
+ya lei de qu sheng pu li ye si	FR1755
+ya li bu	PG24
+ya li sang na cheng	US4553
+ya li shan da	BR2616
+ya li shan da cheng	US3462
+ya li shan da gang	EG2
+ya li shan da zi jue gong yuan	CA1280
+ya li shan de li fu ka	UA732
+ya li shan de li ya	RO57 US183
+ya li shan zhuo	EG2
+ya li suo wei ye he	US972
+ya long	SG23
+ya long dong	SG41
+ya lu	CN583
+ya lu hsien	CN583
+ya luo	GB443
+ya luo mei ri	CZ150
+ya luo meng gu dou	MY185
+ya luo qin	PL206
+ya luo shi da	MY25
+ya luo si la fu er	RU25
+ya luo si wa fu	PL150
+ya luo wa	TR150
+ya luo ya ye	MY289
+ya mao si	US6841
+ya mei da ba de	IN5
+ya mei li jia fu ke	US1832
+ya mei li jia na	BR135
+ya mei li jia qi	US1832
+ya mian	FR36
+ya min gong	IN5301
+ya mu su ke lei	CI9
+ya mu su ke luo	CI9
+ya mussu kor	CI9
+ya ro sla fl	RU25
+ya sang li ao di ye	FR1780
+ya sang pu fang	FR31
+ya shan shi	KR61
+ya shang	JP1469
+ya shen ji nuo	RU1096
+ya shi gu	GB725
+ya shi lan	US5537
+ya shi nan	JP1183
+ya si te lei ba si ke	HR71
+ya si te luo wei	PL555
+ya si wo	PL139
+ya song sen	PY1
+ya su ji	IR111
+ya te lan da	US42
+ya te lan ti si	ZA93
+ya wa	CN1539
+ya wa si	RU1905
+ya wei ka la	FI94
+ya wen de	CM2
+ya wo er	PL215
+ya wo li fu	UA450
+ya wo ri nuo	PL51
+ya wu	BR276
+ya xi	RO3
+ya xi te	GB76
+ya xian	CN177
+ya xing	CN887
+ya xing zhen	CN887
+ya ya	RU1208
+ya yi cai	BA41
+ya zhuang	VN11
+ya zhuang shi	VN11
+ya'ad	IL619
+ya'an	CN282
+ya'ara	IL574
+ya'bad	PS50
+ya'bud	PS50
+ya'ergenchu	CN14887
+ya'ersai	CN14888
+ya'erya	CN14889
+ya'ngan	CN14890
+ya'qub lengeh	IR1942
+ya'uko	PR17
+ya'unde	CM2
+yaaltz'unun	MX12308
+yabai	CN14556
+yabalo	ET114
+yaban	TR521
+yabanabat	TR388
+yabarak	IR1344
+yabase	JP1239
+yabaseu	RU1905
+yabasi	CM107
+yabassi	CM107
+yabayo	CI85
+yabazi	CM107
+yabe	JP1421
+yabelo	ET114
+yabeullonecheunateunisou	CZ28
+yabeune	IL36
+yabian	CN3213
+yablanitsa	BG190
+yabli guinglo	CI3531
+yabligue	CI3054
+yablochnyy	RU4249
+yablonovo	RU4946
+yablonovski	RU601
+yablonovskiy	RU601
+yablonovsky	RU601
+yabluniv	UA2115
+yablunivka	UA2719
+yablunytsia	UA2163
+yablunytsya	UA4334
+yabo	NG924
+yabojuno	PL51
+yabrasso	CI2184
+yabroud	SY41
+yabrud	SY41 PS430
+yabteclum (pueblo viejo)	MX14924
+yabteclum fraccion dos	MX9723
+yabu	JP1060
+yabucoa	PR49
+yabuki	JP1210
+yabuki machi	JP1210
+yabuko'a	PR49
+yabukoa	PR49
+yabukwewa	PR49
+yabuli	CN14557
+yabulu	AU4315
+yabune	IL36
+yabura/yabora/yabra	PT20
+yabwkwa	PR49
+yacango	PE447
+yacapitztla	MX570
+yacasse	CI231
+yacauquer	CO408
+yach	RO3 DE7902
+yacha	CN14558
+yachats	US19216
+yacheng	CN2405
+yachi	JP1199
+yachigoya	JP1591
+yachihuacaltepec	MX1554
+yachimata	JP427
+yachimata si	JP427
+yachiyo	JP136
+yachiyo si	JP136
+yachow	CN282
+yachymata chyba	JP427
+yacimiento rio turbio	AR542
+yacimientos de rio turbio	AR542
+yacimientos rio turbio	AR541
+yackandandah	AU3098
+yacochi	MX8710
+yacoeoua	CI378
+yacolt	US13545
+yacopi	CO399
+yacuanquer	CO408
+yacuiba	BO15
+yacus	PE2275
+yacy	BR3661
+yad binyamin	IL185
+yad hanna	IL443
+yad mordekhay	IL584
+yad rambam	IL346
+yadagira	IN728
+yadagiri	IN728
+yadagirigutta	IN3742
+yadamah	SA145
+yadana	TR7
+yadapazary	TR51
+yadgir	IN728
+yadgyr	IN728
+yadibikro	CI2024
+yadio	CI932
+yadkinville	US10237
+yadong	CN14561
+yadrin	RU1432
+yadyyama	TR50
+yae	JP1193
+yae hpyu twin	MM474
+yae kyaw	MM317
+yae kyaw su	MM332
+yae oke kan	MM96
+yae paw thaung	MM577
+yae tein	MM537
+yae twin kone	MM363
+yaefraeniaen	LY47
+yaego	CI3542
+yaem	KH243
+yaese	JP852
+yafa	IL19
+yafa an naseriyye	IL101
+yafa an nasirah	IL101
+yafah	IL19
+yafan	CN14562
+yaffa	IL19
+yaffo	IL19
+yaffo abongoua	CI1158
+yaffo agni	CI2433
+yaffo attie	CI2389
+yafi	IL101
+yafi kouamekro	CI2248
+yafi'a	IL101
+yafo	IL19
+yafran	LY47
+yafranian	LY47
+yafrdwn lyh bayn	CH29
+yafrin	LY47
+yafwrjnw	PL51
+yafwrwf	UA450
+yag la	CN14563
+yaga	CN14564
+yagake	JP1340
+yagare	SO47
+yagareh	SO47
+yagca	TR1697
+yagci	TR2951
+yagcilar	TR2013
+yagcı	TR2951
+yagcılar	TR2013
+yagel	IL483
+yaghwdyna	RS29
+yaghwdynh	RS29
+yaginoezue	TR1836
+yagizlar	TR2466
+yagli	TR3537
+yaglica	TR3464
+yaglidere	TR999
+yaglı	TR3537
+yaglıca	TR3464
+yaglıdere	TR999
+yagmurdere	TR4235
+yagmurlu	TR3556
+yago	MX2271
+yagodina	RS29
+yagodnoye	RU3257
+yagoli	SO47
+yagoona	AU232
+yagoori	SO47
+yagori	SO47
+yagoshima	JP1774
+yagotin	UA325
+yagou	CN14565
+yagoua	CM30
+yagry	RU529
+yagty yel	TM57
+yagtyyol	TM57
+yagua	CM30
+yaguachi	EC44
+yaguachi nuevo	EC44
+yaguacire	HN317
+yaguajay	CU68
+yaguana	HT12
+yaguara	CO571
+yaguaraparo	VE220
+yaguaron	PY52
+yaguate	DO108
+yagunovo	RU4084
+yagunovskiy	RU1813
+yagur	IL282
+yagureh	SO47
+yaguri	SO47
+yagwdyna	RS29
+yagınozu	TR1836
+yagızlar	TR2466
+yah ta hey	US20535
+yaha	TH1080
+yahaba	JP909
+yahata	JP407
+yahatanosho	JP407
+yahatasho	JP407
+yahe	CN14566
+yahiko	JP1602
+yahilnytsia	UA3131
+yahotyn	UA325
+yahring	TH189
+yahseli	TR943
+yahsihan	TR4219
+yahsiler	TR2028
+yahualica	MX709
+yahualica de gonzalez gallo	MX709
+yahud	IL74
+yahudiya	IR3 IL74
+yahudiyyah	IL74
+yahya khel	AF287
+yahyali	TR316
+yahyalı	TR316
+yai hsien	CN177
+yai t'ou	CN758
+yai t'ou chi	CN758
+yaiche	BA41
+yaidu	JP205
+yaijeu si	JP205
+yainville	FR7930
+yaipan	UZ86
+yairipok	IN5088
+yaisu	JP205
+yaita	JP741
+yaita chhi	JP741
+yaita si	JP741
+yaitsue	BA41
+yaiza	ES683
+yaizu	JP205
+yaizu chhi	JP205
+yaizu mati	JP205
+yajalon	MX579
+yajeudeu	IR16
+yajgyadaz	ID1
+yaji ye azarbayjan	AZ99
+yajia	CN14568
+yajiang	CN1920
+yajiang zhen	CN1920
+yajileu	IN728
+yajin	CN14569
+yajiwa	NG452
+yajjiru	IN728
+yajua	NG452
+yajuao	NG452
+yajy adhrbayjan	AZ99
+yak kala	TM67
+yak'airike	CN2412
+yaka	TR1668
+yaka airikecun	CN2412
+yakabasi	TR2808
+yakabası	TR2808
+yakacik	TR2071
+yakacık	TR2071
+yakage	JP1340
+yakage cho	JP1340
+yakake	JP1340
+yakakent	TR579
+yakakoey	TR3180
+yakakoy	TR3180
+yakami	JP759
+yakamia	AU2428
+yakapinar	TR1191
+yakapınar	TR1191
+yakarta	ID1
+yakasinek	TR1749
+yakasse	CI184
+yakasse akidom	CI3308
+yakasse attobrou	CI184
+yakasse feyasse	CI339
+yakasse me	CI231
+yakasseme	CI231
+yakbedougou	CI4931
+yakeshi	CN640
+yakeshi shi	CN640
+yakhini	IL586
+yakhnyky	UA2890
+yakhroma	RU1244
+yakima	US396
+yakima city	US6714
+yakima falls	US6840
+yakimovo	BG215
+yakinca	TR332
+yakivtsi	UA2153
+yakkabog' shahri	UZ212
+yakkabog‘ shahri	UZ212
+yakmky	FI314
+yako	BF25
+yakoba	NG20
+yakobseutadeu	FI72
+yakobstad	FI72
+yakobusutado	FI72
+yakoeoua	CI378
+yakokoroko	CI4069
+yakoruda	BG122
+yakosse me	CI231
+yakouakoukro	CI4320
+yakoucun	CN3017
+yakovlevka	RU2766
+yakovlevo	RU4020
+yakovlevskoye	RU972
+yakovlivka	UA2905
+yakpabo kpangbassou	CI5000
+yakpabo sakassou	CI2812
+yaksatovo	RU3578
+yakshur bod'ya	RU5308
+yakubu	NG20
+yakucheukeu	RU85
+yakumo	JP1259
+yakuplu	TR285
+yakushima	JP1411
+yakushyntsi	UA1838
+yakutasaka	RU85
+yakutat	US19760
+yakutisiki	RU85
+yakutiye	TR4220
+yakutsk	RU85
+yakutska	RU85
+yakutskoye	RU2257
+yakutsuku	RU85
+yakw	BF25
+yakwe	BF25
+yakwtsk	RU85
+yakyma	US396
+yakyma washyngtn	US396
+yakymivka	UA503
+yakymove	UA4255
+yakınca	TR332
+yala	NP4 TH59 KE289 CI637
+yalabad	IR1080
+yalaguina	NI109
+yalaha	US14901
+yalahanka	IN469
+yalahui	MX15212
+yalakdere	TR1399
+yalang	CN14570
+yalangoez	TR4221
+yalangoz	TR4221
+yalankoz	TR1651
+yalaqaq	CN2436
+yalas'yarvi	FI193
+yalchitom	MX11061
+yalcinkaya	TR1676
+yalcoc	MX15366
+yalcınkaya	TR1676
+yaldepenas	ES332
+yaldhurst	NZ461
+yalding	GB3546
+yale	US12780
+yale heights	US12359
+yalentay (san joaquin)	MX14372
+yaletown	CA542
+yaleubenpa	FI24
+yalga	RU2281
+yalgo	BF42
+yalgoo	AU4397
+yali	CO666 TR2286
+yalihueyuek	TR805
+yalihuyuk	TR805
+yalijik	GR264
+yalikavak	TR547
+yalikoey	TR1258
+yalinca	TR4222
+yalinkaya	TR3161
+yalintas	TR796
+yalizava	BY178
+yaljyr	DZ1
+yalkhoy mokhk	RU3175
+yalkoba	MX3126
+yallahs	JM35
+yallahs bay	JM35
+yallahs village	JM35
+yallal	GM179
+yallambie	AU1759
+yallingup	AU3791
+yalloba	TR150
+yallourn	AU682
+yallourn north	AU3305
+yalloveni	MD28
+yalmalyq	UZ20
+yalmanli	TR3226
+yalmanlı	TR3226
+yalniz	TR2769
+yalnizcam	TR3666
+yalnız	TR2769
+yalnızcam	TR3666
+yaloba	CI4050
+yaloke	CF23
+yaloseullabeul	RU25
+yalosovetske	UA4380
+yalouke	CF23
+yalova	TR150
+yaloven'	MD28
+yaloveni	MD28
+yaloveny	MD28
+yalovyany	MD28
+yalppanam	LK4
+yalquz aghaj	IR1115
+yalta	UA101
+yaltay	CN497
+yaltem	MX5189
+yaltzi tres lagunas	MX10632
+yaluhu	CN14571
+yalukou	CN14572
+yaluo shida	MY25
+yalutorovsk	RU573
+yaluva	TR150
+yalvac	TR227
+yalwa	TR150
+yalwfa	TR150
+yalyalup	AU2655
+yalybw	PG24
+yalyntsi	UA3978
+yalı	TR2286
+yalıhuyuk	TR805
+yalıkavak	TR547
+yalıkoy	TR1258
+yalınca	TR4222
+yalınkaya	TR3161
+yalıntas	TR796
+yam	RU3672
+yama	UA511 CI5094
+yamaaruglay	ET118
+yamaarugley	ET118
+yamabi'o	SS9
+yamabola	BG14
+yamabuki	JP1385
+yamac	TR3672
+yamachiche	CA2839
+yamacoba	TR2088
+yamacraw	US206
+yamada	JP233
+yamadamachi	JP944
+yamae	JP1925
+yamaga	JP583
+yamaga chhi	JP583
+yamaga kwmamwtw	JP583
+yamaga si	JP583
+yamagata	JP109
+yamagata shi	JP109
+yamagatashi	JP109
+yamagha	JP583
+yamaghwtshy	JP143
+yamaguchi	JP143
+yamaguchi shi	JP143
+yamaguchi si	JP143
+yamaguchishi	JP143
+yamaguma	JP877
+yamaguti	JP143
+yamakita	JP1501
+yamakita jeong	JP1501
+yamakiya	JP1402
+yamamoto	JP1406
+yamana	EC535
+yamanaka	JP1782
+yamanakako	JP1782
+yamanashi	JP796
+yamango	PE428
+yamanka	KZ142
+yamankhalinka	KZ142
+yamankhalinski	KZ142
+yamankhalinskiy	KZ142
+yamanli	TR3549
+yamanlı	TR3549
+yamanobe	JP1353
+yamanobe machi	JP1353
+yamanouchi	JP1430
+yamansu	CN14573
+yamanto	AU1545
+yamaranguila	HN44
+yamaruglay	ET118
+yamarugle	ET118
+yamarugley	ET118
+yamasa	DO60
+yamasaki	JP985
+yamashita	JP822
+yamasya	TR103
+yamata	JP1128
+yamatamachi	JP1290
+yamato	JP114
+yamato takada	JP469
+yamatohama	JP2065
+yamatokoriyama	JP349
+yamatoulo	CI3915
+yamatsuri	JP1765
+yamazakicho nakabirose	JP985
+yamba	AU1018
+yambio	SS9
+yambirno	RU4456
+yambiyo	SS9
+yambo	SA21
+yambol	BG14
+yambrasbamba	PE829
+yamburg	RU414
+yambwl	BG14
+yambyw	SS9
+yamchi	IR543
+yamchow	CN134
+yamchy	IR543
+yame	JP482
+yamen	CN14574
+yamena	TD1
+yameoseu	CA1076
+yameten	MM61
+yamethin	MM61
+yamethinn	MM61
+yamhill	US16374
+yamhsien	CN134
+yaminskoye	RU2399
+yamjal	IN3661
+yamkino	RU4360
+yamky	UA1061
+yamman	JO1
+yamnia	IL36
+yamnytsia	UA1489
+yamosukro	CI9
+yamoto	JP827
+yamousoukro	CI9
+yamoussokro	CI9
+yamoussoukro	CI9
+yamoussoukrou	CI9
+yamparaez	BO183
+yampil	UA509
+yampil'	UA770
+yampol'	UA770
+yampolis	BG14
+yamrat	NG442
+yamrytsar	IN46
+yams'ka sloboda	UA1061
+yamsa	FI77
+yamsya	FI77
+yamu	TH189
+yamucukro	CI9
+yamuki	UA1061
+yamun	PS44
+yamuna nagar	IN246
+yamuna vihar	IN4972
+yamunanagar	IN246
+yamusa	FI77
+yamusasutro	CI9
+yamussukro	CI9
+yamusukaro	CI9
+yamusukeulo	CI9
+yamusukro	CI9
+yamusukuro	CI9
+yamwsswkrw	CI9
+yamwswkrw	CI9
+yan	UY28 MY112 JP373
+yan an	CN332
+yan an bei lu	CN478
+yan an shi	CN332
+yan an xiang	CN2179
+yan ba he	AT138
+yan besar	MY112
+yan cang	JP603
+yan cheng	CN98
+yan cheng jie dao	CN1112
+yan cheng shi	CN98
+yan cheshmeh	IR1437
+yan chi bang	CN2430
+yan chu	JP536
+yan dong	CN2640
+yan dong xiang	CN2640
+yan gang	JP240
+yan gang shi	JP240
+yan gen	JP258
+yan gen shi	JP258
+yan gui	JP270
+yan guo	JP225
+yan guo shi	JP225
+yan hao fen	NL6
+yan he	CN2823
+yan he xiang	CN2823
+yan hu cheng	US118
+yan ji	CN387
+yan ji shi	CN387
+yan jia	CN707
+yan jia chang	CN2261
+yan jia jie dao	CN707
+yan jian ze	JP341
+yan jian ze shi	JP341
+yan jiang	CN208
+yan jiao si	CN2457
+yan jing	JP1457 CN1759
+yan jing zhen	CN1759
+yan kao	JP437
+yan kao shi	JP437
+yan lai ding	JP709
+yan liang	CN1114
+yan man sha	ES442
+yan mei	JP680
+yan nava	TH70
+yan nawa	TH70
+yan nei ding	JP1374
+yan ping hsien	CN662
+yan quan ding	JP1535
+yan ru	JP1208
+yan shan	CN2440
+yan shan shi	JP984
+yan shan xiang	CN2440
+yan shi	JP373
+yan ta	CN858
+yan ta khao	TH1081
+yan tai	CN22
+yan tai shi	CN22
+yan tai zhen	CN1639
+yan wan	CN2537
+yan wan xiang	CN2537
+yan wo	CN1617
+yan wo zhen	CN1617
+yan xi	CN2221
+yan xi zhen	CN2221
+yan xia	JP1487
+yan xue ping	SE11
+yan zao	JP548
+yan ze	JP1115
+yan ze ding	JP1115
+yan zhao	JP642
+yan zhi he	US5805
+yan zhou yi	KP116
+yan'an	CN332
+yan'an beilu	CN478
+yan'anxiang	CN2179
+yana	MM505 NG925
+yanac	PE1453
+yanaca	PE855
+yanacancha	PE101
+yanacocha	PE104
+yanagawa	JP455
+yanagawa chhi	JP455
+yanagawa fwkwywka	JP455
+yanagawa si	JP455
+yanagawamachi saiwaicho	JP1101
+yanaghawa	JP455
+yanahuanca	PE274
+yanahuara	PE2278
+yanahuaya	PE2279
+yanai	JP816
+yanaizu	JP1912
+yanakawa	JP1101
+yanam	IN996
+yanama	PE1070
+yanamalakuduru	IN1724
+yanamuclo	PE499
+yanan	CN332
+yanantifla	CI1942
+yanaoca	PE355
+yanaon	IN996
+yanaquihua	PE1078
+yanarsu	TR4223
+yanas	PE484
+yanase	JP1859
+yanaul	RU708
+yanayacu	EC536
+yanaz	TR2706
+yanbanpu	CN14575
+yanbei	CN14576
+yanbio	SS9
+yanbodu	CN14578
+yanboru	BG14
+yanbu	SA21
+yanbu al bahar	SA21
+yanbu'	SA21
+yanbu' al bahr	SA21
+yancang	CN14579
+yanceyville	US12487
+yancheng	CN98
+yancheng city	CN98
+yanchep	AU772
+yancher	AU772
+yanchi	CN14584
+yanchibang	CN2430
+yanchihe	CN14586
+yanchiwan	CN14587
+yanchng	CN98
+yanchong	CN14588
+yanchukan	RU5159
+yanco	AU3890
+yancuic orleans	US60
+yancun	CN14589
+yanda bayo	NG472
+yandakly	TM89
+yandang	CN14590
+yanderra	AU4446
+yandev	NG421
+yandian	CN14591
+yandina	AU2672
+yandina creek	AU4271
+yando bayo	NG472
+yandong	CN2384
+yandong xiang	CN2640
+yandoon	MM102
+yanduhe	CN14592
+yandun	MM102 CN14593
+yanduo	CN14594
+yandyki	RU3561
+yane sandanski	BG35
+yanfang	CN14595
+yanfeng	CN14596
+yanfolila	ML44
+yanfw	CN66
+yang	UY28 CN1056
+yang arwgwyh	UY28
+yang ba	CN2306
+yang ba zhen	CN2306
+yang ch'u	CN31
+yang ch'uan	CN248
+yang ch'uan chan	CN248
+yang ch'uan shih	CN248
+yang ch'un hsien	CN538
+yang cheng	CN503
+yang cheng jie dao	CN503
+yang chi t'eng	CN387
+yang chia hang	CN474
+yang chia ying	CN2011
+yang chiang	CN137
+yang chiang hsien	CN137
+yang chiao chen	CN2144
+yang chou	CN34
+yang chou shih	CN34
+yang chow fu	CN34
+yang chum noi	TH1082
+yang chun	CN538
+yang cuo gang	SG45
+yang dong	MM102
+yang fu	JP1060
+yang fu shi	JP1060
+yang gan bi	CD71
+yang ge	UY28
+yang gon	MM1
+yang gu	KR138 CN902
+yang gu ba de	UZ85
+yang guang	MM1
+yang guang dao hai tan	US2381
+yang gugun	KR138
+yang he	CN979
+yang hissar	CN1599
+yang ho	CN979
+yang ho pao	CN979
+yang hsian	CN1056
+yang hsien	CN1056
+yang jia ao	CN2676
+yang jia ba	CN1767
+yang jia ju	CN1815
+yang jia ying	CN2011
+yang jiang	CN137
+yang jiang shi	CN137
+yang jiao	CN2144
+yang jiao zhen	CN2144
+yang jyang	CN137
+yang ke dun	US3493
+yang ke si	US134
+yang ku	CN902
+yang ku hsien	CN902
+yang liu ch'ing	CN888
+yang liu ch'ing chen	CN888
+yang liu chieh	CN2423
+yang liu qing	CN888
+yang mi ding	MM61
+yang pu	CN151
+yang quan	CN248
+yang quan shi	CN248
+yang ri	CN2419
+yang ri zhen	CN2419
+yang sha	CN2760
+yang she chen	CN119
+yang she ying	CN119
+yang shi	CN2426
+yang shi zhen	CN2426
+yang shuo	CN395
+yang shuo chen	CN395
+yang shuo hsien	CN395
+yang si dui	US685
+yang si surat	TH1083
+yang si wei er	US4106
+yang talat	TH362
+yang ts'un	CN1059
+yang xi an	AM33
+yang xian	CN1056
+yang xing	CN474
+yang yong	CN2609
+yang zhou	CN34
+yang zhou shi	CN34 KR49
+yang zhou zhen	CN1056
+yang zi qian	CN2426
+yanga	UY28 MX1644
+yangala	TM67
+yangambi	CD71
+yanganbi	CD71
+yangas	PE1032
+yangba	CN2306
+yangba zhen	CN2306
+yangban	CN14597
+yangbu	CN14598
+yangcao	CN14599
+yangce	CN14600
+yangchao	CN14601
+yangcheng	CN503
+yangcheng jiedao	CN503
+yangchengzhuang	CN14604
+yangchng	CN261
+yangchow	CN34
+yangchu	CN14605
+yangchun	CN538
+yangchwan	CN248
+yangchwian si	CN248
+yangcun	CN1059
+yangdang	CN14611
+yangdeng	CN3475
+yangdenghu	CN14612
+yangdi	CN14613
+yangdian	CN3013
+yangdok	KP114
+yangdu	CN14615
+yangdun	CN14616
+yangebup	AU951
+yangezhuang	CN3010
+yangfang	CN14617
+yangfangkou	CN14618
+yangfanglin	CN14619
+yangfeng	CN14620
+yanggan	CN14622
+yanggang	CN14623
+yanggu	KR138 CN902
+yanggu'ao	CN14627
+yangguang	CN14625
+yangguo	CN14626
+yanghamby	CD71
+yanghang	CN474
+yanghe	CN979
+yanghong	CN14632
+yanghou	CN3145
+yanghtshw	CN34
+yanghu	CN14633
+yanghuxiang	CN14634
+yanghwn	MM1
+yangi bazar	TJ9
+yangi borova	UA959
+yangi buxoro	UZ36
+yangi gisar	CN1599
+yangi hisar	CN1599
+yangi kala	AF73
+yangi marg'ilon	UZ115
+yangi marg‘ilon	UZ115
+yangi mirishkor	UZ213
+yangi nishan	UZ132
+yangi nishon	UZ132
+yangi nishon shahri	UZ214
+yangi qal'ah	AF73
+yangi qal'eh	AF73
+yangi qala	AF73
+yangi qal‘ah	AF73
+yangi shahr	CN303
+yangiabad	UZ85
+yangiabod	UZ85
+yangiariq	UZ215
+yangibozor	UZ216
+yangibozor qishlog'i	UZ217
+yangier	UZ47
+yangihessar	CN1599
+yangihissai	CN1599
+yangihissar	CN1599
+yangikurgan	UZ69
+yangiobod	UZ85
+yangiqo'rg'on	UZ69
+yangiqo‘rg‘on	UZ69
+yangiqurghon	UZ69
+yangirabad	UZ110
+yangirabod	UZ110
+yangirabot	UZ110
+yangiyer	UZ47
+yangiyo'l	UZ38
+yangiyul	UZ38
+yangjang si	CN137
+yangjeou si	CN34
+yangjgvangh	MM1
+yangji	CN14635
+yangjia	CN14637
+yangjia'ao	CN2676
+yangjiaba	CN1767
+yangjiachang	CN14640
+yangjiaji	CN14641
+yangjialusanqiu	CN14642
+yangjian	CN14643
+yangjiang	CN137
+yangjiao	CN2144
+yangjiao zhen	CN2144
+yangjiaotang	CN14649
+yangjiaping	CN14650
+yangjiapo	CN3104
+yangjiapu	CN14651
+yangjiaqiao	CN14652
+yangjiayao	CN14653
+yangjiaying	CN2011
+yangjiazui	CN1815
+yangjingziwan	CN14654
+yangjinzhuang	CN3228
+yangjo shehiri	CN34
+yangju	KR49
+yangju gun	KR49
+yangju si	KR49
+yangjusi	KR49
+yangjw	KR49
+yangkang	CN14655
+yangkou	CN14656
+yangku	CN31
+yangkung	MM1
+yangkwan	CN248
+yangla	CN14658
+yanglang	CN14659
+yangli	CN14660
+yanglin	CN14661
+yangling	CN14664
+yanglingou	CN14666
+yanglinjie	CN14667
+yanglinqiao	CN14668
+yanglinshi	CN14669
+yanglinwei	CN14670
+yanglinzhai	CN14671
+yangliu	CN14672
+yangliugou	CN3472
+yangliujie	CN2423
+yangliuqing	CN888
+yangliuwan	CN14673
+yanglong	CN3157
+yangloudong	CN14674
+yanglu	CN14675
+yangluozhou	CN14677
+yangmadao	CN14678
+yangmaogong	CN14679
+yangmei	CN14680
+yangmen	CN14682
+yangmiao	CN14683
+yangming	CN14685
+yangmingbu	CN14687
+yangmulinzi	CN14688
+yango	CI2473
+yangon	MM1
+yangon pauk	MM369
+yangon rubber chan	MM296
+yangong	CN14689
+yangor	NR4
+yangp'yong	KR70
+yangp'yongumnae	KR70
+yangping	CN3403
+yangpingguan	CN14694
+yangpu	CN151
+yangpyeong	KR70
+yangpyeong gun	KR70
+yangqianhe	CN14695
+yangqiao	CN14696
+yangqiaodian	CN14698
+yangqing	CN14699
+yangqitan	CN14700
+yangquan	CN248
+yangquan shi	CN248
+yangri	CN2419
+yangri zhen	CN2419
+yangsa	KR301
+yangsan	KR28
+yangsansi	KR28
+yangsha	CN2760
+yangshan	CN14701
+yangshe	CN119
+yangshi	CN2426
+yangshi zhen	CN2426
+yangshu	CN14705
+yangshufang	CN14706
+yangshuo	CN395
+yangsi	CN14707
+yangso	CN395
+yangso hsien	CN395
+yangsong	CN14708
+yangtan	CN14709
+yangtian	CN14711
+yangting	CN14712
+yangtlad	TH362
+yangtou	CN3340
+yangtsjou	CN34
+yangtun	CN1251
+yangtzehsien	CN512
+yanguan	CN1365
+yanguas	ES5851
+yanguas de eresma	ES5270
+yanguileu	CI2295
+yanguna	MM1
+yangusutaun	US685
+yangwang	CN14714
+yangwei	CN14715
+yangwn	MM1
+yangxi	CN14716
+yangxia	CN14723
+yangxian	CN1056
+yangxiang	CN14724
+yangxin	CN14726
+yangxing	CN14727
+yangxipu	CN14728
+yangxoi	CN14729
+yangxu	CN14730
+yangxunqiao	CN14731
+yangye	CN14732
+yangying	CN14733
+yangyong	CN2609
+yangyu	CN14735
+yangyuan	CN14737
+yangzhai	CN14738
+yangzhen	CN14739
+yangzhong	CN3018
+yangzhou	CN34
+yangzhou zhen	CN1056
+yangzhuang	CN14741
+yangzhw	CN34
+yangzhy	CN387
+yangzhyang	CN137
+yangzi	CN14746
+yangzi jianglu	CN14749
+yangziqian	CN2426
+yangzizhou	CN14750
+yangzongnan hengjie	CN14751
+yanhanshan	CN2443
+yanhe	CN2823
+yanhe xiang	CN2823
+yanhong	CN14756
+yanhu	CN14757
+yani kapu	UA235
+yani kurgan	KZ69
+yani qapi	UA235
+yanikkaya	TR2233
+yaniklar	TR1236
+yanina	GR25
+yanino 1	RU2984
+yaniqli	AZ162
+yanis'yarvi	RU3879
+yanishki	LT44
+yanishpole	RU4758
+yanisli	TR1631
+yanjamby	CD71
+yanji	CN387
+yanjia	CN707
+yanjia jiedao	CN707
+yanjiachang	CN2261
+yanjiahe	CN14761
+yanjiang	CN208
+yanjiao	CN14767
+yanjiaosi	CN2457
+yanjiatai	CN14768
+yanjin	CN14769
+yanjing	CN1759
+yanjing zhen	CN1759
+yanjwn	MM1
+yanjy	CN387
+yanka	CN31
+yankala	TM67
+yankalilla	AU3998
+yankee settlement	US2072
+yankee town	US3602
+yankeetown	US21616
+yankel	TM159
+yankon	MM1
+yankou	CN14773
+yankoun	MM1
+yankrz	US134
+yankton	US3493
+yanliang	CN1114
+yanling	CN14775
+yanliupu	CN14779
+yanmen	CN3263
+yanmenguan	CN14781
+yanmenkou	CN14782
+yannawa	TH70
+yannina	GR25
+yannitsa	GR77
+yannos	US3584
+yanoshi	UA2121
+yanov	BY54 UA868
+yanova	RO219
+yanp'yong	KR70
+yanping	CN662
+yanqi	CN1586
+yanqian	CN14786
+yanqiao	CN14788
+yanqing	CN14789
+yanqon	MM1
+yanque	PE2280
+yanqul	OM27
+yanrui	CN14790
+yans	ES789
+yanshan	CN2440
+yanshan xiang	CN2440
+yanshang	CN14795
+yanshi	CN14796
+yanshou	CN14798
+yansi	CN14799
+yansyan'	CN1056
+yanta	CN858
+yantai	CN22
+yantai zhen	CN1639
+yantak	TJ35 CN14801
+yantakly	TM89
+yantal'	RU4119
+yantalo	PE2281
+yantalya	TR10
+yantan	CN14802
+yantang	CN14804
+yantarne	UA1882
+yantarnyy	RU2518
+yantay	CN22
+yantayy	CN22
+yantian	CN3066
+yantianhe	CN14808
+yantikovo	RU3607
+yantongshan	CN1184
+yantongtun	CN14809
+yantou	CN14810
+yantszyatun'	CN898
+yantzaza	EC90
+yanuah jat	IL162
+yanuh jat	IL162
+yanundadasis	US734
+yanuv	BY54 IL470 UA868
+yanvo	CI4548
+yanwan	CN2537
+yanwan xiang	CN2537
+yanwang	CN14814
+yanweigang	CN14815
+yanwh	RO219
+yanwh jt	IL162
+yanwha ga't	IL162
+yanwo	CN1617
+yanwo zhen	CN1617
+yanwu	CN14816
+yanwukou	CN14817
+yanxi	CN2221
+yanxi zhen	CN2221
+yanxia	CN14820
+yany kapu	UA235
+yany kurian	KZ69
+yanya	GR25 BA108
+yanyajy	TM154
+yanyang	CN14822
+yanykurgan	KZ69
+yanys	ES789
+yanyshivka	UA3651
+yanyt	BA108
+yanzhao	CN14824
+yanzhen	CN14825
+yanzhou	CN366
+yanzi	CN14827
+yanzibian	CN14828
+yanzibu	CN1730
+yanziji	CN14829
+yanı qapı	UA235
+yanıkkaya	TR2233
+yanıqlı	AZ162
+yanıslı	TR1631
+yao	TD64 JP98 CI4117
+yao bango	CI4885
+yao chi	CN1024
+yao dian zi	CN2185
+yao dou qu	CN199
+yao ke	PR17
+yao kouadiokro	CI4576
+yao men	CN672
+yao wan chen	CN1119
+yao zhai	CN1892
+yao zhan zi	CN2139
+yao zi	JP506
+yao zi shi	JP506
+yao'an	CN14868
+yaobam	CI758
+yaobane	CI758
+yaobilikouro	CI4122
+yaobou	CI758
+yaocheng	CN14830
+yaocho	JP98
+yaocun	CN14831
+yaodian	CN14832
+yaodianzi	CN2185
+yaodu	CN14833
+yaodu qu	CN199
+yaofeng	CN14834
+yaoglogleu	CI3939
+yaogotouo	CI1891
+yaogou	CN14835
+yaogu	CN14836
+yaoguan	CN14837
+yaohua	CN14838
+yaoji	CN1024
+yaojia	CN14839
+yaojiadian	CN14840
+yaojiagou	CN14841
+yaojiaji	CN14842
+yaokimkroum	CI1807
+yaokou	CN14843
+yaokro	CI1979
+yaoli	CN14844
+yaolin	CN14845
+yaoling	CN14846
+yaoliuqiao	CN14847
+yaolu	CN3400
+yaonahuac	MX2028
+yaopi	CN14848
+yaoqiao	CN14849
+yaosai	CN14850
+yaoshan	CN14851
+yaoshang	CN14853
+yaoshi	CN3264
+yaoshui	CN14855
+yaossedougou	CI3994
+yaotang	CN14856
+yaotian	CN14857
+yaotroukro	CI3794
+yaotsu	JP1443
+yaotsu cho	JP1443
+yaotun	CN14859
+yaou	CI335
+yaouda	CI1784
+yaoude	CI208
+yaounde	CM2
+yaowan	CN1119
+yaowang	CN14861
+yaoxu	CN14862
+yaozhai	CN1892
+yaozhanzi	CN2139
+yaozhou	CN14865
+yaozhuang	CN14866
+yapacani	BO36
+yapak	PH3474
+yapara	ID13
+yape	PA620
+yapeyu	AR877
+yaphank	US6783
+yaplassou	CI2344
+yapleu	CI421
+yapo	IL19
+yapo gare	CI1977
+yapo kouakoukro	CI4724
+yapoidiovogo	CI4838
+yapokoi	CI2939
+yapokpa	CI2682
+yapokro	CI4995
+yaponka	UA1843
+yaprakbasi	TR1645
+yaprakbası	TR1645
+yaprakli	TR777
+yapraklı	TR777
+yapraktepe	TR2475
+yapton	GB1834
+yaqian	CN14869
+yaqiao	CN14871
+yaqqir	PS254
+yaqtash	UZ52
+yaqtaw	KZ18
+yaquanquer	CO408
+yaquaron	PY52
+yaquehu	CN14872
+yaqueling	CN14873
+yaquimo	HT10
+yaqum	IL563
+yar	NO86 RU2025
+yar calli	RU35
+yar callı	RU35
+yar sale	RU2809
+yara	TH59 CU87
+yaraba bu'ena	AR116
+yarabamba	PE1439
+yaracal	VE414
+yarada	IN6903
+yaradimali	AZ106
+yarakauda	IN4540
+yaral	CN607
+yarang	TH1084
+yarangum	TR535
+yarangume	TR535
+yaransk	RU898
+yaransu	RU498
+yaras	TR2396
+yarba linda	US629
+yarbasan	TR4224
+yarbasi	TR2948
+yarbası	TR2948
+yardibi	TR3096
+yardimali	AZ106
+yardimci	TR4225
+yardimcilar	TR2880
+yardimli	AZ106
+yardley	US11280
+yardley hastings	GB4552
+yardmly	AZ106
+yardville	US6005
+yardwyl	US6005
+yardwyl nyw jrsy	US6005
+yardymly	AZ106
+yardımcı	TR4225
+yardımcılar	TR2880
+yardımlı	AZ106
+yarega	RU1827
+yaremche	UA685
+yaremdji	TR126
+yaremtche	UA685
+yaren	NR5
+yarensk	RU3250
+yaresky	UA1256
+yarfnba	FI24
+yargara	MD69
+yargora	MD69
+yargundo	CN557
+yarhisar	TR3705
+yarhiv	IL366
+yari pora	IN4393
+yarijan e khaleseh	IR2215
+yarim	YE18
+yarimca	TR126
+yarimkas	TR3032
+yarimtepe	TR3613
+yaring	TH189
+yaripur	IN4393
+yarisli	TR1569
+yaritagua	VE61
+yarivka	UA3078
+yark	GB59
+yark jnwby kyrwlayna	US5551
+yark nybraska	US5629
+yark tan	CA487
+yarka	IL102
+yarkah	IL102
+yarkand	CN598
+yarkand new city	CN598
+yarkand yangi shahr	CN598
+yarkant	CN598
+yarkataka	CO121
+yarkatan	CA487
+yarkend	CN598
+yarkent	CN598
+yarkeyevo	RU1639
+yarkova	RU2672
+yarkovo	RU2082
+yarkoye	UA2323
+yarkoye pole	UA1075
+yarkshayr wrjynya	US5808
+yarktan	CA487
+yarm	GB681
+yarm on tees	GB681
+yarma	TR1233
+yarmakaya	TR2366
+yarmasu	TR3481
+yarmolyntsi	UA748
+yarmouk	SY15
+yarmouk camp	SY15
+yarmouth	GB187 CA1076 US2063
+yarmouth port	US7258
+yarmouth village	US2063
+yarmouthport	US7258
+yarmouthville	US6841
+yarmoutville	US6841
+yarmt myn	US6841
+yarmwt	CA1076 US6841
+yarmwt masachwst	US2063
+yarmwth	US6841
+yarnell	US19898
+yarnton	GB2643
+yarochin	PL206
+yarok	UA4407
+yaroomba	AU3237
+yaropolets	RU4692
+yaroslav	PL150
+yaroslava	RU25
+yaroslavichi	RU5179
+yaroslavka	UA2826
+yaroslavl	RU25
+yaroslavove	UA4464
+yaroslavskaya	RU2543
+yaroslavskiy	RU237
+yaroslavskoye	RU2543
+yaroslavychi	UA5598
+yarosuravuri	RU25
+yarova	UA3905
+yarove	UA3058
+yarovoy	RU839
+yarovoye	RU839
+yarpus	TR222
+yarpuz	TR222
+yarpuzlu	TR3271
+yarqa	JO77
+yarqalq	KZ40
+yarra glen	AU2365
+yarra junction	AU2575
+yarrabah	AU2536
+yarrabilba	AU1974
+yarragon	AU3193
+yarralumla	AU2315
+yarram	AU2865
+yarraman	AU3776
+yarrambat	AU3267
+yarramundi	AU4094
+yarravel	AU3721
+yarraville	AU285
+yarrawarrah	AU2462
+yarrawonga	AU908
+yarrick	US1117
+yarrow	CA1746
+yarrow point	US16448
+yarroweyah	AU4798
+yartang	CN14874
+yartseva	RU401
+yartsevo	RU401
+yartygala	TM155
+yaru	NO86
+yaruchel	HN410
+yarudimuri	AZ106
+yarula	HN107
+yarumal	CO224
+yarumayo	PE2282
+yarumela	HN192
+yarun	UA5599
+yaruqui	EC537
+yaruquies	EC538
+yarusyacan	PE481
+yaruta	UA101
+yaruvuenpa	FI24
+yarwslafl	RU25
+yarwslawl	RU25
+yarysh	CN2002
+yaryshiv	UA5600
+yarımca	TR126
+yarımkas	TR3032
+yarımtepe	TR3613
+yarıslı	TR1569
+yas	RO3
+yas'ur	IL510
+yasa	RO3
+yasarantanagara	IN2171
+yasarkoey	TR3390
+yasarkoy	TR3390
+yasd	IR16
+yasdenia	EG251
+yaseh chah	IR2729
+yasenevo	RU111
+yasenove druhe	UA2218
+yasenove pershe	UA4960
+yasenovo	BG315
+yasenskaya	RU2817
+yaseny	UA4921
+yasga	TM135
+yash	RO3
+yasha	MX4629
+yashalta	RU2865
+yashan	CN1199
+yashanal	MX4563
+yashao	CN14876
+yashchykove	UA2370
+yashi	RO3
+yashiga	CN14877
+yashikera	NG280
+yashikino	RU1096
+yashikira	NG280
+yashilo'zan	RU215
+yashio	JP311
+yashiro	JP1080
+yashkhabad	TM1
+yashkino	RU1096
+yashkul'	RU2007
+yashkuly	RU2007
+yashkynw rwsyh	RU1096
+yashlyk	TM70
+yashresh	IL382
+yashy	RO3
+yashyw chyba	JP136
+yasi	RO3
+yasid	PS250
+yasikino	RU1096
+yasinia	UA652
+yasinovatara	UA200
+yasinovataya	UA200
+yasinya	UA652
+yaskino	RU1096
+yasky	UA1209
+yaslo	PL139
+yaslyk	TM70
+yasna polyana	UA1991
+yasnaya	RU1904
+yasnaya gorka	UA690
+yasnaya polyana	RU1706
+yasne	UA5321
+yasnogorka	UA690
+yasnogorsk	RU960
+yasnohirka	UA690
+yasnohorodka	UA4347
+yasnopolyanskoye	UA4414
+yasnyy	RU994
+yasooj	IR111
+yasothon	TH249
+yass	AU1107
+yassegouine	CI955
+yasseusilo si	JP235
+yassi	RO3
+yassicali	TR2455
+yassuikro	CI4986
+yassy	RO3
+yassı	RO3
+yassıcalı	TR2455
+yastana	KZ2
+yastrbarskw	HR71
+yastrubynove	UA3046
+yasu	JP567
+yasuc	IR111
+yasuda	JP1978
+yasudsch	IR111
+yasuf	PS310
+yasugi	JP716
+yasugicho	JP716
+yasuj	IR111
+yasuja	IR111
+yasujeu	IR111
+yasuju	IR111
+yasukand	IR1124
+yasuoka	JP2053
+yaswj	IR111
+yasyldepe	TM81
+yasynivka	UA1346
+yasynuvata	UA200
+yasynuvatka	UA4386
+yas‘ur	IL510
+yataco	CO482
+yatagan	TR378
+yataity del norte	PY140
+yatakiri	IN728
+yatala	AU3463
+yatang	CN14878
+yatayti calle	AR882
+yate	GB546
+yate barrage	NC48
+yated	IL726
+yateley	GB639
+yates center	US15050
+yates city	US19680
+yatesville	US20225
+yath	GB546
+yathrib	SA4
+yatian	CN14879
+yatimata chhi	JP427
+yatir	TR3166
+yatiyo chhi	JP136
+yatly	GB639
+yatma	PS204
+yatnyaketi	ID9311
+yatomi	JP660
+yatou	CN758
+yatou jiedao	CN758
+yatova	ES2377
+yatraw	KZ12
+yats'kivka	UA5601
+yatsauk	MM127
+yatshymata	JP427
+yatshyw	JP136
+yatsits	IL534
+yatsuo	JP1059
+yatsuomachi higashikumisaka	JP1059
+yatsushiro	JP235
+yatsusiro	JP235
+yatswshyrw	JP235
+yatswshyrw kwmamwtw	JP235
+yatsyny	UA5381
+yatta	PS14
+yattah	PS14
+yatton	GB1225
+yatton keynell	GB4371
+yatunpu	CN3299
+yatusiro	JP235
+yatusiro chhi	JP235
+yatır	TR3166
+yau	CI335
+yau ma tei	HK55
+yau ma ti	HK55
+yau tong	HK51
+yau yat	HK157
+yau yat chuen	HK157
+yau yat tsuen	HK157
+yauca	PE2283
+yauco	PR17
+yaughpaugh	US3811
+yauhquemehcan	MX2158
+yauko	PR17
+yauli	PE554
+yaunde	CM2
+yaunlatgale	RU2121
+yaupon beach	US17535
+yaupon beach (in part)	US5825
+yaurakatana	CA487
+yaurel	PR180
+yauri	PE102
+yaurisque	PE1264
+yautan	PE2286
+yautepec	MX138
+yautepec de zaragoza	MX138
+yauya	PE207
+yauyattsuen	HK157
+yauyos	PE2287
+yauyucan	PE600
+yauyupe	HN334
+yaval	IN1602
+yavan	TJ29
+yavaros	MX2455
+yavas	RU1905
+yavaslar	TR2720
+yavata	JP407
+yavatmal	IN419
+yavello	ET114
+yavelo	ET114
+yavirironi	PE865
+yaviza	PA141
+yavkland	NZ1
+yavkyne	UA2812
+yavlenka	KZ209
+yavne	IL36
+yavne'el	IL180
+yavoriv	UA450
+yavorivka	UA4202
+yavornytske	UA639
+yavorov	UA450
+yavoruv	UA450
+yavrudogan	TR1500
+yavsan	TR2357
+yavu	TR4227
+yavunte	CM2
+yavuojuno	PL51
+yavuz	TR836
+yavuzeli	TR676
+yavuzkemal	TR4228
+yavuzlu	TR1883
+yawa	CN1539
+yawal	IN1602
+yawas rwsyh	RU1905
+yawata	JP407
+yawata chhi	JP407
+yawata kurihama	JP537
+yawata kywtw	JP407
+yawata si	JP407
+yawatahama	JP828
+yawkw	PR17
+yawndy	CM2
+yawng au	MM561
+yawnghwe	MM11
+yawpaw	US3811
+yawunde	CM2
+yawwzhnw	PL51
+yaxalumil	MX15099
+yaxcaba	MX2955
+yaxche de peon	MX10308
+yaxcopoil	MX7511
+yaxe	MX3266
+yaxhachen	MX5270
+yaxi	CN14880
+yaxing	CN887
+yaxing zhen	CN887
+yaxkukul	MX3110
+yaxley	GB1341 MX14308
+yaxnic	MX10951
+yaxunah	MX13939
+yaxunde	CM2
+yay	SS3
+yaya	RU1208
+yayalar	TR3634
+yayao	CN14883
+yayas de viajama	DO105
+yaychan	CN530
+yayci	AZ99 TR2652
+yaycı	AZ99 TR2652
+yaydzhi	AZ99
+yaydzhy	AZ99
+yaygin	TR4229
+yaygın	TR4229
+yayikli	TR3308
+yayiktas	TR3059
+yayji	AZ99
+yayjy	AZ99
+yaykin	TR3154
+yaykın	TR3154
+yayla	TR4230
+yaylacik	TR1396
+yaylacık	TR1396
+yayladag	TR668
+yayladagi	TR668
+yayladagı	TR668
+yayladere	TR1016
+yayladgi	TR668
+yayladuezue	TR1378
+yayladuzu	TR1378
+yaylageris	TR2587
+yaylagoene	TR3655
+yaylagone	TR3655
+yaylak	TR4231
+yaylakoey	TR2404
+yaylakonak	TR1506
+yaylakoy	TR2404
+yaylali	TR1807
+yaylalı	TR1807
+yaylapinar	TR3046
+yaylapınar	TR3046
+yaylasaray	TR3201
+yayli	TR1580
+yaylı	TR1580
+yayna	BA108
+yaynangyoung	MM36
+yaypan	UZ86
+yayta	JP741
+yayta twchygy	JP741
+yayva	RU1455
+yayvantepe	TR1478
+yaywndh	CM2
+yayzw	JP205
+yayzw shyzwywka	JP205
+yayıklı	TR3308
+yayıktas	TR3059
+yazcicegi	TR2297
+yazd	IR16
+yazd e khast	IR781
+yazd e khvast	IR781
+yazda	IR16
+yazdekan	IR1353
+yazdel	IR1366
+yazermi	CI4677
+yazhou	CN14885
+yazi	JP1199
+yazibasi	TR3590
+yazihan	TR898
+yazikarakuyu	TR2888
+yazikent	TR1482
+yazikou	CN14886
+yazili	TR3173
+yazir	IL122 TR1950
+yazlovets	UA4822
+yazman	PK194 TR3413
+yazmir	TR4
+yazno	BY285
+yazoo city	US4313
+yazor	IL122 GB5930
+yazu	JP1255
+yazudo	IR16
+yazur	IL122
+yazw syty	US4313
+yazw syty mysysypy	US4313
+yazykovo	RU2360
+yazyurdu	TR4232
+yazza	MA176
+yazıbası	TR3590
+yazıhan	TR898
+yazıkarakuyu	TR2888
+yazıkent	TR1482
+yazılı	TR3173
+yazır	TR1950
+ya‘ad	IL619
+ya‘ara	IL574
+ya‘bad	PS50
+ya‘qub lengeh	IR1942
+yb	RU5143
+ybbs an der donau	AT259
+ybbsitz	AT857
+ybnh	IL36
+ybptwryh	UA67
+ybrwd	SY41
+ybsylanty	US2637
+ybwryb	UA450
+yby yau	PY25
+ybycui	PY74
+ybyn	CN226
+ybytymi	PY170
+ychan	CN175
+ychmata chba	JP427
+ychng	CN130
+ychoux	FR5860
+ychyw chba	JP136
+yde	NL1784
+ydes	FR4939
+ydra	GR646
+ydstebohamn	NO630
+ydstebøhamn	NO630
+ye	MM113
+ye bao	CN1623
+ye bao zhen	CN1623
+ye bian de	JP1397
+ye chaung	MM480
+ye chaung wa	MM543
+ye de	SO54
+ye de li na zi de lu yi	PL762
+ye de li qie	PL707
+ye er se ke	NL459
+ye er wen pei	FI24
+ye fei er	DE1227
+ye fu lie mo fu	RU465
+ye ge li	SO47
+ye jia da	ID1
+ye jia wan	CN1996
+ye ka jie lin bao	RU4
+ye ka jie lin nuo fu ka	RU2219
+ye kai pa	LR11
+ye ke la	ES294
+ye la han ka	IN469
+ye li guan	CN2420
+ye li wen	AM1
+ye lie ci	RU177
+ye lin	US2617
+ye ma	US2597
+ye mu	JP993 US5325
+ye mu sai	FI77
+ye mun	MM256
+ye na	DE94
+ye na ji ye wo	UA102
+ye olla	IN1140
+ye ru sa lem tawan xxk	PS1
+ye shan	JP834
+ye si te bao	DE2372
+ye si te teng	DE3030
+ye su	MM223
+ye tian	JP183
+ye tian shi	JP183
+ye ting gen she pa	DE2428
+ye u	MM161
+ye wen de	CM2
+ye wo la	IN1140
+ye xian	CN499
+ye yan	JP1575
+ye yi	SS3
+ye yi si ke	RU244
+ye ze	JP1741
+ye zhou	JP567 CN688
+ye zi xi	US778
+yea	AU3079
+yeabelo	ET114
+yeadon	GB344 US4225
+yeadon i west yorkshire	GB344
+yeagertown	US16631
+yeal ansai	KH24
+yeale	CI2834
+yealmpton	GB3232
+yeang	KH43
+yeang dangkum	KH78
+yebaishou	CN1036
+yebala	IN1140
+yeban norte	PH2099
+yebao	CN1623
+yebelo	ET114
+yebenes	ES1272
+yebes	ES5012
+yebhla	IN1140
+yebleron	FR6817
+yebles	FR13235
+yebouakro	CI4259
+yeboue	CI3284
+yeboueblessou	CI2946
+yebouebo	CI4274
+yebouekro	CI4056
+yebra	ES4069
+yebra de basa	ES5558
+yecapixilac	MX570
+yecapixteca	MX7791
+yecapixtla	MX570
+yech'on	KR97
+yechagam	IN5748
+yecheng	CN893
+yecheon	KR97
+yecla	ES294
+yecla de yeltes	ES4627
+yecora	MX3021
+yecuatla	MX2924
+yed	SO54
+yeda	CN14892
+yedandiekaha	CI3657
+yedashe	MM143
+yedi kuyu	UA745
+yedi quyu	UA745
+yedigelli	TR3223
+yedigoez	TR3420
+yedigoz	TR3420
+yedinokhta	UA485
+yedintsy tyrg	MD18
+yedisu	TR1491
+yeditepe	TR4236
+yediyol	TR2945
+yedogon	RU4747
+yedrovo	RU4702
+yedun	CN14893
+yedupaleu	CO13
+yedy kuiu	UA745
+yedy kuyu	UA745
+yeed	SO54
+yeerongpilly	AU2999
+yefimovskiy	RU3418
+yefira hassan beut	AL53
+yefremov	RU465
+yefren	LY47
+yege	CN14894
+yegenli	TR2781
+yeghegnadzor	AM54
+yeghegnagyugh	AM76
+yeghegnavan	AM316
+yeghegnut	AM207
+yeghipatrush	AM516
+yeghvard	AM32
+yegole	CI3268
+yegor'yevsk	RU254
+yegorevsk	RU254
+yegorlkskaya	RU966
+yegorlykskaya	RU966
+yegorshina	RU597
+yegorshino	RU597
+yegorshinskiye kopi	RU597
+yegyi	GH80
+yeh	CI251 CN499
+yeh li kuan	CN2420
+yeh pai shou	CN1036
+yeh pai shou chen	CN1036
+yeh pai shu	CN1036
+yeh po shou	CN1036
+yeh yuan	CN720
+yehe	CN14895
+yehi'am	IL592
+yehiapur	IN6623
+yehi‘am	IL592
+yehorivka	UA3638
+yehpanas	ID9312
+yehsien	CN177
+yehualtepec	MX1334
+yehud	IL74
+yehud monosson	IL67
+yehudie	IL74
+yei	SS3
+yeid	SO54
+yein chex ping	SE11
+yeipleu	CI5111
+yeiseukeu	RU244
+yeisk	RU244
+yejajo	MM152
+yeji	GH80
+yejia	CN14896
+yejiawan	CN1996
+yekatelinbuleukeu	RU4
+yekaterinabaraga	RU4
+yekaterinabarga	RU4
+yekaterinburg	RU4
+yekaterinburq	RU4
+yekaterinenshtadt	RU613
+yekaterinodar	RU16
+yekaterinoslavka	RU1511
+yekaterinoslovka	RU1511
+yekaterinovka	RU2219
+yekaterinovskaya	RU1126
+yekeh tut	IR1706
+yeken	CN598
+yekepa	LR11
+yekexianbaibazha	CN14898
+yekimovichi	RU4496
+yekolo	CI2325
+yel'digino	RU4235
+yel'niki	RU5310
+yel'nya	RU1531
+yel'sk	BY96
+yel'tsovka	RU5311
+yelabuga	RU283
+yelagiri	IN6761
+yelahanka	IN469
+yelamaingtwp	MM113
+yelamos de abajo	ES6379
+yelamos de arriba	ES5965
+yelan'	RU1097
+yelan' koleno	RU2614
+yelan' kolenovskiy	RU3145
+yelandur	IN5277
+yelanets	UA1087
+yelang	CN3479
+yelanovskiy	RU773
+yelanskiy	RU1741
+yelantsy	RU3204
+yelapa	MX11971
+yelat'ma	RU3369
+yelbarga	IN3823
+yeldersley	GB5931
+yele	CI1964
+yeleban	AM1
+yelenendorf	AZ49
+yelenovka	AM22 UA778
+yelenovskiy kar'yer	UA292
+yeles	ES1911
+yelets	RU177
+yeletskiy	RU4976
+yeleu	FR153 CI973
+yeleyevo	RU4954
+yelgava	LV4
+yeliguan	CN2420
+yelimane	ML94
+yelin	CN14899
+yelin yurt	RU2008
+yelisavetgrad	UA36
+yelizavetinka	RU4475
+yelizavetino	RU3854
+yelizavetinskaya	RU910
+yelizavetinskoye	RU3616
+yelizavetovo	UA4399
+yelizavetpol'	AZ3
+yelizovo	RU519
+yelkenli	TR3277
+yelkesen	TR2994
+yelkhovka	RU3757
+yelkino	RU4680
+yelkovan	TR2971
+yellamanchili	IN2208
+yellamanchilli	IN2208
+yellandlapad	IN1308
+yellandrapad	IN1308
+yellandu	IN1308
+yellapur	IN2931
+yellareddi	IN3800
+yellecheu	RU177
+yellegteuloseutal	RU135
+yellegteulougeulli	RU871
+yelleniagula	PL62
+yellingbo	AU4868
+yelliseuta	RU192
+yellounayf	CA395
+yellow banks	US785
+yellow rock	AU3858
+yellow springs	US8903
+yellowknife	CA395
+yellur	IN4473
+yellville	US15942
+yelm	US5325
+yelmicheno	UA877
+yelo	ES6638
+yelovo	RU2498
+yelpin	AM374
+yelshanka	RU4123
+yelten	TR1433
+yelur	IN4473
+yelvertoft	GB4496
+yelverton	GB2256
+yelwa	NG299
+yelwal	IN5017
+yelyzavethradka	UA3115
+yelyzavetivka	UA1900
+yelyzaveto mykolaivka	UA4241
+yem jilla	NP1
+yemanzhelinka	RU3144
+yemanzhelinsk	RU672
+yemanzhelinskaya	RU2095
+yemassee	US17080
+yembayevo	RU3243
+yemeda	ES6938
+yemel'yanovo	RU1423
+yemelyanovka	UA2831
+yemetsk	RU1294
+yemil'chino	UA877
+yemil'chyne	UA877
+yemilchyne	UA877
+yemilcine	UA877
+yemisenbuku	TR375
+yemisli	TR1401
+yemjal	IN3661
+yemmiganur	IN572
+yemtsa	RU4550
+yemungale	MM256
+yemungyi	MM256
+yemva	RU1031
+yen	MY112 VN122
+yen an	CN332
+yen an fu	CN332
+yen an hsien	CN332
+yen an shih	CN332
+yen an si	CN332
+yen bai	VN142
+yen bay	VN142
+yen binh	VN341
+yen cat	VN886
+yen ch'eng	CN98
+yen ch'eng chen	CN98
+yen ch'eng hsien	CN98
+yen chau	VN885
+yen chi	CN387
+yen chi hsien	CN636
+yen chi shih	CN387
+yen chia	CN707
+yen ching	CN1759
+yen chou	CN366
+yen gjai	CN22
+yen gjinh	VN894
+yen hoa	VN169
+yen kuan	CN1365
+yen kuan chen	CN1365
+yen kuan tschon	CN1365
+yen lac	VN887
+yen lap	VN888
+yen liang	CN1114
+yen liang chen	CN1114
+yen loc	VN484
+yen minh	VN403
+yen my	VN889
+yen nghia	VN210
+yen ninh	VN890
+yen phu	VN271
+yen phu phuong	VN271
+yen t'ai	CN22
+yen t'ai shih	CN22
+yen t'ung shan	CN1184
+yen thanh	VN892
+yen thinh	VN893
+yen thuong	VN542
+yen vien	VN319
+yen vin	VN368
+yen vinh	VN135
+yen đai	CN22
+yen đinh	VN894
+yena	DE94
+yenago'a	NG45
+yenagoa	NG45
+yenagwa	NG45
+yenakiieve	UA102
+yenakijeve	UA102
+yenakiyeve	UA102
+yenakiyevo	UA102
+yenamalakuduru	IN1724
+yenan	CN14900
+yenangyaung	MM36
+yenangyoung	MM36
+yenaqoa	NG45
+yenbo	SA21
+yenbo' al bahar	SA21
+yencheong si	CN98
+yenchow	CN366
+yenchow fu	CN366
+yenda	AU3308
+yende	GN41
+yende millimou	GN41
+yendi	GH35
+yendzheyev	PL320
+yenegoa	NG45
+yengaru	JP1141
+yengema	SL18
+yengi emam	IR920
+yengi hissar	CN1599
+yengi kand	IR2089
+yengi kand e seyyedlar	IR1998
+yengi orlean	US60
+yengi qal'eh	AF73
+yengiawat	CN14901
+yengibag	CN2507
+yengibag xiang	CN2507
+yengijeh	IR1462
+yengimahalla	CN14902
+yengisar	CN1599
+yengisheher	CN697
+yengitam	CN1754
+yengitam xiang	CN1754
+yengiwagh	CN2507
+yengiwaƣ	CN2507
+yengiyar	CN14903
+yenguebo	CI4490
+yeni	TR761
+yeni belgrad	RS4
+yeni delhi	IN162
+yeni kioi	TR442
+yeni mahallesi	TR1867
+yeni nickerie	SR14
+yeni nikeri	SR14
+yeni pazar	RS10
+yeni sagra	BG40
+yeni surakhany	AZ59
+yeni suraxani	AZ59
+yeni suraxanı	AZ59
+yeni taipei	TW2
+yeni zagra	BG40
+yeniaydin	TR3036
+yeniaydın	TR3036
+yenibagarasi	TR966
+yenibagarası	TR966
+yenibasak	TR4237
+yenibaslar	TR1715
+yenicag	TR745
+yenicaga	TR745
+yenicaglar	TR1571
+yenice	TR734
+yenicekale	TR4242
+yenicekent	TR1353
+yeniceoba	TR4243
+yeniciftlik	TR2000
+yenicik	TR488
+yenidogan	TR926
+yenifakili	TR539
+yenifakılı	TR539
+yenifoca	TR1049
+yenihan	TR771
+yenihisar	TR307
+yenikent	TR1300
+yenikoeprue	TR2329
+yenikoey	MK47 TR442
+yenikoj	MK47
+yenikonak	TR4244
+yenikopru	TR2329
+yenikoy	MK47 TR442
+yenilmez	TR3373
+yenimehmetli	TR3685
+yenipazar	RS10 TR767
+yenipinar	TR1983
+yenipınar	TR1983
+yenirabat	UZ110
+yenisakran	TR1085
+yenisarbademli	TR891
+yenisehir	GR5 TR286
+yeniseisk	RU883
+yeniseyevo	RU883
+yeniseysk	RU883
+yenisu	TR4247
+yenitsa	GR77
+yeniugou	CN3125
+yeniyayla	TR2453
+yeniyildiz	TR2915
+yeniyol	TR594
+yeniyıldız	TR2915
+yenji si	CN387
+yenkatana	US3493
+yenkwan	CN1365
+yennadon	CA1051
+yenne	FR3562
+yennecock	US6918
+yennora	AU3208
+yenokavan	AM604
+yenotayevka	RU1850
+yenotayevsk	RU1850
+yenping	CN335
+yenping fu	CN335
+yens	CH1345
+yensyeping	SE11
+yentai si	CN22
+yenugonda	IN4801
+yenumalapalle	IN4830
+yenzhou	CN366
+yeochimdong	KP53
+yeoju	KR57
+yeoju si	KR57
+yeojusi	KR57
+yeola	IN1140
+yeomju	KP116
+yeomjueub	KP116
+yeomjueup	KP116
+yeomsan	KR302
+yeon il	KR121
+yeoncheon	KR303
+yeondae	CN22
+yeong	UY28
+yeong am	KR101
+yeong gwang	KR100
+yeong wol	KR135
+yeongam	KR101
+yeongdeok	KR304
+yeongdong	KR108
+yeonggwang	KR100
+yeongi	KR26
+yeongil	CN387
+yeongju	KR68
+yeongjusi	KR68
+yeongseutaun	US685
+yeonil	KR121
+yeontae	CN22
+yeosu	KR36
+yeosusi	KR36
+yeotmal	IN419
+yeouli	CI3709
+yeovil	GB252
+yepachic	MX11644
+yepe	BR3660
+yepes	ES1526
+yepeulemopeu	RU465
+yepifan'	RU4144
+yeping	CN14904
+yepleu	CI1367
+yepocapa	GT53
+yeppoon	AU998
+yeppoon city centre	AU1112
+yeraba bu'ena	AR116
+yerakada	IN4540
+yerakauda	IN4540
+yeraliyev	KZ107
+yeraliyevo	KZ107
+yeraly	KZ107
+yeranos	AM75
+yerapetra	GR141
+yeraskh	AM452
+yeraskhahun	AM292
+yeravana pranta	AM1
+yerazgavors	AM353
+yerba buena	US21 AR116
+yerba santa	MX12283
+yerbabuena	MX1118
+yerbabuena isbontick	MX9308
+yerbal viejo	AR107
+yerbanis	MX16342
+yerbas buenas	CL264 MX14657
+yerbero	EC539
+yerbogachen	RU4262
+yercaud	IN4540
+yere wan	AM1
+yere yere	CI4112
+yerebaye	CI1007
+yerebodi	CI696
+yerekayekoko	CI4101
+yeremiivka	UA4536
+yeretiele	CI2765
+yerevan	AM1
+yerevan quarter	UA3595
+yerevana	AM1
+yerevhana	AM1
+yereymentau	KZ91
+yergoegue	RO44
+yergogu	RO44
+yeri	CY20
+yeriba buwana	AR116
+yerim	YE18
+yerington	US10010
+yerkad	IN4540
+yerkesik	TR4249
+yerkhera	IN3654
+yerkoey	TR243
+yerkoy	TR243
+yerkutsk	RU85
+yerky	UA1269
+yermak	KZ35
+yermakovo	UA3829
+yermakovskoe	RU1714
+yermakovskoye	RU1714
+yermasoya	CY15
+yermasoyia	CY15
+yermekeyevo	RU3087
+yermenonville	FR14653
+yermentau	KZ91
+yermish'	RU2918
+yermo	US20153
+yermolayevka	RU2237
+yermolayevo	RU2237
+yermolino	RU1523
+yernee fraineux	BE1892
+yernjatap	AM594
+yerofei pavlovich	RU2556
+yerofey pavlovich	RU2556
+yeroham	IL127
+yeronga	AU1133
+yerrabalem	IN5626
+yerraguntla	IN1819
+yerres	FR332
+yerri	ES2722
+yerrinbool	AU3662
+yerseke	NL459
+yershichi	RU3678
+yershov	RU783
+yershovo	RU783
+yersov	RU783
+yertarskiy	RU4461
+yertsevo	RU3284
+yeruham	IL127
+yerusalem timur	PS1
+yerusalem wetan	PS1
+yerusalemu ya mashariki	PS1
+yerushalayim oryentala	PS1
+yervandashat	AM545
+yervandavan	AM1
+yerville	FR4430
+yerzhar	UZ87
+yerznka	TR83
+yerzovka	RU2291
+yesa	ES4937
+yesagyo	MM152
+yesan	KR117
+yesanguan	CN14905
+yesangun	KR117
+yesaqi	IR1027
+yesashi	JP1556
+yesero	ES6437
+yeserti	TR2916
+yeshan	CN14906
+yeshi	CN14908
+yesik	KZ55
+yesil	TR3310
+yesil cimen	TR1174
+yesil'	KZ97
+yesilalan	TR1043
+yesilbag	TR2006
+yesilbarak	TR3584
+yesilcam	TR3202
+yesilcay	TR637
+yesilce	TR4250
+yesildere	TR1216
+yesilhisar	TR456
+yesilkaraman	TR2779
+yesilkent	TR302
+yesilkoey	TR1621
+yesilkoy	TR1621
+yesilli	TR260
+yesiloba	TR437
+yesiloez	TR1809
+yesilova	TR163
+yesilovacik	TR1025
+yesilovacık	TR1025
+yesiloz	TR1809
+yesiltepe	TR1346
+yesiluezuemlue	TR4257
+yesiluzumlu	TR4257
+yesilvadi	TR4252
+yesilyayla	TR1617
+yesilyazi	TR4253
+yesilyazı	TR4253
+yesilyurt	TR468
+yesilyuva	TR1067
+yessentaki	RU262
+yessentuki	RU262
+yessentukskaya	RU882
+yeste	ES1742
+yesud hama'ala	IL266
+yesud hama‘ala	IL266
+yesuj	IR111
+yet duong	CN81
+yetan	CN14909
+yetang	CN14910
+yeteboli	SE2
+yetkul'	RU2290
+yetla	MX6333
+yetla de juarez	MX6845
+yetlancingo	MX7386
+yetminster	GB3852
+yetzucum	MX10669
+yeung uk	HK126
+yeung uk tsuen	HK126
+yeungchun	CN538
+yeungkong	CN137
+yeungkong hsien	CN137
+yevalakha	AZ5
+yevale	IN1140
+yevbaz	UA3596
+yevdokimova	RU5013
+yevdokimovskoye	RU1037
+yevhenivka	UA3172
+yevilaki	AZ5
+yevla	IN1140
+yevlakh	AZ5
+yevlax	AZ5
+yevpatoria	UA67
+yevpatoriya	UA67
+yevre la ville	FR11277
+yevres	FR5444
+yevsuh	UA2397
+yew	US4438
+yew tee	SG37
+yew tee village	SG37
+yewalewadi	IN5661
+yewle	IN1140
+yexie	CN14911
+yextla	MX2764
+yexu	CN14912
+yey	SS3
+yeyaradougou	CI4355
+yeyik	CN14913
+yeysk	RU244
+yeyskoye ukrepleniye	RU4291
+yeyuan	CN720
+yezagyo	MM152
+yezd	IR16
+yezd i khast	IR781
+yezhi	CN14914
+yezhou	CN688
+yezhovo cherkessk	RU167
+yezhu	CN14915
+yezhuping	CN14916
+yezimala	CI1256
+yezovka	RU2291
+yezu	MM223
+yezupil	UA1700
+yffiniac	FR2347
+yflakh	AZ5
+yfr	DE1227
+yfrmwf	RU465
+yfrn	LY47
+yfyr	DE1227
+ygdyr	TR112
+ygos st saturnin	FR7526
+ygrande	FR11304
+ygrwn	PY52
+yguazu	PY86
+ygwry	SO47
+ygzy	CN693
+yhu	PY118
+yi ai fu er he pan mo en	FR1420
+yi ai lei	FR153
+yi ba	PH399
+yi ba dan	NG3
+yi bao	MY5
+yi ben bi lun	DE232
+yi bi di la ma	BR3295
+yi bin	CN226
+yi bin shi	CN226
+yi bo	YE4
+yi bo gu ai	CI522
+yi bu lie xi	RU1672
+yi cao	JP1135
+yi ce huo ai	DE438
+yi chang	CN130
+yi chang shi	CN130
+yi cheng	CN138
+yi cheng jie dao	CN138
+yi chuan mu	JP1006
+yi chun	CN175
+yi chun shi	CN175
+yi ci tai yin	DE603
+yi da	JP494
+yi da er	IN1359
+yi da er ao bo shi tai yin	DE514
+yi da gu yi	BR102
+yi da shi	JP766
+yi dai na	US976
+yi dan	JP138
+yi dan shi	JP138
+yi de li bo	SY12
+yi di er	TR335
+yi di gen	CH126
+yi dian cao yuan	US703
+yi dong	JP426
+yi dong shi	JP426
+yi dou	JP856
+yi dou shi	JP856
+yi douno guo	JP592
+yi dun la pi de	US7341
+yi en de li	IN3365
+yi en gu mu ba ka mu	IN2607
+yi er bi de	JO3
+yi er bi te	RU506
+yi er fei si hai mu	DE2205
+yi er fu de	GB52
+yi er ke fu	CZ95
+yi er ku ci ke	RU23
+yi er mo nao	DE356
+yi er qie si te	US2236
+yi er sai de	DE1437
+yi er sen bu er ge	DE2577
+yi er sha wa	UA620
+yi er si fei er de	DE2094
+yi er si huo fen	DE2672
+yi er song	FR926
+yi er zha ke	FR677
+yi fa lian	US6197
+yi fa na di ya na	MG99
+yi fang yue	JP1565
+yi fu lan	MA58
+yi fu si zhuang yuan	US2691
+yi fu te he pan wei lei bang	FR1020
+yi gai er qi	CN1702
+yi ge er	US2227
+yi ge er he	US2113
+yi ge er si hai mu	DE2807
+yi ge lei ri ni ya	BR1163
+yi ge li mu	RU1615
+yi gong	JP62
+yi gong shi	JP62
+yi gu	JP184
+yi gu shi	JP184
+yi gua la zi zhi shi	MX132
+yi gua pei	BR1247
+yi gua su	BR98
+yi gua su gang	AR179
+yi guan	JP254
+yi guan shi	JP254
+yi he	JP325 CN1481
+yi he shi	JP325
+yi he zhen	CN1481
+yi hu	JP1405
+yi hu ai la si	CL189
+yi hu ding	JP1405
+yi ji ke	CL17
+yi ji si	CH249
+yi ji tuo si	PE9
+yi jia la su	BR304
+yi jia te pu li	IN1664
+yi jiu mu	UA166
+yi ju	CN2197
+yi ju xiang	CN2197
+yi ka	PE13
+yi ka li ning	FI258
+yi ke de luo si wei nuo si	ES458
+yi ke ni ya	BR2769
+yi ke sai er	BE13
+yi kin van	HK88
+yi kong gu	MG39
+yi la ke li weng	GR7
+yi la kua la	BR1605
+yi la pu a tuo	MX57
+yi la wa	SK139
+yi lai er di sen	DE1031
+yi lai mu ni cai	CZ304
+yi lan	CN940
+yi lan xian	CN940
+yi lan zhen	CN940
+yi li	MY219 US362 CN413 GB628
+yi li bao	CA256
+yi li gan	PH38
+yi li ha sa ke zi zhi zhou	CN413
+yi li li ya	US888
+yi li sha bai	US245
+yi li sha bai cheng	HU35
+yi li sha bai gang	ZA6
+yi li ya suo er tai la	BR1423
+yi li zha	BA7
+yi lie si ka si	ES526
+yi lie wu si	BR186
+yi lin jia	TZ23
+yi lin pu er	AU896
+yi lun	ES159
+yi luo	PE53
+yi luo fu li ya	RU1307
+yi luo lin	NG11
+yi ma te la	FI52
+yi mei lin	PL567
+yi men	CN757
+yi men ding gen	DE2715
+yi men hao sen	DE2294
+yi men xian	CN757
+yi ming han mu	GB1192
+yi mo ka li	US2177
+yi mu si te	AT87
+yi na	JP431
+yi na mu ke luo	US4188
+yi na shi	JP431
+yi nei wu	RO219
+yi ngo	TH1085
+yi ni li da	CO519
+yi ni ya li mei	MZ82
+yi ni ya suo luo	MZ70
+yi ni yang ba nei	MZ18
+yi ning	CN413
+yi ning shi	CN413
+yi nuo gei la qu	AU1462
+yi nuo huo sa de er du ke	ES1114
+yi nuo ke	US6564
+yi pa nei ma	BR1015
+yi pa ting jia	BR148
+yi pa tuo wo	RU680
+yi pi ya lai si	CO72
+yi po su	MY5
+yi pu si wei qi	GB45
+yi qi	JP864
+yi qie er ge lun ji	IN190
+yi qin	CZ115
+yi qing	JP1235
+yi re fu si ke	RU20
+yi ru yi	BR465
+yi sa er he pan lan dao	DE1159
+yi sa er ke	SV28
+yi sa er mi	FI68
+yi sa ka	US1677
+yi sa ke qia	RO673
+yi sai er bao	DE1591
+yi sai er he pan luo mang	FR257
+yi sang ruo	FR1417
+yi se long	DE111
+yi sen bi te er	DE2597
+yi sha bei er gang	US7547
+yi shan shi	KR32
+yi shen ku li	CN1632
+yi shen po ming	US6442
+yi shi	JP233
+yi shi qi	JP130
+yi shi qi shi	JP130
+yi shi shi	JP233
+yi shi yuan	JP278
+yi shun	SG10
+yi si bei ge	FR1013
+yi si dun	US2238
+yi si fa han	IR3
+yi si fa la	TJ2
+yi si fa na	KG12
+yi si gan da gong zhu cheng	MY11
+yi si ji ji mu	RU341
+yi si ken de lun	TR58
+yi si ku shu ban	SO62
+yi si la ke li si di na	ES523
+yi si la mo la	US6047
+yi si la mu a wa ti	CN1912
+yi si la wei si ta	US2279
+yi si lan bao	PK20
+yi si li	US2532
+yi si ling dun	GB18
+yi si ma ning	DE1171
+yi si mei li ya	EG16
+yi si pa er ta	TR77
+yi si pu lin gen	DE2691
+yi si ta la fu shang	TJ3
+yi si ta pa la pa	MX3
+yi si tan bao	TR1
+yi si tan bu er	TR1
+yi si te ben	GB103
+yi si te bo yin te	US1585
+yi si te er	FR187
+yi si te han pu dun	US3107
+yi si te la	RU603
+yi si te li	GB233
+yi si te mu	US7076
+yi si te wu de	US6520
+yi su dan	FR722
+yi su mu	DE2847
+yi su wa er	FR646
+yi ta bi la	BR319
+yi ta bo la yi	BR142
+yi ta bu na	BR178
+yi ta gua yi	BR299
+yi ta gui	CO25
+yi ta ni ao mi	BR2970
+yi ta ni ya en	BR349
+yi ta pei di ning jia	BR213
+yi ta pei lu na	BR369
+yi ta pei mi lin	BR1088
+yi ta pi la	BR552
+yi ta ru ba	BR426
+yi ta wu na	BR412
+yi tan ba ku li	BR1793
+yi tan pu lu	MG55
+yi tao gua	PY12
+yi te er	BE595
+yi te wei er	FR1848
+yi tian	JP631
+yi tian shi	JP631
+yi tong bi ya la	BR348
+yi tu	BR199
+yi tu ai ta	BR4101
+yi tu you ta ba	BR371
+yi wa dun	ZA9
+yi wa er	BE457
+yi wa ge	CO10
+yi wa nuo fu lan ke wei	UA868
+yi wa wa	PL163
+yi wan ji fu	UA560
+yi wan li ding jia	JP509
+yi wan ni qi ge lei	HR42
+yi wan nuo wo	RU47
+yi wan qi cai	CZ186
+yi wei	ES454
+yi wei er dong	CH29
+yi wei te he pan bi er	FR977
+yi wei te he pan ji fu	FR421
+yi wu	CN110
+yi wu xian	CN110
+yi wu zha	PL754
+yi xi de luo ka sa nuo wa	AR39
+yi xi lai mu li nuo	FR104
+yi xi mu	RU305
+yi xi ya	CI33
+yi xi ya ma si	BO72
+yi xian	CN1489 JP1679
+yi xian ding	JP1679
+yi xing hao sen	DE2041
+yi xing shi	CN138
+yi ya pei er	CL110
+yi yang	CN144
+yi yang shi	CN144
+yi ye wan	JP292
+yi ye wan shi	JP292
+yi ye zuo	JP1737
+yi ye zuo cun	JP1737
+yi yu	JP762
+yi yu shi	JP754
+yi yu te	FR665
+yi ze er	FR769
+yi ze hai mu	BE94
+yi ze la he pan bei na te ji	CZ228
+yi zhen	FI162
+yi zheng shi	CN512
+yi zhi jiang	JP1093
+yi zhou	CN528
+yi zi	JP956
+yi zi mi er	TR4
+yi zi mi te	TR68
+yi zuo	JP1001
+yi'an	CN15058
+yiannitsa	GR77
+yiannouli	GR143
+yibeljoj	MX6702
+yibin	CN226
+yibin shi	CN226
+yibin xian	CN785
+yibuti	DJ1
+yichang	CN130
+yicheng	CN138
+yicheng jiedao	CN138
+yichongqiao	CN14920
+yichow	CN61
+yichuan	CN14921
+yichun	CN175
+yichun i heilongjiang	CN530
+yichun i jiangxi	CN175
+yichun shi	CN175
+yicun putiya nakaram	SG10
+yid dah	SA1
+yida	SA1
+yidao	CN14922
+yidda	SA1
+yidha	GR132
+yidhas	GR132
+yidian	CN14923
+yidu	CN439
+yiesk	RU244
+yif'at	IL317
+yifaquan	CN14927
+yiftah	IL687
+yif‘at	IL317
+yigai'erqi	CN1702
+yigaiqi	CN1702
+yigeva	EE28
+yigezi ye'er	CN14928
+yigilca	TR4268
+yiginli	TR1702
+yigitcavus	TR1290
+yigitler	TR3700
+yigityolu	TR3090
+yigo village	GU2
+yigou	CN1156
+yigu	GU2
+yihantong	CN14930
+yihe	CN1481
+yihe zhen	CN1481
+yihuang	CN1050
+yihuang xian	CN1050
+yijiang	CN14935
+yijin	CN14938
+yijing	CN14939
+yiju	CN2197
+yiju xiang	CN2197
+yilaha	CN14943
+yilan	TW32 CN940
+yilan xian	CN940
+yilan zhen	CN940
+yilanli	TR1325
+yildirim	TR4267
+yildiz	TR879
+yildizeli	TR771
+yildizli	TR473
+yili	CN413
+yili hasake zizhizhou	CN413
+yiling	CN14945
+yiliu	CN14946
+yilkiqi	CN14947
+yillarca	TR1895
+yilmazkoey	TR2108
+yilong	CN14948
+yilongyong	CN14950
+yima	CN547
+yimamu	CN14951
+yimen	CN757
+yimen xian	CN757
+yiminhe	CN14952
+yimnon	GR606
+yin ch'uan shih	CN59
+yin chuan	CN59
+yin chuan shi	CN59
+yin da ya tu ba	BR128
+yin dao shi	JP953
+yin de ri he cheng bao	CZ88
+yin di an he zhuang yuan	US6593
+yin di an na bo li si	US20
+yin di an na zhou	US3494
+yin di an nuo la	US4706
+yin di ao	US436
+yin du gang kou hai tan	US5302
+yin duo er	IN16
+yin fu ge luo fu gao de	US1459
+yin fu lu li	GB901
+yin fu nei si	US5984
+yin ge er fen gen	DE2725
+yin geng	JP640
+yin ging	CN4
+yin he pan te jin ge	DE1878
+yin he pan wa se bao	DE1418
+yin he pan xin ba he	DE1785
+yin hsien	CN45
+yin ji er li ao wa	TR384
+yin ji ya	RS37
+yin jia	FI323
+yin ke er man	UA549
+yin ko khi	TW33
+yin liang shan	US4224
+yin nan	JP1587
+yin nan ding	JP1587
+yin pei la te li si	BR112
+yin pi li er	US3036
+yin pi li er tan	US1904
+yin ping	CN662
+yin ping zhen	CN1967
+yin quan	US592
+yin quan an	US6403
+yin sa er	RU1720
+yin sa la he	DZ174
+yin shang	CN1098
+yin si bei lu ke	AT8
+yin si bu lu ke	AT8
+yin si ke yi	RU1199
+yin su er gen te si	MX1076
+yin ta	RU625
+yin tao	MM203
+yin te la ken	CH350
+yin tham su	CN460
+yin wu de	US6491
+yin xi	JP274
+yin xi shi	JP274
+yin xing shu	CN2137
+yin zha	RU889
+yin zha wei nuo	RU1496
+yin zhi	JP1558
+yin zhu	CN895
+yinacu'ana	CN59
+yinajnana	MM20
+yinan	CN963
+yinbaohu	CN14953
+yinchuan	CN59
+yinchuan shi	CN59
+yindian	CN14954
+yindu	CN14955
+yinfeng	CN3407
+ying a wa ti	CN1793
+ying ai ri ke	CN2406
+ying ba ge	CN2507
+ying ch'eng hsien	CN415
+ying chao	JP1106
+ying chao ding	JP1106
+ying cheng	CN415
+ying chi ho sha erh	CN1599
+ying chi sha	CN1599
+ying chi sha chen	CN1599
+ying chi sha erh	CN1599
+ying chi sha hsien	CN1599
+ying chiang	CN846
+ying chiang hsien	CN846
+ying chou	CN89
+ying chuan	JP712 CN787
+ying chuan shi	JP712
+ying ge er wu de	US302
+ying ge sai de	US4793
+ying gen	CN1412
+ying gen zhen	CN1412
+ying ji li li	MY355
+ying jia wu	MM162
+ying jiang	CN846
+ying jing	JP507
+ying jing shi	JP507
+ying k'ou hsien	CN287
+ying k'ou shih	CN287
+ying ke si te	US2129
+ying ken	CN1412
+ying ken chen	CN1412
+ying ken p'u	CN1412
+ying ko	TW33
+ying ko chen	TW33
+ying kou	CN287
+ying kou shi	CN287
+ying p'an chieh	CN1480
+ying qi ting	JP1683
+ying shan hong gong yuan	US3952
+ying shang cheng guan zhen	CN1098
+ying shang hsien	CN1098
+ying t'an chen	CN460
+ying ta mu	CN1754
+ying ta mu xiang	CN1754
+ying tai	JP975
+ying tan	CN460
+ying tan shi	CN460
+ying tao gu	US6508
+ying wu de	US4662
+ying wu si tang	CN2380
+ying wu si tang cun	CN2744
+ying xiong gang	PT220
+ying'airike	CN2406
+ying'an	CN14997
+ying'awati	CN1793
+ying'ebu	CN14998
+yingbage	CN2507
+yingbage xiang	CN2507
+yingbazha	CN14956
+yingcheng	CN415
+yingchengzi	CN14960
+yingchow	CN89
+yingchow fu	CN89
+yingchuan	CN787
+yingchun	CN14962
+yingcui	CN14964
+yingcun	CN14965
+yingde'er	CN14966
+yingdianjie	CN14967
+yingdu	CN2914
+yingfengqiao	CN14968
+yingge	TW33 CN14969
+yingge district	TW33
+yingge districto	TW33
+yingge distrito	TW33
+yinggehai	CN14970
+yinggen	CN1412
+yinggen zhen	CN1412
+yinghai	CN14971
+yinghong	CN14972
+yinghua	CN14973
+yingjiang	CN846
+yingkeng	CN14975
+yingkiong	IN6068
+yingkou	CN287
+yingkou shi	CN287
+yingkow	CN287
+yinglan	CN14976
+yingli	CN1191
+yinglin	CN2966
+yinglong	CN14978
+yingluo	CN14979
+yingmaili	CN14980
+yingpan	CN1480
+yingpu	CN14981
+yingqian	CN14982
+yingqiao	CN14983
+yingqiu	CN751
+yingshan	CN14984
+yingshang	CN1098
+yingshang chengguanzhen	CN1098
+yingshouyingzi	CN14985
+yingta	CN14986
+yingtaihsien	CN233
+yingtamu	CN1754
+yingtamu xiang	CN1754
+yingtan	CN460
+yingtou	CN14988
+yingwusitang	CN2380
+yingwusitangcun	CN2744
+yingxian	CN14990
+yingya	CN14991
+yingyang	CN14992
+yingye'er	CN2312
+yingzai	CN14994
+yingzhong	CN346
+yingzhou	CN14995
+yinhai	CN14999
+yinhao	CN15000
+yinhe	CN15001
+yinhedahan'er	CN15003
+yinicuwani	CN59
+yining	CN413
+yining shi	CN413
+yining xian	CN1484
+yinji	CN15006
+yinjiacheng	CN15008
+yinjiang	CN15009
+yinjiaxi	CN15011
+yinkeng	CN15012
+yinla	CN15014
+yinlianhu	CN15015
+yinliu	CN3371
+yinma	CN819
+yinnar	AU4052
+yinnar south	AU4436
+yinnon	IL343
+yinong	CN15016
+yinpangkai	CN1480
+yinping	CN1967
+yinping zhen	CN1967
+yinqiao zhen	CN1674
+yintai	CN457
+yintang	CN15017
+yinxi	CN15018
+yinxingshu	CN2137
+yinyang	CN15019
+yinying	CN15020
+yinzconh	CN59
+yinzhen	CN15021
+yinzhu	CN895
+yinzi	CN15023
+yinzu	CN15024
+yio chu kang	SG45
+yio chu kang village	SG45
+yipeng	CN15025
+yipin	CN15026
+yiprak	TR1593
+yiqi	CN15027
+yiqian	CN15028
+yiqiao	CN15029
+yirapetra	GR141
+yirga 'alem	ET40
+yirga ch'efe	ET96
+yirga ‘alem	ET40
+yirgalem	ET40
+yiriwan	AM1
+yirka	IL102
+yirol	SS18
+yirong	CN15030
+yirrkala	AU4078
+yirshi	CN15031
+yisa	CN15032
+yish'i	IL562
+yishan	CN528
+yishi	CN15035
+yishikuli	CN1632
+yishui	CN184
+yishun	SG10
+yishun new town	SG10
+yish‘i	IL562
+yisiganda	MY11
+yisilamu'awati	CN1912
+yisuhe	CN15038
+yiswj	IR111
+yitai	CN15039
+yitang	CN1675
+yitao	CN15041
+yitiaoshan	CN15042
+yitic	MX9387
+yiting	CN15043
+yitong	CN15044
+yitu	CN439
+yitulihe	CN15045
+yiu tung estate	HK141
+yiwa	CN2931
+yiwan	CN15046
+yiwu	CN110
+yiwuhsien	CN110
+yixi	CN15048
+yixian	CN499
+yixin	CN15049
+yixing	CN138
+yixing shi	CN138
+yixingfu	CN15051
+yiyang	CN144
+yiyang hsien	CN144
+yiyang shi	CN144
+yiyel	DZ32
+yiyuan	CN906
+yizhang chengguanzhen	CN15056
+yizhar	PS307
+yizheng shi	CN512
+yizhevisiki	RU20
+yizhivtsi	UA897
+yizhou	CN528
+yizhuang	CN1519
+yizre'el	IL653
+yizre‘el	IL653
+yjdzhonbu	KR22
+yjy	GH80
+yk ki chi	JP85
+yka wyly kyly fwrnya	US2437
+ykatrnbrg	RU4
+ykatrynbrg	RU4
+ykatrynbrj	RU4
+ykla mrsyt	ES294
+ykskyla	LV30
+ykskylae	LV30
+ykwm tgzas	US6731
+yky	AZ99
+yky abaraky	JP568
+ykypa	LR11
+ykyytrynwwka rwsyh	RU2219
+yla malmi	FI262
+yla pispala	FI716
+ylae malmi	FI262
+ylae pispala	FI716
+ylaemaa	FI767
+ylaene	FI632
+ylaestoe	FI319
+ylajarvi	FI38
+ylam	IR70
+ylamaa	FI767
+ylane	FI632
+ylasto	FI319
+ylava	PL163
+ylave	PE108
+ylgawa	LV4
+yli ii	FI619
+yli maaria	FI504
+ylihaermae	FI536
+yliharma	FI536
+ylikiiminki	FI470
+yliskyla	FI118
+yliskylae	FI118
+ylitornio	FI438
+ylivieska	FI97
+ylm	US5325
+ylm washyngtn	US5325
+ylm washynqtwn	US5325
+yloejaervi	FI38
+ylojarvi	FI38
+ylopango	SV17
+ylts	RU177
+ylynya ghwra	PL62
+ylysbtgrd	UA36
+ymaarugle	ET118
+ymare	FR8511
+ymbyw	SS9
+ymeray	FR13893
+ymetto	GR153
+ymittos	GR153
+ymittos attikis	GR153
+ymuiden	NL109
+yn cavan	IE59
+yn chaayr	GB118
+yn chwan	CN59
+yn euar	GB469
+yn ooig	GB1569
+yn ooive	IE11
+yna	DE94
+ynagwa	NG45
+ynchwan	CN59
+ynchyng	CN98
+ynda syllase	ET30
+yndrykhwf hradts	CZ88
+ynfw	CN66
+yngamby	CD71
+yngjyang	CN137
+yngsjo	SE1228
+yngsjoe	SE1228
+yngtan	CN460
+yngy abad	UZ85
+ynktwn dakwtay jnwby	US3493
+ynpzar ydyn	TR767
+ynql	OM27
+ynskedee	NL14
+ynwh g't	IL162
+ynysybwl	GB2287
+yo creek	BZ50
+yo ling	CN172
+yo' na	GU10
+yo'na	GU10
+yoa koa ha ma	JP2
+yoa koa suk a	JP54
+yoakum	US6731
+yoal	IE99
+yoanea sa wa	JP308
+yobain	MX4753
+yobat	IN4437
+yobeo lindeo	US629
+yobil	GB252
+yoboki	DJ16
+yoboua allanikro	CI4801
+yoboue n'zue	CI3034
+yoboue ndolikro	CI4832
+yoboueagui	CI2418
+yobouekro	CI3978
+yobouessou	CI1478
+yobra linda	US629
+yobralinda	US629
+yoch'im dong	KP53
+yoch'on	KR36
+yochau	CN191
+yochow	CN191
+yocoboue	CI612
+yocon	HN83
+yocwitz	MX12405
+yodapura	IN52
+yodhapura	IN52
+yodolo	CI2915
+yoe	US16889
+yoe gwa	MM525
+yoenlue	TR2574
+yoensu	FI12
+yoere	TR2931
+yof	SN20
+yoff	SN20
+yog yakaleuta	ID37
+yoga	JP1260
+yogana	MX6712
+yogeva	EE28
+yoglinz	CN172
+yogonon	CI1154
+yogun	TR4261
+yogunbilek	TR2573
+yoguntas	TR4262
+yogyakarta	ID37
+yohaltun	MX13213
+yohaneseubeogeu	ZA1
+yohanesuburugu	ZA1
+yohannesburg	ZA1
+yohannesburq	ZA1
+yohateborya	SE2
+yoho	CI1957
+yohualichan	MX14888
+yoichi	JP1148
+yoichicho	JP1148
+yoiqag	CN15060
+yoiti	JP1148
+yojeugateu	TR131
+yoju	KR57
+yoju si	KR57
+yojuela	MX14542
+yok hon ni su pau	ZA1
+yok pokitiok	MX12467
+yokadouma	CM53
+yokaichi shi	JP262
+yokaichiba	JP811
+yokaichiba shi	JP811
+yokaichicho	JP262
+yokdzonot	MX11286
+yokeu	GB59 US1117
+yokeuteon	CA487
+yokine	AU409
+yokkaichi	JP85
+yokkaiti	JP85
+yokkaiti chhi	JP85
+yokkaitsi	JP85
+yokne'am 'illit	IL79
+yokneam illit	IL79
+yoko	CM124
+yokoboue	CI612
+yokogawabashi	JP1551
+yokohama	JP2
+yokohama shi	JP2
+yokohama si	JP2
+yokohamashi	JP2
+yokokawa	JP1551
+yokokawabashi	JP1551
+yokorea ii	CI1178
+yokoruda	BG122
+yokose	JP1810
+yokoseuka si	JP54
+yokoshiba	JP1065
+yokoshibahikari	JP1065
+yokosuka	JP54
+yokosuka chhi	JP54
+yokota	JP419
+yokote	JP338
+yokotemachi	JP338
+yokoze	JP1585
+yoku	GB59 US1117
+yokutaun	US6407
+yokuton	CA487
+yokuts valley	US9827
+yol	IN4615
+yol cantonment	IN4418
+yol tong	KH14
+yola	NG33 IN4615
+yolagzi	TR1234
+yolagzı	TR1234
+yolalti	TR3304
+yolaltı	TR3304
+yolbasi	TR877
+yolbası	TR877
+yolbilen	TR3237
+yolboyu	TR3501
+yolbulan	TR2922
+yoldoendue	TR3604
+yoldondu	TR3604
+yolduezue	TR3585
+yolduzu	TR3585
+yoleu	CI2087
+yolgecen	TR2965
+yolindi	TR2431
+yolla	NG33
+yolmeh khandan	IR1897
+yolmeh salian	IR1025
+yolo city	US796
+yoloeten	TM13
+yolombo	CO561
+yolonan	MX16131
+yolotan	TM13
+yoloten	TM13
+yolotepec	MX3522
+yoloxochitl	MX2800
+yoloxochitl (santiago yoloxochitl)	MX14951
+yoloxochitl 2da. seccion (san severo)	MX15394
+yomakrou	CI3227
+yomala	AX3
+yoman kouahipla	CI3408
+yomian kouadiokro	CI2277
+yomidji	CI1601
+yomipleu	CI4516
+yomitan	JP682
+yomitan son	JP682
+yomju	KP116
+yomju up	KP116
+yomogita	JP1963
+yomou	GN57
+yomra	TR371
+yomya	CI2872
+yona village	GU10
+yonaba	LT22
+yonabaru	JP1130
+yonabaru cho	JP1130
+yonago	JP190
+yonago chhi	JP190
+yonago si	JP190
+yonah	US21525
+yonahara	JP1130
+yonakuni	JP2043
+yonan	KP80
+yonan up	KP80
+yonango	CI1937
+yonava	LT22
+yonavua	LT22
+yonawa	LT22 JP1130
+yoncali	TR4260
+yoncalla	US16603
+yoncalı	TR4260
+yonckers	US134
+yondo	CO290
+yonedacho sendo	JP1726
+yonejawa si	JP308
+yonesawa	JP308
+yonezawa	JP308
+yonezawa chhi	JP308
+yong an	CN553
+yong an zhen	CN553
+yong bei	CN1136
+yong bi	SE108
+yong cheng	CN2010
+yong cheng zhen	CN2010
+yong chuan	CN490
+yong chuan qu	CN490
+yong ding	CN345
+yong ding qu	CN345
+yong dong	KR108 CN2628
+yong dong xiang	CN2628
+yong feng	CN946
+yong fu	JP1268
+yong gang eub	KP101
+yong gu	JP1265
+yong gu ding	JP1265
+yong he	JP1260
+yong ji	CN341
+yong ji shi	CN341
+yong jia	CN1823
+yong jia zhen	CN1823
+yong jing	TW49
+yong kang	TW13
+yong kang qu	TW13
+yong kong su	CN137
+yong le	CN1822
+yong le zhen	CN1822
+yong ning	CN2429
+yong ning xian	CN979
+yong peng	MY245
+yong ping	MY245 CN2399
+yong qing	CN1218
+yong rong	CN2159
+yong rong zhen	CN2159
+yong tian	JP1678
+yong xi	CN2120
+yong xi zhen	CN2120
+yong xin	CN1300
+yong xin zhen	CN1300
+yong xing	CN1561
+yong xing chang	CN2159
+yong xing zhen	CN1561
+yong ye	JP1428
+yong zhen	LA1
+yong zhou	CN180
+yong zhou shi	CN180
+yong'an	CN553
+yong'an zhen	CN553
+yongan	KP30 KR306
+yongan up	KP30
+yongbei	CN1136
+yongbyon	KP115
+yongbyon up	KP115
+yongch'on	KR94
+yongchang	CN490
+yongchang chengguanzhen	CN15064
+yongcheng	CN2010
+yongcheng zhen	CN2010
+yongchuan	CN490
+yongchun	CN15066
+yongcong	CN2189
+yongdeng chengguanzhen	CN15067
+yongding	CN345
+yongding qu	CN345
+yongdong	CN2628
+yongdong xiang	CN2628
+yonge eglinton	CA669
+yonge st.clair	CA629
+yongfa	CN15070
+yongfeng	CN946
+yongfu	CN15085
+yonggang	KP101
+yonggang up	KP101
+yonggu	CN15088
+yonggwang	KR100
+yonggwang up	KP82
+yonghan	CN15091
+yonghe	CN3318
+yongheng	CN15099
+yongheshi	CN15100
+yonghu	CN15101
+yonghwa	KR307
+yongji	CN341
+yongji shi	CN341
+yongjia	CN65
+yongjia zhen	CN1823
+yongjiahe	CN15102
+yongjian	CN1242
+yongjiang	CN15103
+yongjing	TW49
+yongjiu	CN15105
+yongju	KR68
+yongkang	TW13 CN197
+yongkang district	TW13
+yongkeoseu	US134
+yongle	CN1822
+yongle zhen	CN1822
+yongledian	CN15108
+yongling	CN15109
+yonglong	CN15110
+yongmao	CN15111
+yongning	CN675
+yongning xian	CN979
+yongping	MY245 CN1216
+yongqin	CN15121
+yongqing	CN1218
+yongquan	CN15123
+yongrong	CN2159
+yongrong zhen	CN2159
+yongsan	KR308
+yongsan dong	KR150
+yongsandong	KR150
+yongshan	CN15125
+yongsheng	CN1136
+yongtai	CN15127
+yongwang	KP82
+yongwol	KR135
+yongxi	CN2120
+yongxi zhen	CN2120
+yongxin	CN1300
+yongxin zhen	CN1300
+yongxinchang	CN1300
+yongxing	CN1561
+yongxing chengguanzhen	CN15136
+yongxing zhen	CN1561
+yongxingchang	CN1561
+yongyang	CN15137
+yongyuan	CN15138
+yongzhou	CN180
+yonibana	SL64
+yonil	KR121
+yonishkis	LT44
+yonjontsuon	CN636
+yonkazu	US134
+yonkers	US134
+yonlu	TR2574
+yonmu	KR137
+yono	JP280
+yonsa	KP63
+yonsa up	KP63
+yonshopingu shi	SE11
+yonthe chico	MX12089
+yontukyazi	TR2427
+yontukyazı	TR2427
+yoogali	AU3552
+yook	PH2847
+yopahua	CI806
+yopal	CO34
+yopala	CO34
+yoparu	CO34
+yopi	MX8301
+yopohua	CI806
+yoqne'am 'illit	IL79
+yoqne'am illit	IL79
+yoqneam	IL303
+yoqne‘am ‘illit	IL79
+yoquivo	MX10487
+yora	NG33
+yoraba linda	US629
+yoran	TR307
+yorba linda	US629
+yorcholli	RU35
+yordaneshty	UA1943
+yore	TR2931
+yoricostio (la villita)	MX8907
+yorii	JP806
+yorito	HN51
+york	GB59 US572 CA1615 AU2616
+york (england)	GB59
+york beach	US3893
+york berri	US1
+york bluff	US5016
+york cross roads	US5553
+york hamlet	US21068
+york harbor	US10050
+york haven	US19384
+york springs	US18156
+york university heights	CA281
+yorka	GB59
+yorkata'una	CA487
+yorkdale glen park	CA537
+yorketown	AU3936 US6407
+yorkeys knob	AU2350
+yorklyn	US12755
+yorks crossing	US5553
+yorkshire	US5808
+yorkton	CA487
+yorktown	US4317
+yorktown heights	US13193
+yorkville	US2851 CA3367
+yoro	HN63 JP935
+yorobodi	CI696
+yoroboudi	CI696
+yorodougou	CI677
+yorogoue	CI4880
+yoron	JP1788
+yoron cho	JP1788
+yorongos	PE2289
+yorosso	ML57
+yorpa linta	US629
+yoru	IE99
+yoruku	DE1474
+yosan	KR117
+yosano	JP1119
+yosemite lakes	US7620
+yosemite valley	US16727
+yoshib	MX2441
+yoshida	JP890
+yoshida kasugacho	JP979
+yoshii	JP972
+yoshika	JP1720
+yoshikawa	JP401
+yoshimi	JP1180
+yoshin	KP47
+yoshino	JP1725
+yoshino cho	JP1548
+yoshinogari	JP1243
+yoshinogawa	JP718
+yoshioka	JP892
+yoshitomi	JP1662
+yoshkar ola	RU74
+yosikaleuolla	RU74
+yoskaichi si	JP85
+yosobee	MX10849
+yosonbulag	MN20
+yosowilangun	ID9313
+yosphi	MX6209
+yosu	KR36
+yosypivka	UA2502
+yotala	BO184
+yotebori	SE2
+yotenere	CI3428
+yotholin	MX3849
+yotoco	CO482
+yotoku	KP114
+yotsueda	JP2101
+yotsuji	JP1119
+yotsukaido	JP304
+yotsutsuji	JP1119
+yotsuya	JP392
+yotta	CI3795
+yotvata	IL605
+you an ke si ji	FI318
+you ba cheng	US646
+you bu	JP808
+you cheng	US4647
+you chi	SG37
+you chou	CN2007
+you chou zhen	CN2007
+you dan he zhi	ZA26
+you deng bao	AT131
+you duo la	US6501
+you fang po	CN2120
+you fu la	US3941
+you hao	CN869
+you hao jie dao	CN869
+you hao qu	CN869
+you jin	US160
+you ka pa	US898
+you li ben zhuang	JP384
+you li ben zhuang shi	JP384
+you li ka	US1927
+you lian shi	US616
+you liang su	JP1329
+you ma de	HK55
+you ma di la	US6113
+you ni fu si di	US1206
+you ni si	US4592
+you ning dai er	US2118
+you ning dui	US4693
+you qi ya	US3234
+you ren ding	JP1760
+you shui he	CN2336
+you shui he zhen	CN2336
+you si di si	US2632
+you tai cheng	FR160
+you tan hei ge	ZA26
+you tang	HK51
+you tian	JP938
+you tian ding	JP1147
+you ting	CN1374
+you ting zhen	CN1374
+you wa	FI313
+you wa er di	US3131
+you xi	CN1066
+you xi zhen	CN1066
+you yang tu jia zu miao zu zi zhi xian	CN740
+you yi cun	HK157
+you zha fang	CN2454
+you zuo	JP1357
+youampleu	CI1985
+youbou	CA2794
+youchegang	CN15152
+youcheng	CN15153
+youchi	SG37
+youchou	CN191
+youchou zhen	CN2007
+youchow	CN191
+youd	KH18
+youdian	CN15154
+youdunjie	CN15155
+youfang	CN15156
+youfangpo	CN2120
+youfeng	CN15158
+youganning	CN15159
+youghal	IE99
+yougu	PK489
+youguzhuang	CN3280
+youhao	CN869
+youhao jiedao	CN869
+youhao qu	CN869
+youhoulil	CI1120
+youhua	CN15160
+youhuai	CN15161
+youjiang	CN15162
+youjne	UA225
+youjno'oukrainsk	UA196
+youkadouma	CM53
+youkaichi	JP262
+youkou	CI2185
+youkounkoun	GN59
+youks les bains	DZ213
+youks les banins	DZ213
+youlan	CN15163
+youlgreave	GB3974
+youlongchuan	CN15164
+youludu sibage	CN15165
+youmadi	HK55
+youndouo	CI903
+young	UY28 AU607 US19720
+young harris	US15081
+youngs	AU4814
+youngs crossing	CA2617
+youngs point	US81
+youngs town	US685
+youngstown	US685
+youngsville	US3462
+youngtown	AU1843 US6358
+youngwood	US10188
+yountville	US10069
+youoredoula	CI970
+youri	NE23
+youri kourtere	NE23
+youshan	CN15166
+yousheng	CN15167
+youshui	CN15168
+youshuihe	CN2336
+youshuihe zhen	CN2336
+youssoufia	MA57
+yousuo	CN1253
+youth city	MN7
+youtian	CN15169
+youting	CN1374
+youting zhen	CN1374
+youwarou	ML93
+youwasso	CI1923
+youwei	CN15170
+youx	FR8656
+youxi	CN1066
+youxi zhen	CN1066
+youxian chengguanzhen	CN15175
+youxikou	CN15176
+youyang	CN15178
+youyang tujiazu miaozu zizhixian	CN740
+youyi	CN15179
+youyilu	CN15180
+youyun	CN15181
+youyupu	CN3341
+youzai	CN15182
+youzha	CN15183
+youzuofang	CN2454
+yovan	TJ29
+yovkina	BG136
+yovon	TJ29
+yow toe	SG37
+yowie bay	AU2280
+yoxall	GB3268
+yoxannesburg	ZA1
+yoxford	GB4592
+yoya	CI1542
+yoyogi	JP1008
+yozagata	TR131
+yozgad	TR131
+yozgat	TR131
+yozqat	TR131
+yozyovon	UZ218
+ypacarai	PY43
+ypacaray	PY43
+ypaejae	FI622
+ypaja	FI622
+ypenburg	NL116
+yper	BE55
+ypern	BE55
+ypiranga	BR2488
+ypora	ES1003
+yport	FR8646
+ypr	BE55
+ypra	BE55
+ypras	BE55
+ypres	BE55
+ypry	BE55
+ypsilanti	US2637
+ypslnty mshy gn	US2637
+ypsonas	CY23
+ypsos	GR1398
+ypw	IL19
+yqph	LR11
+yqtrynbwrg	RU4
+yquelon	FR8951
+yr eglwys wen	GB1235
+yr wyddgrug	GB1251
+yrba bwyna	AR116
+yrba bwyyna	AR116
+yrbawnh	AR116
+yreka	US5768
+yreka city	US5768
+yrga chafe	ET96
+yrgench	UZ17
+yrghyz	KZ217
+yrhm	IL127
+yrieix la montagne	FR1301
+yrka	IL102
+yrlam	GB671
+yrna	ES1332
+yronde	FR13283
+yrougouin	CI3341
+yrozon	CI700
+yrseke	NL459
+yrskh	NL459
+yrwham	IL127
+yrwhm	IL127
+yrwslb	PL150
+yrwslbl	RU25
+yryfan	AM1
+yryka	US5768
+yryka kyly fwrnya	US5768
+yrym	YE18
+yrymbur	RU29
+yrynbur	RU29
+yrywan	AM1
+yseghem	BE94
+ysenacum	DE333
+ysgyw	MM152
+yskwndydw	US198
+yskwshwban	SO62
+ysparta	TR77
+ysper	AT1182
+yspyhan	IR3
+yssandon	FR13318
+ysselsteyn	NL1058
+yssingeaux	FR1417
+yst londonas	ZA13
+ystad	SE88
+ystadium	SE88
+ystalfera	GB1229
+ystalyfera	GB1229
+ystanbul	TR1
+ystao	SE88
+ystgahi garmsar	IR194
+ystgahi rah ahan garmsar	IR194
+ystgahi rahahani garmsar	IR194
+ystrad mynach	GB5932
+ystradgynlais	GB5933
+ystvalis	US786
+yswlw	IT1367
+ysww	PL139
+yta	PS14
+ytaygua	PY12
+ytrac	FR2945
+ytre arna	NO186
+ytrebygda	NO28
+ytri skali	FO22
+yts'piyits'p	US4219
+ytterby	AX2
+ytteresse	FI704
+ytterhogdal	SE1279
+ytternaes	SE1004
+ytternas	SE1004
+ytu	BR199
+ytua	BR199
+ytyk kel'	RU2053
+ytyk kjuel	RU2053
+ytyk kjujol'	RU2053
+ytyk kyuyel'	RU2053
+yu ba he pa lun bei ge	DE613
+yu bei er lin gen	DE760
+yu bei qu	CN983
+yu bo hei en	DE1468
+yu bu	JP159
+yu bu shi	JP159
+yu ch'i	CN693
+yu ch'i hsien	CN693
+yu cheng	CN282 JP492
+yu cheng qu	CN282
+yu chi	CN2377
+yu chi zhen	CN2377
+yu chiang	CN1309
+yu chiang hsien	CN1309
+yu chiang hsien ch'eng	CN1309
+yu ching	TW67
+yu ching chuang	TW67
+yu ching ts'un	TW67
+yu chou	CN2
+yu chu jin	JP1270
+yu chuan	JP1223
+yu chuan ding	JP1223
+yu chui	HK143
+yu ci	CN440
+yu ci qu	CN440
+yu cun	JP531
+yu cun ding	JP739
+yu dai tian	JP1278
+yu dao	JP432
+yu dao shi	JP432
+yu de	CN2737
+yu de xiang	CN2737
+yu dian chang	JP331
+yu dou gong	JP35
+yu dou gong shi	JP35
+yu duo jin ding	JP1158
+yu er cen	DE409
+yu er lu ni	FR1356
+yu er si tai yin wei ke	NO105
+yu fang	JP1026
+yu fang shi	JP1026
+yu feng shan	CN1783
+yu feng shan zhen	CN1783
+yu guan	CN2803
+yu hang hsien	CN872
+yu hao	CN869
+yu he dao	JP413
+yu he dao shi	JP413
+yu he duo fu	CH307
+yu hsi	CN693
+yu hsia	CN1131
+yu hsia chiang	CN2487
+yu hsia li	CN1131
+yu hsien	CN787
+yu hu	CN1205
+yu hu chen	CN1205
+yu huang	CN2558
+yu huang ding	JP1623
+yu i	CN800
+yu jia	CN1615
+yu jia ju	CN1259
+yu jia zhen	CN1615
+yu jiang xian	CN1058
+yu jin	JP627
+yu jin shi	JP627
+yu jing	TW67 JP1544
+yu jing wan	HK88 US3762
+yu kang ge	FR1401
+yu ke sai ke wa	TR149
+yu kong	US2011
+yu lai wu	JP1283
+yu lang	SG6
+yu lang dong	SG30
+yu lang xi	SG9
+yu li si	FR379
+yu li xi	DE425
+yu lin	CN172
+yu lin chen	CN172
+yu lin gen bi ken duo fu	DE2975
+yu lin hsien	CN172
+yu lin shi	CN172
+yu lin xiang	CN2834
+yu liu ma shi	JP231
+yu long	CN2088
+yu long zhen	CN2088
+yu lun ding	JP1788
+yu mei	JP700
+yu men	CN810
+yu men shih	CN810
+yu men yu k'uang ch'u	CN810
+yu ming	JP457
+yu ming shi	JP457
+yu mo ao	SE8
+yu na yuan	JP1130
+yu na yuan ding	JP1130
+yu nan fu xian	MY523
+yu nan gai	FR1639
+yu ni e	FR1218
+yu pan xiang	CN2164
+yu qi wen	CN1959
+yu qi wen xiang	CN1959
+yu qian qi	JP846
+yu qian qi shi	JP846
+yu quan ba	CN2439
+yu quan ying	CN2890
+yu qun weng	CN1346
+yu qun weng hui zu xiang	CN1346
+yu shan	CN75
+yu shan chen	CN1600
+yu shan zhen	CN1600
+yu sheng	JP503
+yu sheng shi	JP503
+yu shi ding	JP1148
+yu shu	CN613
+yu shu chen	CN613
+yu shu hsien	CN557
+yu shu shi	CN557
+yu shu wan chen	CN294
+yu si	CN693
+yu si ta de	SE88
+yu si ta li ci	FR1844
+yu song	JP1171
+yu song ding	JP1171
+yu su ding	JP1612
+yu suo	JP943
+yu suo shi	JP943
+yu t'ai	CN1084
+yu t'ai hsien	CN1084
+yu t'ing p'u	CN1374
+yu tan	CN1225
+yu te bo ge	DE1292
+yu the rkt	NL4
+yu tian	JP1304
+yu tian xian	CN1620
+yu tu	JP731
+yu tung ch'i	CN839
+yu tung chen	CN839
+yu tung hsi	CN839
+yu tuo	JP907
+yu tz'u	CN440
+yu tz'u hsien	CN440
+yu tz'u shih	CN440
+yu wei si qu lai	FI8
+yu wo en he pan la pang	FR1672
+yu xi	CN693
+yu xi shi	CN693
+yu xi zhen	CN2065
+yu xia	CN1131
+yu xia zhen	CN1131
+yu xing	DE714
+yu yang	CN740
+yu yang hsien	CN740
+yu yao	CN646
+yu ye	JP434
+yu ye shi	JP434
+yu ye ye	JP268
+yu ye ye shi	JP268
+yu yen	CN933
+yu yi	BE151
+yu ying	US6673
+yu yuan	GB1080
+yu za	JP999
+yu ze	FR1307
+yu zhao	JP775
+yu zhao shi	JP775
+yu zhi	JP144
+yu zhi shi	JP144
+yu zhou	CN787
+yu zhuang ping cheng	JP1132
+yu zi xue	CN2679
+yu'erhong	CN15406
+yu'hu bay	CN2894
+yu'ija	AO24
+yuala	CI2388
+yuan	JP95
+yuan bao shan qu	CN994
+yuan bie	JP966
+yuan bu	JP1212
+yuan chiang	CN1020
+yuan chiang hsien	CN1020
+yuan chou	CN175
+yuan ding	JP1368
+yuan hsien ch'eng	CN359
+yuan jen	CN445
+yuan jiang shi	CN1020
+yuan jing	JP1630
+yuan jue	CN2457
+yuan jue zhen	CN2457
+yuan lang	HK18
+yuan lang hsin hsu	HK19
+yuan lang hsu	HK18
+yuan lang jiu xu	HK22
+yuan lang xin xu	HK19
+yuan lang xu	HK18
+yuan lin	TW21 CN511
+yuan lin jie dao	CN511
+yuan men	CN2441
+yuan ming	JP1654
+yuan mu	JP1491
+yuan mu song	US7211
+yuan ping	CN308
+yuan ping shi	CN308
+yuan qiao	JP1712
+yuan shan shi	KP7
+yuan shang	CN908
+yuan shih	CN837
+yuan shih ch'eng kuan	CN837
+yuan shih hsien	CN837
+yuan ting	JP1042
+yuan ting tian	JP1328
+yuan yang	CN1487
+yuan yang ch'iao	CN1487
+yuan yang jie dao	CN1487
+yuan yang zhen	CN1714
+yuan ye	JP955
+yuan ye shi	JP955
+yuan zhou shi	KR30
+yuan'an	CN15227
+yuanba	CN15184
+yuanbao	CN15185
+yuanbaoshan qu	CN994
+yuanbuzi	CN15187
+yuancheng	CN337
+yuanchong	CN15189
+yuanchow	CN175
+yuanda	CN15190
+yuandianhui	CN15191
+yuandu	CN15192
+yuandun	CN15193
+yuanguping	CN15194
+yuanhe	CN15195
+yuanhou	CN15196
+yuanhua	CN15197
+yuanhui	CN15198
+yuanjiang shi	CN1020
+yuanjiazhuang	CN15199
+yuanjue	CN2457
+yuanjue xiang	CN2457
+yuanjue zhen	CN2457
+yuanke sen	JP1731
+yuankeng	CN15200
+yuankiang	CN1020
+yuankiang hsien	CN1020
+yuankou	CN15202
+yuanlang	HK18
+yuanlang jiuxu	HK22
+yuanlang xinxu	HK19
+yuanlang xu	HK18
+yuanlin	TW21 CN511
+yuanlin jiedao	CN511
+yuanling	CN15204
+yuanmao	CN15206
+yuanmen	CN2441
+yuanmou	CN15208
+yuannan	CN15209
+yuanping	CN308
+yuanping shi	CN308
+yuanqian	CN15211
+yuanqiao	CN15212
+yuanquan	CN15214
+yuanren	CN15215
+yuanshan	CN15216
+yuanshang	CN908
+yuanshanzi	CN15217
+yuanshi	CN837
+yuantan	CN15218
+yuanwu	CN15219
+yuanyang	CN1487
+yuanyang jiedao	CN1487
+yuanyang zhen	CN1714
+yuanyi	CN15222
+yuanzhou	CN15223
+yuanzhu	CN15225
+yuanzhuang	CN15226
+yuasa	JP1407
+yuasa cho	JP1407
+yuba city	US646
+yuba lakanbalen	US646
+yuba ri	JP1624
+yuba siti	US646
+yubaeldi	US3131
+yubali si	JP1624
+yubari	JP1624
+yubari chhi	JP1624
+yubashiti	US646
+yubei qu	CN983
+yubetsu	JP1571
+yubileyniy	RU618
+yubileynoye	UA359
+yubileyny	RU618
+yubileynyy	RU4445
+yubileynıy	RU618
+yubilyeyny	BY167
+yubo	PH3602
+yucaipa	US898
+yucatan	MX15618
+yucay	PE2290
+yucca valley	US2437
+yucebag	TR4264
+yucekapı	TR1398
+yucha nchu'u	MX4
+yucheng	CN282
+yucheng qu	CN282
+yuchi	KR309 CN2377
+yuchi zhen	CN2377
+yuchow	CN741
+yuchu	CN15232
+yuchuan	CN15233
+yuci	CN440
+yuci qu	CN440
+yucun	CN15234
+yucunuti de benito juarez	MX10172
+yudai	CN15235
+yudaikelike	CN15236
+yudanagara	ID9314
+yudenbuleukeu	AT131
+yudenburuku	AT131
+yudi	CN2737
+yudi xiang	CN2737
+yudian	CN15237
+yudomari	JP2020
+yudong	CN839
+yudongxi	CN839
+yudongzi	CN15239
+yudou	CN15240
+yuduan	CN15241
+yuduo	CN15242
+yue	JP1441
+yue a ni na	GR25
+yue ba lin da	US629
+yue en su	FI12
+yue er	IE99 IN4615
+yue er da nu fu	PL745
+yue er ke	DE1474
+yue fai court	HK313
+yue gu	JP73
+yue gu shi	JP73
+yue gui shu	US5478
+yue gui shu wan	US6825
+yue han ge ao er gen si ta te	DE2855
+yue han nei si bao	ZA1
+yue han ni si bao	ZA1
+yue han si dui	US3427
+yue han si dun	US2517
+yue han xun cheng	US658
+yue kai la	FI269
+yue ke	GB59 US1117
+yue ke ge li mu	DE2396
+yue kwong chuen	HK319
+yue la	NG33
+yue lai	CN2264
+yue lai zhen	CN2264
+yue na wa	LT22
+yue ne he pan wei er na wo	FR1853
+yue on court	HK256
+yue pa er	CO34
+yue pu	CN561
+yue qian	JP352
+yue se fu wu	PL303
+yue sheng	JP1431
+yue sheng ding	JP1431
+yue shu ya shu	US5875
+yue wan estate	HK209
+yue wei er	GB252
+yue wen quan	JP1549
+yue xi	CN1332
+yue xi zhen	CN1332
+yue yang shi	CN191
+yue ye ye	JP1169
+yue ye ye ding	JP1169
+yue zhi ding	JP1781
+yue zhong dao	JP1652
+yuebari	JP1624
+yuecebag	TR4264
+yuecekapi	TR1398
+yuecheng	CN15243
+yuefeng	CN15247
+yueh lai	CN2264
+yueh lai ch'ang	CN2264
+yueh mei	TW80
+yueh p'u	CN561
+yueh p'u chen	CN561
+yuehai	CN2534
+yuehai residential	CN2447
+yuejiaqiao	CN15248
+yuejin	CN15249
+yueksekkoey	TR3272
+yueksekova	TR149
+yuelai	CN2264
+yuelai zhen	CN2264
+yuelaichang	CN2264
+yuele	CN15251
+yuelejie	CN15252
+yuen chow fu	CN175
+yuen kong	CN1020
+yuen long	HK18
+yuen long kau hui	HK22
+yuen long kou hui	HK18
+yuen long market	HK19
+yuen long old town	HK18
+yuen long san hui	HK19
+yuen long town	HK19
+yuenchan	KP7
+yuendumu	AU4338
+yuensan	KP7
+yuepu	CN561
+yuepuhu	CN15253
+yueregil	TR1638
+yueregir	TR4265
+yueruek	TR4266
+yueshan	CN15254
+yuet wu	HK174
+yuetang	CN15255
+yuewan	CN15257
+yuexi	CN1332
+yuexi zhen	CN1332
+yuexiulu	CN15259
+yueyahe	CN15260
+yueyang	CN191
+yuezbasilar	TR1434
+yuezhao	CN2936
+yuezuencue yil	TR538
+yufa	CN15264
+yufang	CN15265
+yufeng	CN15266
+yufengshan	CN1783
+yufengshan zhen	CN1783
+yufora	US3941
+yufrus	YE282
+yufu	JP808
+yug	RU4105
+yugan	CN15267
+yuganets	RU3883
+yugang	CN15268
+yugawara	JP1029
+yugo	PK489
+yugo kamskiy	RU1907
+yugok	UA805
+yugong	CN15269
+yugorsk	RU640
+yugu	PK489
+yuguan	CN2803
+yuguzhuang	CN3288
+yuhai	CN15270
+yuhang	CN872
+yuhe	CN2945
+yuhexin	CN3170
+yuhu	CN1205
+yuhua	CN15274
+yuhuang	CN2558
+yuhuangding	CN15278
+yuhuangmiao	CN15279
+yuhuazhai	CN15280
+yui	BE151
+yujawa jeong	JP1588
+yujawa si	JP638
+yujeunosahallinseukeu	RU103
+yujhno sakhalinska	RU103
+yujia	CN1615
+yujia zhen	CN1615
+yujia'ao	CN15289
+yujiachang	CN1615
+yujiagong	CN15283
+yujiahe	CN15284
+yujiangxian	CN1058
+yujiao	CN15285
+yujiawu	CN15286
+yujiazhai	CN15287
+yujiazui	CN1259
+yujifusuki de qu	UA82
+yujin	US160 CN15290
+yujing	TW67 CN15292
+yujinosaharinsuku	RU103
+yujno sahalinsk	RU103
+yujno saxalinsk	RU103
+yuka'ipa	US898
+yukabaelli	US2437
+yukaia	US3234
+yukaipa	US898
+yukaippa	US898
+yukamenskoye	RU3057
+yukari	TR1125
+yukari alevisik	TR98
+yukari aydinli	TR3190
+yukari balcilar	TR2884
+yukari begdes	TR2585
+yukari carikci	TR2745
+yukari caykuyu	TR3422
+yukari daloeren	TR2784
+yukari dashikesani	AZ84
+yukari daskesen	AZ84
+yukari dere	TR2757
+yukari derinya	CY27
+yukari hadim	TR365
+yukari harim	TR3421
+yukari karafakili	TR2703
+yukari karatas	TR2295
+yukari kocaali	TR440
+yukari kuembet	TR2091
+yukari kuepkiran	TR2042
+yukari seyh sami	TR764
+yukari suephan	TR2491
+yukari tasyalak	TR1813
+yukariazikli	TR2855
+yukaribatak	TR3519
+yukaricamurlu	TR1751
+yukaridamla	TR2384
+yukaridere	TR3605
+yukaridogancilar	TR355
+yukaridogncilar	TR355
+yukariduezmeydan	TR3116
+yukarigoecmez	TR1556
+yukarigoezluece	TR3635
+yukarikasikara	TR2030
+yukarikuelecik	TR3636
+yukarinarli	TR2577
+yukarisalat	TR759
+yukaritandir	TR2641
+yukaritoprakli	TR2413
+yukariyeniguen	TR3502
+yukary salat	TR759
+yukarı	TR1125
+yukarı alevısık	TR98
+yukarı aydınlı	TR3190
+yukarı balcılar	TR2884
+yukarı begdes	TR2585
+yukarı carıkcı	TR2745
+yukarı caykuyu	TR3422
+yukarı daloren	TR2784
+yukarı daskesen	AZ84
+yukarı dere	TR2757
+yukarı derinya	CY27
+yukarı hadım	TR365
+yukarı harım	TR3421
+yukarı karafakılı	TR2703
+yukarı karatas	TR2295
+yukarı kocaali	TR440
+yukarı kumbet	TR2091
+yukarı kupkıran	TR2042
+yukarı seyh samı	TR764
+yukarı suphan	TR2491
+yukarı tasyalak	TR1813
+yukarıazıklı	TR2855
+yukarıbatak	TR3519
+yukarıcamurlu	TR1751
+yukarıdamla	TR2384
+yukarıdere	TR3605
+yukarıdogancılar	TR355
+yukarıdogncılar	TR355
+yukarıduzmeydan	TR3116
+yukarıgocmez	TR1556
+yukarıgozluce	TR3635
+yukarıkasıkara	TR2030
+yukarıkulecik	TR3636
+yukarınarlı	TR2577
+yukarısalat	TR759
+yukarıtandır	TR2641
+yukarıtopraklı	TR2413
+yukarıyenigun	TR3502
+yukeullideu	US1038
+yukhan	IR2437
+yukhari dasakesana	AZ84
+yukhari dashkasan	AZ179
+yukhary dashkesan	AZ84
+yukhnov	RU1864
+yukhnovka	BY267
+yuki	KP75 JP568 CN693
+yuki chhi	JP568
+yuki hsien	CN693
+yuki si	JP568
+yukiang	CN1309
+yukihashi	JP409
+yukka bhyali	US2437
+yukki	RU5016
+yukon	US2011
+yukou	CN15293
+yuksekkoy	TR3272
+yuksekova	TR149
+yuktae dong	KP40
+yuktae nodongjagu	KP40
+yuktaedong ni	KP40
+yuktaetong ni	KP40
+yukuhashi	JP409
+yukuhasi chhi	JP409
+yukuhasi si	JP409
+yukuhasyi	JP409
+yukuriawat	CN15295
+yukuriddo	US1038
+yul'yevka	KZ350
+yulang	SG6
+yulao	CN15296
+yulara	AU2748
+yulchon	KR310
+yulee	US4230
+yulei	CN2953
+yuli	NG374 CN1821
+yulihonjo si	JP384
+yulika	US1927
+yulin	CN172
+yulin xiang	CN2834
+yulindian	CN15301
+yulinfu	CN761
+yuling	CN15302
+yulinshi	CN761
+yuliusa fuchika	UZ129
+yuliyivka	UA4598
+yulong	CN2088
+yulong zhen	CN2088
+yuma	DO116 US381
+yuma city	US381
+yumaguzino	RU2578
+yumaklar	TR2540
+yumani	BO112
+yumare	VE216
+yumas	US381
+yumatira	US6113
+yumbatos	PE546
+yumbe	UG46
+yumbel	CL183
+yumbing	PH1407
+yumbo	CO73
+yumdum	GM37
+yumen	CN444
+yumendong	CN15305
+yumrucuk	TR2835
+yumrukaya	TR2771
+yumul al quwain	AE30
+yumurtalik	TR392
+yumurtalık	TR392
+yumurtatepe	TR3648
+yun bei er	CL183
+yun bing	MY420
+yun ch'eng	CN66
+yun ch'eng chen	CN66
+yun cheng	CN261
+yun cheng shi	CN261
+yun chin	CN1239
+yun chin ch'ang	CN1239
+yun ching hung	CN470
+yun ching hung chen	CN470
+yun fou	CN66
+yun fou hsien	CN66
+yun fu	CN66
+yun fu shi	CN66
+yun ho	CN383
+yun ho ch'e chan	CN383
+yun ho chen	CN383
+yun ji	CN1688
+yun ji zhen	CN1688
+yun jin	CN1239
+yun jing hong	CN470
+yun khong khi	TW13
+yun lien	CN844
+yun lien hsien	CN844
+yun lin	TW24
+yun lin hsien	TW24
+yun long	CN1640
+yun long zhen	CN1640
+yun lu chang	CN2317
+yun men	CN968
+yun men chen	CN968
+yun men zhen	CN968
+yun meng cheng guan zhen	CN1055
+yun meng hsien	CN1055
+yun nan	CN27 JP655
+yun nan i	CN743
+yun nan yi	CN743
+yun que gong yuan	US5243
+yun shan	CN1267
+yun shan chen	CN2080
+yun tai	CN1436
+yun tai zhen	CN1436
+yun xian	JP685
+yun yang	CN913
+yun'an	CN15348
+yun'ao	CN15349
+yun'chen	CN261
+yun'mon'chzhen'	CN968
+yun'myn'chzhen'	CN968
+yunabaru	JP1130
+yunak	TR459
+yunaki	IR1797
+yunakivka	UA2394
+yunan	CN731
+yunangu	FR1639
+yunas	PS3
+yuncao	CN15306
+yuncheng	CN261
+yuncheng shi	CN261
+yunchi	CN15309
+yuncler	ES2094
+yuncos	ES1355
+yunda	RU5095
+yundum	GM36
+yundum koto	GM37
+yundum kuta	GM36
+yundun	GM37
+yunfeng	CN15310
+yunfu	CN66
+yung ch'ang	CN501
+yung ch'uan	CN490
+yung ch'uan hsien	CN490
+yung chi	CN82
+yung chi hsien	CN82
+yung chi shih	CN82
+yung chia	CN65
+yung chia hsien	CN65
+yung ching	TW49
+yung ching chuang	TW49
+yung ching ts'un	TW49
+yung chou	CN180
+yung chow fu	CN180
+yung feng	CN946
+yung feng chen	CN946
+yung feng shih	CN946
+yung hsin	CN1300
+yung hsing	CN1561
+yung k'ang	TW13 CN197
+yung k'ang hsien	CN197
+yung k'ang ts'un	TW13
+yung ning	CN26
+yung ning hsien	CN26
+yung p'ing	CN1216
+yung p'ing hsien	CN1216
+yung pei	CN1136
+yung shen	CN1136
+yung sheng	CN1136
+yung sheng chen	CN1136
+yung sheng hsien	CN1136
+yung shu wan	HK239
+yung shue wan	HK239
+yung ting	CN345
+yung ting chen	CN345
+yung ts'ung	CN2189
+yunga	PE2291
+yungaburra	AU3428
+yungaisi	CN15311
+yungar	PE981
+yungay	CL180 PE299
+yungchang	CN203
+yungchang fu	CN203
+yungchow	CN180
+yungchwan	CN490
+yungchwan hsien	CN490
+yungfengsze	CN946
+yungjeou si	CN180
+yungkai	CN65
+yungkang gu	TW13
+yungki	CN82
+yungkia	CN65
+yungkia hsien	CN65
+yungninghsien	CN675
+yungpeh	CN1136
+yungpeh hsien	CN1136
+yungtsung hsien	CN2189
+yunguyo	PE173
+yunhe	CN383
+yunhu	CN15316
+yuni	PH1197 JP1760
+yuni'ana coko	PA42
+yunibashitipuresu	US1575
+yunibeoseolsiti	US336
+yunibharsiti	US1206
+yunibharsiti parka	US1932
+yunieondeil	US2118
+yunieonsiti	US559
+yunion	US6887
+yunionderu	US2118
+yunionshiti	US616
+yunisu	US4592
+yuniyana coko	PA42
+yuniyana siti	US559
+yuniyeni cokwe	PA42
+yunji	CN1688
+yunji zhen	CN1688
+yunjin	CN1239
+yunjinchang	CN1239
+yunjinghong	CN470
+yunle	CN15318
+yunling	CN15319
+yunlong	CN381
+yunlong zhen	CN1640
+yunlu	CN15326
+yunluchang	CN2317
+yunluo	CN15327
+yunmen	CN968
+yunmen zhen	CN968
+yunmeng	CN1055
+yunmeng chengguanzhen	CN1055
+yunmenling	CN15328
+yunnanfu	CN27
+yunnanhsien	CN623
+yunnansen	CN623
+yunnanyi	CN743
+yuno	JP1490
+yuno mura	JP1490
+yunokommunarovsk	UA434
+yunokommunarovskoye	UA434
+yunokommunarskoye	UA434
+yunokomunarivsk	UA434
+yunomae	JP1861
+yunoo	JP1490
+yunping	CN15329
+yunquera	ES1812
+yunquera de henares	ES2114
+yunshan	CN1267
+yunshanzhen	CN2080
+yunshishan	CN15332
+yuntai	CN1436
+yuntai zhen	CN1436
+yuntan	CN15333
+yuntdag	TR4263
+yunti	CN15334
+yunting	CN15335
+yunus	PS3 CY25
+yunus emre mahallesi	TR1320
+yunusabad	UZ5
+yunusemre	TR889
+yunuslar	TR2995
+yunusobod	UZ5
+yunusoglu	TR1539
+yunwu	CN3058
+yunxi	CN15336
+yunxian chengguanzhen	CN15339
+yunxiang	CN15340
+yunxing	CN15341
+yunxixian chengguanzhen	CN15342
+yunyan	CN15343
+yunyang	CN913
+yunykh kommunarov	UA434
+yunyy kommunar	UA434
+yunzhong	CN15347
+yuomala	LV5
+yupan	PE780 CN2164
+yupanxiang	CN2164
+yupeng	CN15350
+yuphaula	US3941
+yupiltepeque	GT244
+yuping	CN15351
+yupolla	US3941
+yuqi	CN15352
+yuqian	CN15353
+yuqiwen	CN1959
+yuqiwen xiang	CN1959
+yuqori dashkesan	AZ84
+yuquan	CN15354
+yuquanba	CN2439
+yuquanying	CN2890
+yuquin	MX14723
+yuqunweng	CN1346
+yuqunweng huizu xiang	CN1346
+yur'ya	RU5312
+yur'yev	EE3
+yur'yev pol'skiy	RU885
+yur'yevets	RU1348
+yura	PE285 JP1329
+yuracmarca	PE2292
+yuracmayo	PE1000
+yuracyacu	PE2293
+yurashuku	JP1329
+yurbarkas	LT48
+yurburg	LT48
+yurecuaro	MX430
+yuregil	TR1638
+yuregir	TR4265
+yureka	US1927
+yureo	KR311
+yurev	EE3
+yurev polski	RU885
+yurevets	RU1348
+yurgamysh	RU1877
+yurginskoye	RU2913
+yuri	NE23
+yurigaoka	JP850
+yurihama	JP1251
+yurihondyo	JP384
+yurihonjo	JP384
+yurihonzyo chhi	JP384
+yurimaguas	PE67
+yurimahuas	PE67
+yurino	RU3096
+yuriria	MX407
+yurivka	UA1660
+yurkino	RU5045
+yurkivka	UA1662
+yurkivtsi	UA2286
+yurla	RU3176
+yurmala	LV5
+yurove	UA4421
+yurovka	RU3494
+yurovo	RU4830
+yurtbeyi	TR2438
+yurtsovo	RU4812
+yurty	RU2373
+yurty igrim	RU1615
+yurty nyagin	RU405
+yuruk	TR4266
+yuryakh terde	RU1666
+yuryivka	UA1997
+yuryuzan'	RU587
+yus'va	RU5313
+yusa	JP1357
+yusamachi	JP1357
+yusawa	JP1588
+yuscaran	HN232
+yusef reza	IR1792
+yusefabad	IR873
+yusefabad e qavam	IR930
+yusefabad e seyrafi	IR873
+yusekova	TR149
+yuseong	KR312
+yushala	RU3118
+yushan	CN75
+yushan zhen	CN75
+yushang	CN15367
+yushanpu	CN15368
+yushikalasu	CN15369
+yushima	JP1496
+yushkovo	RU750
+yushkozero	RU4626
+yushu	CN557
+yushuchuan	CN15372
+yushugou	CN15373
+yushutun	CN15375
+yushuwan	CN294
+yustis	MX5034
+yustisa	US2632
+yusuf as siddiq	EG223
+yusufeli	TR746
+yusufpasa	TR1517
+yusuhara	JP1911
+yusui	JP1526
+yusun bulak	MN20
+yusutisu	US2632
+yuta	PS14
+yutai	CN15376
+yutan	CN1225 US15705
+yutandayoo	MX10919
+yutanduchi de guerrero	MX7518
+yutanino	MX9062
+yutecoso cuauhtemoc	MX13682
+yutenji	JP1833
+yuterbog	DE1292
+yutian	CN15377
+yutian xian	CN1620
+yutiao	CN15379
+yuting	CN15380
+yutirekiti	NL4
+yutniotic	MX14373
+yuto	AR499 CO1179
+yutorehito	NL4
+yutou	CN15382
+yutrekhata	NL4
+yutrekhta	NL4
+yutsa	RU1737
+yuty	PY69
+yutz	FR665
+yutz haute	FR665
+yutzehsien	CN440
+yuva	FI313 TR1734
+yuvaca	TR1660
+yuvacik	TR722
+yuvacık	TR722
+yuvakli	TR3354
+yuvaklı	TR3354
+yuval	IL651
+yuvallim	IL370
+yuvileine	UA359
+yuvileyne	UA359
+yuvinani	MX14452
+yuvua	FI313
+yuvuasukyura	FI8
+yuwai	JP1220
+yuwan	CN15385
+yuwang	CN15386
+yuwangala	TM142
+yuwangtai	CN15387
+yuxari aran	AZ195
+yuxari salahli	AZ146
+yuxarı aran	AZ195
+yuxarı salahlı	AZ146
+yuxi	CN693
+yuxi zhen	CN2065
+yuxia	CN1131
+yuxia zhen	CN1131
+yuxiakou	CN15391
+yuxian	CN787
+yuxikou	CN15393
+yuxin	CN15394
+yuyama	JP2021
+yuyang	CN15397
+yuyangchow	CN740
+yuyangguan	CN15398
+yuyao	CN646
+yuyapichis	PE684
+yuye shequ	CN2418
+yuyecun	CN2997
+yuyi	CN800
+yuyo	NG34
+yuyue	CN15399
+yuza	JP1357
+yuzaixue	CN2679
+yuzaki	JP1578
+yuzamachi	JP1357
+yuzano sakhalinasaka	RU103
+yuzawa	JP638
+yuzawa chhi	JP638
+yuzbash kandi	IR1639
+yuzbasılar	TR1434
+yuzesu	FR1307
+yuzgat	TR131
+yuzha	RU1121
+yuzhai	CN15401
+yuzhna lomuvatka	UA1423
+yuzhne	UA225
+yuzhniy	UA756
+yuzhno kurilsk	RU1908
+yuzhno sajalinsk	RU103
+yuzhno sakhalinsk	RU103
+yuzhno sukhokumsk	RU1440
+yuzhno yeniseyskiy	RU4931
+yuzhnoukrainsk	UA196
+yuzhnoural'sk	RU540
+yuzhnoural'skiy	RU540
+yuzhnyy	TM47 UA756 RU901
+yuzhnyy kospashskiy	RU4159
+yuzhong chengguanzhen	CN15402
+yuzhou	CN2
+yuzhu	CN15404
+yuzhynets	UA3257
+yuziv	UA6
+yuzivskyi	UA82
+yuzivskyi district	UA82
+yuzivskyi rayon	UA82
+yuzki	IR387
+yuzno sakhalinska	RU103
+yuzov	UA6
+yuzove	UA6
+yuzovka	UA6
+yuzui	CN15405
+yuzuncu yıl	TR538
+yuzvyn	UA3132
+yvauru	BR66
+yvecrique	FR12607
+yverden	CH29
+yverdon	CH29
+yverdon les bains	CH29
+yves	FR8068
+yves gomezee	BE1350
+yvetot	FR918
+yvetot la montagne	FR918
+yvias	FR12110
+yvignac la tour	FR8094
+yvoir	BE457
+yvoire	FR11828
+yvonand	CH723
+yvorne	CH1444
+yvoy le marron	FR14238
+yvrac	FR4202
+yvre le polin	FR5530
+yvy akua tava	ZA2
+ywa	SE237
+ywa ma east	MM171
+ywa ma east ward	MM171
+ywa ma west	MM123
+ywa ma west ward	MM123
+ywa wa middle	MM201
+ywa wa middle ward	MM201
+ywadya	GR97
+ywajyma	JP413
+ywakwm	US6731
+ywakwm tkzas	US6731
+ywama east ward	MM171
+ywama middle	MM201
+ywama middle ward	MM201
+ywama west	MM123
+ywama west ward	MM123
+ywankwsky	FI318
+ywar ma east	MM171
+ywar ma east ward	MM171
+ywar ma middle	MM201
+ywar ma middle ward	MM201
+ywar ma west	MM123
+ywar ma west ward	MM123
+ywar tan shey	MM464
+ywar thit gyi	MM456
+ywar thit ka lay	MM361
+ywaskwla	FI8
+ywba syty	US646
+ywba syty kalyfrnya	US646
+ywbal	CO34
+ywbary	JP1624
+ywbary hwkaydw	JP1624
+ywbawrw	PK210
+ywbwd	ID211
+ywbwn ratchatany	TH33
+ywby	JP159
+ywdala	IN4168
+ywdnbwrg	AT131
+ywdnbwrgh	AT131
+ywdwra	US6501
+ywfaskwla	FI8
+ywfla alabama	US3941
+ywfwla	US3941
+ywghl	IE99
+ywgl	IE99
+ywgyakarta	ID37
+ywgyn	US160
+ywhanghywrghnshtat	DE2855
+ywhnsbwrg	ZA1
+ywhrytshsfyl	US7191
+ywjal	IE99
+ywjnw sakhalynsk	RU103
+ywjnw skhalynsk	RU103
+ywjy	JP144
+ywjyakrta	ID37
+ywjyn	US160
+ywjyn awrgn	US160
+ywka wly kalyfrnya	US2437
+ywkaychy	JP85
+ywkaypa kalyfrnya	US898
+ywkaypa kalyfwrnya	US898
+ywkaytshy	JP85
+ywkhashy fwkwka	JP409
+ywkka faly	US2437
+ywkla	FI269
+ywklyd	US1038
+ywkng	FR1401
+ywksbrydj	CA374
+ywksk awwa	TR149
+ywkskwfa	TR149
+ywksykwwa	TR149
+ywkwhama	JP2
+ywkwhashy	JP409
+ywkwhashy fwkwywka	JP409
+ywkwn	US2011
+ywkwska knagwa	JP54
+ywkwswka	JP54
+ywkwswka kanagawa	JP54
+ywky	JP568
+ywky aybaraky	JP568
+ywkyah kalyfrnya	US3234
+ywkyba	US898
+ywkychy	JP85
+ywkypa kyly fwrnya	US898
+ywla	NG33
+ywla nayjyrya	NG33
+ywla nyjryh	NG33
+ywlakh	AZ5
+ywlayn	CN172
+ywln	CN172
+ywln gwangshy	CN172
+ywls	US880
+ywls tgzas	US880
+ywlt	US6222
+ywlwtn	TM13
+ywlysh	DE425
+ywlysys	US6674
+ywmag	HR50
+ywmbl	CL183
+ywmnstr	US1192
+ywmtyla awrgn	US6113
+ywmtyla awrqn	US6113
+ywmwswkrw	CI9
+ywmya	SE8
+ywn kho ski	FI318
+ywnaghw	JP190
+ywnaghw twtwry	JP190
+ywnagw twtwry	JP190
+ywnchyng	CN261
+ywnfw	CN66
+ywnghsfyl	US4106
+ywnghztawn	US685
+ywngstawn awhayw	US685
+ywnjsfyl	US4106
+ywnkrz	US134
+ywnkrz nyw yark	US134
+ywnkyrs	US134
+ywnqrs	US134
+ywnshwbyngh	SE11
+ywnshwpng	SE11
+ywnshwpyn	SE11
+ywnshwpyng	SE11
+ywnwma	JP775
+ywnyar	CN1718
+ywnyfrsal syty	US336
+ywnyfrsyty bark	US2119
+ywnyfyrsyty blys	US1575
+ywnyfyrsyty hayts	US3799
+ywnyn chwkw	PA42
+ywnyn gp washyngtn	US6714
+ywnyn jnwby kyrwlayna	US5535
+ywnyn syty kalyfrnya	US559
+ywnys	US4592
+ywnywn	US5535
+ywnywn chwkw	PA42
+ywnywn ghab	US6714
+ywnywn syty	US559
+ywnywn syty tnsy	US4524
+ywnywn tshwkw	PA42
+ywnywndayl	US2118
+ywnywndyyl nywywrk	US2118
+ywnywntawn	US4693
+ywnywr syty park tkzas	US2119
+ywnywrsal syty kalyfrnya	US336
+ywnywrsyty hayts awhayw	US3799
+ywnywrsyty hylzbwrw kanty flwryda	US1206
+ywnywrsyty hyts awhayw	US3799
+ywnywrsyty park	US1932
+ywnywrsyty park flwryda	US1932
+ywnywrsyty park tgzas	US2119
+ywnywrsyty plys washyngtn	US1575
+ywnyzawa	JP308
+ywnyzawa yamagata	JP308
+ywpal	CO34
+ywqwhmh	JP2
+ywqwswqh	JP54
+ywqyyph	US898
+ywrayasw chyba	JP162
+ywraysw	JP162
+ywrbana	US4210
+ywrbrw	SE147
+ywrbwrg	LT48
+ywrh	NL273
+ywrk	GB59 US5551
+ywrk bnslfanya	US1117
+ywrk karwlynay jnwby	US5551
+ywrk nbraska	US5629
+ywrk pnsylwanya	US1117
+ywrka	US7219
+ywrkfyl	US2851
+ywrkshayr	US5808
+ywrktwwn nyw jrsy	US6407
+ywrktwwn nywjrsy	US6407
+ywrkytawn	US6407
+ywrq	GB59
+ywrwma awkynawa	JP231
+ywryhwnjw	JP384
+ywryhwnjw akyta	JP384
+ywryka	US4518
+ywryka aylynwy	US7219
+ywryka myzwry	US4518
+ywsaka	JP3
+ywsdal	SE210
+ywsf abad	IR873
+ywsf abad syrfy	IR873
+ywsifabadi sirafy	IR873
+ywslw	NO1
+ywstwn	US6
+ywstys	US2632
+ywsw	KR36
+ywtan nbraska	US5629
+ywtashyna	JP1783
+ywtbry	SE2
+ywtrbwgh	DE1292
+ywtrbwrg	DE1292
+ywtrkht	NL4
+ywtrykht	NL4
+ywts	FR665
+ywtwt	FR918
+ywtynhagh	ZA26
+yww	NG34
+ywwald tgzas	US3131
+ywwngswyl lwyyzyana	US4106
+ywwnqswyl lwyyzyana	US4106
+ywwr	BE457
+ywyda	JP179
+ywymaq	CN2122
+ywynsw	FI12
+ywynwhwra	JP1037
+ywytwghraq	CN1984
+ywzawa akta	JP638
+ywzawa akyta	JP638
+ywzawa nygata	JP1588
+ywzhnw sakhalynsk	RU103
+ywzhnw skhalnsk	RU103
+ywzhnwskhalynsk	RU103
+ywznw shlynsq	RU103
+ywzpwb	PL303
+ywzw	JP627
+ywzwyl	CH111
+yxk ya kar ta	ID37
+yxrk	GB59
+yyadagira	IN728
+yybsqylh	FI8
+yyd	SO54
+yyfrymwf	RU465
+yykatyrynwfka	RU2219
+yylanly	TM16
+yylyts	RU177
+yylz	RU177
+yyna	DE94
+yynchwan	CN59
+yyndrzhykhww hradts	CZ88
+yyndya	RS37
+yyngtan	CN460
+yyngy abad	UZ85
+yynh	DE94
+yyny swrakhany	AZ59
+yyrkw	CZ95
+yyrwl	SS18
+yysfana	KG12
+yyshwn jyangshy	CN175
+yyslamabad	PK20
+yyslamyabad	PK20
+yyvanych grad	HR42
+yywaskyla	FI8
+yywsw	KR36
+yywwyl	GB252
+yyzw shzwka	JP205
+yyzy	IT241
+yzalco	SV28
+yzd	IR16
+yzegem	BE94
+yzengremer	FR14239
+yzerfontein	ZA921
+yzernay	FR6058
+yzeure	FR769
+yzeures sur creuse	FR6119
+yzgant	TM82
+yzhw	DE438
+yzman	PK194
+yzman pakstan	PK194
+yzy	IT241
+yıgılca	TR4268
+yıgınlı	TR1702
+yılanlı	TR1325
+yıldırım	TR4267
+yıldız	TR879
+yıldızeli	TR771
+yıldızlı	TR473
+yıllarca	TR1895
+yılmazkoy	TR2108
+yıprak	TR1593

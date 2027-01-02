@@ -1,4 +1,7 @@
 [
+  { "version": "0.5.2",
+    "en": ["A town or a spot on the map can be chosen in any country even when the map service does not answer. Before, only France, Belgium and Switzerland were searched (or the English-speaking countries), and the page said there was no town there, for example in Spain.", "When the lists of towns cannot be downloaded, the page says it could not check, instead of saying there is no town."],
+    "fr": ["Une ville ou un endroit sur la carte peut être choisi dans n'importe quel pays, même quand le service de cartes ne répond pas. Avant, seules la France, la Belgique et la Suisse étaient cherchées (ou les pays anglophones), et la page disait qu'il n'y avait aucune commune, par exemple en Espagne.", "Quand les listes de communes ne peuvent pas être téléchargées, la page dit que la vérification est impossible, au lieu de dire qu'il n'y a aucune commune."] },
   { "version": "0.5.1",
     "en": ["The hidden browser used for some websites no longer stays running if the app is stopped in the middle of a page.", "Uninstalling also removes the photo sorting files."],
     "fr": ["Le navigateur invisible utilisé pour certains sites ne reste plus ouvert si l'application est arrêtée au milieu d'une page.", "La désinstallation supprime aussi les fichiers du tri des photos."] },

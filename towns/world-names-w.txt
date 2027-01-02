@@ -1,0 +1,9280 @@
+w la di wx s txkh	RU26
+w rxtswaf	PL3
+w wa	PL1
+w wxts wa wek	PL39
+wa	GH27
+wa ai lei	DK10
+wa bu lei xi	FR1175
+wa cheng	CN1002
+wa ci	HU63
+wa ci he pan bo meng	FR1140
+wa ci he pan mei li	FR1074
+wa ci he pan ou wei	FR1494
+wa da ka la	IN705
+wa da ma du lai	IN3280
+wa de	DZ13
+wa de er si luo	DE3054
+wa de jia sen	DE921
+wa de lei yi	FR743
+wa de nai gao de	US3786
+wa de qu sheng de ni	FR1341
+wa deng	DE1036
+wa di ni	FR699
+wa di pa di	IN2247
+wa dou zi	LI3
+wa duo da la	IN18
+wa duo wei cai	PL275
+wa en si duo fu	CZ126
+wa er bang	FR811
+wa er bao	DE656
+wa er bei li	SE48
+wa er bo yi	IN5388
+wa er cha sen	DE2259
+wa er ci hu te tian gen	DE723
+wa er de bi te er bu lun	DE3072
+wa er de bu lei er	DE859
+wa er de fei xi ba he bu jia er ben	DE3064
+wa er de fu yi he te	DE1889
+wa er de ji er xi	DE834
+wa er de ji er xing	DE1663
+wa er de ka pei er	DE3109
+wa er de ke lai bao	DE648
+wa er de mi xie er ba he	DE1511
+wa er de ming xing	DE2284
+wa er de mo er	DE2913
+wa er de mu si	DE2773
+wa er deng bu	DE1987
+wa er di er en	DE1459
+wa er di wei ya	CL28
+wa er du wa	FR2044
+wa er ge la	DZ19
+wa er ji	CL107
+wa er jia	EE21
+wa er ka	PL460
+wa er ka la	IN1321
+wa er kai a ke si ji	FI66
+wa er kao si	FI73
+wa er ku er	BE182
+wa er lei a	FR994
+wa er li ke	US1438
+wa er mi ya de qu li zi ba ke	PL329
+wa er na	BG3
+wa er nei ming de	DE2052
+wa er nei si	BO32
+wa er pa lai suo	CL6 US1588
+wa er peng	CL41
+wa er ren a	BR266
+wa er se li en he pan bei lei jia er de	FR883
+wa er si luo de	DE653
+wa er si tai yin	DE525
+wa er si te	DE1850
+wa er te er si hao sen	DE1557
+wa er te luo pu	DE493
+wa er teng huo fen	DE1937
+wa er wei si ta	US3490
+wa er wei ti tu lai	LK17
+wa fan tien	CN340
+wa fang tien	CN340
+wa fang tien chen	CN340
+wa fu er	BE60
+wa fu lan	FR1316
+wa gauk taw	MM445
+wa ge huo yi sai er	DE832
+wa gen fei er de	DE2354
+wa ha ka	MX83
+wa ha ka shi	MX83
+wa han ning en	NL97
+wa he lan	DZ2
+wa he ning en	NL97
+wa ji	PL595
+wa ji er	KE31
+wa ji xing	DE2896
+wa jia du gu	BF1
+wa ka du ku	BF1
+wa ka wei er	US373
+wa la da li si zhou zhang shi	BR117
+wa la er	PE43
+wa la na xi	IN45
+wa la shen si kai mei ji ri qi	CZ72
+wa la si	PE25
+wa la wa la	US1610
+wa la wa nu er	IN3498
+wa lai ai de qu bo fu er	FR1835
+wa lai er fan gen	DE1815
+wa lang jia er	IN78
+wa lang tong	FR868
+wa lang xie ne	FR182
+wa lb cik	PL36
+wa lei hai mu	BE53
+wa lei mu	BE254
+wa lei na	LT57
+wa lei nei wo ze lai	FR973
+wa lei si duo fu	DE2474
+wa lei ze	IT75
+wa li	NG16
+wa li ke	GB347
+wa li ni wu si	BR278
+wa li sai lun	CH123
+wa li sen te	US5989
+wa lie huo	US262
+wa lie wo	RS17
+wa long	FR447
+wa lu de	IN1184
+wa lu fu	DE2808
+wa lu wa de qu ke lei pi	FR661
+wa lun duo er fu	DE360
+wa lun huo er si te	DE660
+wa lun sa	BR520
+wa lun shi ta te	CH357
+wa lun xi ya	ES3
+wa lun xi ya xi	US4912
+wa luo gai	FR1303
+wa luo la	IN1229
+wa luo li	FR352
+wa ma la	FI90
+wa na ka	NZ70
+wa ne	FR126
+wa nei ta	US7469
+wa ni er	CA466
+wa ni nuo	RU933
+wa ni ye mu ba di	IN573
+wa nu ke	PE17
+wa nu ni	BO39
+wa pa tuo	US7496
+wa pei	PL331
+wa pei dun	US5608
+wa pi	FR750
+wa piminskink	US856
+wa pu ni ya er ka	UA758
+wa qi ye	FR1373
+wa qiao	PE52
+wa rin	TH140
+wa sa	FI15
+wa sai er te lu ding gen	DE2610
+wa se long	FR1779
+wa sen bei ge	DE1022
+wa shih hsia	CN2773
+wa shih hsia chuang	CN2773
+wa shih sha li	CN2773
+wa shih shan li	CN2773
+wa si he pan nuo rang	FR518
+wa si kai lei	FR523
+wa si ke	CL200 PL290 US2340
+wa si tai na	SE258
+wa si wo si	US2418
+wa suo la si	BR1050
+wa ta mu	KE88
+wa te bei ge	DE840
+wa te er ma er bu wa fu er	BE101
+wa te fu li te	US4621
+wa te la duo er nei	RO122
+wa te lei luo	FR195
+wa te lin gen	DE2539
+wa te wei er	CH212
+wa teng dong ke	DE2169
+wa teng sha yi de	DE146
+wa teng si	AT128
+wa thin kha	MM381
+wa wa tai ni na	MG40
+wa wu	SS5
+wa wu bu ri he	PL36
+wa wu qi	PL201
+wa xi a wa	US2940
+wa xi er ku fu	PL513
+wa xi gu ya	BF5
+wa xi la	US4945
+wa xi li fu ka	UA456
+wa xi ma zhen	MM92
+wa xi wa	US2940
+wa xiu ge	US3351
+wa yao pao	CN649
+wa yi a nuo	IT1301
+wa yi en zi zhi shi	DK119
+wa yue na ke si	FR381
+wa zuo la	IT1983
+wa'erma	CN13058
+wa'eryi	CN13059
+wa'lan	YE281
+waabs	DE6462
+waaduu	BF1
+waagbistritz	SK15
+waajid	SO59
+waake	DE6531
+waakirchen	DE2896
+waal	ET191 DE5302
+waalre	NL470
+waalwijk	NL76
+waanrode	BE1261
+waardamme	BE1196
+waarde	NL1558
+waardenburg	NL1211
+waarder	NL1421
+waarland	NL953
+waarloos	BE1301
+waarmaarde	BE2021
+waarschoot	BE480
+waasmont	BE1794
+waasmunster	BE361
+waasterlon'	DE1398
+waay hoek	ZA834
+waazkashuck	US3468
+wabag	PG29
+wabana	CA2242
+wabasca desmarais	CA2561
+wabash	US4575
+wabash ayndyana	US4575
+wabash town	US4575
+wabasha	US11258
+wabashtown	US4575
+wabasso	US19679
+wabasso beach	US12927
+wabatw	US7496
+wabeno	US20692
+waberich	DE656
+wabern	DE2194
+wabing	HU151
+wabrzezno	PL391
+wabu	KR62
+wabush	CA2354
+wabynghrz	US7072
+wacha	ET151
+wachau	DE3314
+wacheng neighborhood	CN1002
+wachenheim	RS99 DE3249
+wachenroth	DE5228
+wachira barami	TH1048
+wacho	PE52
+wachock	PL1252
+wachstedt	DE9687
+wachtberg	DE840
+wachtebeke	BE530
+wachtedonk	DE2169
+wachtendonk	DE2169
+wachtersbach	DE1409
+wachu llaqta	PE52
+wachw	PE52
+wacken	DE5741
+wackernheim	DE4681
+wackerow	DE6497
+wackersberg	DE3998
+wackersdorf	DE3154
+wackersleben	DE8684
+waco	US235
+waco kungo	AO154
+wacol	AU1882
+waconia	US4103
+wacousta	US14526
+wacton	GB5882
+wacuntug	US3938
+wad	RU2144
+wad alfdt	DZ114
+wad az zaki	SD95
+wad ez zaki	SD95
+wad fdt	DZ114
+wad madani	SD10
+wad martin	MA60
+wad mdny	SD10
+wad medani	SD10
+wad rawa	SD89
+wad rawah	SD89
+wad sly	DZ189
+wad zm	MA38
+wada	JP1600
+wadakkanchery	IN3663
+wadalba	AU2378
+wadarah	YE280
+wadayama	JP887
+wadbryj	GB1635
+wadda	CF47
+waddan	LY72
+waddesdon	GB3126
+waddeweitz	DE7972
+waddhamana	IN6195
+waddi	DJ15 PK471
+waddingham	GB4980
+waddington	GB2118 US17188
+waddinxveen	NL147
+wade	US16490
+wade hampton	US2556
+wadebo	CI3819
+wadebridge	GB1635
+wadelincourt	FR14921
+wadena	CA2787 US8441
+wadeng	ID9012
+wadenoijen	NL1850
+wadenswil	CH106
+wadenswil / boller giessen	CH1029
+wadenswil / buelen	CH661
+wadenswil / dorf (wadenswil)	CH693
+wadenswil / eichweid	CH1176
+wadenswil / hangenmoos	CH1092
+wadenswil / leihof muhlebach	CH909
+wadenswil / untermosen fuhr	CH856
+wadere	ET6
+wadern	DE1036
+wadersloh	DE3054
+wadesboro	US7044
+wadesborough	US7044
+wadestown	NZ324
+wadeye	AU2976
+wadgaon	IN2358
+wadgaon kolhati	IN831
+wadgaon road	IN1405
+wadgaon sarhad	IN7188
+wadgaon tejan	IN7005
+wadgasn	DE921
+wadgassen	DE921
+wadhraf	TN166
+wadhurst	GB2126
+wadhwan	IN296
+wadhwan camp	IN296
+wadhwan city	IN296
+wadhwan civil station	IN296
+wadi	CH106 IN1036 CN12892
+wadi 'utbah	LY53
+wadi al 'uyun	SY284
+wadi al joz	PS51
+wadi al layl	TN34
+wadi al seer	JO7
+wadi al ‘uyun	SY284
+wadi an natrun city	EG178
+wadi an nis	PS410
+wadi as salqa	PS139
+wadi as sayr	JO7
+wadi as sir	JO7
+wadi ash shajinah	PS422
+wadi es sir	JO7
+wadi esseir	JO7
+wadi fukin	PS357
+wadi halfa	SD75
+wadi halfa'	SD75
+wadi kidul	ID9013
+wadi maliz	TN284
+wadi musa	JO37
+wadi rahhal	PS331
+wadi ratnagiri	IN6684
+wadi razan	SA165
+wadi sir	JO7
+wadi zam	MA38
+wading river	US5695
+waditlagun [a. 1022]	DE2539
+wadjid	SO59
+wadley	US12414
+wadmdny	SD10
+wado	JP2056
+wadomari	JP1659
+wadomari cho	JP1659
+wadomedani	SD10
+wadowice	PL275
+wadowice gorne	PL2494
+wadrafnagar	IN6230
+wadrn	DE1036
+wadroze wielkie	PL3411
+wadrupnagar	IN6230
+wadrupragar	IN6230
+wadsbwrw karwlynay shmaly	US7044
+wadsworth	US2418
+wadsworth city	US2418
+wadung	ID9014
+wadungasri	ID9016
+wadusari	ID9017
+waduwala	ID9018
+wadwdara	IN18
+wadworth	GB3807
+wady	DZ13
+wady alfdt	DZ114
+wady aljwz	PS51
+wady alsyr	JO7
+wady amyzwr	DZ246
+wady arhyw	DZ87
+wady ash	ES596
+wady fdt	DZ114
+wady lw	MA225
+wady mwsy	JO37
+wady rhyw	DZ87
+wady sly	DZ189
+wady swf	DZ13
+wady zm	MA38
+wadzda	MA9
+wadzwrth	US2418
+wadzwrth awhayw	US2418
+waeaesterloen'	DE1398
+waeanae	US3804
+waebela	ID9019
+waechtersbach	DE1409
+waedenswil	CH106
+waedenswil / boller giessen	CH1029
+waedenswil / bueelen	CH661
+waedenswil / dorf (waedenswil)	CH693
+waedenswil / eichweid	CH1176
+waedenswil / hangenmoos	CH1092
+waedenswil / leihof muehlebach	CH909
+waedenswil / untermosen fuhr	CH856
+waedi	CH106
+waeen	DE482
+waegwan	KR128
+waegwan dong	KR128
+waegwan ni	KR128
+waehring	AT23
+waekolong	ID9020
+waelder	US16968
+waelengga	ID9021
+waen	DE482
+waenenda	ID9022
+waeng	TH364
+waeng noi	TH1050
+waeng yai	TH1051
+waengle	AT2130
+waepana	ID9023
+waepau	ID9024
+waepitak	ID9025
+waer pa lai suo	CL6
+waerana	ID9026
+waereghem	BE53
+waerschoot	BE480
+waesmunster	BE361
+waetuwa	ID9027
+waeuntug	US3938
+waewaso	ID9028
+wafang	CN12893
+wafangdian	CN340
+waffenbrunn	DE5520
+wafyakaha	CI4361
+waga waga	AU898
+wagadougu	BF1
+wagadugu	BF1
+wagadwgw	BF1
+wagadwwgww	BF1
+wagaman	AU2838 US4684
+wagana	CI346
+waganiec	PL2223
+wagar	SD82
+wagay ma	MM92
+wage cibahayu	ID9029
+wagema	MM92
+wagenberg	NL1155
+wagenborgen	NL1228
+wagener	US18293
+wagenfeld	DE2354
+wagenhausen	CH1036 DE11653
+wagenhoff	DE7240
+wageningen	SR26 NL97
+wagerberg	AT2551
+wagersrott	DE11077
+wagga	SD82 AU898
+wagga wagga	AU898
+waggaman	US4684
+waggrakine	AU2692
+waggum	DE4147
+wagha	ID9030
+waghadwghw	BF1
+waghaeusel	DE832
+waghai	IN6007
+waghapur	IN4267
+waghausel	DE832
+waghete	ID9031
+waghoda	IN5682
+wagholi	IN1768
+waghoria	IN3526
+waghwnr	US5183
+waghwyzl	DE832
+wagin	NG365 AU3357
+waging	DE2591
+waging am see	DE2591
+wagini	NG365
+wagir	ID9032
+wagna	AT539
+wagnelee	BE1803
+wagner	BR3298 US6488
+wagnergraben	AT3004
+wagnitz	AT449
+wagoner	US5183
+wagrain	AT948
+wagram	AT1415 US18440
+wagram ob der traisen	AT1865
+wagrowiec	PL205
+wagstadt	CZ247
+wagyng am zy	DE2591
+wah	PK33 CI3259
+wah cantonment	PK33
+wah cantt	PK33
+wah fu	HK62
+wah fu estate	HK62
+wah kwai	HK166
+wah kwai estate	HK199
+waha	CN101 BE695
+wahackick	US2229
+wahagnies	FR3686
+wahai	ID9033
+wahaiwa	US2940
+wahaka	MX83
+wahang dua	ID9034
+waharoa	NZ570
+wahat siwah	EG218
+wahawaha	ID9035
+wahbtwn	US5608
+wahgunyah	AU3765
+wahiawa	US2940
+wahiawa whitmore	US2351
+wahigoya	BF5
+wahiguya	BF5
+wahin	CI1397
+wahl	LU226
+wahlbach	DE5544
+wahlen	CH1109
+wahlenau	DE11140
+wahlhausen	DE10565
+wahlheim	DE9622
+wahlitz	DE7658
+wahlrod	DE8179
+wahlstedt	DE1850
+wahlstorf (dorf)	DE10021
+wahn heide	DE2198
+wahneta	US7469
+wahnhausen	DE9641
+wahns	DE10071
+wahnwegen	DE8847
+wahoo	US8041
+wahpeton	US5608
+wahran	DZ2
+wahrenholz	DE3731
+wahring	AT23
+wahroonga	AU238
+wahs shahri	CN2773
+wahstoronon:ke	US28
+waht sywt	EG218
+wahyawa	US2940
+wahyawa hawayy	US2940
+wahydyyih	IR267
+wahyghwya	BF5
+wahygwya	BF5
+wai	IN1631
+wai na	CN1931
+wai'alae nui country club	US9378
+wai'anae	US3804
+waialae iki	US8442
+waialae kahala	US8798
+waialae nui ridge ainakoa	US10559
+waialua	US8814
+waiana	US3804
+waianae	US3804
+waianai	US3804
+waiatarua	NZ453
+waiau pacific palisades	US1042
+waibalun	ID9036
+waibereno	ID9037
+waiblinga	DE214
+waiblingen	DE214
+waibscht	DE2778
+waibstadt	DE2778
+waichow	CN58
+waichowfu	CN58
+waidach	AT1511
+waidhaus	DE5337
+waidhofen	DE5303
+waidhofen an der thaya	AT292
+waidhofen an der ybbs	AT333
+waidmannsfeld	AT2701
+waidmannslust	DE1615
+waidofirudo	US1574
+waidring	AT638
+waiern	AT1211
+waigama	ID9038
+waigandshain	DE11108
+waigang	CN12894
+waigeo	ID430
+waigete	ID9039
+waigolshausen	DE4450
+waiguya	BF5
+waiha	ID9040
+waihai	CN12895
+waiharakeke	NZ27
+waihee waiehu	US5128
+waihee waiehu cdp	US5128
+waihi	NZ259
+waihi beach	NZ409
+waihibar	ID9041
+waiholo	ID9042
+waihopai	NZ16
+waikabubak	ID9043
+waikambila	ID9044
+waikan	KR128
+waikanae	NZ68
+waikane	US18688
+waikapu	US10178
+waikawa	NZ546
+waikerie	AU2456
+waikiki	AU458 US2650
+waikiwi	NZ434
+waiklibang	ID9045
+waikoloa	US7747
+waikouaiti	NZ596
+waikowhai	NZ221
+waiks	US2650
+waikuku beach	NZ624
+wail	IN5445
+wailang	CN12896
+wailea	US6785
+wailea makena	US6978
+wailea makena cdp	US6978
+wailebe	ID9046
+wailiang	ID9047
+waillea	US6785
+wailluku	US3348
+wailly	FR8907
+wailly beaucamp	FR10692
+wailolong	ID9048
+wailolung	ID9050
+wailua	US11741
+wailua homesteads	US7387
+wailua homesteads cdp	US7387
+wailuku	US3348
+wailupe	US10674
+waima	NZ402
+waimadaka	ID9051
+waimairi beach	NZ594
+waimalu	US3672
+waimana	NZ690
+waimana satu	ID9052
+waimanalo	US7162
+waimanalo beach	US8069
+waimanalo town	US7162
+waimanalo village	US7162
+waimangura	ID9053
+waimanolo	US7162
+waimaru	US3672
+waimataitai	NZ470
+waimate	NZ328
+waimate north	NZ393
+waimauku	NZ597
+waimea	US4984
+waimea bis island	US4984
+waimes	BE542
+wain	DE6197
+waina	CN1931
+wainae	US3804
+wainaku	US15632
+wainapu	CN1931
+wainfleet all saints	GB3177
+waingapoe	ID338
+waingapu	ID338
+wainira	ID9054
+wainoni	NZ377
+wainscott	US19890
+wainui	NZ547
+wainuiomata	NZ41
+wainwright	CA1147 US20633
+waiomingu	US548
+waioti	ID9055
+waiouru	NZ682
+waipafu	US1314
+waipahu	US1314
+waipapan satu	ID9056
+waipare	ID9057
+waipawa	NZ518
+waipi'o acres	US7088
+waipia	ID9058
+waipio	US4176
+waipio acres	US7088
+waipi‘o acres	US7088
+waipu	NZ585
+waipukang	ID9059
+wairakei	NZ728
+wairau valley	NZ305
+wairea	US6785
+wairiang	ID9060
+wairika	US5768
+wairinding	ID9061
+wairoa	NZ241
+wais	IR426
+waisai	ID430
+waischenfeld	DE4228
+waisenegg	AT1901
+waisha	CN12897
+waishan	CN12898
+waissebursch	FR1161
+waitakere	NZ528
+waitangi	NZ678
+waitangirua	NZ266
+waitara	NZ158 AU1263
+waitati	NZ724
+waite park	US5820
+waitenepang	ID9062
+waititi	US2650
+waititi be	US2650
+waitoa	NZ614
+waits	US1582
+waitsap	CN771
+waitsap hsien	CN771
+waitsburg	US15818
+waitun	CN12899
+waitzen	HU63
+waiuku	NZ110
+waiuku town district	NZ110
+waiwadan	ID9063
+waiwejak	ID9064
+waiwerang	ID9065
+waiwhetu	NZ242
+waiwukak	ID9066
+waiyeung	CN58
+waiyo	KP85
+waizenkirchen	AT995
+waißebursch	FR1161
+waiʻalae nui country club	US9378
+wajak	ID9067
+wajdars	DE2055
+wajeer	KE31
+wajegaon	IN5031
+waji	PL595
+wajid	SO59
+wajiki	JP1884
+wajilabadeu	PK78
+wajilah	LY103
+wajima	JP996
+wajima shi	JP996
+wajima si	JP996
+wajimazakimachi	JP996
+wajingu	GB88
+wajinton	US3506
+wajir	KE31
+wajiru	KE31
+wajj	SA73
+wajk	AM74
+wajun	KR91
+wajyma	JP996
+wajyma ayshykawa	JP996
+wajyr	KE31
+wajyr knya	KE31
+wak fylyj	US7142
+waka	ET166
+wakabayashi	JP1131
+wakaf	ID9069
+wakaf baharu	MY336
+wakaf bharu	MY336
+wakaf stan	MY506
+wakala	CI3473
+wakan	KR128
+wakanay	JP787
+wakanay hwkaydw	JP787
+wakap	ID9070
+wakapuken	ID9071
+wakaray	LK56
+wakari	NZ272
+wakarusa	US13058
+wakasa	JP1342
+wakaseko	ID9072
+wakasu	JP1440
+wakasugi	JP601
+wakatane	NZ48
+wakaw	CA3115
+wakawyl kalyfrnya	US373
+wakayama	JP69
+wakayama shi	JP69
+wakayamashi	JP69
+wakduwa' barat	ID9073
+wake	JP1334 US7142
+wake court house	US45
+wake forest	US1315
+wake village	US7142
+wakeeney	US13075
+wakefield	JM75 GB94 NZ408 US926 CA2332
+wakefield center	US2096
+wakefield peacedale	US5292
+wakefield peacedale cdp	US5292
+wakeley	AU1578
+wakema	MM92
+wakeman	US16740
+wakendorf eins	DE12037
+wakendorf zwei	DE12038
+wakerley	AU805
+wakhnyngn	NL97
+waki	JP1198
+waki cho	JP1722
+wakimachi	JP1198
+wakimura	JP1722
+wakiso	UG25
+wakka ni	JP787
+wakka pilatka	US14
+wakkanai	JP787
+wakkanai chhi	JP787
+wakkas	JO64
+wakken	BE941
+wakkerstroom	ZA458
+wako	JP346
+wakr lwyyzyana	US6538
+wakr myshygan	US2134
+wakr myshyqan	US2134
+wakra	QA17
+wakrah	QA17
+waksmund	PL1417
+waku kungo	AO154
+wakunai	PG53
+wakuya	JP1265
+wakw	US235
+wakwnya	US4103
+wakyrshn	DE2896
+wakysha wyskansyn	US586
+wal	ET191
+wal dwr	CA304
+wal wysta	US3490
+wal wysta kalyfwrnya	US3490
+wala	NC60
+wala wala	US1610
+wala wala washyngtn	US1610
+walachisch lugosch	RO52
+walachison mesiritsch	CZ72
+walagan	CN2935
+walagar	ID9074
+walagrandy	BO61
+walahar	ID9076
+walahir	ID9077
+walaja	IN1195
+walajabad	IN3852
+walajapet	IN1195
+walakeri	ID9080
+walan wyktwrya	AU312
+walang gal	IN78
+walani	IN5132
+walashskh mzyrzhychy	CZ72
+walasiyu	EC63
+walasy	GB209
+walata	MR32
+walatah	MR32
+walbach	FR8970
+walbeck	DE7888
+walbersdorf	AT162
+walberton	GB3140
+walbourg	FR7867
+walbridge	US1422
+walbrook	US11774
+walbrzych	PL36
+walbwl	US6800
+walce	PL1539
+walcha	AU2565
+walchen	AT1340
+walchsee	AT1407
+walchum	DE6838
+walchwil	CH549
+walcott	GB5103 US13729
+walcou	BE182
+walcourt	BE182
+walcz	PL201
+walczemborg	PL403
+wald	CH589 AT2156 DE4560
+wald am arlberg	AT2134
+wald am schoberpass	AT2587
+wald am schoberpaß	AT2587
+wald im pinzgau	AT2710
+wald lyk	US6060
+wald lyk myshygan	US6060
+wald lyk myshyqan	US6060
+wald michelbach	DE1511
+wald mischlbach	DE1511
+waldai	RU939
+waldalgesheim	DE3841
+waldara	AU4626
+waldaschaff	DE3594
+waldau	DE9988
+waldau an der donau	RS94
+waldbillig	LU211
+waldbockelheim	DE5049
+waldbredimus	LU210
+waldbreitbach	DE5577
+waldbroel	DE859
+waldbrol	DE859
+waldbrunn	DE2747
+waldbrwl	DE859
+waldbuettelbrunn	DE3072
+waldburg	DE4461
+waldbuttelbrunn	DE3072
+waldeck	DE2175
+waldegg	AT2714
+waldems	DE2773
+walden	CA980 US6207
+waldenbuch	DE1987
+waldenburg	PL36 CH1288 DE3290
+waldenburg in schlesien	PL36
+waldenstein	AT2698
+walderbach	DE5384
+waldershof	DE3276
+waldesch	DE12040
+waldeya	ET27
+waldfeucht	DE1889
+waldfischbach bojalwe	DE3064
+waldfischbach burgalben	DE3064
+waldgrehweiler	DE10917
+waldhambach	DE10507 FR11576
+waldhausen	AT2916 DE5145
+waldhausen im strudengau	AT456
+waldheim	DE1952 CA2843
+waldhof falkenstein	DE11681
+waldi	CH1383
+waldia	ET27
+waldighofen	FR7436
+walding	AT272
+waldk hsn	DE2175
+waldkappel	DE3109
+waldkirch	CH574 DE834
+waldkirchen	DE1663
+waldkirchen am wesen	AT2933
+waldkirchen an der thaya	AT2594
+waldkpl	DE3109
+waldkraiburg	DE648
+waldkraybwrg	DE648
+waldkyrsh	DE834
+waldkyrshn	DE1663
+waldlaubersheim	DE8508
+waldleiningen	DE10248
+waldmohr	DE2913
+waldmuhlen	DE10508
+waldmunchen	DE2284
+waldmwnshn	DE2284
+waldn	US6207
+waldnbwkh	DE1987
+waldneukirchen	AT1056
+waldo	US15218
+waldoboro	US15576
+waldolwisheim	FR14043
+waldon	US7231
+waldon cdp	US7231
+waldon census designated place	US7231
+waldorf	US632 DE7947
+waldport	US12076
+waldprechting	AT862
+waldrach	DE5492
+waldrohrbach	DE10326
+waldron	US9385
+waldrons homestead	US5638
+waldsassen	DE2259
+waldsee	DE2927
+waldshut	DE723
+waldshut tiengen	DE723
+waldsieversdorf	DE6789
+waldsta jwrjya	US842
+waldstadt i	DE2915
+waldstadt ii	DE1797
+waldstatt	CH951
+waldstetten	DE2305
+waldthurn	DE5256
+waldweiler	DE8033
+waldwick	US4657
+waldwisse	FR12081
+waldwpar	CO13
+waldwrf	DE1153
+waldwrf mrylnd	US632
+waldwrn	DE1459
+waldwyk nywjrsy	US4657
+waldywya	CL28
+waldzasn	DE2259
+waldzell	AT1823
+waldzhwt tyngn	DE723
+walebo	CI200
+walem	BE1234
+walencja	ES3
+walenrang	ID9082
+walensiye	ES3
+walenstadt	CH357
+waleran	ID9083
+wales	ZA731 GB1743 US10961
+waleska	US18486
+walfer	LU12
+walferdange	LU12
+walferdingen	LU12
+walfisch bucht niederland	NA3
+walfischbucht	NA3
+walford	GB5883 US14446
+walga	EE21
+walga astwny	EE21
+walga astwnya	EE21
+walgett	AU2836
+walgrave	GB4266
+walhain (walhain st paul)	BE599
+walhain st paul	BE599
+walhalla	US8336
+walhausen	DE11061
+walheim	DE2971 FR10977
+walheim hahn	DE2971
+walhorn	BE1327
+walhshalh	GB49
+walhur	IN7070
+walhw kalyfrnya	US262
+wali	NG16
+wali djantang	MR46
+walichnowy	PL2495
+walim	PL1243
+walin	NP39
+walincourt selvigny	FR4744
+waling	NP39 ID9084
+waliso	ET41
+walk	EE21
+walkamin	AU4710
+walkden	GB370
+walkendorf	DE9971
+walkenried	DE4867
+walker	US2134 CA2305
+walker grand trunk	US2134
+walker mill	US4291
+walker valley	US18030
+walkerburn	GB4511
+walkeringham	GB4812
+walkern	GB3356
+walkers grove	US1167
+walkers mill	US6665
+walkers store	US6665
+walkerston	AU2150
+walkersville	US6749
+walkerton	CA1414 US11714
+walkertown	US7601
+walkertshofen	DE7342
+walkervale	AU2319
+walkerville	ZA465 US19383
+walkington	GB3146
+walkinstown	IE119
+walkite	ET42
+walkitti	ET42
+walkley heights	AU2030
+walkr myl mrylnd	US4291
+walkringen	CH911
+walkrswyl mrylnd	US6749
+walksfelde	DE11121
+walkyakwsky	FI66
+wall	GB5884 US17829
+wall ferraz	BR4819
+wall lake	US18551
+walla walla	US1610 AU4056
+walla walla city	US1610
+walla walla east	US13586
+wallabi point	AU4376
+wallace	US8685
+wallace bay	MY597
+wallace heights	CA2588
+wallace ridge	US19280
+wallace's	US4120
+wallaceburg	CA751
+wallacestone	GB4725
+wallacetown	NZ702 US4432
+wallaceville	NZ417
+wallachisch meseritsch	CZ72
+wallacia	AU3184
+wallaga lake	AU4826
+wallagrass	US20600
+wallajahbad	IN3852
+wallalong	AU3818
+wallamantuck	US2952
+wallan	AU312
+wallaroo	AU2002
+wallasey	GB209
+wallawalla	US1610
+wallbach	DE10486
+wallburg	US9977
+walldoaf	DE1153
+walldorf	DE1153
+walldorf / baden wuerttemb.	DE1153
+walldorf / baden wurttemb.	DE1153
+wallduern	DE1459
+walldurn	DE1459
+walled lake	US6060
+wallen	DE11687
+wallenborn	DE10124
+wallendorf	DE7736
+wallendstadt	CH357
+wallenfels	DE4286
+wallenhorst	DE660
+wallenpaupack lake estates	US15319
+wallenstadt	CH357
+waller	US5597
+wallerawang	AU2966
+wallerfangen	DE1815
+wallerfing	DE6614
+wallern an der trattnach	AT664
+wallern im burgenland	AT833
+wallers	FR1879
+wallersdorf	DE2474
+wallersheim	DE8725
+wallerstadten	DE4609
+wallerstaedten	DE4609
+wallerstein	DE3990
+wallertheim	DE5762
+wallgau	DE6489
+wallgraben west	DE8300
+wallhalben	DE8212
+wallhausen	DE3865
+walliba kunda	GM157
+walling	NP39
+walling corners	US2735
+wallingford	GB1120 US2957
+wallingford center	US2888
+wallingford center cdp	US2888
+wallington	GB618 AU3421 US4163
+wallis	US15241
+wallisellen	CH123
+wallisellen / hof	CH1426
+wallisellen / rieden	CH765
+wallisellen / wallisellen ost	CH354
+wallisellen / wallisellen west	CH514
+wallisellen ost	CH354
+walliso	ET41
+walliston	AU4014
+walliswil bei niederbipp	CH1900
+wallkill	US11649
+wallmenroth	DE6943
+wallmerod	DE6716
+wallon cappel	FR10131
+walloon	AU3271
+wallowa	US18552
+walls	US15381
+wallsall	GB49
+wallsbuell	DE8147
+wallsbull	DE8147
+wallscheid	DE10518
+wallsee	AT611
+wallsend	GB298 AU433
+wallsend on tyne	GB298
+wallstawe	DE10178
+walluf	DE2808
+wallwitch	NA21
+wallwitz	DE7331
+walmington	US602
+walmirstidi	DE1649
+walnat grww	US4764
+walnat kalyfrnya	US1721
+walnat kryk kalyfrnya	US618
+walnat kryk kalyfwrnya	US618
+walnat park	US3222
+walnat park kalyfwrnya	US3222
+walnat qrww washynqtwn	US4764
+walni	IN5132
+walnsya	ES3 VE3
+walnsya wnzwyla	VE3
+walnsya wst	US4912
+walnsya wst aryzwna	US4912
+walntyn alsyna bwynws ayrs	AR139
+walnut	US1721
+walnut city	US4058
+walnut cove	US14709
+walnut creek	US618
+walnut grove	CA301 US4764
+walnut hill	US6519
+walnut hills	US2272
+walnut park	US3222
+walnut ridge	US7871
+walnut springs	US1873
+walnut village	US5723
+walnutport	US12305
+walnwt	US1721
+walnwt bark	US3222
+walnwt ghrwf	US4764
+walnwt kryk	US618
+walola	IN1229
+walparaysw	CL6
+walparaysw flwryda	US7540
+walparayzw	CL6
+walpernhain	DE11074
+walpersbach	AT1660
+walpertskirchen	DE5568
+walpole	US6800
+walpole island	CA2401
+walpole junction	US6800
+walpowo	HR55
+walprayysw	CL6
+walprayzw	CL6
+walprayzw ayndyana	US1588
+walpwl	US6800
+walpwl masachwst	US6800
+walr	US5597
+walr washynqtwn	US5597
+walrfangn	DE1815
+walrsdwrf	DE2474
+walrykw	US1438
+walrykw flwryda	US1438
+wals	AT308
+walsad	IN390
+walsal	GB49
+walsall	GB49
+walsberg	NL1638
+walsbets	BE863
+walschbronn	FR14586
+walscheid	FR5711
+walschleben	DE5650
+walsden	GB2968
+walsdorf	DE4800
+walsenburg	US10293
+walserberg	AT1258
+walserfeld	AT1296
+walsh	US21380
+walsh acres lakeridge garden ridge	CA605
+walsham thuaidh	GB1020
+walshausen	DE10566
+walsheim	DE9784
+walsleben	DE8511
+walso	ET41
+walsrode	DE653
+waltamstw	GB95
+waltendorf	AT78
+waltenhausen	DE8858
+waltenheim	FR14694
+waltenheim sur zorn	FR12294
+waltenhofen	DE1937
+waltenschwil	CH794
+walterboro	US7302
+walterborough	US7302
+walternienburg	DE9805
+walters	US5249
+walterschen	DE11441
+waltersdorf	SK118 DE11257
+waltershausen	DE1557
+walterswald	NL1642
+walterswil	CH1673
+walthall	US21743
+waltham	NZ276 US706 GB1646
+waltham abbey	GB570
+waltham abbey i essex	GB570
+waltham aby	GB570
+waltham cross	GB1263
+waltham kras	GB1263
+waltham masachwst	US706
+waltham on the wolds	GB4341
+waltham st lawrence	GB5304
+walthamstow	GB95
+waltherson	US6613
+walthill	US18697
+walthourville	US8674
+walting	DE12041
+walton	PK138 GB572 US8748
+walton court house	US3701
+walton hills	US11769
+walton on thames	GB572
+walton on the naze	GB742
+walton park	US10747
+walton upon trent	GB4258
+waltrbwrw	US7302
+waltrbwrw karwlynay jnwby	US7302
+waltrop	DE493
+waltrwp	DE493
+waltschedrama	BG134
+waltwilder	BE1564
+waluiki	RU574
+waluj	IN2962
+waluj bk.	IN2962
+waluj buzurg	IN2962
+walumantticuk	US2952
+walvis bay	NA3
+walvisbaai	NA3
+walwadi	IN2005
+walworth	GB5887 US10416
+walxan gala	RU1512
+walxan yurt	RU1716
+walyfw	RS17
+walyjw	US262
+walyngfwrd aksfwrdshr	GB1120
+walynghfwrd sntr	US2888
+walyngtwn nywjrsy	US4163
+walyt bndwndyw	CD23
+walyy sntr kanzas	US5989
+walyyww	RS17
+walzenhausen	CH815
+walzrwdh	DE653
+wama	AO87 RO549
+wamac	US16073
+wamako	NG918
+wamala	FI90
+wamanqa	PE22
+wamba	CD114 NG195 KE248 ES4473
+wambeek	BE1044
+wambel	DE2235
+wamberal	AU1129
+wamboin	AU3142
+wambrechies	FR1175
+wambu	AO11
+wamego	US7925
+wamelhoro	CI296
+wamena	ID230
+wamesit	US1769
+wamesyokaha	CI2595
+wamg sai phun	TH417
+wamoma	US726
+wampersdorf	AT1573
+wampsville	US21041
+wampum	US19506
+wamubaddo	NA32
+wamunyu	KE321
+wamuran	AU2184
+wan	CA18 TR22 CN220
+wan bang diao wan	MY379
+wan bo	AO11
+wan ch'eng chen	CN299
+wan ch'uan	CN253
+wan ch'uan hsien	CN253
+wan chai	HK23
+wan chao	CN2298
+wan chao xiang	CN2298
+wan cheng	CN299
+wan chu te	PL298
+wan da li ya	US3392
+wan de li ci	DE847
+wan dou ling	US7332
+wan fu qiao	CN2327
+wan gang ding	JP793
+wan gou	CN1041
+wan gou zhen	CN1041
+wan gu	CN1656
+wan gu chang	CN1617
+wan gu zhen	CN1656
+wan gui	JP267
+wan gui shi	JP267
+wan hsien	CN220
+wan hsien shih	CN220
+wan hu	DE1765
+wan ji	ZW20 SG56
+wan jia jun le	MY522
+wan jia yin de la nu	MG32
+wan jia zui	CN1768
+wan jiao	US2443
+wan jin shi	CA17
+wan ka nei	PE232
+wan ka wei li ka	PE58
+wan ka yue	PE7
+wan kou	CN1041
+wan ku ch'ang	CN1656
+wan ku chen	CN1656
+wan ling	CN2374
+wan ling zhen	CN2374
+wan long	ID4 MM173
+wan mu	CN2119
+wan mu xiang	CN2119
+wan nao	MY52
+wan ning	CN299
+wan ning hsien	CN299
+wan ning shi	CN299
+wan rui	MY96
+wan sai ne	FR174
+wan sen	JP1375
+wan sheng	CN648
+wan sheng chen	CN648
+wan sheng qu	CN648
+wan shou ch'ang	CN648
+wan shou gong	CN2767
+wan shun	CN1827
+wan shun zhen	CN1827
+wan ta	FI4 PE118
+wan ta hki lek	MM74
+wan trky	TR22
+wan tsui estate	HK197
+wan wei er	DE3077
+wan wei yuan	JP651
+wan xiang	LA1
+wan ya lao	ID32
+wan yai	TH1052
+wan yi	MY158
+wan zhou	CN220
+wan zhou qu	CN106
+wan zi	HK23
+wan zu	CN2853
+wan zu zhen	CN2853
+wan'an	CN13048
+wana	PK533
+wanadadi	ID9085
+wanadongri	IN1555
+wanadw twrtw	AR83
+wanagiri	ID9086
+wanak nywjrsy	US4128
+wanaka	NZ70
+wanakah	US9764
+wanakerta	ID9087
+wanamassa	US8019
+wanament	HT36
+wanamie	US20281
+wanamingo	US16447
+wanangakaha	CI5123
+wanaparthy	IN898
+wanapringga	ID329
+wanaque	US4128
+wanaradja	ID404
+wanaraja	ID404
+wanareja	ID9088
+wanasaba	ID174
+wanasalam	ID9089
+wanasari	ID189
+wanasari baleran	ID9091
+wanatah	US16795
+wanatchi	US1525
+wanbaohe	CN12900
+wanbaoshan	CN12901
+wanblee	US19149
+wanborough	GB2802
+wanbu	CN12902
+wanchai	HK23
+wanchao	CN2277
+wanchao xiang	CN2298
+wanchaq	PE47
+wancheng	CN299
+wanchese	US13706
+wanchong	CN12905
+wanci	ID9092
+wancourt	FR13394
+wancuma	MM92
+wancun	CN12907
+wanda	AR321
+wandaguhe	CI3236
+wandal	AU1874
+wandalya aylynwy	US6058
+wandana heights	AU2967
+wandarama	CI544
+wanderama	CI544
+wanderlandia	BR2850
+wanderley	BR2688
+wandersleben	DE6035
+wanderup	DE5143
+wandi	AU2422
+wandian	CN12908
+wandignies hamage	FR7905
+wandin north	AU2314
+wandina	AU1802
+wandiwash	IN1878
+wandlitz	DE847
+wando	ET62
+wandoan	AU3704
+wandong	AU3470
+wandrbjlpark	ZA30
+wandre	BE591
+wandsbek	DE16
+wandsworth	GB5888
+wanduruppa	LK81
+wandwr lnansy	FR287
+wanecommack	US1405
+waneta	US7469
+waneting	GB1010
+wanetkon	MM212
+wanewa	CI545
+wanfa	CN12909
+wanfang	CN12910
+wanfeng	CN2279
+wanfercee baulet	BE514
+wanfow	CN66
+wanfried	DE3406
+wanfu	CN12911
+wanfuqiao	CN2327
+wang	AT2286 DE5120
+wang ba	CN2408
+wang cang	CN2692
+wang ch'ing	CN779
+wang ch'ing chen	CN779
+wang ch'ing hsien	CN779
+wang chan	TH1053
+wang chang	CN2402
+wang chang zhen	CN2402
+wang chao	TH1054
+wang chi	CN1237
+wang chia t'ai	CN2854
+wang chin	TH1055
+wang ching	KR1
+wang ci	BE277
+wang da er gai	FR1777
+wang de nan	FR1806
+wang de tang qu	CN1550
+wang duo e fu er lai nan xi	FR287
+wang duo mu	FR525
+wang fu	FR374
+wang galata	AU87
+wang gang shi	ES240
+wang gong cun	CZ174
+wang guan	CN2752
+wang he	CN2259
+wang hin	TH1056
+wang hong yi dui	CN1604
+wang jia	CN2108
+wang jia ba	CN1663
+wang jia la ta	AU87
+wang jia xiang	CN2815
+wang jiao	HK32
+wang k'uei	CN711
+wang k'uei chen	CN711
+wang k'uei hsien	CN711
+wang kanai	TH209
+wang ke	FR550
+wang khanai	TH209
+wang ko chuang	CN895
+wang kui	CN711
+wang kui xian	CN711
+wang mo	CN2552
+wang muang	TH1057
+wang nam khiao	TH1058
+wang nam yen	TH306
+wang noi	TH312
+wang nuea	TH1059
+wang pong	TH1060
+wang pu	CN1800
+wang qi	CN2282
+wang sai phun	TH417
+wang sam mo	TH1061
+wang saphung	TH315
+wang shi	CA18
+wang si	JP1009
+wang sombun	TH1062
+wang t'ai tzu	CN2854
+wang tau hom	HK116
+wang tau hom estate	HK119
+wang thong	TH1063
+wang thonglang	TH44
+wang ts'ang	CN836
+wang ts'ang hsien	CN836
+wang ts'ang pa	CN836
+wang tzi k'uan	CN2752
+wang tzu kuan	CN2752
+wang wan	MY364
+wang wiset	TH1064
+wang wu	CN1771
+wang wu shih	CN1771
+wang wu zhen	CN1771
+wang yang	TH1065
+wang yao	CN2781
+wang yao pao	CN649
+wang ye miao	CN416
+wang yeh miao	CN416
+wang yin	CN1830
+wang zi	JP1019
+wang zou	JP750
+wang zou shi	JP750
+wang'er	CN13011
+wang'uru	KE58
+wanga	ID9093
+wangali	CI4574
+wangan	PH889 AU4497
+wanganui	NZ20
+wangany	YT16
+wangarata	AU87
+wangaratta	AU87
+wangare	CI4489
+wangata	CD12
+wangayndranw	MG32
+wangba	CN2408
+wangbao	CN12913
+wangbu	CN12914
+wangbuzhuang	CN3130
+wangcang	CN836
+wangcao	CN12915
+wangchang	CN2402
+wangchang zhen	CN2402
+wangchau	CN371
+wangcheng	CN12918
+wangchieh	VN134
+wangchou	CN371
+wangchuanchang	CN12921
+wangcun	CN12922
+wangcungang	CN12928
+wangda	CN12929
+wangdain	CN12930
+wangde tangqu	CN1550
+wangdian	CN12931
+wangdingdi	CN12937
+wangdiphodrang	BT10
+wangdu	CN12938
+wangdu phodrang	BT10
+wangdue phodrang	BT10
+wangdun	CN12939
+wangdw fwdrang	BT10
+wange	ZW20
+wangelau	DE11056
+wangelnstedt	DE9071
+wangels	DE4943
+wangen	CH379 DE572 FR11827
+wangen an der aare	CH864
+wangen im allgaeu	DE572
+wangen im allgau	DE572
+wangenbourg engenthal	FR7334
+wangenheim	DE8935
+wangenies	BE1620
+wangfen	CN1326
+wangfu	CN12940
+wanggang	CN12942
+wangge'ertang	CN3006
+wanggezhuang	CN895
+wanggou	CN997
+wangguan	CN2752
+wanghai	CN12946
+wanghailou	CN12947
+wanghausen	AT2577
+wanghdw fwdrangh	BT10
+wanghe	CN2259
+wanghong	CN1604
+wanghong yidui	CN1604
+wanghu	CN12948
+wangi	CH442 ID9094
+wangi wangi	AU2486
+wangin suem	CN416
+wangin sum	CN416
+wangji	CN1237
+wangjia	CN2108
+wangjia xiang	CN2815
+wangjiaba	CN1663
+wangjiachang	CN12956
+wangjiafan	CN12957
+wangjiahe	CN12958
+wangjiajing	CN12959
+wangjiang	CN12960
+wangjiangjing	CN12961
+wangjiao	HK32
+wangjiaping	CN12962
+wangjiaqiao	CN12964
+wangjiaxu	CN12965
+wangjiazhuang	CN12966
+wangjing	IN5542 CN12967
+wangkelang	ID9095
+wangkui	CN711
+wangkui xian	CN711
+wangkui zhen	CN711
+wangkung	ID9096
+wangle	AT2130
+wangleweyn	SO35
+wanglian	CN12968
+wangliao	CN12969
+wanglinkou	CN12970
+wanglu kulon	ID9098
+wanglu wetan	ID9099
+wangluo	CN12971
+wangmang	CN12972
+wangmeng	CN12973
+wangmin	CN12974
+wangmo	CN2552
+wangmudu	CN12975
+wangn dr algwy	DE572
+wangnayen	TH306
+wangniudun	CN12976
+wangnxy	TH312
+wangoi	IN3814
+wangolodougou	CI45
+wangolodugu	CI45
+wangon	ID342
+wangong	CN12977
+wangou	CN1041
+wangou zhen	CN1041
+wangping	CN12978
+wangpu	CN1800
+wangqi	CN2282
+wangqiao	CN12981
+wangqing	CN779
+wangqing xian	CN779
+wangqing zhen	CN779
+wangqingtuo	CN12984
+wangqinzhuang	CN2991
+wangqu	CN12985
+wangratta	AU87
+wangren	CN12986
+wangsa	MY46
+wangsa maju	MY46
+wangsabhung	TH315
+wangsaphung	TH315
+wangsaredja	ID378
+wangshi	CN12987
+wangsi	CN12989
+wangsoredjo	ID378
+wangtai	CN12990
+wangtan	CN12992
+wangthrayphun	TH417
+wangthxnghlang	TH44
+wangting	CN12993
+wangtuan	CN12994
+wangu	CN1656
+wangu zhen	CN1656
+wanguchang	CN1617
+wangun	ID9100
+wangunjaya	ID9102
+wangunsari	ID9103
+wanguri	AU3019
+wanguru	KE58
+wangwenzhuang	CN12995
+wangwu	CN1771
+wangwu zhen	CN1771
+wangxi	CN12996
+wangxian	CN12997
+wangxingzhuang	CN12998
+wangyang	CN12999
+wangyao	CN2003
+wangyemiao	CN416
+wangyi zhendian	CN13000
+wangyin	CN1830
+wangying	CN13001
+wangyuan	CN1409
+wangyue	CN13004
+wangzang	CN2692
+wangzha	CN13005
+wangzhai	CN13006
+wangzhuang	CN13007
+wangzhuangbu	CN13008
+wangziguan	CN2752
+wangzuizi	CN13009
+wangzuo	CN13010
+wanh ta	US7469
+wanh ta flwryda	US7469
+wanhe	CN13012
+wanhechang	CN13014
+wanhu	CN13015
+wani	KM8 IN933
+waniasso	CI2782
+wanikamiu	US1150
+wanimo	PG17
+wanino	RU933
+waninou	CI397
+wanjany	YT16
+wanjarta	AU87
+wanji	SG56
+wanjia	CN13016
+wanjiangqu	CN13018
+wanjiazhuang	CN13019
+wanjiazui	CN1768
+wanju	KR69
+wanju gun	KR69
+wanjugun	KR69
+wankaberika	PE58
+wankaner	IN1185
+wankani	PE232
+wankani llaqta	PE232
+wankashw	PE7
+wankawillka	PE58
+wankayo	PE7
+wankayu	PE7
+wankayw	PE7
+wankendorf	DE4466
+wankes	US2777
+wankham	AT2362
+wankie	ZW20
+wankinna	MM92
+wankuwer	CA8
+wankyi	GH51
+wanla uen	SO35
+wanla weyne	SO35
+wanlaweyn	SO35
+wanle weyne	SO35
+wanli	CN13020
+wanliang	CN13022
+wanlin	BE2170
+wanling	CN2374
+wanling zhen	CN2374
+wanlongshan	CN13024
+wanmao	CN2999
+wanmingang	CN13025
+wanmu	CN2119
+wanmu xiang	CN2119
+wanna	DE4951
+wannanup	AU2060
+wanne	BE1986
+wannegem lede	BE2001
+wannehain	FR10162
+wanneroo	AU444
+wanneru	AU444
+wanniassa	AU946
+wanning	CN299
+wanning shi	CN299
+wanning si	CN299
+wannsee	DE1765
+wannune	NG919
+wannweil	DE3077
+wannyng	CN299
+wanon niwat	TH1066
+wanouchi	JP1506
+wanpai	CN13026
+wanparti	IN898
+wanqiao zhen	CN1879
+wanqingsha	CN13027
+wanquan	CN13028
+wanquetin	FR12388
+wanroij	NL1039
+wanrongjiang	CN13031
+wans	FR550
+wansda	IN3983
+wanseko	UG151
+wansford	GB5330
+wanshan	CN13032
+wansheng	CN648
+wansheng qu	CN648
+wanshengchang	CN648
+wanshengcheng	CN648
+wanshengqu	CN648
+wanshi	CN13034
+wanshien	CN220
+wanshou	CN13036
+wanshougong	CN2767
+wanshui	CN2036
+wanshun	CN1827
+wanshun zhen	CN1827
+wansin	BE2175
+wansleben	DE5713
+wanssum	NL1156
+wanstead	GB1123
+wanta	FI4 PE118
+wantage	GB1010
+wantagh	US2801
+wantan	CN13037
+wantang	CN3413
+wantian	CN13039
+wantil	ID9104
+wantipor	IN4276
+wantipur	IN4276
+wantirna	AU345
+wantirna south	AU183
+wantj	GB1010
+wantou	CN13040
+wantouqiao	CN3257
+wantzenau	FR1800
+wanuko	PE17
+wanuku	PE17
+wanuni	BO39
+wanurian	ID9105
+wanutengah	ID9106
+wanw	FR374
+wanwkw	PE17
+wanxian	CN220
+wanxiang	CN13041
+wanxing	CN13042
+wanxiu	CN13043
+wanying	CN13044
+wanyjok	SS2
+wanymw	PG17
+wanyyambady	IN573
+wanzai	CN13045
+wanze	BE277
+wanzele	BE1660
+wanzenau	FR1800
+wanzenod	AT1943
+wanzenoed	AT1943
+wanzh	DE1765
+wanzhai	CN13046
+wanzhi	CN13047
+wanzhou	CN106
+wanzhou qu	CN1755
+wanzleben	DE2923
+wanzlee	DE2923
+wanzleva	DE2923
+wanzu	CN2853
+wanzu zhen	CN2853
+wao	PH484
+waounde	SN101
+wapaghkanetta	US4753
+wapaghkonetta	US4753
+wapaghonetta	US4753
+wapahkonetta	US4753
+wapaka wyskansyn	US6733
+wapakanotta	US4753
+wapakonakunge	US4753
+wapakonatta	US4753
+wapakoneta	US4753
+wapakonkunge	US4753
+wapato	US7496
+wapatw washyngtn	US7496
+wapatw washynqtwn	US7496
+wapelfeld	DE10640
+wapella	US21087
+wapello	US12378
+wapenveld	NL706
+wapheton	US6318
+wapi	PL331 IN332 TH403
+wapi pathum	TH403
+wapielsk	PL3010
+wapienica	PL481
+wapienica dolna	PL481
+waping geoseupolseu	US7072
+wapniarka	UA758
+wapno	PL1819
+wappinger	US7072
+wappinger's falls	US7072
+wappingers falls	US7072
+wapu	EC45
+wapwn wyskansyn	US4277
+wapy	IN332
+waqf bharw	MY336
+waqqas	JO64
+waqra	QA17
+war	US18715
+war akrys	US4560
+war aykr aklahma	US4560
+war aykr awklahwma	US4560
+war ba lauk thauk	MM283
+war kla	DZ19
+war na	BG3
+war net kone	MM212
+war wik	US489
+war yon sun	MM382
+wara	ID90 NG920
+wara haylu	ET225
+warabi	JP386
+warabrook	AU2977
+waradinne	DZ2
+waradrw	CU120
+waragl	AU195
+warah	PK351
+waral	PE43
+waramanga	AU2570
+waramantick	US2952
+warana	AU1975
+waranashi	IN45
+waranasi	IN45
+waranasy	IN45
+warang	SN136
+warangal	IN78
+warangala	IN78
+warangaru	IN78
+warangl	IN78
+waraniene	CI640
+waransy	IN45
+waranta	EC54
+waranyene	CI640
+waras	PE25
+warasch	UA183
+waraschdin	HR11
+warasdin	HR11
+waraseoni	IN2184
+warashtayn	DE525
+warasu	PE25
+waratah	AU1600
+waratah west	AU2326
+warawara	US1610
+warayelu	ET225
+warberg	DE7835
+warborough	GB4047
+warboys	GB2197
+warbrh	SE48
+warburg	DE656
+warburgu	DE656
+warburton	PK275 ZA687 AU2931
+warbwrg	DE656
+warchin	BE1459
+warcoing	BE1655
+warcq	FR6491
+ward	US7844
+ward 1	MM216
+ward 2	MM308
+ward 3	MM290
+ward 4	MM295
+ward 5	MM227
+ward village	US8722
+wardair	ET6
+wardamah	LY70
+wardein	RO16
+wardell	AU4090
+warden	ZA339 GB5889 US10607
+wardenburg	DE1078
+wardenis	AM34
+warder	ET6 NL1783 DE9424
+wardha	IN478
+wardhamna	IN6195
+wardin	BE1078
+wardington	GB4978
+wardle	GB1556
+wardo	ID9107
+wardow	DE7359
+wardrecques	FR8248
+wardsesson	US1003
+wardsville	US14082
+ware	GB738 US6628
+ware ilu	ET225
+ware shoals	US11947
+ware village	US6628
+wareemba	AU3268
+waregem	BE53
+waregemi vald	BE53
+wareham	GB1519
+wareham center	US10296
+warehemu	BE53
+warekeo	ID9108
+wareme	BE254
+waremme	BE254
+waren	DE762 ID9109
+waren (muritz)	DE762
+warendorf	DE360
+warendorp	DE360
+warenikowskaja	RU1134
+waret l'eveque	BE1698
+waret la chaussee	BE1597
+waretown	US1151
+warffum	NL1143
+warfield	CA2463 GB5890
+warga	NL1295 CI1552
+wargakerta	ID9110
+warganusa satu	ID9111
+wargayh	BF76
+wargnies le grand	FR8400
+wargnies le petit	FR11175
+wargrave	GB2091
+warham dwrst	GB1519
+warhem	FR5133
+wari	NG16 IN1036
+warialda	AU3224
+warichaphum	TH314
+warichphumi	TH314
+warigaye	BF76
+warilla	AU1130
+warim chamrap	TH140
+warin	TH140 DE3995
+warin chamrap	TH140
+warincharab	TH140
+waringstown	GB2507
+waris	ID9112
+waris aliganj	IN1674
+waris ariganj	IN1674
+warisan	AE16
+warisoulx	BE1983
+waritchaphum	TH314
+warjasch	RO539
+warji	NG921
+wark	GB347
+warka	PL460
+warkala	DZ19
+warkay	BF76
+warken	LU87 NL1864
+warkhm	BE53
+warkworth	NZ174 GB3570
+warkworth pa new zealand	NZ174
+warkworth town district	NZ174
+warlingham	GB1469
+warlow	DE9989
+warloy baillon	FR11658
+warlubie	PL1567
+warluis	FR7486
+warm beach	US11287
+warm mineral springs	US7502
+warm springs	US109
+warman	CA713
+warmare	ID9113
+warmbad	NA32 ZA86
+warmbad judendorf	AT585
+warmbaths	ZA86
+warmbrunn	PL364
+warmenhuizen	NL465
+warmensteinach	DE4996
+warmeriville	FR4608
+warminster	GB741
+warminster heights	US8496
+warmley	GB4015
+warmond	NL680
+warmsen	DE3924
+warmsroth	DE10340
+warmynstr	GB741
+warn	DE762 US4925
+warn awhayw	US1244
+warn kbk	CA379
+warn mshy gn	US230
+warn myshygan	US230
+warn myshyqan	US230
+warn pnsylwanya	US4925
+warn wwzl	FR973
+warna	BG3
+warna ltwny	LT57
+warnambool	AU74
+warnant	BE1780
+warnant dreye	BE1827
+warnau	DE10546
+warnbro	AU549
+warnduorp	DE360
+warndwrf	DE360
+warneet	AU4872
+warnemuende	DE2052
+warnemuenn	DE2052
+warnemunde	DE2052
+warnemunn	DE2052
+warner	AU521 US13795
+warner robins	US572
+warners bay	AU926
+warnervale	AU4528
+warnes	BO32
+warneton	BE967
+warngau	DE3892
+warnham	GB3733
+warnice	PL3252
+warnocicy	CZ126
+warnow	DE7492
+warnr rwbynz	US572
+warnrrabynz jwrjya	US572
+warns	NL1806
+warnsbwrgh	US2642
+warnsdorf	CZ126
+warnsfyl hayts	US3719
+warnsveld	NL369
+warnswyl hayts awhayw	US3719
+warnz rwbnz jarjya	US572
+warnzbrg myzwry	US2642
+waroona	AU2362
+warora	IN1229
+warpe	DE8478
+warqla	DZ19
+warquignies	BE1758
+warr acres	US4560
+warra hailu	ET225
+warracknabeal	AU2670
+warradale	AU1471
+warragamba	AU3574
+warragul	AU195
+warrandyte	AU1407
+warrandyte south	AU4468
+warrane	AU2460
+warranwood	AU1590
+warrawee	AU2308
+warrawong	AU1574
+warren	US230 CA3265 AU3438
+warren city	US1244
+warren i michigan	US230
+warren park	US14117
+warren township	US3349
+warrenheip	AU4360
+warrenpoint	GB1511
+warrensburg	US2642
+warrensdale	US3719
+warrensville	US3719
+warrensville heights	US3719
+warrenton	ZA273 US4722
+warrenup	AU4483
+warrenville	US3769
+warri	NG16
+warriewood	AU964
+warrimoo	AU2644
+warringholz	DE10706
+warrington	GB48 US3499
+warrior	US9765
+warrior run	US20556
+warrnambool	AU74
+warroad	US13112
+warronoco	US1190
+warsage	BE1329
+warsan	AE16
+warsaw	PL1 US3514
+warsaw ayndyana	US3514
+warsawa	PL1
+warschau	PL1
+warschez	BG102
+warskou	PL1
+warson woods	US12626
+warsop	GB1289
+warsow	DE8883
+warstein	DE525
+warsw	PL1 US3514
+warszaw	PL1
+warszawa	PL1 UA497
+warszawa srodmiescie	PL48
+warszawa ursus	PL112
+warta	PL1032
+warta boleslawiecka	PL3089
+warta bolesławiecka	PL3089
+wartberg	AT682
+wartberg an der krems	AT975
+wartberg ob der aist	AT1061
+wartburg	ZA993 US17640
+wartburgstadt	DE333
+warten	NL1792
+wartenberg	DE3319
+wartenberg rohrbach	DE9700
+wartenbork	PL589
+wartenburg	PL589 DE8279
+warth	AT2221
+warthausen	DE3214
+warthbrucken	PL219
+warthi	IN4188
+wartkowice	PL3259
+wartmannsroth	DE5077
+wartmannstetten	AT2428
+wartn nywjrsy	US6357
+warton	GB2783 US6239
+wartrace	US19797
+wartwn	US5179
+wartwn tgzas	US5179
+waru	ID9114
+waru lor	ID9118
+waru selatan	ID9119
+warud	IN1184
+waruda	IN478
+waruddo	IN1184
+warudoyong	ID9120
+warugunung	ID9121
+warugura	DZ19
+warung kulon	ID9122
+warung wetan	ID9123
+warungawi	ID9124
+warungbanten	ID9125
+warungbuah	ID9126
+warungjarak	ID9127
+warunglame	ID9128
+warungpeuteuy	ID9129
+warungsimpang	ID9130
+warungsugan	ID9131
+warungtanjung	ID9132
+warupen	CL41
+warushawa	PL1
+warwasing	US3881
+warwick	AU293 GB347 US489 CA1406
+warwick farm	AU1264
+warwick parish	BM2
+warwicum	GB347
+warwyk	GB347 US489
+warwyk nywywrk	US6220
+wary	NG16
+waryk rwd aylnd	US489
+waryn	US230
+waryngtwn	GB48
+waryntwn	US7296
+warza	DE8708
+warzagan	IR869
+warzaghan dizmar	IR869
+warzazat	MA55
+warzee	BE2103
+was co	US1933
+wasa	FI15 JP1523
+wasa wskwnsn	US1287
+wasa wyskansyn	US1287
+wasa'	SA164
+wasaga	CA386 NG411
+wasaga beach	CA386
+wasagu	NG411
+wasa‘	SA164
+wasbank	ZA887
+wasbek	DE5247
+wasbuttel	DE5591
+waschenbeuren	DE3674
+wasco	US1985
+wascopum	US3341
+wase	NG922
+waseca	US4964
+waseda	JP1752
+waseda tsurumakicho	JP1752
+wasenbach	DE10550
+wasenbruck	AT2179
+wasewo	PL3070
+wash shahri	CN2773
+washakie ten	US20193
+washburn	US12322
+washburn's neck	US1138
+washdyke	NZ609
+washer	AF286
+washford	GB4981
+washhah	YE279
+washila	US4945
+washim	IN683
+washingborough	GB1669
+washington	AW14 US24 GB172 IT349
+washington boro	US19111
+washington city	US24
+washington court house	US3608
+washington courthouse	US482
+washington d. c.	US24
+washington d.c.	US24
+washington dc	US24
+washington furnace	US887
+washington grove	US20657
+washington heights	US196
+washington hill	US11471
+washington i tyne and wear	GB172
+washington landing	US3603
+washington mills	US15864
+washington new town	GB172
+washington park	US8657
+washington square	US1770
+washington street courthouse annex	US21786
+washington terrace	US5004
+washington town	US2612
+washington valley	NZ364
+washington village	US371
+washington village/pigtown	US7734
+washingtonville	US5938
+washinomiya	JP737
+washinton	US3603
+washinton zhousamuna	US4792
+washintonhaitsu	US196
+washira	US4945
+washixia	CN2773
+washntn	US2160
+washntn kwrt haws	US3608
+washntn tras	US5004
+washougal	US3351
+washoughally camp	US3351
+washugaru	US3351
+washuk	PK238
+washwgal washyngtn	US3351
+washwghal	US3351
+washwjal	US3351
+washwood heath	GB397
+washynghtwnfyl	US6896
+washyngtn	GB172
+washyngtn aywwa	US5878
+washyngtn karwlynay shmaly	US4765
+washyngtn kwrt haws awhayw	US3608
+washyngtn myzwry	US3603
+washyngtn nywjrsy	US6430
+washyngtn pnsylwanya	US3732
+washyngtn tras ywta	US5004
+washyngtn ywta	US2160
+washyngtwn aylynwy	US3096
+washynqtwn aylynwy	US3096
+washynqtwn myzwry	US3603
+wasiliwka	UA143
+wasilkow	PL513
+wasilla	US4945
+wasior	ID9133
+waskaganish	CA2419
+waskanai si	JP787
+waskemeer	NL2037
+waskom	US11939
+waskw	US1985
+waskw aylynwy	US2340
+waskw kalyfrnya	US1985
+waskw kalyfwrnya	US1985
+waskw kylyfwrnya	US1985
+waslala	NI64
+wasleys	AU4272
+wasma	HN485
+wasmes	BE310
+wasmuel	BE926
+wasnes au bac	FR14866
+wasniow	PL3755
+waso	ID9134
+wasogolo	ID9135
+wasosz	PL1236
+waspam	NI66
+waspan	NI66
+waspeodeu	GB82
+waspik	NL574
+wasquehal	FR523
+wassa	US1287
+wassa akropong	GH123
+wassabuag am inn	DE1418
+wassamu	JP1895
+wasseberg	DE1022
+wassegbono	CI2784
+wasseiges	BE1098
+wasselnheim	FR1779
+wasselonne	FR1779
+wassenaar	NL144
+wassenach	DE7177
+wassenberg	DE1022
+wasserbillig	LU42
+wasserburg	DE1418 AT3073
+wasserburg am inn	DE1418
+wasserhofen	AT2417
+wasserleben	DE6367
+wasserliesch	DE5148
+wasserlosen	DE3945
+wasserthaleben	DE10175
+wassertrudingen	DE2610
+wassertruedingen	DE2610
+wassessing	US1003
+wassigny	FR8655
+wassila	US4945
+wassilkowka	UA473
+wassle	FR1779
+wassu	GM105
+wassy	FR2937
+wassyliwka	UA456
+wast valley ceety	US227
+wasta	EG141
+wasterkingen	CH1793
+wastok	US28
+wasuko	US1985
+wasungen	DE3765
+waswanipi	CA2657
+wasyka	US4964
+wasyla	US4945
+wasyliwka	UA456
+wasylwn	FR1779
+wasylyww	MK45
+waszyngton	US24
+wat arun	TH345
+wat bot	TH1067
+wat pa	TH290
+wat phleng	TH1068
+wat sing	TH1069
+wat tha phra	TH113
+wata	JP1600
+wataga	US18356
+watampone	ID111
+watamu	KE88
+watangan	ID9136
+watanic	US433
+watanobbi	AU1887
+watansoppeng	ID9137
+wataradougou	CI659
+watarai	JP1298
+watargam	IN5902
+watari	JP795
+watatuku	ID9138
+watauga	US2144
+watchet	GB2262
+watchtower	US11429
+watchung	US6802
+watchwng nywjrsy	US6802
+wate	ID9139
+wateleumalbuapoleu	BE101
+wateln	DE2539
+watenbuettel	DE4793
+watenbuttel	DE4793
+water eaton	GB1413
+water ground	KY51
+water mill	US14037
+water orton	GB2305
+water valley	US9483
+waterakkers	NL931
+waterbeach	GB1768
+waterboro	US5810
+waterbury	US319
+waterbury south farms	US4877
+waterdonken	NL1537
+waterdown	CA319
+waterflow	US13593
+waterfoot	GB3651
+waterford	IE7 US545 CA1820 AU2737
+waterford city	IE7
+waterford valley	CA1420
+waterford west	AU1138
+waterfront communities the island	CA130
+watergang	NL2025
+watergrasshill	IE313
+watering place	KY63 US5378
+wateringbury	GB2729
+waterlo	BE83
+waterloo	SL6 US17 CA71 BE83 GB183 NZ204
+waterloo corner	AU3597
+waterloo row	CA3358
+waterloo village	CA2232
+waterloopleinbuurt	NL1705
+waterlooville	GB183
+waterloum	BE83
+watermaal boschvoorde	BE101
+watermaal bosvoorde	BE101
+watermael boitsfort	BE101
+watermael boitsfort watermaal bosvoorde	BE101
+watermael boitsfort/watermaal bosvoorde	BE101
+waterman	US2220
+waterman junction	US2220
+watermans bay	AU3561
+watermelon village	EG157
+waterproof	US20311
+watertown	US1627
+watertown square	US7251
+watertuyn	US1628
+waterumaru=bowaforu	BE101
+wateruro	BE83
+waterval	ZA874
+waterview	NZ312
+waterview heights	AU3472
+waterville	US999
+waterville valley	US21409
+watervliet	BE1343 US4621
+waterways	AU2639
+wates	ID9140
+wateulello	FR195
+watford	GB82 CA2598
+watford city	US6280
+watfwrd	GB82
+wath	GB767
+wath on dearne	GB767
+wath upon dearne	GB767
+wathena	US15025
+wathlingen	DE2539
+watkins	US17378
+watkins glen	US12910
+watkinsville	US10359
+watlam	CN172
+watlam hsien	CN172
+watlington	NZ447 GB2852
+watodei	ID9145
+watofodo	GB82
+watomari	JP1659
+watomean	ID9146
+watonga	US10092
+watoona	ID9147
+watoone	ID9148
+watosonbiru	US893
+watotenga	ID9149
+watou	BE1342
+watowiti	ID9150
+watra gam	IN5902
+watrbry kntykt	US319
+watrbwrw myyn	US5810
+watrbwry	US319
+watrfwrd	IE7
+watrfwrd kalyfrnya	US5134
+watrfwrd kalyfwrnya	US5134
+watrlw	SL6 CA71 BE83 US624
+watrlw antaryw	CA71
+watrlw aylynwy	US4610
+watrlw aywwa	US624
+watrlwwyl	GB183
+watrous	CA2408
+watrtawn masachwst	US1627
+watrtawn nywywrk	US1949
+watrtwn wyskansyn	US2213
+watrwyl awhayw	US7108
+watrwyl myn	US3175
+watrwyt nywywrk	US4621
+wats	HU63
+watsa	CD85
+watsaping	US1003
+watseka	US7492
+watsessing	US1003
+watska	US7492
+watson	AU1269 US16656
+watson lake	CA2592
+watsonia	AU1411
+watsonia north	AU1932
+watsons bay	AU4018
+watsontown	US11575
+watsonville	US893
+watswn wyl kalyfrnya	US893
+watswnfyl	US893
+wattala	LK45
+wattaradougou	CI659
+watte	CI116
+wattegama	LK69
+watten	FR3353
+wattenbek	DE4504
+wattenberg	AT1718
+wattendorf	DE9000
+wattenheim	DE6117
+wattens	AT128
+wattenscheid	DE146
+wattenwil	CH643
+watterson park	US16949
+watthana	TH12
+watthana nakhon	TH1070
+wattignies	FR699
+wattisham	GB3362
+wattle camp	AU4861
+wattle downs	NZ112
+wattle grove	AU739
+wattle park	AU3088
+wattle ponds	AU3729
+wattleglen	AU2990
+wattmannshagen	DE7526
+watton	GB1270
+watton at stone	GB2757
+watton i norfolk	GB1270
+wattoruro	FR195
+wattrelos	FR195
+watts mills	US13733
+wattsche	DE146
+wattsville	US3313
+wattuppa	US5301
+wattwil	CH212
+wattwiller	FR5736
+watuagung	ID9151
+watuapi	ID9154
+watublapi	ID9155
+watubuku	ID9156
+watubura	ID9157
+watudakon	ID9158
+watugase	ID9159
+watugolok	ID9160
+watuguling	ID9161
+watuka	ID9162
+watulabara	ID9163
+watulimo	ID9164
+watuliwung	ID9165
+watulumbung	ID9166
+watunggong	ID9167
+waturoka	ID9168
+watutine	UA381
+watutinki	RU1625
+watuwawer	ID9169
+watuweri	ID9170
+watwn an tymz	GB572
+watwn nwrfk	GB1270
+watyrfwrd	US5134
+watyrfyl	US7108
+watyrtawn	US1949
+watzerath	DE10270
+wau	SS5 PG14
+waubach	NL910
+waubay	US20782
+waubeka	US19822
+waubun	US4277
+wauchimoquit	US3620
+wauchope	AU1157
+wauchula	US7640
+wauconda	US3652
+waudrez	BE1028
+waukawysk	BY26
+waukee	US2777
+waukegan	US426
+waukesha	US586
+waukomis	US14895
+waukon	US8987
+wauna	US8425
+waunakee	US3772
+wauneta	US20699
+waupaca	US6733
+waupaca falls	US6733
+waupun	US4277
+wauregan	US15745
+waurika	US12531
+waurn ponds	AU1450
+wausa	US20334
+wausau	US1287
+wausaukee	US20771
+wauseon	US5939
+wauthier braine	BE854
+wautoma	US12058
+wauwatosa	US1041
+wauwil	CH972
+wauzeka	US19128
+wave	BE60
+waveland	US6495
+wavell heights	AU673
+wavendon	GB5892
+waver	BE60
+waverley	NZ395 CA2086 AU3320
+waverley heights	CA1340
+waverly	US2201
+waverly hall	US18282
+waverton	AU2213 GB5893
+wavertree	GB933
+wavignies	FR8814
+wavre	BE60
+wavre notre dame	BE627
+wavre ste catherine	BE158
+wavrechain sous denain	FR5468
+wavreille	BE1720
+wavria	BE60
+wavrin	FR1316
+wavuru	BE60
+waw	SS5 MM154
+wawa	PL1 PH311 NG360 CA1917
+wawarsing	US3881
+wawasink	US3881
+wawatwsa wyskansyn	US1041
+wawatwza	US1041
+wawaylan calocan	PH3220
+wawb jykh	PL36
+wawb zhykh	PL36
+wawbaka	US6733
+wawbwn	US4277
+wawer	PL63
+wawern	DE9450
+wawina	HN309
+wawkrsn	FR1177
+wawks lh pnyl	FR880
+wawky	US2777
+wawky aywwa	US2777
+wawkysha wskwnsn	US586
+wawne	GB4068
+wawolnica	PL2562
+waworada	ID9171
+wawota	CA3559
+wawrly aywwa	US4667
+wawrow	PL2359
+wawrzenczyce	PL1151
+wawsw	US1287
+wawu	CN13054
+wawwnya	LK24
+wawwnyya	LK24
+wawyachtenok	US30
+waxahachie	US1541
+waxhaw	US3733
+waxi	CN13055
+waxing	CN13057
+waxweiler	DE7321
+waxxari	CN2773
+way cross	US3602
+way nywywrk	US3206
+wayadwlyd	ES13
+wayakil	EC2
+wayangona	ID9173
+wayanw	IT1301
+wayao	CN1485
+wayaobu	CN649
+wayaopu	CN649
+wayaramirin	BO22
+waybahw	US1314
+wayblyngn	DE214
+waycake	US4734
+waycross	US3602
+wayeri	CI2538
+wayige	AO24
+wayk	AM74
+waykrws	US3602
+waykrzhaym	DE2237
+wayl an dr rayn	DE455
+wayl klradw	US7152
+wayl shhr	DE875
+wayland	US3813
+wayland centre	US3813
+waylands crossing	US7060
+waylbwrg	DE1239
+wayldwwd	US1419
+wayldwwd myzwry	US1419
+waylh	DK10
+waylhaym an dr tk	DE1832
+waylhaym dr awbrbayrn	DE684
+wayly tgzas	US1063
+waymalw	US3672
+waymalw hawayy	US3672
+waymart	US15320
+waymth	GB236
+wayn	US3037
+wayn grww kntaky	US6908
+wayn myshygan	US3037
+wayn myshyqan	US3037
+wayn pnsylwanya	US1669
+wayn qrww kntaky	US6908
+waynan	CN152
+wayndwt	US2074
+wayne	US808
+wayne city	US16878
+wayne heights	US11021
+wayne lakes park	US19215
+waynesboro	US2449
+waynesborough	US2449
+waynesburg	US8588
+waynesburgh	US4042
+waynesfield	US18086
+waynesville	US3625
+waynetown	US17277
+wayngartn	DE674
+waynhaym	DE295
+waynhwrn	DE1282
+waynlnd nywjrsy	US741
+waynoka	US17202
+waynsboro	US4432
+waynswyl karwlynay shmaly	US4757
+waynyard	US2108
+waynyard kalyfwrnya	US2108
+waynyngz	US4787
+waynynqz qrjya	US4787
+waynysbwrw	US2449
+waynzbrg	DE1495
+waypahw	US1314
+waypyw	US4176
+waypyw hawayy	US4176
+wayrbwrg an dr ayn	DE1418
+wayrtrwdyngn	DE2610
+wayryka kalyfrnya	US5768
+ways	BE1593 US4113
+ways kyrshn	DE2581
+ways station	US4113
+wayshan	CN572
+waysnd	GB298
+waysnfls	DE375
+waysntwrm	DE2216
+wayt	US7189
+wayt awak mrylnd	US2998
+wayt awk	US2749
+wayt awk awhayw	US2749
+wayt awk tgzas	US6516
+wayt awk tkzas	US6516
+wayt awwk mrylnd	US2998
+wayt blyns	US798
+wayt byr lyk	US2066
+wayt hal	US7395
+wayt hrs	US4868
+wayt hrs nywjrsy	US4868
+wayt hwl	US2826
+wayt hwrs	US4868
+wayt mydw lak	US5129
+wayt mydwz lyk	US5129
+wayt mydwz lyk nywjrsy	US5129
+wayt playnz nywywrk	US798
+wayt rak brytysh klmbya	CA334
+wayt rak nywmkzykw	US6941
+wayt rwk	CA334 US6941
+wayt stlmnt tgzas	US3038
+wayt stlmnt tkzas	US3038
+wayt stlymynt	US3038
+wayt syty ywta	US7189
+waytfyl	US7040
+waytfysh	US3586
+waytfysh mwntana	US6068
+waythaws	US5472
+waythwl	US2104
+waythws tgzas	US5472
+waythws tkzas	US5472
+waytmwr lak	US6483
+waytrashtat	DE583
+waytstabl	GB404
+waytwatr wyskansyn	US3469
+waytwwtr	US3469
+waytynsfyl	US6285
+waytyr kalyfrnya	US441
+wayville	AU3080
+waywkgan aylynwy	US426
+waywmngh	US548
+waywmnj	US548
+waywmyng awhayw	US5337
+wayywmng mshy gn	US548
+wayyww	RS17
+wayzata	US7936
+wayzbadn	DE26
+wazhw	CN240
+waziers	FR1373
+wazima	JP996
+wazima chhi	JP996
+wazin	LY106
+wazirabad	PK78
+wazirganj	IN3078
+waznbrg	DE1022
+wazu	MM338
+wazuirabado	PK78
+wazuwasu	US2418
+wazzan	MA64
+wałbrzych	PL36
+wałcz	PL201
+wa‘lan	YE281
+wb syty myzwry	US4345
+wbstr	US4363
+wbstr grwbs	US2264
+wbstr grwwz myzwry	US2264
+wbstr masachwst	US4257
+wbstr qrwwz myzwry	US2264
+wbstr syty aywwa	US5658
+wbstr tgzas	US4363
+wbstr tkzas	US4363
+wbytw	AO19
+wchld	DE1056
+wd mdny	SD10
+wdan	LY72
+wdbrydgh	US2728
+wdbrydj	US2728
+wdl	DE410
+wdn	FR1063
+wdnswyl	CH106
+wdrfrd tgzas	US1810
+wdwbyzh	PL275
+wdwdrh	IN18
+wdwn tany	TH26
+wdy	AM36
+wdya	AR437
+wdyng	DE122
+wdysha	IN345
+wdytsh krwasy	HR51
+we	NC5
+we am man tuck	US2952
+we no	FM1
+we ta ski win	CA624
+we!te	TZ78
+wea gyi	MM391
+weahawk	US3588
+wealdstone	GB704
+weallup lake	US17130
+wean	AT1
+weare	US5248
+weasel	US455
+weatherby lake	US12943
+weatherford	US1810
+weatherly	US11234
+weatogue	US10521
+weaver	US9950
+weaverham	GB1723
+weaverville	US8709
+weaxkashuck	US3468
+webaso	CI1644
+webb	US14656
+webb city	US4345
+webbekom	BE1094
+webber greens	CA3569
+webbers falls	US20407
+webberville	US15347
+weber	US2624
+weber city	US15335
+weberstedt	DE9559
+weberville	US72
+webster	US2264
+webster city	US5658
+webster groves	US2264
+webster springs	US16900
+websterville	US20997
+webula	MM522
+webuye	KE69
+wechelderzande	BE823
+wechingen	DE6559
+wechselburg	DE5209
+wecker	LU155
+wed	ID263
+wed alnkil	SA153
+weda	ID9174
+wedangtemu	ID9175
+wedarijaksa	ID9176
+wedde	NL1977
+weddelbrook	DE7667
+wedderburn	AU3911
+weddersleben	DE7450
+wedderstedt	DE10063
+wedding	DE122
+weddingstedt	DE5198
+weddington	US4535
+wedel	DE410
+weden	ID9177
+wedeng	ID9178
+wedeobi	GB977
+wedgefield	US6284
+wedgewood	CA3123 US13771
+wedgewood heights	CA2660
+wedgewood park	CA1985
+wedi	AM36 ID263
+wedi medani	SD10
+wedmore	GB3494
+wednesbury	GB640
+wednesfield	GB389
+wedoro	ID9179
+wedowee	US18419
+wedrebi	GB977
+wee waa	AU2864
+weebosch	NL2052
+weecquaesgunk	US4358
+weed	US11000
+weede	DE7795
+weedon bec	GB2565
+weedon centre	CA3028
+weedpatch	US10774
+weedsport	US13273
+weedville	US21088
+weegaingo	ID9180
+weehawken	US3588
+week	GB1569
+weekaka	ID9181
+weeki wachee gardens	US16057
+weekombaka	ID9182
+weelde	BE708
+weelimbu	ID9183
+weeling	US1890
+weenen	ZA459
+weener	DE1101
+weenzen	DE10307
+weepanapi	ID9184
+weepangali	ID9185
+weeping water	US16582
+weepink	US2130
+weer	AT736
+weerame	ID9186
+weerberg	AT517
+weerd	NL68
+weerde	BE1000
+weerdinge	NL1978
+weerestein	NL1542
+weerselo	NL1878
+weert	NL68
+wees	DE5177
+weesby	DE10169
+weesen	CH1097
+weesp	NL221
+weesterloen	DE1398
+weesterlon	DE1398
+weetangera	AU2613
+weeting	GB3102
+weetobula	ID9187
+weetombo	ID9188
+weeton	GB5230
+weeze	DE1763
+weeze vald	DE1763
+wefensleben	DE5260
+weferlingen	DE4922
+weg naar zee	SR11
+wegberg	DE541
+wegdraai	ZA758
+wegeda	ET198
+wegeleben	DE4259
+wegenstetten	CH1290
+weggis	CH470
+wegierka	PL2766
+wegierska gorka	PL856
+weglew	PL2758
+wegliniec	PL1158
+weglowka	PL2499
+wegnez	BE904
+wegobork	PL445
+wegorzewo	PL445
+wegorzyno	PL1138
+wegrow	PL421
+wegry	PL2600
+wegrzce wielkie	PL1961
+wegscheid	DE2763
+wegstadtl	CZ202
+wehimala	DE170
+wehingen	DE3797
+wehl	NL438
+wehnde	DE10373
+wehnsen	DE10062
+wehou	CI1002
+wehr	DE1327
+wehran	DZ2
+wehrbleck	DE8121
+wehrda	DE2798
+wehrheim	DE1879
+wehringen	DE4508
+wei	CN14
+wei ai la jia nu er	IN4528
+wei ai na he pan ai ke si	FR1845
+wei an	CN605
+wei ben	CA717
+wei bo	JP1473
+wei bo si te	US4363
+wei bo si te ge luo fu si	US2264
+wei bu lin gen	DE214
+wei bu si ta te	DE2778
+wei ce	DE1763
+wei cen hao sen	DE1072
+wei che si te	US2654
+wei chi	CN1325
+wei ci	AT94
+wei dao	JP222
+wei dao shi	JP222
+wei de er	DE410
+wei de ni si	GB196
+wei deng si wei er	CH106
+wei di si ha	IN345
+wei di xie nao	DE2604
+wei dian xiang	CN1707
+wei ding	DE122
+wei duo bang	FR1294
+wei duo li ya	CA20 CL84 AR229 US637
+wei duo li ya cheng	MX65
+wei duo li ya da kong ji si ta	BR64
+wei duo li ya de la si tu na si	CU11
+wei en	US3037
+wei en bao	US90
+wei en bei ge ke bu li ci	DE2758
+wei en bo en	CA717
+wei en si bo lei	US2449
+wei en ya de	US2108
+wei er	CH41 DE459 FR710 US7152
+wei er bao	DE1239
+wei er ci bao	DE68
+wei er ci hai mu	DE1578
+wei er dao	DE812
+wei er de er si ta te	DE875
+wei er de si hao sen	DE939
+wei er dun zhuang yuan	US3990
+wei er duo er	DE820
+wei er en si duo fu	DE761
+wei er fei er	DE3104
+wei er fei er si hai mu	DE1838
+wei er fei ke	BE186
+wei er fu la te	DE800
+wei er ge si	DE3010
+wei er huo fu cai wo	UA544
+wei er ka er ao wei la	ES638
+wei er kao ha si lao	DE1496
+wei er ke mu	ZA16
+wei er ke wo	UA722
+wei er ken la te	BE414
+wei er ming dun	US281
+wei er ming dun dao	US3383
+wei er ming dun zhuang yuan	US5611
+wei er ming si te er	DE2008
+wei er mo	US6571
+wei er mo er	US6571
+wei er mu si duo fu	DE2669
+wei er nao	DE1394
+wei er nei	DE482
+wei er nei ke	DE1777
+wei er ni ge luo de	DE458
+wei er nie	CH30
+wei er niu si	LT1
+wei er nuo yi heng	DE2180
+wei er sa mu	BE511
+wei er sai lun	DE383
+wei er shen pu er	GB1618
+wei er shi hu	US3296
+wei er si	GB1163
+wei er si de lu fu	DE1245
+wei er si hu	US3296
+wei er si li	US1864
+wei er su wa	CH129
+wei er ta na si	FR862
+wei er tai mu	DE639
+wei er te er	DE1534
+wei er teng	DE2586
+wei er ting gen	DE1960
+wei er tong	BE327
+wei er tu	FR434
+wei er wei ye	BE29
+wei er yi mu shen bu	DE1780
+wei fang	CN14
+wei fang shi	CN14
+wei fang shih	CN14
+wei fei er si te de	DE1161
+wei fu er hai mu	BE74
+wei fu li	US2201
+wei gai yu de bu lei ta ni	FR2028
+wei gan	GB46
+wei ge	ES14
+wei ge bei ge	DE541
+wei ge sha yi de	DE2763
+wei gen	GB46
+wei gen si ba he	DE3088
+wei gu ye pu la	IN1695
+wei hai	CN222
+wei hai shi	CN222
+wei hai shih	CN222
+wei hai wei	CN222
+wei hai wei shih	CN222
+wei he di	FI41
+wei he er	DE591
+wei hsien	CN14
+wei hua ze	JP1099
+wei hua ze shi	JP1099
+wei huo ken	US3588
+wei ji ao gang	FR878
+wei ji er ke pu lu	TR314
+wei ji wa si pu lin si	US2400
+wei ji ya ne ge lei mu	IN232
+wei jie bu si ke	BY4
+wei jie ge la	RU1384
+wei jie ya wa da	IN47
+wei jing wan pan	US6953
+wei jiu	JP1222
+wei ke	US235 GB1569
+wei ke de	DE1396
+wei ke duo wei er	US261
+wei ke er si hai mu	DE2237
+wei ke fei er de	GB94
+wei ke ke	TL18
+wei ke sa	RU344
+wei ke sen	US3668
+wei ke si bao	US2272
+wei ke si fu de	US2024
+wei ken bo ge	US6228
+wei la bei	FR2031
+wei la de	US6700
+wei la er bang ao	FR1398
+wei la gang	VU1
+wei la gong yuan	US6774
+wei la ke lu si	MX46
+wei la nuo fu qu	PL386
+wei la si	US4200
+wei la te	FI289
+wei lai ba de sen	DE1982
+wei lai er lai nan xi	FR653
+wei lai er sheng bo	FR1678
+wei lai er si lei bu ye	BE592
+wei lai feng tan	FR513
+wei lai ke lei na	FR1142
+wei lai ke te lei	FR1012
+wei lai mang de	FR1599
+wei lai mu	DE1879
+wei lan	CA154
+wei lan ku luo	MZ32
+wei le pu la te	US5967
+wei lei ban	FR43
+wei lei bi	AU43
+wei lei bu lu ke	BE122
+wei lei he peng na	FR43
+wei lei lu pu	FR1042
+wei lei meng bu lei	FR345
+wei lei mu	GB1519
+wei lei si wei si te	DE1051
+wei li man di ke	US2952
+wei li qi ka	PL286
+wei li ri	RU1819
+wei li sha di long	FR295
+wei li shao	CH224
+wei li si	US6541
+wei li si dun	US1934
+wei li xi	DE225
+wei li ya	FR1776
+wei li ya zhen	BR65
+wei li ye	CH173
+wei li ye er lei bo	FR357
+wei lian bao	GB826
+wei lian mu si	US7380
+wei lian mu si hu	CA562
+wei lian si bao	US3406
+wei lian si bo te	US1779
+wei lian si dun	AU337
+wei lian si ta de	CW1
+wei lin ge lei	BG45
+wei lin gen	DE2820
+wei lin hua yuan shi	GB242
+wei ling bo lei	GB220
+wei ling dun	NZ3
+wei ling si hao sen	DE2926
+wei liu gang	BR37
+wei long	PL250 CN2141
+wei long zhen	CN2141
+wei lu da qia la mu	IN737
+wei lu shu fu	PL545
+wei lun	PL672
+wei lun luo si	CH320
+wei luo	FR1286
+wei luo bu lu ke	US1415
+wei luo er	IN114
+wei luo hai tan	US3159
+wei luo na	IT11
+wei luo si	US6695
+wei luo wei ke	US3622
+wei mao si	GB236
+wei mei er	BE238
+wei ming dun	US2366
+wei mo bi	SE189
+wei mo er si ji xing	DE385
+wei mu ding	DE2822
+wei mu lei	FR1335
+wei na er	US4334
+wei na qi	US1525
+wei na shen bao	SE72
+wei nan	CN152
+wei nan hsien	CN152
+wei nan shi	CN152
+wei nei er	DE1101
+wei nei lai	FR1295
+wei ni ai shen	PT311
+wei ni ge sen	DE1210
+wei ni si	US1222
+wei ni si hua yuan	US6062
+wei ni xi e	FR116
+wei nie	FR1799
+wei ning hsien	CN1196
+wei ning hsien i tsu hui tsu miao tsu tzu chih ch'u	CN1196
+wei ning i tsu hui ysu miao tsu tzu chih hsien	CN1196
+wei ning si	US4787
+wei nu si ji	US6001
+wei nuo	FM1
+wei pa si nie	UA727
+wei pei er fei er te	DE676
+wei pi tai nuo	IT1961
+wei qi	FR358
+wei qi er	FR1287
+wei qi fei er de	US6284
+wei qi kong	CH40
+wei qi tuo	US56
+wei qi tuo fu er si	US337
+wei ri si ke	PL737
+wei sa	DE2191
+wei sai er	DE177
+wei sai li nuo wei	UA914
+wei sai li ya	US241
+wei sang bao	FR1161
+wei se he gu ce er	DE2626
+wei se ling	DE398
+wei sen duo fu	DE2652
+wei sen fei er si	DE375
+wei sen huo er en	DE1282
+wei sen tu er mu	DE2216
+wei sha ka pa te nan	IN51
+wei shan	KR8
+wei shan guang yu shi	KR8
+wei shen ku fu	PL196
+wei shi na	CA875
+wei si ba deng	DE26
+wei si ba deng nordenstadt	DE2167
+wei si dun	US609
+wei si ji xing	DE2581
+wei si ka er	ES1135
+wei si la ke	US1270
+wei si ling	DE3028
+wei si luo he	DE552
+wei si ma	DE276
+wei si min si te	US279
+wei si mo er	DE1307
+wei si pu	NL221
+wei si ta	US353
+wei si ta shan	US5640
+wei si te bi	NO113
+wei si te bu lu ke	US2922
+wei si te cai si	US2426
+wei si te er bao	DE2739
+wei si te er ka pei er en	DE1566
+wei si te er si te de	DE742
+wei si te fei er de	US1190
+wei si te lai ke	US1599
+wei si te lan	US488
+wei si te luo	BE124
+wei si te luo si	SE9
+wei si te shi	US1307
+wei si te wei er	US1307
+wei si te wei ge	US5265
+wei si te wei you	US4809
+wei si te wu de	US5214
+wei si te wu de hu	US4131
+wei si teng luo te	DE2463
+wei si tian de	BE633
+wei si wei er	US5503
+wei si xian	GB843
+wei song la luo mai na	FR1681
+wei suo ke	BA18
+wei suo ke fu si ke	RU1429
+wei suo sa	BR524
+wei t'e	CN1504
+wei t'ien	LA1
+wei t'o	CN1504
+wei ta sa li	FI307
+wei ta si ji wen	CA624
+wei te	FR1818
+wei te ban ke	ZA20
+wei te er si ta te	DE583
+wei te ke wo	PL576
+wei te lei	FR604
+wei te li lei fu lang suo wa	FR605
+wei te li xi	DE953
+wei te lin gen	DE2152
+wei te lu jia	RU1768
+wei te lun	BE120
+wei te ma er shen	DE1644
+wei te meng de	DE770
+wei te nao	DE3049
+wei te ni cha	PL620
+wei te zi	BA55
+wei te zu zhi si duo fu wei er	CA209
+wei teng	DE112
+wei teng ba he	CH206
+wei teng bao	DE3098
+wei teng bei ge	DE833
+wei ting gen	CH62 DE1414
+wei tun ka	US5559
+wei tung chen	CN900
+wei tuo	CN1504
+wei tuo er ta ha er	ES1014
+wei tuo zhen	CN1504
+wei tzu kou	CN1088
+wei wa ke	PG11
+wei wei te nan ge	GT24
+wei wu er yu qi wen	CN1959
+wei wu er yu qi wen xiang	CN1959
+wei xi chang	CN1444
+wei xi te er si ba he	DE1409
+wei xian	CN762
+wei xiao	GB435
+wei xin	CN2359
+wei xin zhen	CN2359
+wei xing hai tan	US4508
+wei xing hu	CN1472
+wei ya mang	BR151
+wei ye er zong	FR312
+wei ye na	AT1 US4526
+wei ye na ba deng	AT37
+wei ye na fu jin bu lai teng fu te	AT180
+wei ye na fu jin ge la si duo fu	AT103
+wei ye na xin cun	AT97
+wei yi hai luo wo	PL115
+wei yi jie lie fu ka	RU1992
+wei yin bo he la	DE1715
+wei yin fei er deng	CH179
+wei yin hai mu	DE295
+wei yin jia er teng	DE674
+wei yin si bei ge	DE1495
+wei yuan	CN1500
+wei yuan hsien	CN1500
+wei yuan hui tsu tzu chih hsien	CN1500
+wei ze mei bei ke ao pei mu	BE271
+wei zhang xu	JP350
+wei zhen ni ya hai tan	US51
+weiach	CH1434
+weiach / weiach (dorfkern)	CH1489
+weibern	AT1753 DE6200
+weibersbrunn	DE5314
+weibin	CN13061
+weichang	CN13063
+weichanglu	CN499
+weichanglu jiedao	CN499
+weicheng	CN13064
+weichering	DE5182
+weichow	CN58
+weichs	DE4270
+weichselbaum	AT2965
+weichstetten	AT1226
+weicun	CN13066
+weid (bei adetswil)	CH1732
+weida	DE2035
+weidars	DE2055
+weidelbach	DE9160
+weidelewka	RU1992
+weiden	IT50 DE305
+weiden am see	AT523
+weiden bei rechnitz	AT2976
+weiden in friaul	IT50
+weidenbach	DE5135
+weidenhahn	DE9837
+weidenheim	RS34
+weidenstetten	DE6979
+weidenthal	DE5485
+weidhausen bei coburg	DE4100
+weidi	CN13067
+weidian	CN1707
+weidianxiang	CN1707
+weidihu	CN13068
+weiding	DE4882
+weidingen	LU140 DE11154
+weidling	AT376
+weidlingbach	AT2438
+weidman	US17256
+weidong	CN900
+weidu	CN13070
+weidum	NL2094
+weifa	DE8968
+weifang	CN14
+weifen	CN13071
+weifeng	CN13072
+weifersdorf	AT2486
+weigelsdorf	AT477
+weigelstown	US3890
+weigendorf	DE6856
+weigenheim	DE7836
+weiguo	CN13073
+weihai	CN222
+weihai shi	CN222
+weihai si	CN222
+weihe	CN13075
+weihenzell	DE4535
+weiherhammer	DE3609
+weiherowo	PL115
+weihmichl	DE4875
+weihui	CN13077
+weiji	CN1325
+weijpoort	NL1401
+weik	GB1569
+weikendorf	AT1208
+weikersdorf am steinfelde	AT1243
+weikersheim	DE2237
+weikeupildeu	GB94
+weiko	US235
+weikoro	ID9189
+weil	DE875
+weil am rhein	DE455
+weil der stadt	DE875
+weil im schoenbuch	DE1780
+weil im schonbuch	DE1780
+weilar	DE8128
+weilbach	AT2920 DE5034
+weilborg	DE1239
+weilbourg	DE1239
+weilburg	DE1239
+weilen unter den rinnen	DE9284
+weiler	AT591 DE4619
+weiler bei weinsberg	DE9519
+weiler la tour	LU208
+weiler simmerberg	DE2522
+weilerbach	DE3356
+weilersbach	DE5540
+weilerswist	DE1051
+weilheim	DE684
+weilheim an der teck	DE1832
+weilheim in alta baviera	DE684
+weilheim in oberbayern	DE684
+weilmuenster	DE2008
+weilmunster	DE2008
+weilong	CN2141
+weilong zhen	CN2141
+weiltingen	DE6521
+weilun	PL250
+weimar	DE170 US11980
+weimeoseu	GB236 US874
+weimerskirch	LU59
+weimiao	CN1278
+wein	SO48
+wein nawng	MM353
+weinaehr	DE10162
+weinahr	DE10162
+weinan	CN152
+weinan shi	CN152
+weinan si	CN152
+weinbach	DE3216
+weinberg	DE1966
+weinboehla	DE1715
+weinboehla vald	DE1715
+weinbohla	DE1715
+weinbohla vald	DE1715
+weinbourg	FR15255
+weinburg	AT1743
+weinburg am sassbach	AT2776
+weinburg am saßbach	AT2776
+weiner	US19507
+weinern	SK137
+weinfeld	CH179
+weinfelden	CH179
+weingarten	DE674
+weingraben	AT2755
+weinheim	DE295
+weining	CN1196
+weiningen	CH935
+weinitz	SK149
+weinlos	CA1713
+weinolsheim	DE8904
+weinsberg	DE1495
+weinsheim	DE5667
+weinstadt endersbach	DE593
+weinzierl	AT1504
+weinzierl am walde	AT2875
+weipa	AU2381
+weipang si	CN14
+weiping	CN13078
+weiqi	CN13079
+weir	IN3077 US19910
+weir views	AU1677
+weira	DE10335
+weirong	CN13080
+weirton	US2748
+weirton heights	US2700
+weischlitz	DE3879
+weisel	DE7217
+weisen	DE7392
+weisenbach	DE4612
+weisendorf	DE2652
+weisenheim am berg	DE12044
+weisenheim am sand	DE12045
+weiser	US7260
+weishahe	CN13081
+weishan	CN610
+weishanzhuang	CN13084
+weishi	CN13085
+weishui	CN13086
+weisi science & technology garden	CN2908
+weiskirchen	DE2581
+weislingen	FR14225
+weismain	DE3183
+weismes	BE542
+weissach	AT601 DE2191
+weissandt goelzau	DE6517
+weissbach	DE5395
+weissbriach	AT1966
+weissdorf	DE6632
+weissenbach	AT2157
+weissenbach am lech	AT1105
+weissenbach an der triesting	AT1490
+weissenbach bei liezen	AT1132
+weissenberg	DE4316
+weissenborn	DE4593
+weissenborn luederode	DE6392
+weissenbrunn	DE4279
+weissenburg	DE925 FR1161
+weissenburg in bayern	DE925
+weissenburgum noricorum	DE925
+weissendorf	DE10497
+weissenfels	DE375
+weissenhorn	DE1282
+weissenkirchen im attergau	AT3001
+weissenkirchen in der wachau	AT1545
+weissenohe	DE7474
+weissensberg	DE4675
+weissenschirmbach	DE9847
+weissensee	DE255
+weissenstein	EE25 AT2233
+weissenthurm	DE2216
+weissig	DE7711
+weisskeissel	DE6422
+weisskirchen	RS60
+weisskirchen an der traun	AT1262
+weisskirchen in steiermark	AT1112
+weisslingen	CH857
+weissport east	US13793
+weisswasser	DE1146
+weistrach	AT535
+weiswampach	LU164
+weisweil	DE5347
+weitang	CN13088
+weitbruch	FR3843
+weitefeld	DE4912
+weiten	AT2674 DE7070
+weiten gesaess	DE7893
+weiten gesaß	DE7893
+weitendorf	AT988 DE10052
+weitenhagen	DE6165
+weitensfeld	AT2513
+weitersbach	DE11585
+weitersborn	DE10946
+weitersburg	DE5304
+weitersfeld	AT2082
+weitersfeld an der mur	AT2330
+weitersfelden	AT2723
+weiterstadt	DE583
+weitersweiler	DE10135
+weiterswiller	FR13742
+weiteveen	NL1318
+weitian	CN13090
+weiting	CN13091
+weitnau	DE3049
+weitra	AT883
+weitramsdorf	DE3021
+weituo	CN1504
+weituo zhen	CN1504
+weiwangzhuang	CN3180
+weiwu'eryuqiwen	CN1959
+weiwu'eryuqiwen xiang	CN1959
+weixi	CN13092
+weixichang	CN1444
+weixin	CN2359
+weixin zhen	CN2359
+weixing	CN13096
+weixinghu	CN1472
+weiyang	CN13097
+weiyanggong	CN13099
+weiyngcanthn	LA1
+weiyngsra	TH387
+weiynna	AT1
+weiyuan	CN13100
+weiyuankou	CN13103
+weiz	AT94
+weize	CN13104
+weizhai	CN13105
+weizheng	CN13106
+weizhou	CN13107
+weizhuang	CN13109
+weiziyu	CN13110
+weißandt golzau	DE6517
+weißbach	DE5395
+weißdorf	DE6632
+weißenbach	AT2157
+weißenbach bei liezen	AT1132
+weißenberg	DE4316
+weißenborn	DE4593
+weißenborn luderode	DE6392
+weißenbrunn	DE4279
+weißenburg	DE925 FR1161
+weißenburg in bayern	DE925
+weißendorf	DE10497
+weißenfels	DE375
+weißenhorn	DE1282
+weißenkirchen im attergau	AT3001
+weißenkirchen in der wachau	AT1545
+weißenohe	DE7474
+weißensberg	DE4675
+weißenschirmbach	DE9847
+weißensee	DE255
+weißenthurm	DE2216
+weißig	DE7711
+weißkeißel	DE6422
+weißkirchen	RS60
+weißkirchen in steiermark	AT1112
+weißwasser	DE1146
+wej	SA73
+wej chaj	CN222
+wej fang	CN14
+wej nan	CN152
+wejda	MA9
+wejh	SA73
+wejherowo	PL115
+wejrowo	PL115
+wekerletelep	HU194
+wekerom	NL975
+wekiva springs	US2400
+wekiwa springs	US2400
+wekmurak	ID9190
+wel	US7152
+wela	KM94
+welahan	ID405
+welai	ID9192
+welaka	US19570
+welamosa	ID9193
+welberg	NL1370
+welbourn	NZ330 GB4840
+welbsleben	DE8624
+welby	US3442 AU4269
+welch	US12578
+welcherath	DE11457
+welchman hall	BB16
+welchweiler	DE11180
+welcome	US6320
+welcome beach	CA2945
+welda	DE8488
+welden	BE1554 DE3723
+weldia	ET27
+weldiya	ET27
+weldon	US10808
+weldon spring	US7053
+weldon springs	US7053
+weldya	ET27
+wele	CI632
+weleetka	US17039
+welelokaha	CI3388
+welench'iti	ET132
+weleng	ID9194
+weleri	ID250
+weles	MK8
+welford	GB3940
+welgelegen	SR7 NL745
+welgesheim	DE9542
+welham green	GB2452
+welibo	ID9195
+weligama	LK55
+weliki nowgorod	RU90
+weliki preslaw	BG83
+weliki presław	BG83
+welikije luki	RU199
+weliky lak	RO308
+welingara	GM14
+welingrad	BG45
+welinton	NZ3
+welisara	LK34
+welisch	RU1819
+weliso	ET41
+welk'it'e	ET42
+welkenbach	DE11421
+welkenraedt	BE414
+welkenrote	BE414
+welkom	ZA16
+well	NL989
+wellae	GB1163
+wellaendeu	CA154
+welland	CA154 AU4082 GB4181
+wellard	AU741
+wellawaya	LK65
+wellbank	GB4986
+wellborn	US10627
+welle	CI426 BE723 DE6972
+wellekete	BE414
+wellen	BE533 DE6746
+wellendingen	DE4275
+wellenstein	LU167
+wellerlooi	NL1478
+wellesbourne	GB1762
+wellesbourne hastings	GB1762
+wellesbourne mountford	GB1729
+wellesley	CA1783 US1864
+wellesley islands	AU3675
+wellfleet	US10487
+wellford	US11066
+wellhams	US3082
+wellin	BE982
+welling	GB317 DE8105 US18735
+wellingadeunsiti	GB242
+wellingara	GM14
+wellingara ba	GM103
+wellingborough	GB220
+wellinghofen	DE2350
+wellingsbuettel	DE1642
+wellingsbuttel	DE1642
+wellingtan	NZ3
+wellingteon	NZ3
+wellington	NZ3 ZA118 GB573 US715 CA1590 AU1784 IN2957
+wellington central	NZ350
+wellington crescent	CA2601
+wellington point	AU452
+wellington town	IN2957
+wellinton	NZ3
+wellman	US14565
+wellow	GB5224
+wells	GB1163 CA2817 US11759
+wells beach station	US4637
+wells branch	US4065
+wells next the sea	GB2864
+wellsboro	US9635
+wellsburg	US10669
+wellsford	NZ490
+wellston	US572
+wellsville	US7798
+wellton	US10220
+wellwitsch	NA21
+welmbuttel	DE10131
+welney	GB5178
+wels	AT48
+welschbillig	DE4727
+welschenbach	DE11656
+welschenrohr	CH1229
+welschingen	DE6242
+welschneudorf	DE7892
+welseu	GB1163
+welsh	US9729
+welshpool	GB1618
+welsipul	GB1618
+welsleben	DE5651
+welso	ET41
+welsum	NL2006
+welt	DE11106
+welterod	DE9910
+weltersburg	DE10878
+welton	GB5896
+welver	DE3104
+welverdiend	ZA479
+welveri vald	DE3104
+welvyn garden city	GB242
+welwitsch	NA21
+welwitschia	NA21
+welwyn	GB2360
+welwyn garden	GB242
+welwyn garden city	GB242
+welyka biloserka	UA871
+welyka bilozerka	UA871
+welyka oleksandriwka	UA821
+welyka olexandriwka	UA821
+welyka pysariwka	UA1016
+welyki kopani	UA966
+welyki luczki	UA580
+welyki lutschky	UA580
+welykyj beresnyj	UA720
+welzheim	DE1578
+welzow	DE3480
+wem	GB1758
+wemb	DE7761
+wembach	DE10629
+wembesi	ZA171
+wembeulli	GB119
+wembley	GB119 AU448 CA2616
+wembley downs	AU1188
+wembury	GB3115
+wemding	DE2822
+wemdingen	DE2822
+wemeldinge	NL918
+wemelhoro	CI296
+wemmel	BE238
+wemmershoek	ZA943
+wemyss bay	GB2623
+wen	CN1593
+wen bie	JP1041
+wen bo en ming si te	GB842
+wen bu li	GB119
+wen cen ba he	DE2116
+wen ch'ang hsien	CN292
+wen ch'eng chen	CN292
+wen ch'uan	CN1453
+wen chang	CN292
+wen chang lu	CN499
+wen chang lu jie dao	CN499
+wen chang shi	CN292
+wen che si te	US1866
+wen cheng	CN292
+wen cheng zhen	CN292
+wen chiang	CN292
+wen chou	CN65
+wen chou shih	CN65
+wen ci ba he	DE2614
+wen ci bao	PL683
+wen ci wei er	US1436
+wen cou	CN65
+wen de bao	DE1760
+wen de er si tai yin	DE1037
+wen de he ke	NA1
+wen de jia	MY165
+wen de mi er	GB1500
+wen de mu	US4766
+wen deng	CN643
+wen deng shi	CN643
+wen di mi li ya	IT397
+wen di she shen ba he	DE2823
+wen dun	US4516
+wen feng	CN1594
+wen feng zhen	CN1594
+wen fu	CN2684
+wen fu lei te	ES1369
+wen fu xiang	CN2684
+wen ge hua	CA8 US140
+wen ge lu fu	PL421
+wen ge re wo	PL445
+wen ge wu er la	IN4311
+wen he ke	NA1
+wen heng	CN1885
+wen heng xiang	CN1885
+wen hsien	CN1593
+wen hua	CN2258
+wen hua zhen	CN2258
+wen jia ba	CN2802
+wen jiang	CN972
+wen jing	JP117
+wen ke fu qi	HR14
+wen ke lei	CA620
+wen li/wen li	SG43
+wen ling	CN988
+wen ling hsien	CN988
+wen ling hsien ch'eng	CN988
+wen miao	MY492
+wen nen deng	DE501
+wen ni bo	CA6
+wen ni cha	UA17
+wen ni ma ka	US5612
+wen pei er ke	CZ225
+wen qi	GH51
+wen qi cha	PL351
+wen qi na	PL248
+wen qing shi	KR77
+wen quan	CN1453
+wen quan cun	US3895
+wen quan jie dao	CN1570
+wen quan zhen	CN1453
+wen sen te	US3231
+wen sha	CA24 GB412 US1579
+wen shan	CN343
+wen shan hsien	CN1054
+wen shan shi	CN343
+wen shang hsien	CN1145
+wen shui	CN2812
+wen shui zhen	CN2812
+wen si dun	US7201
+wen si dun sai lei mu	US99
+wen si huo teng	NL212
+wen si luo	US4829
+wen si luo pu	US2972
+wen si tuo fu	DE323
+wen te er bei ge	DE1170
+wen te er lin gen	DE2471
+wen te fu ling	DE1710
+wen te hei wen	US1336
+wen te pa ke	US1733
+wen te si	US6098
+wen te tu er	CH6
+wen teng	CN643
+wen teng ch'eng	CN643
+wen teng hsien	CN643
+wen tuo er fu bai han bao	DE1462
+wen xi de er	DE1732
+wen xian	CN1593
+wen xian cheng guan zhen	CN1593
+wen xing	CN1190
+wen ya er	CN1718
+wen zang	JP1309
+wen zhou	CN65
+wen zhou shi	CN65
+wen'an	CN13181
+wenache	US1525
+wenago	ET206
+wenas	US5715
+wenatche	US1525
+wenatchee	US1525
+wenbei	CN13112
+wenbi	CN13113
+wenceslao escalante	AR969
+wenceslau braz	BR1930
+wenceslau guimaraes	BR1549
+wenchang	CN292
+wenchang shi	CN292
+wencheng	CN292
+wencheng zhen	CN292
+wenchi	GH51
+wenchow	CN65
+wenchow fu	CN65
+wenchun	CN13118
+wenci	CN13119
+wencun	CN13120
+wendake	CA2222
+wende	CN13121
+wendeburg	DE1760
+wendel	FR787 US6554
+wendelghem	BE114
+wendell	US6554
+wendells town	US1139
+wendelsheim	DE6480
+wendelstein	DE1037
+wenden	LV15 DE3079 US19120
+wendene	CI2772
+wendeng	CN643
+wendeng shi	CN643
+wendengying	CN13122
+wendershausen	DE9148
+wendisch baggendorf	DE9544
+wendisch evern	DE6181
+wendisch rietz	DE6452
+wendisch stolpe	DE1765
+wendling	AT2649
+wendlingen	DE1099
+wendlingen am neckar	DE1099
+wendo	ET62
+wendong	CN2151
+wendorf	DE7447
+wendou	CN13123
+wendou borou	GN35
+wendouree	AU313
+wendover	GB1505 CA2793 US14719
+wendron	GB5897
+wendtorf	DE7283
+wenduine	BE808
+wene	AT1
+wenen	AT1
+wenfang	CN13124
+wenfeng	CN1594
+wenfeng zhen	CN1594
+wenfenglu	CN13130
+wenfu	CN2684
+wenfu xiang	CN2684
+weng	AT2331 DE6613
+weng bu er ao	FR1049
+weng bu re yi nuo	PL391
+weng da	ES435
+weng dan gua	NA9
+weng fu lei	FR1258
+weng ge luo wei ci	PL205
+weng gui di wa	NA12
+weng huo shen ji	CZ339
+weng im gesaeuse	AT2386
+weng im gesause	AT2386
+weng im innkreis	AT1870
+weng ji wa	AO46
+weng na	DE164
+weng niu t'e ch'i	CN565
+weng niu te qi	CN565
+weng sheng la tzu	CN1159
+weng te er ge li si ba he	DE2590
+weng te er ge lu peng ba he	DE2240
+wengaingo	ID9196
+wengang	CN13132
+wengcheng	CN13133
+wengchina	PL248
+wengelsdorf	DE7889
+wengi	CH1730
+wengniute qi	CN565
+wengrover	PL421
+wengrow	PL421
+wengshan	CN13134
+wengtian	CN13135
+wengyang	CN13136
+wenham	US8035
+wenhe	CN13137
+wenheng	CN1885
+wenheng xiang	CN1885
+wenhua	CN2258
+wenhua zhen	CN2258
+wenigenjena	DE1490
+weniow	RU1058
+wenji	ET232 CN13139
+wenji gefersa	ET146
+wenjia	CN13140
+wenjiaba	CN2802
+wenjiang	CN972
+wenjiangsi	CN13142
+wenjiao	CN13143
+wenjiapo	CN13144
+wenjow	RU1058
+wenju shehiri	CN65
+wenkutu	CN13145
+wenlan	CN13146
+wenlang	CN13147
+wenlin	CN988
+wenling	CN988
+wenlong	CN13150
+wenlou	CN13151
+wenluo	CN13152
+wennbuttel	DE11609
+wenneborg	DE1760
+wennigsen	DE1210
+wennigsen am deister	DE1210
+wenns	AT617
+weno	FM1
+wenona	US16981
+wenonah	US11742
+wenping	CN13153
+wenqiao	CN13155
+wenquan	CN1453
+wenquan jiedao	CN1570
+wenquan zhen	CN1453
+wensen	KP7
+wenshan	CN343
+wenshan city	CN343
+wenshang	CN1145
+wenshao	CN13170
+wenshu	CN13171
+wenshui	CN2812
+wenshui zhen	CN2812
+wensin	DE8542
+wensu	CN823
+wentai	CN13172
+wentang	CN13173
+wentorf	DE1462
+wentorf apud hamburgo	DE1462
+wentorf bei hamburg	DE1462
+wentorf pres de hambourg	DE1462
+wentsjou	CN65
+wentspils	LV6
+wentugaole	CN13175
+wentworth	AU3313 CA3409 GB5365 US10544
+wentworth falls	AU1242
+wentworth point	AU1015
+wentworthville	AU515
+wentzville	US1436
+wentzwiller	FR13816
+wenvoe	GB3789
+wenwuba	CN13176
+wenwucao	CN13177
+wenwusha	CN13178
+wenxi	CN13179
+wenxian	CN1593
+wenxian chengguanzhen	CN1593
+wenxing	CN1190
+wenya'er	CN1718
+wenyan	CN13180
+wenze	DE9405
+wenzenbach	DE2116
+wenzendorf	DE6940
+wenzhou	CN65
+wenzhou shi	CN65
+wenzlow	DE9370
+weobley	GB3857
+weolingtun	NZ3
+weoulo	CI1961
+wepener	ZA376
+wepion	BE551
+wepowaug	US905
+weppersdorf	AT1281
+wer a kru s	MX46
+wera	ID9197
+werabe	ET175
+werang	ID9198
+werangere	ID9199
+werangrae	ID9200
+werasari	ID9201
+weraxshuck	US3468
+werbach	DE3900
+werben	DE5670
+werbkowice	PL1132
+werbomont	BE1865
+werchiwcewo	UA544
+werchiwzewe	UA544
+werchnedneprowski	RU1162
+werchni baskuntschak	RU1732
+werchnije sergi	RU2191
+werchnjaja salda	RU436
+wercho wiluisk	RU2240
+werchter	BE874
+werda	BW81 DE5860
+werdau	DE812
+werdenfelser land	DE599
+werder	ET6 DE725
+werdervorstadt	DE3521
+werdohl	DE820
+werdum	DE9011
+were	ID9202
+were ilu	ET225
+werebo	CI5110
+wereham	GB4787
+werekela	ML92
+werenow	BY139
+werentzhouse	FR13743
+wereta	ET79
+wereta (2)	ET79
+weretz	HR27
+wereyilu	ET225
+werfen	AT812
+werfenweng	AT1951
+werftpfuhl	DE6294
+weriagar	ID9203
+werina	DE482
+werinama	ID9204
+weris	BE1875
+werischwar	HU153
+werken	BE1741
+werkendam	NL314
+werkhausen	DE11033
+werkhoven	NL1131
+werl	DE459
+werlaburgdorf	DE8549
+werle	DE459
+werlte	DE1902
+werm	BE254
+wermatswil	CH1525
+wermelskirchen	DE385
+wermsdorf	DE2669
+wernau	DE1394
+wernberg	AT2142 DE2758
+wernberg koblitz	DE2758
+wernburg	DE8634
+werndorf	AT426
+werne	DE482
+werne an der lippe	DE482
+werneck	DE1777
+wernersberg	DE7343
+wernersdorf	AT2949
+wernersville	US11033
+wernetshausen	CH1742
+werneuchen	DE2180
+wernhout	NL1597
+wernigerode	DE458
+werningshausen	DE8775
+wernshausen	DE4249
+wernstein am inn	AT2234
+werny	KZ1
+werombi	AU3976
+werona	IT11
+werota	ET79
+weroth	DE12048
+werowititz	HR27
+werpeloh	DE7387
+werri beach	AU4736
+werribee	AU43
+werribee south	AU3081
+werrington	AU1795 GB5899
+werrington county	AU1967
+werrington downs	AU2129
+werris creek	AU3281
+werro	EE19
+wersal	FR66
+werschetz	RS28
+werschitz	RS28
+wershofen	DE8110
+wersten	DE568
+wert's grove	US6930
+wertach	DE4588
+wertheim	DE639
+wertheim am main	DE639
+werthenstein	CH881
+werther	DE1534
+wertingen	DE1960
+wertingeni vald	DE1960
+weru	ID121
+wervershoof	NL476
+werversoof	NL476
+wervicq	BE186
+wervicq sud	FR2363
+wervik	BE186
+werzesko	PL737
+wes te ros	SE9
+wesburn	AU3768
+wescoesville	US6838
+wescoeville	US6838
+wescosville	US6838
+wesel	DE177
+weselberg	DE6584
+weseli	CZ274
+weselynowe	UA914
+wesembeek	BE271
+wesenberg	EE16 DE4090
+wesendorf	DE3145
+wesermuende	DE82
+wesermunde	DE82
+weseulako	US1270
+weseuteonsyupeomeeo	GB132
+weseuteu endeu	CA168
+weseuteu keobi	GB1510
+weseuteu pointeu geulei	CA602
+weseuteubaenkubeo	CA173
+weseuteubeulomichi	GB102
+weseuteubilliji	US1593
+weseuteucheseuteo	US1741
+weseuteuhaem	GB843
+weseuteujodeon	US301
+weseuteukeolleombia	US3203
+weseuteukobina	US321
+weseuteulapies	US1084
+weseuteuleikeubilliji	US5282
+weseuteulichillaendeu	US3667
+weseuteullaendeu	US488
+weseuteumempiseu	US2080
+weseuteunyuyog	US897
+weseuteupambichi	US268
+weseuteupeodeu	US2438
+weseuteupildeu	US1190
+weseuteupointeu	US6257
+weseuteupoteu	IE130 US1977
+wesełynowe	UA914
+weslaco	US1270
+weslar	DE219
+wesle ko	US1270
+wesley	DM7 ZA832
+wesley chapel	US1115
+wesley hills	US6787
+wesleyville	US9733
+wesola	PL266
+wesoła	PL266
+wespelaar	BE862
+wesprim	HU42
+wessagusset	US874
+wessagussett	US874
+wesse	BJ65
+wesselburen	DE4247
+wesselburener deichhausen	DE11404
+wesselburenerkoog	DE11408
+wesseling	DE398
+wesseln	DE6595
+wesselsbron	ZA148
+wessely an der march	CZ176
+wesselynowe	UA914
+wessem	NL1114
+wessi	BJ65
+wessin	DE9892
+wessington springs	US17558
+wessling	DE3028
+wessobrunn	DE5403
+wesson	US12765
+west	US10332
+west albany	US395
+west albury	AU1903
+west alexander	CA1537 US20369
+west alexandria	US15005
+west allis	US746
+west alto bonito colonia	US19417
+west alton	US21225
+west amesbury	US6572
+west and east lealman	US2411
+west arlington	US13234
+west arnhem	AU4255
+west asheville	US386
+west athens	US5178
+west babylon	US1141
+west baden springs	US20829
+west ballina	AU734
+west baraboo	US14531
+west barns	GB4726
+west barnstable	US14227
+west bathurst	AU1955
+west bay	KY2 GB2117
+west bay shore	US7898
+west beach	AU1498
+west belmar	US11149
+west bend	US1633
+west bergholt	GB2374
+west bishop	US10890
+west blocton	US15422
+west bloomfield	US683
+west bloomfield township	US683
+west bloomfield township cdp	US683
+west bountiful	US7110
+west boylston	US5762
+west br xm mich	GB102
+west bradenton	US8413
+west branch	US11533
+west brattleboro	US10601
+west bredeick	US6105
+west bridgeford	GB356
+west bridgewater	US6263
+west bridgewater centre	US6263
+west bridgford	GB356
+west bromwich	GB102
+west brondby	DK50
+west brookfield	US14657
+west brownsville	US17131
+west buechel	US15374
+west bunghmun	IN7196
+west burlington	US10030
+west busselton	AU846
+west butterwick	GB4419
+west byfleet	GB1910
+west calder	GB2408
+west caldwell	US21787
+west cambie	CA648
+west cambridge/harvard square	US5544
+west canton	US15507
+west cape may	US16847
+west cappel	FR14441
+west carrollton city	US3777
+west carrolton	US3777
+west carson	US2430
+west carthage	US12288
+west chase	US2426
+west chatham	US14668
+west chazy	US21241
+west chester	US2654
+west chhagal naiya	BD114
+west chhagalnaia	BD114
+west chicago	US1901
+west chinnock	GB5018
+west cicero	US802
+west city	US19850
+west clandon	GB1845
+west clarkston	US7315
+west clarkston highland	US7315
+west clarkston highland cdp	US7315
+west clayton	CA600
+west coast	SG91
+west coast village	SG91
+west coker	GB3777
+west college corner	US19938
+west columbia	US3203
+west compton	US6980
+west concord	US6726
+west conshohocken	US14812
+west coon rapids	US716
+west covina	US321
+west cowes	GB604
+west crossett	US15457
+west croydon	AU1771
+west decatur	US21184
+west dedham	US3605
+west deer park	US4183
+west deland	US9278
+west dennis	US11781
+west derby	GB956
+west derry	US2397
+west des moines	US695
+west division	US707
+west drayton	GB923
+west dundee	US5888
+west ealing	GB859
+west easton	US15487
+west elizabeth	US21512
+west elkridge	US1811
+west elmira	US7605
+west elsdon	US2738
+west end	KY2 BS5 CA168 NZ222 AU697 GB1124 US2261
+west end cobb town	US9352
+west end of london	GB1199
+west end settlement	BS5
+west end village	AI14
+west englewood	US1617
+west eyreton	NZ558
+west fairview	US15308
+west falls church	US1778
+west falmouth	US13359
+west fargo	US1527
+west farms	US18733
+west felton	GB4610
+west fens	US6397
+west ferriday	US14367
+west flushing	US316
+west footscray	AU478
+west forest park	US11895
+west fork	US11026
+west frankfort	US5525
+west freehold	US3703
+west gardner	US2581
+west garfield park	US2951
+west gate	CN3095 US5534
+west gladstone	AU1596
+west glendive	US12661
+west glens falls	US6069
+west godavari	IN244
+west gosford	AU3416
+west graftdijk	NL1799
+west greenville	US6869
+west greenwich	US6652
+west grove	US10382
+west gulfport	US593
+west haddon	GB3201
+west hallam	GB1691
+west ham	GB843
+west hamburg	US12557
+west hamlin	US18803
+west hammond	US1365
+west hanover	US2835
+west harbour	NZ82
+west harrisville	US6353
+west hartford	US707
+west hattiesburg	US6805
+west haven	US863 AU3738
+west haven sylvan	US5554
+west haven sylvan cdp	US5554
+west haverstraw	US4562
+west hazleton	US8045
+west heights	CA1696
+west helena	US4364
+west hempstead	US2802
+west henrietta	US4171
+west hetalia	BD262
+west hickory	US1240
+west hill	CA284 US11686
+west hillhurst	CA1100
+west hills	US1198
+west hindmarsh	AU3289
+west hobart	AU1279
+west hollywood	US742
+west homestead	US12740
+west horndon	GB3258
+west horsham	GB243
+west horsley	GB3629
+west hoxton	AU621
+west humber clairville	CA237
+west hurley	US12682
+west ilsley	GB5371
+west ishpeming	US10766
+west island	CC1
+west islip	US1831
+west jamestown	US6912
+west jasper place	CA1885
+west jefferson	US8300
+west jerusalem	IL3
+west jordan	US301
+west kelowna	CA271
+west kempsey	AU1530
+west kennebunk	US15900
+west kensington	US4220
+west kilbride	GB1966
+west kingsdown	GB1826
+west kirby	GB1510
+west kittanning	US16125
+west lafayette	US1084
+west lake	US1599
+west lake hills	US9583
+west lake sammamish	US1506
+west lake stevens	US2495
+west lakes	AU1332
+west lakes shore	AU2244
+west lamington	AU3394
+west las vegas	US3757
+west launceston	AU1798
+west laurel	US8360
+west lawn	US1577
+west lebanon	US19350
+west leechburg	US15242
+west leederville	AU1848
+west liberty	US5789
+west linn	US1960
+west linton	GB3371
+west little river	US1469
+west livingston	US5522
+west loch estate	US7092
+west loch estates	US7092
+west long branch	US5558
+west longbranch	US5558
+west longview	US10681
+west lorne	CA2752
+west lynchburg	US669
+west lynn terrace	CA2946
+west lyons	US3271
+west mackay	AU1139
+west maitland	AU25
+west malling	GB2804
+west mansfield	US19710
+west marion	US14975
+west mayfield	US15699
+west meadowlark park	CA1743
+west melbourne	AU1341 US2546
+west melton	NZ404
+west memphis	US2080
+west menlo park	US9093
+west meon	GB4597
+west mersea	GB1577
+west miami	US6773
+west middlesex	US18133
+west mifflin	US2618
+west milford	US1937
+west milton	US7832
+west milwaukee	US8386
+west minneapolis	US2976
+west modesto	US6970
+west modesto cdp	US6970
+west molesey	GB701
+west monroe	US3868
+west moonah	AU1851
+west mount airy	US3933
+west mountain	US15844
+west nanticoke	US18910
+west neck south	US4872
+west needham	US1864
+west new york	US897
+west newbury	US8369
+west newton	US4918
+west nipissing	CA541
+west norriton	US3465
+west nowra	AU3399
+west nyack	US9390
+west oak lane	US1295
+west ocean city	US8184
+west odessa	US2326
+west orange	US1027
+west palm beach	US268
+west paris	US13149
+west park	US3395
+west pascagoula	US2836
+west pasco	US8979
+west paterson	US3961
+west pawlet	US21602
+west pelzer	US17625
+west pennant hills	AU271
+west pennard	GB4753
+west pensacola	US2467
+west peoria	US8140
+west perrine	US4519
+west perth	AU1289
+west pittsburg	US18434
+west pittston	US7774
+west plains	US4020
+west pleasant view	US8840
+west point	US4390
+west point grey	CA602
+west portsmouth	US9854
+west puente valley	US2333
+west pymble	AU1445
+west rainton	GB2772
+west raleigh	US64
+west rancho dominguez	US6980
+west reading	US8415
+west richland	US3667
+west ridge	US583
+west riverside	US1489
+west rockhampton	AU3087
+west roxbury	US1713
+west royalty	CA1469
+west runton	GB4390
+west rutland	US12433
+west ryde	AU384
+west sacramento	US907
+west salem	US7549
+west samoset	US7045
+west sand lake	US10770
+west sayville	US7553
+west scarboro	US1886
+west scarborough	US1886
+west sedona	US4292
+west seneca	US1099
+west sharyland	US11593
+west side highway	US7101
+west side highway cdp	US7101
+west siloam springs	US18142
+west simsbury	US11266
+west slope	US6392
+west somerville	US6494
+west somerville/davis square	US6494
+west souburg	NL1194
+west springfield	US1870
+west springs	CA681
+west st paul	US2689
+west st. paul	CA1093
+west stockbridge	US14519
+west stockwith	GB4865
+west stowe	AU4888
+west strahan	AU4498
+west swan	AU3999
+west swanzey	US15181
+west tamworth	AU1434
+west tawakoni	US13970
+west terre haute	US11841
+west terschelling	NL979
+west thurrock	GB1498
+west tisbury	US11104
+west toodyay	AU4898
+west torrington	US1414
+west town	US453
+west troy	US4621
+west ulverstone	AU1793
+west union	US6237
+west unity	US13692
+west university place	US3265
+west urbana	US457
+west valley	US227
+west valley city	US227
+west vancouver	CA173
+west vankuver	CA173
+west vero corridor	US6041
+west view	US6297
+west village	US1593
+west wallsend	AU2760
+west walton	GB3193
+west wareham	US12294
+west warrenton	US11611
+west warwick	US1726
+west washington	US4122
+west watford	GB1036
+west wellow	GB2477
+west wenatchee	US14017
+west wendover	US8288
+west whittier los nietos	US2044
+west whittier los nietos cdp	US2044
+west wickham	GB932
+west wildwood	US20729
+west winfield	US17855
+west wittering	GB4253
+west wodonga	AU343
+west wollongong	AU1576
+west wood	US18105
+west woombye	AU3825
+west wratting	GB5314
+west wyalong	AU2104
+west wyoming	US10670
+west wyomissing	US9449
+west yarmouth	US6736
+west yarmouth village	US6736
+west yellowstone	US15015
+west york	US7982
+westbeemster	NL1765
+westbend	US1633
+westborough	US8589
+westbourne	GB1111 US2046
+westbourne park	AU2602
+westbroek	NL1495
+westbrook	ZA850 AU1901 US2922
+westbrook center	US11334
+westbrook estates	CA2853
+westbury	GB765 AU2968 CA2981 US3332
+westbury i wiltshire	GB765
+westbury station	US3332
+westbury sub mendip	GB4411
+westby	US11716
+westchase	US2426
+westchester	US1741
+westcliff on sea	GB4010
+westcliffe	US20664
+westcosville	US6838
+westcott	GB2654
+westcourt	AU1836
+westdale	CA1451 AU2443
+westdorf	DE8552
+westdorpe	NL1093
+weste	DE7527
+westeinde	NL722
+westel	BE124
+westelijke eilanden	NL907
+westend	DE321 FI478
+westende	BE633
+westende baden	BE633
+westende bains	BE633
+westendorf	AT319 DE5763
+westeneng	NL1431
+westenenk	NL766
+westenhuck	US6015
+westensee	DE6205
+wester ohrstedt	DE7332
+westerau	DE8543
+westerbork	NL632
+westerborstel	DE11559
+westerburg	DE2739
+westerdeichstrich	DE8029
+westerdokseiland	NL1180
+westeregeln	DE5367
+westerfilde	DE2402
+westergate	GB1288
+westergeast	NL1936
+westergellersen	DE5972
+westerhaar vriezenveensewijk	NL647
+westerham	GB2344
+westerhausen	DE5283
+westerheim	DE4499
+westerhever	DE11493
+westerholt	DE5020
+westerholz	DE8792
+westerhorn	DE6855
+westerhoven	NL1253
+westerkappeln	DE1566
+westerland	DE1398 NL1664
+westerlee	NL1445
+westerleigh	GB5066 US5088
+westerlo	BE124
+westerlo (tongerlo)	BE507
+westerloo	BE124
+westerly	US2926
+westermoor	DE10460
+western areas	ZA787
+western heights	NZ108
+western lake	US14165
+western paradise	BZ63
+western prairie	US3440
+western springs	US3761
+western union junction	US6146
+westernohe	DE8096
+westernport	US13079
+westerrade	DE10029
+westerroenfeld	DE2991
+westerronfeld	DE2991
+westerstae	DE742
+westerstaee	DE742
+westerstede	DE742
+westerstetten	DE5285
+westertimke	DE9267
+westervelt	US1307
+westerville	US1307
+westervoort	NL526
+westerwalsede	DE8778
+westerzicht	NL1279
+westfalia	BR5198
+westfeld	DE7914
+westfield	US1190
+westfield center	US16126
+westfield centre	US1190
+westford	US2438
+westford centre	US2438
+westfort	CA910
+westgarthtown	AU188
+westgate	CA1791 US10796
+westgate on sea	GB1638
+westgreussen	DE10262
+westgreußen	DE10262
+westhagen	DE1909
+westhalten	FR10250
+westhampton	US9973
+westhampton beach	US13425
+westhausen	DE2734
+westhaven	US5974
+westhaven moonstone	US15746
+westhead	GB4420
+westheim	DE4119
+westhill	GB1074
+westhofen	DE3059
+westhoffen	FR5778
+westhoughton	GB492
+westhumble	GB4833
+westijselmonde	NL127
+westijsselmonde	NL127
+westjerusalem	IL3
+westkapelle	BE702 NL982
+westkerke	BE1238
+westlake	US1599 AU1727 CA2731
+westlake corner	US17121
+westlake village	US5282
+westland	US488
+westlaren	NL1371
+westleigh	AU1695
+westley	US20382
+westlock	CA1422
+westmaas	NL1204
+westmalle	BE455
+westmead	AU234
+westmeadows	AU1286
+westmeerbeek	BE1111
+westmere	NZ464 US5954
+westminister	US409
+westminster	GB32 US279 AU1217
+westminster branson	CA295
+westminster centre	US6101
+westminster town	US2830
+westmont	US1629
+westmoreland	US11635
+westmorland	NZ472 US11707
+westmorland heights	CA2036
+westmount	CA390
+westmount subdivision	CA1135
+weston	CA440 US609 NZ610 AU2015 GB4317
+weston centre	US4175
+weston lakes	US10929
+weston mills	US14388
+weston on the green	GB5243
+weston pellam park	CA701
+weston super mare	GB132
+weston turville	GB2897
+weston under penyard	GB4754
+weston underwood	GB5900
+weston upon trent	GB4500
+westonaria	ZA47
+westoning	GB2880
+westons mills	US13316
+westonzoyland	GB3221
+westouter	BE1552
+westover	US8367
+westover hills	US19191
+westown	NZ254
+westpark	US2292
+westphal	CA2090
+westphalia	US5966
+westplains	US4020
+westpoint	US6257
+westport	US46 IE130 NZ260
+westport village	US3450
+westquarter	GB3795
+westre	DE10417
+westrem	BE1833
+westrich	DE4765
+westrichmond	AU3864
+westridge	CA2093
+westrozebeke	BE1153
+westside	US31
+weststadt	DE1448
+westsyde	CA726
+westvale	CA1085 US7611
+westview	CA1571 US4809
+westview village	CA2255
+westville	ZA994 US1375 CA1661
+westvleteren	BE1636
+westway	US8424
+westwego	US5265
+westwood	CA1052 US3605 GB3774
+westwood lake	US4131
+westwood lakes	US4131
+westwood plateau	CA403
+westwoods	CA1413
+westworth	US12090
+westwoud	NL1422
+westzaan	NL572
+wet kaik	MM271
+wetaseukiwin	CA624
+wetaskiwin	CA624
+wete	TZ78
+weteringbuurt	NL1001
+wethau	DE8853
+wetheral	GB3300
+wetherby	GB977
+wetherill park	AU1204
+wetherington	US15212
+wethersfield	US1955 GB4690
+weti	TZ78
+wetluga	RU1768
+weton	ID9208
+wetosow	DE1802
+wetosow/blota	DE1802
+wetosow/błota	DE1802
+wetowo	BG135
+wetschen	DE5835
+wetschesch	HU105
+wettbergen	DE1320
+wettelrode	DE9401
+wetter	DE515
+wetter (ruhr)	DE515
+wetteran	BE120
+wetteren	BE120
+wetterzeube	DE7262
+wettin	DE5442
+wettingen	CH62
+wettlingen	DE11661
+wettmannstaetten	AT2235
+wettmannstatten	AT2235
+wettolsheim	FR5662
+wettringen	DE2152
+wettrup	DE9629
+wettstetten	DE12050
+wettswil	CH1901
+wettswil / ausser dorf	CH1075
+wettswil / wettswil (dorf)	CH505
+wetumka	US5559
+wetumkee	US5559
+wetumpka	US5559
+wetwang	GB4501
+wetzelsdorf	AT57
+wetzendorf	DE2081
+wetzikon	CH40
+wetzikon / kempten	CH405
+wetzikon / ober wetzikon	CH472
+wetzikon / robenhausen	CH783
+wetzikon / unter wetzikon	CH701
+wetzikon zh	CH40
+wetzlar	DE219
+wetzlaria	DE219
+weu xr sburk	DE68
+wevelgem	BE74
+wevelghem	BE74
+wevelhem	BE74
+wewahitchka	US12509
+wewak	PG11
+wewakeu	PG11
+weweantic	US12149
+wewelsburg	DE5251
+wewelsfleth	DE6300
+wewemantick	US2952
+wewit	ID9209
+wewoka	US9380
+wewoloe	ID9210
+wexford	IE27 US2024
+wexford/maryvale	CA276
+wexham street	GB4755
+wexr ci neiy bich	US51
+wey hi	CN222
+weyang si	CN191
+weyarn	DE4184
+weyauwega	US12891
+weybourne	GB5174
+weybridge	GB669
+weyburn	CA717
+weyden	IT50 DE305
+weyer	AT404 DE10027 FR14718
+weyerbusch	DE6473
+weyers cave	US11214
+weyersheim	FR3251
+weyhausen	DE4678
+weyher	DE9673
+weyhill	GB4906
+weymontachie	CA3049
+weymouth	GB236 US874
+weymouth centre	US874
+weymouth i dorset	GB236
+weyregg	AT1710
+weyyuan	CN1500
+wez velvain	BE1750
+wezemaal	BE761
+wezembeek oppem	BE271
+wezep	NL261
+wezet	BE192
+weßling	DE3028
+wełes	MK8
+wełyka biłozerka	UA871
+wełyka ołeksandriwka	UA821
+wełyki kopani	UA966
+wełyki łuczki	UA580
+wga alta pwrtwrykw	PR26
+wga baja pwrtwrykw	PR12
+wgbrg	DE541
+wgdh	MA9
+wgl	NL145
+wgnr aklahma	US5183
+wgrwyl albrta	CA1215
+wgshayd	DE2763
+wgw	ES14
+whaddon	GB5212
+whakaahurangi	NZ187
+whakaoriori	NZ29
+whakarongo	NZ532
+whakatan	NZ48
+whakatane	NZ48
+whakatu	NZ18
+whalan	AU1247
+whalebone	GB964
+whaley bridge	GB1892
+whaleys store	US1877
+whalley	CA76 GB1968
+whampoa	HK42 CN639
+whampoa estate	HK221
+whampoa garden	HK54
+whan	CN8
+whanga nui a tara	NZ3
+whangamata	NZ282
+whanganui	NZ20
+whangaparaoa	NZ316
+whangarei	NZ19
+whangarei heads	NZ653
+whangarei terenga paraoa	NZ19
+whaplode	GB3242
+wharewaka	NZ659
+wharton	US986
+what cheer	US20162
+whataupoko	NZ277
+whatcom	CA754 US7507
+whately	US13889
+whdtyh	IR516
+whealing	US1890
+wheat ridge	US1656
+wheatfield	US18096
+wheathampstead	GB2069
+wheatland	US9000
+wheatley	GB1811
+wheatley heights	US7432
+wheaton	US890
+wheaton aston	GB2995
+wheatridge	US1656
+wheatsheaf	US1180
+wheatville	US4134
+wheeland	TC4
+wheeler	US13652
+wheeler army airfield	US11336
+wheeler heights	AU2290
+wheeler settlement	US2512
+wheelers	US2512
+wheelers hill	AU184
+wheelersburg	US6473
+wheelersburgh	US6473
+wheelin	US1890
+wheeling	US1320
+wheelwright	US20984
+wheldrake	GB2977
+whenzou	CN65
+whetstone	GB1648 US10866
+whickham	GB785
+whimple	GB3757
+whinokie	US4128
+whippany	US5137
+whipponong	US5137
+whiskey creek	US7888
+whisky creek	CA3201
+whispering pines	US9856
+whistler	CA875
+whistler i british columbia	CA875
+whistler village	CA875
+whiston	GB970
+whiston i merseyside	GB970
+whitaker	US15471
+whitakers	US19150
+whitbourne	CA3018
+whitburn	GB1127
+whitby	TC11 CA47 NZ80 GB1006
+whitchurch	GB948
+whitchurch i shropshire	GB1235
+whitchurch stouffville	CA163
+white	US19162
+white bear	US2066
+white bear lake	US2066
+white bluff	US6034
+white castle	US13025
+white center	US3734
+white city	CA1837 US5574
+white cloud	US14801
+white cone	US18347
+white deer	US4068
+white earth	US20635
+white gum valley	AU2343
+white hall	US42
+white hall fields	US1712
+white haven	US16348
+white hill	BB2
+white hills	CA1070 AU2179
+white horse	US4868
+white house	MA1 US4319
+white island shores	US12147
+white lake	CA3438 US18655
+white marsh	US4861
+white meadow lake	US5129
+white mills	US19799
+white monastery	LY13
+white mountain lake	US11866
+white oak	US2749
+white oak run	US6145
+white pigeon	US14206
+white pine	US11775
+white pines	US6762
+white plains	US798
+white river	ZA207 CA3557 US20693
+white river junction	US11653
+white river junction va medical center	US11654
+white rock	CA334 AU1567 US6941
+white salmon	US11515
+white sands	US13671
+white settlement	US3038
+white springs	US18724
+white sulphur springs	US11284
+white swan	US18570
+white waltham	GB5366
+white's corners	US4839
+whitebridge	AU2556
+whitechapel	GB885
+whitechurch	IE523
+whitecourt	CA869
+whitecraig	GB3724
+whitecross	GB4458
+whitefield	GB553 US11474
+whitefish	US6068
+whitefish bay	US3586
+whiteford	US2784
+whitegate	IE344
+whitehall	US42
+whitehall (pennsylvania)	US2104
+whitehall estate	KY11
+whitehall estates	KY11
+whitehall township	US2104
+whitehaven	GB568
+whitehead	GB2235
+whitehills	GB3806
+whitehorn	CA703
+whitehorse	CA274
+whitehouse	JM62 US4319
+whitehouse station	US12212
+whiteland	US8255
+whitelaw	US18964
+whitelink	US3135
+whiteman air force base	US11001
+whitemarsh	US4861
+whitemarsh island	US6234
+whiteoak	US2998
+whiteparish	GB3817
+whiteplains	US798
+whitepot	US633
+whiteriver	US8510
+whites crossing	US7040
+whites fort	US146
+whites mill	US146
+whitesboro	US8747
+whitesboro burleigh	US11868
+whitesburg	US12479
+whiteside	AU4305
+whitestone	US1368
+whitestown	US6734
+whitesville	US7040
+whiteville	US7040
+whitewater	US3469
+whitewood	US17559
+whitewright	US13745
+whitfield	AU1746 US7810
+whitford	NZ370 GB5905
+whithorn	JM48 GB4428
+whitianga	NZ192
+whiting	US7687
+whiting bay	GB4871
+whitinsville	US6285
+whitinville	US6285
+whitland	GB3386
+whitley	GB336
+whitley bay	GB336
+whitley city	US15939
+whitman	US987
+whitmire	US14438
+whitmore lake	US6483
+whitmore park	CA1106
+whitmore village	US8048
+whitney	US1299
+whitney close	US2811
+whitney pier	CA1436
+whitney point	US17389
+whitsett	US20152
+whitstable	GB404
+whitsundays	AU1654
+whittier	US441
+whittingham	GB5385 US11202
+whittington	AU1873 GB2922
+whittlebury	GB5029
+whittlesea	ZA172 GB1039 AU1200
+whittlesey	GB1039 US5537
+whittlesford	GB3364
+whitton	GB5906
+whittumke	US5559
+whitwell	GB2190 US13411
+whitworth	GB1767
+whitworth i lancashire	GB1767
+whnyka	SI20
+whonnock	CA1715
+whran	DZ2
+whran aljzayr	DZ2
+whran salta	AR68
+whyalla	AU182
+whyalla jenkins	AU3023
+whyalla norrie	AU1040
+whyalla playford	AU2584
+whyalla stuart	AU1073
+whycocomagh	CA3227
+whydah	BJ16
+whydyh	IR266
+whydyh ghrby	IR267
+whyte ridge	CA1027
+whyteete	US2650
+whyteleafe	GB2342
+whythawn	GB568
+whytwyl karwlynay shmaly	US7040
+wi chi thx	US56
+wi dschu	KP12
+wi jiern	TH153
+wi ju	KP12
+wi lni xus	LT1
+wi s ta	US353
+wi s tan	GB970
+wi sba dein	DE26
+wi tebskh	BY4
+wiacborg	PL683
+wiaerl	DE459
+wiang chai	TH1071
+wiang chan	LA1
+wiang chiang rung	TH1072
+wiang haeng	TH1073
+wiang kaen	TH1074
+wiang kao	TH1075
+wiang nong long	TH1076
+wiang nuea	TH483
+wiang pa pao	TH1077
+wiang sa	TH387
+wiangcan	LA1
+wiarl	DE459
+wiarton	CA2334
+wiasban	DE26
+wiazburg	DE68
+wiazow	PL1418
+wiazowna	PL2692
+wiazownica	PL1820
+wibaux	US19719
+wibergis	DK22
+wica	GB1228
+wicheiyrburi	TH153
+wichelen	BE332
+wichian	TH153
+wichian buri	TH153
+wichit	TH156
+wichita	US56
+wichita falls	US337
+wichito	US56
+wichitopolseu	US337
+wichlinghofen	DE4981
+wichmar	DE11052
+wichtrach	CH474
+wick	GB1569
+wick i skottland	GB1569
+wickede	DE1136
+wicken	GB4670
+wickenburg	US6228
+wickenburg ranch	US6228
+wickenrodt	DE11362
+wickerham manor fisher	US13398
+wickerschwihr	FR12740
+wickerstedt	DE8181
+wickes	US19065
+wickett	US21121
+wickford	GB475
+wickham	AU2526 GB2934
+wickham bishops	GB2210
+wickham market	GB2872
+wickhambrook	GB5143
+wickhamford	GB4548
+wickliff	US3956
+wickliffe	US3956
+wicklow	IE54
+wicko	PL3262
+wickwar	GB3203
+wicno	PL620
+wiconisco	US17545
+wida	BJ16
+widawa	PL1766
+widawa lipa piotrowska polanowice	PL904
+widdern	DE5559
+widdington	GB5305
+widemouth bay	GB5077
+widensolen	FR8259
+wideopen	GB1365
+widford	GB5208
+widgee	AU4228
+widiajewo	RU2041
+widin	BG25
+widjajewo	RU2041
+widnes	GB196
+widnoje	RU408
+widoro	ID9211
+widorokandang	ID9212
+widuchowa	PL2225
+widum	CH1605
+widyn	BG25
+widzajawada	IN47
+wiebelsheim	DE10104
+wiebork	PL683
+wiecbork	PL683
+wieck	DE8880
+wieckowice	PL3484
+wieczfnia koscielna	PL3808
+wied	DE10053
+wied il ghain	MT21
+wied il ghajn	MT21
+wied il għajn	MT21
+wieda	DE6380
+wiedemar	DE5140
+wieden	AT1 DE9630
+wiedensahl	DE7531
+wiedergeltingen	DE6641
+wiederstedt	DE7222
+wiedhafen	TZ289
+wiedhaven	TZ289
+wiedlisbach	CH784
+wiednitz	DE7167
+wieert	NL68
+wiefelstae	DE1161
+wiefelstaee	DE1161
+wiefelstede	DE1161
+wiegendorf	DE10364
+wiehachen	US3588
+wiehall kleinturwall	HU142
+wiehe	DE5154
+wiehl	DE591
+wiehle	US800
+wiejdielewka	RU1992
+wiek	DE6920
+wiekevorst	BE868
+wiekszyce	PL2548
+wielbark	PL1174
+wielen	PL672 DE9440
+wielenbach	DE12051
+wielgie	PL2527
+wielgolas	PL3039
+wielgomlyny	PL2934
+wielgomłyny	PL2934
+wielichowo	PL1779
+wieliczka	PL286
+wieliczki	PL3176
+wieliszew	PL1042
+wieliz	RU1819
+wielka nieszawka	PL3756
+wielka wies	PL2065
+wielki buczek	PL3417
+wielki kack	PL494
+wielkie berezne	UA720
+wielkie luki	RU199
+wielkie oczy	PL2874
+wielkie walichnowy	PL3584
+wielkie łuki	RU199
+wielopole skrzynskie	PL905
+wielowies	PL1725
+wielsbeke	BE426
+wielun	PL250
+wiemersdorf	DE6341
+wiemerstedt	DE11315
+wien	AT1
+wien tsjan	LA1
+wiendorf	DE8575
+wiene	NL2078
+wiener neudorf	AT97
+wiener neustadt	AT25
+wienerherberg	AT1782
+wienersdorf	AT415
+wienhausen	DE3459
+wieniawa	PL3268
+wienrode	DE8163
+wientian	LA1
+wieprz	PL767
+wierchniednieprowskij	RU1162
+wierchnije siergi	RU2191
+wierchowina	UA909
+wierde	BE1310
+wierden	NL146
+wieren	DE4663
+wieringerdorf	NL480
+wieringerwaard	NL1034
+wieringerwerf	NL480
+wiernsheim	DE2554
+wierre effroy	FR11024
+wiers	BE995
+wierschem	DE10691
+wiersdorf	DE11145
+wiershop	DE11399
+wieruszow	PL545
+wierzawice	PL1027
+wierzbica	PL912
+wierzbinek	PL3797
+wierzbna	PL2304
+wierzbno	PL2557
+wierzchlas	PL1611
+wierzchoslawice	PL1152
+wierzchosławice	PL1152
+wierzchowisko	PL3077
+wierzchowo	PL1941
+wierzchucino	PL1946
+wies	AT2725 DE9035
+wiesa	DE3740
+wiesau	DE3679
+wiesbach	DE12052
+wiesbaden	DE26
+wiesbaden klarenthal	DE1675
+wiesbaden nordenstadt	DE2167
+wiesbaden schierstein	DE1685
+wiesbaum	DE9520
+wieseck	DE1756
+wieselburg	AT229
+wieselburg ungarisch altenburg	HU74
+wiesemscheid	DE10840
+wiesen	AT469 DE7284
+wiesenau	DE6633
+wiesenbach	DE4237
+wiesenbronn	DE7858
+wiesenburg	DE2930
+wiesenburg/mark	DE2930
+wiesendangen / steinegg	CH1710
+wiesendangen / wiesendangen (dorf)	CH976
+wiesenfelden	DE3895
+wiesensteig	DE5236
+wiesent	DE4774
+wiesenthal	DE8546
+wiesenthau	DE5967
+wiesentheid	DE3219
+wieseth	DE12053
+wiesfleck	AT1643
+wiesiesdraai	ZA810
+wiesing	AT801
+wieslet	DE9695
+wiesloch	DE552
+wiesmath	AT884
+wiesmoor	DE1307
+wiesthal	DE6498
+wiesviller	FR8737
+wiesweiler	DE10159
+wieszowa	PL1695
+wietmarschen	DE1644
+wietrzychowice	PL3329
+wietze	DE2092
+wietzen	DE5229
+wietzendorf	DE3552
+wieze	BE1046
+wigan	GB46
+wigatpura	IN1664
+wigeon	GB46
+wiggensbach	DE3088
+wiggins	US8001
+wigginton	GB4404
+wights mountain	AU4205
+wigmore	CA3334 GB4519
+wignehies	FR2973
+wigoltingen	CH834
+wigram	NZ79
+wigstadtl	CZ291
+wigston magna	GB348
+wigston two steeples	GB348
+wigton	GB1764
+wigtown	GB4193
+wihae	CN222
+wihan daeng	TH1079
+wiheries	BE1186
+wihkwentowin	CA433
+wihogne	BE1583
+wihr au val	FR7154
+wijbosch	NL1405
+wijchen	NL108
+wijchmaal	BE966
+wijckel	NL1916
+wijdenes	NL1310
+wijdewormer	NL1219
+wije	NL525
+wijer	BE1556
+wijewo	PL2360
+wijhe	NL525
+wijk aan zee	NL1083
+wijk bij duurstede	NL226
+wijk en aalburg	NL456
+wijlre	NL1138
+wijnandsrade	NL1406
+wijnegem	BE421
+wijngaarden	NL1899
+wijnjewoude	NL1108
+wijshagen	BE1362
+wijster	NL1777
+wijthmen	NL1951
+wijtschate	BE1237
+wik te xr will	US261
+wik'ro	ET55
+wikeul	BE14
+wikoff	US3033
+wikon	CH1197
+wikow	DE1823
+wiktoriye	CA20
+wiktxreiy	CA20
+wikwedong	US5537
+wil	CH41
+wil sg	CH41
+wila	CH1105
+wila san agstyn	AR586
+wilamowice	PL1214
+wilanagara	ID9213
+wilanow	PL386
+wilaya de batna	DZ6
+wilaya de beshar	DZ20
+wilaya de el bayadh	DZ50
+wilaya ya mkoani	TZ138
+wilaya ya tlemcen	DZ18
+wilayah bandundu	CD23
+wilayah persekutuan kuala lumpur	MY1
+wilbarston	GB4529
+wilber	US12874
+wilberforce	AU2284 US11692
+wilberfoss	GB3071
+wilbertoord	NL1772
+wilbraham	US8742
+wilbur	US3293
+wilburgstetten	DE5265
+wilburton	GB3985 US8908
+wilcannia	AU4199
+wilcaus	DE409
+wilchingen	CH791
+wilcza	PL1560
+wilczogora	PL2366
+wilczyce	PL1612
+wilczyn	PL2361
+wild peach village	US11255
+wild rose	CA936 US19391
+wildalpen	AT2648
+wildau	DE12054
+wildbad	DE1844
+wildbad im schwarzwald	DE1844
+wildberg	DE1749
+wildemann	DE7298
+wilden	GB5909
+wildenau	AT1914
+wildenberg	DE6691
+wildenboerten	DE10487
+wildenborten	DE10487
+wildenduernbach	AT1694
+wildendurnbach	AT1694
+wildenfels	DE3584
+wildenhain	DE5875
+wildenschwert	CZ135
+wilder	US9958
+wilderen	BE1483
+wildermieming	AT1332
+wilderness	ZA490
+wilderness rim	US14175
+wildernis	ZA490
+wilderswil	CH752
+wildervank	NL893
+wildeshausen	DE939
+wildetaube	DE8825
+wildflecken	DE4084
+wildhaus	CH1192
+wildomar	US1435
+wildon	AT507
+wildpoldsried	DE4848
+wildschoenau	AT3074
+wildschonau	AT3074
+wildsteig	DE6989
+wildwijk	US2243
+wildwood	CA903 US1419
+wildwood by the sea	US7418
+wildwood crest	US9801
+wildwood lake	CA2613 US9896
+wildwood villas	US4874
+wildwyck	US2243
+wile	DK10
+wilejka	BY35
+wiler	CH1768
+wiley ford	US16778
+wiley park	AU612
+wilfersdorf	AT1229
+wilfersdorf bei gleisdorf	AT2380
+wilfleinsdorf	AT1207
+wilfrido loor moreira	EC534
+wilga	PL2648
+wilgartswiesen	DE7206
+wilheim	DE684
+wilhelminadorp	NL774
+wilhelminaoord	NL1778
+wilhelmitor nord	DE2760
+wilhelmitor sud	DE2065
+wilhelmitor sued	DE2065
+wilhelmsberg	DE238
+wilhelmsburg	AT168 DE213
+wilhelmsdorf	DE3153
+wilhelmsfeld	DE4023
+wilhelmshausen	DE8284
+wilhelmshaven	DE124
+wilhelmsruh	DE2115
+wilhelmstadt	DE336
+wilhelmstal	TZ87
+wilhelmsthal	DE3534
+wilhermsdorf	DE3067
+wilhoit	US17900
+wilin si	CN172
+wiljandi	EE14
+wilkau hasslau	DE1496
+wilkau haßlau	DE1496
+wilkerson	US20839
+wilkes barre	US1226
+wilkes barre city	US1226
+wilkes south	CA3267
+wilkesbarre	US1226
+wilkesboro	US9284
+wilkie	CA2797
+wilkinsburg	US3266
+wilkinson	US5993
+wilkinson heights	US11150
+wilkinsonville	US5993
+wilkolaz	PL1363
+wilkomierz	LT30
+wilkomir	LT30
+wilkow	PL1613
+wilkow wielki	PL3725
+wilkowice	PL638
+wilkowo	UA722 PL2649
+wilkowyszki	LT53
+wilkołaz	PL1363
+will's creek	US2612
+willacoochee	US14756
+willagee	AU1566
+willamette	US1423
+willamette falls	US1423
+willamina	US12148
+willand	GB2328
+willanzheim	DE6189
+willard	US6700
+willards	US17026
+willaston	AU2089 GB2530
+willasun	BO25
+willaupuis	BE2223
+willaura	AU4827
+willcox	US9251
+wille	BE533
+willebadessen	DE1982
+willebroeck	BE122
+willebroek	BE122
+willebrord	NL387
+willelmeshaefen	DE124
+willelmeshæfen	DE124
+willemeau	BE1355
+willems	FR3518
+willems tad	CW1
+willemsborg	DE213
+willemshaven	DE124
+willemsoord	NL1995
+willemstad	CW1 NL1763
+willemsted	CW1
+willendorf am steinfelde	AT1967
+willenhall	GB257
+willenscharen	DE11353
+willerby	GB5910
+willerstedt	DE10853
+willerval	FR12307
+willerwald	FR7329
+willesden	GB288
+willesden green	GB288
+willetton	AU202
+willgottheim	FR9220
+william doyls tavern	US5402
+william stadt	US351
+williamnagar	IN2491
+williams	CA562 AU3978 US7380
+williams bay	US10903
+williams lake	CA562
+williams landing	AU1071 US3319
+williams port	US1779
+williams station	US4671
+williams town	US3291
+williamsbourg	US3406
+williamsburg	US643
+williamsburg city	US3406
+williamsburg i virginia	US3406
+williamsburgh	US1566
+williamsdale	US20623
+williamsfield	JM61 US20874
+williamson	US7171
+williamsport	US1779
+williamstadt	US351
+williamston	US7114
+williamstown	AU337 US1027
+williamstown (new jersey)	US3291
+williamstown (state of victoria)	AU337
+williamstown north	AU3255
+williamsville	CA2005 US7319
+williamtown	AU3724
+willich	DE225
+willieomseubeogeu	US3406
+willikies	AG15
+willimantic	US2952
+willingara	GM14
+willingboro	US1634
+willingdon heights	CA636
+willingen	DE2820
+willingen (upland)	DE2820
+willingeni vald	DE2820
+willingham	GB2135
+willingshausen	DE2926
+willington	GB1632
+willis	US6541
+willisau	CH224
+willisau stadt	CH224
+williston	ZA692 US1934
+williston centre	US5395
+williston highlands	US11681
+williston park	US5926
+willisville	US20326
+williton	GB2589
+willits	US7702
+willmar	US2679
+willmars	DE8931
+willmenrod	DE9015
+willmering	DE5243
+willmore city	US47
+willmot	AU2623
+willoughby	CA250 AU1109 US2335
+willoughby east	AU3093
+willoughby hills	US4900
+willoughby on the wolds	GB5081
+willow	US6695
+willow creek	US4680
+willow grove	US3268 AU4679
+willow oak	US6273
+willow park	CA1359 US7653
+willow river	US3715
+willow springs	US4219
+willow street	US5787
+willow vale	AU2861
+willow valley	US16554
+willowbank	AU3526
+willowbrook	US1415
+willowdale	CA105
+willowdale east	CA160
+willowdale west	CA467
+willowgrove	CA851
+willowick	US3622
+willowmore	ZA428
+willowridge martingrove richview	CA355
+willows	US6695
+willowvale	ZA723
+willroth	DE8438
+wills creek	US2612
+wills point	US9260
+willsbach	DE3496
+willsboro	US18883
+willstaett	DE1934
+willstatt	DE1934
+willunga	AU2734
+willwerscheid	DE11657
+willyama	AU243
+willyung	AU4680
+wilmar	US21513
+wilmcote	GB3878
+wilmer	US8723
+wilmerding	US11998
+wilmersdorf	DE100
+wilmes	US1903
+wilmette	US1903
+wilmingteon	US281
+wilmington	US281 AU4703
+wilmington (illinois)	US6958
+wilmington (north carolina)	US281
+wilmington (ohio)	US3974
+wilmington center	US2366
+wilmington island	US3383
+wilmington manor	US5611
+wilmore	US6571
+wilmot	US15667
+wilmslow	GB502
+wilna	LT1
+wilneifw sur lxt	FR378
+wilnis	NL518
+wilnius	LT1
+wilnjansk	UA394
+wilno	LT1
+wilnsdorf	DE761
+wilnus	LT1
+wilp	NL1650
+wilrijk	BE42
+wilroads gardens	US20312
+wilryck	BE42
+wilsden	GB1819
+wilsdruff	DE1245
+wilsecker	DE11181
+wilsele	BE378
+wilsford	GB5911
+wilshusen	DE939
+wilskerke	BE1916
+wilsleben	DE9785
+wilson	US860 AU1153
+wilson conococheague	US11663
+wilson park	US19785
+wilsons hill	US6337
+wilsons mills	US11678
+wilsonton	AU1253
+wilsonton heights	AU2520
+wilsonville	US2322
+wilstead	GB2860
+wilstedt	DE5956
+wilster	DE3375
+wilston	AU1889
+wilsum	NL1756 DE6158
+wilten	AT50
+wilthen	DE2586
+wiltingen	DE6703
+wilton	NZ471 AU2227 GB2265 US2908
+wilton manor	US3990
+wilton manors	US3990
+wiltonville	US3002
+wiltwyck	US2243
+wiltz	LU32
+wilwerwiltz	LU224
+wilwisheim	FR11672
+wilzenberg hussweiler	DE10744
+wilzenberg hußweiler	DE10744
+wima	SL62
+wimauma	US6504
+wimbach	DE10179
+wimberg	AT1550
+wimberley	US10745
+wimbledon	GB167
+wimbledon i london	GB167
+wimbledon park	GB1158
+wimbledonia	GB167
+wimblington	GB2082
+wimborne	GB842
+wimborne minster	GB842
+wimbotsham	GB4771
+wimer	US19592
+wimereux	FR1335
+wimille	FR2151
+wimmelburg	DE6573
+wimmenau	FR8154
+wimmis	CH778
+wimpassing	AT173
+wimpassing an der leitha	AT789
+wimpassing an der pielach	AT2535
+wimpassing im schwarzatale	AT848
+wimpina	DE2398
+wimpole	GB5912
+wimraw	FR1335
+wimsbach	AT1147
+wimsheim	DE4627
+win dhuk	NA1
+win ni phek	CA6
+win quatt	US3341
+win tan	BO17
+winam	KE7
+winamac	US11366
+winangun	ID9214
+winburg	ZA284
+wincanton	GB1839
+winchburgh	GB2673
+winchcombe	GB2025
+winchelsea	AU2989
+winchelsea beach	GB3549
+winchendon	US8383
+wincheong si	CN261
+wincheringen	DE6386
+wincheseuteo	US1866
+winchester	GB276 US1866 CA2139
+winchester center	US4439
+winchester park	US12831
+wincrange	LU228
+wind gap	US10678
+wind lake	US7244
+wind point	US13461
+windach	DE4010
+windale	AU2066
+windang	AU2508
+windaroo	AU2400
+windau	LV6
+windber	US8675
+windberg	DE7535
+windbergen	DE8358
+windcrest	US6889
+windeby	DE7393
+windehausen	DE9688
+windella	AU4276
+windelsbach	DE7634
+windemere	US16713
+winden	DE7554
+winden am see	AT998
+winder	US3317
+windermere	GB1500 CA2248 US9699
+windermere park	AU4361
+windesheim	DE5585
+windesi	ID9215
+windesoria	GB412
+windfall	US18479
+windfield	US4516
+windhaag bei freistadt	AT2481
+windhaag bei perg	AT2008
+windhag	AT792
+windhagen	DE3381
+windham	US2284
+windham center	US2284
+windhausen	DE7366
+windhoek	NA1
+windhuk	NA1
+windigsteig	AT2787
+winding falls	US19939
+windisch	CH253
+windisch feistritz	SI22
+windischenbernsdorf	DE9371
+windischeschenbach	DE2823
+windischgarsten	AT569
+windischgraz	SI23
+windischholzhausen	DE5551
+windischleuba	DE5160
+windlesham	GB2096
+windlesora	GB412
+windoek	NA1
+windom	US8002
+windorf	AT1730
+window rock	US10652
+windradyne	AU2356
+windridge	CA3468
+windsbach	DE2614
+windsor	CA24 NZ344 GB412 AU962 US1579
+windsor downs	AU3625
+windsor forest	GY20
+windsor gardens	AU1448
+windsor heights	US7673
+windsor i berkshire	GB412
+windsor junction	CA2881
+windsor locks	US3965
+windsor park	NZ306 CA796
+windu	ID9216
+winduasri	ID9217
+winduraja	ID9218
+windusakti hilir	ID9219
+windusari	ID9220
+windville	US5946
+windy city	US4
+windy hill beach	US3290
+windy hills	US11302
+windygates	GB3054
+winehoe	GB1307
+winejok	SS2
+winenne	BE1566
+wines	PH2719
+winetka	US3966
+wineville	US2408
+winfall	US20426
+winfarthing	GB5311
+winfield	CA844 US4037
+winfieldville	US5237
+winford	GB3771
+wing	GB2617
+wing cheong estate	HK293
+wing khel xr	CA620
+winga	RO497
+winga an der maresch	RO497
+wingaersheek	US1744
+wingate	GB1894 US8822
+wingatui	NZ642
+wingello	AU4717
+wingen sur moder	FR6064
+wingene	BE278
+wingerode	DE6994
+wingersheim	FR8128
+wingerworth	GB1672
+wingfield	GB5914
+wingham	AU1415 CA1900 GB3609
+wingkeulleo	CA620
+wingles	FR1160
+wingo	US19979
+wingrave	GB3517
+wingst	DE3881
+winhoring	DE3149
+winichahanat	US1671
+winifreda	AR787
+winikon	CH1630
+winipeg	CA6
+winisemit	US1275
+winjeo	CA24 GB412 US1807
+wink	US16568
+winkel	NL782 CH1454
+winkelbach	DE11062
+winkelhaid	DE3649
+winkeln	CH413
+winkelsett	DE9164
+winkewijert	NL1205
+winklarn	AT909 DE6435
+winkleigh	GB3604
+winkler	CA620
+winklern	AT1944
+winklern bei oberwoelz	AT2794
+winklern bei oberwolz	AT2794
+winkowitz	HR14
+winkowzi	HR14
+winksele	BE725
+winlock	US15112
+winmalee	AU1220
+winne ashim ut	US1275
+winne comack	US1405
+winneba	GH30
+winnebago	US10081
+winnebago rapids	US2022
+winnebah	GH30
+winnecomac win ne co mack	US1405
+winneconne	US11270
+winnecumet	US4805
+winnellie	AU4675
+winnemark	DE10064
+winnemucca	US5612
+winnen	DE10211
+winnenden	DE501
+winnenmerg	DE1170
+winner	US10445
+winnerath	DE11182
+winnersh	GB5915
+winnert	DE8583
+winnet semet	US1275
+winnetka	US1053
+winnetonka	US46
+winnett	US21733
+winnezeele	FR8025
+winnfield	US7987
+winnica	UA17 PL3565
+winnicumet	US4805
+winnie	US9688
+winnie comac	US1405
+winnie mandela	ZA303
+winnigstedt	DE8078
+winniki	UA324
+winningen	DE4904
+winnipeg	CA6
+winnipeg city	CA6
+winnipegosis	CA3159
+winnipesaukee	US38
+winnisemit	US1275
+winnisimmet	US1275
+winnissimmet	US1275
+winnsboro	US7784
+winnsboro mills	US12797
+winnweiler	DE3181
+winnwood	US46
+winnyzja	UA17
+winona	US1923
+winona lake	US7623
+winong	ID9221
+winooski	US6001
+winooski falls	US6001
+winow	PL2496
+winpu si	CN66
+winringen	DE11629
+winschoten	NL212
+winscombe	GB2022
+winseldorf	DE10738
+winseler	LU231
+winsen	DE446
+winsen (aller)	DE1351
+winsen (luhe)	DE446
+winsen an der aller	DE1351
+winsen an der luhe	DE446
+winseuleob	US2972
+winseuteonseilleom	US99
+winsford	GB433
+winsham	GB4546
+winsjester	GB276
+winsko	PL1753
+winsloe	CA2672
+winslow	GB2050 US2210
+winsted	US5701
+winster	GB4987
+winston	US99 AU3684 GB5916
+winston heights mountview	CA1665
+winston hills	AU493
+winston salem	US99
+winsum	NL1407
+wint'u	BO17
+wintelre	NL1090
+winteopakeu	US1733
+winter beach	US12280
+winter garden	US1243
+winter gardens	US2553
+winter haven	US1336
+winter hill	US3939
+winter park	US1733
+winter springs	US1466
+winterbach	DE2163
+winterberg	CZ225 DE1170 CH1621
+winterborn	DE11216
+winterborne kingston	GB4853
+winterborne stickland	GB4809
+winterbourne	GB2863
+winterbourne abbas	GB4813
+winterbourne stoke	GB5918
+winterburg	DE11078
+winterburn	GB5919
+winterfeld	DE9285
+winterhausen	DE6261
+winterhude	DE198
+winteringham	GB4016
+winterlingen	DE2471
+winterport	US15009
+winterrieden	DE8173
+winters	US6098
+winterscheid	DE11327
+wintersdorf	DE4406
+winterset	US7399
+wintersheim	DE10723
+wintershouse	FR12658
+wintershoven	BE2140
+winterspelt	DE8413
+winterstown	US20128
+wintersville	US8901
+winterswijk	NL118
+winterthour	CH6
+winterthur	CH6
+winterthur toss	CH205
+winterton	ZA499 GB1940
+winterville	US4882
+winterwerb	DE11258
+winthorp	US2972
+winthorpe	GB4832
+winthrop	AU1280 US2972
+winthrop harbor	US6224
+winton	NZ473 AU3546 US4516
+wintonia	GB276
+wintrich	DE7978
+wintringham	GB5920
+wintzenheim	FR1306
+wintzingerode	DE9604
+winwick	GB2710
+winzenburg	DE8490
+winzendorf	AT1051
+winzenheim	FR1306
+winzer	DE3654
+winzerla	DE1693
+wiogoraceastre	GB104
+wiolgo wies	PL367
+wiorek	PL3163
+wioska	PL3352
+wipfeld	DE7326
+wipfing	AT1758
+wipkingen	CH89
+wippany	US5137
+wippenham	AT2935
+wipperdorf	DE6163
+wipperfuerth	DE676
+wipperfurta	DE676
+wipperfurth	DE676
+wippingen	DE8186
+wippra	DE6137
+wiradesa	ID324
+wiralaga mulya	ID9224
+wiranschehir	TR82
+wirazgan	IR869
+wirciburc	DE68
+wirdum	NL1550 DE7413
+wirft	DE11379
+wirfus	DE11155
+wirges	DE3010
+wiri	NZ179
+wirksworth	GB1917
+wirodayan	ID9225
+wirodeso	ID324
+wirotaman	ID9226
+wiroto	ID9227
+wirrat	FI289
+wirsberg	DE5510
+wirscheid	DE10745
+wirschweiler	DE10457
+wirsitz	PL737
+wirten	BE327
+wirts	AT2431
+wiru llaqta	PE114
+wirwignes	FR12082
+wirzaburg [a. 742]	DE68
+wirziburg [a. 779]	DE68
+wisaginia	LT33
+wisakha pat tnam	IN51
+wisaw	GW1
+wisbech	GB401
+wisbia	SE69
+wisborough green	GB4328
+wiscasset	US16349
+wisch	NL199 DE8836
+wischau	CZ87
+wisches	FR4622
+wischhafen	DE4280
+wischroda	DE10039
+wiscon	US19320
+wisconsin city	US4196
+wisconsin dells	US10665
+wisconsin rapids	US2929
+wise	US9903
+wiselka	PL3685
+wises jai jan	TH268
+wiset chai chan	TH268
+wiset chaichan	TH268
+wiseutadeu	SE88
+wisełka	PL3685
+wishae	GB435
+wishart	AU583
+wishaw	GB435
+wishek	US17034
+wishingwell park	CA2315
+wishkah	US3172
+wisi si	CN693
+wisibada	DE26
+wisibadeni	DE26
+wiskitki	PL2069
+wisla	PL454
+wislica	PL3274
+wislinka	PL2768
+wismar	DE276
+wismer	DE276
+wismes	FR14695
+wisner	US15858
+wisniew	PL2891
+wisniewo	PL3749
+wisniowa	PL1680
+wispl	AT631
+wissant	FR8561
+wissbade	DE26
+wisselaar	NL692
+wissemborg	FR1161
+wissembourg	FR1161
+wissen	DE2033
+wissenkerke	NL1590
+wissinoming	US2452
+wissloch	DE552
+wissmannsdorf	DE8474
+wissous	FR2180
+wistedt	DE5933
+wister	US8257
+wiston	GB5921
+wistow	GB5245
+wiszegrad	BA94
+wisznia	UA844
+wisznia mala	PL3726
+wisznia mała	PL3726
+wisznice	PL1927
+wiszniew	BY116
+wisła	PL454
+witanowice	PL2391
+witaszyce	PL908
+witbank	ZA20
+witchford	GB2732
+witebsk	BY4
+witeuleheuteu	NL4
+witham	GB517
+withams	US6107
+withamsville	US6107
+withboiling	TR362
+withcott	AU3051
+withe depot	US4186
+witheren	AU4121
+witheridge	GB3786
+witherlea	NZ199
+withernsea	GB1714
+withers	AU2325
+withington	GB5922
+witihama	ID9228
+witikon	CH193
+witkowice	PL1504
+witkowo	PL576
+witless bay	CA2533
+witley	GB1671
+witmarsum	NL1190 BR4731
+witmundi	DE770
+witney	GB452
+witnica	PL620
+witonia	PL2417
+witow	PL1791
+witpoort	ZA803
+witrivier	ZA207
+witry	BE2206
+witry les reims	FR2213
+witsum	DE11688
+witt	US17869
+witta	AU3600
+wittau	AT2313
+wittbek	DE8669
+wittdun	DE9227
+wittedrif	ZA794
+wittelsheim	FR991
+wittelshofen	DE6910
+witten	DE112
+wittenau	DE647
+wittenbach	CH206
+wittenbach sg	CH206
+wittenbeck	DE8702
+wittenberg	DE498 US16810
+wittenberge	DE833
+wittenbergen	DE11292
+wittenborn	DE8503
+wittenburg	DE3098
+wittenfoerden	DE4451
+wittenforden	DE4451
+wittenhagen	DE6680
+wittenheim	FR659
+witterda	DE7235
+wittering	GB2751
+witternesse	FR14110
+wittersdorf	FR11533
+wittersham	GB4471
+wittersheim	FR14696
+wittes	FR11739
+wittgendorf	DE9149
+wittgensdorf	DE3378
+wittgert	DE9372
+wittibreut	DE12057
+wittichenau	DE2604
+wittichenau/kulow	DE2604
+wittingau	CZ220
+wittingen	DE1414
+wittisheim	FR5069
+wittislingen	DE5009
+wittlech	DE953
+wittlich	DE953
+wittlingen	DE7839
+wittmann	US18794
+wittmar	DE6609
+wittmoldt	DE11272
+wittmund	DE770
+wittnau	CH1305 DE6547
+witton gilbert	GB2756
+witton le wear	GB5097
+wittorf	DE2766
+wittring	FR10197
+wittstock	DE984
+witu	KE221
+witumpka	US5559
+witvlei	NA61
+witzeeze	DE7992
+witzenhausen	DE1072
+witzenhusa	DE1072
+witzhave	DE6490
+witzin	DE9870
+witzleben	DE8987
+witzmannsberg	DE5910
+witzwort	DE7875
+wiveliscombe	GB2859
+wivelsfield green	GB3880
+wivenhoe	GB1307
+wiwersheim	FR14782
+wiwili	NI60
+wiwili de jinotega	NI170
+wiwili de nueva segovia	NI60
+wixhausen	DE2551
+wixom	US3668
+wiy	VN9
+wiyacha	BO13
+wiyayu barat	ID9229
+wiyumiririe	KE312
+wizajny	PL2699
+wizebsk	BY4
+wizernes	FR2843
+wizna	PL2226
+wißmannsdorf	DE8474
+wiłkomierz	LT30
+wiłkowyszki	LT53
+wjasma	RU381
+wjasnik	RU539
+wjatka	RU37
+wjayangrm	IN232
+wjazonca	DE2857
+wjdh	MA9
+wjdt	MA9
+wjdt anjad	MA9
+wjdt ankad	MA9
+wjedzyn	AT1
+wjelecin	DE2586
+wjenjow	RU1058
+wjetluga	RU1768
+wjfyld	US6284
+wjfyld flwryda	US6284
+wjyawada	IN47
+wkghn	US426
+wkr lwyyzyana	US6538
+wkr myl mrylnd	US4291
+wkra	DE1632
+wksahachy tgzas	US1541
+wksahatshy tksas	US1541
+wksfwrd	US2024
+wksfwrd pnsylwanya	US2024
+wkyah	US3234
+wkysha	US586
+wkywa aspryngz	US2400
+wkywa asprynqz flwryda	US2400
+wla twlwma ya	AR377
+wladikafkaz	RU64
+wladikawkas	RU64
+wladikawkaz	RU64
+wladimir	RU50
+wladimirskaja	RU1993
+wladiwostok	RU26
+wladykaukaz	RU64
+wladymir	RU50
+wladymyr	RU50
+wladyqfqaz	RU64
+wladyslawow	PL1863
+wladyslawowo	PL367
+wladywostok	RU26
+wladywstwk	RU26
+wladzisluw	PL106
+wlanstdt	CH357
+wlaschim	CZ163
+wlassiwka	UA735
+wlawyknsyw	CO21
+wlayt	IR275
+wlayt albyd	DZ50
+wlayt aljlft	DZ8
+wlayt batnt	DZ6
+wlayt bskrt	DZ11
+wlayt ghlyzan	DZ33
+wlayt ghrdayt	DZ28
+wlayt kwlyj	US1175
+wlayt qabs	TN11
+wlayt shar	OM8
+wlayt styf	DZ9
+wlayt swr	OM14
+wlayt whran	DZ2
+wlbzyk	PL36
+wldn	DE2527
+wldn lymbwrg	NL531
+wldya	ET27
+wldymyr	RU50
+wldyqwwqz	RU64
+wldywwstwq	RU26
+wlen	PL1689
+wlfakh	DE2697
+wlfhagn	DE1294
+wlfnbwtl	DE206
+wlfratzhawzn	DE992
+wlfs by	NA3
+wlfwrt	AT110
+wlfzbrg	DE71
+wlgast	DE1374
+wlgwdwnsk	RU115
+wlgwgrad	RU14
+wlh lwyy myhy	RO211
+wlingi	ID9230
+wlkm karwlynay jnwby	US6320
+wlkwm gwnyy karwlyna	US6320
+wlkwr	BE182
+wlky mdr	SK92
+wlmas	MA155
+wlnd antaryw	CA154
+wlnghtwn	US5565
+wlnjh	SI7
+wlnsyh	ES3 VE3
+wlntsakh	DE1640
+wlntwna	SE53
+wlny dh mwnth	RO163
+wlny mrylnd	US1516
+wlnys	LT1
+wlo rex	AL3
+wlochy	PL147
+wloclawek	PL39
+wlodawa	PL408
+wlodowice	PL2268
+wlodzimierz	RU50
+wlora	AL3
+wlosienica	PL2018
+wloszakowice	PL1099
+wloszczowa	PL475
+wloszczowo	PL475
+wlp khldrland	NL224
+wls	AT48
+wls bransh	US4065
+wlsn shmaly kyrwlayna	US989
+wlstwn awhayw	US7123
+wltshaym	DE1578
+wlw grww pnslwanya	US3268
+wlwdbh	PL408
+wlwgda	RU62
+wlwnghwngh	AU13
+wlwngwng	AU13
+wlwrh	AL3
+wlwrhmptwn	GB28
+wlwry	FR352
+wlwszwbh	PL475
+wlwyn gardn syty	GB242
+wly astrym nywywrk	US1327
+wly park myzwry	US6137
+wly sntr kanzas	US5989
+wly syty dakwtay shmaly	US6318
+wlyka grytsa	HR13
+wlyka kldwsha	BA17
+wlykya nwwgwrd	RU90
+wlymzlyk	CA562
+wlynghtwn	US5664
+wlyngrad	BG45
+wlyngtwn	NZ3
+wlyngtwn flwryda	US715
+wlyngtwn kanzas	US5565
+wlyngtwn klradw	US5664
+wlynyh	SE229
+wlyqh qldwsh	BA17
+wlyybw	RS17
+wlyzh	RU1819
+wlyzwlan	CH123
+wlyzy wyykwblh	FR455
+wlz	GB1163
+wlz anglstan	GB1163
+wlz branch	US4065
+wlz branch tkzas	US4065
+wlzly masachwst	US1864
+wmbly	GB119
+wmd	DE2052
+wmdyng	DE2822
+wml	BE238
+wn bwrn	US2281
+wn wrt awhayw	US4449
+wnatchy washyngtn	US1525
+wndalya awhayw	US3392
+wndawr	GB1505
+wndl karwlynay shmaly	US6554
+wndlyngn an dr nka	DE1099
+wndm	FR525
+wndnhym	FR1806
+wndrbyjlprk	ZA30
+wndrgryft pnsylwanya	US7529
+wndrgws	FR1777
+wndswr	CA24 US1579
+wndyn lh wyyl	FR1560
+wngrwb	PL421
+wngwrla	IN4311
+wnklr	CA620
+wnkwwr	CA8
+wnkwwr brytysh klmbya	CA8
+wnkwwr ghrby	CA173
+wnkwwr shmaly	CA92
+wnkwwr washyngtn	US140
+wnls	FR1295
+wnqwbr	CA8 US140
+wns	FR126
+wnsan	KP7
+wnshbwy	SE72
+wnsn	FR174
+wnth	FI4
+wntnwr	GB1738
+wntnwr syty nywjrsy	US4551
+wntrtwr	CH6
+wntshw	CN65
+wntsnbakh	DE2116
+wntzfyl	US1436
+wnwks las sblns	FR2030
+wnwsky	US6001
+wny pyg	CA6
+wnymbdy	IN573
+wnypg	CA6
+wnyr antaryw	CA466
+wnys flwryda	US2373
+wnys qardnz flwryda	US6062
+wnysyw	FR116
+wnywndaly	US2118
+wnyz gardnz flwryda	US6062
+wnzhw	CN65
+wnzr	GB412
+wnzwwyl	US1436
+wo ben	US1266
+wo bo er	US6800
+wo che	HK109
+wo ci bo ge	AT102
+wo da lao	BE83
+wo de ni ya ni	CZ242
+wo di cai	HR51
+wo dong jia	AU51
+wo eodeu	IN1184
+wo er bu	CH134
+wo er bu luo mu	PL526
+wo er da	NO67
+wo er de lai ke	US6060
+wo er di ya	ET27
+wo er duo fu	DE1153
+wo er en cha	DE1640
+wo er fa	DE2697
+wo er fen bi te er	DE206
+wo er fu ha	NL274
+wo er fu ha gen	DE1294
+wo er fu la ci hao sen	DE992
+wo er fu shi lu gen	DE2656
+wo er fu si bao	DE71
+wo er fu te	AT110
+wo er jia si te	DE1374
+wo er ku ta	RU264
+wo er mu	FR1982
+wo er mu si	DE131
+wo er na te	US1721
+wo er na te gong yuan	US3222
+wo er nuo wa ha	UA304
+wo er se mu	US706
+wo er se mu si tuo	GB95
+wo er sen de	GB298
+wo er shen teng	PL397
+wo er si ma	RU1263
+wo er suo er	GB49
+wo er ta	IN478
+wo er ta lei dong da	BR109
+wo er te bo lei	US7302
+wo er ze li	UA798
+wo fu	CN1775
+wo fu zhen	CN1775
+wo ge er	AT65
+wo he ne mu	NL478
+wo hu fu	PL642
+wo ji gen	US426
+wo ji la ba de	PK78
+wo jin	GB100
+wo jin dun	GB602
+wo jo	KR1
+wo ke	FR1252 US6538
+wo ke lei song	FR1177
+wo ke mi er	US4291
+wo ke ni ya	US4103
+wo ke shi	US2134
+wo lan	AU312 US7225
+wo lei a	FR486
+wo lei pu	FR993
+wo lei ta	ET79
+wo lei xi	GB209
+wo lin	PL426
+wo ling dun	GB48
+wo ling fu de	US2957
+wo long gang	AU13
+wo long gang shi	AU13
+wo lu wei sheng lan bo	BE26
+wo lun	US230
+wo luo da er si ke	RU1418
+wo luo ge da	RU62
+wo luo ke la mu si ke	RU759
+wo luo suo wo	RU1285
+wo lxk da	RU62
+wo mei luo	IT192
+wo mi an ji	PL355
+wo mu zha	PL85
+wo sen wei er	US893
+wo shi da	GB104
+wo si	NO109
+wo si bao	US15
+wo si hu zou lang	US2552
+wo si ke	US1985
+wo si ke lie xian si ke	RU271
+wo su lei	FR507
+wo sun zi	JP220
+wo sun zi shi	JP220
+wo tai hua	CA4
+wo te bo lei	US5810
+wo te bo li	US319
+wo te dui	US1627
+wo te fu de	IE7 GB82 US5134
+wo te jin si ke	RU218
+wo te wei er	US3175
+wo tong ge	AU51
+wo wei	CH54
+wo wei ke	US489
+wo wei qi	PL174
+wo wo ming	PL145
+wo wu fu	PL433
+wo wu qin	PL659
+wo xi cai	PL592
+wo xian	US706
+wo xin dun	US3506
+wo yi ke wei cai	PL536
+wo yi mo ke	CN2122
+wo yi mo ke xiang	CN2122
+wo zi nie xian si ke	UA221
+woa	ID9231
+woaregem	BE53
+wobbelin	DE7816
+wobbenbull	DE10207
+wobichi	PL174
+wobkent	UZ108
+wobolenzi	UG64
+wobulenzi	UG64
+wobulenzil	UG64
+woburn	CA152 NZ524 US1266 GB4139
+woburn centre	US1266
+woburn highland	US1266
+woburn sands	GB1904
+wodecq	BE1499
+wodeln	DE2539
+wodingteon	US3506
+wodislaw slaski	PL106
+wodisław slaski	PL106
+wodnan	CZ242
+wodolka	CZ269
+wodong ga	AU51
+wodonga	AU51
+wodoro	CI2919
+wodynie	PL3389
+wodzierady	PL3832
+wodzislaw	PL106
+wodzislaw slaski	PL106
+wodzisław	PL106
+wodzisław slaski	PL106
+woebbelin	DE7816
+woelferbuett	DE10301
+woelfershausen	DE10263
+woelfersheim	DE1838
+woelfis	DE6065
+woelfling les sarreguemines	FR12771
+woelflinswil	CH1421
+woelfnitz	AT208
+woellersdorf	AT454
+woellnitz	DE9500
+woensdrecht	NL1415
+woenselse heide	NL562
+woerden	NL69
+woerdense verlaat	NL1909
+woerdern	AT347
+woergl	AT65
+woerlitz	DE6030
+woerrstadt	DE2204
+woerschach	AT1679
+woerterberg	AT2460
+woerth	FR5281
+woerth am rhein	DE989
+woerth an der lafnitz	AT2727
+woertherberg	AT2409
+woerthsee	DE3293
+woes	AT227
+woeschele	DE383
+woesjele	DE383
+woessingen	DE3760
+woesten	BE1535
+wofford heights	US11883
+wofo	CN1775
+wofo zhen	CN1775
+woga	TG20
+wogan	TG20
+wogau	DE8534
+woggersin	DE9661
+wogmeer	NL2088
+wogninkro	CI3356
+wognum	NL478
+wogseohaechi	US1541
+woha	ID9232
+wohlau	PL433
+wohlde	DE9646
+wohldorf ohlstedt	DE3372
+wohlen	CH104
+wohlen ag	CH104
+wohlmirstedt	DE7922
+wohlsborn	DE10030
+wohlsdorf	DE9977
+wohltorf	DE5169
+wohnbach	DE7569
+wohnste	DE8451
+wohrden	DE6728
+wohyn	PL1614
+woidkroaburg	DE648
+woidsassen	DE2259
+woignarue	FR11303
+woikam	DE2055
+woincourt	FR6057
+woinem	DE295
+woippy	FR750
+woja	ID9233
+wojaszowka	PL3246
+wojciechow	PL2701
+wojciechowice	PL3528
+wojcieszkow	PL2498
+wojcieszow	PL915
+wojerce	DE483
+wojerecy	DE483
+wojiang	CN13183
+wojkowice	PL536
+wojkowice komorne	PL536
+wojkowice korne	PL536
+wojnicz	PL1002
+wojska polskiego	PL860
+wojslawice	PL1904
+wojszyce	PL590
+wojsławice	PL1904
+woken	CN13184
+wokha	IN1041
+wokigeon	US426
+woking	GB100
+wokingham	GB316
+wokowice	PL3697
+wokowitz	CZ167
+wola	PL29
+wola batorska	PL1341
+wola debinska	PL1876
+wola filipowska	PL1250
+wola idzikowska	PL3149
+wola jachowa	PL2227
+wola krzysztoporska	PL1540
+wola radziszowska	PL1438
+wola rakowa	PL3491
+wola rebkowska	PL2130
+wola sernicka	PL2431
+wola uhruska	PL1854
+wola wisniowa	PL3115
+wola zabierzowska	PL2378
+wola zalezna	PL3206
+wola zarczycka	PL947
+wola załezna	PL3206
+wolaita sodo	ET14
+wolanow	PL3230
+wolaytta sooddo	ET14
+wolborz	PL1316
+wolbrom	PL526
+wolchow	RU463
+wolcott	US3101
+wolcottsville	US3101
+wolcottville	US1457
+wolcz	PL201
+wolczyn	PL659
+wold newton	GB5370
+wolde	DE8815
+woldegk	DE3524
+woldendorp	NL1678
+wolder	NL1362
+woldert	DE8994
+woldia	ET27
+woldingham	GB3397
+woldopeu	US632
+wolegoszcza	DE1374
+wolen	PL426
+woleon	US230
+wolf creek	US15026
+wolf hills	US5500
+wolf lake	US8511
+wolf pen	US6510
+wolf point	US10398
+wolf trap	US3194
+wolf willow	CA3595
+wolfach	DE2697
+wolfau	AT910
+wolfdale	US10317
+wolfe city	US14639
+wolfeboro	US10417
+wolfegg	DE4018
+wolfen	DE625
+wolfenbuettel	DE206
+wolfenbuttel	DE206
+wolfenkop	ZA672
+wolfenschiessen	CH825
+wolferbutt	DE10301
+wolferlingen	DE9681
+wolfern	AT514
+wolferode	DE6857
+wolferschwenda	DE11302
+wolfersdorf	DE5062
+wolfershausen	DE10263
+wolfersheim	DE1838
+wolferstadt	DE7367
+wolferstedt	DE8703
+wolfertschwenden	DE5732
+wolfforth	US8340
+wolfgantzen	FR8871
+wolfhagen	DE1294
+wolfhausen	CH722
+wolfheze	NL1324
+wolfhurst	US15550
+wolfis	DE6065
+wolfisheim	FR2530
+wolflinswil	CH1421
+wolfnitz	AT208
+wolfpassing	AT1551
+wolfpassing an der hochleithen	AT2318
+wolframs eschenbach	DE4469
+wolfratshausen	DE992
+wolfsbach	AT600
+wolfsberg	AT1652
+wolfsberg im schwarzautal	AT2141
+wolfsboerj	DE71
+wolfsborj	DE71
+wolfsbos	NL689
+wolfsbourg	DE71
+wolfsburg	DE71
+wolfsburg unkeroda	DE8625
+wolfsburgo	DE71
+wolfsbuurich	DE71
+wolfschlugen	DE2656
+wolfsegg	DE6371
+wolfsegg am hausruck	AT1409
+wolfsgraben	AT738
+wolfsheim	DE8957
+wolfskehlen	DE3722
+wolfstein	DE5424
+wolfsthal	AT1062
+wolfurt	AT110
+wolfville	CA1514
+wolfwil	CH826
+wolgast	DE1374
+wolgodonsk	RU115
+wolgograd	RU14
+wolgot	KR300
+wolhusen	CH443
+wolig	GB347 US489
+wolin	PL426
+wolinchiti	ET132
+wolingteon	GB48
+woliso	ET41
+wolitun	CN13185
+wolituogelake	CN13186
+wolka	PL3713
+wolka grodziska	PL2977
+wolka letowska	PL3526
+wolka niedzwiedzka	PL1754
+wolka pelkinska	PL2004
+wolka pełkinska	PL2004
+wolka podlesna	PL2005
+wolka tanewska	PL2045
+wolka łetowska	PL3526
+wolken	DE7424
+wolkenstein	DE3420
+wolkersdorf im weinviertel	AT254
+wolkite	ET42
+wolkowysk	BY26
+wolkramshausen	DE7155
+wolkrange	BE1693
+wollan	SI7
+wollang dong	KR96
+wollaston	GB2295
+wollbach	DE6996
+wollbrandshausen	DE9173
+wolleosi	GB209
+wollerau	CH246
+wollersdorf	AT454
+wollershausen	DE10141
+wollert	AU134
+wolli creek	AU1068
+wollin	PL426 DE7849
+wollingpeodeu	GB1120 US2957
+wollishofen	CH84
+wollmatingen	DE2460
+wollmerath	DE11063
+wollnitz	DE9500
+wollochet	US6334
+wollongbar	AU2423
+wollongong	AU13
+wollongong city centre	AU206
+wollsdorf	AT2544
+wollstein	PL397 DE3336
+wollstonecraft	AU803
+wollwibeusaenglangbeleu	BE26
+wolmar	LV8
+wolmaransstad	ZA133
+wolmaranstad	ZA133
+wolmersdorf	DE10576
+wolmersen	DE10318
+wolmirsleben	DE6287
+wolmirstedt	DE1649
+wolneoskeulig	US618
+wolnowacha	UA304
+wolnzach	DE1640
+wolo	ID9234
+woloara	ID9235
+woloau	ID9236
+wolobela	ID9237
+wolocysk	UA331
+woloczyska	UA331
+wolodarsk	RU1418
+wolodarsk wolynski	UA751
+wolofeo	ID9238
+wologama	ID9240
+wologda	RU62
+wologoszcz	DE1374
+wolokolamsk	RU759
+wolokoli	ID9241
+wolokonowka	RU1259
+wololele a	ID9242
+wololele b	ID9243
+wolomage	ID9244
+wolomarang	ID9245
+wolometang	ID9246
+wolomin	PL145
+wolomoni	ID9247
+wolomuku	ID9248
+wolong	CN13187
+wolongquan	CN13190
+wolonio	ID9249
+wolos	GR13
+wolosoko	ID9251
+wolosowo	RU1285
+wolossowo	RU1285
+wolotschisk	UA331
+wolotschysk	UA331
+wolow	PL433
+wolowada	ID9252
+wolowaru	ID9253
+wolowice	PL2167
+wolowiec	UA1036
+wolowiro	ID9254
+wolowona	ID9255
+wolozyn	BY87
+wolpertshausen	DE5452
+wolpertswende	DE3531
+wolphaartsdijk	NL1280
+wolpinghausen	DE5891
+wolschski	RU59
+wolsdorf	DE7380
+wolseley	ZA317 CA972
+wolsfeld	DE8522
+wolsingham	GB2666
+wolsk	RU292
+wolsol	GB49
+wolsstin	PL397
+wolston	GB2633
+wolsztyn	PL397
+woltersdorf	DE2234
+woltershausen	DE7890
+woltschansk	UA351
+wolumla	AU4396
+woluohe	CN13191
+woluwe st etienne	BE413
+woluwe st lambert	BE26
+woluwe st lambert sint lambrechts woluwe	BE26
+woluwe st lambert/sint lambrechts woluwe	BE26
+wolvega	NL274
+wolvegea	NL274
+wolvercote	GB3790
+wolverhampton	GB28 US7017
+wolverine lake	US8264
+wolvertem	BE465
+wolverthem	BE465
+wolvey	GB4322
+wolwelange	LU202
+wolxheim	FR10491
+wolzskij	RU2049
+wolßtin	PL397
+wom moon	CN87
+wombarra	AU4100
+wombolo	CI3607
+wombourn	GB982
+wombourne	GB982
+wombwell	GB846
+womelsdorf	US10383
+womens bay	US19202
+womja	PL85
+wommelgem	BE305
+wommelghem	BE305
+wommels	NL1020
+wommersom	BE1308
+womon	CI1462
+womrath	DE11093
+woms	DE131
+wonago	ET206
+wonasari	ID189
+wonasquam	US1744
+wonchang si	CN292
+wonck	BE1451
+wonclava	DE2923
+wonda	ID9256
+wondai	AU2952
+wondecla	AU4549
+wondelgem	BE114
+wonder lake	US8613
+wondo	ET62
+wondunna	AU2522
+wonewoc	US18539
+wonfurt	DE5580
+wong chuk hang	HK125
+wong nai phong valley	HK167
+wong sawang	TH141
+wong tai sin	HK9
+wonga park	AU1940
+wongaling beach	AU3133
+wongan hills	AU3996
+wongarbon	AU4250
+wongawallan	AU3538
+wongaya kaja	ID9257
+wonge	CI633
+wongka	ID9258
+wongkong	CN621
+wongliutu	CN642
+wongrowiec	PL205
+wongrowitz	PL205
+wongsoredjo	ID378
+wongsorejo	ID378
+wongue	CI633
+wonhung ni	KP97
+wonisani	KP7
+woniuhe	CN13192
+woniutu	CN13194
+wonjeou si	CN65
+wonji	ET146
+wonju	KR30
+wonju si	KR30
+wonjusi	KR30
+wonoayu	ID9259
+wonocolo	ID9260
+wonocoyo	ID9261
+wonocoyo utara	ID9262
+wonodadi	ID9263
+wonogiri	ID9265
+wonoharjo	ID9266
+wonojati	ID9267
+wonokerso	ID9268
+wonokerto	ID9269
+wonokoyo krajan	ID9272
+wonokromo	ID9273
+wonopringgo	ID329
+wonorejo	ID9274
+wonorejo dua	ID9281
+wonosabo	ID174
+wonosan	ID189
+wonosari	ID189
+wonosobo	ID174
+wonotirto	ID9286
+wonsan	KP7
+wonsan si	CN343
+wonsansi	KP7
+wonsealy	CI432
+wonsees	DE7042
+wonsheim	DE8107
+wontergem	BE1759
+wonthaggi	AU1562
+wonthella	AU3250
+wontong	ID9287
+wooborne	US1266
+wooburn	GB2114
+wooburn green	GB2052
+wood dale	US3630
+wood green	GB461
+wood heights	US19399
+wood lawn	US2178
+wood lynne	US10146
+wood ridge	US5440
+wood river	US4593
+wood row	US2499
+wood street village	GB3286
+wood village	US8621
+wood's dry diggings	US3660
+wood's landing	US1096
+woodacre	US14976
+woodall	US18283
+woodberry	AU2291 US4780
+woodbine	CA873 AU2445 US11189
+woodbine corridor	CA628
+woodbine lumsden	CA958
+woodborough	GB5382
+woodbourne	US8824
+woodbranch	US14836
+woodbridg	US2728
+woodbridge	GB1157 US2092 AU3654
+woodbridge i suffolk	GB1157
+woodbrige	US2728
+woodburg	US3034
+woodburn	US2073 AU4320
+woodbury	US630 GB3301
+woodbury center	US4780
+woodbury heights	US10089
+woodchurch	GB3902
+woodcliff	US6801
+woodcliff lake	US6801
+woodcote	GB2544
+woodcreek	US14153
+woodcrest	US3541
+woodcroft	AU517 CA2053
+woodend	NZ223 AU1309
+woodfield	US4935
+woodfin	US6514
+woodford	AU2018 GB3438
+woodford green	GB574
+woodford hill	DM14
+woodforde	AU4574
+woodgate	AU3335
+woodhall spa	GB2066
+woodham mortimer	GB4866
+woodhaven	US1383 CA3056
+woodhaven court	CA2048
+woodhill	AU4306
+woodhull	US18617
+woodinville	US4145
+woodlake	US5730
+woodland	US796
+woodland beach	US12351
+woodland heights	US15423
+woodland hills	US608
+woodland park	US3961
+woodlands	SG8 US394 ZA789 CA1204
+woodlands new town	SG8
+woodlands north coast	SG75
+woodlands park	NZ637
+woodlawn	CA398 US1330
+woodlawn beach	US13179
+woodlawn heights	US5938
+woodlawn park	US17132
+woodley	US4741 GB5926
+woodley park	US4741
+woodlyn	US4873
+woodmere	US3034
+woodmont	US14235
+woodmoor	US5175
+woodmore	US8710
+woodpark	AU3290
+woodplumpton	GB4698
+woodridge	AU418 NZ504 US1544
+woodrising	AU3673
+woodroffe	AU2142
+woodrow	US76
+woodruff	US8490
+woods bay	US19771
+woods corners	US5471
+woods creek	US7041
+woods cross	US4296
+woods dry diggings	US3660
+woods hole	US18662
+woods settlement	US1613
+woodsboro	US14339
+woodsburg	US3034
+woodsburgh	US18646
+woodsetts	GB3174
+woodsfield	US11505
+woodshop	US3461
+woodside	CA901 US1182 GB1465 AU2592
+woodside east	US11582
+woodson	US21459
+woodson terrace	US8557
+woodspur	US1101
+woodstock	CA196 US1737 GB2283 AU4374
+woodstown	US9289
+woodsville	US16190
+woodton	GB4654
+woodvale	AU716
+woodville	NZ552 US1383 AU2327
+woodville gardens	AU2650
+woodville north	AU2640
+woodville park	AU3112
+woodville south	AU2076
+woodville west	AU2238
+woodward	US3858
+woodwards	CA935
+woodway	US5158
+woodworth	US16423
+woody point	AU1686
+woogoolga	AU1366
+wookey	GB4393
+wool	GB2556
+woolacombe	GB4336
+woolamia	AU4681
+woolaston	GB4379
+woolavington	GB2898
+woolde	NL1239
+wooldrik	NL1479
+wooler	GB2978
+woolert	AU134
+woolfardisworthy	GB4443
+woolgoolga	AU1366
+woollahra	AU961
+woolley	GB5360
+woolloomooloo	AU1751
+woolloongabba	AU1146
+woolner	AU3965
+woolooware	AU1855
+wooloowin	AU1868
+woolpit	GB3168
+woolston	GB954
+woolton	GB1026
+woolwich	AU4171 GB5927 US10246
+woombah	AU4080
+woombye	AU2133
+woongarra	AU4828
+woongarrah	AU1460
+woonona	AU463
+woonsocket	US1197
+woonsocket falls	US1197
+woorabinda	AU3886
+woore	GB4892
+woori yallock	AU2331
+woorim	AU2969
+wooroloo	AU2515
+woorree	AU3506
+wooster	US1950
+woosterville	US6120
+wooton bassett	GB1154
+wootton	GB2040
+wootton bassett	GB1154
+wopowag	US3670
+woppenroth	DE10767
+wora	CI526
+worabe	ET175
+worb	CH134
+worben	CH832
+worbis	DE2932
+worcester	ZA60 GB104 US128
+worcester i usa	US128
+worcester i western cape	ZA60
+worcester park	GB807
+worcyn	DE1133
+worden	US16764
+wordern	AT347
+woree	AU1412
+woreyilu	ET225
+worgl	AT65
+wori	ID9288
+woringen	DE5788
+worjejce	DE483
+workington	GB602
+worksop	GB285
+workum	NL623
+workuta	RU264
+worlaby	GB5162
+worland	US7225
+world's end	GB966
+worlington	GB5234
+worlingworth	GB4409
+worlitz	DE6030
+worm creek	US7358
+wormacja	DE131
+wormatia	DE131
+wormditt	PL514
+wormeldange	LU141
+wormer	NL271
+wormhoudt	FR1982
+wormhout	FR1982
+worminghall	GB5209
+wormley	GB3145
+wormleysburg	US9974
+wormout	FR1982
+worms	DE131
+wormsdorf	DE9666
+wormstedt	DE9619
+wornersberg	DE10995
+woro	ID9289
+worofla	CI1916
+woronesch	RU13
+woronesh	RU13
+woronez	RU13
+worongary	AU1337
+woronora	AU2816
+woronora heights	AU2382
+woronzowo alexandrowskoje	RU514
+worosantyakaha	CI3217
+woroschilowgrad	UA12
+woroschilowsk	UA69
+worota	ET79
+worotynez	RU2295
+worpswede	DE1871
+worrigee	AU1512
+worringen	DE1747
+worrolong	AU3997
+worrota	ET79
+worrstadt	DE2204
+worschach	AT1679
+worsel	UA798
+worsma	RU1263
+wort	DE6499
+wortegem	BE1205
+wortel	BE1293
+worterberg	AT2460
+worth	DE989 US4454 GB4889
+worth am main	DE3131
+worth am rhein	DE989
+worth an der donau	DE3333
+worth an der isar	DE4979
+worth an der lafnitz	AT2727
+wortham	US16765
+wortherberg	AT2409
+worthi	IN4188
+worthing	GB88 US17379
+worthington	CA1214 US3506
+worthington hills	US14273
+worthsee	DE3293
+wortley	GB5928
+worton	GB4919
+woru	EE19
+worzel	UA798
+wos	AT227
+wosai	CN13195
+woschele	DE383
+wosec	DE1081
+woshao	CN13196
+woshui	CN13197
+wosingteon	US4765
+wosingteon d.c.	US24
+wosingteon dc	US24
+wosingteonhaicheu	US196
+wosjele	DE383
+woskresenka	UA95
+woskressensk	RU271
+woskriesiensk	RU271
+woskrjesensk	RU271
+wosnessensk	UA221
+wossingen	DE3760
+wotan	ID9290
+wotbakah	ID9292
+wote	KE111
+woteobeli	US319
+woteobil	US3175
+woteollu	CA71 BE83 US624
+woteopeodeu	IE7
+woteotaun	US1627
+wotgalih	ID9293
+wotho	MH19
+wotje	MH7
+wotkinsk	RU218
+woto	ID9294
+wotsogo	ID9295
+wotton under edge	GB1804
+wotu	ID9296
+woubrechtegem	BE1736
+woubrugge	NL1569
+woudenberg	NL311
+woudhuis	NL474
+woudrichem	NL624
+woudsend	NL1367
+wouldham	GB3656
+woumen	BE1545
+woumpou	MR67
+woustviller	FR2923
+wouw	NL633
+wouwse plantage	NL1989
+woxall	US15127
+woy woy	AU564
+woyimoke	CN2122
+woyimoke xiang	CN2122
+woznesensk	UA221
+wozniki	PL817
+wołchow	RU463
+wołcz	PL201
+wołczyn	PL659
+wołgodonsk	RU115
+wołgograd	RU14
+wołkowysk	BY26
+wołnowacha	UA304
+wołoczyska	UA331
+wołodarsk	RU1418
+wołogda	RU62
+wołogoszcz	DE1374
+wołokołamsk	RU759
+wołomin	PL145
+wołosowo	RU1285
+wołow	PL433
+wołowice	PL2167
+wołowiec	UA1036
+wołozyn	BY87
+wołzskij	RU2049
+wpy	IN332
+wpytwn dakwtay shmaly	US5608
+wqas	JO64
+wqf	EG189
+wqwnyh	US4103
+wr hrtfwrdshr	GB738
+wra	AR270
+wra krwz dw ast	BR3519
+wraca	BG18
+wradijiwka	UA696
+wragby	GB3147
+wrakrws	MX46
+wramyn	IR43
+wrangel	RU880
+wrangell	US11421
+wrangle	GB4218
+wranyh	RS18
+wrapchshth	MK57
+wrat	FI289
+wrawby	GB3431
+wray	US11435
+wraza	BG18
+wrbana awhayw	US4210
+wrbas	RS34
+wrbrg	SE48
+wrbwbh	SK134
+wrbwh	SK134
+wrchyn	RS66
+wrda	DE725
+wrdl	DE820
+wrdn kbk	CA124
+wrdwa	DE812
+wrea green	GB3535
+wrecsam	GB177
+wreczyca wielka	PL1258
+wredenhagen	DE9871
+wreksam	GB177
+wremen	DE5480
+wrens	US12341
+wrentham	US4309 GB4356
+wrentham centre	US4309
+wreschen	PL185
+wrestedt	DE4387
+wrestlingworth	GB5020
+wrexham	GB177
+wriedel	DE4738
+wriezen	DE2095
+wright	PH1493 US2274 AU2426
+wright city	US9381
+wright patterson afb	US13041
+wrights ferry	US4570
+wrightsboro	US7665
+wrightstown	US9564
+wrightsville	US9121
+wrightsville beach	US10981
+wrightwood	US8025
+wringinagung	ID9297
+wringinanom satu	ID9298
+wringinputih	ID9299
+wringinsari	ID9300
+wringintelu	ID9301
+wrington	GB3028
+wrist	DE4841
+writtle	GB1953
+wrixum	DE9137
+wrjynya bych	US51
+wrk	GB347
+wrkaws	FI73
+wrkla	IN1321
+wrksam	GB177
+wrkstr	GB104
+wrkws	FI73
+wrl	DE459
+wrland	US7225
+wrm	BE254
+wrmlzkyrshn	DE385
+wrmylyn dakwtay jnwby	US4470
+wrmylywn awhayw	US4557
+wrn	BE297
+wrn swr sych	FR1267
+wrnal ywta	US4334
+wrnamkhwast	IR382
+wrnan tgzas	US4525
+wrnaw	DE1394
+wrnbrg kwblyts	DE2758
+wrnh	DE482
+wrnjl	IN78
+wrnmw	SE86
+wrnn brytysh klmbya	CA197
+wrntham masachwst	US4309
+wrntn awrgn	US7372
+wrntn awrqn	US7372
+wrnwn shmaly ayndyana	US6349
+wrnwyl swr awr	FR1426
+wrnwyl swr syn	FR614
+wrnwyshn	DE2180
+wrnyachka banya	RS62
+wrnygrwdh	DE458
+wrnyh swyys	CH30
+wroblew	PL3319
+wroblowa	PL3552
+wroblowice	PL3263
+wroblowka	PL3577
+wroclaw	PL3
+wroclow	PL3
+wrocław	PL3
+wrocłow	PL3
+wrohm	DE8797
+wroklaw	PL3
+wronki	PL451
+wroslaw	PL3
+wrosław	PL3
+wrotham	GB3023
+wroughton	GB1668
+wroxall	GB3019
+wrqlh aljzayr	DZ19
+wrqlt	DZ19
+wrsan	AE16
+wrsay kntaky	US5006
+wrsh	PL1
+wrsh/z'wlybwz'	PL102
+wrshw	PL1
+wrsstr	US128
+wrsw	PL1
+wrswa zhh aw	CH129
+wrswld	NL539
+wrta	DE1534
+wrth	ET79
+wrthaym am mayn	DE639
+wrthynghtwn	US3828
+wrtw	FR434
+wrtyngn	DE1960
+wrw bych flwryda	US3159
+wrwd	IN1184
+wrwdara	BF28
+wrwna	IT11
+wrwnh	IT11
+wrwnky	PL451
+wrwra	IN1229
+wrwslaf	PL3
+wrwslaw	PL3
+wrwtky	SK101
+wrwtswaf	PL3
+wrwwd	GB996
+wrwyh	BE29
+wrwyk	BE186
+wrwzlb	PL3
+wrynygyng	ZA14
+wrytsn	DE2095
+wryzysk	PL737
+wrzasowice	PL1693
+wrzazat	MA55
+wrzbrg	DE68
+wrzesnia	PL185
+wrzeszcz	PL81
+wrzeszcz dolny	PL249
+wrzeszcz gorny	PL256
+wrznh	IR479
+wrzoski	PL3599
+wrzqan	IR869
+wrzzat	MA55
+wschodnia jerozolima	PS1
+wschowa	PL380
+wsetin	CZ57
+wsewoloschsk	RU442
+wsewolozsk	RU442
+wshakapatnm	IN51
+wshn washyngtn	US4513
+wshy	FR358
+wskwzwyl	US6838
+wskwzwyl pnsylwanya	US6838
+wslakw tgzas	US1270
+wslyng	DE3028
+wsn	FR174
+wsqw	US1985
+wst and	BS5
+wst and ayst lyman	US2411
+wst and ayst lyman flwryda	US2411
+wst and wnkwwr	CA168
+wst atnz	US5178
+wst atnz kalyfwrnya	US5178
+wst babylwn	US1141
+wst babylwn nywywrk	US1141
+wst bdlyngtwn	GB706
+wst brwmwych	GB102
+wst brwmytsh	GB102
+wst brwmyz'	GB102
+wst bryjfwrd	GB356
+wst bwntyfwl ywta	US7110
+wst ds mwyns aywwa	US695
+wst far ywta	US6353
+wst frankfwrt aylynwy	US5525
+wst gwrdn	US301
+wst ham	GB843
+wst hlnh	US5719
+wst htyzbrg mysysypy	US6805
+wst hylz nywywrk	US7036
+wst hywn kntykt	US863
+wst hywn ywta	US4118
+wst jrdn ywta	US301
+wst karswn	US2430
+wst karswn kalyfwrnya	US2430
+wst klambya karwlynay jnwby	US3203
+wst klarkstwn haylnd	US7315
+wst klarkstwn haylnd washynqtwn	US7315
+wst klmbya gwnyy karwlyna	US3203
+wst kwnkwrd	US6726
+wst kwnkwrd masachwst	US6726
+wst kwwyna kalyfrnya	US321
+wst lyk smamysh	US1506
+wst lyk smamysh blwyw washynqtwn	US1506
+wst lyk wylyj kalyfrnya	US5282
+wst lyn awrgn	US1960
+wst lytl rywr	US1469
+wst lytl rywr flwryda	US1469
+wst mdynt dby	AE68
+wst mlbwrn flwryda	US2546
+wst mmpys	US2080
+wst mwnt	US2095
+wst myamy flwryda	US6773
+wst mynstr kalyfrnya	US409
+wst palm bych flwryda	US268
+wst plynz myzwry	US4020
+wst pryn	US4519
+wst pryn flwryda	US4519
+wst pwynt mysysypy	US4390
+wst pwynt ywta	US4585
+wst qwbynh	US321
+wst qyrby	GB1510
+wst rwqsbry	US1713
+wst rychlnd washyngtn	US3667
+wst sakramntw kalyfrnya	US907
+wst salm	US7549
+wst sayd haywy	US7101
+wst sayd haywy washynqtwn	US7101
+wst shykagw aylynwy	US1901
+wst smwst	US7045
+wst smwst flwryda	US7045
+wst sywyl	US7553
+wst sywyl nywywrk	US7553
+wst tshtr	US3084
+wst warwyk	US1726
+wst wly	US3929
+wst wly syty ywta	US227
+wst wly washynqtwn	US3929
+wst wyw	US4809
+wst wyw flwryda	US4809
+wst yarmawt	US6736
+wst yarmawt masachwst	US6736
+wst ywnywrsyty plys tgzas	US3265
+wst ywnywrsyty plys tkzas	US3265
+wstand	BE633
+wstbary	US3332
+wstbrwk	US2922
+wstbrwk myn	US2922
+wstbwry wyltshr	GB765
+wstchys	US2426
+wstchys flwryda	US2426
+wstfwrd masachwst	US2438
+wstfyld ayndyana	US1375
+wstfyld masachwst	US1190
+wstfyld nywjrsy	US1700
+wsthwtwn	GB492
+wstlnd myshygan	US488
+wstlnd myshyqan	US488
+wstmaynstr masachwst	US6101
+wstmnstr	US279
+wstmwnt kbk	CA390
+wstmynstr	US279
+wstmynstr klradw	US279
+wstmynstr mrylnd	US2830
+wstpwrt kntykt	US1977
+wstpyld	US1190
+wstr	GB104
+wstrashtdh	DE742
+wstrbwrg	DE2739
+wstrn sbryngh	US3761
+wstrws	SE9
+wstrwyl awhayw	US1307
+wstryn	NL559
+wstrzbakh	DE1409
+wstwn	US609
+wstwn flwryda	US609
+wstwn masachwst	US4175
+wstwn swpr mar	GB132
+wstwqw lwyyzyana	US5265
+wstwwd masachwst	US3605
+wstwwd nywjrsy	US4312
+wstwygww lwyyzyana	US5265
+wstwyk	SE79
+wstwytyr lwsnytws	US2044
+wstwytyr lwsnytws kalyfwrnya	US2044
+wstyn	CZ57
+wstyna	SE258
+wsylqwb	PL513
+wszetyn	CZ57
+wta boca raton	US401
+wtampka alabama	US5559
+wtaskwyn	CA624
+wtaskywyn	CA624
+wtho thra	IN18
+wtkra	IN705
+wtkynsk	RU218
+wtlanda	SE121
+wtlwga	RU1768
+wtnzhan	CH62
+wtpwrd	GB82
+wtr	DE1974
+wtrby	GB977
+wtrflyt	US4621
+wtrh dwrnh	RO122
+wtrsttn	DE786
+wtrtawn	US1627
+wtrtawn dakwtay jnwby	US2391
+wtrwlw	FR195
+wty	TZ78
+wtybsk	BY4
+wtzykwn	CH40
+wu ai ce	DE2261
+wu ai de mu	DE2021
+wu ai er sen	DE3031
+wu ai ke er ming de	DE1632
+wu an	KR64
+wu ba	BR368
+wu ba luo	PK210
+wu ba tu ba	BR435
+wu bai shi	JP995
+wu bei la ba	BR79
+wu bei lan di ya	BR25
+wu bu si ta te wei hei er	DE1366
+wu cang cun shan shi	JP412
+wu cang ye shi	JP187
+wu ch'ang chen	CN736
+wu ch'ang hsien	CN736
+wu ch'ang sheng	CN168
+wu ch'ang shih	CN168
+wu ch'ang t'ing	CN736
+wu ch'ing	CN1059
+wu ch'ing hsien	CN1059
+wu chaj	CN456
+wu chan	CN8
+wu chang	CN736
+wu chen	CN1138
+wu cheng	CN1130
+wu cheng mu ding	JP1533
+wu cheng zhen	CN1130
+wu chi mi ho	CN588
+wu chia	CN2100
+wu chia p'u	CN1528
+wu chiang	CN877
+wu chin	CN53
+wu chin hsien	CN53
+wu ching	CN1129
+wu ching chi	CN1129
+wu chou	CN240
+wu chou shih	CN240
+wu chu	CN101
+wu chu ho	CN588
+wu chuan	CN207
+wu chung	CN20
+wu chung p'u	CN20
+wu chung pao	CN20
+wu chung shih	CN20
+wu ci ke luo si	US4296
+wu ci na he	CH316
+wu ci wei er	CH111
+wu cou	CN240
+wu da	CN620
+wu da la	IN4168
+wu da li ke	CN1590
+wu da mu pu er	IN642
+wu da qu	CN620
+wu dai pu	IN123
+wu dan	CN565 FR1343
+wu dan zhen	CN565
+wu dao	JP234
+wu de ben	US2073
+wu de bo li	US4682
+wu de bu li qi	US4913
+wu de dai er	US3630
+wu de ge lin	GB461
+wu de ha wen	US3958
+wu de ke lei si te	US3541
+wu de lai ke	US5730
+wu de lan	US796
+wu de lan de	US6856
+wu de lan gong yuan	US5990
+wu de lan shi	US394
+wu de lang	US6527
+wu de lao en gao de	US5938
+wu de lei zhi	NL4
+wu de mi er	US3034
+wu de mu er	US5175
+wu de sai de	US7065
+wu de si tuo ke	US1737
+wu de wa la	SE46
+wu deng	AU1309
+wu di nei	IT50
+wu dian ni	IT50
+wu ding wei er	US4145
+wu dong	KH75 CN2033
+wu dong zhen	CN2033
+wu du pi	IN327
+wu du yan na	IN107
+wu duan shi	PH41
+wu duo fu	CH188
+wu er cen	DE1133
+wu er deng	NL69
+wu er ding gen mi he er huo fen	DE2129
+wu er dun	GB1026
+wu er fu han pu dun	GB28
+wu er ha si ne ge er	IN104
+wu er ji qie ni	RO118
+wu er ma lei	RU2267
+wu er mu	DE77
+wu er qi	CN2069
+wu er su si qu	PL112
+wu er wei la	FI128
+wu fa	RU11
+wu fan tian	JP1279
+wu fen hai mu	DE2515
+wu feng	TW37
+wu fu	CN2564
+wu fu xiang	CN2564
+wu gang	CN582
+wu ge lie ge er si ke	RU1243
+wu gu	US2377
+wu gu yin	IN107
+wu gui	CN2572
+wu gui bao	CN2705
+wu gui zhen	CN2572
+wu hai	CN456
+wu hai shi	CN456
+wu hai shih	CN456
+wu han	CN8
+wu han shi	CN8
+wu han shih	CN8
+wu he	JP316
+wu he er bu luo de	CZ111
+wu he shi	JP316
+wu he ta	RU203
+wu hsi	CN38
+wu hsi hsien	CN38
+wu hsi shih	CN38
+wu hsien	CN23
+wu hsing	CN181
+wu hsing hsien	CN181
+wu hsing hsien ch'eng	CN181
+wu hsueh	CN455
+wu hsueh chen	CN455
+wu hu	CN101
+wu hu hsien	CN101
+wu hu shi	CN101
+wu hu shih	CN101
+wu hua	CN701
+wu ji ba du	SG15
+wu ji ban rang	SG18
+wu ji da	MA9
+wu ji ding ya	MY140
+wu ji ding yi	ID141
+wu ji zhi ma	SG29
+wu jia	CN1528
+wu jia qu	CN535
+wu jia qu shi	CN535
+wu jia si	ID3
+wu jia zhen	CN1528
+wu jian	CN1909
+wu jian zhen	CN1909
+wu jiao	US2895
+wu jiao wei	ID1
+wu kai sha	HK67
+wu kang	CN582
+wu kang hsien	CN582
+wu kang hsien ch'eng	CN582
+wu ke lu er	IN2214
+wu ke si qiao	GB164
+wu ke te er	RU1175
+wu ke wa	IN5786
+wu ke wa er	HR19
+wu king	HK170
+wu ku	CN2331
+wu ku fu	PL169
+wu kuei ch'ang	CN2572
+wu la er	KZ8
+wu la she	TW79
+wu la zuo wo	RU2071
+wu lai	TW79
+wu lai hsiang	TW79
+wu lai she	TW79
+wu lan	SG8
+wu lan ba tuo	MN1
+wu lan cha bu shi	CN296
+wu lan ha ta	CN380
+wu lan hao t'e	CN416
+wu lan hao t'e shih	CN416
+wu lan hao te	CN416
+wu lan hao te shi	CN416
+wu lan ku mu	MN8
+wu lan wu de	RU49
+wu li	CN2598
+wu li ding	JP650
+wu li xiang	CN2598
+wu li yang nuo fu si ke	RU22
+wu ling	CN1760
+wu ling chen	CN1760
+wu ling yuan	CN1259
+wu ling yuan qu	CN1259
+wu ling zhen	CN1760
+wu long	CN871
+wu long shan	CN2732
+wu long ta ni	TH26
+wu long xiang	CN2767
+wu lu a pan	MX74
+wu lu de nan	MY106
+wu lu die nan	MY106
+wu lu gua ya na	BR309
+wu lu mu ch'i	CN41
+wu lu mu ch'i shih	CN41
+wu lu mu qi	CN41
+wu lu mu qi shi	CN41
+wu lu si ma er tan	RU511
+wu lu su	RU1363
+wu lun di	ZA184
+wu luo	SG2
+wu luo mi	NG105
+wu ma	CN1725
+wu ma di la	US6113
+wu ma er ga	IN1663
+wu ma er jia	IN1663
+wu ma ge	HR50
+wu ma kao	PR16
+wu ma xiang	CN1725
+wu mai ta	BR699
+wu mei	SG73
+wu mu a xi ya	NG42
+wu mu ji xi	DE3005
+wu mu ka	RS97
+wu mu lei de	IN1042
+wu mu ta ta	ZA45
+wu ni ang da wei duo li ya	BR670
+wu ni qiao fu	CZ168
+wu ni weng zhen	MX722
+wu pei	BE113
+wu pi cai	CZ329
+wu ping	CN2365
+wu ping tong	ZA102
+wu ping zhen	CN2365
+wu po ta er	DE18
+wu pu li ne	FR1263
+wu pu sa la	SE4
+wu qiao	CN1882
+wu qiao jie dao	CN1882
+wu quan	JP597
+wu ri ce	RS15
+wu ri huo luo de	UA47
+wu ri shi ding	JP991
+wu ru er	RU1063
+wu sa tuo wei	UA662
+wu sha ke	TR38
+wu sha qi	BY135
+wu shan	CN969
+wu shan cheng	RU140
+wu shan hsien	CN969
+wu shan shi	KR42
+wu shan xian	CN634
+wu shan xiang	CN1911
+wu sheng shi	JP385
+wu shi	JP129
+wu si	CN38
+wu si ji ba er gu jin	RU2010
+wu si la er	DE1085
+wu si peng ka	UA654
+wu si te	ZA60 GB104 US128
+wu si te ka	PL334
+wu si te long	PL348
+wu si te ma ke	DE2186
+wu si te shi	CH23
+wu song	CN359
+wu su	CN924
+wu su chen	CN924
+wu su hsien	CN924
+wu su li si ke	RU126
+wu su lu tan	SV11
+wu ta	CN620
+wu ta shih	CN620
+wu tan	CN565
+wu tan ch'eng	CN565
+wu tan zhen	CN1651
+wu te lao la	IN2114
+wu te luo	FR666
+wu te xin gen	DE2481
+wu tiao	JP780
+wu tiao shi	JP780
+wu tie er	ES845
+wu tong	CN2813
+wu tong xiang	CN2813
+wu tu a duo	PR32
+wu tuan	CN1413
+wu tung	CN2033
+wu wei	CN183
+wu wei da	ES301
+wu wei hsien	CN183
+wu wei shi	CN183
+wu wen le cha ta ni	TH33
+wu xi	CN38
+wu xi ba na ni	MG86
+wu xi pei nu	MG103
+wu xi shi	CN38
+wu xi xian	CN775
+wu xi zhen	CN1013
+wu xia	CN634
+wu xia zhen	CN634
+wu xin gen	DE1213
+wu xin si ke	RU478
+wu xing	CN181
+wu xing qu	CN181
+wu xiong shi	JP606
+wu xue	CN455
+wu xue jie dao	CN455
+wu yang ba	CN2548
+wu yang chi	CN860
+wu yi shan	CN572
+wu yi shan shi	CN572
+wu yi si te lei ang	FR1130
+wu ying xiang	CN1530
+wu you ni	BO53
+wu zang cun shan	JP412
+wu zang cun shan shi	JP412
+wu zang ye	JP187
+wu zang ye shi	JP187
+wu zhen	CN1138
+wu zhen zhen	CN1138
+wu zhi shan shi	CN659
+wu zhong	CN20
+wu zhong shi	CN20
+wu zhong zhen	CN20
+wu zhou	CN240
+wu zhou shi	CN240
+wu zi gen	KG6
+wu zun ke pu lu	TR236
+wu'an	CN13375
+wu'erbu baolige	CN13377
+wu'erke	CN13378
+wu'erqi	CN2069
+wu'erqihan	CN13379
+wuaona	ID9302
+wubao	CN3000
+wubete	ET27
+wuch	PL4
+wuchagou	CN13199
+wuchang	CN168
+wuchang fu	CN168
+wuchang shi	CN736
+wuchang zhen	CN736
+wuchanghsien	CN488
+wucheng	CN1130
+wucheng zhen	CN1130
+wuchengzi	CN13205
+wuchow	CN240
+wuchuan	CN207
+wuci	CN13206
+wucun	CN13207
+wuda	CN620
+wuda qu	CN620
+wudabao	CN13209
+wudaleke	CN1590
+wudalianchi	CN13210
+wudalike	CN1590
+wudan	CN565
+wudan zhen	CN565
+wudang	CN13211
+wudanglu	CN13212
+wudangshan	CN13213
+wudayah	SA121
+wudersch	HU77
+wudian	CN13214
+wudigess	HU140
+wudigeß	HU140
+wudil	NG210
+wudinna	AU4282
+wudmath	AT2991
+wudong	CN2033
+wudong zhen	CN2033
+wudu	ID9303
+wuduan	CN1413
+wuduhe	CN13218
+wudui	CN13219
+wudun	CN13220
+wuelfel	DE3399
+wuelferode	DE7876
+wuelfershausen	DE6446
+wuelflingen (kreis 6)	CH115
+wuelflingen (kreis 6) / haerti	CH686
+wuelflingen (kreis 6) / lindenplatz	CH694
+wuelflingen (kreis 6) / niederfeld	CH1188
+wuelflingen (kreis 6) / oberfeld	CH414
+wuelflingen (kreis 6) / weinberg	CH1387
+wuelfrath	DE800
+wuelmshoawen	DE124
+wuelperode	DE9755
+wuenheim	FR9862
+wuenschendorf	AT1476 DE4151
+wuerchwitz	DE9305
+wuerflach	AT1294
+wuergendorf	DE6091
+wuermla	AT1733
+wuernitz	AT1382
+wuerselen	DE383
+wuerzboerj	DE68
+wuerzburg	DE68
+wuestenrot	DE2463
+wuestheuterode	DE9111
+wuestwezel	BE224
+wufeng	TW37 CN13221
+wufeng district	TW37
+wufong	TW37
+wufu	CN2564
+wufu xiang	CN2564
+wufushan	CN13229
+wugang	CN582
+wugen	CN13231
+wugong	CN13232
+wugongtai	CN13235
+wuguanyi	CN13236
+wugui	CN2572
+wugui zhen	CN2572
+wuguibao	CN2705
+wuguishan	CN13237
+wuhai	CN456
+wuhan	CN8
+wuhan shi	CN8
+wuhao	CN13238
+wuhe	CN1555
+wuhe chengguanzhen	CN13240
+wuhing	CN181
+wuhiutsun	CN455
+wuhou	CN13241
+wuhu	CN101
+wuhu shi	CN101
+wuhua	CN559
+wuji	CN13243
+wujia	CN1528
+wujia zhen	CN1528
+wujiabao	CN13249
+wujiahe	CN2143
+wujian	CN1909
+wujian zhen	CN1909
+wujiang	CN13251
+wujiao	CN13254
+wujiapu	CN1528
+wujiaqu	CN535
+wujiaqu shi	CN535
+wujiashan	CN13256
+wujiayao	CN13257
+wujiaying	CN13258
+wujibadu	SG15
+wujibanrang	SG18
+wujie	CN13259
+wujimi	CN13260
+wujin	CN53
+wujing	CN1129
+wujingfu	CN13265
+wukang	CN13266
+wukangchow	CN582
+wukari	NG118
+wukeng	CN13267
+wukeshu	CN13268
+wukiang	CN877
+wukiapu	CN1528
+wukimichan	CN588
+wukimiho	CN588
+wukou	CN13269
+wukowar	HR19
+wukro	ET55
+wuktyl	RU1175
+wuktył	RU1175
+wuku	CN2331
+wukuta	CO1
+wulaga	CN13270
+wulagi	AU2648
+wulai	TW79
+wulai district	TW79
+wulan	SG8 CN13271
+wulan hada	CN13272
+wulan haye	CN13273
+wulanhaote shi	CN416
+wulaocun	CN13274
+wuleixiang	CN13275
+wuleswali bihsud	AF283
+wuleswali sayyid karam	AF284
+wulfel	DE3399
+wulfen	DE7052
+wulfenbuettel	DE206
+wulfenbuttel	DE206
+wulferode	DE7876
+wulfershausen	DE6446
+wulferstedt	DE8141
+wulflingen (kreis 6)	CH115
+wulflingen (kreis 6) / harti	CH686
+wulflingen (kreis 6) / lindenplatz	CH694
+wulflingen (kreis 6) / niederfeld	CH1188
+wulflingen (kreis 6) / oberfeld	CH414
+wulflingen (kreis 6) / weinberg	CH1387
+wulfrath	DE800
+wulfrunehantona	GB28
+wulfsborg	DE71
+wulfsen	DE6206
+wulfsmoor	DE10442
+wulften	DE5331
+wulguru	AU1615
+wuli	CN2598
+wuli xiang	CN2598
+wuliangtai	CN13278
+wulie	CN13279
+wulijie	CN13281
+wulin	CN13283
+wuling	CN114
+wuling zhen	CN1760
+wulingchang	CN1760
+wulingshan	CN2732
+wulingyuan	CN1259
+wulingyuan qu	CN1259
+wulipai	CN13287
+wulipu	CN13288
+wulkaprodersdorf	AT696
+wulke redorjecy	DE2306
+wulkenzin	DE6213
+wulki hojn	DE937
+wulknitz	DE5690
+wulkuraka	AU3587
+wullersdorf	AT1649
+wulmshoawen	DE124
+wulong	CN871
+wulong xiang	CN2767
+wulongshan	CN2732
+wulperode	DE9755
+wulsbuettel	DE5560
+wulsbuttel	DE5560
+wulu butie	CN13292
+wulublolong	ID9304
+wuluhan	ID9305
+wulumuqi	CN41
+wulung	ID9306
+wuluo	CN13293
+wuluquele	CN13295
+wuluswali 'alingar	AF282
+wuluswali ‘alingar	AF282
+wum	CM44
+wuma	CN1725
+wuma xiang	CN1725
+wumahe	CN13297
+wumaying	CN13298
+wuming	CN13299
+wun	IN933
+wunat	ID9307
+wundanyi	KE142
+wundersleben	DE8645
+wundowie	AU3489
+wundschuh	AT1695
+wundwin	MM118
+wungwung	ID9308
+wuning	CN590
+wuniu	CN13302
+wunschendorf	AT1476 DE4151
+wunsiedel	DE1732
+wunsiedel im fichtelgebirge	DE1732
+wunstorf	DE323
+wunu'er	CN13303
+wuph phe xrthal	DE18
+wuping	CN2365
+wuping zhen	CN2365
+wupo	CN13305
+wuppenau	CH1382
+wupperdaal	DE18
+wuppertal	DE18
+wupu	CN13306
+wuqi	CN13307
+wuqia	CN13308
+wuqiang	CN13309
+wuqiao	CN1882
+wuqiao jiedao	CN1882
+wuqing	CN1059
+wuqishan	CN13312
+wuqu	CN13313
+wuquan	CN13314
+wura	SB5
+wurchwitz	DE9305
+wureh	ID9309
+wurenlingen	CH483
+wurenlos	CH320
+wurflach	AT1294
+wurgendorf	DE6091
+wurigelebur	ID9310
+wurmannsquick	DE3815
+wurmberg	DE4487
+wurmla	AT1733
+wurmlingen	DE3738
+wurmsham	DE6696
+wurnitz	AT1382
+wurno	NG302
+wurokang	GM173
+wurrich	DE11357
+wurruk	AU3748
+wurrumiyanga	AU3244
+wurs texr	GB104
+wurselen	DE383
+wurtemberg	US3020
+wurtland	US16679
+wurtsboro	US15917
+wurtulla	AU1268
+wurtzbourg	DE68
+wurtzburgo	DE68
+wurumch'ih	CN41
+wurzbach	DE3710
+wurzborj	DE68
+wurzburg	DE68
+wurzburgo	DE68
+wurzen	DE1133
+wurzweiler	DE11175
+wuschheim	DE10677
+wushan	CN634
+wushan xiang	CN1911
+wushengguan	CN13323
+wushi	CN13324
+wushipai	CN1973
+wushishi	NG923
+wusih	CN38
+wusih hsien	CN38
+wusihsien	CN38
+wusitang boyi	CN13328
+wusong	CN359
+wust	DE8236
+wustegiersdorf	PL615
+wustenrot	DE2463
+wusterhausen	DE2492
+wusterhausen/dosse	DE2492
+wusterhusen	DE6653
+wustermark	DE2186
+wusterwitz	DE4213
+wustheuterode	DE9111
+wustrow	DE4299
+wusu	CN924
+wusueh	CN455
+wusutu	CN13329
+wutahpur	AF285
+wutai	CN13330
+wutamu	CN2952
+wutan	CN1651
+wutan zhen	CN1651
+wutanchang	CN1651
+wutang	CN13332
+wutoeschingen	DE2481
+wutong	CN2813
+wutong xiang	CN2813
+wutongkou	CN13336
+wutongshu	CN1889
+wutoschingen	DE2481
+wutschangting	CN736
+wutsin	CN53
+wutumeiren	CN13337
+wutun	CN13338
+wuuluman	AU4222
+wuustwezel	BE224
+wuwangkou	CN13339
+wuwei	CN183
+wuwei shi	CN183
+wuwu	CN2806
+wuxi	CN38
+wuxi shi	CN38
+wuxi xian	CN775
+wuxi zhen	CN1013
+wuxia	CN13341
+wuxian	CN13342
+wuxiang	CN13343
+wuxihe	CN13345
+wuxing	CN181
+wuxing qu	CN181
+wuxuan	CN13348
+wuxue	CN455
+wuxue jiedao	CN455
+wuxue shi	CN13349
+wuxuete	CN13350
+wuyahe	CN13351
+wuyang	CN860
+wuyangba	CN2548
+wuyanquan	CN13360
+wuyao	CN13361
+wuyapao	CN13362
+wuyi	CN13363
+wuying	CN1530
+wuyingxiang	CN1530
+wuyishan	CN572
+wuyishan city	CN572
+wuyo	NG382
+wuyuan	CN13366
+wuyucun	CN3080
+wuyun	CN13368
+wuzhangyuan	CN13371
+wuzhen	CN1138
+wuzhen zhen	CN1138
+wuzhi	CN13372
+wuzhishan	CN659
+wuzhishan shi	CN659
+wuzhong	CN20
+wuzhong xian	CN20
+wuzhong zhen	CN20
+wuzhou	CN240
+wuzhu	CN13373
+wuzu	CN13374
+ww an wwln	FR234
+ww wh	CH54
+wwa	PL1
+wwadyswawwww	PL367
+wwafa	TZ41
+wwak	PG11
+wwarwn	FR447
+wwavaa	TZ41
+wwbrn	US1266
+wwbwrn masachwst	US1266
+wwch	PL4
+wwd dal aylynwy	US3630
+wwd dayl	US3630
+wwd gryn	GB461
+wwd lnd washyngtn	US6856
+wwd lnd washynqtwn	US6856
+wwd ryfr	US4593
+wwd ryj nywjrsy	US5440
+wwd rywr aylynwy	US4593
+wwdanfyl	US4145
+wwdastwk jwrjya	US1737
+wwdbrn	US5295
+wwdbrydj kantykt	US4913
+wwdbryj	US2728
+wwdbryj nywjrsy	US2728
+wwdbryj safk	GB1157
+wwdbwrn	US2073
+wwdbwrn awrgn	US2073
+wwdbwrn awrqn	US2073
+wwdbwry	US630
+wwdbwry nywjrsy	US4682
+wwdfyld	US4935
+wwdfyld karwlynay jnwby	US4935
+wwdhyfn	US3958
+wwdhywn myshygan	US3958
+wwdhywn myshyqan	US3958
+wwdj	PL4
+wwdklyf lyk nywjrsy	US6801
+wwdkrst	US3541
+wwdkrst kalyfwrnya	US3541
+wwdkryst	US3541
+wwdkyng	GB100
+wwdland	US6856
+wwdland bark	US5990
+wwdlawn	US6527
+wwdlawn brwnks	US5938
+wwdlawn mrylnd	US1330
+wwdlnd kalyfrnya	US796
+wwdlndz tgzas	US394
+wwdlyk kalyfrnya	US5730
+wwdlyk kalyfwrnya	US5730
+wwdmr	US3034
+wwdmr lwyyzyana	US4071
+wwdmwr	US5175
+wwdmwr kwlwradw	US5175
+wwdmyr	US3034
+wwdmyr lwyyzyana	US4071
+wwdmyr nywywrk	US3034
+wwdnd wyktwrya	AU1309
+wwdrwy dwrywn	CA298
+wwdsayd kalyfrnya	US7065
+wwdstak antaryw	CA196
+wwdstwk	CA196 US1737
+wwdstwk aylynwy	US2070
+wwdward	US3858
+wwdward aklahma	US3858
+wwdyn wyl washyngtn	US4145
+wwdynwyl washynqtwn	US4145
+wwdz kras ywta	US4296
+wwdz krws	US4296
+wwdz kryk	US7041
+wwdz kryk washynqtwn	US7041
+wwgnwm	NL478
+wwgwsa	BA54
+wwgwshcha	BA54
+wwh	CH54
+wwhan	CN8
+wwhay	CN456
+wwhw	CN101
+wwhymanytra	MG139
+wwhypahw	MG66
+wwhypnw	MG103
+wwinilunga	ZM57
+wwkng	GB100
+wwkr	US2134
+wwkr myl	US4291
+wwkrsfyl	US6749
+wwktyl	RU1175
+wwkwar	HR19
+wwkyngham	GB316
+wwlbrhmptwn	GB28
+wwlbrwm	PL526
+wwlfrat	DE800
+wwlfrhambtwn	GB28
+wwlfsbwrg	DE71
+wwlfzbwrg	DE71
+wwlgw grad	RU14
+wwlgwdwnsk	RU115
+wwlgwdwnsq	RU115
+wwlgwgrad	RU14
+wwlgwgrd	RU14
+wwlgwlga	AU1366
+wwlndm	NL175
+wwlnwwakha	UA304
+wwlpsbwrg	DE71
+wwlraw	CH246
+wwlt'm	US706
+wwltwn	GB1026
+wwlwdarsk rwsyh	RU1418
+wwlwgda	RU62
+wwlwgdh	RU62
+wwlwkwlamsk	RU759
+wwlwmyn	PL145
+wwlwngwng	AU13
+wwlwnqwnq	AU13
+wwlws	GR13
+wwlwswfw	RU1285
+wwlww sn lambr	BE26
+wwnstwrf	DE323
+wwnwm	NL478
+wwnzydl	DE1732
+wwprtal	DE18
+wwprtl	DE18
+wwqwbr	HR19
+wwqygn	US426
+wwr	BE60
+wwrashtat	DE2204
+wwrb	CH134
+wwrdynqtn awhayw	US3506
+wwrksap	GB285
+wwrkwta	RU264
+wwrkyngtwn	GB602
+wwrlnd waywmyng	US7225
+wwrn	US230
+wwrs	FI234
+wwrsln	DE383
+wwrsma	RU1263
+wwrth an dr rayn	DE989
+wwrthynghtwn	US3506
+wwrthyngtwn awhayw	US3506
+wwrthynjtwn	US3506
+wwrtsbwrg	DE68
+wwrtsn	DE1133
+wwrtyng	GB88
+wwryq	US489
+wwryyna	LT57
+wwshy	CN38
+wwskrsnsk	RU271
+wwst hmpstd	US2802
+wwstlyyq	US1599
+wwstr	GB104 US128
+wwstr awhayw	US1950
+wwstr masachwst	US128
+wwstyr	US1950
+wwsy	CN38
+wwsyngtwn	US3506
+wwtknsk	RU218
+wwtnsyyd	DE146
+wwtnyna	MG40
+wwtpwrd	GB82
+wwtrbry	US319
+wwtrbwrw	US5810
+wwtrfyl	US3175
+wwtrlw	BE83 US624
+wwtrtawn	US2213
+wwtrtwwn	US1627
+wwwdlaky	US5730
+wwwdland	US796
+wwwdsyd	US7065
+wwy	KE56
+wwyhwqn	US3588
+wwyldwmr	US1435
+wwylryyq	BE42
+wwylwby	US2335
+wwyngs mylz mrylnd	US1691
+wwynjama	LR12
+wwynstd	US5701
+wwynthwq	NA1
+wwynw antwnwfka	KG24
+wwysy	FR358
+wwywmyngh	US5337
+wwywmynj	US5337
+wwyyn	US1669
+wwyyshan	CN572
+wwyyshan fwjyan	CN572
+wwzanbyk awpm	BE271
+wwzhww	CN240
+wwznsnsq	UA221
+wx khi kan	US426
+wxl kok rad	RU14
+wxm cha	PL85
+wxrren	US230
+wxrsx	PL1
+wy tan	VN266
+wy yung	AU3236
+wya almana	CL39
+wya nwywa gwatymala	GT2
+wyalong	AU4469
+wyalusing	US20730
+wyamwmb	FR345
+wyana dw kastlw	PT44
+wyana mghrby wrjynya	US4526
+wyana wrjynya	US3124
+wyandance	US4183
+wyandanch	US4183
+wyandotte	US2074
+wyandwt myshygan	US2074
+wyanet	US17278
+wyatwn aylynwy	US890
+wyb syty	US4345
+wybryj	GB669
+wybstr	US4363
+wybstr ghrwfz	US2264
+wybstr jrwfz	US2264
+wybstr syty	US5658
+wybunbury	GB4293
+wychbold	GB3544
+wycheproof	AU4529
+wychwood	CA552
+wychyta falz tgzas	US337
+wychyta kanzas	US56
+wychyta knsas	US56
+wyckoff	US3033
+wycombe	GB74
+wydalya jwrjya	US4492
+wydhrfwrd	US1810
+wydminy	PL1379
+wydnz	GB196
+wydsbwrw	US7044
+wydyayww	RU2041
+wydysh	IN345
+wye	GB3033 US21470
+wyee	AU2663
+wyee point	AU3742
+wyentyan	LA1
+wyfang	CN14
+wyfland	US6495
+wyflghm	BE74
+wyfrly	US2201
+wyg	AO24
+wygan	GB46
+wygh	AO24
+wyglztawn	US3890
+wygtwn	GB1764
+wygw	ES14
+wyh lw bwyh	BE592
+wyh swr mrn	FR308
+wyhawkn nyw jrsy	US3588
+wyhawkn nywjrsy	US3588
+wyhay	CN222
+wyhl	DE3857
+wyjlh	DK10
+wyjyawada	IN47
+wyk auf foehr	DE3387
+wyk auf fohr	DE3387
+wyk by duerstede	NL226
+wyk fryst karwlynay shmaly	US1315
+wyk wylyj tgzas	US7142
+wykagyl	US3574
+wykfyld	GB94
+wykfyld masachwst	US2096
+wyklayf	US3956
+wyklyf awhayw	US3956
+wyknbrg aryzwna	US6228
+wyknbwrgh	US6228
+wykras jwrjya	US3602
+wyksa	RU344
+wykswm	US3668
+wyktwr wyl kalyfrnya	US261
+wyktwrwyl kalyfwrnya	US261
+wyktwrya	CA20
+wyktwrya brytysh klmbya	CA20
+wyktwrya tgzas	US637
+wyktwryawyl	CA227
+wyktwryka	AR544
+wykw	US235
+wykw tgzas	US235
+wykyk	TL18
+wyl	CH41 DE591
+wyl grww	US3268
+wyl lyzw	CH224
+wyl plt lwyyzyana	US5967
+wyl qrww pnsylwanya	US3268
+wyla al salwadwr	AR566
+wyla anjyla	AR131
+wyla awkhw d agwa	AR578
+wyla brtt	AR383
+wyla dl rwzaryw	AR295
+wyla dl twtwral	AR516
+wyla dw kndh	PT76
+wyla dy marya	AR569
+wyla hwydwbrw	AR633
+wyla hyl kntaky	US5846
+wyla hyz	PY14
+wyla jnral san martyn	AR197
+wyla jnrl san martyn	AR197
+wyla marya	AR60
+wyla mdya agwa	AR399
+wyla ryal	PT160
+wyla ryka jarjya	US3425
+wyla san agwstyn	AR586
+wyla santa rwza	AR554
+wyla twlwmaya	AR377
+wyla twlwmayya	AR377
+wylagwyy	AR180
+wylahrmsa tabaskw	MX61
+wylahrmwsa	MX61
+wylam	GB3489
+wyland	CA154
+wylandanch	US4183
+wylankwlw mwzambyk	MZ32
+wylard	US6700
+wylard awhayw	US6700
+wylaryka	CL57
+wylaryka jwrjya	US3425
+wylas	US4200
+wylas flwryda	US4200
+wylaws	US6695
+wylawysnsyw	CO21
+wylawysynsyw	CO21
+wyldwmar	US1435
+wyldwmar kalyfrnya	US1435
+wyldwmar kalyfwrnya	US1435
+wyldwood	US11117
+wyldwwd flwryda	US6367
+wyldwwd nywjrsy	US7418
+wylewa	PL2937
+wylh wlyh	BR65
+wylie	US1063
+wylkowe	UA722
+wylkowyszki	LT53
+wylkwa haslwa	DE1496
+wylkwfh	UA722
+wylkwm	US6320
+wyllbadasn	DE1982
+wylmnghtwn	US3974
+wylmnjtwn	US2366
+wylmr	US2679
+wylmrsdrf	DE100
+wylmrsdwrp	DE100
+wylmstad	CW1
+wylmt	US1903
+wylmwmbl	FR345
+wylmwr	US6571
+wylmwr kntaky	US6571
+wylmynghtwn	US281
+wylmynghtwn manwr	US5611
+wylmyngtn karwlynay shmaly	US281
+wylmyngtn mnr	US5611
+wylmyngtwn	US281
+wylmyngtwn awhayw	US3974
+wylmyngtwn aylnd	US3383
+wylmyngtwn masachwst	US2366
+wylmyngtwn shhrstan wyl aylynwy	US6958
+wylmynqtn mnr dlawyr	US5611
+wylmynqtwn aylnd jwrjya	US3383
+wylmyt	US1903
+wylmzbrg wrjynya	US3406
+wylnb lh mglwn	FR1230
+wylnd masachwst	US3813
+wylng	GB317
+wylnghtwn	US715
+wylngrad	BG45
+wylnh	LT1
+wylnhal	GB257
+wylnjy	SI7
+wylnqwlw	MZ32
+wylnsya	ES3
+wylnww sn zhrzh	FR300
+wylnyws	LT1
+wyls	AT48
+wylsdn	GB288
+wylslm	BE511
+wylsn karwlynay shmaly	US989
+wylsnwyl awrgn	US2322
+wylsnwyl awrygwn	US2322
+wylstwn	US7123
+wylstwn dakwtay shmaly	US1934
+wylswn	US989
+wylswnfyl	US2322
+wyltn	DE2586
+wyltwn manwrs flwryda	US3990
+wylw awk	US6273
+wylw awk flwryda	US6273
+wylw grwb	US3268
+wylwbrwk	US1415
+wylwbrwk kalyfwrnya	US1415
+wylwby	US2335
+wylwr	IN114
+wylwwd flwryda	US6367
+wylwwgby awhayw	US2335
+wylwwqby awhayw	US2335
+wylwwrd	BE50
+wylwwyk	US3622
+wylwwyk awhayw	US3622
+wylwz kalyfrnya	US6695
+wylwz kylyfwrnya	US6695
+wyly	US1063
+wyly park mswry	US6137
+wylyams	US7380
+wylyamsbwrt	US1779
+wylyamsfyl	US7319
+wylyamstwn	US7114
+wylyamstwn karwlynay shmaly	US7114
+wylyamz kalyfrnya	US7380
+wylyamz lyk	CA562
+wylyamzbrg	US5737
+wylyamzbrg kntaky	US7283
+wylyamzbrg wyrjynya	US3406
+wylyamzbrq flwryda	US5737
+wylyamzbwrgh	US7283
+wylydwpar	CO13
+wylyh swr mrn	FR308
+wylyj aklahma	US4897
+wylyj awklahwma	US4897
+wylyj gryn gryn ryj	US5654
+wylyj park	US4368
+wylyj park hawayy	US4368
+wylyka kladwsha	BA17
+wylymantyk	US2952
+wylyngh	US1320
+wylynghtwn	NZ3
+wylynjtwn	NZ3
+wylys	US6541
+wylys tgzas	US6541
+wylys tkzas	US6541
+wylysh	DE225
+wylystwn	US1934
+wylz	AT48
+wylzdrwf	DE1245
+wylzhwyyf	FR160
+wymaqy avyly	CN2122
+wymawth	US874
+wymbwrn mynstr	GB842
+wymeswold	GB3614
+wymiarki	PL2228
+wymond	US5863
+wymondham	GB5320
+wymore	US14651
+wymrbh	SE189
+wymwks myshygan	US3668
+wymwks myshyqan	US3668
+wymwt masachwst	US874
+wymwth dwrst	GB236
+wymyrywks	FR1335
+wymyslow	PL3535
+wymysłow	PL3535
+wyn	AT1 VN9 US1669
+wyn mshy gn	US3037
+wyn nbraska	US7057
+wyn nybraska	US7057
+wyn pnslwanya	US1669
+wyn wytnam	VN9
+wyna baty wyrjynya	US4526
+wyna wyrjynyay ghrby	US4526
+wynantskill	US9655
+wynau	CH992
+wynchang	CN292
+wynchstr kntaky	US2853
+wynchstr masachwst	US2463
+wynchstr nwada	US1866
+wynchstr wyrjynya	US1913
+wynchy	GH51
+wynchztr nwada	US1866
+wyncote	US10033
+wynd lyk	US7244
+wynd lyk wyskansyn	US7244
+wyndam	US4766
+wyndam wyrjynya	US4766
+wyndham	NZ718 US3827 AU3930
+wyndham knktykt	US2284
+wyndham vale	AU186
+wyndhwk	NA1
+wyndhwq	NA1
+wyndkrst	US6889
+wyndkrst tgzas	US6889
+wyndkrst tkzas	US6889
+wyndmoor	US7119
+wyndmwr	US7119
+wyndmwr pnsylwanya	US7119
+wyndr	US3317
+wyndr jwrjya	US3317
+wyndrmr kambrya	GB1500
+wyndrmyr	GB1500
+wyndswr	US1900
+wyndswr kalyfrnya	US1900
+wyndswr kalyfwrnya	US1900
+wyndswr klradw	US1579
+wyndzbakh	DE2614
+wyndzwr	CA24 US1807
+wyndzwr kantykt	US1807
+wyneghem	BE421
+wynema	US2353
+wynetka	US3966
+wynfyld	US4037
+wynfyld kanzas	US4037
+wynghene	BE278
+wyngrla	IN4311
+wynh	AT1 VN9
+wynh lang	VN103
+wynhoeke	NA1
+wynigen	CH821
+wynjama	LR12
+wynkwtsy	HR14
+wynkwwr	CA8
+wynlw	NL30
+wynmwka nwada	US5612
+wynn vale	AU913
+wynndel	CA3187
+wynndn	DE501
+wynne	US5470
+wynne junction	US5470
+wynne station	US5470
+wynne's falls	US1178
+wynnefield heights	US5771
+wynnewood	US11822
+wynnum	AU412
+wynnum west	AU456
+wynohradiw	UA273
+wynr	DE1101
+wynsfwrd	GB433
+wynshstr	US1866
+wynskoat	NL212
+wynslw	US4829
+wynslw aryzwna	US4829
+wynslw ayryzwna	US4829
+wynsns ayndyana	US2912
+wynsnt	US3231
+wynsnt kalyfwrnya	US3231
+wynsntwwn nywjrsy	US2130
+wynstd	US5701
+wynstwn	US7201
+wynstwn awrgn	US7201
+wynstwn awrqn	US7201
+wynstwn salm karwlayna alshmalyt	US99
+wynstwn sylm	US99
+wyntatshy	US1525
+wynthrwb	US2972
+wyntka	US3966
+wyntr aspryngz flwryda	US1466
+wyntr bark	US1733
+wyntr gardn flwryda	US1243
+wyntr hywn flwryda	US1336
+wyntr park flwryda	US1733
+wyntr qardn flwryda	US1243
+wyntrap masachwst	US2972
+wyntrbrg	DE1170
+wyntrst	US7399
+wyntrst aywwa	US7399
+wyntrwp masachwst	US2972
+wyntrz kalyfrnya	US6098
+wyntrz kalyfwrnya	US6098
+wyntw	BO17
+wyntwn	US4516
+wyntwn aywwa	US7421
+wyntwn kalyfwrnya	US4516
+wyntyan	LA1
+wyntyrs	US6098
+wyntysynkw dy mayw	AR243
+wyntzwyl myzwry	US1436
+wynw sn zhwrzh	FR300
+wynwna	US1923
+wynwsky	US6001
+wynwwzky	US6001
+wynya dl mar	CL5
+wynyard	AU1277 CA2475
+wynybygh	CA6
+wynymwka	US5612
+wynypg	CA6
+wynyta aklahma	US7000
+wynytsa	UA17 MK30
+wynyw lgrn	FR450
+wynywswrsn	FR362
+wynyzbwrw jarjya	US6950
+wynyzh	UA17
+wynzbrw jwrjya	US6950
+wynzbwrw wyrjynya	US2449
+wynzfyl	US4757
+wynzlww aryzwna	US4829
+wynzlww myn	US5668
+wynzr antaryw	CA24
+wynztd kantykt	US5701
+wynzwyl shmaly kyrwlayna	US4757
+wyocena	US18966
+wyoming	US548 AU627 CA2160
+wyomissing	US4555
+wyomissing hills	US10891
+wyong	AU1703
+wyongah	AU2925
+wypany	US5137
+wypany nywjrsy	US5137
+wypasne	UA727
+wyprfwrth	DE676
+wyqlztawn pnsylwanya	US3890
+wyqtwrwwyl	US261
+wyqtwryh	CA20
+wyr lw bl	FR357
+wyra	AR270
+wyra wst	US6342
+wyra wst flwryda	US6342
+wyrak katandwanys	PH200
+wyreema	AU3089
+wyreka	US5768
+wyrgnwr	IN4528
+wyrgs	DE3010
+wyrgynyh byz	US51
+wyriza	RU1383
+wyrjynya bych wyrjynya	US51
+wyrkswwrth	GB1917
+wyrley	GB680
+wyrtn	BE327
+wyrtwn	US2748
+wyrtwn wyrjynyay ghrby	US2748
+wyrw bych sawt	US2280
+wyrw bych sawt flwryda	US2280
+wyry	PL1060
+wyry shtywn	FR295
+wyryngrwrf	NL480
+wyrzbwrg	DE68
+wyrzwn	FR312
+wyrzysk	PL737
+wys	IR426
+wysakapatnam	IN51
+wysalya	US241
+wysalya kalyfrnya	US241
+wysant bwntyfwl	US7110
+wysant bwynt	US4585
+wysant dy mwynz	US695
+wysant hafn	US4118
+wysant kwlwmbya	US3203
+wysant lyk	US1599
+wysant myamy	US6773
+wysant sbrynjfyld	US1870
+wysant ywnyfrsyty blays	US3265
+wysbadn	DE26
+wysbch	GB401
+wysbry	GB765
+wyschhorod	UA222
+wyschnewe	UA178
+wyschni wolotschek	RU397
+wyschni wolotschok	RU397
+wyshaw	GB435
+wyskansyn rpydz wyskansyn	US2929
+wyskwnsn rabydz	US2929
+wyslr kwlwmbya albrytanyt	CA875
+wysmar	DE276
+wysmawnt	CA390
+wysmbwr	FR1161
+wysmierzyce	PL2924
+wysmr	DE276
+wysntd kntykt	US5701
+wysocan	CZ102
+wysoka	PL1255
+wysoka glogowska	PL1464
+wysoka głogowska	PL1464
+wysoka lelowska	PL3229
+wysoka strzyzowska	PL1487
+wysokie	PL3294
+wysokie mazowieckie	PL523
+wysokowsk	RU1429
+wysp	CH221
+wyspa sobieszewska	PL1072
+wysqwb	PL196
+wyssachen	CH1177
+wyssokowsk	RU1429
+wyst alys	US746
+wyst and	BS5
+wyst athyna	US5178
+wyst babylwn	US1141
+wyst balm bytsh	US268
+wyst brwmytsh	GB102
+wyst bwntyfwl	US7110
+wyst bwynt	US4390
+wyst bwynty faly	US2333
+wyst bynd	US1633
+wyst dy mwynz	US695
+wyst dyrby	GB956
+wyst faly syty	US227
+wyst frankfwrt	US5525
+wyst ghryntsh	US6652
+wyst hafn	US4118
+wyst hatysbwrgh	US6805
+wyst hyfn	US863
+wyst hylz	US7036
+wyst hymstyd	US2802
+wyst jwrdan	US301
+wyst karswn	US2430
+wyst kwfyna	US321
+wyst kwlwmbya	US3203
+wyst kwnkwrd	US6726
+wyst lafayyt	US1084
+wyst lyn	US1960
+wyst mlbwrn	US2546
+wyst myamy	US6773
+wyst rytshland	US3667
+wyst sakramyntw	US907
+wyst sayfyl	US7553
+wyst sbrynghfyld	US1870
+wyst shykaghw	US1901
+wyst synyka	US1099
+wyst warwyk	US1726
+wyst yarmwth	US6736
+wyst ywnyfrsyty blays	US3265
+wysta kalyfrnya	US353
+wysta kalyfwrnya	US353
+wystfyld	US1190
+wysth	US353
+wystlak fylaj	US5282
+wystland	US488
+wystmynstyr	US409
+wystrfyl	US1307
+wystrly	US2926
+wystwwd	US3605
+wystwyghw	US5265
+wystwyjw	US5265
+wystyrfyl	US1307
+wystyrws	SE9
+wyswkwfsk	RU1429
+wyswkwwsk	RU1429
+wyswqh mzwbyyzq	PL523
+wysyka	MK30
+wysyla alaska	US4945
+wysyr	US7260
+wysyw	PT9
+wyszki	PL3868
+wyszkow	PL196
+wysznewe	UA178
+wyszogrod	PL1237
+wyszomierz	DE276
+wyt bark	US5820
+wyt park	US5820
+wyt rydj	US1656
+wyt rydj klradw	US1656
+wyt try	VN23
+wytasary	FI307
+wytbay	GB1006
+wytbsk	BY4
+wytbsq	BY4
+wytby	CA47
+wytegra	RU1384
+wytgra	RU1384
+wyth	TZ78
+wythal awhayw	US2826
+wytham	GB517
+wytheville	US5503
+wytiegra	RU1384
+wytiti	US2650
+wytlsy	GB1039
+wytly hayhts	US7432
+wytly hayts	US7432
+wytly hayts nywywrk	US7432
+wytlysh	DE953
+wytmn masachwst	US3508
+wytmwnd	DE770
+wytmwr lyk	US6483
+wytmwr lyk myshyqan	US6483
+wytn	DE112
+wytnbrg	DE833
+wytnbwrg	DE3098
+wytny	GB452 US1299
+wytny nwada	US1299
+wytnyy nwada	US1299
+wytrnsy	GB1714
+wytry swr sn	FR74
+wytsbrn	DE2633
+wytshwchym	DE1733
+wytshyta	US56
+wytshyta fwlz	US337
+wytsn mrzysayd	GB970
+wytwmbka	US5559
+wytwn	US890
+wytwrya	BR92
+wytwryh	ES17 BR92
+wytwwrth lankashr	GB1767
+wytwy	MM14
+wyty	TZ78
+wytynghyn	CH62
+wytyngn	DE1414
+wytynswyl masachwst	US6285
+wytyr	US441
+wytyshnaw	DE2604
+wytzykwn	CH40
+wyvenhoe	GB1307
+wywak	PG11
+wywbrwyk	BE122
+wywch	FR1252
+wywlnd mysysypy	US6495
+wywmyng	US548
+wywmyng myshygan	US548
+wywmyngh	US5660
+wywmynj	US5660
+wywmynq awhayw	US5337
+wywmynq myshyqan	US548
+wywnhwyh	GB1307
+wywrbn	FR43
+wywrly	US2201
+wywrly myshyqan	US2201
+wywzhwyyf	FR160
+wyya ankhla	AR131
+wyya karlws pas	AR86
+wyya kwnstytwsywn	AR129
+wyya marya	AR60
+wyya mrsds	AR56
+wyyk wylyyj tkzas	US7142
+wyyl	US7152
+wyylyzqh	PL286
+wyyn	US3037
+wyynan	CN152
+wyynhyym	DE295
+wyyntysynkw dy mayw	AR243
+wyynzbwrw wrjynya	US2449
+wyyqw	US235
+wyyr nywhmpshayr	US5248
+wyyra ayst	US4460
+wyyra ayst flwryda	US4460
+wyyrwswb	PL545
+wyysnpls	DE375
+wyysnzh	DE255
+wyyt hwl	US7395
+wyyt plyyns	US798
+wyywfransh swr sywn	FR274
+wyzh	TR558
+wyzh mrsds	AR56
+wyzh mryh	AR60
+wyzlkh	DE552
+wyzmwr	DE1307
+wyzp	NL261
+wyzr aydahw	US7260
+wyzyth	US56
+wyzyw	PT9
+wyłkowyszki	LT53
+wzgorze mickiewicza	PL1405
+wzl	DE177
+wzla	IT1983
+wzlyngn	DE398
+wznard	US126
+wznsnsk	UA221
+wzt albany nywywrk	US395
+wzt bwntyfwl ywta	US7110
+wzt hawn ywta	US4118
+wzt hlna arkanzas	US5719
+wzt hyls nywywrk	US7036
+wzt myamy flwryda	US6773
+wzt pwynt ywta	US4585
+wzt rwksbwry	US1713
+wztmr nywywrk	US5954
+wztmynztr kwlwradw	US279
+wztwn masachwst	US4175
+wzyr abad	PK78
+wzyrabad	PK78
+wzyrabad pakstan	PK78
+wzyrkwprw	TR314
+władykaukaz	RU64
+władymir	RU50
+władysławow	PL1863
+władysławowo	PL367
+władywostok	RU26
+włochy	PL147
+włocławek	PL39
+włodawa	PL408
+włodowice	PL2268
+włodzimierz	RU50
+włosienica	PL2018
+włoszakowice	PL1099
+włoszczowa	PL475
+włoszczowo	PL475
+wœlfling les sarreguemines	FR12771

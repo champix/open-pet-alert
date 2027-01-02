@@ -1,0 +1,7893 @@
+o aaiun	EH1
+o arad	RO18
+o barco	ES800
+o barco de valdeorras	ES800
+o ben slimane	MA65
+o cairo	EG1
+o carballino	ES779
+o ceja	IT2036
+o ch'eng	CN488
+o ch'eng hsien	CN488
+o chi na ch'i	CN2045
+o cho dua	VN231
+o eonjeubeoleo	US785
+o erh ku na ch'i	CN916
+o erh ku na tso ch'i	CN916
+o erh ku na yu ch'i	CN1400
+o fina	IT1116
+o goa	IN6355
+o grove	ES939
+o hai	CN456
+o hai chhi	CN456
+o havre	FR15
+o hecske	HU189
+o incio	ES2174
+o k'en hu tu ko	CN2051
+o klehr	US631
+o kler	US631
+o kleras	US631
+o kubo	JP647
+o lai	TW79
+o lun ch'un tsu tzu chih ch'i	CN1103
+o lun ch'un tzu chih ch'i	CN1103
+o mei	TW80
+o mei chuang	TW80
+o mei hsiang	TW80
+o min	CN1178
+o min ho shih	CN1178
+o min hsien	CN1178
+o mon	VN114
+o mu hsien	CN619
+o muong	MO1
+o nguong	CN337
+o paramo	ES2431
+o petervaradja	RS3
+o pireo	GR4
+o porrino	ES640
+o rosal	ES1295
+o sanuki	JP1451
+o swa gatch	US4423
+o swe gatch ie	US4423
+o tso ch'i	CN916
+o warino	JP1534
+o yirora	US3249
+o zanuki	JP1451
+o' valley	IN2770
+o'ahigoya	BF5
+o'brien	US21575
+o'connor	AU1378
+o'connor parkview	CA421
+o'donnell	US18439
+o'donnell heights	US17156
+o'eso	CG7
+o'fallon	US464
+o'fallon station	US464
+o'falon	US1791
+o'fehlan	US1791
+o'fellon	US1791
+o'guz	AZ117
+o'halloran hill	AU2517
+o'iladela	US1582
+o'inkara	CA620
+o'leary	CA3209
+o'leary's	CA1569
+o'malley	AU3897
+o'neill	US9102
+o'phalona	US1791
+o'phyalana	US1791
+o'ral	KZ8
+o'rtaovul	UZ116
+o'rumchi	CN41
+o'sh	KG2
+o'shean's view	US2669
+o'sullivan beach	AU3057
+o'uleda jelala	DZ79
+o'uleda jellala	DZ79
+o'ungani	YT16
+o'zgan	KG6
+o.c.l. industrial township	IN7013
+oa=eakenshuvuikku	DE487
+oabling	DE966
+oacalco	MX3325
+oachaka	MX83
+oachaka nte chouares	MX83
+oachira	IN2117
+oadar temsia	MA116
+oadby	GB542
+oaggiano	IT1554
+oagsaka	MX83
+oahaka	MX83
+oak bay	CA438
+oak bluffs	US8928
+oak brook	US5511
+oak city	US20144
+oak cliff place	US13106
+oak creek	US1450
+oak flats	AU1116
+oak forest	US1854
+oak glen	US19997
+oak grouv	US5323
+oak grove	US3104
+oak grove cdp	US4595
+oak grove heights	US17010
+oak harbor	US2327
+oak hill	US1519
+oak hill park	US6114
+oak hills	US4280
+oak hills place	US5467
+oak island	US5825
+oak lawn	US825
+oak leaf	US14857
+oak level	US18005
+oak neck	US6255
+oak park	US923 AU1196
+oak park heights	US7728
+oak point	US9528
+oak ridge	US923
+oak ridge north	US9829
+oak run	US21028
+oak trail shores	US10568
+oak valley	US9326
+oak view	US4763
+oakalla	CA2573
+oakbank	CA1361 AU4141
+oakboro	US12861
+oakbrook	US5049
+oakbrook terrace	US11974
+oakdale	US1853 AU3062
+oakdale station	US5575
+oakdehjl	US1853
+oakden	AU1963
+oakdowns	AU3356
+oakengates	GB1403
+oakenshawe	US17162
+oakes	US13119
+oakey	AU1585
+oakfield	US13267
+oakford	AU2529
+oakglen	ZA566
+oakhaka	MX83
+oakhaka de khuares	MX83
+oakhakae de khuares	MX83
+oakham	GB1180 US13485
+oakharbor	US2327
+oakhill	GB4566 US5491
+oakhurst	AU1008 US8645
+oaki	JP174
+oakington	GB3373
+oakland	US52
+oakland city	US11298
+oakland i california	US52
+oakland park	US1108
+oaklands	CA985
+oaklands park	AU1897
+oaklawn	US825
+oakleaf plantation	US2586
+oaklee	US18790
+oakleigh	AU789
+oakleigh east	AU1135
+oakleigh south	AU639
+oakley	ZA366 US1257 GB2675
+oaklyn	US8652
+oakman	US18822
+oakmere	GB5765
+oakmont	US6469
+oakmount	CA3007
+oakport	US14779
+oakridge	CA576 US9751
+oaksaka de khuarez	MX83
+oaksey	GB5222
+oakstepek	MX1326
+oakton	US1497
+oaktown	US20404
+oakura	NZ545
+oakville	CA27 US1404 AU2971
+oakvud	US5037
+oakwood	GB992 US4350
+oakwood hills	US12297
+oakwood village	CA373
+oalewyne	FR497
+oalst	BE17
+oamaru	NZ72
+oamde	DE226
+oami	JP544
+oamishirasato	JP602
+oancea	RO3110
+oanh ca	TW33
+oani	KM8
+oantu	RO4277
+oaqui	PH3767
+oar	RO3163
+oarai	JP1263
+oarda	RO2389
+oarelbeke	BE97
+oarja	RO2282
+oarja sat	RO1879
+oarta de jos	RO3374
+oarta de sus	RO5438
+oas	PH237
+oase siwa	EG218
+oasi di lmaia	LY62
+oasis	MX2708 US6179
+oasis station	US6179
+oatfield	US3752
+oatfield cdp	US3752
+oatlands	AU1336
+oatley	AU596
+oaxaca	MX83
+oaxaca by	MX83
+oaxaca city	MX83
+oaxaca de juarez	MX83
+oaxaka de juarez	MX83
+oaxaka de xuares	MX83
+oaxaquillas	MX9030
+oaxtepec	MX1326
+oazebroeke	FR424
+ob'	RU772
+oba	TR284
+oba=meruren	DE2703
+oba=ramushutatto	DE1118
+obaammagau	DE2943
+obad	RO6854
+obading	DE3070
+obagaji	NG791
+obaghan	KZ326
+obagyuntsuburuku	DE2541
+obahauzen	DE43
+obaix	BE1356
+obaka	DJ7
+obakoey	TR284
+obakottsuau	DE2724
+obakoy	TR284
+obala	CM37
+obalende	NG48
+obama	JP879
+obama chhi	JP879
+obama si	JP879
+oban	FR181 US529 GB1442
+oban'	FR181
+obanadzava	JP1099
+obanajawa si	JP1099
+obanasawa	JP1099
+obanazava	JP1099
+obanazawa	JP1099
+obanazawa chhi	JP1099
+obanderu	US3409
+obando	PH254 CO397
+obane	FR181
+obangede	NG792
+obanhiruzu	US2331
+obano	ID5990
+obanos	ES3290
+obanyu	FR181
+obanzh	BE226
+obar	IR640
+obar bhrothaig	GB549
+obar dheathain	GB42
+obara	JP1841
+obara'oyarta	AT133
+obarandopaku	US151
+obarike ito	NG793
+obarin	US5375
+obarseni	RO4477
+obarsia	RO6026
+obarsia closani	RO7120
+obarsia de camp	RO5072
+obas	PE1996
+obaschleissheim	DE1583
+obaschleißheim	DE1583
+obastaffa	DE2343
+obata	JP1392
+obatake	JP1574
+obava	UA3624
+obbia	SO45
+obbicht	NL1159
+obbola	SE509
+obcina ajdovscina	SI27
+obcina bled	SI39
+obcina brezice	SI28
+obcina crnomelj	SI37
+obcina domzale	SI12
+obcina izola	SI15
+obcina jesenice	SI11
+obcina kocevje	SI21
+obcina krsko	SI26
+obcina litija	SI29
+obcina logatec	SI18
+obcina radovljica	SI35
+obcina rogaska slatina	SI40
+obcina sentilj	SI19
+obcina trbovlje	SI9
+obcina zagorje ob savi	SI30
+obdach	AT868
+obdam	NL494
+obdamas	NL494
+obdor	RU435
+obdorsk	RU435
+obdorsr	RU435
+obecnice	CZ1311
+obecse	RS35
+obedisce	HR1033
+obedullaganj	IN2667
+obeh	AF299
+obejo	ES2697
+obeleubillie	FR88
+obeliai	LT126
+obelobel	ID5991
+obena	FR782
+obenheim	FR7250
+obenlo	DK63
+obenro	DK63
+obeohaujen	DE43
+obeollaendeupakeu	US151
+obeon	US529
+obeondeil	US6160
+obeonhilseu	US2331
+ober	FR934
+ober florsheim	DE7135
+ober grafendorf	AT328
+ober hilbersheim	DE7805
+ober hoeri	CH1790
+ober hori	CH1790
+ober kostenz	DE10857
+ober laibach	SI20
+ober merlen	DE2703
+ober mjorlen	DE2703
+ober moerlen	DE2703
+ober morlen	DE2703
+ober ohringen	CH1613
+ober olm	DE3527
+ober peilau	PL626
+ober pocernitz	CZ132
+ober ramshtadt	DE1118
+ober ramshtat	DE1118
+ober ramstadt	DE1118
+ober salzbrunn	PL710
+ober saulheim	DE2301
+ober siggental	CH214
+ober urdorf	CH188
+ober uster	CH347
+obera	AR107
+oberahr	DE9579
+oberaich	AT2297
+oberalben	DE10877
+oberalm	AT287
+oberamergau	DE2943
+oberammergau	DE2943
+oberanven	LU139
+oberarnbach	DE10292
+oberasbach	DE987
+oberasbakh	DE987
+oberasbax	DE987
+oberau	AT618 DE11932
+oberaudorf	DE3224
+oberaula	DE3979
+oberavarata	AT133
+oberavarta	AT133
+oberbachheim	DE11066
+oberbairing	AT2515
+oberbalm	CH1473
+oberbergkirchen	DE6124
+oberbettingen	DE8890
+oberbiel	DE4634
+oberbillig	DE8305
+oberbipp	CH1072
+oberbodnitz	DE10820
+oberboesa	DE10416
+oberboihingen	DE2906
+oberboikhingen	DE2906
+oberbojgingen	DE2906
+oberbojkhingen	DE2906
+oberbosa	DE10416
+oberboyxingen	DE2906
+oberbrombach	DE9932
+oberbronn	FR6258
+oberbuchsiten	CH917
+oberburg	CH614
+obercorn	LU34
+obercunnersdorf	DE5168
+oberdachstetten	DE5948
+oberderdingen	DE1706
+oberdiebach	DE8047
+oberdiessbach	CH624
+oberding	DE3070
+oberdischingen	DE5503
+oberdolling	DE11933
+oberdorf	CH772 FR13522
+oberdorf am hochegg	AT2632
+oberdorf andervenne	DE7994
+oberdorf im burgenland	AT1426
+oberdorla	DE5103
+oberdrauburg	AT2747
+oberdreis	DE8060
+oberdresselndorf	DE8685
+oberduernten	CH1776
+oberdurenbach	DE9343
+oberdurnten	CH1776
+obere fellach	AT1720
+obere klaus	AT1401
+obere warnow	DE11934
+oberegg	CH910
+oberehe stroheich	DE10554
+oberehnheim	FR854
+oberelbert	DE7493
+oberellen	DE8085
+oberelsbach	DE4412
+oberelz	DE11279
+oberembrach	CH1620
+oberems	DE8965
+oberengstringen	CH298
+oberengstringen / eggbuehl	CH1479
+oberengstringen / eggbuhl	CH1479
+oberengstringen / kirchweg	CH1389
+oberengstringen / rauchacher	CH1259
+oberengstringen / sonnenberg	CH1057
+oberengstringen / zentrum	CH1163
+oberentfel'den	CH232
+oberentfelden	CH232
+oberentzen	FR14605
+obererbach	DE9595
+oberfeistritz	AT1818
+oberfell	DE7203
+oberfikhtakh	DE3108
+oberfischbach	DE11280
+obergaenserndorf	AT1996
+obergaeu	AT980
+obergakhing	DE1407
+oberganserndorf	AT1996
+obergau	AT980
+obergauzen	DE43
+obergauzen rajngauzen	DE1869
+obergebra	DE8111
+obergeckler	DE11307
+obergen villa	MX23
+obergincburg	DE2541
+obergjuncburg	DE2541
+oberglatt	CH508
+oberglatt / bahnhofquartier	CH1126
+oberglatt / bellen grafschaft	CH1490
+oberglatt / oberglatt (dorfkern)	CH1095
+oberglogau	PL701
+obergosgen	CH827
+obergriesbach	DE5436
+obergrochlitz	DE8966
+obergroningen	DE10230
+obergruenburg	AT1888
+obergrunburg	AT1888
+oberguenzburg	DE2541
+obergum	NL1238
+obergunzburg	DE2541
+obergurig	DE5008
+oberhaag	AT2059
+oberhaching	DE1407
+oberhaching bei muenchen	DE1407
+oberhaching bei munchen	DE1407
+oberhaid	AT221 DE3248
+oberhain	DE8529
+oberhambach	DE10763
+oberharmersbach	DE4779
+oberhart	AT1376
+oberhaslach	FR5965
+oberhasli / birch	CH1463
+oberhausbergen	FR2183
+oberhausen	DE43 AT554
+oberhausen an der appel	DE11299
+oberhausen rheinhausen	DE1869
+oberhauzen	DE43
+oberhauzenas	DE43
+oberhauzene	DE43
+oberhauzeni	DE43
+oberhaxing	DE1407
+oberhehenfeld	AT1560
+oberheimbach	DE8939
+oberheldrungen	DE7813
+oberhelfenschwil	CH1137
+oberhergheim	FR7938
+oberhittnau	CH1761
+oberhof	CH1870 DE6128
+oberhofen am irrsee	AT2917
+oberhofen im inntal	AT677
+oberhoffen sur moder	FR3227
+oberhollabrunn	AT140
+oberhomburg	FR1049
+oberhonnefeld gierend	DE7767
+oberhosenbach	DE11419
+oberhuenigen	CH1871
+oberhunigen	CH1871
+oberiberg	CH1517
+oberickelsheim	DE8910
+oberirsen	DE8718
+oberjettingen	DE3914
+oberkail	DE9454
+oberkassel	DE2389
+oberkempten	CH1430
+oberkhakhing	DE1407
+oberkhauzen	DE43
+oberkhauzen rajnakhauzen	DE1869
+oberkhauzen rajnkhauzen	DE1869
+oberkirch	CH560 DE819
+oberkirkh	DE819
+oberkirn	DE10525
+oberkocau	DE2724
+oberkochen	DE2063
+oberkokhen	DE2063
+oberkotcau	DE2724
+oberkotzau	DE2724
+oberkrimml	AT2518
+oberkulm	CH1872
+oberkurzheim	AT2980
+oberlahr	DE8745
+oberlangen	DE8027
+oberlangenberg	AT2414
+oberlangkampfen	AT1330
+oberlascheid	DE11436
+oberlasisk	PL239
+oberlauch	DE11632
+oberlazisk	PL239
+oberle	US5375
+oberleichtersbach	DE5401
+oberletzen	AT2355
+oberleuken	DE9193
+oberleutensdorf	CZ77
+oberlichtenau	DE6298
+oberlienz	AT1536
+oberlin	US5375
+oberlodla	DE9408
+oberloedla	DE9408
+oberloisdorf	AT1657
+oberlungvic	DE2452
+oberlungvica	DE2452
+oberlungwitz	DE2452
+oberlunkhofen	CH890
+obermaiselstein	DE7830
+obermarchtal	DE6926
+obermassfeld grimmenthal	DE6890
+obermaßfeld grimmenthal	DE6890
+obermehler	DE7574
+obermeilen	CH623
+obermeitingen	DE6173
+obermichelbach	DE4413
+obermieming	AT855
+obermillstatt	AT2293
+obermodern zutzendorf	FR6151
+obermoschel	DE7147
+obern	US529
+obern gills	US2331
+obern gresham	US1078
+obern khills	US2331
+obern khils	US2331
+obernai	FR854
+obernalb	AT2452
+obernau	DE11420
+obernbeck	DE2520
+obernberg am brenner	AT2702
+obernberg am inn	AT777
+obernbreit	DE5757
+obernburg	DE1975
+obernburg am main	DE1975
+obernburg am majn	DE1975
+obernburg na majne	DE1975
+obernburg na majni	DE1975
+oberndejl	US3409
+oberndorf	AT177 DE1163
+oberndorf an der melk	AT425
+oberndorf baj zal'cburg	AT177
+oberndorf baj zalcburg	AT177
+oberndorf bei salzburg	AT177
+oberndorf bei schwanenstadt	AT2014
+oberndorf in der ebene	AT655
+oberndorf in tirol	AT567
+oberndorf zal'cburg	AT177
+oberne	FR854
+oberneisen	DE11937
+oberneuberg	AT1921
+oberneukirchen	AT1120 DE8480
+obernfeld	DE7678
+obernheim	DE6269
+obernheim kirchenarnbach	DE5756
+obernhof	DE10296
+obernholz	DE7958
+obernigk	PL556
+obernkirchen	DE1766
+obernkirkhen	DE1766
+obernzell	DE3726
+obernzenn	DE4650
+oberofflingen	DE10764
+oberon	AU2123
+oberonz	CH1448
+oberoppurg	DE11178
+oberostendorf	DE6927
+oberotterbach	DE6906
+oberottmarshausen	DE6087
+oberperfuss	AT385
+oberpetersdorf	AT2274
+oberpframmern	DE5259
+oberpierscheid	DE10453
+oberpiesting	AT2162
+oberpleichfeld	DE7564
+oberpleis	DE3455
+oberpoellnitz	DE9908
+oberpollnitz	DE9908
+oberporing	DE7270
+oberpremstaetten	AT935
+oberpremstatten	AT935
+oberpuchenau	AT2483
+oberpullendorf	AT627
+oberraden	DE9252
+oberradlberg	AT2575
+oberreichenbach	DE4457
+oberreidenbach	DE9274
+oberreissen	DE11184
+oberreißen	DE11184
+oberrettenbach	AT2835
+oberreute	DE6244
+oberricklingen	DE1689
+oberried	CH229 DE4477
+oberrieden	CH401 DE6984
+oberrieden / berg	CH859
+oberrieden / mitte	CH918
+oberrieden / see	CH1668
+oberriet	CH229
+oberriet sg	CH229
+oberriexingen	DE4352
+oberrit	CH229
+oberroblingen	DE5983
+oberrod	DE8811
+oberroeblingen	DE5983
+oberroeppisch	DE9422
+oberrohrbach	AT1602
+oberrohrdorf	CH451
+oberroppisch	DE9422
+oberrossbach	DE9747
+oberrossla	DE8644
+oberrot	DE3811
+oberroth	DE8427
+oberrotweil	DE6174
+oberroßbach	DE9747
+oberroßla	DE8644
+oberruti	CH1164
+obersaasheim	FR10268
+obersaifen	AT1683
+obersaxen	CH1540
+oberschaeffolsheim	FR4786
+oberschauersberg	AT2210
+oberschefflenz	DE6372
+oberscheidweiler	DE11167
+oberscheinfeld	DE6785
+oberschleissheim	DE1583
+oberschleißheim	DE1583
+oberschlettenbach	DE11452
+oberschneiding	DE4595
+oberschockl	AT1785
+oberschoeckl	AT1785
+oberschoena	DE3774
+oberschoenau	DE8018
+oberschoeneweide	DE679
+oberschona	DE3774
+oberschonau	DE8018
+oberschonegg	DE7821
+oberschoneweide	DE679
+oberschrot	CH1282
+oberschuetzen	AT1174
+oberschutzen	AT1174
+oberschwarzach	DE6539
+oberschweinbach	DE6425
+obersdorf	AT826 DE9825
+oberseifersdorf	DE7530
+obershlajskhajm	DE1583
+obershljajsgajm	DE1583
+obershtaufen	DE2343
+obersiebenbrunn	AT751
+obersiggenthal	CH214
+obersimten	DE9090
+obersinn	DE7581
+oberslayshaym	DE1583
+obersochering	DE6479
+obersontheim	DE3197
+oberst brandsen	AR237
+oberst vidal	AR502
+oberstadion	DE6217
+oberstadt	DE10360
+oberstadtfeld	DE9245
+oberstammheim	CH1458
+oberstaufen	DE2343
+oberstaufenbach	DE10869
+oberstdorf	DE1897
+oberstedem	DE11602
+obersteinebach	DE10928
+oberstenfel'd	DE2125
+oberstenfeld	DE2125
+oberstorcha	AT2951
+oberstrass	CH169 AT1420
+oberstraß	AT1420
+oberstreit	DE10941
+oberstreu	DE6009
+obersulz	AT2200
+obersulzen	DE9969
+obersussbach	DE6027
+obersußbach	DE6027
+obertaufkirchen	DE4945
+oberteuringen	DE3444
+oberthal	DE2505
+oberthulba	DE3043
+obertiefenbach	DE10463
+obertilliach	AT2625
+obertraubling	DE2378
+obertraun	AT2151
+obertressen	AT2123
+obertrubach	DE5262
+obertrum am see	AT284
+obertsgauzen	DE621
+obertshausen	DE621
+obertskhauzen	DE621
+obertul'ba	DE3043
+obertulba	DE3043
+obertyn	UA1618
+oberucvil'	CH311
+oberujan'vuiru	FR872
+oberune	FR854
+oberunkiruhyen	DE1766
+oberurff schiffelborn	DE9658
+oberurito	CH229
+oberurnen	CH874
+oberursel	DE263
+oberusutodorufu	DE1897
+oberutsuhauzen	DE621
+oberuvuirie	FR88
+oberuwaruto	AT133
+oberuzwil	CH311
+obervart	AT133
+obervellach	AT2087
+oberviechtach	DE3108
+obervikhtakh	DE3108
+obervil'	CH159
+obervil'e	FR88
+obervilije	FR88
+obervogau	AT1438
+oberwagram	AT242
+oberwallmenach	DE11150
+oberwaltersdorf	AT206
+oberwambach	DE10278
+oberwang	AT2068
+oberwart	AT133
+oberweg	AT2022
+oberweid	DE9568
+oberweiler	DE11410
+oberweiler im tal	DE11938
+oberweiler tiefenbach	DE10772
+oberweimar	DE2713
+oberweimar/ehringsdorf	DE2713
+oberweis	DE9627
+oberweissbach	DE6076
+oberweißbach	DE6076
+oberweningen	CH1407
+oberwesel	DE4264
+oberwiera	DE7027
+oberwies	DE11236
+oberwiesen	DE10182
+oberwikow	RO138
+oberwil	CH159
+oberwil bl	CH159
+oberwinterthur (kreis 2)	CH79
+oberwinterthur (kreis 2) / grueze	CH1733
+oberwinterthur (kreis 2) / gruze	CH1733
+oberwinterthur (kreis 2) / guggenbuehl	CH328
+oberwinterthur (kreis 2) / guggenbuhl	CH328
+oberwinterthur (kreis 2) / hegi	CH1026
+oberwinterthur (kreis 2) / hegmatten	CH1493
+oberwinterthur (kreis 2) / talacker	CH329
+oberwinterthur (kreis 2) / zinzikon	CH903
+oberwoelbling	AT1200
+oberwoelz stadt	AT2656
+oberwoerresbach	DE11336
+oberwolbling	AT1200
+oberwolfach	DE4575
+oberwolz stadt	AT2656
+oberworresbach	DE11336
+oberzeiring	AT2164
+oberzent	DE1757
+oberzhanvil'	FR872
+oberziggental'	CH214
+oberzissen	DE7504
+obesenyo	RO598
+obesi	ID5992
+obessenyo	RO598
+obetim	NG227
+obetz	US7786
+obeuninseukeu	RU191
+obfelden	CH446
+obfelden / bickwil	CH1569
+obfelden / oberlunnern	CH1280
+obfelden / toussen	CH1246
+obhausen	DE5579
+obhi'edo	US1300
+obi	NG794 FR1309
+obiariku	NG327
+obiaruku	NG327
+obiaruku quarters	NG327
+obibiro	JP171
+obid	SK577
+obidos	PT245 BR741
+obidus	BR741
+obiduseu	PT245
+obidush	PT245
+obie	CI859
+obiedo	ES28
+obies	FR13460
+obigarm	TJ54
+obigies	BE2137
+obihilo si	JP171
+obihiro	JP171
+obihiro chhi	JP171
+obije	FR1993
+obijer	FR934
+obikhiro	JP171
+obikiik	TJ96
+obila	ES171
+obilic	XK23
+obiliq	XK23
+obin'i sjur ner	FR1744
+obing	DE3664
+obini sir ner	FR1744
+obini=shuru=neru	FR1744
+obion	US16488
+obiozara	NG795
+obiracho	JP1947
+obiralovka	RU143
+obispo	MX11233
+obispo trejo	AR908
+obispos	VE211
+obisquahassit	US4121
+obita	JP629
+obitichne	UA1023
+obitochne	UA499
+obitochnoe	UA1023
+obitochnoye	UA1023
+obitotchne	UA499
+objat	FR2914
+objazda	PL2824
+objezierze	PL2951
+obju	SE218
+oblarn	AT1373
+oblegorek	PL2751
+oblesevo	MK72
+obligado	PY54
+oblin	IL119
+obliswskaja	RU1619
+oblivskaja	RU1619
+oblivskaya	RU1619
+oblong	US14584
+obluch'e	RU1890
+obluch'ye	RU1890
+oblustschje	RU1890
+oblutsje	RU1890
+obnins'k	RU191
+obninsk	RU191
+obninskas	RU191
+obo	CF35 CN10305
+obo izaquente	ST29
+oboase	GH9
+obock	DJ7
+obodivka	UA1433
+obodnica donja	BA265
+obodon	IR42
+obodroupa	CI1668
+oboga	RO1371
+obojan	RU1154
+obojan'	RU1154
+obojany	RU1154
+obok	DJ7
+obokas	DJ7
+obolensk	RU2617
+obollo afor	NG796
+obolo eke	NG476
+obolo eke (1)	NG476
+obolon	UA29
+obolon district	UA29
+obolon raion	UA29
+obolon rayon	UA29
+obolon'	UA29
+obolongo	ST28
+obolons'kij rajon	UA29
+obolonskyi district	UA29
+obolonskyi raion	UA29
+obolonskyi rayon	UA29
+obolonskyy raion	UA29
+obolonskyy rayon	UA29
+obolonszkij keruelet	UA29
+obolonszkij kerulet	UA29
+obon	FR414 ES6489
+obon'nu	FR414
+obonas	SE1143
+obonema	NG163
+obong	PH1220
+obonn	FR414
+obonoma	NG163
+obor hangayin	MN10
+obor khangai	MN10
+obora	PL1657
+oboriste	CZ2502
+oborne	GB5766
+obornik	PL302
+oborniki	PL302
+oborniki shl'ons'ki	PL556
+oborniki slaskie	PL556
+oborniki sljonske	PL556
+oborniki slonski	PL556
+oborniki slonskje	PL556
+oboroceni	RO4806
+oboron de qu	UA29
+oborovo	HR579
+oborzany	PL3679
+oboukhiv	UA230
+oboukhivka	UA618
+obourg	BE763
+oboyan'	RU1154
+obra	IN985
+obraje de ixtla	MX9506
+obrajuelo	MX3012
+obratan	CZ1883
+obrazow	PL3683
+obregon	MX67
+obreja	RO1668
+obrejita	RO3437
+obrenovac	RS48
+obrenovacas	RS48
+obrez	SI520
+obria	GR235
+obrigheim	DE2962
+obristvi	CZ1518
+obritz	AT2357
+obrnice	CZ782
+obrogen villa	MX23
+obroshyne	UA1197
+obrouayo	CI304
+obrovac	RS164 HR655
+obrovac sinjski	HR653
+obrowo	PL2077
+obrsani	MK192
+obruchevo	RU251
+obruk	TR4103
+obrya	GR235
+obryte	PL2780
+obrzycko	PL1460
+observatoire	FR42
+obsharovka	RU2456
+obshhina aksakovo	BG109
+obshhina benito khuares	MX1589
+obshhina berkovica	BG56
+obshhina san lorenso kuautenko	MX1162
+obshhina tervel	BG111
+obshhina trojan	BG41
+obsjarovka	RU2456
+obsteig	AT928
+obstina berkovica	BG56
+obsza	PL2905
+obu	JP313
+obu chhi	JP313
+obu si	JP313
+obuase	GH9
+obuasi	GH9
+obuasis	GH9
+obuassi	GH9
+obubra	NG306
+obuchi	JP1473
+obuchiv	UA230
+obuchiw	UA230
+obuchow	UA230
+obuda	HU62
+obuda bekasmegyer	HU11
+obudovac	BA226
+obudu	NG229
+obuh'iv	UA230
+obuhiv	UA230
+obuhiva	UA230
+obuhov	UA230
+obuk	DJ7
+obukhiv	UA230
+obukhivka	UA618
+obukhov	UA230
+obukhovka	UA618
+obukhovo	RU464
+obukhovskoye	RU4233
+obuna	FR782
+obuninsuku	RU191
+oburden	FR662
+oburn	US1933
+oburn khils	US2331
+obuse	JP1462
+obuxov	UA230
+obyce	SK477
+obytichne	UA1023
+obzhyle	UA3932
+obzor	BG241
+oc eo	VN223
+ocakiv	UA428
+ocakiva	UA428
+ocakivas	UA428
+ocakiw	UA428
+ocakli	TR1846
+ocaklı	TR1846
+ocakotte	IN965
+ocakov	UA428
+ocala	US801
+ocamonte	CO976
+ocampo	AR278 MX1428 PH2807
+ocana	CO56 PH553 PE1022 ES1198
+ocara	BR1547
+ocaucu	BR4702
+occagnes	FR14406
+occagno	IT7581
+occapogue	US3776
+occasian	US3725
+occasion	US3725
+occhieppo inferiore	IT2612
+occhieppo superiore	IT3753
+occhiobello	IT4355
+occidental	US16251
+occidente (san francisco)	MX7110
+occidente 4ta. seccion	MX7331
+occimiano	IT6089
+occold	GB5256
+occoquan	US16783
+oceac	UA428
+ocean acres	US3193
+ocean beach	AU3969 US6947
+ocean bluff brant rock	US7599
+ocean city	VN188 US4274
+ocean drive in	ZA930
+ocean gate	US12469
+ocean grove	AU350 US9540
+ocean isle beach	US20450
+ocean park	VN188 US13981
+ocean pines	US4164
+ocean point	US6301
+ocean pointe	US5370
+ocean reef	AU899
+ocean ridge	US12782
+ocean shores	AU1461 US6953
+ocean side	US162
+ocean springs	US2968
+ocean view	US2669 AU3987
+oceana	US15210
+oceanic	US6163
+oceanlake	US5273
+oceano	US5952
+oceanport	US6928
+oceanside	US162
+oceanville	US1621
+ocelota	MX6492
+ocelotlan	SV11
+ocentejo	ES6859
+och	KG2
+och'amch'ire	GE52
+ocha	HU231
+ocha ryjas	JM8
+ochaby	PL1573
+ochagavia	ES3741
+ochakan	AM77
+ochakiv	UA428
+ochakov	UA428
+ochakovo	RU179
+ochakovo matveevskoe	RU179
+ochakovo matveyevskoye	RU179
+ochamchira	GE52
+ochamchire	GE52
+ochamentona	GB1513
+ochamps	BE1607
+ochanado	PH3172
+ochanduri	ES6430
+ochansk	RU1868
+ochard khoums	US7378
+oche	DE31
+ochemchiri	GE52
+ochemchiry	GE52
+ochemechiri	GE52
+ocheon	KR262
+ocher	RU1079
+ocheretnya	UA3990
+ocheretuvate	UA4021
+ocheretyne	UA1225
+ochi	JP1781
+ochi cho	JP1781
+ochiai	RU1298
+ochiltree	GB3895
+ochimbingve	NA28
+ochira	IN2117
+ochiuri	RO6686
+ochivarongo	NA8
+ochiwarongo	NA8
+ochjor	RU1079
+ochkhamuri	GE89
+ochla	PL1937
+ochlenberg	CH1670
+ochlocknee	US3532
+ocho de enero	MX4937
+ocho rios	JM8
+ochobo	NG398
+ochobu	NG398
+ochock	RU2497
+ochodnica	SK388
+ochodza	PL3221
+ochojno	PL2015
+ochomitas	MX15910
+ochonga	PE827
+ochota	PL57
+ochotium	RU2497
+ochotnica dolna	PL1535
+ochotnica gorna	PL1536
+ochotsk	RU2497
+ochoz u brna	CZ998
+ochrid	MK12
+ochrida	MK12
+ochridas	MK12
+ochryda	MK12
+ochsenfurt	DE1551
+ochsenhausen	DE1963
+ochsenwerder	DE4380
+ochten	NL693
+ochtendung	DE3007
+ochtersum	DE11939
+ochtmersleben	DE9558
+ochtrup	DE863
+ochtyrka	UA163
+ochusjob	MX6526
+ocilla	US9471
+ocina de sus	RO3605
+ociogi	RO4958
+ocivarongas	NA8
+ockelbo	SE427
+ockenfels	DE7399
+ockenheim	DE5104
+ockero	SE370
+ockession	US3725
+ockfen	DE9200
+ockholm	DE10563
+ockley	GB5002
+ocklockney	US3532
+ockmulgee	US4027
+ocland	RO3382
+ocle pychard	GB5767
+ocna de fier	RO5218
+ocna de jos	RO2951
+ocna de sus	RO3313
+ocna dejului	RO2386
+ocna mures	RO128
+ocna muresului	RO128
+ocna sibiului	RO1157
+ocna sugatag	RO1118
+ocnita	MD50 RO1030
+oco	ES6482
+ocoapa	MX10222
+ocobamba	PE636
+ococh	MX7276
+ococoposa	US5299
+ococoposo	US5299
+ocoee	US1132
+ocola	US801
+ocolis	RO4919
+ocolna	RO3459
+ocomantla	MX15760
+ocon	ES4376
+ocona	PE1998
+oconahua	MX3840
+ocongate	PE1997
+oconomowoc	US3157
+oconomowoc lake	US20277
+oconto	US8075
+oconto falls	US10429
+ocoposa	US5299
+ocopulco	MX2713
+ocoruro	PE1594
+ocos	GT216
+ocosingo	MX258
+ocota	MX9660
+ocotal	NI17
+ocotal (ciudad)	NI17
+ocotal chico	MX8349
+ocote paulino	HN285
+ocotempa (barrio primero)	MX10497
+ocotepec	MX1682
+ocotepec de morelos	MX15431
+ocotepeque	HN113
+ocotequila	MX7838
+ocotillo	MX8065
+ocotitlan	MX1416
+ocotito	MX1338
+ocotlamanic	MX7773
+ocotlan	MX165
+ocotlan de betancourt	MX3128
+ocotlan de morelos	MX641
+ocotlan de venustiano carranza	MX5443
+ocotlan tepatlaxco	MX12833
+ocoto alto	PE451
+ocoto bajo	PE1143
+ocoxaltepec	MX6459
+ocoy	PH2502
+ocoyo	PE1547
+ocoyoacac	MX394
+ocoyotepec (ocoyotepec centro)	MX12394
+ocozocoautla	MX274
+ocozocoautla de espinosa	MX274
+ocozocuautla	MX274
+ocozotepec	MX2735
+ocpaco	MX10084
+ocquier	BE2029
+ocracoke	US17334
+ocracu	RO6392
+ocrida	MK12
+ocros	PE558
+ocsa	HU231
+ocseny	HU729
+ocsod	HU505
+octaviano lopez	MX4052
+octavio paz	MX7675
+octeville	FR611
+octeville sur mer	FR2096
+octeyuco dos mil	MX7447
+october 6	EG21
+octombrie rosu	MD278
+octopan	MX732
+octujub o campeche	MX13864
+ocu	JP74 PA79
+ocuapan	MX3135
+ocucaje	PE1999
+ocuilan de arteaga	MX4425
+ocuiltzapoyo	MX8195
+ocuituco	MX1887
+ocuituco (acuituco)	MX11829
+ocuki	JP1015
+oculto	PY65
+ocumare	VE39
+ocumare de la costa	VE341
+ocumare del tuy	VE39
+ocumicho	MX2620
+ocurio	MX7185
+ocuviri	PE572
+oczakow	UA428
+od	IN2618
+od spasson' vele	RU1406
+oda	GH37 NG144 JP779
+odabasi	TR2011
+odabası	TR2011
+odacho oda	JP779
+odagaon	IN6447
+odai	RO788 JP1547
+odaia bursucani	RO6400
+odaia manolache	RO3140
+odaia turcului	RO3599
+odaile	RO4051
+odaipatti	IN4018
+odaiyakulam	IN4120
+odaki	JP1536
+odakra	SE271
+odala	PH2563
+odalengo grande	IT11817
+odalengo piccolo	IT10987
+odankur	FR669
+odankuru	FR669
+odars	FR12303
+odate	JP423
+odate chhi	JP423
+odate si	JP423
+odauara	JP149
+odavara	JP149
+odawala si	JP149
+odawara	JP149
+odawara chhi	JP149
+odawaracho	JP1572
+odcombe	GB4512
+odda	NO122
+oddanchathiram	IN1974
+oddanchatram	IN1974
+odder	DK81
+odderade	DE10742
+oddur	SO46
+ode	NG144 IN2618
+ode ekiti	NG797
+ode irele	NG798
+odebere	SN113
+odebolt	US17102
+odeborg	SE1203
+odeceixe	PT912
+odeda	NG799
+odehnseh	DK3
+odeleugem	BE61
+odell	GB5768 US11738
+odelzhausen	DE3463
+odem	US11188
+odemira	PT466
+odemis	TR157
+oden le tish	FR1753
+odena	ES1930
+odenas	FR12184
+odenbach	DE8028
+odendaalrus	ZA97
+odendaalrust	ZA97
+odendaals rust	ZA97
+odendaalsrus	ZA97
+odenkam	EE36
+odenkur	FR669
+odensa	DK3
+odensbacken	SE703
+odense	DK3
+odensjo	SE451
+odensjoe	SE451
+odental	DE1108
+odental'	DE1108
+odenthal	DE1108
+odenton	US1360
+odenville	US9043
+oderberg	CZ69 DE4791
+oderen	FR6792
+odergem	BE61
+oderhellen	RO61
+odernheim	DE5852
+odertal	PL400
+oderzo	IT676
+odesa	UA5 US288
+odesa mama	UA5
+odeshog	SE458
+odess	UA5
+odessa	UA5 US288
+odessa osh	UA5
+odessae	UA5
+odesse	UA5
+odesskoe	RU2328
+odesskoje	RU2328
+odesskoye	RU2328
+odessos	BG3 UA5
+odessus	BG3 UA5
+odessza	UA5
+odesti	RO6446
+odeur	BE1709
+odeyubon	US5326
+odi'ena	CI41
+odi'enne	CI41
+odia	CI738
+odiahe	CI4305
+odicon	PH3492
+odien'nu	CI41
+odienne	CI41
+odiham	GB2387
+odijk	NL537
+odiliapeel	NL1387
+odin	US16692
+odinchobo	RU148
+odincova	RU148
+odincovas	RU148
+odincovo	RU148
+odincowo	RU148
+odinse	DK3
+odinsve	DK3
+odintovo	RU148
+odintsovo	RU148
+odinzowo	RU148
+odiong	PH1508
+odiongan	PH1114
+odisheim	DE9414
+odislo	DE655
+odissos	UA5
+odivelas	PT19
+odiyenna	CI41
+odjene	CI41
+odjubon	US5177
+odlabari	IN4354
+odmuchow	PL747
+odnzh	FR1886
+odo ere	NG800
+odobere	SN113
+odobesci	RO312
+odobesti	RO312
+odoev	RU2230
+odogbolu	NG801
+odogue	CI2918
+odogui	CI2016
+odojev	RU2230
+odolanow	PL772
+odolena voda	CZ269
+odolo	IT4287
+odomari	RU578
+odomez	FR9464
+odon	ES4946 US14713
+odong	KH75
+odonga	AU51
+odongk	KH75
+odonzh	FR1886
+odoorn	NL1183
+odoreu	RO858
+odorheiu	RO61
+odorheiu secuiesc	RO61
+odorheiul secuiesc	RO61
+odorheju sekujeskas	RO61
+odorin	SK665
+odorkheju sekuesk	RO61
+odorkheju sekujesk	RO61
+odoro ikpe	NG802
+odos	FR2916
+odot	NG803
+odouein	SO63
+odouponkupehe	GH23
+odoyev	RU2230
+odoyevo	RU2230
+odporyszow	PL2813
+odra	HR155
+odra sisacka	HR772
+odradivka	UA3004
+odradokamyanka	UA1931
+odranci	SI129
+odranski obrez	HR295
+odrau	CZ244
+odrie	AL336
+odrihei	RO6922
+odrin	TR74
+odrowaz	PL2770
+odry	CZ244
+odrzechowa	PL2113
+odrzykon	PL1173
+odrzywol	PL1601
+odrzywoł	PL1601
+odsibiren' osh	RU3
+odsmal	SE693
+odubon	US5177
+oduehjne	SO63
+odugathur	IN5252
+odugattur	IN5252
+odukpani	NG804
+odum	US21554
+odumase krobo	GH121
+odunpazari	TR4104
+odunpazarı	TR4104
+oduponkpehe	GH23
+odweina	SO63
+odweine	SO63
+odweyne	SO63
+odyaha	CI738
+odzaci	RS456
+odzak	BA33
+odzakas	BA33
+odzhak	BA33
+odzhono	IT1310
+odzi	ZW52
+odzihozek	US1168
+odzora	JP1614
+odzu	JP692
+odzun	AM108
+oea	LY1
+oeana	ID5993
+oeba	ID5994
+oebaffok satu	ID5995
+oebai	ID5996
+oebaki	ID5997
+oebatu	ID5998
+oebelo	ID5999
+oebesa	ID6000
+oebisfelde	DE2297
+oeblarn	AT1373
+oebobo	ID6001
+oeboed	ID211
+oebonaes	SE1143
+oebou	ID6002
+oebubun	ID6003
+oebufu	ID6004
+oechlitz	DE9614
+oechsen	DE9042
+oechta	RU203
+oeckeroe	SE370
+oed	AT1741
+oedakra	SE271
+oedatsjny	RU1088
+oedeborg	SE1203
+oedelem	BE570
+oedemis	TR157
+oedenburg	HU33
+oederan	DE2353
+oederanum	DE2353
+oederquart	DE6969
+oedeshoeg	SE458
+oedheim	DE2723
+oednburh	BE430
+oedsmal	SE693
+oedt	AT417
+oedt bei feldbach	AT1935
+oeekam	ID6005
+oefa	RU11
+oefatu	ID6007
+oefau	ID6008
+oefenu	ID6010
+oegdem	TR3702
+oeglitsj	RU554
+oegstgeest	NL180
+oegwan	KR128
+oehala	ID6011
+oehandi utara	ID6012
+oehani	ID6013
+oehaunu	ID6014
+oehling	AT1131
+oehlvehjn	US6638
+oehndorf	AT1738
+oehringen	DE708
+oehumusu	ID6015
+oeiras	PT47 BR1024
+oeiras do para	BR1162
+oejersjoe	SE316
+oek van olland	NL363
+oekabiti	ID6016
+oekamusa	ID6017
+oekefan	ID6018
+oekene	BE1349
+oekeoer mezeoe	UA1036
+oekero	ID6019
+oekiu	ID6020
+oekoermezo	UA588
+oekuu	ID6021
+oelaba	ID6022
+oelamasi	ID6023
+oelan oede	RU49
+oelbanu	ID6024
+oelbiteno	ID6025
+oelbronn duerrn	DE3866
+oelcek	TR3038
+oelde	DE513
+oele	ID6026
+oelebeulo	SE6
+oelegem	BE699
+oelem	BE570
+oeleno	ID6027
+oeleon	ID6028
+oelet	ID6029
+oeleu	ID6030
+oelgii	MN11
+oelgij	MN11
+oelgiy	MN11
+oelixdorf	DE5927
+oeljanofsk	RU22
+oeljanovsk	RU22
+oelmbrotorp	SE1262
+oelper	DE6419
+oelper holz	DE7935
+oels	PL143
+oelsberg	DE9944
+oelsnitz	DE1371
+oelsnitz im vogtland	DE1371
+oelsnitz/vogtl.	DE1371
+oelsta	SE1133
+oeltua	ID6031
+oeluedeniz	TR1201
+oelui	ID6032
+oelunggu satu	ID6033
+oelvajn	US6638
+oelvein	US6638
+oelwein	US6638
+oeman	UA97
+oemanu	ID6034
+oematnunu	ID6035
+oemau	ID6036
+oemaulain	ID6037
+oemerbeyli	TR3205
+oemerkoey	TR4335
+oemerli	TR730
+oemofa	ID6038
+oemollo	ID6039
+oenaek	ID6040
+oenaik	ID6042
+oenak	ID6043
+oenaldy	TM116
+oenam	ID6044
+oencia	ES3896
+oencuel	TR1577
+oendoerhoshuu	MN327
+oene	NL1942
+oenenas	ID6045
+oenesu	ID6046
+oengaran	ID101
+oenipontum	AT8
+oennestad	SE700
+oenoe	TR142
+oenopu	ID6047
+oenpeotnai	ID6048
+oensingen	CH386
+oentsjerk	NL1099
+oenuntono	ID6049
+oenunu	ID6050
+oenzuboro	US785
+oeoh	ID6051
+oepfershausen	DE9881
+oepo	KR263
+oepping	AT2726
+oepuah	ID6052
+oepula	ID6053
+oepura	ID6055
+oer	SE227
+oer erkenschwick	DE487
+oerbyhus	SE529
+oerebro	SE6
+oerebro isvec	SE6
+oerebro kommuna	SE6
+oeregcserto	HU1255
+oeregrund	SE635
+oerel	DE5726
+oeremce	CN41
+oeren	TR4336
+oerencay	TR2839
+oerencik	TR1438
+oerenkaya	TR1748
+oerenkuyu	TR2811
+oerenli	TR3309
+oerensehir	TR2189
+oerentaht	TR2664
+oeri'u	ID6056
+oering	DE11940
+oerkelljunga	SE272
+oerkeny	HU400
+oerle	NL1129
+oerlenbach	DE2916
+oerlikon	CH64
+oerlinghausen	DE981
+oermenyvaros	RO91
+oermingen	FR6999
+oernberget	FI226
+oernek	TR956
+oernskoeldsvik	SE50
+oeroes martan	RU511
+oersberg	DE10690
+oersdorf	DE8156
+oersundsbro	SE724
+oertueluece	TR1853
+oervin	GB384
+oesain	ID6057
+oesao	ID6058
+oesapa	ID6059
+oesapi	ID6060
+oeschebuttel	DE11085
+oeselgem	BE1258
+oesena	ID6061
+oeseo	KR264
+oeseukemen	KZ10
+oesgoen	KG6
+oesinsk	RU478
+oeskemen	KZ10
+oeskerche	DE204
+oesmo	SE344
+oesoot	ID6062
+oespel	DE3464
+oessoeriejsk	RU126
+oest bargoezin	RU2010
+oest nera	RU1666
+oestansjoe	SE925
+oesterby	SE1291
+oesterbybruk	SE486
+oesterbymo	SE899
+oesterdeichstrich	DE10860
+oesterfeld	DE6628
+oestermalm	SE44
+oestermyra	FI17
+oestersund	SE33
+oestersundom	FI903
+oestervala	SE608
+oesterwurth	DE10894
+oestgeest	NL180
+oesthammar	SE299
+oestii pamanteni	RO3268
+oestii ungureni	RO4448
+oestra grevie	SE1020
+oestra helsingfors	FI7
+oestra husby	SE926
+oestra jerusalem	PS1
+oestra karup	SE987
+oestra ljungby	SE596
+oestrich	DE2624
+oestringen	DE1346
+oesuti dua	ID6063
+oetaman	ID6064
+oetan	ID381
+oeteldonk	NL13
+oeteta	ID6065
+oetete	ID6066
+oeting	FR5038
+oetingen	BE1176
+oetotom	ID6067
+oetrange	LU120
+oettern	DE11396
+oettersdorf	DE8206
+oettingen	DE2949
+oettingen in bavariya	DE2949
+oettingen in bayern	DE2949
+oetua	ID6068
+oetuke	ID6069
+oetulst	BE419
+oetutulul	ID6070
+oetvoeskonyi	HU1209
+oetwil	CH362
+oetwil / oetwil an der limmat	CH1801
+oetwil / vogelsang	CH1708
+oetwil / zelgliacker	CH1590
+oetwil am see	CH362
+oetz	AT550
+oetzen	DE6622
+oetztal bahnhof	AT904
+oeudeghien	BE1896
+oeuilly	FR13664
+oevecek	TR2942
+oevel	BE867
+oevenum	DE9985
+oeverhaerde	SE1243
+oeverkalix	SE810
+oeverlida	SE1266
+oeversee	DE5525
+oevertornea	SE554
+oeverum	SE768
+oevik	SE50
+oevitsboele	FI319
+oevre malm	FI262
+oevuendueler	TR2227
+oexeryd	SE1258
+oexnafurda	GB56
+oeynhausen	AT1142
+oeyreluy	FR5950
+oezalp	TR674
+oezbasi	TR2444
+oezbayat	TR2556
+oezbek	TR1564
+oezbilek	TR3227
+oezcent	KG6
+oezdemir	TR2244
+oezdere	TR471
+oezdere cumhuriyet	TR471
+oezdirek	TR3340
+oezekli	TR1254
+oezen	TR2213
+oezerli	TR504
+oezgoen	KG6
+oezguer mahallesi	TR546
+oezi	UA428
+oezjhorod	UA47
+oezonak	TR4339
+oezpinar	TR4340
+oezvatan	TR4341
+oezvatan mahallesi	TR1662
+oezyayla	TR2016
+of	TR261
+ofa	CI741
+ofakim	IL54
+ofaqim	IL54
+ofaron	US1791
+ofeherto	HU674
+ofel'gjonne	DE2780
+ofen	HU3
+ofen pest	HU1
+ofena	IT10282
+ofenbakh an der kvajkh	DE2660
+ofenburg	DE185
+oferat	DE567
+off	TR261
+offa	NG99 CI741
+offagna	IT5585
+offagne	BE2173
+offanengo	IT1844
+offdilln	DE9194
+offekerque	FR9232
+offemont	FR2455
+offenau	DE4589
+offenbach	DE81
+offenbach am main	DE81
+offenbach an der queich	DE2660
+offenbach hundheim	DE6804
+offenbakh	DE81
+offenbakh an der kvajkh	DE2660
+offenbeek	NL626
+offenberg	DE4072
+offenbourg	DE185
+offenbuettel	DE10792
+offenburg	DE185
+offenburgum	DE185
+offenburuku	DE185
+offenbuttel	DE10792
+offenhausen	AT1253 DE6148
+offenheim	FR6278 DE9496
+officer	AU217
+offida	IT3382
+offingen	DE3559
+offlaga	IT2844
+offoriguie	CI1822
+offoumpo	CI292
+offranville	FR2655
+offstein	DE5668
+offumpo	CI292
+offutt air force base	US7904
+offutt's crossroads	US1094
+offutts cross road	US1094
+offwiller	FR9749
+oficina maria elena	CL217
+ofiqim	IL54
+ofira	EG180
+ofoumpo	CI292
+ofra	PS195
+ofrinion	GR625
+ofterdingen	DE3433
+ofterschwang	DE5482
+oftersgajm	DE1770
+oftersheim	DE1770
+ofterskhajm	DE1770
+oftringen	CH151
+ofu	AS26 JP313
+ofumbo	CI292
+ofumpo	CI292
+ofunatas	JP756
+ofunato	JP756
+ofusu	DK2
+ofutak	RS46
+ofutasuhaimu	DE1770
+ofuttak	RS46
+oga	JP983
+oga chhi	JP983
+oga si	JP983
+ogaki	JP174
+ogaki chhi	JP174
+ogaki si	JP174
+ogallala	US7980
+ogaminan	NG131
+ogaminana	NG131
+oganlima	ID6071
+ogano	JP1439
+ogapoge *	US439
+ogari	CI2603
+ogasawara	JP1953
+ogast	US5351
+ogasta	US1135
+ogasuta	US1135
+ogava	JP889
+ogawa	JP581
+ogawa machi	JP1289
+ogawamachi	JP889
+ogawara	JP1021
+ogbede	NG805
+ogbere	NG806
+ogbia	NG27
+ogbia town	NG27
+ogbomocho	NG36
+ogbomosho	NG36
+ogbomoso	NG36
+ogcheon	KR93
+ogcheongun	KR93
+ogdem	TR3702
+ogden	US461 CA905
+ogden city	US461
+ogden dunes	US16252
+ogdenburg village	US4423
+ogdensberg	US4423
+ogdensburg	US4423
+ogdensburgh	US4423
+ogdun	US461
+ogeli	FI54
+ogembo	KE109
+ogeoseuta	US1135
+oger	FR13922
+ogeu les bains	FR8165
+ogeudeon	US461
+oggau	AT767
+oggebbio	IT7667
+oggelshausen	DE7921
+oggiaro	IT21
+oggiona con santo stefano	IT2393
+oggiono	IT1310
+oggiyamduraipakkam	IN703
+oghara	NG807
+oghi	PK334
+oghlu	IR1304
+oghlwapo	CI1268
+ogi	JP645
+ogidi	NG808
+ogies	ZA641
+ogijares	ES815
+ogikubo	JP973
+ogilvie ridge	CA3089
+ogimi	JP1934
+oglakli	TR1528
+oglaklı	TR1528
+oglaksuyu	TR2220
+oglala	US15266
+oglanly	TM129
+oglesby	US9112
+oglethorpe	US15710
+oglianico	IT6965
+ogliastro cilento	IT4873
+oglinzi	RO1499
+ogmore by sea	GB4238
+ogmore vale	GB2708
+ognes	FR8172
+ogni	UA5194
+ognjaci	MK191
+ognyovka	KZ278
+ogod	PH2676
+ogoja	NG181
+ogongo	NA91
+ogontz	US3458
+ogoomor	MN324
+ogori	JP497
+ogori shimogo	JP1025
+ogorodnoe	UA1040
+ogose	JP1431
+ogose machi	JP1431
+ogotua	ID6072
+ogoudou	CI131
+ogra	RO2241
+ograda	RO2026
+ograzile	RO5264
+ogre	LV9
+ogren'	UA298
+ogretin	RO4296
+ogrezeni	RO828
+ogrobe	ES939
+ogrodzieniec	PL823
+ogrodzona	PL2906
+ogrove	ES939
+ogrugru	NG384
+ogseunadeu	US126
+ogseupeodeu	GB56 US2368
+ogtongon	PH3978
+ogu	NG809
+oguchi	JP1005
+oguden	US461
+oguedoume	CI3651
+ogulbey	TR1974
+ogulin	HR47
+ogulpasa	TR3320
+oguma	NG810
+oguni	JP1621
+oguni machi	JP1621
+ogunimachi	JP1621
+ogunja	KE200
+ogunquit	US15336
+ogura	JP1076 CN2866
+ogure	LV9
+ogurlu	TR1414
+ogurugu	NG384
+ogushi	JP1180
+ogusta	US1135
+oguta	NG218
+oguz	AZ117 TR2086
+oguzeli	TR536
+oguzhan	TM83
+oguzkoey	TR2590
+oguzkoy	TR2590
+oguzlar	TR4126
+ogvashi uku	NG200
+ogwa	GH6
+ogwashi uku	NG200
+ogy	BE2004
+ogyalla	SK100
+ohaba	RO4562
+ohaba forgaci	RO4896
+ohaba jiu	RO6979
+ohaba lunga	RO7040
+ohaeawai	NZ683
+ohafia ifigh	NG153
+ohain	BE600
+ohaio zhousutoronguzuvuiru	US1100
+ohakune	NZ566
+ohalatva	RU2743
+ohama	JP879
+ohanavan	AM181
+ohanes	ES3332
+ohangaron	UZ53
+ohansk	RU1868
+ohanszk	RU1868
+ohara	JP1113
+ohariu	NZ663
+oharu	JP818
+ohatchee	US16051
+ohe	ID6073
+ohegy	HU85
+ohey	BE774
+ohhotsk	RU2497
+ohiau	PL162
+ohinemutu	NZ603
+ohio city	US4415
+ohioville	US9341
+ohira	JP1732
+ohira mura	JP1732
+ohkay owingeh	US16072
+ohlau	PL162
+ohlenhard	DE11345
+ohligs	DE298
+ohlsbach	DE4220
+ohlsdoerp	DE1150
+ohlsdorf	AT1010 DE1150
+ohlsdorp	DE1150
+ohlstadt	DE4066
+ohlungen	FR6932
+ohlweiler	DE10635
+ohmbach	DE8249
+ohmden	DE5931
+ohn	TH428
+ohn hne kone	MM272
+ohndorf	AT1738
+ohne	DE9692
+ohnenheim	FR10973
+ohnia:kara	US1007
+ohnic	CZ2069
+ohningen	DE3778
+ohope beach	NZ356
+ohopoho	NA26
+ohopuho	NA26
+ohorn	DE4850
+ohoro	NO1
+ohota	PL57
+ohotsk	RU2497
+ohotska	RU2497
+ohotszk	RU2497
+ohrady	SK511
+ohradzany	SK802
+ohrazenice	CZ1443
+ohrenbach	DE9166
+ohri	MK12
+ohrid	MK12
+ohrida	MK12
+ohringen	DE708
+ohrobec	CZ1003
+ohrum	DE9325
+ohsweken	CA2630
+ohtirka	UA163
+ohuapan	MX5183
+ohuatipa	MX4078
+ohuilapam	MX5823
+ohunato chhi	JP756
+ohunato si	JP756
+oi	JP569
+oi machi	JP569
+oi man	HK112
+oi man estate	HK112
+oi nang	CN152
+oi tung estate	HK201
+oia	PT393 GR1001 ES7252
+oiapoque	BR1386
+oiba	CO661
+oibioin	ID6074
+oicata	CO1056
+oicha	CD61
+oichalia	GR409
+oiching	DE669
+oidading	DE1344
+oidaeding	DE1344
+oidor	PE863
+oiejdea	RO4682
+oiemu	GA5
+oignies	FR963
+oignies en thierache	BE1915
+oijen	NL1819
+oikawa	JP1936
+oikismos papagou	GR130
+oil city	US4647
+oil city 3	NG340
+oil springs	CA3451
+oil trough bottom	US4498
+oildale	US1582
+oilean an ghuail	GB1688
+oilean canvey	GB334
+oilean wilmington	US3383
+oilton	US16850
+oimbra	ES2382
+oinacu	RO1216
+oinam	IN5853
+oinao	ID6075
+oingt	FR14195
+oinlasi	ID6076
+oinofyta	GR322
+oinoussa	GR1910
+oinousses	GR1365
+oinville sur montcient	FR7736
+oio	NG17
+oion	GR229
+oion / oyon	ES1793
+oipen	BE172
+oirat tura	RU327
+oirlo	NL1474
+oiron	FR9153
+oirot tura	RU327
+oirsbeek	NL786
+oirschot	NL325
+oiry	FR9240
+oischara	RU1238
+oisemont	FR7006
+oisha	CD61
+oishida	JP1656
+oiskhara	RU1238
+oisnitz	SI16
+oiso	JP812
+oiso machi	JP812
+oisquercq	BE1271
+oisseau	FR8280
+oisseau le petit	FR11735
+oissel	FR904
+oissel sur seine	FR904
+oissery	FR4386
+oisterwijk	NL136
+oistins	BB4
+oisy le verger	FR7179
+oita	JP42
+oita shi	JP42
+oita si	JP42
+oitashi	JP42
+oiten	DE1125
+oitenhahe	ZA26
+oiticica	BR3789
+oiticicatuba	BR3789
+oitilon	GR375
+oitin	DE1001
+oitti	FI670
+oitui	ID6077
+oituz	RO235
+oitz	ES5828
+oix	KG2
+oize	FR11077
+oizon	FR11109
+oizumi	JP672
+oizumi gakuen	JP774
+oizumi gakuencho	JP774
+oizumimachi	JP1073
+oizy	BE2187
+oja	IN1101 ID6078
+ojacastro	ES5174
+ojai	US5746
+ojailand	US5746
+ojain	US5746
+ojakkala	FI763
+ojaksar	IR1121
+ojaku	BA33
+ojama	JP169
+ojan	ID6079
+ojara	IN1101
+ojarka	US3461
+ojdula	RO1452
+ojen	ES2157
+ojersjo	SE316
+ojeu si	JP692
+ojgendorf	AT149
+ojhai	IN1101
+ojhar	IN1101
+ojhara	IN1101
+oji	JP1009
+oji river	NG811
+ojika	JP1980
+ojim	UZ60
+ojima	JP462
+ojimachi	JP1019
+ojimo	IT637
+ojinaga	MX360
+ojintsuobo	RU148
+ojital ciruelo	MX9212
+ojital cuayo	MX10769
+ojital santa maria	MX13814
+ojite de matamoros	MX9507
+ojite rancho nuevo	MX7748
+ojitlan	MX1463
+ojitos	MX5756
+ojiya	JP770
+ojl siti	US4647
+ojldejl	US1582
+ojo	NG17
+ojo amarillo	US19413
+ojo caliente	MX1331
+ojo de agua	MX52 HN235 AR578
+ojo de agua autopan	MX9596
+ojo de agua centro	MX9694
+ojo de agua de ballesteros	MX4887
+ojo de agua de bucio	MX6809
+ojo de agua de chupio	MX9952
+ojo de agua de crucitas	MX8046
+ojo de agua de cuauhtemoc	MX16626
+ojo de agua de espejo	MX11387
+ojo de agua de garcia	MX12551
+ojo de agua de ixtla	MX11680
+ojo de agua de la palma	MX11768
+ojo de agua de la trinidad	MX6106
+ojo de agua de latillas	MX14430
+ojo de agua de los montes	MX9296
+ojo de agua de los reyes	MX13815
+ojo de agua de mendoza	MX7942
+ojo de agua de moran	MX7765
+ojo de agua de palmillas	MX3102
+ojo de agua de solano	MX6284
+ojo de agua del potrero	MX10476
+ojo de agua del refugio	MX4810
+ojo de agua grande	MX14110
+ojo de agua seco	MX15432
+ojo de rana	MX8215
+ojo seco	MX5461
+ojo zarco	MX14141
+ojocaliente	MX1331
+ojojona	HN209
+ojola jeong	JP1614
+ojon dong	KP45
+ojon ni	KP45
+ojonaks	FR381
+ojonna	FR381
+ojos	ES3855
+ojos albos	ES6620
+ojos de agua	HN337 MX11511
+ojos de agua de cerano	MX14881
+ojos negros	ES4037
+ojota	NG812
+ojoto	NG813
+ojotsk	RU2497
+ojpen	BE172
+ojrot tura	RU327
+ojrzen	PL3133
+ojsangur	RU1238
+ojschara	RU1238
+ojshara	RU1238
+ojskhar	RU1238
+ojskhara	RU1238
+ojskirkhen	DE204
+ojssungur	RU1238
+ojster behj	US6282
+ojstervejk	NL136
+ojtal	KZ128
+ojten	DE1125
+ojtin	DE1001
+oju	NG814
+ojualeulapelieleu	FR441
+ojuelos de jalisco	MX802
+ojus	US2910
+ojwah	IN6642
+ojyl	KZ176
+ok grov	US5323
+ok ric	US1771
+ok ridzh	US1771
+oka	NG75 JP1341 CA2824
+oka bruka	US5511
+oka kapassa	US5299
+oka lana	US825
+oka parka	US3654
+oka pharesta	US1854
+oka rija	US1771
+okaba	ID516
+okabena	US3828
+okabhila	US5040
+okabonou	CI4668
+okada	NG816
+okadela	US2369
+okadzaki	JP61
+okaella	US801
+okagaki	JP850
+okahandja	NA10
+okahanja	NA10
+okahao	NA30
+okahau	NA30
+okahukura	NZ74
+okajaki si	JP61
+okajama	JP22
+okak	AF300
+okakaning	US3246
+okakarara	NA41
+okakhandzha	NA10
+okala	US801
+okalahoma siti	US26
+okalanda	NZ1 US52
+okalenda	NZ1
+okali	US1257
+okalongo	NA73
+okalyanda	US52
+okalyanda parka	US1108
+okampo	MX1428
+okan'ja	CO56
+okanagan centre	CA3570
+okanagan falls	CA2191
+okanagan mission	CA203
+okandja	GA18
+okaneku	JP461
+okanguati	NA83
+okani ii	IN4670
+okanita	MD50
+okanja	CO56
+okanogan	US10967
+okany	HU627
+okap	HT11
+okara	PK25 US801
+okarche	US15183
+okarp	SE248
+okasaki	JP61
+okasanarda	US126
+okatana	NA5
+okato	NZ704
+okauchee lake	US8130
+okava	JP707
+okawa	JP581
+okawara	JP1021
+okawville	US14724
+okay	HT14 US20244
+okaya	JP534
+okayama	JP22
+okayama shi	JP22
+okayama si	JP22
+okayamashi	JP22
+okazaki	JP61
+okazaki chhi	JP61
+okcheon	KR93
+okcidenta covina	US321
+okcidenta holivudo	US1397
+okcidenta jordan	US301
+okcidenta memfiso	US2080
+okcidenta palm beach	US268
+okcular	TR2123
+okdejl	US1853
+oke agbe	NG817
+oke iho	NG304
+oke ikpe	NG818
+oke ila	NG186
+oke kan	MM96
+oke kan thaung kyar	MM96
+oke mesi	NG137
+oke messi	NG137
+oke oyi	NG819
+okechobee	US7024
+okecie	HU189
+okecske	HU189
+okeechobee	US7024
+okeene	US15693
+okegawa	JP389
+okegem	BE1192
+okehampton	GB1513
+okehi	NG820
+okeho	NG304
+okem	GB1180
+okemah	US9702
+okemos	US2464
+okene	NG31
+okeni	NG31
+okeom	GB1180
+okeor mezeo	UA1036
+okersberga	SE49
+okershberja	SE49
+okesan	US3725
+okeshion	US3725
+okesian	US3725
+okeske	HU189
+okession	US3725
+oketo	JP1941
+okeubil	CA27
+okeuliji	US1771
+okeullaendeu	NZ1 US52
+okeullahomasiti	US26
+okeulleeo	US631
+okeumeonteu	US6469
+okeupakeu	US1746
+okgok	KR265
+okha	RU731 IN881
+okha port	IN881
+okhaj	US5746
+okhangaron	UZ53
+okhannoj	RU1868
+okhansk	RU1868
+okhe	RU731
+okhinaga	MX360
+okho de agua	MX52
+okhokaliente	MX1331
+okhota	PL57
+okhotak	RU2497
+okhotnikovo	UA2595
+okhots'k	RU2497
+okhotsk	RU2497
+okhotskaj	RU2497
+okhotskoye	UA2908
+okhri	MK12
+okhrid	MK12
+okhridu	MK12
+okhrimivka	UA2070
+okhryd	MK12
+okhtendung	DE3007
+okhthia	GR1927
+okhthonia	GR1901
+okhtirka	UA163
+okhtrup	DE863
+okhtyrka	UA163
+okhuelos de khalisko	MX802
+okhus	SE161
+okhzenkhauzen	DE1963
+oki	JP1348
+okichobi	US7024
+okicobi	US7024
+okigue	NG98
+okigwe	NG98
+okigwi	NG98
+okija	NG292
+okinava	JP199
+okinawa	JP199
+okinawa chhi	JP199
+okinawa numero uno	BO79
+okinawa si	JP199
+okinawa uno	BO47
+oking eom	GB316
+okino	JP653
+okino klyuchi	RU4742
+okinoshima	JP1363
+okiot	PH2255
+okip	UA5003
+okkan	MM96
+okkusufodo	GB56 US2383
+okkusunado	US126
+okla city	US26
+oklachoma siti	US26
+oklahoma	US26
+oklahoma ceety	US26
+oklahoma city	US26
+oklahoma llaqta	US26
+oklahoma nakaram	US26
+oklahoma shehri	US26
+oklahoma sites	US26
+oklahoma siti	US26
+oklahoma sitis	US26
+oklahoma station	US26
+oklahomasitija	US26
+oklahomaurbo	US26
+oklainda	NZ1
+oklaj	HR1097
+oklakhoma	US26
+oklakhoma siti	US26
+oklakhomae siti	US26
+oklali	TR1681
+oklalı	TR1681
+oklan	NZ1
+okland	NZ1 US52
+oklandas	NZ1 US52
+oklant	NZ1 US52
+oklavali	TR2830
+oklavalı	TR2830
+oklaxoma shehiri	US26
+oklend	NZ1 US52
+oklend park	US1108
+oklenda	NZ1 US52
+oklera	US631
+oklesna	PL2737
+okli	US1257
+okli hed	UA4839
+okmalgi	US4027
+okmergie	LT30
+okmulgee	US4027
+okmulgi	US4027
+okmulkee	US4027
+okna	UA1000
+oknard	US126
+okni	UA1000 IN4670
+oknica	MD50
+oknisa	MD50
+oknita	MD50
+oknitsa	MD50
+okny	UA1000
+oko	CI3097
+oko ita	NG821
+oko'i	US1132
+okoa	CM80
+okoboji	US18334
+okoc	SK210
+okocim	PL1677
+okoelovka	RU1166
+okoi	US1132
+okojoakak	MX394
+okola	CM122
+okolicna na ostrove	SK486
+okolona	US3031
+okombahe	NA74
+okondi	GA18
+okondja	GA18
+okondjatu	NA71
+okonek	PL940
+okoneschnikowo	RU2528
+okoneshnikovo	RU2528
+okoneshninovo	RU2528
+okonesjnikovo	RU2528
+okonesnikovo	RU2528
+okoniesznikowo	RU2528
+okonomouokku	US3157
+okonomovok	US3157
+okonsk	UA3291
+okonyesnyikovo	RU2528
+okopedi	NG822
+okoppe	JP1865
+okoritofulpos	HU886
+okormezo	UA588
+okoroete	NG823
+okosingo	MX258
+okosokoautla de ehspinosa	MX274
+okotal	NI17
+okotal'	NI17
+okotala	NI17
+okotaru	NI17
+okotito	MX1338
+okotlan	MX165
+okotlan de morelos	MX641
+okotogseu	CA260
+okotoks	CA260
+okotsk	RU2497
+okoudougou	CI1564
+okouguie	CI4999
+okoulovka	RU1166
+okpo	MM168 NG824
+okpoga	NG825
+okpoma	NG826
+okpuala ngwa	NG827
+okrekhamn	NO119
+okrika	NG90
+okrisky	CZ792
+okroinodou	CI151
+okromodou	CI151
+okroq'ana	GE112
+okrouhla	CZ2348
+okrouhlice	CZ1125
+okrouhlo	CZ2788
+okrouyo	CI168
+okrug gornji	HR150
+okrug peronsahr	IR60
+okruhla	UA5028
+oksa	PL2858
+oksamytne	UA3742
+oksanarda	US126
+oksapharda	GB56
+oksaphorda	GB56
+oksbol	DK284
+oksbøl	DK284
+okschuk	MX1388
+oksel'osund	SE143
+okselesund	SE143
+okseljosund	SE143
+oksenfurt	DE1551
+oksengauzen	DE1963
+oksenkhauzen	DE1963
+okser	FR203
+oksera	FR203
+oksfard	GB56 US2383
+oksfjord	NO490
+oksford	GB56 US2368
+oksford sirkl	US1009
+oksforda	GB56
+oksfordas	GB56
+oksfordo	GB56 US2383
+oksfuords	GB56
+oksibil	ID6080
+oksnard	US126
+oksnarda	US126
+oksnardas	US126
+okson gill	US2954
+okson khil	US2954
+okson khil glasmejnor	US1447
+okson khill	US2954
+okson khill glassmanor	US1447
+oksovskiy	RU4224
+okspordi	GB56
+oktember	AM61
+oktemberjan	AM18
+oktemberyan	AM18
+oktiabr'skil	RU190
+oktiabrske	UA546
+oktisi	MK114
+oktjabr'sk	KZ59 RU734
+oktjabr'skij	BY115 RU190
+oktjabr'skoe	UA546
+oktjabrs'ke	UA546
+oktjabrsk	RU734
+oktjabrski	RU190
+oktjabrskij	RU190
+oktyabr'	TM26 KZ59 UA3792
+oktyabr'sk	TM29 KZ59 RU734
+oktyabr'skiy	BY115 RU190 UA607
+oktyabr'skoye	KZ327 UA2777 RU5261
+oktyabrsk	RU190
+oktyabrske	UA546
+oktyabrsky	RU190
+oku	CM38
+okubiru	CA27
+okubo	JP1244
+okubo naka	JP647
+okuburukku	US5049
+okucani	HR426
+okuchi	JP1056
+okuchi shinohara	JP1056
+okugano	JP1720
+okugawamachi	JP389
+okuhaba	US2327
+okuizumo	JP1412
+okuku	NG828
+okullobka	RU1166
+okulovka	RU1166
+okulowka	RU1166
+okumare del' tuj	VE39
+okunevka	UA5258
+okuni	JP1621
+okunitsua	MD50
+okuno	JP1377
+okunoya	JP772
+okupaku	US1746
+okurahomashiti	US26
+okurando	NZ1 US52
+okurcalar	TR984
+okure	US1257
+okurofuka	RU1166
+okushiri	JP1995
+okusonhiru	US2954
+okuta	NG197
+okuti	JP1056
+okuzenfuruto	DE1551
+okułowka	RU1166
+okvil	CA27 US5040
+okvill	CA27
+okvirrkh	US4178
+okwe	NG829
+ol donyo	KE285
+ol joro orok	KE325
+ol kalau south settlement	KE136
+ol kalou	KE62
+ol kejuado	KE90
+ol lalunga	KE217
+ol latunga	KE217
+ol olong'a	KE217
+ol'barg	DK4
+ol'bernkhau	DE1605
+ol'bersdorf	DE2712
+ol'bija	IT114
+ol'borg	DK4
+ol'de	DE513
+ol'dehnburg	DE61
+ol'denburg	DE61
+ol'denburg in khol'shtajn	DE1789
+ol'fen	DE1452
+ol'ga	RU3034
+ol'gin	CU4
+ol'ginka	RU4385
+ol'gino	RU1694
+ol'ginskaja	RU2620
+ol'ginskaya	RU2620
+ol'jul'	FR737
+ol'khing	DE669
+ol'khovatka	RU3170
+ol'khovka	RU5264
+ol'kush	PL140
+ol'ne su bua	FR75
+ol'nua emeri	FR1105
+ol'nua le valans'en	FR1255
+ol'nua le valans'enn	FR1255
+ol'oksandrija	EG2
+ol'pe	DE606
+ol'sberg	DE1094
+ol'shany	BY144 UA820
+ol'shtin	PL25
+ol'shtinek	PL580
+ol'shtyn	PL25
+ol'shtynek	PL580
+ol'ten	CH60
+ol'vera	ES1043
+ol'viopol'	UA131
+ol'yavidovo	RU4779
+ol'zheras	RU208
+ola	PA526 RU2239 US15489
+ola bo'ka	KG30
+ola bo'qa	KG30
+ola kalau	KE62
+ola'ina	LV22
+olaberria	ES3256
+olabharriya	AR64
+oladea	RO16
+olafsfjoerdur	IS41
+olafsfjorður	IS41
+olafsvik	IS34
+olafulihaa	ID6081
+olagadam	IN4982
+olah lugos	RO52
+olaina	LV22
+olaine	LV22
+olajatina	PL25
+olajne	LV22
+olak lempit	MY500
+olal	KZ8
+olamauc	CZ6
+olamze	CM99
+olanchita	HN10
+olanchito	HN10
+olanesti	RO3314
+olang	DZ2
+olangju	FR305
+olanienbuleukeu	DE332
+olanta	US20748
+olantsy	RU569
+olanu	RO6835
+olargues	FR12732
+olari	FI88 RO2704
+olaria	BR5634
+olarii vechi	RO4503
+olaro	FR814
+olars	FI88
+olas	HU76
+olaszliszka	HU978
+olat	US229
+olathe	US229
+olava	PL162
+olavanna	IN1304
+olavari'a	AR64
+olavaria	AR64
+olavarija	AR64
+olavarria	AR64
+olavarrija	AR64
+olavarriya	AR64
+olawa	PL162
+olay	TW79
+olaya	CO1010
+olaya herrera	CO433
+olayne	LV22
+olazagutia	ES2526
+olazatana	PL25
+olaztina	PL25
+olba	ES5040
+olbani	AU64 US351
+olbanis	US351
+olbendorf	AT933
+olbeoni	AU64 US351
+olberi	AU1416
+olberis	AU1416
+olbernhau	DE1605
+olbernhava	DE1605
+olbernkhau	DE1605
+olbersdorf	DE2712
+olbersdorfi vald	DE2712
+olbersleben	DE8594
+olbia	TR10 IT114 UA428
+olbin	PL167
+olboleu	DK4
+olbor	DK4
+olborg	DK4
+olborga	DK4
+olborgas	DK4
+olborgi	DK4
+olbramice	CZ2645
+olbramkostel	CZ2734
+olbramovice	CZ1447
+olbronn durrn	DE3866
+olby	FR13851
+olcea	RO1848
+olcek	TR3038
+olcenengo	IT8490
+olching	DE669
+olcnava	SK622
+olcott	US15543
+olcuatitan	MX4978
+olculu	TR1747
+old bar	AU1685
+old basing	GB2178
+old beach	AU1950
+old benguela	AO55
+old bethpage	US7091
+old betpehjdzh	US7091
+old betpejdz	US7091
+old betpejdzh	US7091
+old biloxi	US2968
+old boston	US28
+old bridge	US2216
+old bridzh	US2216
+old brighton	US5209
+old brookville	US11843
+old buckenham	GB4425
+old busumbala	GM12
+old cambridge	US309
+old carmen	PH251
+old channel	US130
+old channel little river	US130
+old city	PS19 US6605
+old delhi	IN2
+old dry diggings	US4502
+old dry diggins	US4502
+old dzeferson	US6132
+old dzhamestaun	US2747
+old dzhefferson	US6132
+old east york	CA835
+old erowal bay	AU3795
+old faliron	GR26
+old farmwell	US1133
+old fes	MA24
+old field	US17583
+old field town	US133
+old fig garden	US7228
+old forg	US5532
+old forge	US5321
+old fort	US17601
+old fort schuyler	US734
+old french store	US156
+old goa	IN6355
+old greenwich	US6361
+old greenwood	US2257
+old grinuich	US6361
+old grinvich	US6361
+old guildford	AU2469
+old gwaram	NG261
+old harbor	JM9
+old harbour	JM9
+old harbour bay	JM32
+old harlow	GB1594
+old harrytown	US311
+old jamestown	US2747
+old jefferson	US6132
+old jeshwang	GM45
+old jeswang	GM45
+old kilcullen	IE237
+old kilpatrick	GB1951
+old kyiv	UA184
+old leake	GB3672
+old lick	US357
+old liwonde boma	MW9
+old long bridge	US3951
+old malden	GB807
+old man bay	KY18
+old man village	KY18
+old man's harbor	US4067
+old mans	US4067
+old mcdonald ranch	US936
+old montrose	VC12
+old mystic	US9243
+old newton	GB4363
+old nine	US3602
+old noarlunga	AU3375
+old ochard bich	US5229
+old orchard	US5229
+old orchard beach	US5229
+old orchard bich	US5229
+old ottawa east	CA884
+old pennywell road	CA3253
+old perlican	CA3499
+old reynella	AU2069
+old river winfree	US15274
+old road	AG34
+old road town	KN9
+old sajbruk	US4511
+old sarum	GB4044
+old saybrook	US4511
+old saybrook center	US12386
+old sehjbruk	US4511
+old shinyanga	TZ137
+old simferopol	UA156
+old siti	US6605
+old society	US4439
+old sterling	US1877
+old stores	KY55
+old swan	GB839
+old tafo	GH43
+old tapan	US6730
+old tappan	US6730
+old taun	US5750
+old toongabbie	AU2223
+old town	SK12 US31 UA156 CZ288
+old trafford	GB597
+old tung chung hang	HK25
+old tuxedo	CA1555
+old tye	US2864
+old uniontown	US4142
+old vansville	US3078
+old virum	DK69
+old washington	US18545
+old west end	CA2898
+old westbury	US7866
+old windsor	GB1565
+old woking	GB2378
+old yundum	GM37
+oldabari	IN4354
+oldam	GB34
+oldamas	GB34
+oldbawn	IE75
+oldberis	GB1188
+oldbridge	US2216
+oldbury	GB1188
+oldbury smethwick	GB1188
+oldcastle	IE303
+oldeberkoop	NL1497
+oldebroek	NL849
+oldeholtpade	NL1637
+oldehove	NL1420
+oldekerk	NL1721
+oldem	GB34
+oldema	GB34
+oldemarkt	NL1004
+oldemburgh	DE61
+oldemburgo	DE61
+oldenboerj	DE61
+oldenborj	DE61
+oldenborstel	DE11431
+oldenbourg	DE61
+oldenbourg en holstein	DE1789
+oldenbuleukeu	DE61
+oldenburg	DE61 US19717
+oldenburg (oldenburg)	DE61
+oldenburg in holstein	DE1789
+oldenburg in kholshtajn	DE1789
+oldenburg vo kholshtajn	DE1789
+oldenburgas	DE61
+oldenburgi	DE61
+oldenburgo	DE61
+oldenburgum	DE61
+oldenbuttel	DE10697
+oldendorf	DE4530
+oldenhutten	DE11426
+oldenico	IT11230
+oldenswort	DE6897
+oldenzaal	NL112
+oldenzal	NL112
+oldeom	GB34
+oldeosyos	GB323
+olderdalen	NO515
+olderet	KE6
+oldersbek	DE9357
+oldershot	GB323
+oldersotas	GB323
+oldersum	DE6315
+olderup	DE10205
+oldham	GB34
+oldisleben	DE4880
+oldmars	US3572
+oldmeldrum	GB2369
+oldrichov v hajich	CZ1765
+oldridzas	GB483
+oldris	CZ2139
+oldrisov	CZ1080
+olds	CA836
+oldsmar	US3572
+oldsmara	US3572
+oldsum	DE9694
+oldtown	US35
+oldum	GB34
+oldziyt	MN325
+ole	FR844
+olea	PH3497
+olea de boedo	ES6793
+olean	US3641
+olean point	US3641
+olec'ko	PL340
+olechky	UA276
+olecko	PL340
+oleda jelala	DZ79
+olefirivka	UA4476
+oleggio	IT844
+oleggio castello	IT4621
+oleh	NG830
+olehn park	US1902
+olehnzhehjl	US6221
+olehobojuyebo	RU171
+olehsari	ID6082
+olehsari krajan	ID6083
+oleiros	ES287 PT474
+olejet	ID6084
+olejros	ES287
+olejt	US229
+olejte	US229
+olejua	ES6657
+olekminsk	RU1724
+oleksandirvka	UA732
+oleksandriia	UA103
+oleksandrija	UA103
+oleksandrivka	UA6
+oleksandrivka district	UA79
+oleksandrivs'k	UA7
+oleksandrivs'ka slobidka	UA219
+oleksandrivs'kij	UA79
+oleksandrivs'kij rajon	UA79
+oleksandrivsk	UA847
+oleksandrivska slobidka	UA219
+oleksandrivske	UA3822
+oleksandrivskij	UA79
+oleksandrivskyi	UA79
+oleksandrivskyi district	UA79
+oleksandrivskyi rayon	UA79
+oleksandriwka	UA732
+oleksandriya	UA103
+oleksandriyske	UA1100
+oleksieve leonove	UA146
+oleksievo druzhkivka	UA695
+oleksiievo druzhkivka	UA695
+oleksiivka	UA78
+oleksiyevo druzhkivka	UA695
+oleksiyivka	UA78
+oleksiyvka	UA3227
+oleksovice	CZ2121
+olemps	FR3137
+olen	NO375 BE934
+olena	LV22
+olenaya guba base	RU1293
+olenbuleukeu	RU29
+olenegors'k	RU784
+olenegorsk	RU784
+olenegorsk i murmansk oblast	RU784
+olenegorskas	RU784
+oleneqorsk	RU784
+olenevka	UA2734
+olengarbsen	DE175
+olenguruone	KE299
+oleniegorsk	RU784
+olenino	RU2719
+olenivka	UA1134
+olenivs'ki kar'eri	UA292
+olenivski kariery	UA292
+olenivski karyery	UA292
+olenjegorsk	RU784
+olenji	US218
+olenyne	UA3425
+olenyok	RU4162
+oleo	BR5450
+oles'nicja	PL143
+olesa	ES472
+olesa de bonesvalls	ES2750
+olesa de montserrat	ES472
+oleschky	UA276
+olesesti	RO4298
+olesha	UA5518
+oleshki	UA276
+oleshky	UA276
+oleshnica	PL143
+oleshnyk	UA1103
+oleshyn	UA1917
+olesiundas	NO14
+olesk	UA3961
+oleska	CZ1764
+oleski	UA276
+oleskiw	CA1875
+olesko	UA2773
+olesna	SK384 CZ2557
+olesnica	PL143
+olesnice	PL143 CZ982
+olesnik	CZ2020
+olesno	PL489
+olesun	NO14
+olesund	NO14
+olesunn	NO14
+oleszyce	PL746
+oletta	ET77 FR6982
+oletzko	PL340
+oleubo	FR385
+oleulleang	FR46
+oleulli	FR491
+oleumala	PK406
+oleumi	MT5
+oleumokeu	PH56
+oleuseukeu	RU77
+oleuta	PT418
+oleuyehuda	IL53
+olevano	IT1884
+olevano di lomellina	IT8179
+olevano romano	IT1884
+olevano sul tusciano	IT1661
+olevs'k	UA555
+olevsk	UA555
+olexandriwka	UA732
+olextla de juarez	MX10012
+oley	US15305
+oleye	BE1489
+olfen	DE1452
+olga	US12649
+olgiate	IT1006
+olgiate calco	IT1677
+olgiate comasco	IT1006
+olgiate molgora	IT1677
+olgiate novocomense	IT1006
+olgiate olona	IT875
+olgii	MN11
+olgin	CU4
+olgina	EE205
+olginate	IT1533
+olgini	CU4
+olgino	RU1937
+olginskaja	RU2620
+olginskaya	RU2620
+olgod	DK219
+olgun	TR2021
+olhalvo	PT795
+olhao	PT65
+olhava	RU463
+olhivka	UA3006
+olho d'agua	BR2886
+olho d'agua das cunhas	BR2074
+olho d'agua das flores	BR1784
+olho d'agua do borges	BR4889
+olho d'agua do casado	BR3468
+olho d'agua do piaui	BR5405
+olho d'agua grande	BR4680
+olho marinho	PT877
+olhopil	UA1268
+olhos d'agua	PT203 BR2443
+olhos dagua do acioli	BR1475
+olhos de agua	PT203
+olhynka	UA1636
+oli	ID6085
+olia speciosa	IT10717
+oliana	ES2489
+olians	US2392
+olias del rey	ES1410
+olibha	AR370
+olibhaharsta	US3694
+olibhe'ira	BR933
+olibribouo	CI2401
+oliena	IT1469
+oliete	ES4197
+oligbe	CI1431
+oligeon leikeu aseuwigo	US1303
+olijan	US3641
+olijfant	US7445
+olimbia arkhaia	GR152
+olimpeje	US841
+olimpi	US841
+olimpia	BR708 US841 IT7732
+olimpija	GR152 BR708 US841
+olimpija khajts	US3736
+olimpio noronha	BR5443
+olimpiya	US841
+olimpo	PR115 BR3687
+olin	ID6086 US19502
+olinala	MX1584
+olinda	BR76 US2726 AU3095
+olinda nova do maranhao	BR2627
+olinda, cdp	US15832
+olindina	BR1347
+olingan	PH869
+olingen	LU206
+olino	RU1937
+olintepec	MX4725
+olintepeque	GT332
+olintla	MX4571
+olio	US5619
+oliolas	FR737
+olisipo	PT1
+olissipo	PT1
+olita	LT7
+olite erriberri	ES1778
+oliulas	FR737
+olius	ES3777
+oliv branch	US1412
+oliv brehnch	US1412
+oliva	AR370 ES377 PL377 FR440
+oliva de frontera	ES1338
+oliva de jerez	ES1338
+oliva de la frontera	ES1338
+oliva de merida	ES2435
+oliva de plasencia	ES4929
+oliva gessi	IT11886
+olivadi	IT10054
+olivaes	PT52
+olivais	PT52
+olival	PT31
+olival basto	PT456
+olivar	CL271
+olivares	ES1033
+olivares de duero	ES4645
+olivares de jucar	ES4103
+olivarez	US8856
+olive branch	US1412
+olive hill	US13892
+olivedos	BR4996
+olivehtt	US5623
+olivehurst	US3694
+oliveira	PT436 BR933
+oliveira de azemeis	PT227
+oliveira de bairro	PT434
+oliveira de fatima	BR5744
+oliveira de frades	PT1052
+oliveira do bairro	PT434
+oliveira do brejinho	BR1734
+oliveira do douro	PT88
+oliveira do hospital	PT569
+oliveira do mondego	PT888
+oliveira dos brejinhos	BR1734
+oliveira fortes	BR5610
+oliveirinha	PT547
+olivejra	BR933
+olivejra di azemejsh	PT227
+olivella	ES2204
+olivenca	ES867 BR2864
+olivensa	ES867
+olivenza	ES867
+olivenza olivenca	ES867
+oliver	CA433 US8936
+oliver springs	US9715
+oliver valdefierro	ES345
+olivera	BR933
+oliveri	IT4095
+olivet	FR440 US5623
+oliveto	IT6857
+oliveto citra	IT4247
+oliveto lucano	IT10213
+olivett	US5623
+olivetta san michele	IT11148
+olivette	US5623
+olivia	MU73 AR370 US11488
+olivkherst	US3694
+olivola	IT11671
+olivos	AR1170
+oliwa	PL377
+oliyakeu	FR262
+oljato monument valley	US19634
+oljenin	RU2719
+oljokminsk	RU1724
+olkahinen	FI689
+olkhazar kiotar	RU2545
+olkhazaran kiotar	RU2545
+olkhing	DE669
+olkusa	PL140
+olkusas	PL140
+olkush	PL140
+olkusz	PL140
+olla	US14787
+ollachea	PE2000
+ollaendo	US65
+ollainville	FR2126
+olland	NL2000
+ollantaytambo	PE386
+ollastra	IT6042
+ollauri	ES4749
+olle	IT8500 FR13964
+ollendorf	DE10149
+olleo	CI1065
+olleria	ES1105
+ollern	AT2521
+olleros	PE1618
+ollersbach	AT1898
+ollersdorf	AT1563
+ollersdorf im burgenland	AT1427
+ollesun	NO14
+ollibensa	ES867
+ollieres	FR2061
+olliergues	FR9064
+ollignies	BE1419
+ollinda	BR76
+ollingen	DE10031
+ollioules	FR737
+olliul'	FR737
+ollmuth	DE11346
+ollnborg	DE61
+ollolai	IT5670
+ollombo	CG36
+ollomont	IT11768
+ollon	CH257
+ollon vd	CH257
+ollong gapo	PH64
+olloniego	ES3100
+olloy sur viroin	BE1838
+olm	LU76
+olmalik	UZ20
+olmaliq	UZ20
+olmanas	SE991
+olmazor	UZ88
+olmbrotorp	SE1262
+olmeda de cobeta	ES6040
+olmeda de la cuesta	ES6783
+olmeda del rey	ES5193
+olmedilla de alarcon	ES5706
+olmedilla de eliz	ES6908
+olmedillo de roa	ES5388
+olmedo	EC353 ES1746 IT2742
+olmedo de camaces	ES5773
+olmen	BE842
+olmeneta	IT7224
+olmeto	FR7776
+olmic	CZ6
+olmillos de castro	ES4489
+olmillos de muno	ES6825
+olmito	US15715
+olmo al brembo	IT10468
+olmo gentile	IT11895
+olmos	PE194 MX9497
+olmos de esgueva	ES5226
+olmos de ojeda	ES4799
+olmos de penafiel	ES6401
+olmos park	US11395
+olmpani	NZ74 US351
+olmpany	US2669
+olmscheid	DE11337
+olmstead	US5106
+olmsted	US5106
+olmsted falls	US5106
+olmsted folls	US5106
+olmsted fols	US5106
+olmstehd folls	US5106
+olmue	CL170
+olmuetz	CZ6
+olmutz	CZ6
+olnanum	SM1
+olne	BE832
+olne su boa	FR75
+olnehj	US1516
+olnei	US1284
+olnesubua	FR75
+olney	US1284 GB1667
+olney i buckinghamshire	GB1667
+olni	US1516
+olnoa emeri	FR1105
+olnoa le valansijen	FR1255
+olnt nkrinouits	US6361
+olntam	GB34
+olo	ID6087
+olobaelli	US1089
+olocau	ES3001
+olocau del rey	ES5810
+olocuilta	SV62
+olodio	CI750
+olofstorp	SE356
+olofstroem	SE200
+olofstrom	SE200
+olofstrøm	SE200
+ologeni	RO2677
+ologey	MN11
+oloitokitok	KE166
+olokieta	PH211
+olola	US61 CA149
+olololong'a	KE217
+olomana	US15154
+olomatlan	MX8716
+olombo	CG36
+olombrada	ES3478
+olomouc	CZ6
+olomouca	CZ6
+olomoucas	CZ6
+olomouch	CZ6
+olomouts	CZ6
+olomucany	CZ1409
+olomucium	CZ6
+olomuniec	CZ6
+olonec	RU1536
+olonets	RU1536
+olonez	RU1536
+olongapo	PH64
+olongapo city	PH64
+olongapo lakanbalen	PH64
+oloniec	RU1536
+olonjec	RU1536
+olonkinbyen	SJ2
+olonn sjur mer	FR923
+olonne	FR923
+olonne sur mer	FR923
+olonzac	FR5828
+olopa	GT290
+oloriz	ES5213
+oloroe donamaria	FR814
+oloron	FR814
+oloron sent mari	FR814
+oloron ste marie	FR814
+olorut	AM58
+olosig	RO6405
+olost	ES2939
+olot	ES308
+olot shahri	UZ122
+olotla	MX8688
+olov'janna	RU1807
+olovannaya	RU1807
+olovi	CZ973
+olovjannaja	RU1807
+olovjanni	RU1807
+olovo	BA215
+olovyannaya	RU1807
+olovyanraya	RU1807
+olowiannaja	RU1807
+olowjannaja	RU1807
+olpad	IN3977
+olpe	DE606 US21133
+olper	DE6419
+olper holz	DE7935
+olpiny	PL1380
+ols	PL143
+olsany	CZ1375
+olsany u prostejova	CZ858
+olsberg	DE1094
+olsbrucken	DE7136
+olsbruecken	DE7136
+olsdorf	DE11517
+olsen	DE11545
+olsene	BE818
+olsfors	SE1172
+olshan	BY144
+olshani	UA820
+olshanske	UA1345
+olshtin	PL25
+olshtinek	PL580
+olshtyn	PL25
+olsip	US2715
+olsnitz	SI16
+olsobip	PG46
+olst	NL610
+olsta	SE1133
+olsted	DK356
+olstin	PL25
+olstineka	PL580
+olstorp	SE818
+olstykke	DK166
+olstyn	PL25
+olstynas	PL25
+olstynekas	PL580
+olszana	PL2446
+olszanica	PL2429
+olszanka	PL3536
+olszewo borki	PL2985
+olszowka	PL2056
+olsztyn	PL25
+olsztynek	PL580
+olszyna	PL789
+olszynka	PL1135
+olszyny	PL2785
+olta	AR1171
+oltarzew	PL3659
+oltaszyn	PL609
+olteanca	RO3730
+olteanu	RO6761
+oltedal	NO349
+olten	CH60
+oltenesti	RO1736
+olteni	RO1526
+oltenice	RO93
+oltenita	RO93
+oltenitao	RO93
+olteret	KE6
+oltet	RO5802
+olti	TR330
+oltiariq	UZ83
+oltina	RO1742
+oltingue	FR10764
+oltinko'l	UZ40
+oltinko‘l	UZ40
+oltinkul	UZ40
+oltintopkan	TJ66
+olto	PE1259
+olton	US1930
+oltre brenta	IT4896
+oltre il colle	IT10110
+oltressenda alta	IT11362
+oltrona di san mamette	IT4036
+oltsi	FI88
+oltsu	FI88
+oltu	TR330
+oltun	GB673
+olty	TR330
+oltza	ES2825
+olublo	SK57
+oludeniz	TR1201
+olukbasi	TR2646
+olukbası	TR2646
+olukkoyagi	TR3291
+olukkoyagı	TR3291
+olula	ES1267
+olula de castro	ES5692
+olula del rio	ES1267
+olulo	BO6
+olulung'a	KE217
+olulunsalo	FI169
+olupeuletu	BR512
+olupona	NG116
+olupono	NG116
+olur	TR1086
+olusjerd	IR1694
+olustee	US20593
+olustvere	EE155
+oluta	MX761
+olutanga	PH954
+olvan	ES7253
+olvega	ES1802
+olvera	ES1043
+olves	ES5829
+olveston	GB3981
+olwiopol	UA131
+olwisheim	FR15326
+olxazar khotar	RU2545
+olxazaran khotar	RU2545
+olxing	DE669
+olyka	UA1554
+olym	RU3773
+olymbia	GR152
+olympia	GR152 BR708 US841
+olympia fields	US7583
+olympia heights	US3736
+olympiada	GR1445
+olympian village	US18781
+olympic	HK87
+olympic heights	US3736
+olympic village	CA816
+olympie	GR152
+olynthos	GR980
+olyokminsk	RU1724
+olyol	RU65
+olyphant	US7445
+olyshivka	UA2345
+olza	PL1826
+olza fogarole	IT9664
+olzai	IT7387
+olzheim	DE9885
+om koi	TH475
+om'sku	RU8
+oma	PA454 GB609 JP1785
+oma ejaki si	JP846
+oma ela bu'aghi	DZ63
+oma ela buyagi	DZ63
+omacha	US44 PE1348
+omachi	JP923
+omachi cho	JP1706
+omachi si	JP923
+omaedzaki	JP846
+omaehdzaki	JP846
+omaesaki	JP846
+omaezaki	JP846
+omaezaki chhi	JP846
+omagari	JP717
+omagh	GB609
+omaha	US44
+omak	US7712
+omakha	US44
+omal	BE2162
+omalur	IN3570
+omama	JP1085
+omamacho omama	JP1085
+omanjska	BA296
+omao kukuiula	US9273
+omar	IL155 US20969
+omara tesila	PK406
+omarska	BA86
+omaru	NZ72
+omaruru	NA22
+omarusuka	BA86
+omas	PE1514
+omasaka	RU8
+omaska	RU8
+omate	PE2002
+omati	JP923
+omati chhi	JP923
+omawewozonyanda	NA88
+ombakamia	ID6088
+ombala yo mungu	AO480
+ombalantu	NA29
+ombarade	ID6089
+omberju on buzhi	FR775
+ombersley	GB4921
+ombesa	CM139
+omboi	EG18
+ombos	EG18
+omboue	GA43
+ombret	BE1859
+ombues de lavalle	UY72
+ombul	ID6090
+ombul barat	ID6091
+ombur o	FR1049
+ombur ot	FR1049
+omby	RU8
+omdoerman	SD2
+omdourman	SD2
+omduleuman	SD2
+omdurman	SD2
+omdurmana	SD2
+omdurmanas	SD2
+omdurmani	SD2
+ome	JP213 IT3420
+ome chhi	JP213
+ome si	JP213
+omealca	MX2393
+omeath	IE434
+omee town	US90
+omega	US15599
+omega gardens	KY25
+omegna	IT711
+omekur	FR1495
+omelnyk	UA2320
+omemee	CA2766
+omenja	IT711
+omenya	IT711
+omer	IL155
+omerbeyli	TR3205
+omerkhan daira	IN6464
+omerkoy	TR913
+omerli	TR730
+omessa	FR13757
+ometepec	MX426
+ometepek	MX426
+omey	GB609
+omi	JP1964
+omi khachiman	JP356
+omia	PE958
+omice	CZ2041
+omidcheh	IR1633
+omidiyeh	IR143
+omidiyeh sherkat e naft	IR143
+omigawa	JP967
+omignano	IT10388
+omignano scalo	IT10001
+omihachiman	JP356
+omihachiman shi	JP356
+omihachiman si	JP356
+omihatiman chhi	JP356
+omikawa	JP967
+omikhatiman	JP356
+omis	HR59
+omisalj	HR222
+omisawa	JP661
+omish	HR59
+omissy	FR8381
+omitama	JP585
+omitara	NA84
+omitlan	MX15803
+omitlan de juarez	MX8350
+omium	RU8
+omiya	JP217
+omkareshwar	IN4958
+omm e tomayr	IR918
+omm ol tomeyr	IR918
+omm ot tomeyr	IR918
+ommatlar	IR1458
+ommel	NL2012
+ommelanderwijk	NL1574
+ommen	NL299
+ommoord	NL148
+omnah	AF301
+omoa	HN17
+omoba	NG831
+omoha	MX7625
+omoko	NG340
+omokoroa	NZ202
+omoku	NG340
+omol	SE166
+omol'	SE166
+omolgasr	IQ48
+omon	FR671
+omonville la rogue	FR14749
+omorfo	CY9
+omori	JP1465
+omorimachi	JP1465
+omorinaka	JP1465
+omortag	BG86
+omositoli	ID124
+omoutninsk	RU747
+omperchaouzen	DE43
+ompern chils	US2331
+ompernai	FR854
+ompidos	PT245
+ompok	DJ7
+omprenovats	RS48
+ompuboi	ID6092
+omranie	SY50
+omro	US9245
+oms'k	RU8
+omsc	RU8
+omschberg	DE1389
+omsenie	SK390
+omseukeu	RU8
+omsk	RU8
+omska	RU8
+omskas	RU8
+omsko	RU8
+omsukchan	RU3092
+omszk	RU8
+omu	NG278 CN619 JP1824
+omu aran	NG278
+omuda	JP219
+omudouruman	SD2
+omula si	JP303
+omun	MX1503
+omungwelume	NA81
+omuo	NG462
+omuo ekiti	NG462
+omuo kota	NG462
+omura	JP303
+omura chhi	JP303
+omurtag	BG86
+omusuku	RU8
+omuta	JP219
+omuta chhi	JP219
+omuta si	JP219
+omuthi'a	NA43
+omuthiya	NA43
+omuthiya gwiipundi	NA43
+omutia	NA43
+omutija	NA43
+omutinisk	RU747
+omutinskij	RU1602
+omutinskiy	RU1602
+omutinskoe	RU1602
+omutinskoye	RU1602
+omutinsnoye	RU1602
+omutninsk	RU747
+omutnyinszk	RU747
+omva	RU8
+omvriaki	GR905
+on	BE1323
+on chau	CN65
+on thit vi phu	BE2
+on top of the world	US3922
+on top of ze vorld	US3922
+on wo yuen	HK317
+on'yonta	US3642
+ona	ES2712
+ona'ida	US4357
+onaga	US19406
+onagawa	JP1695
+onagawa cho	JP1695
+onagawachou	JP1695
+onaida	US4357
+onainta	US4357
+onajda	US4357
+onakawa	JP1695
+onalaska	US2848
+onaldy	TM116
+onam	KR266
+onamia	US17932
+onan	JP1485
+onan ganjang satu	ID6093
+onancock	US15420
+onani	IT10447
+onano	IT7543
+onarga	US15103
+onasana	KP7
+onate	ES928
+onati	ES928
+onavas	MX16802
+onawa	US10338
+onaway	US18130
+onca	BR5847
+onca de pitangui	BR5252
+oncala	ES6090
+oncan	MX14092
+oncativo	AR339
+once de abril	MX7160
+oncesti	RO2949
+onchan	IM18
+onchesmus	AL20
+onchzhin	KP47
+oncino	IT11867
+oncocua	AO481
+oncul	TR1577
+oncy sur ecole	FR9525
+ond	HU227
+onda	ES435 IN6290
+onda verde	BR4517
+ondajibha	AO46
+ondajiva	AO46
+ondangua	NA9
+ondangva	NA9
+ondangwa	NA9
+ondangwa east	NA39
+ondara	ES1324
+ondarroa	ES996
+ondefidouo	CI752
+onderdendam	NL2092
+onderdijk	NL1165
+ondes	FR8797
+ondjahio	CI1774
+ondjiva	AO46
+ondo	NG41
+ondokuzmayis	TR4105
+ondokuzmayıs	TR4105
+ondong siau	ID6094
+ondonga	NA9
+ondores	PE525
+ondorhoshuu	MN327
+ondorkhaan	MN15
+ondoy	PH4228
+ondrejov	CZ1408
+ondres	FR2566
+ondrezi	FR794
+ondyiva	AO46
+ondzhiva	AO46
+ondzhive	AO46
+ondziva	AO46
+one	CH68 IT2541
+one kai tak	HK318
+one mile	AU2882
+one north	SG115
+one su bua	FR75
+one tree hill	SG104 AU3747
+one'ota	US3642
+oneaga	RO2841
+onega	RU805
+onehunga	NZ76
+oneida	US4357
+oneida castle	US20104
+onekawa	NZ165
+onekore	ID6095
+onentta	US3642
+oneonta	US3642
+oneonto	US6355
+oneop	FM45
+oneop village	FM22
+onepoto	NZ503
+onerahi	NZ185
+onerahi town district	NZ185
+oneroa	NZ593
+onesse laharie	FR8798
+onesti	RO7121
+oneta	IT8392
+onewitu	ID6096
+onex	CH68
+onfler	FR1258
+onfljor	FR1258
+onfururu	FR1258
+ong do	VN378
+ong gol	IN255
+ong siang	CN261
+ong yen	VN320
+onga	GA49 HU409 JP1156
+ongabelen	ID6097
+ongalereng	ID6098
+ongallur i	IN3450
+ongallur ii	IN2294
+ongandjera	NA53
+ongata rongai	KE16
+ongei	KP75
+ongenga	NA92
+ongi	MN243
+ongiva	AO46
+ongjin	KP47
+ongjin up	KP47
+ongkharak	TH363
+ongko	ID6099
+ongniud qi	CN565
+ongnyong	KR267
+ongojou	YT39
+ongol	IN255
+ongola	IN255
+ongole	IN255
+ongolu	IN255
+ongon	MN245
+ongoni	KM48
+ongore	IN255
+ongourakro	CI4579
+ongoy	PE1533
+ongpeulloeleu	FR1258
+ongudaj	RU2557
+onguday	RU2557
+onguedira	NA12
+onguediva	NA12
+onguehdiva	NA12
+ongulem	FR156
+ongwediva	NA12
+onhapora	BR3080
+onhaye	BE970
+oni	GE105 FR624 ID6100
+oniara	SB1
+oniceni	RO1570
+onicha	NG8
+onicjo	NG8
+onida	US19805
+onieh	TR142
+onifai	IT8357
+oniferi	IT7745
+onigamiinsing	US456
+onigo	IT4356
+oniipa	NA44
+onikschty	LT47
+onikshty	LT47
+onikszty	LT47
+onil	ES1121
+onil'	ES1121
+oniltic	MX10264
+onimsari	ID6101
+onion creek	US12113
+onionta	US3642
+onis	ES3373
+onishi	JP1926
+onitsha	NG8
+oniyonta	US6355
+onjiba	AO46
+onjiva	AO46
+onjo	KP89
+onjong ni	KP33
+onjuku	JP1612
+onkaparinga hills	AU2620
+onkerzele	BE955
+onkol	IN255
+onley	US21406
+onna	JP1452
+onna chon	JP1452
+onnaing	FR1174
+onnestad	SE700
+onnion	FR10093
+onnjud ci	CN565
+ono	JP611
+ono chhi	JP611
+ono hara	JP950
+ono mura	JP1295
+ono niimachi	JP1513
+ono salci	CI597
+ono san pietro	IT6907
+ono si	JP611
+onocho	JP611
+onod	HU752
+onoda	JP639
+onodyo	JP283
+onodzh'o	JP283
+onodzjo	JP283
+onodzo	JP283
+onogawa	JP1695
+onojo	JP283
+onojo si	JP283
+onojyo	JP283
+onok	UA1543
+onokhino	RU3862
+onokhoj	RU1472
+onokhoy	RU1472
+onokhoy shibir	RU1472
+onokivtsi	UA2004
+onoldum	DE466
+onolimbu	ID6102
+onomichi	JP222
+onomichi si	JP222
+onomici	JP222
+onomiti	JP222
+onomiti chhi	JP222
+onon	MN246
+ononii	JP1513
+ononta	US3642
+onore	IN3111 IT8107
+onos	BR1768
+onoshimachi	JP1513
+onoto	VE342
+onou	FM46
+onoun	FM18
+onozyo chhi	JP283
+ons en bray	FR6968
+onsala	SE133
+onsan	KP7
+onsara	SE133
+onsdorf	DE11397
+onsei ri	KP33
+onseong	KP89
+onset	US13982
+onslow	AU3647
+onslow court house	US639
+onslunda	SE1296
+onsong	KP44
+onsong up	KP44
+onsted	US17638
+onstwedde	NL1146
+ontagouara	JP149
+ontalio	US169
+ontario	US169
+ontario village	BZ86
+ontariyo	US169
+ontehrio	US169
+onten'ente	ES260
+ontenarnt	BE70
+onteniente	ES260
+ontense	DK3
+ontigola	ES2388
+ontinar de salz	ES3498
+ontinena	ES3820
+ontinyent	ES260
+ontonagon	US15084
+ontoni	FR108
+ontur	ES2108
+onua ehmeri	FR1105
+onuba	ES64
+onubo	ES64
+onuebonyi echara	NG832
+onueke	NG833
+onufriyivka	UA1277
+onukszty	LT47
+onuma	JP1863
+onut	UA4791
+onverwacht	SR29 ZA853
+onville	FR14750
+ony babre	CI3843
+ony tabre	CI3696
+onyam	ID6103
+onyang	KR61
+onyar	CN1718
+onyedega	NG834
+onylove	UA5242
+onyo	KR61
+onyshky	UA3778
+onyskove	UA4035
+onza de oro	PE1023
+onzaga	CO897
+onzain	FR3012
+onzan	FR717
+onze lieve vrouw lombeek	BE1849
+onze lieve vrouw waver	BE627
+onzo	IT11219
+onzonilla	ES2613
+oo	ID6104
+oobibi	ID6105
+oochen	DE31
+oodate	JP423
+oodeypore	IN123
+oodi	BW33
+oodweeyne	SO63
+oodweyne	SO63
+oodzu	JP760
+oof	ID6106
+oog in al	NL686
+ooglee	BE377
+oohara	JP1113
+oohashi shang ke	BR777
+ooi	JP569
+ooie	FR1831
+ooievaarsnest	NL1688
+ooigem	BE897
+ooij	NL1100
+ooita	JP42
+ooitashi	JP42
+ooizumigakuenchou	JP774
+ooizumimachi	JP1073
+ookubo	JP1244
+ookuchishinohara	JP1056
+ooldenbuurich	DE61
+oolitic	US16002
+oologah	US15882
+ooltewah	US19513
+ooma	JP1785
+oomori	JP1465
+oonoonba	AU3177
+oopal	IN457
+oorakam	IN4169
+ooralea	AU2171
+oorbeek	BE1628
+oordegem	BE972
+oorschot	NL325
+oosakashi	JP3
+oosseld	NL923
+oossoor	IN231
+oost	NL1868
+oost dunkerke	BE438
+oost dunkerke bains	BE438
+oost jeruzalem	PS1
+oost souburg	NL327
+oost vlieland	NL1492
+oostacker	BE478
+oostakker	BE478
+oostburg	NL657 US10182
+oostcamp	BE136
+oostdijk	NL2062
+oostdorp	NL1158
+oostduinkerke	BE438
+oostduunkerke	BE438
+oosteeklo	BE1037
+oosteind	NL1617
+oosteinde	NL321
+oostelbeers	NL1532
+oostende	BE22
+oostendorp	NL894
+oostenn	BE22
+oosterbeek	NL315
+oosterbierum	NL2034
+oosterblokker	NL1277
+oosterdokseiland	NL2093
+oosterend	NL1670
+oosterhesselen	NL1232
+oosterholt	NL1503
+oosterholt scharmbeek	DE470
+oosterhoogebrug	NL1069
+oosterhout	NL63
+oosterhuizen	NL1726
+oosterland	NL1110
+oostermeenthe	NL874
+oosterpark	NL319
+oosterparkwijk	NL319
+oosterstreek	NL2027
+oosterwijk	NL136
+oosterwolde	NL367
+oosterwoolde	NL367
+oosterzee	NL1703
+oosterzeele	BE272
+oosterzele	BE272
+oosterzij	NL1096
+oostham	BE654
+oosthuizen	NL748
+oostkamp	BE136
+oostkapelle	NL1321
+oostkerke	BE2100
+oostknollendam	NL1992
+oostmalle	BE525
+oostnieuwkerke	BE873
+oostroosebeke	BE501
+oostroozebeke	BE501
+oostrozebeke	BE501
+oostrum	NL1026
+oostsoeburg	NL327
+oostvleteren	BE1569
+oostvoorne	NL627
+oostwinkel	BE1935
+oostwold	NL1661
+oostwoud	US167 NL1722
+oostzaan	NL350
+ootacamund	IN229
+ootaki	JP1536
+oothcaloga	US3164
+oothcaloga depot	US3164
+ootischenia	CA2772
+ootmarsum	NL652
+ootsi	BW43
+ootsi siding	BW43
+ootsu	JP74
+ootsushi	JP74
+ooty	IN229
+oouchai	US5746
+oouklant	US52
+ooulou	FI5
+oowani	JP1518
+ooy	NL1563
+ooyanomachinoboritate	JP998
+ooyerhoek	NL1044
+oozu	JP627
+oozu chhi	JP692
+op	ID6107
+op buuren	NL1333
+op de beek	NL316
+op die berg	ZA848
+opa locka	US3116
+opa loka	US3116
+opa lokka	US3116
+opaba	CZ18
+opaheke	NZ346
+opaka	BG200
+opal	US19475
+opalanka	RS31
+opalenica	PL533
+opalenicja	PL533
+opalikha	RU2716
+opalnica	PL533
+opalocka	US3116
+opalyi	HU603
+opan	BG322
+opanel	ES306
+oparany	CZ1138
+oparino	RU2768
+oparokka	US3116
+oparypsy	UA4147
+opatija	HR64
+opatijo	HR64
+opatita	RO6006
+opatiya	HR64
+opatoro	HN121
+opatov	PL622 CZ1379
+opatova	PL622
+opatovce nad nitrou	SK479
+opatovec	CZ2017
+opatovice	CZ1552
+opatovice nad labem	CZ549
+opatow	PL622
+opatowek	PL944
+opatowiec	PL3781
+opatuv	PL622
+opava	CZ18
+opavua	CZ18
+opawa	CZ18 NZ595
+opazova	RS49
+opbrakel	BE1363
+opcina kocevje	SI21
+opcina litija	SI29
+opcina odzak	BA33
+opcina vogosca	BA54
+opcine	IT1339
+opdorp	BE893
+opechenskiy posad	RU4337
+opecska	RO151
+opeinde	NL1200
+opela'ika	US1758
+opelajka	US1758
+opelchen	MX1252
+opelika	US1758
+opelikan	US1758
+opelousas	US3112
+opelusas	US3112
+open door	AR636
+open stage	MV24
+opende	NL906
+openkhajm	DE2455
+opequon	US1913
+opera	FR119 IT941
+operusasu	US3112
+opfenbach	DE5151
+opfikon	CH45
+opfikon glattbrugg	CH45
+opfingen	DE5078
+opglabbeek	BE393
+opgrimbie	BE875
+ophain bois seigneur isaac	BE784
+ophasselt	BE1276
+ophemert	NL1361
+opheusden	NL538
+opheylissem	BE1850
+ophir	US3176
+ophir city	US3176
+ophira	EG180
+ophius	TR261
+ophoven	NL698 BE956
+opi	NG346 IT10905
+opichen	MX1918
+opichnia	UA1001
+opicina	IT1339
+opico	SV58
+opijnen	NL1519
+opillaka	US1758
+opinogora gorna	PL3383
+opio	FR4688
+opishnja	UA1001
+opishnya	UA1001
+opit	UG87
+opitter	BE1077
+opladen	DE700
+oplandt	US1498
+opline	FR1263
+oplinter	BE1136
+oploo	NL1640
+oplotnica	SI163
+opmeer	NL1012
+opobo	NG835
+opochka	RU1186
+opochno	PL234
+opocnas	PL234
+opocno	PL234 CZ513
+opoczno	PL234
+opodepe	MX16806
+opoeteren	BE773
+opoho	NZ598
+opoj	SK517
+opol	PH2171
+opol'e	PL33
+opola	PL33
+opolany	CZ1872
+opole	PL33
+opole ljubel'ske	PL541
+opole lubelskie	PL541
+opoles stselces	PL265
+opoli	PL33
+opolle	PL33
+opon	PH20
+opopeo	MX935
+oporapa	CO392
+opore	PL33
+oporelu	RO3614
+oporoma	NG836
+oporow	PL3824
+oporto	PT2
+oposhnja	UA1001
+opoteca	HN31
+opotiki	NZ245
+opotschka	RU1186
+opotsjka	RU1186
+opotzinga	MX11560
+opoul perillos	FR12665
+opovo	RS115
+opp	US6329
+oppa	US6329
+oppach	DE4324
+oppavia	CZ18
+oppdal	NO131
+oppeano	IT3532
+oppede le vieux	FR7063
+oppeid	NO478
+oppein	PL33
+oppeln	PL33
+oppelo	US18770
+oppenau	DE3135
+oppenberg	AT2901
+oppengajm	DE2455
+oppenhaimu	DE2455
+oppenheim	DE2455
+oppenheimium	DE2455
+oppenhuizen	NL1567
+oppenkhajm	DE2455
+oppenweiler	DE3447
+opperdoes	NL1115
+opperduit	NL1949
+oppershausen	DE10505
+oppertshausen	DE11485
+oppido lucano	IT126
+oppido mamertina	IT2818
+oppidum sancti trudonis	BE46
+oppidum ubiorum	DE4
+oppin	DE6250
+opponitz	AT3050
+opportuniti	US2013
+opportunity	US918
+opprebais	BE1392
+oppum	DE1343
+oppurg	DE6754
+oppuurs	BE1213
+opq	US286
+opric	HR733
+oprisavci	HR738
+oprisenesti	RO4742
+opriseni	RO74 UA601
+oprisheni	UA601
+oprisheny	UA601
+oprisita	RO4879
+oprisor	RO1743
+oprtalj	HR1193
+oprysheny	UA601
+opryshky	UA4342
+opsa	BY287
+opshtina chitluk	BA101
+opshtina dolores idalgo kuna de la independensija nasional	MX190
+opshtina grosuple	SI24
+opshtina kladan	BA77
+opshtina pogradec	AL12
+opsicium	TR266
+opstina abrud	RO531
+opstina actopan	MX319
+opstina agnita	RO197
+opstina aiud	RO79
+opstina ameca	MX288
+opstina apodaca	MX41
+opstina ardud	RO486
+opstina atlixco	MX156
+opstina bijelo pole	ME7
+opstina biled	RO509
+opstina blaj	RO103
+opstina brad	RO123
+opstina calafat	RO112
+opstina campeni	RO321
+opstina campia turzii	RO84
+opstina campina	RO53
+opstina cernavoda	RO113
+opstina codlea	RO101
+opstina corabia	RO105
+opstina cristuru secuiesc	RO236
+opstina cugir	RO87
+opstina curtici	RO233
+opstina dorohoi	RO69
+opstina encarnacion de diaz	MX411
+opstina fagaras	RO70
+opstina faget	RO391
+opstina falticeni	RO74
+opstina gataia	RO315
+opstina gheorgheni	RO107
+opstina gherla	RO91
+opstina gura humorului	RO124
+opstina heroica ciudad de juchitan de zaragoza	MX154
+opstina huedin	RO245
+opstina ixtlan del rio	MX443
+opstina jibou	RO183
+opstina jimbolia	RO193
+opstina lazarevac	RS40
+opstina lenauheim	RO624
+opstina lipova	RO184
+opstina lugoj	RO52
+opstina mangalia	RO58
+opstina marghita	RO140
+opstina matias romero avendano	MX519
+opstina medgidia	RO51
+opstina mizil	RO126
+opstina moldova noua	RO145
+opstina motul	MX444
+opstina novi beograd	RS4
+opstina nuevo laredo	MX48
+opstina obrenovac	RS48
+opstina odorheiu secuiesc	RO61
+opstina otopeni	RO205
+opstina sacele	RO73
+opstina salonta	RO116
+opstina san juan bautista tuxtepec	MX115
+opstina sannicolau mare	RO149
+opstina santa catarina juquila	MX1479
+opstina santa cruz de juventino rosas	MX256
+opstina santo domingo zanatepec	MX1264
+opstina simeria	RO141
+opstina sinaia	RO166
+opstina siret	RO249
+opstina sombor	RS22
+opstina sovata	RO176
+opstina sremska mitrovica	RS27
+opstina sremski karlovci	RS68
+opstina stei	RO468
+opstina surcin	RS56
+opstina tala	MX293
+opstina targu ocna	RO148
+opstina targu secuiesc	RO104
+opstina tecuci	RO55
+opstina tekax	MX396
+opstina temascaltepec	MX1411
+opstina tequila	MX347
+opstina tixtla de guerrero	MX455
+opstina tlacolula de matamoros	MX699
+opstina tonala	MX51
+opstina turda	RO50
+opstina turnu magurele	RO77
+opstina uruapan	MX74
+opstina urziceni	RO118
+opstina valea lui mihai	RO211
+opstina valenii de munte	RO163
+opstina vatra dornei	RO122
+opstina villa de zaachila	MX689
+opstina zemun	RS5
+optasi	RO1390
+optevoz	FR13789
+opu'o'o	NA26
+opua	NZ601
+opunake	NZ574
+opuraden	DE700
+opusztaszer	HU811
+opuuo	NA26
+opuvo	NA26
+opuwa	NA26
+opuwo	NA26
+opuzen	HR170
+opvelp	BE1659
+opwijk	BE295
+opwyck	BE295
+opyaloka	US3116
+opytne	UA2166
+opzullik	BE477
+oqmang'it	UZ182
+oqmang‘it	UZ182
+oqmasjid	UA18
+oqoltin	UZ183
+oqqo'rg'on	UZ131
+oqqo‘rg‘on	UZ131
+oqqurghon	UZ131
+oqtosh	UZ52
+oqtosh shahri	UZ184
+oquawka	US15148
+oquem	MX10963
+oquillas	ES6443
+oquirrh	US4178
+oquitoa	MX16786
+or	SE227 HU1077
+or 'aqiba	IL73
+or 'aqiva	IL73
+or 'aqivah	IL73
+or akiva	IL73
+or ehrkenshvik	DE487
+or erkensvik	DE487
+or haganuz	IL683
+or haner	IL564
+or iehuda	IL53
+or jehuda	IL53
+or jekhuda	IL53
+or yehuda	IL53
+or yehudah	IL53
+or'ol'	FR1030
+ora	DZ2 IL296 JP976 IT3055
+ora dong	KR148
+ora valo	US2473
+orabaria	AR64
+oracabessa	JM52
+oracha	IN4562
+orachha	IN4562
+oracion	PH823
+oracle	US9059
+oracon	PH823
+orada	RO16
+oradae	RO16
+oradea	RO16
+oradea mare	RO16
+oradeas	RO16
+oradehll	US5453
+oradel	US5453
+oradell	US5453
+oradi	RO16
+oradi'a	RO16
+oradia	RO16
+oradiya	RO16
+oradja	RO16
+oradja khot	RO16
+oradour sur glane	FR4715
+oradour sur vayres	FR5592
+oradu	TR63
+orahovac	XK17
+orahovica	HR116
+orahovica donja	BA106
+orai	IN343
+orain	LV22
+orains	AU49
+oraiokastro	GR99
+oraiokastron	GR99
+oraison	FR2342
+oraj (gorod)	IN343
+oraj montoj	US5212
+orakhovac	XK17
+orakhovica dona	BA106
+oral	KZ8
+orala	KZ8 RU65
+oralamdo	US65
+oralas	KZ8
+oralensa parisa	US60
+oramara tahasila	PK406
+oran	DZ2 AR68 MY525 IN6084 US15330 MX15563
+oran park	AU1584
+oran'estad	AW1
+orana	DZ2 AU2903
+oranas	DZ2
+oranc keav	US4833
+orance	ES86
+orando	US65
+orandza	AU49
+orandzh	AU49 US218
+orandzh kouv	US4833
+orandzh lejk	US6130
+orane	UA4792
+oranestad	AW1
+orang	KP36 PH1003
+orang up	KP36
+oranga	NZ338
+orange	AU49 US218 FR305
+orange (connecticut)	US3623
+orange (kalifornien)	US218
+orange (texas)	US2714
+orange bay	JM83
+orange beach	US6851
+orange blossom gardens	US948
+orange center	US3623
+orange city	US4331
+orange city (florida)	US4331
+orange city (iowa)	US6604
+orange cove	US4833
+orange dale	US3010
+orange farm	ZA406
+orange grove	AU4748 US15030
+orange grove mobile manor	US20488
+orange lake	US6130
+orange mouth	NA27
+orange park	US5188
+orange vale	US1503
+orange vale colony	US1503
+orange walk	BZ4
+orangeburg	US3742
+orangeburg (south carolina)	US3742
+orangeburgh	US3742
+orangemund	NA27
+orangetree	US8150
+orangevale	US1503
+orangeville	CA255 AU3551 US14751
+orango	AU49
+orani	DZ2 PH304 IT3250
+orania	ZA811
+oranienbaum	RU497 DE3984
+oranienburg	DE332
+oranienburuku	DE332
+oraniestat	AW1
+oraninburg	DE332
+oranit	PS73
+oranjemond	NA27
+oranjemund	NA27
+oranjestad	AW1 BQ7
+oranjestad pa aruba	AW1
+oranjestadas	AW1
+oranjestade	AW1
+oranjestado	AW1
+oranjested	AW1
+oranjeville	ZA537
+oranjewijk	NL958
+oranjewoud	NL1287
+oranju	FR305
+oranmore	IE154
+orano	DZ2
+oransbari	ID6108
+orantea	RO16
+orantz	AU49
+orany	LT57
+oranz	FR305
+oranzas	FR305
+oranzh	FR305 US1480
+oranzh bich	US6851
+oranzh kouv	US4833
+oranzh lejk	US6130
+oranzh park	US5188
+oranzh siti	US4331
+oranzh uok	BZ4
+oranzhberg	US3742
+oranzherei	RU3019
+oranzhvejl	US1503
+oraovica	MK88
+orapa	BW38
+oraru	KZ8
+oras	PH756
+orasa	RO4188
+orasac	BA176 HR707
+orasch	HU187
+oraseni deal	RO4196
+oraseni vale	RO5195
+orashac	MK189
+orasje	BA197
+orastie	RO96
+orastioara de sus	RO2225
+orasu nou	RO440
+orasu stalin	RO10
+orasul nou	RO440
+orasul stalin	RO10
+orateya	RO16
+orathanadu	IN4907
+oratia	NZ478 RO5309
+oratino	IT7176
+orativ	UA1702
+oratorio	GT138
+oratorios	BR4457
+oratorium boterelli	FR1945
+orattanad	IN4907
+orattanadu	IN4907
+oravais	FI633
+oravica	RO160
+oravicabanya	RO160
+oravicsa	RO160
+oravicza	RO160
+oravita	RO160
+oravitza	RO160
+oravska lesna	SK228
+oravska polhora	SK183
+oravske vesele	SK272
+oravsky podzamok	SK508
+orawka	PL2697
+orazaj osh	RU434
+orazow	TM102
+orba	ES2289
+orba (infiernito)	MX6112
+orbaek	DK374
+orbaff	CI1047
+orbais	BE1621
+orbanhegy	HU335
+orbara	ES6636
+orbassan	IT471
+orbassano	IT471
+orbe	CH346
+orbeasca de jos	RO1891
+orbeasca de sus	RO298
+orbec	FR3715
+orbeil	FR11330
+orbeni	RO1121
+orbetello	IT1838
+orbetello scalo	IT5237
+orbetellu	IT1838
+orbey	FR2735
+orbigny	FR11130
+orbis	DE8768
+orbita	ES6158
+orbost	AU2801
+orbottyan	HU261
+orbyhus	SE529
+orcajo	ES6860
+orcasitas	ES476
+orcasur	ES754
+orcca	IN4562
+orce	ES2815
+orcemont	FR9909
+orcenico inferiore	IT4228
+orcera	ES2282
+orcet	FR3583
+orcha	IN4562
+orchaise	FR9887
+orchamps	FR8652
+orchamps vennes	FR5719
+orchanie	BG43
+orchard	SG116
+orchard beach	US6270
+orchard city	US10086
+orchard grass hills	US13452
+orchard hills	AU3008 US12650
+orchard homes	US7378
+orchard khomes	US7378
+orchard lake	US11766
+orchard mesa	US6210
+orchard park	US9754
+orchard place	US1558
+orchard ridge	US16702
+orchards	US2686
+orcherd goums	US7378
+orcheta	ES2847
+orchga	IN4562
+orchha	IN4562
+orchidlands estates	US10463
+orchies	FR1329
+orchkha	IN4562
+orchomene	GR179
+orchomenos	GR179
+orchomenus	GR179
+orchowo	PL2299
+orciano di pesaro	IT5519
+orciano pisano	IT10416
+orcier	FR11131
+orcieres	FR10048
+orcines	FR3100
+orco feglino	IT7774
+orcomeno	GR179
+orcopampa	PE286
+orcotuna	PE340
+orcq	BE1123
+orcsha	IN4562
+orcutt	US1797
+orczy negyed	HU243
+orczynegyed	HU243
+ord	US12302
+orda	RU2613
+ordak	IR912
+ordaklu	IR775
+ordan larroque	FR10535
+ordanivka	UA4396
+ordaq	IR912
+ordas	HU1364
+orden	NL473
+ordenita de barajas	MX9077
+orderville	US20879
+ordes	ES835
+ordhonikidzeabad	TJ9
+ordiarp	FR14196
+ordiinskoe	RU1493
+ordingen	BE1791
+ordino	AD8
+ordins'ke	RU1493
+ordinskoe	RU1493
+ordinskoje	RU1493
+ordinskoye	RU1493
+ordinszkoje	RU1493
+ordis	ES4634
+ordizia	ES7254
+ordnance factory itarsi	IN5603
+ordnance factory khamaria	IN5011
+ordona	IT3531
+ordonez	AR847
+ordos	CN73
+ordos khot	CN73
+ordoubad	AZ81
+ordoubat	AZ81
+ordshonikidse	RU64 UA102
+ordshonikidsewskaja	RU286
+ordu	TR63
+orduar	AZ81
+ordubad	AZ81
+ordubada	AZ81
+ordubadas	AZ81
+ordubat	AZ81
+ordugah e nezami manjil	IR404
+orduna de abajo	MX5585
+orduna de arriba	MX7033
+ordway	US16739
+ordynskoe	RU1493
+ordynskoie	RU1493
+ordynskoje	RU1493
+ordynskoye	RU1493
+ordzhonikidve	RU64
+ordzhonikidze	RU64 UA102
+ordzhonikidzeabad	TJ9
+ordzhonikidzevs'kij	UA125
+ordzhonikidzevs'kij rajon	UA125
+ordzhonikidzevskaja	RU286
+ordzhonikidzevskaya	RU286
+ordzhonikidzevski	RU286
+ordzhonikidzevskiy	RU3668
+ordzhonikidzevskoye	RU286
+ordzhonikidzevskyi	UA125
+ordzhonikidzevskyi district	UA125
+ordzhonikidzevskyi rayon	UA125
+ordzjonikidzevskaja	RU286
+ordınskoye	RU1493
+ore	NG291 FR844
+ore city	US15827
+orea	ES4914
+oreana	US18163
+oreanda	UA4029
+oreavu	RO2407
+orebic	HR232
+orebro	SE6
+orebro isvec	SE6
+orebro kommuna	SE6
+orebrogia	SE6
+orech	CZ1551
+orechov	CZ673
+orechova poton	SK434
+orechovas zujevas	RU171
+orechovo	BG138
+orechovo zoejevo	RU171
+orechovo zuevo	RU171
+orechovo zujevo	RU171
+orechowo	BG138
+orechowo sujewo	RU171
+orediya	RO16
+oregcserto	HU1255
+oregon	US2614
+oregon city	US1423
+oregon ohio buckeyes on the bay city of duck hunters	US2614
+oregon siti	US1423
+oregono	US4674
+oregonshiti	US1423
+oregrund	SE635
+oregue	FR14197
+orehhovo zujevo	RU171
+orehovica	HR231
+orehovo	BG138
+orehovo zuevo	RU171
+orehovo zujevo	RU171
+orehovo zuyevo	RU171
+orehovozujeva	RU171
+orehovuo=zuevuo	RU171
+orehshtie	RO96
+oreini	GR1759
+oreirosu	ES287
+oreisa	US229
+oreja	ES7255
+orejekhovo	BG138
+orejovo zuyevo	RU171
+orek na loari	FR1978
+orek sjur luar	FR1978
+orekhov	UA409
+orekhovo	BG138 RU161
+orekhovo borisovo	RU137
+orekhovo borisovo severnoe	RU161
+orekhovo borisovo severnoye	RU161
+orekhovo borisovo yuzhnoye	RU5265
+orekhovo zouievo	RU171
+orekhovo zuevo	RU171
+orekhovo zujevo	RU171
+orekhovo zuyevo	RU171
+orekusandorifusuki de qu	UA79
+orel	RU65 CZ2158
+orel izumrud	RU2909
+orela	RU65
+oreland	US6973
+orelehnd	US6973
+orelia	AU1636
+orellana	PE2003
+orellana la vieja	ES1842
+orem	US391
+oremas	US391
+oremburgo	RU29
+oremce	CN41
+oremu	US391
+oren	TR4336
+orenabaraga	RU29
+orenabarga	RU29
+orenbourg	RU29
+orenburg	RU29
+orenburg osh	RU29
+orenburga	RU29
+orenburgas	RU29
+orenburgi	RU29
+orenburgo	RU29
+orenburgum	RU29
+orenburq	RU29
+orenburuku	RU29
+orencay	TR2839
+orencik	TR1438
+orendain	ES5564
+orenhofen	DE6751
+orenja voka	BZ4
+orenje	AL337
+orenji	US218
+orenjiuoku	BZ4
+orenkaya	TR1748
+orenkuyu	TR2811
+orenlı	TR3309
+orense	ES86
+orensehir	TR2189
+orenso	ES86
+orentaht	TR2664
+orentano	IT4907
+oreoi	GR459
+oreorastron	GR99
+orera	ES5811
+orereta	ES252
+orero	IT11657
+orerokpe	NG473
+orerukpe	NG473
+ores	ES6147
+ores krobou	CI498
+orese	MK281
+oresin	CZ2411
+oresje	HR442
+oresmaux	FR11100
+oress krobou	CI498
+oress krobous	CI498
+orestiada	GR116
+orestias	GR116
+orestivka	UA5045
+orestopil	UA5026
+oresun	NO14
+orevita mare	RO3822
+orevo	RU4839
+orewa	NZ78
+orexa	ES7255
+orexovo zuyevo	RU171
+oreye	BE910
+orezu	RO5543
+orezzo	IT9665
+orfa	TR30
+orfanio	GR1596
+orfgen	DE10850
+orford	CA1373 AU4550 GB4621 US15969
+orfordville	US14275
+orga	RU699
+orgao	IN6712
+orgaz	ES1976
+orgeev	MD15
+orgelet	FR5516
+orgellis civitas	ES863
+orgellum	ES863
+orgeo	BE1540
+orgeres	FR3194
+orgeres en beauce	FR8429
+orgerus	FR4192
+orgeval	FR2033
+orgeyev	MD15
+orgiano	IT4476
+orgiejow	MD15
+orgiiv	MD15
+orgil	MN247
+orgita	EE192
+orgiva	ES1346
+orgon	MN328 FR3384
+orgoo	MN1
+orgosolo	IT2363
+orgov	AM608
+orgovany	HU529
+orgreave	GB5769
+orgtrud	RU3009
+orgueil	FR8581
+orguz	BA144
+orhalom	HU1155
+orhaneli	TR628
+orhangazi	TR187
+orhanie	BG43
+orhaniye	TR2203
+orhanje	BG43
+orhanli	TR1803
+orhanlı	TR1803
+orhanye	XK24
+orhei	MD15
+orheiu	MD15
+orheiu bistritei	RO5926
+orhejus	MD15
+orhely	MD15
+orhon	MN41
+orhontuul	MN249
+orhusa	DK2
+oria	ES630 IT718
+oria arriba	PA647
+oriba	AR370
+oribensa	ES867
+orica	HN234
+orichi	RU1900
+orichiw	UA409
+oricola	IT10414
+oridiu	RO146
+oriechowo zujewo	RU171
+oriens	FR111
+orient	US18973
+orient bostono	US1147
+orient heights	US3264
+orient hills	ZA818
+orient khajts	US3264
+orient klevlando	US3004
+orient londono	ZA13
+orient point	AU4597
+orienta ahmedpur	PK67
+orienta cikago	US1812
+orienta honoluluo	US981
+orienta jerusalemo	PS1
+orienta lansingtono	US1021
+orienta losangeleso	US253
+oriental	MX948 US17761
+oriental bay	NZ579
+oriental de zapata	MX8640
+oriente	BR4094
+oriente 1ra. seccion	MX4349
+oriente 1ra. seccion (santo domingo)	MX6937
+oriente 2da. seccion (palma huaca)	MX7083
+oriente 2da. seccion (san cayetano)	MX7173
+oriente 5ta. seccion (la candelaria)	MX9083
+oriente 6ta. seccion (los mulatos)	MX6153
+oriente aguanaval	MX9265
+oriente medio dia	MX16556
+oriente meridiano	MX16074
+origgio	IT1444
+original northwood	US16008
+orignolles	FR13212
+origny en thierache	FR6450
+origny le sec	FR13295
+origny ste benoite	FR5436
+orihiv	UA409
+orihuela	ES90
+orihuela del tremedal	ES3872
+orihvesi	FI185
+orijak	FR262
+orikhiv	UA409
+orikhivka	UA1853
+orikhove	UA1560
+orikhovytsia	UA4864
+orikkai	IN4278
+orikum	AL104
+orilak	FR262
+orilija	CA253
+orilla del monte	MX3527
+orillas del rio	PA336
+orillia	CA253
+orillija	CA253
+orilske	UA1779
+orimattila	FI95
+orimattila linn	FI95
+orin	IR402
+orin'jus	BR383
+orinc	AU49
+orinda	BR76 US2726
+orinda park	US2726
+orindiuva	BR4113
+orindz	AU49 US218
+orindz kouv	US4833
+orindz lejk	US6130
+orindzh	US218
+orindzh kouv	US4833
+orindzh uolk	BZ4
+orino	IT8258
+orinoco a	ZA550
+orinoco b	ZA812
+orinoco c	ZA737
+orio	ES1548
+orio al serio	IT4942
+orio canavese	IT7844
+orio litta	IT4347
+oriol	RU65 FR1030
+oriola	ES90
+oriolas	RU65
+oriole beach	US14620
+oriolo	IT4052
+oriolo romano	IT3112
+orion	PH242 US13023
+oriouela	ES90
+oriovac	HR296
+oripaa	FI795
+oripaeae	FI795
+oriria	CA253
+oris	KZ46 ES7258 IT8055
+orisaba	MX130
+orisje	HR1204
+oriskany	US14846
+oriskany falls	US19347
+orisoain	ES6352
+orissaare	EE101
+orist	FR13735
+orista	ES3869
+oristano	IT303
+oristanum	IT303
+oristany	IT303
+orisutano	IT303
+orita eruwa	NG157
+orito	CO86
+oritsji	RU1900
+oriuehla	ES90
+oriuela	ES90
+oriuera	ES90
+orival	FR8318
+orivela	ES90
+orivesi	FI185
+orivesi linn	FI185
+oriximina	BR540
+oriyakku	FR262
+orizaba	MX130
+orizabita	MX8430
+orizania	BR3482
+orizari	MK79
+orizatlan	MX1387
+orizona	BR2300
+orjahovo	BG138
+orjakhovo	BG138
+orje	NO266
+orjechovo	BG138
+orjechowo sujewo	RU171
+orjekhovo	BG138
+orjol	RU65
+orjol'	FR1030
+orjonikidze	RU64 AZ200
+orjonikidzeabad	TJ9
+orjonikidzeobod	TJ9
+orkanger	NO80
+orkatt	US1797
+orkelljunga	SE272
+orkeny	HU400
+orkhanie	BG43
+orkhej	MD15
+orkhey	MD15
+orkhomen	GR179
+orkhomenos	GR179
+orkhus	DK2
+orknejskie	ZA71
+orkney	ZA71
+orkoien	ES1645
+orla	PL2477 IN6303
+orlamuende	DE6883
+orlamunde	DE6883
+orland	US794
+orland hills	US5974
+orland park	US794
+orlandas	US65
+orlandia	BR982
+orlando	US65
+orlanto	US65
+orlat	RO1625
+orlau	CZ51
+orle	HR1194 PL2141
+orlea	RO928
+orlea noua	RO4144
+orleaes	FR46
+orlean	FR46 CA56
+orleana	FR46
+orleanas	FR46
+orleani	FR46
+orleano	FR46
+orleans	FR46 CA56 BR1616 US12079
+orleans do sul	BR1616
+orleans of the north	US2456
+orleans parish	US60
+orleansville	DZ16
+orleat	FR5333
+orlehnd	US5802
+orlehnd khills	US5974
+orleix	FR5520
+orlenbach	DE2916
+orlend	US6973
+orlesti	RO1514
+orleton	GB5076
+orleyom	FR46
+orlhac	FR262
+orli	FR491
+orlianka	UA5266
+orlianske	UA1605
+orlicke podhuri	CZ2129
+orlienas	FR4702
+orliens	FR46
+orlik	RU4269
+orlinda	US17749
+orlivka	UA1562
+orlov	RU1780
+orlov i russland	RU1780
+orlova	CZ51
+orlovat	RS227
+orlove	UA3310
+orlovista	US6660
+orlovka	RU909 UA4184
+orlovo	RU3181
+orlovskaya	RU909
+orlovskij	RU909
+orlovskiy	RU909
+orlovskoye	UA3532
+orlow	RU1780
+orlowa	CZ51
+orlu	NG377
+orlund	US5802
+orly	FR491 PL2632
+orly sur morin	FR13232
+orlyk	UA2381
+orlyne	UA2060
+orma	GR1618
+ormaiztegi	ES7256
+ormaiztegui	ES7256
+ormalingen	CH919
+orman	RO5068
+ormandali	TR3567
+ormandalı	TR3567
+ormankadi	TR2085
+ormankadı	TR2085
+ormanli	TR2076
+ormanlı	TR2076
+ormar	RU2267
+ormara	PK406
+ormara tehasil	PK406
+ormara tehcil	PK406
+ormara tehsil	PK406
+ormara tesilas	PK406
+ormco	PH56
+ormea	IT5898
+ormeau	AU349
+ormeau hills	AU2216
+ormeignies	BE1661
+ormelle	IT3990
+ormenio	GR1427
+ormenis	RO1543
+ormes	FR3131
+ormesby st margaret	GB2532
+ormesson	FR1026
+ormesson sjur marn	FR1026
+ormesson sur marne	FR1026
+ormi	MT5
+ormidhia	CY41
+ormigero	PR28
+ormigeros	PR28
+ormindea	RO5640
+ormiston	AU1319 GB2944
+ormoc	PH56
+ormoc city	PH56
+ormoc lakanbalen	PH56
+ormok	PH56
+ormond	AU804 US1219
+ormond beach	US1219
+ormond bi ze sea	US5882
+ormond bich	US1219
+ormond by the sea	US5882
+ormont	FR1010 DE10479
+ormos korthiou	GR1196
+ormosbanya	HU1057
+ormosh	KG106
+ormoy	FR7078
+ormoy la riviere	FR9391
+ormoz	SI96
+ormsby place	CA1301
+ormskirk	GB537
+ormstown	CA2476
+ormylia	GR332
+ornaes	SE793
+ornago	IT2306
+ornaisons	FR7957
+ornans	FR2423
+ornas	SE793
+ornavasso	IT3153
+ornbau	DE5934
+ornberget	FI226
+ornek	TR956
+ornelas	MX997
+ornes	NO274
+orneta	PL514
+ornex	FR3408
+ornica	IT11292
+ornontowice	PL733
+ornontowitz	PL733
+ornos	GR1043
+ornskoldsvik	SE50
+ornskolntsvik	SE50
+orntou	TR63
+orny	CH1873
+oro	KP82 ID6109
+oro bhyali	US1089
+oro de hidalgo	MX1590
+oro pretas	BR512
+oro preto	BR512
+oro ri	KP82
+oro timur	ID6110
+oro up	KP82
+oro vali	US1089
+oro valley	US1089
+oro vejli	US1089
+oro verde	AR821
+orobhila	US3176
+orobiru	US3176
+orobo	BR1685
+orobyan'naya	RU1807
+oroco	BR2622
+orocovis	PR221
+orocue	CO743
+orocuina	HN290
+orodara	BF28
+orodel	RO3767
+orodinum	RO18
+orodo	NG399
+oroer	FR13999
+orofino	US10019
+oroftiana	RO3714
+oroguieta	PH211
+oroin xibe	CN10306
+orojalari	GE192
+orokieta	PH211
+orolaleng	ID6111
+orolaunum	BE95
+oromoc	PH56
+oromocto	CA863
+oron	NG837
+oron la ville	CH1215
+oronccoy	PE2004
+orong	PH1003 ID6112 CN10307
+orono	US4878
+oronoco	US14498
+oronogo	US11307
+oronsko	PL2338
+oronz	ES6645
+oropendolas	HN340
+oropesa	PE347 ES1954
+oropesa del mar	ES1028
+oropi	NZ433
+oropoli	HN143
+oropos	GR979
+oroqen zizhiqi	CN1103
+oroquieta	PH211
+oroquieta city	PH211
+oroquieta lakanbalen	PH211
+orora	US61 CA149
+orora shi	US5839
+ororbia	ES3484
+ororon=santo=mari	FR814
+oros	BR1768
+orosaniso	CI4016
+orosei	IT1824
+orosfaia	RO6932
+orosh	AL338
+oroshaza	HU73
+oroshazi	HU73
+oroshkhaza	HU73
+orosi	CR81 US5159
+orosiievo	UA3865
+oroslane	HU112
+oroslavje	HR124
+oroso	ES1253
+oroszlany	HU112
+orota	RU4435
+orotava	ES232
+orotelli	IT4108
+orotina	CR72
+orotukan	RU4048
+orounta	CY110
+orovil	US3176
+orovil'	US3176
+orovill	US3176
+orovill ist	US5416
+oroville	US3176
+oroville east	US5416
+oroville east cdp	US5416
+oroya	PE75
+orozay	RU434
+orozbekovo	KG68
+orozgan	AF62
+orp le grand	BE1092
+orpesa	ES1028
+orphelinat	NC54
+orphin	FR9126
+orpi	ES5269
+orpingatana	GB857
+orpington	GB857
+orpund	CH709
+orqaliq	KZ40
+orranteno	MX5248
+orrappalam	IN1048
+orrefors	SE1015
+orria	IT9066
+orrick	US18417
+orrington	US9084
+orrios	ES5443
+orrius	ES4719
+orroir	BE1789
+orroli	IT3814
+orroroo	AU4515
+orrouy	FR13546
+orrvill	US5289
+orrville	US5289
+orry la ville	FR2893
+ors	FR11061
+ors'k	RU77
+orsa	BY13 SE268
+orsago	IT2811
+orsan	FR7976
+orsant'ia	GE154
+orsara bormida	IT11193
+orsara di puglia	IT3664
+orsaria	IT6724
+orsay	FR579
+orscha	BY13
+orscholz	DE3883
+orschowa	RO159
+orschwihr	FR8605
+orschwiller	FR13965
+orse	FR579
+orsenigo	IT4119
+orsennes	FR10800
+orsett	GB3644
+orsfeld	DE11351
+orsha	BY13 SE268 RU4160
+orshanka	RU2125
+orshava	RO159
+orshi	FR1329
+orshivtsi	UA1873
+orshova	RO159
+orsieres	CH657
+orsingen nenzingen	DE4294
+orsjanka	RU2125
+orsk	RU77
+orska	RU77
+orskas	RU77
+orski	RU77
+orsko	RU77
+orslev	DK367
+orsmaal gussenhoven	BE1802
+orsogna	IT2837
+orsomarso	IT7177
+orsova	RO159
+orsta	NO96
+orstad	NO85
+orsundsbro	SE724
+orsvaldum	FR385
+orsza	BY13
+orszagut	HU190
+orszallas	RS99
+orszentmiklos	HU261
+ort im innkreis	AT1498
+orta	PT418 TR806
+orta di atella	IT390
+orta mahallesi	TR2637
+orta nova	IT632
+orta san giulio	IT8643
+orta yaylya	TM35
+ortabag	TR1413
+ortaca	TR372
+ortacalar	TR3703
+ortacesus	IT7255
+ortadamla	TR2300
+ortadirek	TR2365
+ortaffa	FR7689
+ortahanak	TR903
+ortakapi	TR1108
+ortakapı	TR1108
+ortakej	TR713
+ortakent	TR547
+ortaklar	TR4108
+ortako'j	TR713
+ortakoey	TR265
+ortakolo	RU5091
+ortakoy	TR265
+ortamahalle	TR452
+ortaova	TR2656
+ortapinar	TR2564
+ortapınar	TR2564
+ortasar	TR2192
+ortasu	TR2448
+orte	IT2624
+orte scalo	IT3028
+ortega	CO534
+ortel'sberg	PL199
+ortelle	IT6824
+ortelsburg	PL199
+ortenberg	DE1917
+ortenburg	DE1917
+ortes	FR874
+ortesium	FR874
+ortez	FR874
+ortezzano	IT10916
+ortgraben	AT1037
+orth an der donau	AT597
+orthe	FR874
+orthen	NL1315
+orthevielle	FR10628
+orthez	FR874
+ortheze	FR874
+ortho	BE1788
+orti	IT2493
+ortigeira	BR1722
+ortignano raggiolo	IT7593
+ortigosa	ES7257
+ortigosa de pestano	ES6120
+ortigosa del monte	ES4232
+ortigueira	ES1104 BR1722
+orting	US5856
+ortisei	IT2382
+ortisoara	RO1153
+ortiz	VE343 MX7774
+ortoaia	RO6770
+ortolandija	BR146
+ortomatera	IT7115
+ortomercato	IT2440
+ortona	IT798
+ortona a mare	IT798
+ortona dei marsi	IT11315
+ortonville	US13054
+ortovero	IT6917
+ortrand	DE4839
+ortucchio	IT4739
+ortuehl'ja	ES1050
+ortuel'ja	ES1050
+ortuella	ES1050
+ortueri	IT5959
+ortuluce	TR1853
+ortum	KE284
+ortyakent yahsi	TR4113
+oru finu	BR1198
+oru pretu	BR512
+oru pretu du uehsti	BR1077
+orubani	US351
+orubassano	IT471
+oruberi	AU1416
+orubica	HR1066
+orubo	DK4
+orucha	IN4562
+oruclu	TR3187
+orud'yevo	RU4600
+orudamu	GB34
+orudenburuku	DE61
+orudoochadobichi	US5229
+orudosu shi	CN73
+orudotaun	US5750
+orudou	TR63
+orudoubado	AZ81
+orugallu	IN78
+orugin	CU4
+orukarou	KE62
+orum	DK391 US391
+orumanayur	IN3986
+orumara	PK406
+orumieh	IR12
+orumigerosu	PR28
+orumito	CO477
+orumiyeh	IR12
+orumokku	PH56
+orunbor	RU29
+orune	IT3867
+orune=su=bowa	FR75
+orunia gorna gdansk poludnie	PL269
+orunia gorna gdansk południe	PL269
+orunia sw. wojciech lipce	PL384
+oruras	BO6
+orurean	FR46
+oruri	FR491
+orurillo	PE2006
+oruro	BO6
+orusco	ES3606
+oruse	FR579
+orushutin	PL25
+orusuku	RU77
+orusuton	US1803
+orutaresa	ES51
+oruten	CH60
+orutezu	FR874
+orutsuinuovui	IT1074
+oruvuieto	IT1940
+oruvuo	FR385
+oruzgan	AF62
+orvad	IN6438
+orval	FR4877
+orvasar	UA417
+orvault	FR385
+orveh dar jozin	IR578
+orvez	FR385
+orvieto	IT1940
+orvieto scalo	IT3946
+orvil	US5289
+orville	US5289
+orvillers sorel	FR13806
+orvin	GB384 CH1226
+orvinio	IT10448
+orvisele	RO5710
+orvo	FR385
+orwell	GB3946 US13858
+orwigsburg	US10107
+orxey	MD15
+ory	US1740
+oryahovo	BG138
+oryekhovo	RU171
+orynbor	RU29
+orynyn	UA5519
+oryol	RU65
+oryoru	RU65
+orzano	IT9338
+orzech	PL1640
+orzechowka	PL1933
+orzel	RU65
+orzeni	RO6431
+orzesze	PL292
+orzeł	RU65
+orzhiv	UA1285
+orzhytsya	UA1391
+orzignano	IT6776
+orzinuovi	IT1074
+orzivecchi	IT3853
+orzoaia de jos	RO6138
+orzu	TJ59
+orzu'iyeh	IR718
+orzysz	PL680
+orłowa	CZ51
+orły	PL2632
+os	NO427
+os anxeles	US2
+os co	US1933
+os de balaguer	ES3430
+os'siyola	US5985
+osa	KG2 RU793
+osa de la vega	ES3670
+osa i perm kraj	RU793
+osaacke	JP3
+osaca	JP3 DE1081
+osaca da ban shi	JP3
+osaca orientalis	JP39
+osage	US1104
+osage beach	US8118
+osage city	US10406
+osaka	JP3
+osaka sayama	JP2188
+osaka shi	JP3
+osaka si	JP3
+osakan	AM77
+osakarovka	KZ162
+osakasayama	JP505
+osakati	NA5
+osakatis	NA5
+osaki	JP226
+osaki chhi	JP226
+osaki cho	JP1361
+osaki si	JP226
+osakikamijima	JP1639
+osakis	US13432
+osako	JP3
+osalo	NO1
+osamanabada	IN484
+osame	JP1473
+osan	KR42
+osan ni	KR42
+osana siti	US7073
+osanasa'ida	US162
+osann monzel	DE6074
+osansi	KR42
+osapsio	ID6113
+osas	KG2
+osasco	BR26 IT8873
+osasio	IT7576
+osasku	BR26
+osato	JP1595
+osatrava	CZ3
+osava	CA32
+osawatomie	US8282
+osbju	SE199
+osborn	US1535
+osborne	AU2994 US6780
+osborne park	AU1815
+osburg	DE5061
+osburi	US7284
+osburn	US14217
+osby	SE199
+osca	ES179 HU231
+oscadnica	SK130
+oscano	IT5847
+oscar bressane	BR5467
+oscarsstad	SE117
+osceola	US5985
+osceola mills	US16301
+osch	KG2
+oschakan	AM77
+oscham	DE2519
+oschatz	DE1081
+oschersleben	DE898
+oscherslewwe	DE898
+oschiri	IT2974
+oscin	US17
+oscoda	US17646
+osdorf	DE586
+osdorp	NL102
+oseano	US5952
+osebiti	RO2562
+osecina	RS151
+osecna	CZ1290
+oseja	ES6646
+oseja de sajambre	ES4641
+osek	HR4 CZ386
+osek nad becvou	CZ1145
+osekovo	HR746
+osel'ki	RU4406
+oseleu	FR203
+oselivka	UA3633
+osenbach	FR9947
+oseno	US5952
+osensayd	US1621
+oseola	US5985
+oser	FR203
+oseras	FR203
+oseredek	PL3476
+oserne	UA915
+oseru	FR203
+osesti	RO1661
+oset	GB589
+oseullo	NO1
+oseumaniye	TR65
+oseunabeulwikeu	DE56
+oseutasikopeu	RU897
+oseutendeo	BE22
+oseuteulaba	CZ3
+oseuteulopeu	RU764
+oseuteulowengka	PL99
+oseutin	US17
+osgon	KG6
+osgood	US13854
+osgoode	CA2064
+osh	KG2 FR397 RU1430
+oshac	DE1081
+oshakan	AM77
+oshakati	NA5
+oshamambe	JP1744
+oshamambe cho	JP1744
+oshan ejkers	US3193
+oshan springs	US2968
+oshano	US5952
+oshanpointo	US5370
+oshansaido	US162
+oshanshiti	US4274
+oshasureben	DE898
+oshava	CA32
+oshawa	CA32
+oshel'	FR909
+oshen siti	US6081
+oshensajd	US1621
+oshersleben	DE898
+oshi	KG2
+oshiage	JP1469
+oshiai	RU1298
+oshidomari	JP1990
+oshie	CM92
+oshifienchimu	PL156
+oshikango	NA54
+oshikuku	NA49
+oshima	JP1160
+oshima shiriuchi	JP1853
+oshin	KP47
+oshino	JP1503
+oshino mura	JP1503
+oshio	JP1983
+oshiora	US5985
+oshivelo	NA59
+oshkosh	US652
+oshkuckab	MX449
+oshmyany	BY51
+oshnaviyeh	IR188
+oshnovie	IR188
+oshnovieh	IR188
+oshnoviyeh	IR188
+oshnuje	IR188
+oshnuzang	IR2760
+oshodi	NG74
+oshogbo	NG23
+oshtorinan	IR838
+oshtorjan	IR436
+oshu	JP261 FR397
+oshukoshu	US652
+oshykhliby	UA2072
+osi	KG2 HU852
+osiao	PH2972
+osias	PH2366
+osibiengchim	PL156
+osica	RO682
+osica de jos	RO3295
+osica de sus	RO682
+osidda	IT11231
+osie	PL1340
+osieciny	PL1206
+osieck	PL2740
+osieczany	PL1894
+osieczna	PL1507
+osiecznica	PL2633
+osiedle henrykowskie	PL726
+osiedle kosmonautow	PL279
+osiedle nowiny	PL1364
+osiedle powstancow slaskich	PL213
+osiek	HR4 PL572
+osiek jasielski	PL3287
+osiek maly	PL3384
+osiek mały	PL3384
+osiek nad notecia	PL901
+osielec	PL1147
+osielsko	PL916
+osigiek	HR4
+osiglia	IT10930
+osigo	IT3619
+osii	UA1362
+osijek	HR4
+osijeka	HR4
+osijekas	HR4
+osik	CZ1440
+osikov	SK642
+osilnica	SI601
+osilo	IT3439
+osimo	IT637
+osin	KP47
+osina	PL1172
+osini	IT7949
+osiniki	RU437
+osinja	BA246
+osinki	RU1580
+osinniki	RU437
+osino	US19285
+osinovo	RU1893
+osio sopra	IT2120
+osio sotto	IT967
+osiola	US5985
+osipenko	UA68
+osipovichi	BY31
+osire	NA38
+osisioma	NG838
+osiu	JP261
+osivtsi	UA3137
+osj	KG2
+osjakan	AM77
+osjakow	PL2290
+osjecenik	RS304
+osjorsk	RU261
+osju	JP261
+oska	ES179
+oskaloosa	US4189
+oskalusa	US4189
+oskar fredriksborg	SE1044
+oskarovka	KZ162
+oskarsgamn	SE93
+oskarshamn	SE93
+oskarshamnas	SE93
+oskarshkhamn	SE93
+oskarskhamn	SE93
+oskarstroem	SE324
+oskarstrom	SE324
+oskava	CZ1221
+oskemen	KZ10
+oskerche	DE204
+oskersleva	DE898
+oski odena	US3760
+oskil	UA1490
+oskoo mahalleh	IR803
+oskorinek	CZ2654
+oskosh	US652
+osku	IR387
+osku mahalieh	IR803
+osku mahalleh	IR803
+oskuskab	MX449
+osla	NO1
+oslas	NO1
+oslavany	CZ362
+oslavia	IT8898
+oslavice	CZ2385
+oslea	NO1
+oslip	AT1041
+oslo	NO1
+oslo osh	NO1
+oslob	PH1986
+oslobeni	RO4540
+oslon	FR8979
+osloss	DE5533
+osloß	DE5533
+oslu	NO1
+osmaci	BA313
+osman pazar	BG86
+osmanabad	IN484
+osmanabada	IN484
+osmanbazar	BG86
+osmanbuekue	TR2139
+osmanbuku	TR2139
+osmancali	TR4114
+osmancalı	TR4114
+osmancea	RO6224
+osmancik	TR237
+osmancık	TR237
+osmaneli	TR425
+osmangazi	TR4115
+osmania university	IN5996
+osmanie	TR65
+osmanigie	TR65
+osmanije	TR65
+osmaniye	TR65
+osmankoey	TR2825
+osmankoy	TR2825
+osmanli	TR3363
+osmanlı	TR3363
+osmanpasa	TR4116
+osmanville	FR14573
+osmate	IT8009
+osmena	PH1436
+osmo	SE344
+osmond	US18791
+osmonmaeki	FI644
+osmonmaki	FI644
+osmotherley	GB4762
+osnabrik	DE56
+osnabrika	DE56
+osnabriukas	DE56
+osnabrjuk	DE56
+osnabruck	DE56
+osnabrueck	DE56
+osnabruga	DE56
+osnabrugensis	DE56
+osnabruko	DE56
+osnago	IT2297
+osno lubuskie	PL960
+osnova	UA676
+osnowa	UA676
+osny	FR624
+osoblaha	CZ1350
+osobnica	PL999
+osobowice redzin	PL1165
+osogabo	NG23
+osogbo	NG23
+osogna	CH1349
+osogubo	NG23
+osoi	RO2992
+osokino	RU747
+osokorky	UA2147
+oson	FR1290
+osonn	FR1290
+osoppo	IT3698
+osorhei	RO1636
+osori'o	BR799
+osorio	BR799
+osornillo	ES6362
+osorno	CL27
+osova	PL339
+osova bityska	CZ1880
+osowa	PL339
+osowo	PL339
+osoyoos	CA1255
+osoyro	NO591
+ospedaletti	IT3421
+ospedaletto	IT3975
+ospedaletto d'alpinolo	IT5823
+ospedaletto euganeo	IT1924
+ospedaletto lodigiano	IT4658
+ospedalicchio	IT5539
+ospel	NL986
+osphincima	PL156
+ospina	CO750
+ospino	VE156
+ospipovichi	BY31
+ospital monacale	IT8718
+ospitale di cadore	IT11328
+ospitalet de l'obregat	ES18
+ospitaletto	IT786
+osprey	US6673
+ospri	US6673
+oss	NL43
+oss i nederland	NL43
+ossa	RU793 GR1606
+ossa de montiel	ES1957
+ossago lodigiano	IT5829
+ossana	IT11329
+ossarn	AT1685
+osse	FR8862
+osseja	FR5702
+ossenbruegge	DE56
+ossenbrugge	DE56
+ossendorf	DE1696
+ossendrecht	NL710
+osseo	US10583
+osses	FR11358
+ossett	GB589
+osseu si	JP74
+osseuki si	JP1015
+ossey les trois maisons	FR15066
+ossi	IT1855
+ossiach	AT2974
+ossian	US9542
+ossimo inferiore	IT7792
+ossimo superiore	IT9259
+ossineke	US17411
+ossingen	CH1378
+ossining	US2049
+ossinniki	RU437
+ossipee	US7887
+ossipowitschi	BY31
+ossitium	DE1081
+ossling	DE4711
+ossmannstedt	DE6732
+osso de cinca	ES3514
+osso de sio	ES5159
+ossona	IT2471
+ossora	RU4099
+ossuccio	IT6971
+ossun	FR4352 US12030
+ost dorp	US7564
+ost jerusalem	PS1
+ostachkov	RU897
+ostana	IT11717
+ostanino	UA2909
+ostankino	RU358
+ostankinskij	RU358
+ostankinskiy	RU358
+ostansjo	SE925
+ostapie	UA3489
+ostapivka	UA3879
+ostarije	HR363
+ostaschkow	RU897
+ostashevo	RU3983
+ostashkov	RU897
+ostasjkov	RU897
+ostaskov	RU897
+ostaszewo	PL2585
+ostaszkow	RU897
+ostaxkov	RU897
+ostbefern	DE1684
+ostbevern	DE1684
+ostbiaerm	DE1684
+ostbiarm	DE1684
+ostbirk	DK300
+ostdenkerk	BE438
+ostdjojnkerke	BE438
+ostduenkirchen	BE438
+ostduinkerke	BE438
+ostdunkerca	BE438
+ostdunkerque	BE438
+ostdunkirchen	BE438
+osted	DK321
+osteel	DE4990
+ostel	US6061
+ostellato	IT4622
+ostelsheim	DE4798
+ostelucum	MX16687
+osten	DE5468
+ostend	BE22 NZ507
+ostenda	BE22
+ostende	BE22
+ostendo	BE22
+ostenfeld	DE6362
+osteno	IT9615
+osteno claino	IT10138
+oster	UA948 RU4350
+oster ohrstedt	DE8984
+oster vedsted	DK459
+osterbek	NL315
+osterberg	DE8215
+osterbruch	DE9596
+osterburg	DE2330
+osterburg (altmark)	DE2330
+osterburken	DE2563
+osterby	SE1291 DE8099
+osterbybruk	SE486
+osterbymo	SE899
+ostercappeln	DE1839
+ostereistedt	DE7782
+osterenfeld	DE2999
+osterfeld	DE6628
+ostergofen	DE1491
+osterhausen	DE7446
+osterhever	DE10974
+osterhofen	DE1491
+osterholz scharmbeck	DE470
+osterhorn	DE10290
+osteria	IT6326
+osteria dei cacciatori stella	IT11576
+osteria del gatto	IT5515
+osteria della fontana	IT9936
+osteria di ramazzano	IT7782
+osteria grande	IT2490
+osteria nuova	IT3878
+osterkapeln	DE1839
+osterkappel'n	DE1839
+osterkhofen	DE1491
+osterkhol'c sharmbek	DE470
+osterkholc sharmbek	DE470
+osterkhout	NL63
+osterley	GB1017
+ostermalm	SE44
+ostermiething	AT609
+ostermundigen	CH1874
+osternienburg	DE5268
+osternienburger land	DE1927
+osterninburger land	DE1927
+osterode	PL159
+osterode am harz	DE11943
+osterrade	DE11944
+osterrjonfel'd	DE2999
+osterroenfeld	DE2999
+osterronfeld	DE2999
+osterspai	DE6695
+osterstedt	DE9147
+ostersund	SE33
+ostersundom	FI903
+ostervala	SE608
+osterville	US10262
+osterwieck	DE3729
+osterwitz	AT2958
+osterwohle	DE9960
+osterzele	BE272
+osterzell	DE9024
+osteseebad karlshagen	DE11945
+ostfildern	DE431
+osthammar	SE299
+osthausen wulfershausen	DE9664
+ostheim	DE1516 FR6572
+osthofen	DE1995
+osthoffen	FR11619
+osthouse	FR8980
+ostia	IT65
+ostia carelorum	FI12
+ostia lido	IT65
+ostiano	IT3370
+ostiches	BE2081
+ostiense	IT119
+ostiglia	IT1877
+ostin	US17
+ostina	US17
+ostinas	US17
+ostins	US17
+ostintaun	US1749
+ostium cargillense	NZ16
+ostjerusalem	PS1
+ostjor	UA948
+ostkamp	BE136
+ostkhofen	DE1995
+ostmale	BE525
+ostnor	SE1299
+ostocapa	MX12500
+ostochtersum	DE11946
+ostojicevo	RS153 BA282
+ostona	KZ2
+ostopovice	CZ906
+ostoros	HU629
+ostorp	SE169
+ostotitlan	MX1776
+ostoyahualco	MX12573
+ostra	RO1663 IT3245
+ostra grevie	SE1020
+ostra helsingfors	FI7
+ostra husby	SE926
+ostra jerusalem	PS1
+ostra karup	SE987
+ostra ljungby	SE596
+ostra luka	BA168
+ostra vetere	IT4502
+ostraba	CZ3
+ostrabha	CZ3
+ostrach	DE2436
+ostrakh	DE2436
+ostramondra	DE9615
+ostrander	US19503
+ostrau	RU764 DE3412
+ostrau vel'kapol'ski	PL68
+ostrauderfen	DE1676
+ostrava	CZ3
+ostravice	CZ683
+ostrawa	CZ3
+ostrazac	BA109
+ostreni i math	AL339
+ostresany	CZ1658
+ostretin	CZ1560
+ostreznica	PL2550
+ostrhauderfehn	DE1676
+ostricourt	FR1887
+ostrigon	HU79
+ostrihom	HU79
+ostrikur	FR1887
+ostringen	DE1346
+ostritz	DE4395
+ostriv bejnbridzh	US2210
+ostrivne	UA2946
+ostroda	PL159
+ostrog	UA401
+ostrogojsk	RU589
+ostrogon	HU79
+ostrogoschsk	RU589
+ostrogoshk	RU589
+ostrogoshsk	RU589
+ostrogoz'k	RU589
+ostrogozhsk	RU589
+ostrogozjsk	RU589
+ostrogozsk	RU589
+ostroh	UA401
+ostroha	UA401
+ostrohas	UA401
+ostrohe	DE7848
+ostroleka	PL99
+ostrolenka	PL99
+ostromer	CZ1133
+ostrorog	PL1621
+ostroszowice	PL2188
+ostrov	BY57 PL68 CZ120 SK553 RO638 RU764
+ostrov bejnbridzh	US2210
+ostrov gonkong	HK4
+ostrov mazovecka	PL233
+ostrov mazovetskiy	PL233
+ostrov mazovjecka	PL233
+ostrov nad ohri	CZ120
+ostrov nad oslavou	CZ1661
+ostrov u macochy	CZ1398
+ostrov velkopolski	PL68
+ostrov vjelkopolski	PL68
+ostrova	RU764
+ostrova mazovecka	PL233
+ostrova velkopolska	PL68
+ostrovacice	CZ2439
+ostrovas	CZ120
+ostrovcy	BY57
+ostrovec	BY57
+ostrovec shventokshiski	PL66
+ostrovec sventokshiskij	PL66
+ostrovec sventokshizhski	PL66
+ostrovec'	BY57
+ostrovec' sventokshis'kij	PL66
+ostroveca sventoksiska	PL66
+ostroveni	RO600
+ostrovets	BY57 PL66
+ostrovia	PL68 RU764
+ostrovjec svjentokshiski	PL66
+ostrovnoy	RU2855
+ostrovo	PL68
+ostrovs'k	UA206
+ostrovsk	UA206
+ostrovskoe	RU2681
+ostrovskoje	RU2681
+ostrovskoye	RU2681 UA3269
+ostrovtsy	RU3383
+ostrovu	RO4085
+ostrovu mare	RO1445
+ostrovy	BY281
+ostrow	PL68 RU764
+ostrow lubelski	PL1470
+ostrow mazowiecka	PL233
+ostrow mazowiecki	PL233
+ostrow wielkopolski	PL68
+ostrowek	PL1741
+ostrowiec	BY57 PL66
+ostrowiec kielecki	PL66
+ostrowiec nad kamienna	PL66
+ostrowiec swietokrzyski	PL66
+ostrowite	PL2208
+ostrowo	PL68
+ostrowsko	PL2246
+ostrowy	PL2339
+ostrowy baranowskie	PL3337
+ostrowy nad oksza	PL1648
+ostrowy tuszowskie	PL2781
+ostrozac	BA109
+ostrozats	BA109
+ostrozhac	BA109
+ostrozhets	UA5520
+ostroznica	PL2634
+ostrozska lhota	CZ1047
+ostrozska nova ves	CZ493
+ostrołeka	PL99
+ostruda	PL159
+ostrug	UA401
+ostruv mazovec'ka	PL233
+ostruv mazovecka	PL233
+ostruv vel'kopol'ski	PL68
+ostruznica	RS130
+ostryna	BY216
+ostrytsya	UA1248
+ostrzeszow	PL381
+ostrzyhom	HU79
+ostseebad ahrenshoop	DE8598
+ostseebad baabe	DE8330
+ostseebad binz	DE2867
+ostseebad boltenhagen	DE4763
+ostseebad dierhagen	DE6005
+ostseebad goehren	DE6893
+ostseebad gohren	DE6893
+ostseebad kuehlungsborn	DE2272
+ostseebad kuhlungsborn	DE2272
+ostseebad nienhagen	DE11947
+ostseebad prerow	DE5937
+ostseebad zinnowitz	DE3500
+ostsesova	PL381
+ostsheshov	PL381
+ostsheshuv	PL381
+ostshtajnbek	DE2159
+oststadt	DE1217
+oststeinbek	DE2159
+ostuacan	MX2977
+ostuh	IR1378
+ostuman	HN538
+ostuncalco	GT38
+ostuni	IT395
+ostvik	SE1272
+ostwald	FR917
+ostyako vogul'sk	RU207
+ostzan	NL350
+osu	NL43 GH52 JP261 NG839
+osudopu	NL102
+osuigo	US2945
+osujus	CA1255
+osukarusa	US4189
+osumacinta	MX4268
+osumanie	TR65
+osumba de alsate	MX574
+osuna	ES628
+osunaburyukku	DE56
+osupe	LV118
+osupurei	US6673
+osurgeti	GE19
+osuro	NO1
+osuske	SK820
+osutaburuken	DE2563
+osutashikofu	RU897
+osutende	BE22
+osutin	US17
+osutohofen	DE1995
+osutomare	BE525
+osutoravua	CZ3
+osutorofu	UA401 RU764
+osutorouenka	PL99
+osutoruda	PL159
+osuuego	US2945
+osvaldo cruz	BR1236
+osvecimia	PL156
+osvencim	PL156
+osvencima	PL156
+osvencimas	PL156
+osvestris	GB694
+osvetimany	CZ1719
+osviencim	PL156
+osvietsim	PL156
+osvigo	US1504
+osvracin	CZ2613
+oswego	US1303
+oswego falls	US4208
+oswego mills	US1504
+oswestry	GB694
+oswiecim	PL156
+osyamanbe	JP1744
+osyawa	CA32
+osychky	UA1806
+osyeon siti	US6081
+osyeonsaideu	US162
+osynivka	UA5149
+osypenko	UA1107
+osyu	FR397
+osyu chhi	JP261
+osyu si	JP261
+osz	KG2
+osza	RU793
+oszaka	JP3
+oszakan	AM77
+oszambor	UA941
+oszandec	PL535
+oszivac	RS82
+oszivacz	RS82
+osztroh	UA401
+osøyro	NO591
+ot gulen	FR1958
+ot'ivarongo	NA8
+ota	JP19 NG57 PT855 FR14331
+ota chhi	JP125
+ota city	JP19
+ota ku	JP19
+ota si	JP125
+otach tyrg	MD55
+otaci	MD55
+otacilio costa	BR2141
+otaez	MX16861
+otago	AU4834
+otahara	JP406
+otahuhu	NZ49
+otaji'oyarongo	NA8
+otajivarongo	NA8
+otak saray	IR213
+otaka	JP1222
+otake	JP871
+otakeh	JP871
+otaki	NZ197 JP1536
+otaki beach	NZ488
+otaki jeong	JP1536
+otalkioj	BG47
+otalu si	JP253
+otama	JP1544
+otamanivka	UA296
+otameto	MX13043
+otamva	US2135
+otan	NG180 FR566 ID6114
+otan aiyegbaju	NG180
+otan ayegbaju	NG180
+otanche	CO531
+otane	NZ726
+otangarei	NZ458
+otaniemi	FI373
+otaniuchi	JP1762
+otapallam	IN1048
+otaq sarai	IR213
+otaq saray	IR213
+otaqvar	IR1518
+otara	NZ34
+otaru	JP253
+otaru chhi	JP253
+otaslavice	CZ1205
+otatara	NZ342
+otate	JP423
+otates	MX7599
+otates y cantarranas	MX10196
+otatillos	MX16592
+otatitlan	MX1955
+otatlan	MX6731
+otautahi	NZ2
+otautau	NZ696
+otava	CA4 US2865
+otavalas	EC38
+otavalo	EC38
+otavara	JP406
+otavi	NA35
+otavo	CA4
+otawa	CA4 US3989
+otawala si	JP406
+otawara	JP406
+otawara chhi	JP406
+otawi	NA35
+otbosar	KZ50
+otchakiv	UA428
+otchindjau	AO482
+otdam souriya	KH54
+otdykh	RU222
+oteapan	MX646
+otegem	BE1070
+otegen batyr	KZ77
+otegen batyra	KZ77
+otego	US3642
+oteha valley	NZ206
+oteiza	ES7259
+otelec	RO4952
+otelelesanii	RO246
+oteleni	RO1239
+otelfingen	CH916
+otello	US5663
+otelo	US5663
+otelu rosu	RO175
+otelul rosu	RO175
+oten	FR566
+otena	LT23
+otendorf okrila	DE1771
+otenzen	DE404
+oteoa i	CI1497
+oteom wa	US2135
+otepa	PF37
+otepaa	EE63
+otepaeae	EE63
+otepoti	NZ8
+oteppe	BE1941
+otera	JP1910
+oterberg	DE2997
+oterleek	NL1943
+oterndoerp	DE2401
+oterndorf	DE2401
+oterndorp	DE2401
+otero	ES5119 US5663
+otero de bodas	ES5167
+otero de herreros	ES3298
+oteros	MX8941
+otersberg	DE1439
+otersvajer	DE2537
+otesa	UA5
+otesani	RO1765
+otetelisu	RO3759
+otetoaia	RO4905
+oteulli	GB900
+oteulokobiche	CZ106
+otford	GB1566
+othakadai	IN3760
+othakalmandapam	IN4375
+othalom	RO199
+othania	DK3
+othaya	KE206
+othee	BE1374
+othello	US5663
+othene	NL841
+othery	GB4856
+othis	FR1451
+othmarschen	DE1080
+othmarsingen	CH764
+otho	US21299
+othon p. blanco	MX15433
+othongathi	ZA109
+othonoi	GR1412
+othukkungal	IN1485
+oti	FR1451
+otiai	RU1298
+otiay	RU1298
+otice	CZ1030
+otigheim	DE3413
+otilio montano	MX9468
+otilpan	MX4306
+otinia	UA970
+otinija	UA970
+otiniya	UA970
+otis	US4788
+otis ochards ist farms	US6594
+otis orchards	US6594
+otis orchards east farms	US6594
+otis orchards east farms cdp	US6594
+otis orcherds	US6594
+otisheim	DE3191
+otiski vrh	SI265
+otisville	US16661
+otivar	ES3109
+otiwarongo	NA8
+otjimbingue	NA28
+otjimbingwe	NA28
+otjinene	NA56
+otjituuo	NA90
+otjivarongo	NA8
+otjiwarongo	NA8
+otjon	FR566
+otkaznoye	RU3156
+otlak	AL40
+otlamalacatl	MX11337
+otlatepec (agua del padre)	MX12459
+otlatzintla	MX14536
+otley	GB900
+otlja	MK128
+otllak	AL40
+otllaku	AL40
+otlukbeli	TR1065
+otluoglu	TR1421
+otluyazi	TR2689
+otluyazı	TR2689
+otmarshen	DE1080
+otmon	FR671
+otmuchow	PL747
+otmuhova	PL747
+otmukhov	PL747
+otmukhuv	PL747
+otnbuag	DE2303
+otnice	CZ1099
+otniel	PS375
+oto	JP1799
+oto=gurenu	FR1958
+otobe	JP1868
+otobojren	DE2117
+otobrun	DE882
+otoca	PE474
+otocac	HR96
+otocec	SI317
+otofuke	JP640
+otoineppu	JP2110
+otok	HR106
+otoka	BA82
+otolisht	AL66
+otomani	RO5104
+otomari	RU578
+otomo	JP2093
+oton	NG180 PH547
+oton town	PH547
+otonka	AU51
+otopen'	RO205
+otopeni	RO205
+otopeni de sus	RO205
+otopenii de sus	RO205
+otopenis	RO205
+otopuke	JP640
+otor udu	NG840
+otorohanga	NZ352
+otos	ES4107
+ototo	ST37
+otovalo	EC38
+otovice	CZ2393
+otpor	RU1466
+otra banda	DO100
+otrabanda	CW12
+otrada	RU3695
+otradnaja	RU795
+otradnaya	RU795
+otradnoe	GE166 RU836
+otradnoje	RU836
+otradnoye	RU417 UA4057
+otradny	RU417
+otradnyj	RU417
+otradnyy	RU417
+otrado kubanskoye	RU3372
+otranto	IT2126
+otrebusy	PL1602
+otric seoci	HR770
+otricoli	IT7008
+otrocin	CZ2614
+otrogovo	RU1152
+otrokovice	CZ106
+otrovanec	HR1012
+otschemtschiri	GE52
+otse	BW43
+otsego	US3294
+otsehgo	US3294
+otsem	IL644
+otsigo	US3294
+otsjer	RU1079
+otso rios	JM8
+otsu	JP74
+otsu shi	JP74
+otsuchi	JP1422
+otsuka	JP1145
+otsuki	JP1015
+otsushi	JP74
+otta	NG57 NO217
+ottaba	CA4
+ottaberuku	DE2997
+ottahua	CA4
+ottaikkalmantapam	IN4375
+ottakkadai	IN3760
+ottakring	AT9
+ottamua	US2135
+ottana	IT3921
+ottange	FR3763
+ottapalam	IN1048
+ottapalama	IN1048
+ottapalem	IN1048
+ottaparamu	IN1048
+ottappalam	IN1048
+ottappalama	IN1048
+ottapparai	IN5106
+ottappatti	IN5247
+ottasuberuku	DE1439
+ottati	IT9328
+ottaua saut	CA57
+ottava	CA4 US2865 IT4464
+ottavae	CA4
+ottaviano	IT419
+ottawa	CA4 CI297 US2865
+ottawa bells corners	CA829
+ottawa creek	US3989
+ottawa hills	US8105
+ottawa south	CA57
+ottenbach	CH836 DE4898
+ottenburg	BE1137
+ottenbuttel	DE8760
+ottendorf	DE8367
+ottendorf an der rittschein	AT1526
+ottendorf okrilla	DE1771
+ottendorf okrilla vald	DE1771
+ottenheim	AT1431
+ottenhofen	DE4111
+ottenhofen im schwarzwald	DE11948
+ottenia	UA970
+ottenschlag	AT1757
+ottenschlag im muehlkreis	AT2910
+ottenschlag im muhlkreis	AT2910
+ottensee	DK3
+ottensen	DE404
+ottensheim	AT369
+ottensoos	DE5434
+ottenstein	DE6843
+ottenthal	AT2664
+otter	DE6500
+otter lake	CA3045
+otterbach	DE3568
+otterbacken	SE1096
+otterbaecken	SE1096
+otterbein	US10727
+otterberg	DE2997
+otterburn	GB4806
+otterburn park	CA891
+otterfing	DE3414
+ottergem	BE2232
+otterlo	NL1025
+otterndorf	DE2401
+ottersberg	DE1439
+ottersberg flecken	DE1439
+ottershaw	GB2301
+ottersheim	DE5817
+otterspoor	US282
+otterstadt	DE4133
+ottersthal	FR11346
+ottersum	NL1282
+ottersvaer	DE2537
+ottersvajer	DE2537
+ottersweier	DE2537
+otterswiller	FR7311
+ottertail	US20391
+otterthal	AT2411
+otterton	GB4798
+otterup	DK169
+otterwisch	DE6274
+ottery st mary	GB1941
+otteveny	HU677
+ottewell	CA1202
+ottiglio	IT10300
+ottignies	BE388
+ottignies louvain la neuve (ceroux mousty)	BE645
+ottignies louvain la neuve (limelette)	BE644
+ottignies louvain la neuve (louvain la neuve)	BE85
+ottignies louvain la neuve (ottignies)	BE388
+ottin'i	BE388
+otting	DE8449
+ottmachau	PL747
+ottmarsheim	FR4858
+ottnang am hausruck	AT1363
+ottobeuren	DE2117
+ottobiano	IT6521
+ottobojren	DE2117
+ottobrunn	DE882
+ottobrunn bei muenchen	DE882
+ottobrunn bei munchen	DE882
+ottobura	DE2117
+ottomproun	DE882
+ottone	IT11282
+ottope	CI1220
+ottosdal	ZA230
+ottoville	US17163
+ottovuaira	DE1196
+ottowa	US2865
+ottoway	AU2604
+ottrau	DE4855
+ottringham	GB4998
+ottrott	FR5867
+ottumba	US5083
+ottumva	US2135
+ottumwa	US2135
+ottvajler	DE1196
+ottweiler	DE1196
+ottynia	UA970
+otu	JP74 NG841
+otu chhi	JP74
+otu jeremi	NG842
+otuke	UG208
+otuki chhi	JP1015
+otukpa	NG217
+otulishta	AL66
+otumba	MX933
+otumba de gomez farias	MX933
+otumoetai	NZ142
+otun ekiti	NG843
+otuocha	NG844
+otura	SK48 ES1405
+otutara	PF12
+otuto	PE831
+otuzco	PE188
+otvailer	DE1196
+otvajler	DE1196
+otvazhnoye	RU372
+otvazhnyy	RU372
+otvet kulaku	RU1427
+otvice	CZ2560
+otvidabergas	SE217
+otvidaberi	SE217
+otvoc'k	PL123
+otvock	PL123
+otvocka	PL123
+otvockas	PL123
+otvoskonyi	HU1209
+otvotsk	PL123
+otvovice	CZ2078
+otwock	PL123
+otxandio	ES7260
+otyn	PL2340
+otynia	UA970
+otyniia	UA970
+otynija	UA970
+otyniya	UA970
+otzhivarongo	NA8
+otzing	DE5574
+otzingen	DE6674
+otzoloapan	MX4948
+otztal bahnhof	AT904
+otzweiler	DE11072
+otıniya	UA970
+ou andoung	KH147
+ou bak roteh	KH166
+ou bei choan	KH46
+ou beichoan	KH46
+ou ben	US725
+ou ben duo fu	AT177
+ou bi	FR1309
+ou bu er dan	FR662
+ou char	KH48
+ou chrov	KH300
+ou chum	KH222
+ou de wei nei	SO63
+ou deng sai	DK3
+ou fu lan pa ke	US151
+ou ji li de	US1038
+ou kanthor	KH161
+ou kler	US631
+ou krasar	KH86
+ou la	SA62 CN2866
+ou la xiang	CN2866
+ou li ni ao si	BR383
+ou li ya ke	FR262
+ou lin	US105
+ou long	CH257
+ou lu fei nu	BR1198
+ou lu pu lei tu	BR512
+ou meng	FR671
+ou nu wa ai mu li	FR1105
+ou nu wa lai wa lang xie ne	FR1255
+ou pei lai ka	US1758
+ou plong	KH233
+ou qiu li ou	JM8
+ou reang	KH204
+ou ruessei	KH53
+ou sai er	FR203
+ou shen	FR397
+ou shen bo yin te	US5370
+ou shen sai de	US162
+ou smach	KH60
+ou svay	KH70
+ou tan	FR566
+ou te si	ES1077
+ou tuo kun pu	FI277
+ou wen	US94 GB384
+ou wen si bo lei	US785
+ou xie lei	FR909
+ou ya dav	KH301
+ou zi de	HU75
+oua	CI3313
+ouad naga	MR57
+ouadane	MR79
+ouadda	CF47
+ouadenine	TN120
+ouadi halfa	SD75
+ouagadouga	BF1
+ouagadougou	BF1
+ouagalilie	CI4732
+ouahi	CI4785
+ouahiere	CI1827
+ouahigouya	BF5
+ouahran	DZ2
+ouaitsapel	GB885
+ouake	BJ59
+oualalde	SN137
+oualam	NE44
+oualata	MR32
+oualeguara	CI3900
+oualidia	MA250
+oualidiya	MA250
+ouallam	NE44
+oualou gouekan	CI4486
+ouamelhoro	CI296
+ouan ougha	DZ248
+ouanadiekaha	CI861
+ouanaminthe	HT36
+ouanani	KM56
+ouanda djalle	CF51
+ouandarama	CI544
+ouandegue	CI2937
+ouanderama dioulasso	CI544
+ouandia	CI3874
+ouando	CG8
+ouangani	YT16
+ouango	CF49
+ouangolodougou	CI45
+ouangui	CI3442
+ouanguie	CI3859
+ouani	KM8
+ouaninou	CI397
+ouankantounkou	BF1
+ouanne	FR12104
+ouany	KM8
+ouanzanou	CI3989
+ouaouakro	CI2909
+ouaouassi	CI3087
+ouaouizeght	MA226
+ouaoula	MA429
+ouaoumana	MA286
+ouaounde	SN101
+ouardanine	TN120
+ouardenine	TN120
+ouarebota	CI1779
+ouargay	BF76
+ouargaye	BF76
+ouargla	DZ19
+ouarhama	CI2561
+ouarit poum	TH314
+ouarville	FR14000
+ouarzazat	MA55
+ouarzazate	MA55
+ouarzazte	MA55
+ouasinkton	US24
+ouassa pehunco	BJ28
+ouassadougou	CI1261
+ouassangalasso	CI2417
+ouassou	CI5056
+ouataradougou	CI659
+ouate	CI1393
+ouati	CI4145
+ouatigbeu	CI1026
+ouattaradougou	CI227
+ouayere	CI1765
+ouayeri djelisso	CI3240
+ouazirampant	PK78
+ouazomon	CI1746
+ouazzane	MA64
+oubari	LY34
+oubei	CN10308
+oubn	GB1442
+oubon	TH33
+ouchak	TR38
+ouchamps	FR10608
+ouches	FR7977
+ouchi	JP1718 CN10309
+oucques	FR6835
+oud beierland	NL161
+oud beijerland	NL161
+oud caberg	NL1161
+oud gastel	NL552
+oud goa	IN6355
+oud heverlee	BE359
+oud loosdrecht	NL1116
+oud maarsseveen	NL1904
+oud metha	AE82
+oud turnhout	BE287
+oud vossemeer	NL1015
+oud zuilen	NL2023
+ouda	JP2189
+ouda yamaguchi	JP907
+oudatchny	RU1088
+oudbi	GB542
+ouddorp	NL507
+oude bildtzijl	NL1657
+oude dorp	US5542
+oude kerk en omgeving	NL1790
+oude pekela	NL414
+oude stad	CZ288
+oude wetering	NL880
+oudega	NL1223
+oudegem	BE805
+oudehaske	NL1174
+oudehorne	NL1741
+oudemirdum	NL1377
+oudenaarde	BE70
+oudenaerde	BE70
+oudenbosch	NL268
+oudenburg	BE430
+oudenoarde	BE70
+ouder amstel	NL378
+oudergem	BE61
+ouderkerk	NL378
+ouderkerk a/d amstel	NL378
+ouderkerk aan de amstel	NL378
+ouderkerk aan den amstel	NL378
+ouderkerk aan den ijssel	NL703
+ouderkerk sur l'amstel	NL378
+oudeschild	NL1507
+oudeschoot	NL1306
+oudesluis	NL1885
+oudewater	NL347
+oudezeele	FR14574
+oudh	IN1065
+oudhref	TN166
+oudja	MA9
+oudjda	MA9
+oudkarspel	NL736
+oudomsay	LA10
+oudomsouk	LA45
+oudomxai	LA10
+oudomxay	LA10
+oudon	FR3531
+oudong	KH75
+oudorp	NL260
+oudova	RU2520
+oudref	TN166
+oudrenne	FR11643
+oudskhorn	ZA98
+oudtshoorn	ZA98
+oue	NC5
+oue'a	DJ11
+ouece	BJ65
+oued alleug	DZ270
+oued amizour	DZ246
+oued amlil	MA215
+oued ben kader	DZ210
+oued el abtal	DZ260
+oued el alennda	DZ319
+oued el alleng	DZ270
+oued el alleug	DZ270
+oued el himer	MA380
+oued ellil	TN34
+oued fodda	DZ114
+oued imbert	DZ290
+oued lahou	MA225
+oued lao	MA225
+oued laou	MA225
+oued lill	TN34
+oued lou	MA225
+oued rhiou	DZ87
+oued riou	DZ87
+oued sli	DZ189
+oued sly	DZ189
+oued souf	DZ13
+oued zem	MA38
+oued zenati	DZ226
+ouedallah	CI1321
+ouedjire	CI3562
+ouegoa	NC43
+oueguie	CI2197
+ouehn saund	CA370
+ouelekei	CI2726
+oueleu	CI2738
+ouellah	KM15
+ouelle	CI426
+ouellin'nkton	NZ3
+ouellinkton	NZ3
+ouemo	NC51
+ouenefla	CI3436
+ouengoue	CI633
+ouensaundo	CA370
+ouensboro	US785
+ouensburou	US785
+ouenza	DZ105
+oueproye	CI1959
+ouerdanine	TN97
+ouereniagbere	CI4627
+ouergahio	CI193
+ouergayo	CI193
+ouergayou	CI193
+oueri	NG28
+ouerre	FR13170
+oueska	ES179
+ouessant	FR9910
+ouesse	BJ65
+ouesso	CG7
+ouest ent	AU697
+ouezzane	MA64
+oue‘a	DJ11
+oufa	RU11
+ouffa	RU11
+ouffet	BE1097
+ouffouekro	CI4721
+oufouediekro	CI1460
+ougadougou	BF1
+ouges	FR6763
+oughterard	IE317
+oughtibridge	GB1933
+ouglegorsk	RU1243
+ouglitch	RU554
+ougree	BE300
+ougreye	BE300
+ouhozi	KM54
+ouhu	CN101
+ouidah	BJ16
+ouijjane	MA430
+ouilly le tesson	FR14964
+ouilly le vicomte	FR10368
+ouilmette reservation	US1903
+ouimistan	HN20
+ouinchetre	GB276
+ouinefla	CI4504
+ouinhi	BJ60
+ouiruvilca	PE200
+ouislane	MA45
+ouistrehain	FR1130
+ouistreham	FR1130
+ouitsita	US56
+ouitumkis	US5559
+ouja	MA9
+oujda	MA9
+oujda angad	MA9
+oujeft	MR70
+oujhorod	UA47
+oujiangcha	CN10310
+oujiste	RS15
+oujour	RU1063
+ouk bruk	US5511
+ouk forest	US1854
+ouk gills	US4280
+ouk gills plejs	US5467
+ouk grouv	US3104
+ouk islehnd	US5825
+ouk kharbor	US2327
+ouk kharbur	US2327
+ouk khill	US1519
+ouk khill park	US6114
+ouk khills	US4280
+ouk khills plejs	US5467
+ouk khils plejs	US5467
+ouk krik	US1450
+ouk lon	US825
+ouk park	US923
+ouk ridz	US1771
+ouk ridzh	US1771
+oukaimedene	MA323
+oukbruk	US5049
+oukdejl	US1853
+oukenhe	CN10311
+oukhta	RU203
+oukland	US52
+oukland park	US1108
+ouklend	US52
+oukli	US1257
+ouklif plantejshen	US2586
+oukmernke	LT30
+oukmont	US6469
+oukridza	US1771
+oukton	US1497
+oukvill	US1404
+oukvud	US4350
+oula	CN2866
+oula xiang	CN2866
+oula xiuma	CN3067
+oulad abbou	MA127
+oulad aissa	DZ342
+oulad amrane	MA369
+oulad ayad	MA129
+oulad barhil	MA127
+oulad barrehil	MA127
+oulad ber rehil	MA127
+oulad daoud	MA431
+oulad djellal	DZ79
+oulad el rhadabne	MA276
+oulad embarek	MA210
+oulad frej	MA184
+oulad jellal	DZ79
+oulad m'rah	MA238
+oulad mbarek	MA210
+oulad rhanem ej jorf	MA197
+oulad said	DZ335 MA358
+oulad tayeb	MA179
+oulad teima	MA43
+oulad yaich	MA224
+oulad yaiche	MA224
+oulai	CI3223
+oulai taibli	CI3008
+oulaikpabli	CI3316
+oulainen	FI255
+oulais	FI255
+oulajnen	FI255
+oulan bator	MN1
+oulan mpator	MN1
+oulan oude	RU49
+oulan ounte	RU49
+oulasnankar	IN104
+oulayably	CI3274
+oulchy le chateau	FR9980
+ould mans	US4067
+ould orkhard bich	US5229
+ould sehjbruk	US4511
+ould tappan	US6730
+ould taun	US5750
+ould yanja	MR58
+ould yenje	MR58
+oulds	CA836
+ouled ahmed timmi	DZ334
+ouled aich	MA224
+ouled djellal	DZ79
+ouled haddadj	DZ206
+ouled haddaj	DZ206
+ouled mimoun	DZ249
+ouled moussa	DZ128
+ouled slama fouaga	DZ224
+ouled slama fouaka	DZ224
+ouled teima	MA43
+oulenzoue	CI1866
+ouli	CN10312
+oulianofsk	RU22
+oulianovsk	RU22
+oulins	FR8694
+oullins	FR382
+oullu	FI5
+oulm	DE77
+oulmes	MA155 FR11559
+oulmes les thermes	MA155
+oulo	FI5
+oulon	US3641
+oultsin	ME10
+oulu	FI5
+oulu linn	FI5
+oulunkyla	FI54
+oulunkylae	FI54
+oulunsalo	FI169
+oulunsuu	FI399
+oulx	IT3979
+oulyanovsk	RU22
+oum dreyga	EH12
+oum el bouachi	DZ63
+oum el bouaghi	DZ63
+oum hadjer	TD21
+ouma	GB609
+oumach	DZ310
+oumache	DZ310
+ouman	UA97
+oumank	HR50
+oume	CI39 JP213
+oumeo	SE8
+oumiao	CN10313
+oumm al qaiwain	AE30
+ounagha	MA383
+oundia	CI738
+oundjibipa	CI3020
+oundle	GB1776
+oungoni	KM107
+ounianga kebir	TD56
+ounido	US4357
+ouning	CN10314
+ouninto	US3642
+ounsboro	US785
+ountine	IT50
+ountoupi	IN327
+ouokoukro	CI5003
+ouolo	CI813
+ouompleupleu	CI4024
+ouongue	CI633
+ouonsorikaha	CI4779
+ouora	CI526
+ouorster	US128
+ouorzazate	MA55
+ouossezue	CI4427
+oupeye	BE113
+oupohio	CI3226
+oupoyo	CI93
+oupp	US6329
+oupsala	SE4
+oupu	CN10315
+our town	US19973
+ouragahio	CI193
+oural	KZ8
+ouranoupolis	GR1348
+ouray	US16904
+ourcaz	DZ303
+ouregbabre	CI1106
+oureguekaha	CI1050
+oureitafla	CI2877
+ourem	PT209 BR2069
+ourense	ES86
+oureyo	CI707
+ourfa	TR30
+ourga	MN1
+ourgou manega	BF109
+ourguentch	UZ17
+ouri sogui	SN50
+ouricangas	BR3642
+ouricuri	BR577
+ouricury	BR577
+ourilandia do norte	BR1142
+ourimbah	AU1847
+ourinhos	BR383
+ourique	PT1053
+ourizona	BR5159
+ourmia	IR12
+ouro	PT105 BR3813
+ouro branco	BR976
+ouro branco de santana do ipanema	BR2886
+ouro fino	BR1198
+ouro minas araxa	BR315
+ouro preto	BR512
+ouro preto do oeste	BR1077
+ouro soghy	SN50
+ouro sogui	SN50
+ouro velho	BR4202
+ouro verde	BR710
+ouro verde de goias	BR4820
+ouro verde de minas	BR4202
+ouro verde do oeste	BR3884
+ouroeste	BR3165
+ourol	ES2822
+ourolandia	BR1941
+ourone	CI2584
+ourossogui	SN50
+ourouapan	MX74
+ourouer les bourdelins	FR12370
+ouroumtchi	CN41
+ouroumtsi	CN41
+ourous martan	RU511
+ourouta	CI767
+ouroutara	CI2033
+ouroux en morvan	FR12354
+ouroux sur saone	FR3983
+ouroveni	KM73
+oursbelille	FR7380
+oursi	BF110
+ourton	FR11678
+ourtzagh	MA432
+ouru	FI5
+ouruc	UA389
+ouruch	UA389
+ourville en caux	FR8506
+ous	RU4452
+ousak	TR38
+ouseltia	TN178
+oushan pojnt	US5370
+oushan shors	US6953
+oushan siti	US4274
+oushanport	US6928
+oushansajd	US162
+oushehn akrehs	US3193
+oushehn port	US6928
+oushehn siti	US4274
+oushen ehjkers	US3193
+oushen ejkers	US3193
+oushen pajns	US4164
+oushen pojnt	US5370
+oushen shors	US6953
+oushen siti	US4274
+oushen springs	US2968
+oushenport	US6928
+oushensajd	US162
+oushiano	US5952
+oushun shors	US6953
+oushun siti	US4274
+oushunsajd	US162
+ousouaia	AR106
+ousouloutan	SV11
+ouspen'ka	UA654
+oussatove	UA662
+ousse	FR6939
+ousseltia	TN178
+oussinsk	RU478
+oussivo	KM63
+ousson sur loire	FR11219
+oussou	CI2083
+oussougoula	CI1377
+oussouye	SN125
+oust	FR14512
+oust bargouzine	RU2010
+oust nera	RU1666
+oustioujna	RU1465
+ousvego	US2945
+outabgarh	IN5678
+outakumpy	FI277
+outapi	NA29
+outaradit	TH103
+outarville	FR6221
+outat el hadj	MA164
+outat el haj	MA164
+outat el hajj	MA164
+outat oulad al haj	MA164
+outat oulad el hajj	MA164
+outeiro	ES1546
+outeiro de rei	ES1479
+outena	LT23
+outer	BE56
+outes	ES1077
+outesu	ES1077
+outfild	US3752
+outgaarden	BE1899
+outing	CN10316
+outing park	US2717
+outjo	NA24
+outlook	CA2187
+outokumpu	FI277
+outova	RU2520
+outram	NZ680
+outram park	SG60
+outreau	FR666
+outrechte	NL4
+outremont	CA327
+outriauwe	FR666
+outrijve	BE1623
+outrup	DK436
+outwell	GB2339
+outzen	IN107
+ouve wirquin	FR15250
+ouvea	NC22
+ouveillan	FR4808
+ouvidor	BR3764
+ouville la riviere	FR13618
+ouvurlund park	US151
+ouwdurp	NL507
+ouwegem	BE1382
+ouyabli	CI393
+ouyang	CN3336
+ouyatouo	CI1889
+ouyen	AU3620
+ouzera	DZ303
+ouzhice	RS15
+ouzhou chengshi	CN2670
+ouzini	KM58
+ouzitse	RS15
+ouzlovaia	RU367
+ouzouer le marche	FR5825
+ouzouer sur loire	FR3746
+ouzouer sur trezee	FR7251
+ouzoun ali	GR279
+ouzoun kioprou	TR236
+ov'edo	ES28 US1300
+ovabag	TR4117
+ovacik	TR772
+ovacuma	TR4118
+ovacık	TR772
+ovada	IT1112
+ovadne	UA5521
+ovadzhyk	TR772
+ovakavagi	TR1303
+ovakavagı	TR1303
+ovakent	TR4123
+ovakisla	TR4124
+ovakoey	TR2259
+ovakoy	TR2259
+ovakozlu	TR2292
+ovakısla	TR4124
+oval'e	CL44
+ovalje	CL44
+ovalle	CL44
+ovan	GA36
+ovando	CG8
+ovar	PT141
+ovari paravarnattam	IN6343
+ovaro	IT7644
+ovaros	CZ288
+ovaseh	JP1222
+ovaso	US1478
+ovasso	US1478
+ovatona	US2028
+ovatonna	US2028
+ovayenice	TR1944
+ovca	RS198
+ovcary	CZ1983
+ovecek	TR2942
+ovedo	ES28
+ovehrlehnd	US3224
+ovejas	CO349
+ovel'gjonne	DE2780
+ovelgene	DE2780
+ovelgonne	DE2780
+oven saund	CA370
+ovendo	GA4
+ovensboro	US785
+ovenstadt	DE7097
+ovenstaedt	DE7097
+oventeni	PE502
+over	GB2505
+over holluf	DK393
+over kellet	GB5049
+over sir oaz	FR1494
+over sjur uaz	FR1494
+over syur owaz	FR1494
+over wallop	GB4057
+overasselt	NL1224
+overat	DE567
+overath	DE567
+overbasz	RS34
+overberg	NL1393
+overboelare	BE793
+overbrook	CA800 US1614
+overbruk	US1614
+overcombe	GB1931
+overejse	BE115
+overharde	SE1243
+overhespen	BE2138
+overhornas	SE1189
+overhoven	NL818
+overhus	DE43
+overi	NG28 IN6343
+overijase	BE115
+overijsche	BE115
+overijse	BE115
+overkalix	SE810
+overland	US3224
+overland park	US151
+overlanders	CA1934
+overlea	US4023
+overlehnd	US3224
+overlend	US3224
+overlend park	US151
+overlida	SE1266
+overloon	NL777
+overmere	BE734
+overpelt	BE269
+overpeltas	BE269
+overrepen	BE2014
+overri	NG28
+overschie	NL452
+overseas union garden	MY251
+overstrand	GB3956
+overton	GB2316 US11042
+overtornea	SE554
+overtown	GB2902
+overum	SE768
+overveen	NL650
+overwinden	BE2200
+overyata	RU2958
+overyssche	BE115
+oveselu	RO2439
+ovetum	ES28
+ovgort	RU4849
+ovhiyedo	ES28
+ovid	US13845
+ovidiopol	UA484
+ovidiopol'	UA484
+ovidiu	RO146
+ovido	US1300
+oviedo	ES28 DO156 US1300 MX5196
+oviedu	ES28
+ovieu	ES28
+oviglio	IT7225
+ovilava	AT48
+ovilla	US8820
+ovinae	CH249
+ovindoli	IT7283
+ovingham	AU4419
+ovings mills	US1691
+ovington	GB5771
+ovitsbole	FI319
+oviyeto	ES28
+ovjedas	ES28
+ovjedo	ES28
+ovlaok	KH128
+ovlu	FI5
+ovo	NG55
+ovodda	IT5017
+ovogdiy	MN330
+ovoot	MN250
+ovoshchi	RU4124
+ovoshchnoye	UA4305
+ovoso	US3466
+ovosso	US3466
+ovre malm	FI262
+ovrense	ES86
+ovria	GR235
+ovrin	IR402
+ovroetsj	UA389
+ovroutch	UA389
+ovruc	UA389
+ovruca	UA389
+ovrucas	UA389
+ovruch	UA389
+ovruche	UA389
+ovsiuky	UA4115
+ovstug	RU4991
+ovsyanka	RU3354
+ovt	MN329
+ovuarando	US3224
+ovueru=shuru=owazu	FR1494
+ovunduler	TR2227
+owa	JP976
+owa oyibu	NG845
+owagadugu	BF1
+owairaka	NZ201
+owak	PH2387
+owando	CG8
+owandorf ba soizburg	AT177
+owani	KM8 JP1518
+owani machi	JP1518
+owari ichinomiya	JP62
+owariasahi	JP350
+owarino	JP1534
+owase	JP1222
+owashi	JP1222
+owasso	US1478
+owatona	US2028
+owatonna	US2028
+owatsu	JP627
+owawart	AT133
+owayzax	DE2191
+owchunak	IR2714
+owczarnia	PL1812
+owdine	IT50
+oweda	JP179
+owego	US8985
+oweli	NG28
+owels	GB1163
+owen	DE3917 US17475
+owen sound	CA370
+owen's ordinary	US643
+owenda	GA4
+owendo	GA4
+oweno	US2186
+owenohara	JP1037
+owens cross roads	US13174
+owens fort	US4143
+owens station	US4143
+owensboro	US785
+owensborough	US785
+owensmouth	US748
+owensville	US3603
+owenton	US14071
+owerre	NG28
+owerri	NG28
+owest bromij	GB102
+owetersen	DE948
+oweybern	CA717
+owfa	RU11
+owfenhaym	DE2515
+owghan	IR1723
+owhan	CN8
+owhiro bay	NZ498
+owidiopol	UA484
+owimbldon	GB167
+owingen	DE3493
+owings	US12012
+owings mills	US1691
+owingsville	US13944
+owlaq	IR2625
+owlm	DE77
+owlom	IR2549
+owls head	US13614
+owls roost	US1758
+owltan	IR1101
+owlundi	ZA184
+owlyanovsk	RU22
+owmal	IR1975
+owman	UA97
+owmeo	SE8
+owmkirx	DE3005
+owntergrisbax	DE2590
+owo	NG55
+owode	NG400
+owoju	JP627
+owolsol	GB49
+oworen	US230
+owoso	US3466
+owosso	US3466
+owrazovo	RU2071
+owrfa	TR30
+owrha	TR30
+owrusu	RU1363
+owsa	IR2517
+owschlag	DE3886
+owslebury	GB4385
+owspenka	UA654
+owst barguzin	RU2010
+owst owda	RU2662
+owston ferry	GB3761
+owsuaya	AR106
+owtena	LT23
+owtrext	NL4
+owu isin	NG846
+owyhee	US17296
+owzgen	KG6
+ox hill	US2288
+oxahuay	PE878
+oxamarca	PE1298
+oxansk	RU1868
+oxapampa	PE172
+oxay	US5746
+oxbow	CA3030
+oxcabal	MX12531
+oxchuc	MX1388
+oxcum	MX7347
+oxeloco	MX7104
+oxeloesund	SE143
+oxelosund	SE143
+oxeløsund	SE143
+oxen hill	US2954
+oxenaford	GB56
+oxenaforda	GB56
+oxenford	GB56 AU473
+oxenhope	GB3066
+oxeryd	SE1258
+oxford	GB56 NZ463 CA1725 US2368
+oxford center	US4276
+oxford centre	US6670
+oxford circle	US1009
+oxford heights	CA1160
+oxford house	CA2360
+oxiacaque	MX4476
+oxie	SE129
+oxilithos	GR1019
+oxinam	MX8397
+oxkutzcab	MX449
+oxkutzkab	MX449
+oxley	SG111 AU801
+oxley park	AU2229
+oxley vale	AU1979
+oxnaford	GB56
+oxnafurða	GB56
+oxnard	US126
+oxnarnt	US126
+oxneford	GB56
+oxnfuat	DE1551
+oxoboxo river	US9822
+oxolotan	MX4577
+oxon	US2954
+oxon hill	US2954
+oxon hill glassmanor	US1447
+oxon hill glassmanor cdp	US1447
+oxonia	GB56
+oxonium	GB56
+oxota	PL57
+oxphorde	GB56
+oxshott	GB1935
+oxted	GB990
+oxton	GB5095
+oxtotepec	MX617
+oxtotipac	MX2894
+oxtotitla	MX12717
+oxtotitlan	MX4118
+oxtrup	DE863
+oxunboboyev	UZ185
+oxyneia	GR1600
+oy	RU4145
+oy mittelberg	DE3322
+oya	MY499
+oya'ipahu	US1314
+oya'u	SS5
+oyabe	JP888
+oyacachi	EC355
+oyace	IT11709
+oyada madani	SD10
+oyahigoya	BF5
+oyaksaka	MX83
+oyali	TR1299
+oyalı	TR1299
+oyam	GA14 UG209
+oyama	JP169 CA3104 MX9854
+oyama chhi	JP169
+oyama cho	JP1162
+oyama higashicho	JP1738
+oyama jeong	JP1162
+oyama kanaicho	JP1748
+oyama nishicho	JP1800
+oyama si	JP169
+oyamazaki	JP1254
+oyambarillo	EC103
+oyamecalco el cajon	MX16353
+oyamel	MX1601
+oyameles de hidalgo	MX3083
+oyametepec	MX13146
+oyan	NG150
+oyandi'u phodram	BT10
+oyando	CG8
+oyangani	YT16
+oyangaratta	AU87
+oyannax	FR381
+oyanomachi noboritate	JP998
+oyaradha	IN478
+oyaragaya	BF76
+oyaranamabula	AU74
+oyarena	US230
+oyargala	DZ19
+oyarora	IN1229
+oyaruda	IN1184
+oyasintana	US3096
+oyataralu	SL6 BE83
+oyauchi	JP1762
+oye	FR1831
+oye ekiti	NG847
+oye et pallet	FR13245
+oye plage	FR1831
+oye'oyaka	PG11
+oyebarna	CA717
+oyejalaku	US1270
+oyek	RU3571
+oyelasa	AT48
+oyelasapula	GB1618
+oyelintana	NZ3
+oyem	GA5
+oyenagurala	IN4311
+oyengana'i	NZ20
+oyeri	NG28
+oyeso	CG7
+oyesta be	KY2
+oyesta bromica	GB102
+oyesta enda	BS5
+oyesta hali'uda	US1397
+oyesta kirbi	GB1510
+oyesta pharago	US1527
+oyetasakibhina	CA624
+oyete	TZ78
+oyeu	FR10569
+oygon	MN251
+oyim	UZ60
+oymaagac	TR1545
+oymak	CN2122
+oymak xiang	CN2122
+oymakaya	TR2425
+oymaki	TR2609
+oymakı	TR2609
+oymapinar	TR1634
+oymapınar	TR1634
+oymaq	CN2122
+oymatas	TR1443
+oymyakon	RU4943
+oyo	CG16 NG17
+oyodo	JP1227
+oyolo	PE929
+oyon	PE267
+oyona	FR381
+oyonnax	FR381
+oyontun	PE263
+oyotun	PE263
+oyrat	TM26
+oyratli	TR1701
+oyratlı	TR1701
+oyre	FR9285
+oyrot tura	RU327
+oyskhara	RU1238
+oysseldorp	ZA307
+oyster bay	AU1403 US6282
+oyster bay cove	US11752
+oyster creek	US16143
+oyster pond	MF8
+oyster river	CA2631 US4584
+oysterbay south	US2431
+oystese	NO273
+oytal	KZ128
+oyten	DE1125
+oytier st oblas	FR6468
+oytoghraq	CN1984
+oytograk	CN1984
+oyugis	KE110
+oyuklu	TR427
+oyuktas	TR2963
+oyumsoeguet	TR1550
+oyumsogut	TR1550
+oyyl	KZ176
+ozaagiiziibiing	US663
+ozalj	HR459
+ozalp	TR674
+ozamis	PH160
+ozamis city	PH160
+ozamiz	PH160
+ozamiz city	PH160
+ozan	TR2167 FR15011
+ozancik	TR2464
+ozancık	TR2464
+ozanlar	TR3261
+ozar	IN1101
+ozark	US2754
+ozarova mazovecka	PL561
+ozarow	PL561
+ozarow franciszkow	PL561
+ozarow mazowiecki	PL561
+ozarowice	PL1948
+ozatlan	SV76
+ozato	JP1528
+ozawkie	US20035
+ozbası	TR2444
+ozbayat	TR2556
+ozbek	TR1564
+ozbilek	TR3227
+ozd	HU75
+ozdemir	TR2244
+ozdere	TR471
+ozdere cumhuriyet	TR471
+ozdirek	TR3340
+ozegna	IT6471
+ozekli	TR1254
+ozeljan	SI275
+ozelonacaxtla	MX6502
+ozen	TR2213
+ozera	UA2986
+ozeri	RU739
+ozerki	RU225
+ozerli	TR504
+ozerna	UA1410 CA1463
+ozerne	UA915
+ozerni	UA915
+ozerniy	RU1550
+ozernoe	UA979 RU2467
+ozernovskiy	RU4024
+ozernoye	UA915 RU2467
+ozernyj	RU1550
+ozernyy	KZ241 RU1442
+ozersk	RU261
+ozerune	UA915
+ozery	RU739
+ozeryanivka	UA3201
+ozese	PL292
+ozezebiri	NG191
+ozezibiri	NG191
+ozgoleh	IR1759
+ozgon	KG6
+ozgur mahallesi	TR546
+ozharov mazovecki	PL561
+ozharov mazovjecki	PL561
+ozharuv mazovec'kij	PL561
+ozharuv mazovecki	PL561
+ozharuv mazoveckij	PL561
+ozherel'e	RU1453
+ozherel'ye	RU1453
+ozheshe	PL292
+ozheve	UA3279
+ozhimek	PL499
+ozhish	PL680
+ozhukarai	IN172
+ozhydiv	UA2076
+ozieri	IT1381
+ozierki	RU225
+ozillac	FR12475
+ozimek	PL499
+ozimeka	PL499
+ozinkhi	RU1580
+ozinki	RU1580
+oziorskas	RU2443
+ozisa	PL680
+ozjerelje	RU1453
+ozjornoe	UA915 RU2467
+ozjornyj	RU1442
+ozjorsk	RU261
+ozjory	RU739
+ozkabarte	ES1273
+oznachennaya	RU430
+oznachennoye	RU430
+ozoar la ferje	FR441
+ozoergeti	GE19
+ozoir	FR441
+ozoir la ferriere	FR441
+ozoir la raison	FR441
+ozolnieki	LV56
+ozolotepec	MX9266
+ozomatlan	MX12036
+ozon park	US884
+ozona	US9735
+ozona parko	US884
+ozonak	TR4339
+ozone park	US884
+ozora	HU990 JP1614
+ozora cho	JP1614
+ozoriu	BR799
+ozorkov	PL260
+ozorkova	PL260
+ozorkow	PL260
+ozorkuv	PL260
+ozorkuvas	PL260
+ozoro	NG848
+ozouer le voulgis	FR5881
+ozourgueti	GE19
+ozournketi	GE19
+ozowaru=ra=ferieru	FR441
+ozpınar	TR4340
+oztocingo	MX8769
+ozu	JP692
+ozu'iyeh	IR718
+ozuar la ferr'er	FR441
+ozuar la ferrer	FR441
+ozubulu	NG148
+ozuchi	JP1422
+ozuehstri	GB694
+ozuluama de mascarenas	MX2148
+ozumba	MX574
+ozumba de alzate	MX574
+ozun	RO962
+ozundarreh	IR1419
+ozurget'i	GE19
+ozurgethi	GE19
+ozurgeti	GE19
+ozurgetis	GE19
+ozurgety	GE19
+ozurgueti	GE19
+ozuti	JP1422
+ozuustri	GB694
+ozvar	IR1725
+ozvatan	TR4341
+ozvatan mahallesi	TR1662
+ozyayla	TR2016
+ozyornoe	UA915
+ozyorsk	RU261
+ozyory	RU739
+ozzano dell'emilia	IT1203
+ozzano monferrato	IT6367
+ozzano taro	IT6364
+ozzero	IT6099
+oßling	DE4711
+oßmannstedt	DE6732
+oðinsve	DK3
+oława	PL162
+ołbin	PL167
+ołeksandriwka	UA732
+ołoniec	RU1536
+ołowiannaja	RU1807
+ołpiny	PL1380
+ołtarzew	PL3659
+ołtaszyn	PL609

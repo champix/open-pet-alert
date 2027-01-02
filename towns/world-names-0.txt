@@ -1,0 +1,989 @@
+'a'ala	US8275
+'abas abad	IR460
+'abasan al jadida	PS109
+'abasan al jadidah	PS109
+'abasan al kabirah	PS38
+'abasan as saghirah	PS109
+'abbasa	IR1290
+'abbasabad	IR460
+'abbasabad e 'arab	IR1553
+'abbasabad e bozorg	IR2604
+'abbasabad e faramushan	IR1223
+'abbasabad e sardar	IR900
+'abd ol mow'men	IR2139
+'abdol khan e pa'in	IR1194
+'abdolabad	IR826
+'abdollahabad	IR826
+'abdullahabad	IR826
+'abr bayt sayf	SY124
+'abud	PS273
+'adan	YE2
+'adanim	IL725
+'adel bagrou	ML64
+'adi	IL256
+'adi wegri	ER7
+'afak	IQ80
+'afif	SA53
+'afrin	SY36
+'afula	IL32
+'agur	IL718
+'ahuimanu	US5146
+'ai	JO52
+'aie	JO52
+'aiea	US4921
+'aiea heights	US7130
+'ailabun	IL172
+'ain abid	DZ201
+'ain al 'awda	MA74
+'ain azel	DZ141
+'ain benian	DZ184
+'ain boucif	DZ306
+'ain deheb	DZ149
+'ain el 'aouda	MA74
+'ain el bell	DZ179
+'ain el berd	DZ290
+'ain el bia	DZ143
+'ain el hadjar	DZ302
+'ain el hadjel	DZ209
+'ain el hammam	DZ216
+'ain el melh	DZ168
+'ain el turk	DZ148
+'ain janna	JO45
+'ain jenne	JO45
+'ain lechiakh	DZ298
+'ain merane	DZ155
+'aitaneet	LB26
+'ajab shir	IR286
+'ajaltun	LB21
+'ajjah	PS128
+'ajjul	PS351
+'ajlun	JO10
+'akko	IL39
+'akra	IQ49
+'ala'in	IR345
+'alalulu	IR2810
+'alamardasht	IR1032
+'alamdeh	IR661
+'alaqadari dehe su	AF81
+'alaqahdari atghar	AF310
+'alaqahdari deh e shu	AF81
+'alaqahdari dishu	AF81
+'alaqahdari gelan	AF311
+'alaqahdari sarobi	AF312
+'alaqahdari shah joy	AF313
+'alaqahdari ye almar	AF315
+'alaqahdari yosuf khel	AF314
+'alaqehdari deh e shu	AF81
+'alavijeh	IR438
+'alaviyeh	IR1433
+'alayh	LB6
+'aleih	LB6
+'alem ketema	ET194
+'alem t'ena	ET193
+'alemaya	ET56
+'alewa heights	US11599
+'ali 'adde	DJ13
+'ali 'arab	IR1941
+'ali abad e katul	IR179
+'ali al gharbi	IQ106
+'ali beyglu	IR1572
+'ali changi	IR2555
+'ali gudar	IR118
+'ali khel	AF316
+'ali sabieh	DJ3
+'ali sabih	DJ3
+'ali sara	IR2838
+'ali shah 'avaz	IR25
+'ali shahr	IR329
+'ali sher 'alaqahdari	AF317
+'aliabad	IR47 AF318
+'aliabad e derazeh	IR314
+'aliabad e kahriz sang	IR540
+'aliabad e katul	IR179
+'aliabad e kenar shahr	IR2004
+'aliabad e qeshlaq	IR2038
+'aliabad e shahidabad	IR314
+'aliabad guneh	IR1158
+'aliyah	LB6
+'allan	JO145
+'almon	PS338
+'alula	SO61
+'alvan	IR720
+'amara	IQ16
+'amd	YE315
+'ameri	IR660
+'amir	IL627
+'amman	JO1
+'amminadav	IL466
+'ammurin	SY129
+'amran	YE8
+'amrowabad	IR698
+'amuda	SY68
+'amudah	SY68
+'anab	SY109
+'anabta	PS90
+'anabtah	PS90
+'anah	IQ92
+'anah al jadidah	IQ92
+'anata	PS54
+'anatot	PS54
+'anbarabad	IR390
+'anbaran	IR805
+'anebta	PS90
+'anin	PS170
+'anjara	JO33
+'anjarah	JO33
+'ank	SA90
+'annah	IQ92
+'annah al jadidah	IQ92
+'anzah	PS291
+'aqaba	JO12
+'aqiq	SA93
+'aqir	IL129
+'aqlat as suqur	SA111
+'aqra	IQ97
+'aqraba	PS86 SY118
+'aqrabe	PS86
+'aqrah	IQ97
+'ar'ara	IL80
+'ar'ara banegev	IL92
+'ar'arah	IL80
+'ara 'ar'ara	IL80
+'arab al furayjat	PS440
+'arab al jahalin	PS419
+'arab ar rashaydah	PS327
+'arab binar	SY33
+'arab bunar	SY33
+'arabbunah	PS407
+'arad	IL65
+'aramsha	IL268
+'arava	PS65
+'ardamata	SD33
+'ariqah	SY301
+'arishah	SY302
+'arjah	SA55
+'arraba	PS65
+'arrabah	PS65
+'arrabe	PS65
+'arranah	PS279
+'arsal	LB11
+'arta	DJ6
+'arugot	IL347
+'as 'ela	DJ8
+'asaluyah	IR459
+'asaluyeh	IR459
+'aseb	ER6
+'aseret	IL429
+'asgaran	IR935
+'asheqlu	IR2831
+'asira	PS87
+'asira esh shamaliya	PS87
+'asira esh shamaliye	PS87
+'asirah al qibliyah	PS237
+'asirah ash shamaliyah	PS87
+'askari	IR2258
+'aslah	PS399
+'assal al ward	SY303
+'ata abad	IR871
+'ataabad	IR871
+'atab	SY109
+'ataq	YE16
+'atarah	PS246
+'atarot	PS27
+'atarut	PS27
+'atbarah	SD21
+'athlit	IL128
+'athlith	IL128
+'atlit	IL128
+'atsmon segev	IL340
+'attil	PS63
+'avaz	IR364
+'avdon	IL623
+'awaj	SY304
+'awamiyah	SA74
+'awarta	PS117
+'ay	JO52
+'ayaina	SA119
+'aylabun	IL172
+'ayn 'arik	PS316
+'ayn 'isa	SY311
+'ayn ad darahim	TN171
+'ayn ad duyuk al fawqa	PS404
+'ayn al 'arab	SY33
+'ayn al basha	JO146
+'ayn al bayda	SY306 PS361
+'ayn al fijah	SY307
+'ayn al kurum	SY81
+'ayn an nasr	SY308
+'ayn ash sharqiyah	SY309
+'ayn at tinah	SY310
+'ayn ibn fuhayd	SA131
+'ayn jana	JO45
+'ayn janna	JO45
+'ayn jannah	JO45
+'ayn mahil	IL117
+'ayn qiniya	PS406
+'ayn shiqaq	SY305
+'ayn sinya	PS423
+'ayn sukhnah	EG167
+'ayn tamr	IQ175
+'ayn tanit	LB26
+'ayn yabrud	PS199
+'aynab	SY109
+'aynabus	PS241
+'aynayn	SA18
+'aynkawah	IQ176
+'ayoun el 'atrous	MR14
+'aytanit	LB26
+'ayun	SA98
+'ayun al 'atrus	MR14
+'ayy	JO52
+'azab	IR1709
+'azimabad	IN22
+'azinabad	IR2539
+'azizabad	IR2896
+'aziziyeh	IQ71
+'azmut	PS219
+'azra	JO24
+'azriqam	IL271
+'azza	PS2
+'azzun	PS84
+'eilabun	IL172
+'ein el asad	IL457
+'ein gannim	PS22
+'ein mahel	IL117
+'ein mahil	IL117
+'ein naquba	IL196
+'ein quniya	IL239
+'ein rafa	IL297
+'elabun	IL172
+'elb el jmel	MR83
+'ele'ele	US11398
+'en 'iron	IL703
+'en ayyala	IL338
+'en boqeq	IL300
+'en dor	IL374
+'en gedi	IL602
+'en gev	IL631
+'en ha'emeq	IL547
+'en hahoresh	IL529
+'en hamifrats	IL504
+'en hanetsiv	IL579
+'en hashofet	IL515
+'en hod	IL670
+'en karmel	IL481
+'en mahil	IL117
+'en ya'aqov	IL387
+'en yahav	IL582
+'en zurim	IL512
+'enat	IL530
+'eqron	IL105
+'esmatabad	IR1218
+'evron	IL526
+'ewa beach	US3142
+'ewa beach iroquois point	US2489
+'ewa gentry	US2328
+'ewa gentry west loch	US1424
+'ewa villages	US6668
+'ewa villages honouliuli	US6289
+'eyn e do	IR401
+'eyn od din	IR1359
+'ez efrayim	PS243
+'ezbet 'ali	EG149
+'ezbet el burg	EG136
+'ezbet el manashi	EG236
+'ezbet shalaqan	EG95
+'ezer	IL539
+'ezzatabad	IR1471
+'ibri	OM4
+'ibwayn	PS192
+'idi	ER10
+'ifrin	SY36
+'illar	PS96
+'illut	IL139
+'ilut	IL139
+'immanu'el	PS166
+'inab	IL140
+'inak	SA90
+'ir shalom	IL44
+'iraq	IR15
+'iraq burin	PS412
+'irbin	SY39
+'irjan	JO147
+'irqah	SA55
+'irsal	LB11
+'isa	BH8
+'isfiya	IL121
+'ishqanan	IR600
+'isvand	IR2375
+'iwaz	IR364
+'izbat 'ali	EG149
+'izbat 'ali as sayyid	EG149
+'izbat al burj	EG185
+'izbat salman	PS420
+'izbat shalqan	EG95
+'izra	JO24
+'kasperland'	DE2679
+'ohonua	TO17
+'olesh	IL306
+'olni	US1516
+'oma'o	US15219
+'omer	IL155
+'omman	IR1399
+'omraniye	SY50
+'orsu'iyeh	IR718
+'pappar	MY309
+'rzanicino	MK234
+'s bosch	NL13
+'s graveland	NL1390
+'s gravenbrakel	BE146
+'s gravendeel	NL375
+'s gravenhage	NL3
+'s gravenland	NL336
+'s gravenmoer	NL1041
+'s gravenvoeren	BE1461
+'s gravenwezel	BE568
+'s gravenzande	NL202
+'s heerenberg	NL616
+'s herenelderen	BE2172
+'s hertogenbosch	NL13
+'t harde	NL453
+'t hofke	NL809
+'t zand	NL935
+'ubal	YE316
+'ubed	SD7
+'uglat as suqur	SA111
+'umar al mukhtar	LY86
+'umran	YE8
+'umraniya	SY50
+'unabah	AF319
+'unayzah	QA9
+'uqayribat	SY312
+'uqlat al qusur	SA111
+'uqlat as suqur	SA111
+'urif	PS205
+'usaylan	YE317
+'utulau	TO35
+'uyun	SA98
+'uyun al 'atrus	MR14
+'uyun al jiwa'	SA98
+'uyun al qasim	SA98
+'uyun qara	IL6
+'uzayr	IL199
+(qiu ze ding	JP1331
+*arthilis husun	DE1665
+1 arm (surjanwali)	IN7249
+1 decembrie	RO328
+10 asis ramadanas	EG34
+10 de abril	MX8257
+10 ramadan city	EG34
+10 ramazan sehri	EG34
+10 va ramadan nagaram	EG34
+10. ramadana	EG34
+10.bezirk	AT45
+100 mile house	CA2339
+108 mile ranch	CA3041
+10e arrondissement	FR69
+10e arrondissement de budapest	HU22
+10e ramadan stad	EG34
+10ende ramadan by	EG34
+10ma ramadana sahara	EG34
+10th of ramadan	EG34
+10th of ramadan city	EG34
+10vatu ramatan nakaram	EG34
+11.bezirk	AT143
+112	FI167
+11e arrondissement	FR40
+11eme arr	FR40
+11th district of budapest	HU8
+12 de diciembre (sombreretillo)	MX9555
+12e arrondissement	FR41
+12eme arr	FR41
+12eme arrondissement	FR41
+12saquah	US1409
+13 de maio	BR3726
+13e arrondissement	FR19
+13eme arr	FR19
+13eme arrondissement	FR19
+14 kasim mahallesi	TR618
+14 kasım mahallesi	TR618
+14 nisan	TR1215
+14e arrondissement	FR42
+14e arrondissement de budapest	HU9
+14eme arr	FR42
+15 temmuz sehitler	TR1851
+15e arrondissement	FR12
+15eme arr	FR12
+16 sierra	MY405
+16e arrondissement	FR26
+16eme arr	FR26
+16eme arrondissement	FR26
+17 de octubre	MX14499
+17e arrondissement	FR27
+17eme arr	FR27
+17th mile bazaar	MY242
+18 de marzo	MX8424
+18eme arr	FR18
+18eme arrondissement	FR18
+19 de febrero de 1812	MX9981
+19e arrondissement	FR20
+19eme arr	FR20
+1a	IN7236
+1er arr	FR689
+1er arrondissement	FR689
+1ra. seccion de izapa	MX6494
+2 de mayo	AR340
+2 mai	RO2075
+2.bezirk	AT1858
+20 de noviembre	MX16059
+20 de noviembre (el morro)	MX9775
+20 solagii istiklolijati tocikiston	TJ50
+20e arrondissement	FR16
+20eme arr	FR16
+23 august	RO1880
+24 de febrero	MX15639
+25 de agosto	UY101
+25 de mayo	UY100 AR243
+26 de octubre	MX8781
+28 de noviembre	AR649
+28 de septiembre	AR99
+28 may	AZ112
+28 oe aprelja	AZ115
+287 y kvartal	UA1619
+2da. seccion de medio monte	MX2164
+2e arrondissement	FR510
+2eme	FR291
+2eme arr	FR510
+3 b	IN7247
+3 de maio	BR1515
+3 de mayo	MX10811
+3 do maio	BR1515
+3 j mikrorajon	UA938
+3 j zanasip	UA1057
+3 marabouts	DZ308
+3 y zanasyp	UA1057
+3.bezirk	AT1564
+30 decembrie	RO328
+30 ekim	TR1324
+301	FI174
+31 de octubre	MX5964
+3e arrondissement	FR280
+3eme	FR54
+3eme arr	FR280
+3rd district of budapest	HU11
+4 arm (kharwali)	IN7040
+4 j mikrorajon	UA551
+4.bezirk	AT1999
+42nd hill	ZA175
+4e arrondissement	FR351
+4eme arr	FR351
+4eme arrondissement	FR351
+5 de mayo	MX16637
+5e arrondissement	FR122
+5eme	FR154
+5eme arr	FR122
+6 de junio	MX10523
+6 de septiembre	AR51
+6 october city	EG21
+6e arrondissement	FR212
+6eme	FR138
+6eme arr	FR212
+6eme arrondissement	FR212
+6th of october city	EG21
+7e arrondissement	FR161
+7e arrondissement de budapest	HU35
+7eme arr	FR161
+7lc	IN7146
+8 bereznja	UA901
+8 bereznya	UA901
+8 march settlement	UA901
+8.bezirk	AT121
+8e arrondissement	FR256
+8eme	FR64
+8eme arr	FR256
+9 de julio	AR136
+9e arrondissement de budapest	HU40
+9eme	FR145
+9eme arr	FR119
+[swupsk]	PL50
+aa¬²±	CA4
+æbbandun	GB332
+æbeltoft	DK132
+ægelesburg	GB154
+ærydon	RU950
+ærøskøbing	DK443
+æx in profentse	FR31
+ða lat	VN48
+ðelekovec	HR502
+ðeneral jankovic	XK25
+ðenovici	ME47
+ðong ha	VN85
+ðong khe	VN380
+ðulovac	HR642
+ðurici	RS349
+ðurmanec	HR663
+ðurđekovec	HR768
+ðurđenovac	HR175
+ðurđevac	HR62
+ðurđevo	RS118
+ødakra	SE271
+øksfjord	NO490
+ølen	NO375
+ølgod	DK219
+ølsted	DK356
+ølstykke	DK166
+ørbæk	DK374
+ørebro	SE6
+ørje	NO266
+ørkelljunga	SE272
+ørnes	NO274
+ørslev	DK367
+ørsta	NO96
+ørum	DK391
+øst jerusalem	PS1
+østbirk	DK300
+øster vedsted	DK459
+østermalm	SE44
+østjerusalem	PS1
+øystese	NO273
+þessalonika	GR2
+þorlakshofn	IS20
+þrandheimur	NO3
+đa bac	VN901
+đa nang	VN6
+đa teh	VN907
+đac khu kien hai	VN276
+đai bac	TW1
+đai cuong	VN397
+đai khanh	CN100
+đai khau	KR4
+đai loc	VN292
+đai nam	TW5
+đai nghia	VN359
+đai quang	VN362
+đai son	CN550
+đai tan	VN442
+đai trung	TW3
+đai tu	VN78
+đai đong	TW27 CN54 VN363
+đak glei	VN910
+đak ha	VN911
+đak mam	VN913
+đak mil	VN912
+đak rve	VN914
+đak song	VN915
+đak to	VN916
+đak đoa	VN906
+đakovica	XK4
+đakovo	HR23
+đal	HU91
+đam doi	VN909
+đam ha	VN214
+đan phuong	VN222
+đan đong	CN231
+đangmen	CN87
+đao vien	TW7
+đat chau	CN102
+đau luc	TW24
+đemre	HU110
+đer	HU10
+đien ban	VN57
+đien bien đong	VN898
+đinh cong	VN159
+đinh lap	VN902
+đinh van	VN305
+đining	CN145
+đo son	VN204
+đoan hung	VN899
+đoecu	JP148
+đoi ngo	VN917
+đon hoang	CN504
+đong alton	US6619
+đong anh	VN903
+đong bethel	US4170
+đong dinh	CN188
+đong ha	VN85
+đong hoan	CN12
+đong hoi	VN109
+đong hung	CN593 VN904
+đong jerusalem	PS1
+đong le	VN918
+đong loc	VN440
+đong mo	VN919
+đong nai	VN920
+đong ngac	VN163
+đong phu	VN237
+đong son	VN545
+đong thanh	VN905
+đong trieu	VN50
+đong xoai	VN83
+đong xuan	VN921
+đong xuyen	CN452
+đong đa	VN26
+đong đang	VN385
+đu	VN900
+đuc chau	CN262
+đuc duong	CN247
+đuc long	VN266
+đuc pho	VN93
+đuc phong	VN922
+đuc thinh sa đec	VN110
+đuc tho	VN350
+đuc trong	VN87
+đula	HU68
+đuong lam	VN399
+đuong son	CN50
+đurđevac	HR62
+ħ'attard	MT18
+ħal luqa	MT29
+ħamburg	DE2
+ħamrun	MT22
+ħavana	CU1
+ħaz zabbar	MT6
+ħaz zebbug	MT19
+ħelsinki	FI1
+ĳmuiden	NL109
+łabinsk	RU340
+łabiszyn	PL825
+łabowa	PL2503
+łabunie	PL1841
+łack	PL2156
+łacko	PL1198
+łaczany	PL1912
+łaczna	PL3071
+ładyzyn	UA295
+łag	PL2414
+łagiewniki	PL1194
+łagow	PL1844
+łajski	PL2230
+łaka prudnicka	PL2249
+łakinsk	RU1022
+łambinowice	PL1230
+łancut	PL298
+łanczyn	UA701
+łanieta	PL3377
+łanowce	UA668
+łapalice	PL3049
+łapanow	PL2652
+łapczyca	PL1660
+łapsze nizne	PL2089
+łapy	PL331
+łasin	PL1068
+łask	PL290
+łaskarzew	PL778
+łaszczow	PL1416
+łavana	CU1
+łaziska	PL1833
+łaziska gorne	PL239
+łazy	PL595
+łeba	PL958
+łebedyn	UA284
+łeczna	PL248
+łeczyca	PL351
+łeczyce	PL1954
+łegowo	PL1202
+łeka opatowska	PL3182
+łekawica	PL1497
+łeki	PL2521
+łeki dolne	PL2008
+łeki dukielskie	PL1915
+łeki gorne	PL1824
+łeki szlacheckie	PL3761
+łekinsko	PL3568
+łeknica	PL1323
+łetownia	PL1231
+łitsooi bił hahazteel	US5159
+łobez	PL477
+łobodno	PL1726
+łobwa	RU1779
+łobzenica	PL1085
+łochow	PL642
+łodygowice	PL612
+łodz	PL4
+łomazy	PL1822
+łomianki	PL355
+łomna	PL3050
+łomza	PL85
+łondra	GB1
+łoniow	PL3760
+łoniowa	PL2744
+łopiennik gorny	PL3554
+łopuszka wielka	PL1868
+łopuszna	PL1964
+łopuszno	PL2244
+łosice	PL592
+łosiow	PL1906
+łososina dolna	PL1033
+łowicz	PL174
+łowyn	PL3302
+łozowa	UA145
+łubiana	SI1
+łubianka	PL2742
+łubniany	PL1873
+łubnice	PL2504
+łubnie	UA173
+łubowo	PL2232
+łuchow	DE893
+łuck	UA37
+łucka	PL1823
+łudz	PL4
+ługa	RU525
+ługansk	UA12
+łuhansk	UA12
+łukow	PL169 DE1712
+łukowa	PL1308
+łukowe	PL3355
+łukowica	PL1463
+łukta	PL2653
+łuniniec	BY37
+łupawa	PL3177
+łupowo	PL2948
+łusinpicoło	HR67
+łutuhyne	UA356
+łuzna	PL1081
+łyse	PL1411
+łysomice	PL2505
+łyszkowice	PL2506
+łytkarino	RU413
+œting	FR5038
+œuilly	FR13664
+ƶovhar gala	RU67
+əbu dabi	AE2
+ədirne	TR74
+əhmədbəyli	AZ57
+əhvaz	IR8
+əl ahmadi	KW1
+əl akhmadi	KW1
+əl azizija	LY27
+əl bajda	LY13
+əl burajmi	OM12
+əl cubeyl	SA18
+əl cuebeyl	SA18
+əl khums	LY5
+əl kuet	IQ18
+əl kut	IQ18
+əl marzh	LY20
+əl vakra	QA17
+əliabad	AZ95
+əmircan	AZ32
+əmran	YE8
+əndican	UZ2
+ər rifa	BH4
+ər riyad	SA2
+ərbil	IQ4
+ərzincan	TR83
+ərzurum	TR15
+əsterkhan	RU33
+əvtara	RU949
+əz zavija	LY6
+ɛaden	YE2
+ɲafunke	ML70
+ɲooro	ML19
+ʻewa beach iroquois point	US2489
+ʻewa gentry west loch	US1424
+ʻewa villages honouliuli	US6289
+арачиново	MK41
+горно јаболчиште	MK207
+жана аул	RU4872
+идризово	MK129
+извор	MK248
+кипарисово 2	RU5034
+кучково	MK267
+мирковци	MK211
+мралино	MK245
+никиштане	MK232
+николаевка 2	BY302
+октябрьскии	BY189
+петровец	MK62
+слупчане	MK115
+старо нагоричане	MK81
+јурумлери	MK141
+‘abasan al jadidah	PS109
+‘abasan al kabirah	PS38
+‘abbasa	IR1290
+‘abbasabad	IR1638
+‘abbasabad e bozorg	IR2604
+‘abbasabad e faramushan	IR1223
+‘abbasabad e sardar	IR900
+‘abbasabad e ‘arab	IR1553
+‘abd ol mow'men	IR2139
+‘abdol khan e pa'in	IR1194
+‘abdolabad	IR826
+‘abdollahabad	IR1862
+‘abr bayt sayf	SY124
+‘abud	PS273
+‘adanim	IL725
+‘adi	IL256
+‘afak	IQ80
+‘afrin	SY36
+‘agur	IL718
+‘ahuimanu	US5146
+‘aiea	US4921
+‘aiea heights	US7130
+‘ajjah	PS128
+‘ajjul	PS351
+‘ajlun	JO10
+‘alalulu	IR2810
+‘alamardasht	IR1032
+‘alaqahdari atghar	AF310
+‘alaqahdari dishu	AF81
+‘alaqahdari gelan	AF311
+‘alaqahdari sarobi	AF312
+‘alaqahdari shah joy	AF313
+‘alaqahdari ye almar	AF315
+‘alaqahdari yosuf khel	AF314
+‘alaviyeh	IR1433
+‘alem ketema	ET194
+‘alem t'ena	ET193
+‘alemaya	ET56
+‘alewa heights	US11599
+‘ali al gharbi	IQ106
+‘ali beyglu	IR1572
+‘ali changi	IR2555
+‘ali khel	AF316
+‘ali sara	IR2838
+‘ali shahr	IR329
+‘ali sher ‘alaqahdari	AF317
+‘ali ‘adde	DJ13
+‘ali ‘arab	IR1941
+‘aliabad	AF318 IR1137
+‘aliabad e kenar shahr	IR2004
+‘aliabad e qeshlaq	IR2038
+‘aliabad guneh	IR1158
+‘allan	JO145
+‘almon	PS338
+‘amd	YE315
+‘ameri	IR1323
+‘amir	IL627
+‘amminadav	IL466
+‘ammurin	SY129
+‘amran	YE8
+‘amuda	SY68
+‘anabta	PS90
+‘anah	IQ92
+‘anata	PS54
+‘anbarabad	IR390
+‘anbaran	IR805
+‘anin	PS170
+‘anjarah	JO33
+‘anzah	PS291
+‘aqraba	PS86 SY118
+‘aqrah	IQ97
+‘ara ‘ar‘ara	IL80
+‘arab al furayjat	PS440
+‘arab al jahalin	PS419
+‘arab ar rashaydah	PS327
+‘arabbunah	PS407
+‘aramsha	IL268
+‘ariqah	SY301
+‘arishah	SY302
+‘arrabah	PS65
+‘arranah	PS279
+‘arugot	IL347
+‘ar‘ara banegev	IL92
+‘as ‘ela	DJ8
+‘aseret	IL429
+‘asgaran	IR935
+‘asheqlu	IR2831
+‘asirah al qibliyah	PS237
+‘asirah ash shamaliyah	PS87
+‘askari	IR2258
+‘aslah	PS399
+‘assal al ward	SY303
+‘ataabad	IR871
+‘atarah	PS246
+‘atarut	PS27
+‘atsmon segev	IL340
+‘attil	PS63
+‘avdon	IL623
+‘awaj	SY304
+‘awarta	PS117
+‘ayn ad duyuk al fawqa	PS404
+‘ayn al basha	JO146
+‘ayn al bayda	SY306 PS361
+‘ayn al fijah	SY307
+‘ayn al kurum	SY81
+‘ayn al ‘arab	SY33
+‘ayn an nasr	SY308
+‘ayn ash sharqiyah	SY309
+‘ayn at tinah	SY310
+‘ayn janna	JO45
+‘ayn qiniya	PS406
+‘ayn shiqaq	SY305
+‘ayn sinya	PS423
+‘ayn tamr	IQ175
+‘ayn yabrud	PS199
+‘ayn ‘arik	PS316
+‘ayn ‘isa	SY311
+‘aynab	SY109
+‘aynabus	PS241
+‘aynkawah	IQ176
+‘ayy	JO52
+‘azab	IR1709
+‘azinabad	IR2539
+‘azizabad	IR2896
+‘azmut	PS219
+‘azriqam	IL271
+‘azzun	PS84
+‘eilabun	IL172
+‘ein el asad	IL457
+‘ein mahil	IL117
+‘ein naquba	IL196
+‘ein quniya	IL239
+‘ein rafa	IL297
+‘ele‘ele	US11398
+‘en ayyala	IL338
+‘en boqeq	IL300
+‘en dor	IL374
+‘en gedi	IL602
+‘en gev	IL631
+‘en hahoresh	IL529
+‘en hamifrats	IL504
+‘en hanetsiv	IL579
+‘en hashofet	IL515
+‘en ha‘emeq	IL547
+‘en hod	IL670
+‘en karmel	IL481
+‘en yahav	IL582
+‘en ya‘aqov	IL387
+‘en zurim	IL512
+‘en ‘iron	IL703
+‘enat	IL530
+‘esmatabad	IR1218
+‘evron	IL526
+‘ewa beach	US3142
+‘ewa gentry	US2328
+‘ewa villages	US6668
+‘eyn e do	IR401
+‘eyn od din	IR1359
+‘ez efrayim	PS243
+‘ezer	IL539
+‘ezzatabad	IR1471
+‘ibri	OM4
+‘ibwayn	PS192
+‘illar	PS96
+‘ilut	IL139
+‘immanu‘el	PS166
+‘inak	SA90
+‘iraq burin	PS412
+‘irbin	SY39
+‘irjan	JO147
+‘irqah	SA55
+‘isfiya	IL121
+‘isvand	IR2375
+‘izbat al burj	EG185
+‘izbat salman	PS420
+‘izbat ‘ali as sayyid	EG149
+‘izra	JO24
+‘olesh	IL306
+‘oma‘o	US15219
+‘omer	IL155
+‘omman	IR1399
+‘ubal	YE316
+‘uqayribat	SY312
+‘uqlat as suqur	SA111
+‘urif	PS205
+‘usaylan	YE317
+‘uyun al jiwa'	SA98
+‘uzayr	IL199
+城郊	CN16056
