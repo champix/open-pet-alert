@@ -13,7 +13,7 @@ import { letter, nearby, saveLetter } from './nearby.js';
 import { departmentsAround, placeAt, searchPlaces, townNear, townsLike } from './places.js';
 import { MAX_PAGES, pageUrl, pagesFor } from './facebook.js';
 import { SPECIES } from './recipes.js';
-import { local, markShared } from './adapters.js';
+import { local, markShared, retire } from './adapters.js';
 import { pack, relay, send, validShared } from './shared.js';
 import { dueAt, HOURS, hours, nextCheck } from './timing.js';
 import { fromBrowser, language, LANGUAGES } from './text.js';
@@ -228,6 +228,7 @@ export async function serve() {
   }
 
   noticeVersion();
+  if (!checkRunning()) retire();
   refreshMap(); lookAtRelay(); setInterval(lookAtRelay, 3_600_000).unref();
   let last = Date.now();
   let server;

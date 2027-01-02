@@ -1,10 +1,13 @@
 // Local websites nobody listed: OpenCode searches the web for them, then its AI writes a recipe (see recipes.js) for each.
 // A recipe is only data, tied to the website it was written for, and kept only if running it really gives listings.
+import fs from 'node:fs';
+import path from 'node:path';
+import { FOUND_PHOTOS } from './paths.js';
 import { anyModel, ask, FreeLimit, models } from './ai.js';
 import { render } from './browser.js';
 import { get, JSON_ONLY, publicUrl } from './net.js';
 import { allowed, guard } from './robots.js';
-import { bare, decode, hasWord, parse, recipes, validRecipe } from './recipes.js';
+import { bare, decode, hasWord, named, parse, recipes, validRecipe } from './recipes.js';
 import { ADVICE, fromData, paging, promise, proposals, roads, state } from './guess.js';
 import { lexicon } from './lexicon.js';
 import { arePlaces, farFrom, townIn, foreign, towns } from './places.js';
@@ -136,8 +139,6 @@ export function pagePhoto(html, url) {
   return src ? publicUrl(decode(src), url) : null;
 }
 
-// Enough to notice that a list mixes them.
-const NAMES = { cat: ['cat', 'kitten', 'chat', 'chatte', 'chaton', 'gato', 'gata', 'gatinho', 'katze', 'kater', 'gatto', 'gatta', 'kat', 'poes'], dog: ['dog', 'puppy', 'chien', 'chienne', 'chiot', 'perro', 'perra', 'cão', 'cadela', 'cachorro', 'hund', 'hündin', 'cane', 'cagna', 'hond'] };
 const looksLikePhoto = b => (b[0] === 0xff && b[1] === 0xd8) || (b[0] === 0x89 && b[1] === 0x50) || String.fromCharCode(...b.slice(8, 12)) === 'WEBP';
 
 const ADOPTION = /(?<!\p{L})(adop|ado[ct]|adoz|vermittel|vermittl|rehom|herplaats)/u;
@@ -192,15 +193,17 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   try { read1 = await parse(await fetchList(1), recipe, cfg.species, cfg.country); } catch (e) {
     throw new Error(e.message === 'unexpected page' ? `"item" matched, but fields.url gave no usable link` : `${page(1)}: ${e.message}`);
   }
-  const { count, raw } = read1;
+  const { count, raw, unclear, told, speciesOf } = read1;
+  // A block that names cats and dogs alike is not one animal: a part of the page, or text about something else.
+  if (unclear > told / 2) throw new Error(`cats cannot be told from dogs: ${unclear} of the items matched name both. "item" must match ONE animal each, and "kind" must be where its own species is written`);
   // A list may show some animals twice.
   const listings = [...new Map(read1.listings.map(l => [l.url, l])).values()], doubles = read1.listings.length - listings.length;
   if (!count) throw new Error(`"item" (${recipe.item}) matched nothing on ${page(1)}`);
   const sample = () => `First results: ${JSON.stringify(listings.slice(0, 2).map(({ url, title, place, date, photo }) => ({ url, title, place, date, photo })))}`;
   if (!listings.length) {
     // Both sortings work, but no found cat today, only lost cats and found dogs: the recipe is right. Test it on all of them.
-    const says = words => raw.some(i => hasWord(i.kind ?? i.title ?? '', words)), mine = recipe.titleWords?.[cfg.species];
-    if (recipe.foundWords && mine && says(recipe.foundWords) && says(mine)) {
+    const says = words => raw.some(i => hasWord(i.kind ?? i.title ?? '', words));
+    if (recipe.foundWords && recipe.titleWords && says(recipe.foundWords) && raw.some(i => speciesOf(i) === cfg.species)) {
       const { titleWords, foundWords, ...all } = recipe;
       const { recipe: { pagePhoto, pages, search: address } } = await tryRecipe({ ...all, species: { other: ['all'] } }, { ...cfg, species: 'other' }, { load, permitted });
       return { recipe: { ...recipe, pages, search: address, ...(pagePhoto ? { pagePhoto } : {}) }, listings };
@@ -222,7 +225,7 @@ export async function tryRecipe(recipe, cfg, { load, permitted }) {
   if (!described && !recipe.pagePhoto && listings.filter(l => l.photo).length < Math.max(1, listings.length / 5) || (!recipe.pagePhoto && listings.length > 3 && distinct('photo') < 2)) throw new Error(`fields.photo gives no photo. ${sample()}`);
   if (listings.filter(l => l.title || l.place).length < half) throw new Error(`neither title nor place could be read. ${sample()}`);
   if (recipe.fields.place && listings.filter(l => l.place).length < half) throw new Error(`fields.place is empty for most listings. ${sample()}`);
-  const other = cfg.species !== 'other' && raw.filter(i => { const t = [i.url, i.title, i.kind].join(' '); return hasWord(t, NAMES[cfg.species === 'cat' ? 'dog' : 'cat']) && !hasWord(t, NAMES[cfg.species]); });
+  const other = cfg.species !== 'other' && raw.filter(i => { const said = named([i.url, i.title, i.kind].join(' ')); return said.length === 1 && said[0] !== cfg.species; });
   if (!recipe.titleWords && other.length > 1) throw new Error(`the list mixes cats and dogs, so titleWords is needed, with "kind" in "fields" if the title does not tell. Not a ${cfg.species}: ${JSON.stringify(other[0])}`);
   if (recipe.fields.date && listings.filter(l => l.date).length < half) throw new Error(`fields.date could not be read as a date; fix it, or leave it out. ${sample()}`);
   // A website may refuse programs there (403) and still open for people: only a missing page means a wrong link.
@@ -408,9 +411,23 @@ export async function writeAlone(site, cfg, { load: download, permitted, look, s
   return best ? { recipe: best.recipe, listings: best.listings } : { no: cut(why, 160) };
 }
 
+// Raise it when the checks a recipe must pass become stricter: those written before are written again.
+const RULES = 2;
+/** Drops the recipes written under older rules, with what they found. True if there were some. */
+export function retire() {
+  const old = read('adapters', null);
+  if (!old || old.rules === RULES) return false;
+  const names = new Set((old.sites ?? []).filter(s => s.recipe).map(s => s.name)), listings = read('listings', {});
+  for (const [id, l] of Object.entries(listings)) if (names.has(l.source)) {
+    if (l.file) fs.rmSync(path.join(FOUND_PHOTOS, l.file), { force: true });
+    delete listings[id];
+  }
+  write('listings', listings); write('adapters', { rules: RULES });
+  return true;
+}
 const keyOf = cfg => JSON.stringify([cfg.species, cfg.lat.toFixed(2), cfg.lng.toFixed(2)]);
 /** What is known for these settings: { sites: [{ name, url, status, recipe? }], at }. */
-export const local = cfg => { const s = read('adapters', null); return s?.key === keyOf(cfg) ? s : { key: keyOf(cfg), sites: null, at: 0 }; };
+export const local = cfg => { const s = read('adapters', null); return s?.key === keyOf(cfg) && s.rules === RULES ? s : { key: keyOf(cfg), rules: RULES, sites: null, at: 0 }; };
 export const localRecipes = cfg => (local(cfg).sites ?? []).filter(s => s.status === 'read' && validRecipe(s.recipe)).map(s => s.recipe);
 
 export function markShared(cfg, name) {

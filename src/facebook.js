@@ -43,7 +43,9 @@ export function isFound(message, species) {
   // NFKC: titles are often in fake bold letters. Pet Alert's signature follows a "--" line.
   const s = message.normalize('NFKC').toLowerCase().split(/\n\s*--+\s*(?:\n|$)|pet alert, c.est/)[0];
   if (LOST.test(s) || !FOUND.test(s)) return false;
-  return species === 'other' ? !PET.cat.test(s) && !PET.dog.test(s) : PET[species].test(s);
+  const at = p => { const m = s.match(p); return m ? m.index : Infinity; };
+  // "Found dog, gets on well with cats": the animal named first is the one found.
+  return species === 'other' ? !PET.cat.test(s) && !PET.dog.test(s) : at(PET[species]) < at(PET[species === 'cat' ? 'dog' : 'cat']);
 }
 
 const string = (html, re) => {

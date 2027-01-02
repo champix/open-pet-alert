@@ -669,8 +669,8 @@ test('the page can show what is going on while a website is learned', async () =
 
 test('the same animal keeps the same address, whatever code the website adds to its links', async () => {
   const r = { name: 'pets.example.com', search: 'https://pets.example.com/', format: 'html', item: 'a', species: { cat: ['all'] }, fields: { url: { attr: 'href' }, title: {} } };
-  const urls = async code => (await R.parse(`<a href="/cat?id=7&rsqid=${code}">A</a><a href="/dog/8?utm_source=${code}">B</a><a href="/x?a=b%20c">C</a>`, r, 'cat')).listings.map(l => l.url);
-  expect(await urls('aaa')).toEqual(['https://pets.example.com/cat?id=7', 'https://pets.example.com/dog/8', 'https://pets.example.com/x?a=b%20c']);
+  const urls = async code => (await R.parse(`<a href="/cat?id=7&rsqid=${code}">A</a><a href="/pet/8?utm_source=${code}">B</a><a href="/x?a=b%20c">C</a>`, r, 'cat')).listings.map(l => l.url);
+  expect(await urls('aaa')).toEqual(['https://pets.example.com/cat?id=7', 'https://pets.example.com/pet/8', 'https://pets.example.com/x?a=b%20c']);
   expect(await urls('bbb')).toEqual(await urls('aaa'));
 });
 
@@ -795,4 +795,56 @@ test('discovery works with the AI off', async () => {
   await discover(LEEDS, 'en', { useAi: false, onSite: async r => { fresh.push(r.name); }, tools: { ...web(pages), ask: never, search: async () => [{ url: 'https://b.example.org/found-cats', title: 'Found cats', content: '' }, { url: 'https://c.example.org/', title: 'Lost and found', content: '' }] } });
   expect(fresh).toEqual(['b.example.org']); expect(localRecipes(LEEDS).length).toBe(1);
   expect(local(LEEDS).sites.find(s => s.name === 'c.example.org')).toMatchObject({ status: 'waiting', why: 'HTTP 404' });
+});
+
+// ---- Cats and dogs
+// A home page as found on a real website, with invented content: parts of a page that each name several animals, and three lost ones.
+const lostCard = (kind, name, text) => `<article><img src="/photo/${name}"><span>Perdido</span><span>${kind}</span><h3>${name}</h3><p>${text}</p><a href="/avisos/${name}">Ver aviso</a></article>`;
+const section = (title, link, body) => `<section class="pt-4"><h2 class="big">${title}</h2><a class="gap-2" href="${link}">Ver todos</a><div class="pb-6">${body}</div></section>`;
+const HOME_PAGE = `<html lang="es"><head><title>Animales perdidos y encontrados</title></head><body><main>
+  ${section('Red de colaboradores', '/red', '<article><img src="/logo/1">Protectora recogidas. Atiende: Perros Gatos</article><article><img src="/logo/2">Atiende: Gatos</article>')}
+  ${section('Animales que buscan hogar', '/adopcion', '<article><img src="/a/1">Gato en adopción</article><article><img src="/a/2">Perro en adopción</article>')}
+  ${section('Animales que buscamos', '/avisos', lostCard('Perro', 'Toby', 'Sustraído en Madrid.') + lostCard('Gato', 'Nube', 'Gatita perdida. Si alguien la ha visto o encontrado, avise.') + lostCard('Perro', 'Roco', 'Se perdió en Toledo.'))}
+</main></body></html>`;
+const BY_SECTION = { name: 'home.example.org', search: 'https://home.example.org/', format: 'html', item: 'section.pt-4', titleWords: { cat: ['gato', 'gata', 'gatita'], dog: ['perro', 'perra'] }, foundWords: ['encontrado', 'recogidas', 'visto'], wide: true,
+  fields: { url: { select: 'a.gap-2', attr: 'href' }, title: { select: 'h2.big' }, photo: { select: 'img', attr: 'src' }, kind: { select: 'article:nth-child(2),div.pb-6', join: true }, place: { select: 'p' } } };
+
+test('a block that names cats and dogs alike is not one animal: never shown, and the recipe is refused', async () => {
+  const { tryRecipe, writeAlone } = await import('../src/adapters.js'), tools = web({ 'https://home.example.org/': HOME_PAGE });
+  for (const species of ['cat', 'dog']) {
+    const { listings } = await R.parse(HOME_PAGE, BY_SECTION, species, 'ES');
+    expect(listings).toEqual([]);
+    // Nor when "kind" happens to read the card of one of them: the picture is another one's.
+    expect((await R.parse(HOME_PAGE, { ...BY_SECTION, fields: { ...BY_SECTION.fields, kind: { select: 'article:nth-child(2) span' } } }, species, 'ES')).listings).toEqual([]);
+    await expect(tryRecipe(BY_SECTION, { ...LEEDS, species, country: 'ES' }, tools)).rejects.toThrow('cannot be told from dogs');
+    const { recipe, no } = await writeAlone({ name: 'home.example.org', url: 'https://home.example.org/', others: [] }, { ...LEEDS, species, country: 'ES' }, tools);
+    expect([recipe, !!no]).toEqual([undefined, true]);
+  }
+});
+
+test('cats and dogs: the title of the animal comes first, whatever the language, and the other one is never shown', async () => {
+  const mixed = { name: 'm.example.org', search: 'https://m.example.org/', format: 'html', item: 'li', titleWords: { cat: ['gato', 'gata', 'cat'], dog: ['perro', 'perra', 'dog'] }, fields: { url: { select: 'a', attr: 'href' }, title: { select: 'b' }, kind: { select: 'p' } } };
+  const li = (n, title, text) => `<li><a href="/ad/${n}">ver</a><b>${title}</b><p>${text}</p></li>`;
+  const html = [li(1, 'Gato encontrado', 'Convive bien con perros'), li(2, 'Perro encontrado', 'No le gustan los gatos'), li(3, 'Cadela atopada', 'Estaba a xogar cos gatos'), li(4, 'Gos trobat', 'jugaba con un gato'), li(5, 'Can atopado en Vigo', 'andaba tras un gato'),
+    li(6, 'Cão encontrado', 'brincava com uma gata'), li(7, 'Animal encontrado', 'Un gato o un perro'), li(8, 'Toby', 'perra'), li(9, 'Toby', 'gata'), li(10, 'Animal encontrado', 'sin más'), li(11, 'Perdido: gato', 'gato'), li(12, 'Gato encontrado', 'Perro')].join('');
+  const ids = async (recipe, species) => (await R.parse(html, recipe, species)).listings.map(l => +l.url.split('/').at(-1));
+  expect([await ids(mixed, 'cat'), await ids(mixed, 'dog'), await ids(mixed, 'other')]).toEqual([[1, 9], [2, 3, 4, 5, 6, 8], [10]]);
+  // A list said to hold one animal only: what a listing says about itself still wins.
+  const { titleWords, ...rest } = mixed;
+  expect(await ids({ ...rest, species: { cat: ['all'] } }, 'cat')).toEqual([1, 7, 8, 9, 10, 12]);
+  expect(await ids({ ...rest, species: { dog: ['all'] } }, 'dog')).toEqual([2, 3, 4, 5, 6, 7, 8, 9, 10]);
+  expect(F.isFound('Perro encontrado, se lleva bien con gatos', 'cat')).toBe(false);
+  expect(F.isFound('Perro encontrado, se lleva bien con gatos', 'dog')).toBe(true);
+});
+
+test('recipes written under older rules are dropped with what they found', async () => {
+  const { local, localRecipes, retire } = await import('../src/adapters.js'), before = { adapters: read('adapters', null), listings: read('listings', {}) };
+  const cfg = { ...MIAMI }, key = JSON.stringify([cfg.species, cfg.lat.toFixed(2), cfg.lng.toFixed(2)]);
+  write('adapters', { key, at: Date.now(), sites: [{ name: 'home.example.org', status: 'read', recipe: BY_SECTION }] });
+  write('listings', { a: { id: 'a', source: 'home.example.org' }, b: { id: 'b', source: 'petalert.fr' } });
+  expect([local(cfg).sites, localRecipes(cfg)]).toEqual([null, []]);
+  expect(retire()).toBe(true);
+  expect(Object.keys(read('listings', {}))).toEqual(['b']);
+  expect(retire()).toBe(false);
+  write('adapters', before.adapters); write('listings', before.listings);
 });

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.3
+
+- A dog is no longer shown when you search for a cat, and the other way round: each animal is read from its own title first, and a part of a page that talks about cats and dogs alike is no longer taken for one animal.
+- Websites read in the wrong way are no longer offered for sharing. What the app had worked out on your computer is checked again from scratch after this update.
+
 ## 0.5.2
 
 - A town or a spot on the map can be chosen in any country even when the map service does not answer. Before, only France, Belgium and Switzerland were searched (or the English-speaking countries), and the page said there was no town there, for example in Spain.

@@ -6,7 +6,7 @@ import { log, read, withLock, write } from './store.js';
 import { get, sleep } from './net.js';
 import { covers, links, recipes, run } from './recipes.js';
 import { pause, pausedUntil } from './account.js';
-import { discover, localRecipes, pagePhoto } from './adapters.js';
+import { discover, localRecipes, pagePhoto, retire } from './adapters.js';
 import { farFrom } from './places.js';
 import { sharedRecipes } from './shared.js';
 import { facebook, LoginWall, pagesFor } from './facebook.js';
@@ -182,6 +182,7 @@ function forget(listings, unwanted) {
 const searchKey = c => JSON.stringify([c.species, c.lat, c.lng, c.radiusKm, c.lostDate, c.departments, c.facebook, c.pages]);
 
 async function checkOnce(cfg, all, outdated) {
+  retire();
   const listings = read('listings', {});
   const state = { failures: {}, sites: {}, ...read('state', {}) };
   const save = () => { write('listings', listings); write('state', state); };

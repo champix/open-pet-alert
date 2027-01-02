@@ -8,7 +8,7 @@ import { get, JSON_ONLY, publicUrl, sleep } from './net.js';
 import { guard } from './robots.js';
 import { townIn, towns } from './places.js';
 import { DEPARTMENTS } from './departments.js';
-import { LEXICON } from './lexicon.js';
+import { LEXICON, MARKS } from './lexicon.js';
 
 const RECIPES_URL = 'https://raw.githubusercontent.com/champix/open-pet-alert/main/recipes.json';
 export const SPECIES = ['cat', 'dog', 'other'];
@@ -146,15 +146,18 @@ const ending = (e, then) => { if (!VOID.has(e.tagName)) try { e.onEndTag(then); 
 async function htmlItems(html, recipe) {
   const items = [], reading = new Set(), space = () => { for (const k of reading) if (item?.[k]) item[k] += ' '; };
   let item = null;
+  // All a block says, and its pictures: a block with several may be a whole part of the page.
+  const blocks = [];
   const rewriter = new HTMLRewriter().on(recipe.item, {
     element(e) {
       if (item) return; // nested match: still the same listing
-      items.push(item = {});
+      items.push(item = {}); blocks.push({ said: '', pictures: new Set() });
       for (const [k, f] of Object.entries(recipe.fields)) if (!f.select && f.attr) item[k] = e.getAttribute(f.attr) ?? '';
       for (const [k, f] of Object.entries(recipe.fields)) if (!f.select && !f.attr) reading.add(k);
       if (!ending(e, () => { item = null; reading.clear(); })) { item = null; reading.clear(); }
     },
     text(t) {
+      if (item) blocks.at(-1).said += t.text + (t.lastInTextNode ? ' ' : '');
       for (const [k, f] of Object.entries(recipe.fields)) if (item && !f.select && !f.attr) item[k] = (item[k] ?? '') + t.text;
     },
   });
@@ -179,8 +182,13 @@ async function htmlItems(html, recipe) {
       text(t) { if (open && item) item[k] += t.text; },
     });
   }
+  rewriter.on(recipe.item.split(',').map(i => `${i} img`).join(','), { element(e) {
+    const src = e.getAttribute('data-src') ?? e.getAttribute('src');
+    if (item && src) blocks.at(-1).pictures.add(src);
+  } });
   await rewriter.transform(new Response(html)).text();
-  return items.map(i => Object.fromEntries(Object.entries(i).map(([k, v]) => [k, tidy(decode(v))])));
+  return items.map((i, n) => Object.defineProperty(Object.fromEntries(Object.entries(i).map(([k, v]) => [k, tidy(decode(v))])), 'several',
+    { value: blocks[n].pictures.size > 1 && named(decode(blocks[n].said)).length > 1 }));
 }
 
 function jsonItems(body, recipe) {
@@ -194,6 +202,33 @@ function jsonItems(body, recipe) {
 export const bare = s => letters(s).normalize('NFD').replace(/\p{M}/gu, '');
 /** Accents do not count: addresses are often written without them. */
 export const hasWord = (title, words) => { const list = words.map(bare); return bare(title).split(/[^\p{L}]+/u).some(w => list.includes(w) || list.includes(w.replace(/s$/, ''))); };
+
+// Galician for dog is "can", an English word too: only next to "found" or "lost" in Galician.
+const GALICIAN_DOG = /(?<!\p{L})(cans? (atopad|perdid)|atopad[oa]s? (un |unha )?can(?!\p{L}))/u;
+/** Which of cat and dog a text names: none, one or both. more: the words of a recipe, besides the usual ones. */
+export const named = (value, more = {}) => ['cat', 'dog'].filter(s => hasWord(value, [...MARKS[s], ...(more[s] ?? [])]) || (s === 'dog' && GALICIAN_DOG.test(bare(value))));
+const LOST = /^[^\p{L}]*(perdu|perdue|disparu|disparue|vole|volee|lost|missing|stolen|vermisst|entlaufen|gestohlen|perdido|perdida|desaparecido|desaparecida|extraviado|extraviada|robado|robada|se busca|smarrito|smarrita|scomparso|scomparsa|roubado|roubada|vermist|gestolen)(?![\p{L}])(?!\s*(&|and|\/|y|e|et|o|ou|or)(?!\p{L}))/u;
+
+/**
+ * Whose listing is it: 'cat', 'dog', 'other' (neither is said) or 'unclear' (it says both, or contradicts itself).
+ * The title, which is about one animal, comes before the longer text a recipe may read.
+ */
+function speciesOf(item, recipe) {
+  const title = named(item.title ?? '', recipe.titleWords);
+  // Several pictures, cats and dogs, and a title about neither: not one animal, whatever "kind" happens to read.
+  if (item.several && !title.length) return 'unclear';
+  const words = Object.keys(recipe.titleWords).filter(s => hasWord(item.kind ?? item.title ?? '', recipe.titleWords[s]));
+  // A few words, or an address, are a label that contradicts the title; a sentence that names the other animal is only about it.
+  if (title.length === 1) return words.length === 1 && words[0] !== title[0] && (item.kind ?? '').split(' ').length < 4 ? 'unclear' : title[0];
+  return words.length === 1 ? words[0] : words.length ? 'unclear' : 'other';
+}
+/** Marked as the other animal, in its title or else in its address: never shown, whatever the list is supposed to hold. */
+function otherAnimal(item, url, species) {
+  if (species !== 'cat' && species !== 'dog') return false;
+  let said = named(item.title ?? '');
+  if (!said.length) { const path = new URL(url).pathname; try { said = named(decodeURIComponent(path)); } catch { said = named(path); } }
+  return said.length === 1 && said[0] !== species;
+}
 
 /** "Coimbra, 3 days ago": only the town, or the map would not find it. */
 const ANIMALS = new Set(Object.values(LEXICON).flatMap(l => Object.values(l).join(' ').split(' ')).filter(w => w.length > 2));
@@ -225,6 +260,7 @@ export async function parse(body, recipe, species, country) {
   // "find": the town is somewhere in that text.
   const land = recipe.fields.place?.find ? await towns(country) : null;
   const out = [];
+  let unclear = 0, told = 0, refused = 0;
   for (const i of raw) {
     for (const [k, f] of Object.entries(recipe.fields)) {
       if (!i[k]) continue;
@@ -236,9 +272,13 @@ export async function parse(body, recipe, species, country) {
     const url = i.url && steady(publicUrl(i.url, base));
     if (!url) continue;
     if (recipe.titleWords) {
-      const found = Object.keys(recipe.titleWords).find(s => hasWord(i.kind ?? i.title ?? '', recipe.titleWords[s])) ?? 'other';
+      const found = speciesOf(i, recipe);
+      if (found !== 'other') told++;
+      if (found === 'unclear') unclear++;
       if (found !== species) continue;
     }
+    // Only the website's own sorting says what this is: the listing itself may say otherwise. A lost pet is not a found one.
+    if ((!recipe.titleWords && (otherAnimal(i, url, species) || (species !== 'other' && i.several && !named(i.title ?? '').length))) || LOST.test(bare(i.title ?? '')) || (recipe.foundWords && LOST.test(bare(i.kind ?? '')))) { refused++; continue; }
     if (recipe.foundWords && !hasWord(i.kind ?? i.title ?? '', recipe.foundWords)) continue;
     const day = k => (i[k] ? parseDate(i[k], recipe.fields[k].order, recipe.fields[k].lang) : null);
     // "Report a pet" in the middle of the animals: a link and nothing else.
@@ -249,8 +289,8 @@ export async function parse(body, recipe, species, country) {
     });
   }
   // Listings without a usable link mean the website changed, not that there is nothing.
-  if (raw.length && !out.length && !recipe.titleWords && !recipe.foundWords) throw new Error('unexpected page');
-  return { listings: out, count: raw.length, raw };
+  if (raw.length && !out.length && !refused && !recipe.titleWords && !recipe.foundWords) throw new Error('unexpected page');
+  return { listings: out, count: raw.length, raw, unclear, told, speciesOf: i => (recipe.titleWords ? speciesOf(i, recipe) : 'other') };
 }
 
 /** Does this recipe have something to offer for this place and pet? */
